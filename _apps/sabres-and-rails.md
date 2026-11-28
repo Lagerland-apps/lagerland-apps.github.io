@@ -95,6 +95,12 @@ who_not_for:
   - "You play on Mac, Android, or an iPad in Split View. Sabres & Rails runs full screen in landscape on iPhone and iPad with iOS 26 or later"
   - "You play with VoiceOver and want the real-time battles. VoiceOver reads the map, menus, and battle controls, but not the battlefield itself; Strategy mode plays the war without it"
 
+alternatives_to:
+  - "RISK Global Domination"
+  - "War and Peace Civil War"
+  - "Civil War 1863"
+  - "The Battle of Polytopia"
+
 value_points:
   - title: "Every battle is yours to fight"
     description: "In Arcade mode, armies meeting on the map open a real-time battle on that territory's battlefield. Hold a finger to aim the cannons and let go to fire, drag to march the infantry and tap to fire a volley, and steer the cavalry into a sabre charge. Win, lose, or retreat, and the map plays on from what happened."
