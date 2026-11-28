@@ -1167,7 +1167,7 @@
      "q": "Was für ein Spiel ist Sabres & Rails?"
     },
     {
-     "a": "Der Download ist kostenlos, und jeder Krieg ist für seine ersten drei Monate im Spielkalender kostenlos, bis zum April seines Startjahrs. Das gilt für jedes Startjahr, für die Modi Arcade und Strategie und für Spiele gegen den Computer oder einen Freund. Das geführte Tutorial ist komplett kostenlos. Ein einziger Kauf, „Der ganze Krieg“, lässt jeden Krieg bis zu seinem Ende weiterlaufen. „Der ganze Krieg“ ist ein Einmalkauf mit Familienfreigabe. Werbung gibt es keine.",
+     "a": "Der Download ist kostenlos, und jeder Krieg ist für seine ersten drei Monate im Spielkalender kostenlos, bis zum April seines Startjahrs. Das gilt für jedes Startjahr, für die Modi Arcade und Strategie und für Spiele gegen den Computer oder einen Freund. Das geführte Tutorial ist komplett kostenlos. Ein einziger Kauf, „Der ganze Krieg“ ({P_IAP:The Whole War}), lässt jeden Krieg bis zu seinem Ende weiterlaufen. „Der ganze Krieg“ ist ein Einmalkauf mit Familienfreigabe. Werbung gibt es keine.",
      "q": "Ist Sabres & Rails kostenlos?"
     },
     {
@@ -2824,7 +2824,7 @@
      "q": "¿Qué tipo de juego es Sabres & Rails?"
     },
     {
-     "a": "La descarga es gratis, y cada guerra es gratis durante sus tres primeros meses en el calendario del juego, hasta abril de su año de inicio. Eso incluye todos los años de inicio, los modos Arcade y Estrategia y las partidas contra el ordenador o contra un amigo. El tutorial guiado es gratis de principio a fin. Una sola compra, «Toda la guerra», permite que cada guerra siga hasta el final. Es una compra única, admite En familia y no hay anuncios.",
+     "a": "La descarga es gratis, y cada guerra es gratis durante sus tres primeros meses en el calendario del juego, hasta abril de su año de inicio. Eso incluye todos los años de inicio, los modos Arcade y Estrategia y las partidas contra el ordenador o contra un amigo. El tutorial guiado es gratis de principio a fin. Una sola compra, «Toda la guerra» ({P_IAP:The Whole War}), permite que cada guerra siga hasta el final. Es una compra única, admite En familia y no hay anuncios.",
      "q": "¿Es gratis Sabres & Rails?"
     },
     {
@@ -4473,7 +4473,7 @@
      "q": "Quel genre de jeu est Sabres & Rails ?"
     },
     {
-     "a": "Le téléchargement est gratuit, et chaque guerre est gratuite pendant les trois premiers mois du calendrier du jeu, jusqu’en avril de son année de départ. Cela vaut pour toutes les années de départ, pour les modes Arcade et Stratégie, et pour les parties contre l’ordinateur ou contre un ami. Le tutoriel guidé est entièrement gratuit. Un seul achat, « Toute la guerre », permet de mener chaque guerre jusqu’à son terme. C’est un achat unique, il fonctionne avec le partage familial, et le jeu n’affiche aucune publicité.",
+     "a": "Le téléchargement est gratuit, et chaque guerre est gratuite pendant les trois premiers mois du calendrier du jeu, jusqu’en avril de son année de départ. Cela vaut pour toutes les années de départ, pour les modes Arcade et Stratégie, et pour les parties contre l’ordinateur ou contre un ami. Le tutoriel guidé est entièrement gratuit. Un seul achat, « Toute la guerre » ({P_IAP:The Whole War}), permet de mener chaque guerre jusqu’à son terme. C’est un achat unique, il fonctionne avec le partage familial, et le jeu n’affiche aucune publicité.",
      "q": "Sabres & Rails est-il gratuit ?"
     },
     {
@@ -6118,7 +6118,7 @@
      "q": "Che tipo di gioco è Sabres & Rails?"
     },
     {
-     "a": "Il download è gratuito, e ogni guerra è gratis per i primi tre mesi del calendario di gioco, fino ad aprile del suo anno di inizio. Vale per tutti gli anni di inizio, per le modalità Arcade e Strategia e per le partite contro il computer o contro un amico. Il tutorial guidato è gratuito per intero. Un solo acquisto, “Tutta la guerra”, permette a ogni guerra di arrivare fino alla fine. È un acquisto unico, funziona con In famiglia e non c’è pubblicità.",
+     "a": "Il download è gratuito, e ogni guerra è gratis per i primi tre mesi del calendario di gioco, fino ad aprile del suo anno di inizio. Vale per tutti gli anni di inizio, per le modalità Arcade e Strategia e per le partite contro il computer o contro un amico. Il tutorial guidato è gratuito per intero. Un solo acquisto, “Tutta la guerra” ({P_IAP:The Whole War}), permette a ogni guerra di arrivare fino alla fine. È un acquisto unico, funziona con In famiglia e non c’è pubblicità.",
      "q": "Sabres & Rails è gratis?"
     },
     {
@@ -7771,7 +7771,7 @@
      "q": "Wat voor spel is Sabres & Rails?"
     },
     {
-     "a": "De download is gratis, en elke oorlog is gratis tijdens de eerste drie maanden speltijd, tot april van het startjaar. Dat geldt voor elk startjaar, voor de Arcade- en de Strategie-modus en voor spellen tegen de computer of een vriend. De begeleide tutorial is helemaal gratis. Met één aankoop, ‘De hele oorlog’, speel je elke oorlog uit tot het einde. Het is een eenmalige aankoop die werkt met Delen met gezin, en er is geen reclame.",
+     "a": "De download is gratis, en elke oorlog is gratis tijdens de eerste drie maanden speltijd, tot april van het startjaar. Dat geldt voor elk startjaar, voor de Arcade- en de Strategie-modus en voor spellen tegen de computer of een vriend. De begeleide tutorial is helemaal gratis. Met één aankoop, ‘De hele oorlog’ ({P_IAP:The Whole War}), speel je elke oorlog uit tot het einde. Het is een eenmalige aankoop die werkt met Delen met gezin, en er is geen reclame.",
      "q": "Is Sabres & Rails gratis?"
     },
     {
@@ -9420,7 +9420,7 @@
      "q": "Que tipo de jogo é o Sabres & Rails?"
     },
     {
-     "a": "Descarregar é grátis, e cada guerra é grátis nos três primeiros meses do calendário do jogo, até abril do ano de início. Isso inclui todos os anos de início, os modos Arcada e Estratégia e os jogos contra o computador ou contra um amigo. O tutorial guiado é inteiramente grátis. Uma compra, «A guerra toda», deixa todas as guerras seguirem até ao fim. É uma compra única, funciona com a Partilha com a família e não há anúncios.",
+     "a": "Descarregar é grátis, e cada guerra é grátis nos três primeiros meses do calendário do jogo, até abril do ano de início. Isso inclui todos os anos de início, os modos Arcada e Estratégia e os jogos contra o computador ou contra um amigo. O tutorial guiado é inteiramente grátis. Uma compra, «A guerra toda» ({P_IAP:The Whole War}), deixa todas as guerras seguirem até ao fim. É uma compra única, funciona com a Partilha com a família e não há anúncios.",
      "q": "O Sabres & Rails é grátis?"
     },
     {

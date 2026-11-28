@@ -4,35 +4,7 @@ slug: sabres-and-rails
 name: "Sabres & Rails"
 tagline: "Civil War strategy for iPhone and iPad. Plan the war on the map, then fight every battle yourself, by touch."
 
-# ── UNLISTED: PRE-LAUNCH ──────────────────────────────────────────────────────
-# Sabres & Rails is not released yet. `status` is deliberately NOT "live": every
-# listing on this site filters on `where: "status", "live"` (home, /apps/,
-# llms.txt, llms-full.txt, ai-index.json, ai-sitemap.xml, footer,
-# you-might-like, /lagerland-apps/, the /for/ hubs, the language hubs), so this
-# page exists at its URL and appears nowhere else. `sitemap: false` keeps it
-# out of sitemap.xml and `noindex: true` keeps it out of search results.
-#
-# The URLs are needed before release: App Store Connect's Privacy Policy URL
-# is /apps/sabres-and-rails/privacy/ and its Support URL is
-# /apps/sabres-and-rails/support/, and App Review opens them.
-#
-# Facts: ~/Downloads/northsouth/ios/APP_BLUEPRINT.md (§2, §3, §6, §8, §10) and
-# the approved en-US listing (store/listing/en-US.md). House rules from the
-# blueprint §8 that apply to every language: never name the 1989 original, its
-# publisher or the comic, no "inspired by" or "remake"; no Confederate flags;
-# not a historical simulation (no accuracy claims, no "1861 map").
-# Store name: "Sabres & Rails: Civil War". The price stays out of the prose
-# until The Whole War is approved (a missing {P_IAP:...} token would print
-# literally); the plan card below hides itself until then.
-#
-# ON LAUNCH: follow ~/Downloads/githubcode/SABRES-LAUNCH.md (outside the repo).
-status: upcoming
-sitemap: false
-noindex: true
-# Pre-launch only: MASTER.md marks iPhone and iPad as pending (⏳); the catalog lists live platforms only.
-# Ignored once the catalog has them (_includes/app-facts.html). Delete on launch.
-prelaunch_platforms: ["iOS", "iPadOS"]
-# ──────────────────────────────────────────────────────────────────────────────
+status: live
 
 quick_answer: "Sabres & Rails is a Civil War strategy game for iPhone and iPad. You move your armies across a 25-territory map of the United States, and when they meet the enemy, the battle opens and you fight it yourself by touch, in real time: aim and fire the cannons, march the infantry and fire volleys, and send the cavalry charging. You can also rob gold trains and storm forts in action scenes, or leave those to Automatic. Play the computer at one of three difficulty ranks, or a friend on the same device, where both of you fight the same battle at once on a split screen. Start the war in 1861, 1862, 1863, or 1864, or pick Strategy mode to play the whole war on the map. The download is free, and every war is free for its first three months of game time; one purchase, The Whole War, plays it to the end. It plays offline, needs no account, shows no ads, and collects no data."
 category: games
@@ -168,7 +140,7 @@ faq:
   - q: "What kind of game is Sabres & Rails?"
     a: "Sabres & Rails is a Civil War strategy game for iPhone and iPad with two layers. On a map of the United States you move armies, claim territories, and attack one turn at a time. When armies meet, a real-time battle opens and you fight it yourself by touch, with cannons, infantry, and cavalry. It also has action scenes for robbing gold trains and storming forts."
   - q: "Is Sabres & Rails free?"
-    a: "The download is free, and every war is free for its first three months of game time, until April of its start year. That covers every start year, Arcade and Strategy modes, and games against the computer or a friend. The guided tutorial is free in full. One purchase, The Whole War, lets every war play on to its end. It's a one-time purchase, it works with Family Sharing, and there are no ads."
+    a: "The download is free, and every war is free for its first three months of game time, until April of its start year. That covers every start year, Arcade and Strategy modes, and games against the computer or a friend. The guided tutorial is free in full. One purchase, The Whole War ({P_IAP:The Whole War}), lets every war play on to its end. It's a one-time purchase, it works with Family Sharing, and there are no ads."
   - q: "What happens when the free months are over?"
     a: "When April of the start year comes, your war is saved and waits on the unlock screen. Buy The Whole War and that same war carries on from where it stopped. You can also go back to the title and start another war, which is free for its first three months too."
   - q: "How do I restore The Whole War on a new iPhone or iPad?"
@@ -225,15 +197,15 @@ support:
   url: "/apps/sabres-and-rails/support/"
 
 release:
-  first_release: "2026-11-22"
-  last_updated: "2026-11-22"
+  first_release: "2026-11-24"
+  last_updated: "2026-11-24"
   version: "1.0"
 
 related_apps: ["chessful", "xiangqiful", "tare"]
 
 show_body: true
 about_heading: "What Sabres & Rails is: a war on the map, fought on the field"
-last_updated: 2026-11-22
+last_updated: 2026-11-28
 ---
 
 Sabres & Rails is a Civil War strategy game for iPhone and iPad in two layers. The first is a map of the United States split into 25 territories, where the Union and the Confederacy take turns month by month. The second opens whenever two armies meet: a battlefield where you command the cannons, infantry, and cavalry yourself, in real time.

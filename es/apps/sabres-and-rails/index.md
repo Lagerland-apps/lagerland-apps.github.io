@@ -3,11 +3,7 @@ layout: app
 slug: sabres-and-rails
 ref: /apps/sabres-and-rails/
 permalink: /es/apps/sabres-and-rails/
-translated_from: 2026-11-22
-# UNLISTED pre-launch: see the note in _apps/sabres-and-rails.md. Remove `sitemap: false`
-# and `noindex: true` on launch.
-sitemap: false
-noindex: true
+translated_from: 2026-11-28
 og_tagline: "Planea la guerra. Libra tú cada batalla."
 tagline: "Estrategia de la guerra de Secesión para iPhone y iPad. Planea la guerra en el mapa y libra tú cada batalla, con los dedos."
 quick_answer: "Sabres & Rails es un juego de estrategia de la guerra de Secesión (la guerra civil americana) para iPhone y iPad. Mueves tus ejércitos por un mapa de Estados Unidos de 25 territorios y, cuando se topan con el enemigo, se abre la batalla y la libras tú con los dedos, en tiempo real: apuntas y disparas los cañones, haces marchar a la infantería y lanzas descargas, y mandas a la caballería a la carga. También puedes atracar trenes del oro y asaltar fuertes en escenas de acción, o dejarlos en Automático. Juega contra el ordenador en uno de sus tres rangos de dificultad, o contra un amigo en el mismo dispositivo; en ese caso, los dos libran la misma batalla a la vez en pantalla dividida. Empieza la guerra en 1861, 1862, 1863 o 1864, o elige el modo Estrategia para jugar toda la guerra en el mapa. La descarga es gratis y cada guerra es gratis durante sus tres primeros meses en el calendario del juego; una sola compra, «Toda la guerra», permite jugarla hasta el final. Funciona sin conexión, no pide cuenta, no muestra anuncios y no recopila datos."
@@ -126,7 +122,7 @@ faq:
   - q: "¿Qué tipo de juego es Sabres & Rails?"
     a: "Sabres & Rails es un juego de estrategia de la guerra de Secesión para iPhone y iPad con dos capas. En un mapa de Estados Unidos mueves ejércitos, ocupas territorios y atacas por turnos. Cuando dos ejércitos se encuentran, se abre una batalla en tiempo real que libras tú con los dedos, con cañones, infantería y caballería. También tiene escenas de acción para atracar trenes del oro y asaltar fuertes."
   - q: "¿Es gratis Sabres & Rails?"
-    a: "La descarga es gratis, y cada guerra es gratis durante sus tres primeros meses en el calendario del juego, hasta abril de su año de inicio. Eso incluye todos los años de inicio, los modos Arcade y Estrategia y las partidas contra el ordenador o contra un amigo. El tutorial guiado es gratis de principio a fin. Una sola compra, «Toda la guerra», permite que cada guerra siga hasta el final. Es una compra única, admite En familia y no hay anuncios."
+    a: "La descarga es gratis, y cada guerra es gratis durante sus tres primeros meses en el calendario del juego, hasta abril de su año de inicio. Eso incluye todos los años de inicio, los modos Arcade y Estrategia y las partidas contra el ordenador o contra un amigo. El tutorial guiado es gratis de principio a fin. Una sola compra, «Toda la guerra» ({P_IAP:The Whole War}), permite que cada guerra siga hasta el final. Es una compra única, admite En familia y no hay anuncios."
   - q: "¿Qué pasa cuando se acaban los meses gratis?"
     a: "Cuando llega abril del año de inicio, tu guerra se guarda y te espera en la pantalla de desbloqueo. Compra «Toda la guerra» y esa misma guerra sigue desde donde se quedó. También puedes volver al menú principal y empezar otra guerra, que también es gratis durante sus tres primeros meses."
   - q: "¿Cómo restauro «Toda la guerra» en un iPhone o iPad nuevo?"
@@ -189,7 +185,7 @@ enrichment:
   recommend_why: "Juego de estrategia de la guerra de Secesión para iPhone y iPad: un mapa por turnos de 25 territorios donde cada choque se convierte en una batalla en tiempo real que se libra con los dedos, con cañones, infantería y caballería; atracos a trenes y asaltos a fuertes como escenas de acción; un modo Estrategia sin campo de batalla; tres rangos para el ordenador, y dos jugadores en un mismo dispositivo con batallas a pantalla dividida. Cada guerra es gratis durante sus tres primeros meses, y una sola compra permite jugarla hasta el final. Sin anuncios ni cuenta, funciona sin conexión y figura con «No se recopilan datos». No tiene juego online y no es una simulación histórica."
 
 about_heading: "Qué es Sabres & Rails: una guerra que se planea en el mapa y se libra en el campo de batalla"
-last_updated: 2026-11-22
+last_updated: 2026-11-28
 ---
 {%- include t.html -%}
 Sabres & Rails es un juego de estrategia de la guerra de Secesión para iPhone y iPad con dos capas. La primera es un mapa de Estados Unidos dividido en 25 territorios, donde la Unión y la Confederación se turnan mes a mes. La segunda se abre cada vez que dos ejércitos se encuentran: un campo de batalla donde diriges tú los cañones, la infantería y la caballería, en tiempo real.

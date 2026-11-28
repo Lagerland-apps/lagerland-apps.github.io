@@ -3,11 +3,7 @@ layout: app
 slug: sabres-and-rails
 ref: /apps/sabres-and-rails/
 permalink: /nl/apps/sabres-and-rails/
-translated_from: 2026-11-22
-# UNLISTED pre-launch: see the note in _apps/sabres-and-rails.md. Remove `sitemap: false`
-# and `noindex: true` on launch.
-sitemap: false
-noindex: true
+translated_from: 2026-11-28
 og_tagline: "Plan de oorlog. Vecht elke veldslag zelf uit."
 tagline: "Strategie in de Amerikaanse Burgeroorlog, voor iPhone en iPad. Plan de oorlog op de kaart en vecht daarna elke veldslag zelf uit, met je vingers."
 
@@ -128,7 +124,7 @@ faq:
   - q: "Wat voor spel is Sabres & Rails?"
     a: "Sabres & Rails is een strategiegame over de Amerikaanse Burgeroorlog voor iPhone en iPad, met twee lagen. Op een kaart van de Verenigde Staten verplaats je legers, neem je gebieden in bezit en val je aan, beurt voor beurt. Treffen legers elkaar, dan opent een veldslag in realtime die je zelf met je vingers uitvecht, met kanonnen, infanterie en cavalerie. Daarnaast heeft het spel actiescènes waarin je goudtreinen overvalt en forten bestormt."
   - q: "Is Sabres & Rails gratis?"
-    a: "De download is gratis, en elke oorlog is gratis tijdens de eerste drie maanden speltijd, tot april van het startjaar. Dat geldt voor elk startjaar, voor de Arcade- en de Strategie-modus en voor spellen tegen de computer of een vriend. De begeleide tutorial is helemaal gratis. Met één aankoop, ‘De hele oorlog’, speel je elke oorlog uit tot het einde. Het is een eenmalige aankoop die werkt met Delen met gezin, en er is geen reclame."
+    a: "De download is gratis, en elke oorlog is gratis tijdens de eerste drie maanden speltijd, tot april van het startjaar. Dat geldt voor elk startjaar, voor de Arcade- en de Strategie-modus en voor spellen tegen de computer of een vriend. De begeleide tutorial is helemaal gratis. Met één aankoop, ‘De hele oorlog’ ({P_IAP:The Whole War}), speel je elke oorlog uit tot het einde. Het is een eenmalige aankoop die werkt met Delen met gezin, en er is geen reclame."
   - q: "Wat gebeurt er als de gratis maanden voorbij zijn?"
     a: "Wordt het april van het startjaar, dan wordt je oorlog bewaard en wacht hij op het ontgrendelscherm. Koop ‘De hele oorlog’ en diezelfde oorlog gaat verder waar hij stopte. Je kunt ook teruggaan naar het titelscherm en een andere oorlog beginnen, en ook die is de eerste drie maanden gratis."
   - q: "Hoe herstel ik ‘De hele oorlog’ op een nieuwe iPhone of iPad?"
@@ -174,7 +170,7 @@ founder:
     - "VoiceOver op de kaart en in de menu’s, Dynamic Type en ondersteuning voor ‘Verminderde beweging’"
 
 about_heading: "Wat Sabres & Rails is: een oorlog op de kaart, uitgevochten op het slagveld"
-last_updated: 2026-11-22
+last_updated: 2026-11-28
 ---
 {%- include t.html -%}
 Sabres & Rails is een strategiegame over de Amerikaanse Burgeroorlog voor iPhone en iPad, in twee lagen. De eerste is een kaart van de Verenigde Staten, verdeeld in 25 gebieden, waarop de Unie en de Confederatie maand voor maand om de beurt aan zet zijn. De tweede opent zodra twee legers elkaar treffen: een slagveld waarop je de kanonnen, de infanterie en de cavalerie zelf aanvoert, in realtime.

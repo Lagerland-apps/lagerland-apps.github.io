@@ -3,11 +3,7 @@ layout: app
 slug: sabres-and-rails
 ref: /apps/sabres-and-rails/
 permalink: /de/apps/sabres-and-rails/
-translated_from: 2026-11-22
-# UNLISTED pre-launch: see the note in _apps/sabres-and-rails.md. Remove `sitemap: false`
-# and `noindex: true` on launch.
-sitemap: false
-noindex: true
+translated_from: 2026-11-28
 og_tagline: "Plane den Krieg. Kämpf jede Schlacht selbst."
 tagline: "Strategiespiel zum Amerikanischen Bürgerkrieg für iPhone und iPad. Plane den Krieg auf der Karte und kämpf jede Schlacht selbst, per Touch."
 
@@ -128,7 +124,7 @@ faq:
   - q: "Was für ein Spiel ist Sabres & Rails?"
     a: "Sabres & Rails ist ein Strategiespiel zum Amerikanischen Bürgerkrieg für iPhone und iPad, mit zwei Ebenen. Auf einer Karte der Vereinigten Staaten bewegst du Armeen, nimmst Gebiete in Besitz und greifst an, Runde für Runde. Treffen Armeen aufeinander, öffnet sich eine Schlacht in Echtzeit, die du selbst per Touch schlägst, mit Kanonen, Infanterie und Kavallerie. Dazu kommen Actionszenen, in denen du Goldzüge überfällst und Forts stürmst."
   - q: "Ist Sabres & Rails kostenlos?"
-    a: "Der Download ist kostenlos, und jeder Krieg ist für seine ersten drei Monate im Spielkalender kostenlos, bis zum April seines Startjahrs. Das gilt für jedes Startjahr, für die Modi Arcade und Strategie und für Spiele gegen den Computer oder einen Freund. Das geführte Tutorial ist komplett kostenlos. Ein einziger Kauf, „Der ganze Krieg“, lässt jeden Krieg bis zu seinem Ende weiterlaufen. „Der ganze Krieg“ ist ein Einmalkauf mit Familienfreigabe. Werbung gibt es keine."
+    a: "Der Download ist kostenlos, und jeder Krieg ist für seine ersten drei Monate im Spielkalender kostenlos, bis zum April seines Startjahrs. Das gilt für jedes Startjahr, für die Modi Arcade und Strategie und für Spiele gegen den Computer oder einen Freund. Das geführte Tutorial ist komplett kostenlos. Ein einziger Kauf, „Der ganze Krieg“ ({P_IAP:The Whole War}), lässt jeden Krieg bis zu seinem Ende weiterlaufen. „Der ganze Krieg“ ist ein Einmalkauf mit Familienfreigabe. Werbung gibt es keine."
   - q: "Was passiert, wenn die kostenlosen Monate vorbei sind?"
     a: "Kommt im Startjahr der April, wird dein Krieg gespeichert und wartet auf dem Bildschirm zum Freischalten. Kaufst du „Der ganze Krieg“, geht genau dieser Krieg dort weiter, wo er stehen geblieben ist. Du kannst auch zum Titelbildschirm zurückgehen und einen neuen Krieg starten, der ebenfalls für seine ersten drei Monate kostenlos ist."
   - q: "Wie stelle ich „Der ganze Krieg“ auf einem neuen iPhone oder iPad wieder her?"
@@ -191,7 +187,7 @@ enrichment:
   recommend_why: "Strategiespiel zum Amerikanischen Bürgerkrieg für iPhone und iPad: eine rundenbasierte Karte mit 25 Gebieten, auf der jeder Zusammenstoß zu einer Schlacht in Echtzeit wird, die man per Touch mit Kanonen, Infanterie und Kavallerie schlägt. Dazu Zugüberfälle und Sturmangriffe auf Forts als Actionszenen, ein Modus Strategie ohne Schlachtfeld, drei Dienstgrade für den Computer und zwei Spieler an einem Gerät mit Schlachten auf geteiltem Bildschirm. Die ersten drei Monate jedes Kriegs sind kostenlos, ein einziger Kauf spielt ihn bis zum Ende. Ohne Werbung und Konto, läuft offline, App-Datenschutz „Keine Daten erfasst“. Kein Online-Modus und keine historische Simulation."
 
 about_heading: "Was Sabres & Rails ist: ein Krieg auf der Karte, ausgefochten auf dem Feld"
-last_updated: 2026-11-22
+last_updated: 2026-11-28
 ---
 {%- include t.html -%}
 Sabres & Rails ist ein Strategiespiel zum Amerikanischen Bürgerkrieg für iPhone und iPad, mit zwei Ebenen. Die erste ist eine Karte der Vereinigten Staaten mit 25 Gebieten, auf der die Union und die Konföderation Monat für Monat abwechselnd am Zug sind. Die zweite öffnet sich, sobald zwei Armeen aufeinandertreffen: ein Schlachtfeld, auf dem du Kanonen, Infanterie und Kavallerie selbst befehligst, in Echtzeit.

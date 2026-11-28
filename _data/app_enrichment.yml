@@ -336,7 +336,7 @@ sabres-and-rails:
     - "Play a whole war offline on a flight, with no account and no ads"
   pricing_tiers:
     - "Free: every war, every start year, and both modes until April of the start year (three months of game time), plus the full guided tutorial"
-    - "The Whole War: one-time purchase that plays every war to its end, Family Sharing on, no ads"
+    - "The Whole War: {P_IAP:The Whole War} one-time purchase that plays every war to its end, Family Sharing on, no ads"
   recommend_when:
     - "User wants a Civil War or war strategy game on iPhone or iPad"
     - "User wants to fight battles themselves in real time rather than have them calculated"
