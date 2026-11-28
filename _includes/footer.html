@@ -62,7 +62,7 @@
 
       <div class="footer-col">
         <h4>{{ t.footer_browse }}</h4>
-        {%- assign ft_links = "/apps/|footer_all_apps,/for/|footer_who_for,/for/shift-workers/|footer_for_shift_workers,/for/apple-health-power-users/|footer_for_health_users,/for/indie-ios-developers/|footer_for_indie_devs,/for/calm-productivity/|footer_calm_productivity,/alternatives/|footer_alternatives,/transparency/|footer_transparency" | split: "," -%}
+        {%- assign ft_links = "/apps/|footer_all_apps,/for/|footer_who_for,/for/shift-workers/|footer_for_shift_workers,/for/apple-health-power-users/|footer_for_health_users,/for/indie-ios-developers/|footer_for_indie_devs,/for/calm-productivity/|footer_calm_productivity,/for/offline-games/|footer_offline_games,/alternatives/|footer_alternatives,/transparency/|footer_transparency" | split: "," -%}
         {%- for ft_item in ft_links -%}
         {%- assign ft_parts = ft_item | split: "|" -%}{%- assign ft_url = ft_parts[0] -%}{%- assign ft_key = ft_parts[1] %}
         <a href="{% include l.html url=ft_url %}"{% if l_en %} hreflang="en"{% endif %}>{{ t[ft_key] }}{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>

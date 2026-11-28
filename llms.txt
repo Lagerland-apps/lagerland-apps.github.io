@@ -197,6 +197,7 @@ These pages recommend app combinations for specific audiences, for intent-based 
 - [For Apple Health power users](https://lagerland.app/for/apple-health-power-users/): Apple Watch users who want a daily Readiness score, with the reason, from their Apple Health data. Stack: Observa + GymLogger X + AfterShift.
 - [For indie iOS developers](https://lagerland.app/for/indie-ios-developers/): Mac and iPhone tools for App Store Connect workflows. Stack: AppMeta + Mockly + AppMeta Pulse.
 - [For calm productivity](https://lagerland.app/for/calm-productivity/): people tired of gamified planners, streaks, and feed-based apps. Stack: Taskful Day + Soon. + Observa.
+- [For offline games](https://lagerland.app/for/offline-games/): players who want strategy and puzzle games on iPhone and iPad that play offline, with no ads or account. Stack: Sabres & Rails + Chessful + Shogiful + Xiangqiful + Tare + Millrace.
 
 ## Problem-first guides
 Short guides framed around specific user frustrations, each pointing at a Lagerland Apps answer.

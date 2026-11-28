@@ -1,0 +1,119 @@
+---
+layout: default
+permalink: /for/offline-games/
+title: "Offline Games Without Ads"
+quick_answer: "For strategy and puzzle games you can play offline on iPhone and iPad without ads, Lagerland Apps makes six. Sabres & Rails is a Civil War strategy game where you fight every battle yourself by touch, alone or with a friend on the same device. Chessful, Shogiful, and Xiangqiful teach chess, shogi, and xiangqi, with an engine on your device that reviews every game; they run on Mac too. Tare is a wordless balance logic puzzle where every level has exactly one answer, and Millrace is a tile puzzle with a proven shortest solution for each level. Each one is a free download with a real free part to play, needs no account, and shows no ads."
+seo:
+  title: "Offline Games Without Ads for iPhone and iPad"
+  description: "Six offline strategy and puzzle games with no ads or account: a Civil War game, chess, shogi, and xiangqi trainers, and two logic puzzles."
+  keywords:
+    - offline games iphone no ads
+    - games without ads iphone
+    - offline strategy games ipad
+    - offline puzzle games iphone
+    - games to play on a plane iphone
+    - no wifi games iphone
+    - premium games no ads
+last_updated: 2026-11-28
+---
+
+{%- assign slugs = "sabres-and-rails,chessful,shogiful,xiangqiful,tare,millrace" | split: "," -%}
+{%- assign apps_for = '' | split: '' -%}
+{%- for slug in slugs -%}{%- assign m = site.apps | where: "slug", slug | first -%}{%- if m and m.status == "live" -%}{%- assign apps_for = apps_for | push: m -%}{%- endif -%}{%- endfor -%}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "{{ site.url }}/for/offline-games/#webpage",
+  "url": "{{ site.url }}/for/offline-games/",
+  "name": {{ page.seo.title | jsonify }},
+  "description": {{ page.seo.description | jsonify }},
+  "isPartOf": { "@id": "{{ site.url }}/#website" },
+  "about": { "@id": "{{ site.url }}/#organization" },
+  "inLanguage": "en",
+  "audience": { "@type": "PeopleAudience", "audienceType": "Players who want offline strategy and puzzle games without ads" },
+  "breadcrumb": {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Lagerland Apps", "item": "{{ site.url }}/" },
+      { "@type": "ListItem", "position": 2, "name": "Offline games", "item": "{{ site.url }}/for/offline-games/" }
+    ]
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "What are good offline games for iPhone without ads?", "acceptedAnswer": { "@type": "Answer", "text": "Lagerland Apps makes six, and none of them shows ads. Pick Sabres & Rails for a Civil War strategy game with battles you fight by touch, Chessful, Shogiful, or Xiangqiful to learn and play chess, shogi, or xiangqi against an engine on your device, and Tare or Millrace for a logic puzzle where every level has a proven answer. All six run on iPhone and iPad and play without an internet connection." } },
+    { "@type": "Question", "name": "Which of these games can two people play on one device?", "acceptedAnswer": { "@type": "Answer", "text": "Sabres & Rails is built for it. Two players take turns on the map on one iPhone or iPad, and when their armies meet, both fight the same battle at the same time on a split screen. None of the six has online play." } },
+    { "@type": "Question", "name": "Do these games work without Wi-Fi, for example on a plane?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Sabres & Rails, Chessful, Xiangqiful, Tare, and Millrace keep their levels, engines, and saves on the device and need no connection to play. Shogiful also plays offline, once the App Store has downloaded its engine's neural-network file after you install it. Buying or restoring a purchase goes through Apple and needs a connection." } },
+    { "@type": "Question", "name": "Are these games free?", "acceptedAnswer": { "@type": "Answer", "text": "Each is a free download with a real free part. In Sabres & Rails every war is free for its first three months of game time, and one {P_IAP:The Whole War@sabres-and-rails} purchase plays it to the end. Chessful, Shogiful, and Xiangqiful are free with daily limits on analyses, puzzles, and coach hints, and Pro or Premium is a subscription or a one-time lifetime purchase. Tare's first 20 levels are free, with one {P_IAP:Tare Full Access@tare} purchase for the other 180. Millrace's whole campaign is free, with optional theme packs and undo bundles." } },
+    { "@type": "Question", "name": "Do these games collect data or need an account?", "acceptedAnswer": { "@type": "Answer", "text": "None of the six needs an account or shows ads, and none carries third-party analytics or advertising SDKs. Your games, progress, and saves stay on the device you play on. Each app's privacy policy and the transparency page list exactly what it does." } }
+  ]
+}
+</script>
+
+<section class="hero hero--home">
+  <div class="hero-left reveal">
+    <p class="overline">For players who want the game, and only the game</p>
+    <h1 class="h1">Offline strategy and puzzle games<br><span class="gradient-text">with no ads between the moves.</span></h1>
+    <p class="lead">Plenty of free games stop every few minutes for an ad, ask for an account, or need a connection to start. These six play on a plane, keep your games on the device, and let you try a real part of each one before you pay anything.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="#stack">See the games</a>
+      <a class="btn btn-secondary" href="#faq">FAQ</a>
+    </div>
+  </div>
+</section>
+
+{% include quick-answer.html %}
+
+<section class="section reveal">
+  <h2 class="h2">What makes a good offline game?</h2>
+  <p class="lead">It starts when you open it, with or without a signal. It runs its levels, its engine, and its saves on your device, so a flight or a dead zone changes nothing.</p>
+  <p class="lead">It also tells you plainly what is free and what costs money. Each of these games has a free part you can play for as long as you like, and the paid part is one clear purchase or an optional upgrade.</p>
+</section>
+
+<section id="stack" class="section--lg reveal">
+  <div class="section-center">
+    <p class="overline">The games</p>
+    <h2 class="h2">The six games</h2>
+  </div>
+  <div class="grid grid-2 stagger">
+    {%- for app in apps_for -%}{% include app-card.html app=app %}{%- endfor -%}
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">Which one should you start with?</h2>
+  <div class="grid grid-2 stagger">
+    <div class="card"><div class="card-title">Sabres &amp; Rails → a war you command, battle by battle</div><div class="card-text">Move Union or Confederate armies across a 25-territory map of the United States. When armies meet, you aim the cannons, march the infantry, and send the cavalry charging by touch, in real time. Play the computer at three ranks or a friend on the same device, on a split screen. Every war is free for its first three months of game time. Compare it with <a href="/alternatives/risk-global-domination/">RISK: Global Domination</a> or <a href="/alternatives/polytopia/">The Battle of Polytopia</a>.</div></div>
+    <div class="card"><div class="card-title">Chessful, Shogiful, Xiangqiful → learn a classic board game</div><div class="card-text">Each teaches its game from the first move, plays you with 40 engine opponents, and reviews every game on your device, explaining each mistake and turning it into training. Chessful is chess, Shogiful is shogi with kanji-free pieces if you want them, and Xiangqiful is Chinese chess with western piece styles. All three run on iPhone, iPad, and Mac.</div></div>
+    <div class="card"><div class="card-title">Tare → a wordless puzzle with one rule</div><div class="card-text">Hang weights on a painted mobile until every beam balances, and work out the hidden weights from picture cards. All 200 levels are checked to have exactly one answer, and there is no timer or lives. The first 20 levels are free.</div></div>
+    <div class="card"><div class="card-title">Millrace → a tile puzzle you can solve perfectly</div><div class="card-text">Each of its 64 levels gives you a set board, a fixed queue of arriving tiles, and a move limit, and a solver has proved the shortest solution, so you see how close to perfect you came. The campaign, Freeplay, and the Daily Challenge are free.</div></div>
+  </div>
+</section>
+
+<section id="faq" class="section reveal">
+  <div class="section-center"><p class="overline">Questions</p><h2 class="h2">FAQ</h2></div>
+  <div class="faq">
+    <details class="faq-item" open><summary>What are good offline games for iPhone without ads?</summary><div class="faq-a">Lagerland Apps makes six, and none of them shows ads. Pick Sabres &amp; Rails for a Civil War strategy game with battles you fight by touch, Chessful, Shogiful, or Xiangqiful to learn and play chess, shogi, or xiangqi against an engine on your device, and Tare or Millrace for a logic puzzle where every level has a proven answer. All six run on iPhone and iPad and play without an internet connection.</div></details>
+    <details class="faq-item"><summary>Which of these games can two people play on one device?</summary><div class="faq-a">Sabres &amp; Rails is built for it. Two players take turns on the map on one iPhone or iPad, and when their armies meet, both fight the same battle at the same time on a split screen. None of the six has online play.</div></details>
+    <details class="faq-item"><summary>Do these games work without Wi-Fi, for example on a plane?</summary><div class="faq-a">Yes. Sabres &amp; Rails, Chessful, Xiangqiful, Tare, and Millrace keep their levels, engines, and saves on the device and need no connection to play. Shogiful also plays offline, once the App Store has downloaded its engine's neural-network file after you install it. Buying or restoring a purchase goes through Apple and needs a connection.</div></details>
+    <details class="faq-item"><summary>Are these games free?</summary><div class="faq-a">Each is a free download with a real free part. In Sabres &amp; Rails every war is free for its first three months of game time, and one {P_IAP:The Whole War@sabres-and-rails} purchase plays it to the end. Chessful, Shogiful, and Xiangqiful are free with daily limits on analyses, puzzles, and coach hints, and Pro or Premium is a subscription or a one-time lifetime purchase. Tare's first 20 levels are free, with one {P_IAP:Tare Full Access@tare} purchase for the other 180. Millrace's whole campaign is free, with optional theme packs and undo bundles.</div></details>
+    <details class="faq-item"><summary>Do these games collect data or need an account?</summary><div class="faq-a">None of the six needs an account or shows ads, and none carries third-party analytics or advertising SDKs. Your games, progress, and saves stay on the device you play on. Each app's privacy policy and the <a href="/transparency/">transparency page</a> list exactly what it does.</div></details>
+  </div>
+</section>
+
+<section class="cta-section reveal">
+  <p class="overline">Start here</p>
+  <h2 class="h2">Start with Sabres &amp; Rails</h2>
+  <p class="lead">It's the newest of the six. Every war is free for its first three months, with a friend on the same device or against the computer.</p>
+  <div class="actions">
+    <a class="btn btn-primary" href="/apps/sabres-and-rails/">Learn about Sabres &amp; Rails</a>
+    <a class="btn btn-secondary" href="/apps/">See all apps</a>
+  </div>
+</section>
