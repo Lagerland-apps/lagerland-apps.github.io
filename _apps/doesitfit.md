@@ -27,8 +27,8 @@ tagline: "Save the size of any space or thing at home, then check in the store w
 # Prices stay out of the prose until the three Pro products are approved (a
 # token for a product the catalog doesn't list would print literally); the
 # plan cards below hide themselves until then.
-# Screenshots: none yet. The owner is making captioned App Store slides; add
-# them as `screenshots:` (see the launch checklist) when they exist.
+# Screenshots: the 8 captioned App Store slides (2026-11-28), 990 px WebP, light
+# mode; per-language sets for de fr es it pt nl ja ko id es-mx pt-br.
 #
 # ON LAUNCH: follow ~/Downloads/githubcode/DOESITFIT-LAUNCH.md (outside the repo).
 status: upcoming
@@ -115,6 +115,24 @@ hero:
   cta_label: "Save your first space free"
   cta_subline: "Free for 3 spaces, 3 things, and 10 fit checks · works offline · no account · no data collected"
   alt: "Does It Fit? app icon: Eagly, a cartoon eagle, peeking over a ruler on a blue blueprint grid"
+
+screenshots:
+  - src: "/assets/screenshots/doesitfit/1.webp"
+    alt: "Fit Check in Does It Fit?: a 55-inch TV checked against a saved TV niche and stamped Fits, with the margin on each side"
+  - src: "/assets/screenshots/doesitfit/2.webp"
+    alt: "A product stamped Does Not Fit: the inspection report shows which sides fit and by how much the depth is too large"
+  - src: "/assets/screenshots/doesitfit/3.webp"
+    alt: "The Spaces list in Does It Fit?: a TV niche, a hallway mirror wall, and a washer nook, each with its width, height, and depth"
+  - src: "/assets/screenshots/doesitfit/4.webp"
+    alt: "Store Mode in Does It Fit?: choose a saved space, type the size from the product's tag, and tap Check"
+  - src: "/assets/screenshots/doesitfit/5.webp"
+    alt: "Find a Replacement: a new sofa compared with the one you have, stamped Close Match, with the difference on each side"
+  - src: "/assets/screenshots/doesitfit/6.webp"
+    alt: "Snap & Measure on an iPhone with LiDAR: a moving box measured with the camera, its sizes given as estimates"
+  - src: "/assets/screenshots/doesitfit/7.webp"
+    alt: "The Things list in Does It Fit?: a sofa, a bookshelf, a washing machine, and a moving box, each with its size"
+  - src: "/assets/screenshots/doesitfit/8.webp"
+    alt: "An illustrated home plan with a fit stamp on each space: Does It Fit? keeps your sizes on your iPhone, needs no account, works offline, and doesn't track you"
 
 who_for:
   - "You're shopping for a mirror, a TV, a rug, a shelf, or an appliance and keep asking yourself whether it will fit"

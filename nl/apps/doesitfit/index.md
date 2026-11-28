@@ -77,6 +77,16 @@ hero:
   cta_subline: "Gratis voor 3 ruimtes, 3 dingen en 10 pascontroles · werkt offline · geen account · geen gegevens verzameld"
   alt: "Appicoon van Does It Fit?: Eagly, een getekende adelaar, kijkt over een liniaal heen op een blauw bouwtekeningraster"
 
+screenshot_captions:
+  - alt: "De pascontrole in Does It Fit?: een tv van 55 inch vergeleken met een bewaarde tv-nis, met het stempel ‘Past’ en de marge aan elke zijde"
+  - alt: "Een product met het stempel ‘Past niet’: het keuringslog laat zien welke zijden passen en hoeveel de diepte te groot is"
+  - alt: "De ruimtes in Does It Fit?: een tv-nis, een muur in de gang voor een spiegel en de plek voor de wasmachine, elk met breedte, hoogte en diepte"
+  - alt: "De winkelmodus van Does It Fit?: kies een bewaarde ruimte, typ de maat van het prijskaartje over en start de controle"
+  - alt: "‘Zoek een vervanger’: een nieuwe bank vergeleken met de bank die je hebt, met het stempel ‘Bijna gelijk’ en het verschil per zijde"
+  - alt: "‘Snap & meet’ op een iPhone met LiDAR: een verhuisdoos gemeten met de camera, met geschatte maten"
+  - alt: "De dingen in Does It Fit?: een bank, een boekenkast, een wasmachine en een verhuisdoos, elk met hun maat"
+  - alt: "Een getekende plattegrond van een huis met een stempel op elke ruimte: Does It Fit? bewaart je maten op je iPhone, zonder account, offline en zonder tracking"
+
 who_for:
   - "Je zoekt een spiegel, een tv, een vloerkleed, een plank of een apparaat en vraagt je steeds af of het past"
   - "Je woont in een klein appartement, waar elke centimeter muur, gang en aanrecht telt"

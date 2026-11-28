@@ -76,6 +76,16 @@ hero:
   cta_subline: "Grátis para 3 espaços, 3 objetos e 10 verificações · funciona offline · sem conta · não recolhe dados"
   alt: "Ícone da app Does It Fit?: o Eagly, uma águia de desenho animado, a espreitar por cima de uma régua sobre uma grelha azul de planta"
 
+screenshot_captions:
+  - alt: "A verificação no Does It Fit?: uma televisão de 55 polegadas comparada com o nicho da televisão guardado, com o carimbo «Cabe» e a folga de cada lado"
+  - alt: "Um produto com o carimbo «Não cabe»: o relatório mostra que lados cabem e quanto a profundidade excede"
+  - alt: "Os espaços no Does It Fit?: o nicho da televisão, a parede do corredor para o espelho e o vão da máquina de lavar, cada um com largura, altura e profundidade"
+  - alt: "O modo loja do Does It Fit?: escolhe-se um espaço guardado, introduzem-se as medidas da etiqueta e faz-se a verificação"
+  - alt: "A procura de um substituto: um sofá novo comparado com o que já tem, com o carimbo «Quase igual» e a diferença de cada lado"
+  - alt: "«Foto e medida» num iPhone com LiDAR: uma caixa de mudanças medida com a câmara, com medidas estimadas"
+  - alt: "Os objetos no Does It Fit?: um sofá, uma estante, uma máquina de lavar e uma caixa de mudanças, cada um com as suas medidas"
+  - alt: "A planta desenhada de uma casa com um carimbo em cada espaço: o Does It Fit? guarda as medidas no iPhone, sem conta, offline e sem rastreio"
+
 who_for:
   - "Anda à procura de um espelho, uma televisão, um tapete, uma estante ou um eletrodoméstico e pergunta-se sempre se vai caber"
   - "Vive num apartamento pequeno, onde conta cada centímetro de parede, corredor e bancada"

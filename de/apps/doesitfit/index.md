@@ -77,6 +77,16 @@ hero:
   cta_subline: "Kostenlos für 3 Plätze, 3 Gegenstände und 10 Fit-Checks · funktioniert offline · kein Konto · keine Daten erfasst"
   alt: "App-Symbol von Does It Fit?: Eagly, ein gezeichneter Adler, schaut über ein Lineal auf einem blauen Bauplanraster"
 
+screenshot_captions:
+  - alt: "Fit-Check in Does It Fit?: ein 55-Zoll-Fernseher, geprüft gegen eine gespeicherte TV-Nische und mit „Passt“ gestempelt, mit dem Spielraum auf jeder Seite"
+  - alt: "Ein Produkt mit dem Stempel „Passt nicht“: Das Prüfprotokoll zeigt, welche Seiten passen und um wie viel die Tiefe zu groß ist"
+  - alt: "Die Plätze in Does It Fit?: eine TV-Nische, eine Spiegelwand im Flur und eine Waschmaschinen-Nische, jeweils mit Breite, Höhe und Tiefe"
+  - alt: "Der Ladenmodus in Does It Fit?: einen gespeicherten Platz wählen, die Maße vom Etikett eintippen und auf „Prüfen“ tippen"
+  - alt: "Ersatz finden: ein neues Sofa im Vergleich mit dem vorhandenen, mit „Fast gleich“ gestempelt, mit der Abweichung jeder Seite"
+  - alt: "Foto & Messen auf einem iPhone mit LiDAR: ein Umzugskarton, mit der Kamera gemessen, die Maße als Schätzung"
+  - alt: "Die Gegenstände in Does It Fit?: ein Sofa, ein Bücherregal, eine Waschmaschine und ein Umzugskarton, jeweils mit seinen Maßen"
+  - alt: "Ein gezeichneter Wohnungsplan mit einem Prüfstempel an jedem Platz: Does It Fit? speichert deine Maße auf dem iPhone, braucht kein Konto, funktioniert offline und trackt dich nicht"
+
 who_for:
   - "Du suchst einen Spiegel, einen Fernseher, einen Teppich, ein Regal oder ein Haushaltsgerät und fragst dich ständig, ob es passt."
   - "Du wohnst in einer kleinen Wohnung, in der jeder Zentimeter an Wand, Flur und Arbeitsplatte zählt."

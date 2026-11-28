@@ -76,6 +76,16 @@ hero:
   cta_subline: "Gratis per 3 spazi, 3 oggetti e 10 verifiche · funziona offline · senza account · nessun dato raccolto"
   alt: "L’icona di Does It Fit?: Eagly, un’aquila disegnata, che sbircia da dietro un righello su una griglia da progetto blu"
 
+screenshot_captions:
+  - alt: "La verifica in Does It Fit?: una TV da 55 pollici confrontata con la nicchia della TV salvata, con il timbro Ci sta e il margine su ogni lato"
+  - alt: "Un prodotto con il timbro Non ci sta: il registro mostra quali lati ci stanno e di quanto la profondità è in eccesso"
+  - alt: "Gli spazi in Does It Fit?: la nicchia della TV, la parete del corridoio per lo specchio e il vano della lavatrice, ognuno con larghezza, altezza e profondità"
+  - alt: "La Modalità negozio di Does It Fit?: scegli uno spazio salvato, digita le misure dall’etichetta e avvia la verifica"
+  - alt: "La ricerca di un sostituto: un divano nuovo confrontato con quello che hai, con il timbro Quasi uguale e la differenza di ogni lato"
+  - alt: "Scatta e misura su un iPhone con LiDAR: uno scatolone misurato con la fotocamera, con misure stimate"
+  - alt: "Gli oggetti in Does It Fit?: un divano, una libreria, una lavatrice e uno scatolone, ognuno con le sue misure"
+  - alt: "La pianta disegnata di una casa con un timbro su ogni spazio: Does It Fit? tiene le tue misure sull’iPhone, senza account, offline e senza tracciamento"
+
 who_for:
   - "Stai cercando uno specchio, una TV, un tappeto, uno scaffale o un elettrodomestico e continui a chiederti se ci starà"
   - "Vivi in un appartamento piccolo, dove ogni centimetro di parete, corridoio e piano di lavoro conta"

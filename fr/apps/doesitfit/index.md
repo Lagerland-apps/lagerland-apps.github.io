@@ -76,6 +76,16 @@ hero:
   cta_subline: "Gratuit pour 3 espaces, 3 objets et 10 vérifications · fonctionne hors ligne · sans compte · aucune donnée collectée"
   alt: "Icône de Does It Fit? : Eagly, un aigle de dessin animé, jette un œil par-dessus une règle, sur une grille de plan bleue"
 
+screenshot_captions:
+  - alt: "La vérification dans Does It Fit? : un téléviseur de 55 pouces comparé à une niche pour la télé enregistrée, tamponné « Ça rentre », avec la marge de chaque côté"
+  - alt: "Un produit tamponné « Ne rentre pas » : le rapport montre quels côtés rentrent et de combien la profondeur dépasse"
+  - alt: "Les espaces dans Does It Fit? : une niche pour la télé, un mur de couloir pour un miroir et l’emplacement du lave-linge, chacun avec sa largeur, sa hauteur et sa profondeur"
+  - alt: "Le mode magasin de Does It Fit? : choisissez un espace enregistré, saisissez les dimensions de l’étiquette et lancez la vérification"
+  - alt: "« Trouver un remplaçant » : un nouveau canapé comparé à celui que vous avez, tamponné « Presque identique », avec l’écart de chaque côté"
+  - alt: "« Capturer et mesurer » sur un iPhone avec LiDAR : un carton de déménagement mesuré avec l’appareil photo, dimensions affichées comme estimations"
+  - alt: "Les objets dans Does It Fit? : un canapé, une bibliothèque, un lave-linge et un carton de déménagement, chacun avec ses dimensions"
+  - alt: "Un plan de logement dessiné avec un tampon sur chaque espace : Does It Fit? garde vos dimensions sur l’iPhone, sans compte, hors ligne et sans pistage"
+
 who_for:
   - "Vous cherchez un miroir, une télé, un tapis, une étagère ou un appareil électroménager, et vous vous demandez sans cesse s’il rentrera"
   - "Vous habitez un petit appartement, où chaque centimètre de mur, de couloir et de plan de travail compte"

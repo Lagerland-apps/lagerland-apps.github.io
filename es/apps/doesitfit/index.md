@@ -75,6 +75,16 @@ hero:
   cta_subline: "Gratis para 3 espacios, 3 objetos y 10 comprobaciones · funciona sin conexión · sin cuenta · no recopila datos"
   alt: "Icono de Does It Fit?: Eagly, un águila de dibujos animados, asoma por encima de una regla sobre una cuadrícula azul de plano"
 
+screenshot_captions:
+  - alt: "La comprobación en Does It Fit?: un televisor de 55 pulgadas comparado con el hueco de la tele guardado, con el sello «Cabe» y el margen de cada lado"
+  - alt: "Un producto con el sello «No cabe»: el informe muestra qué lados caben y cuánto se pasa el fondo"
+  - alt: "Los espacios en Does It Fit?: el hueco de la tele, una pared del pasillo para el espejo y el sitio de la lavadora, cada uno con su ancho, alto y fondo"
+  - alt: "El modo tienda de Does It Fit?: elige un espacio guardado, escribe las medidas de la etiqueta y compruébalo"
+  - alt: "La búsqueda de recambio: un sofá nuevo comparado con el que tienes, con el sello «Casi igual» y la diferencia de cada lado"
+  - alt: "Capturar y medir en un iPhone con LiDAR: una caja de mudanza medida con la cámara, con medidas estimadas"
+  - alt: "Los objetos en Does It Fit?: un sofá, una estantería, una lavadora y una caja de mudanza, cada uno con sus medidas"
+  - alt: "Un plano dibujado de la casa con un sello en cada espacio: Does It Fit? guarda tus medidas en el iPhone, sin cuenta, sin conexión y sin rastreo"
+
 who_for:
   - "Vas a comprar un espejo, una tele, una alfombra, una estantería o un electrodoméstico y no dejas de preguntarte si cabrá"
   - "Vives en un piso pequeño, donde cuenta cada centímetro de pared, de pasillo y de encimera"
