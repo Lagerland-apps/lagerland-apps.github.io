@@ -1,0 +1,138 @@
+---
+layout: privacy
+
+# The app's Settings and App Store Connect's Privacy Policy URL point here.
+#
+# UNLISTED pre-launch: see the note in _apps/doesitfit.md. Remove
+# `sitemap: false` and `noindex: true` on launch.
+#
+# Every statement below is checked against the app's APP_BLUEPRINT.md §2, §5,
+# §6 and §8 (verified against the code on 2026-11-28): no account, no network
+# code, no analytics, no third-party SDKs (no Swift packages); SwiftData store,
+# photos and Snap & Measure capture files in the app's own container with
+# Complete file protection; preferences and the review question history in
+# UserDefaults; Pro status cached in the Keychain on this device only, with a
+# SHA-256 of the App Store's app transaction ID; camera frames processed live
+# and never saved except the photos the person takes; Vision runs on device;
+# PhotosPicker; feedback mail only when the person sends it; StoreKit 2; App
+# Shortcuts; no iCloud. Privacy manifest: no tracking, no collected data,
+# UserDefaults CA92.1. Planned App Privacy answer: Data Not Collected.
+sitemap: false
+noindex: true
+
+seo:
+  title: "Does It Fit? Privacy Policy: No Account, No Data Collected"
+  description: "Does It Fit? privacy policy: no account, no ads, no analytics, no data collected. Your spaces, things, photos, and measurements stay on your iPhone."
+  keywords:
+    - "does it fit privacy policy"
+    - "does it fit app privacy"
+    - "does it fit data collection"
+    - "measuring app privacy"
+    - "iphone measuring app no data collected"
+
+title: "Privacy Policy"
+app_name: "Does It Fit?"
+slug: doesitfit
+last_updated: 2026-11-28
+
+overview: >
+  Does It Fit? is a measuring app for iPhone, made by Lagerland Apps. It saves
+  the sizes of spaces and things in your home and checks products against them.
+  It has no account system, no server of its own, no analytics and no
+  advertising, and it contains no networking code and no third-party code: the
+  app never sends or receives anything itself. This policy explains what Does
+  It Fit? keeps on your iPhone, how it uses the camera, and what Apple handles
+  when you buy Pro.
+
+data_collection: none
+
+data_storage: >
+  Everything you save in Does It Fit? stays on your iPhone, inside the app's own
+  container, with Apple's complete file protection, so it can't be read while
+  your phone is locked. That covers your spaces and things (names, categories,
+  rooms, sizes, margins, tags and notes), the products you check and save, how
+  each size was measured and how confident the camera was, the photo of each
+  space or thing, and, for things sized with Snap & Measure, the photo with its
+  depth and camera data and any measurements you add on it. The app also keeps
+  its settings (unit, appearance, sounds, which tips you have seen), the number
+  of fit checks you have run, and, to decide when to ask whether the app works
+  for you, when it was first opened, on how many days, how many checks gave an
+  answer and how you answered that question. If you buy Pro, a note that Pro is
+  active is kept in the iPhone's Keychain on this device only, together with a
+  one-way hash of the App Store's transaction ID, so the app can tell Apple
+  Accounts apart; it is not in backups and never leaves the device. None of this
+  is uploaded or synced to iCloud. Settings › Delete All Data removes your
+  spaces, things, photos, history and preferences from the device, and deleting
+  the app removes everything it stored. If you back up your iPhone to iCloud or
+  a computer, the app's data may be included in that backup under your Apple
+  settings.
+
+third_parties: >
+  Does It Fit? contains no third-party analytics, advertising, attribution,
+  crash-reporting or tracking code; every framework it uses is Apple's, and its
+  privacy manifest declares no tracking and no collected data. The app makes no
+  network requests and never contacts Lagerland Apps. Apple services are
+  involved only when you use them.
+  <strong>Camera:</strong> the camera measures run on your iPhone with Apple's
+  ARKit and Vision. The live camera picture is processed as you measure and is
+  not saved. A photo is kept only when you take one for a space or thing (with
+  Take Photo, Snap & Measure, or Measure with a Card), and then only inside the
+  app, as that space's or thing's photo. Photos taken in the app are never
+  added to your photo library.
+  <strong>Photo library:</strong> when you choose a photo, Apple's photo picker
+  gives the app only the photo you pick. The app doesn't read the rest of your
+  library.
+  <strong>Purchases:</strong> Pro is sold through the App Store. If you buy or
+  restore it, Apple handles the payment under its own privacy policy; Does It
+  Fit? never sees your payment details or your Apple Account and receives only
+  Apple's confirmation that the purchase belongs to you. Subscriptions are
+  managed and cancelled in Apple's own settings.
+  <strong>Feedback email:</strong> if you tap Send Feedback or Write to the
+  Developer, the app opens a draft in your mail app addressed to
+  support@lagerland.app. It lists the app version, iOS version, iPhone model,
+  whether it has LiDAR, and whether you use Free or Pro, and you can edit or
+  delete any of it. Nothing is sent unless you send the email yourself.
+  <strong>Siri and Shortcuts:</strong> the Store Mode and New Space shortcuts
+  only open the app. They pass no data.
+
+your_rights:
+  - >
+    Lagerland Apps does not hold any of your personal data: what Does It Fit?
+    stores stays on your iPhone, and you can delete it in Settings or by
+    deleting the app. If you write to us, we use your email only to answer you.
+    You can ask us to delete that correspondence, and you have the right to
+    complain to your data protection authority.
+
+sensitive_data: >
+  The camera is optional and is used only to measure and to take the photos you
+  choose to keep; you can type every size by hand instead. Does It Fit? asks for
+  no microphone, location, contacts, health or tracking permission and sends no
+  notifications. It collects no health, financial, location or biometric
+  information. There is no account to create, no email address to hand over,
+  and no sign-in of any kind.
+
+refund_requests:
+  intro: >
+    If you ask Apple for a refund of a Pro purchase, Apple may ask us for
+    information to help it decide. By making a purchase, you agree that we may
+    answer with the following information about that purchase:
+  items:
+    - "whether the purchase was delivered and Pro could be used"
+    - "whether we would prefer that Apple approve or decline the refund"
+  closing: >
+    We don’t send any other data, because Does It Fit? keeps your data on your
+    iPhone and we don’t have it. Apple makes the final decision on every refund.
+
+children: >
+  Does It Fit? has no accounts, chat or advertising, and because it collects no
+  personal information from anyone, it collects none from children. Parents can
+  manage purchases with Ask to Buy and app use with Screen Time.
+
+changes: >
+  We may update this privacy policy from time to time. Any change will be
+  published on this page before the version of Does It Fit? it describes is
+  released, and the date above will change with it.
+
+contact_email: "support@lagerland.app"
+back_url: "/apps/doesitfit/"
+---

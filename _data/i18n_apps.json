@@ -462,6 +462,75 @@
    "tagline": "Ein Verlauf der Zwischenablage für iPhone, iPad und Mac, der jede Kopie behält und wiederfindet.",
    "url": "/de/apps/clippet/"
   },
+  "doesitfit": {
+   "faq": [
+    {
+     "a": "Does It Fit? speichert die Maße der Plätze in deinem Zuhause, etwa einer Fernsehnische, einer Wand für den Spiegel oder der Lücke für die Waschmaschine, und der Gegenstände, die du besitzt, etwa eines Regalbretts oder eines Lampenschirms. Findest du ein Produkt, tippst du Breite, Höhe und Tiefe ein, und die App sagt dir, ob es „Passt“, „Passt knapp“ oder „Passt nicht“, und um wie viel jede Seite zu groß oder zu klein ist. Bei einem Gegenstand sagt sie dir, ob ein Ersatz dieselbe Größe hat.",
+     "q": "Was macht Does It Fit? eigentlich?"
+    },
+    {
+     "a": "Ja, der Download ist kostenlos, und jede Funktion steckt ohne Zeitlimit in der Gratisversion: 3 Plätze, 3 Gegenstände, 10 Fit-Checks und 5 gespeicherte Produkte. Mit Pro ist all das unbegrenzt. Pro bezahlst du monatlich oder jährlich oder einmal mit der Lifetime-Freischaltung. Eine kostenlose Testphase gibt es nicht, ein Konto auch nicht.",
+     "q": "Ist Does It Fit? kostenlos?"
+    },
+    {
+     "a": "Die Werte sind Schätzungen, gut für eine schnelle Prüfung, und die App sagt das auch. Jeder Kamerawert zeigt eine hohe, mittlere oder geringe Zuverlässigkeit und was sie gesenkt hat, etwa wenig Licht oder eine glänzende Fläche, und du kannst die Zahl vor dem Speichern korrigieren. Bei einer knappen Passform prüf mit dem Maßband nach.",
+     "q": "Wie genau misst die Kamera?"
+    },
+    {
+     "a": "Nein. Eine Strecke mit der Kamera messen, „Als Quader messen“ und „Mit Karte messen“ funktionieren auf jedem iPhone, auf dem die App läuft. Nur „Foto & Messen“, das einen quaderförmigen Gegenstand aus einem Foto vermisst, und das spätere Messen auf diesem Foto brauchen ein iPhone Pro mit LiDAR.",
+     "q": "Brauche ich ein iPhone mit LiDAR?"
+    },
+    {
+     "a": "„Passt“ heißt, dass jede Seite mit Luft innerhalb der Grenzen des Platzes liegt. „Passt knapp“ heißt, dass eine Seite innerhalb der Grenze liegt, aber nah daran; wie nah, legt die Passtoleranz fest (Exakt, Großzügig oder Streng). „Passt nicht“ heißt, dass mindestens eine Seite zu groß ist, oder zu klein, wenn der Platz ein Minimum hat. Sicherheitsabstände werden vor dem Vergleich vom Maximum abgezogen. Lässt du eine Seite weg, die der Platz begrenzt, lautet die Antwort „Unvollständig“.",
+     "q": "Was bedeuten „Passt“, „Passt knapp“ und „Passt nicht“?"
+    },
+    {
+     "a": "Nein. Die Maße des Produkts tippst du selbst ein, was in den großen Feldern des Ladenmodus ein paar Sekunden dauert. Die App scannt keine Etiketten und liest keine Links.",
+     "q": "Kann die App die Maße von einem Produktetikett oder einer Website lesen?"
+    },
+    {
+     "a": "Ja. Alles funktioniert ohne Verbindung, auch das Messen mit der Kamera und der Ladenmodus, ein Laden ohne Empfang ist also kein Problem. Nur der Kauf und das Wiederherstellen von Pro laufen über den App Store.",
+     "q": "Funktioniert Does It Fit? offline?"
+    },
+    {
+     "a": "Nein. Die App hat kein Konto, keine Analyse-Tools, keine Werbung und keinen Code von Drittanbietern, und sie nimmt nie Kontakt zu einem Server auf. Deine Plätze, Gegenstände, Fotos und Messungen bleiben auf deinem iPhone. Die Kamera dient nur zum Messen und für die Fotos, die du aufnimmst, und diese Fotos landen nie in deiner Mediathek.",
+     "q": "Erfasst Does It Fit? Daten?"
+    },
+    {
+     "a": "Deine Daten werden nicht über iCloud synchronisiert. Sie kommen mit einem iPhone-Backup oder bei der Übertragung von deinem alten iPhone auf das neue. Pro holst du mit „Käufe wiederherstellen“ in den Einstellungen zurück.",
+     "q": "Kann ich meine Plätze auf ein neues iPhone übertragen?"
+    },
+    {
+     "a": "Öffne mit dem Zahnrad auf dem Startbildschirm der App die Einstellungen und tippe auf „Käufe wiederherstellen“. Die App sagt dir, ob für deinen Apple Account ein Kauf gefunden wurde. Abonnenten können den Plan dort unter „Abonnement verwalten“ ändern oder kündigen.",
+     "q": "Wie stelle ich Pro wieder her?"
+    },
+    {
+     "a": "Nein, nur auf dem iPhone mit iOS 18 oder neuer. Für das Messen mit der Kamera braucht das iPhone ARKit, und das unterstützt jedes iPhone, auf dem iOS 18 läuft. Eine Version für iPad, Mac, Apple Watch oder Android gibt es nicht.",
+     "q": "Läuft Does It Fit? auch auf iPad, Mac oder Android?"
+    },
+    {
+     "a": "Ja. Eine neue Installation startet in den Vereinigten Staaten in Zoll und in den meisten anderen Ländern in Zentimetern, und du kannst in den Einstellungen wechseln. Jeder Platz und jeder Gegenstand behält die Einheit, in der er gespeichert wurde, und „Mit einem Platz abgleichen“ rechnet zwischen beiden um.",
+     "q": "Funktioniert die App in Zentimetern und Zoll?"
+    },
+    {
+     "a": "Ja. Die App gibt es auf Englisch und in 18 weiteren Sprachen, darunter Deutsch, Französisch, Spanisch, Italienisch, Portugiesisch, Niederländisch, Japanisch, Koreanisch, Schwedisch, Thailändisch, Indonesisch und Vietnamesisch. Sie richtet sich nach der Sprache deines iPhone.",
+     "q": "Gibt es Does It Fit? auf Deutsch?"
+    },
+    {
+     "a": "Eagly ist der Adler der App. Beim ersten Start führt er dich herum, beim Messen mit der Kamera gibt er dir Tipps (stillhalten, mehr Licht, etwas näher ran), und er reagiert auf deine Ergebnisse.",
+     "q": "Wer ist Eagly?"
+    },
+    {
+     "a": "Text wächst mit „Größerer Text“ (Dynamic Type), und bei den größten Schriftgrößen ordnen sich die Layouts neu an. Ergebnisse sind auch ohne Farbe lesbar, als durchgezogene, gestrichelte oder schraffierte Linie. Jede Animation hat eine Variante für „Bewegung reduzieren“. VoiceOver liest die Karten, Zeilen, Maßfelder und Ergebnisse vor, auch Eaglys Hinweise.",
+     "q": "Ist Does It Fit? barrierefrei?"
+    }
+   ],
+   "seo": {
+    "description": "Möbelmaße prüfen, bevor du kaufst: Speichere Plätze zu Hause, tipp im Laden die Maße ein und sieh „Passt“ oder „Passt nicht“. Offline-App fürs iPhone."
+   },
+   "tagline": "Speichere die Maße jedes Platzes und Gegenstands zu Hause und prüf im Laden, ob ein Produkt passt.",
+   "url": "/de/apps/doesitfit/"
+  },
   "earnlock": {
    "faq": [
     {
@@ -2135,6 +2204,75 @@
    "tagline": "Un historial del portapapeles para iPhone, iPad y Mac que guarda cada copia y te la vuelve a encontrar.",
    "url": "/es/apps/clippet/"
   },
+  "doesitfit": {
+   "faq": [
+    {
+     "a": "Does It Fit? guarda las medidas de los espacios de tu casa, como el hueco de la tele, la pared del espejo o el sitio de la lavadora, y de los objetos que tienes, como una balda o una pantalla de lámpara. Cuando encuentras un producto, escribes su ancho, su alto y su fondo, y la app te dice si «Cabe», si va «Justo» o si «No cabe», con lo que sobra o falta en cada lado. Con un objeto, te dice si el recambio tiene el mismo tamaño.",
+     "q": "¿Qué hace Does It Fit?"
+    },
+    {
+     "a": "Sí, la descarga es gratis y todas las funciones están en la versión gratuita, sin límite de tiempo: 3 espacios, 3 objetos, 10 comprobaciones y 5 productos guardados. Pro lo hace todo ilimitado. Puedes pagar Pro cada mes o cada año, o una sola vez con el Desbloqueo de por vida. No hay prueba gratuita ni cuenta.",
+     "q": "¿Es gratis Does It Fit?"
+    },
+    {
+     "a": "Son estimaciones, útiles para una comprobación rápida, y la app lo dice. Cada lectura de la cámara muestra una valoración de confianza alta, media o baja junto con lo que la ha rebajado, como poca luz o una superficie brillante, y puedes corregir el número antes de guardarlo. Si va justo, compruébalo con un metro.",
+     "q": "¿Qué precisión tienen las mediciones con la cámara?"
+    },
+    {
+     "a": "No. Medir una línea con la cámara, «Medir como caja» y «Medir con una tarjeta» funcionan en todos los iPhone compatibles con la app. Solo «Capturar y medir», que saca las medidas de un objeto con forma de caja a partir de una foto, y medir después sobre esa foto necesitan un iPhone Pro con LiDAR.",
+     "q": "¿Necesito un iPhone con LiDAR?"
+    },
+    {
+     "a": "«Cabe» significa que todos los lados están dentro de los límites del espacio y con margen. «Justo» significa que un lado está dentro del límite, pero cerca de él; el Criterio de ajuste (Exacto, Flexible o Estricto) decide cuánto de cerca. «No cabe» significa que al menos un lado es demasiado grande, o demasiado pequeño si el espacio tiene un mínimo. Los márgenes de seguridad se restan del máximo antes de comparar. Si dejas fuera un lado que el espacio limita, la respuesta es «Incompleto».",
+     "q": "¿Qué significan «Cabe», «Justo» y «No cabe»?"
+    },
+    {
+     "a": "No. Las medidas del producto las escribes tú, y en los campos grandes del Modo tienda eso lleva unos segundos. La app no escanea etiquetas ni lee enlaces.",
+     "q": "¿Puede leer las medidas de la etiqueta de un producto o de una web?"
+    },
+    {
+     "a": "Sí. Todo funciona sin conexión, también las mediciones con la cámara y el Modo tienda, así que da igual que en la tienda no haya cobertura. Solo la compra y la restauración de Pro pasan por el App Store.",
+     "q": "¿Funciona Does It Fit? sin conexión?"
+    },
+    {
+     "a": "No. La app no tiene cuenta, analíticas, publicidad ni código de terceros, y nunca se conecta a un servidor. Tus espacios, objetos, fotos y medidas se quedan en tu iPhone. La cámara solo se usa para medir y para las fotos que haces, y esas fotos nunca se añaden a tu fototeca.",
+     "q": "¿Recopila datos Does It Fit?"
+    },
+    {
+     "a": "Tus datos no se sincronizan con iCloud. Pasan a un iPhone nuevo con una copia de seguridad del iPhone o al transferir los datos desde tu móvil anterior. Pro se recupera con «Restaurar compras» en Ajustes.",
+     "q": "¿Puedo pasar mis espacios a un iPhone nuevo?"
+    },
+    {
+     "a": "Abre Ajustes con la rueda dentada de Inicio y toca «Restaurar compras». La app te dice si ha encontrado una compra para tu cuenta de Apple. Si tienes una suscripción, puedes cambiar o cancelar el plan ahí mismo, en «Gestionar suscripción».",
+     "q": "¿Cómo restauro Pro?"
+    },
+    {
+     "a": "En iPhone con iOS 18 o posterior. Las mediciones con la cámara necesitan un móvil compatible con ARKit, y todos los iPhone que ejecutan iOS 18 lo son. No hay versión para iPad, Mac, Apple Watch ni Android.",
+     "q": "¿En qué dispositivos funciona Does It Fit?"
+    },
+    {
+     "a": "Sí. Una instalación nueva empieza en pulgadas en Estados Unidos y en centímetros en la mayoría de los demás países, y puedes cambiarlo en Ajustes. Cada espacio y cada objeto conservan la unidad con la que se guardaron, y «Comprobar con un espacio» convierte entre las dos.",
+     "q": "¿Funciona en centímetros y en pulgadas?"
+    },
+    {
+     "a": "Sí. La app está en inglés y en 18 idiomas más, entre ellos el alemán, el francés, el español, el italiano, el portugués, el neerlandés, el japonés, el coreano, el sueco, el tailandés, el indonesio y el vietnamita. Usa el idioma de tu iPhone.",
+     "q": "¿Está Does It Fit? en español?"
+    },
+    {
+     "a": "Eagly es el águila de la app. Te enseña la app la primera vez que la abres, te guía mientras mides con la cámara (no te muevas, más luz, un poco más cerca) y reacciona a tus resultados.",
+     "q": "¿Quién es Eagly?"
+    },
+    {
+     "a": "El texto crece con el tamaño de texto del sistema (Dynamic Type), y el diseño se reorganiza con los tamaños más grandes. Los resultados se entienden sin color, con trazo continuo, discontinuo o rayado. Cada animación tiene una versión para Reducir movimiento. VoiceOver lee las tarjetas, las filas, los campos de medidas y los resultados, incluidas las notas de Eagly.",
+     "q": "¿Es accesible Does It Fit?"
+    }
+   ],
+   "seo": {
+    "description": "Guarda las medidas de cada hueco de casa y comprueba en la tienda si un mueble cabe: «Cabe», «Justo» o «No cabe», lado por lado. iPhone, sin conexión."
+   },
+   "tagline": "Guarda las medidas de cualquier espacio u objeto de casa y comprueba en la tienda si un producto cabe.",
+   "url": "/es/apps/doesitfit/"
+  },
   "earnlock": {
    "faq": [
     {
@@ -3783,6 +3921,75 @@
    },
    "tagline": "Un historique du presse-papiers pour iPhone, iPad et Mac, qui garde chaque copie et vous aide à la retrouver.",
    "url": "/fr/apps/clippet/"
+  },
+  "doesitfit": {
+   "faq": [
+    {
+     "a": "Does It Fit? enregistre la taille des espaces de votre logement, comme une niche pour la télé, un mur pour un miroir ou l’emplacement du lave-linge, et celle des objets que vous possédez, comme une planche d’étagère ou un abat-jour. Quand vous trouvez un produit, vous saisissez sa largeur, sa hauteur et sa profondeur, et l’app vous dit si « Ça rentre », si c’est « Serré » ou si ça « Ne rentre pas », avec ce qui dépasse ou ce qui reste sur chaque côté. Pour un objet, elle vous dit si un remplaçant a la même taille.",
+     "q": "Que fait Does It Fit? ?"
+    },
+    {
+     "a": "Oui, le téléchargement est gratuit, et toutes les fonctions sont dans la version gratuite, sans limite de durée : 3 espaces, 3 objets, 10 vérifications et 5 produits enregistrés. Pro les rend tous illimités. Vous pouvez payer Pro au mois ou à l’année, ou une seule fois avec le déblocage à vie. Il n’y a ni essai gratuit ni compte.",
+     "q": "Does It Fit? est-elle gratuite ?"
+    },
+    {
+     "a": "Ce sont des estimations, suffisantes pour une vérification rapide, et l’app le dit. Chaque mesure par l’appareil photo affiche un niveau de confiance élevée, moyenne ou faible, avec ce qui l’a fait baisser, comme une lumière faible ou une surface brillante, et vous pouvez corriger le chiffre avant de l’enregistrer. Pour un ajustement serré, vérifiez avec un mètre ruban.",
+     "q": "Les mesures par l’appareil photo sont-elles précises ?"
+    },
+    {
+     "a": "Non. La mesure d’une ligne avec l’appareil photo, « Mesurer en boîte » et « Mesurer avec une carte » fonctionnent sur tous les iPhone compatibles avec l’app. Seuls « Capturer et mesurer », qui donne les dimensions d’un objet en forme de boîte à partir d’une seule photo, et la mesure ultérieure sur cette photo demandent un iPhone Pro avec LiDAR.",
+     "q": "Faut-il un iPhone avec LiDAR ?"
+    },
+    {
+     "a": "« Ça rentre » signifie que chaque côté reste dans les limites de l’espace, avec de la marge. « Serré » signifie qu’un côté reste dans la limite mais s’en approche ; la règle d’ajustement (Exact, Souple ou Strict) fixe à partir de quand. « Ne rentre pas » signifie qu’au moins un côté est trop grand, ou trop petit si l’espace a une taille minimale. Les marges de sécurité sont retirées du maximum avant la comparaison. Si vous laissez vide un côté que l’espace limite, la réponse est « Incomplet ».",
+     "q": "Que signifient « Ça rentre », « Serré » et « Ne rentre pas » ?"
+    },
+    {
+     "a": "Non. Vous saisissez vous-même les dimensions du produit, ce qui prend quelques secondes dans les grands champs du mode magasin. L’app ne scanne pas les étiquettes et ne lit pas les liens.",
+     "q": "L’app peut-elle lire les dimensions sur une étiquette ou un site web ?"
+    },
+    {
+     "a": "Oui. Tout fonctionne sans connexion, y compris les mesures par l’appareil photo et le mode magasin : un magasin sans réseau ne pose aucun problème. Seuls l’achat et la restauration de Pro passent par l’App Store.",
+     "q": "Does It Fit? fonctionne-t-elle hors ligne ?"
+    },
+    {
+     "a": "Non. L’app n’a ni compte, ni outil d’analyse, ni publicité, ni code tiers, et elle ne contacte jamais aucun serveur. Vos espaces, objets, photos et mesures restent sur votre iPhone. L’appareil photo ne sert qu’à mesurer et aux photos que vous prenez, et ces photos ne sont jamais ajoutées à votre photothèque.",
+     "q": "Does It Fit? collecte-t-elle des données ?"
+    },
+    {
+     "a": "Vos données ne sont pas synchronisées par iCloud. Elles passent sur un nouvel iPhone avec une sauvegarde de l’iPhone ou lors d’un transfert depuis votre ancien téléphone. Pro revient avec « Restaurer les achats » dans les Réglages.",
+     "q": "Peut-on transférer ses espaces sur un nouvel iPhone ?"
+    },
+    {
+     "a": "Ouvrez les Réglages avec la roue dentée de l’accueil et touchez « Restaurer les achats ». L’app vous indique si un achat a été trouvé pour votre compte Apple. Les abonnés peuvent y changer de formule ou la résilier, sous « Gérer l’abonnement ».",
+     "q": "Comment restaurer Pro ?"
+    },
+    {
+     "a": "Sur iPhone avec iOS 18 ou version ultérieure. Les mesures par l’appareil photo demandent un téléphone compatible avec ARKit, ce qui est le cas de tous les iPhone sous iOS 18. Il n’existe pas de version pour iPad, Mac, Apple Watch ou Android.",
+     "q": "Sur quels appareils fonctionne Does It Fit? ?"
+    },
+    {
+     "a": "Oui. Une nouvelle installation démarre en pouces aux États-Unis et en centimètres dans la plupart des autres pays, et vous pouvez changer d’unité dans les Réglages. Chaque espace et chaque objet garde l’unité dans laquelle il a été enregistré, et « Vérifier avec un espace » convertit de l’une à l’autre.",
+     "q": "L’app fonctionne-t-elle en centimètres et en pouces ?"
+    },
+    {
+     "a": "Oui. L’app est disponible en anglais et dans 18 autres langues, dont l’allemand, le français, l’espagnol, l’italien, le portugais, le néerlandais, le japonais, le coréen, le suédois, le thaï, l’indonésien et le vietnamien. Elle suit la langue de votre iPhone.",
+     "q": "Does It Fit? existe-t-elle en français ?"
+    },
+    {
+     "a": "Eagly est l’aigle de l’app. Il vous fait découvrir l’app au premier lancement, vous guide pendant que vous mesurez avec l’appareil photo (ne bougez plus, plus de lumière, un peu plus près) et réagit à vos résultats.",
+     "q": "Qui est Eagly ?"
+    },
+    {
+     "a": "Le texte s’agrandit avec Dynamic Type, et la mise en page se réorganise aux plus grandes tailles. Les résultats se lisent sans les couleurs, en trait plein, en pointillés ou en hachures. Chaque animation a une version adaptée à « Réduire les animations ». VoiceOver lit les cartes, les lignes, les champs de dimensions et les résultats, y compris les remarques d’Eagly.",
+     "q": "Does It Fit? est-elle accessible ?"
+    }
+   ],
+   "seo": {
+    "description": "Enregistrez la taille d’un espace chez vous, saisissez en magasin celle d’un produit : ça rentre, c’est serré ou ça ne rentre pas. App iPhone hors ligne."
+   },
+   "tagline": "Enregistrez la taille de n’importe quel espace ou objet de la maison, puis vérifiez en magasin si un produit rentre.",
+   "url": "/fr/apps/doesitfit/"
   },
   "earnlock": {
    "faq": [
@@ -5433,6 +5640,75 @@
    "tagline": "Una cronologia degli appunti per iPhone, iPad e Mac che conserva ogni copia e ti aiuta a ritrovarla.",
    "url": "/it/apps/clippet/"
   },
+  "doesitfit": {
+   "faq": [
+    {
+     "a": "Does It Fit? salva le misure degli spazi di casa tua, come la nicchia della TV, la parete per lo specchio o il vano della lavatrice, e degli oggetti che hai, come il ripiano di una libreria o il paralume di una lampada. Quando trovi un prodotto, inserisci larghezza, altezza e profondità e l’app ti dice se Ci sta, se è Al limite o se Non ci sta, con quanto ogni lato è in eccesso o in difetto. Per un oggetto, ti dice se il sostituto ha la stessa misura.",
+     "q": "Cosa fa Does It Fit?"
+    },
+    {
+     "a": "Sì, il download è gratuito e ogni funzione è inclusa nella versione gratuita, senza limiti di tempo: 3 spazi, 3 oggetti, 10 verifiche e 5 prodotti salvati. Pro li rende tutti illimitati. Puoi pagare Pro ogni mese o ogni anno, oppure una volta sola con lo Sblocco a vita. Non c’è una prova gratuita e non serve un account.",
+     "q": "Does It Fit? è gratis?"
+    },
+    {
+     "a": "Sono stime, adatte a un controllo veloce, e l’app lo dice chiaramente. Ogni lettura della fotocamera mostra un livello di affidabilità alto, medio o basso, insieme a cosa l’ha abbassato, come la luce scarsa o una superficie lucida, e puoi correggere il numero prima di salvarlo. Per le misure al limite, controlla con un metro.",
+     "q": "Quanto sono precise le misure con la fotocamera?"
+    },
+    {
+     "a": "No. La misura di una linea con la fotocamera, Misura come scatola e Misura con una carta funzionano su tutti gli iPhone su cui gira l’app. Solo Scatta e misura, che misura un oggetto a forma di scatola da una sola foto, e le misure fatte in seguito su quella foto richiedono un iPhone Pro con LiDAR.",
+     "q": "Mi serve un iPhone con LiDAR?"
+    },
+    {
+     "a": "Ci sta vuol dire che ogni lato rientra nei limiti dello spazio con margine. Al limite vuol dire che un lato rientra nel limite ma ci è vicino; quanto vicino lo decide il Criterio di verifica (Esatto, Flessibile o Rigoroso). Non ci sta vuol dire che almeno un lato è troppo grande, oppure troppo piccolo se lo spazio ha una misura minima. I margini di sicurezza vengono sottratti dalla misura massima prima del confronto. Se lasci fuori un lato che lo spazio limita, la risposta è Incompleto.",
+     "q": "Cosa vogliono dire Ci sta, Al limite e Non ci sta?"
+    },
+    {
+     "a": "No. Le misure del prodotto le inserisci tu, e con i campi grandi della Modalità negozio bastano pochi secondi. L’app non scansiona le etichette e non legge i link.",
+     "q": "Può leggere le misure da un’etichetta o da un sito web?"
+    },
+    {
+     "a": "Sì. Funziona tutto senza connessione, comprese le misure con la fotocamera e la Modalità negozio, quindi va bene anche un negozio dove il telefono non prende. Solo l’acquisto e il ripristino di Pro passano da App Store.",
+     "q": "Does It Fit? funziona offline?"
+    },
+    {
+     "a": "No. L’app non ha account, strumenti di analisi, pubblicità né codice di terze parti, e non contatta mai un server. I tuoi spazi, oggetti, foto e misure restano sul tuo iPhone. La fotocamera serve solo per misurare e per le foto che scatti, e quelle foto non vengono mai aggiunte alla tua libreria foto.",
+     "q": "Does It Fit? raccoglie dati?"
+    },
+    {
+     "a": "I tuoi dati non vengono sincronizzati con iCloud. Passano al nuovo iPhone con un backup dell’iPhone o quando trasferisci i dati dal vecchio telefono. Pro torna con “Ripristina acquisti” in Impostazioni.",
+     "q": "Posso spostare i miei spazi su un nuovo iPhone?"
+    },
+    {
+     "a": "Apri Impostazioni dall’ingranaggio nella schermata Home e tocca “Ripristina acquisti”. L’app ti dice se ha trovato un acquisto per il tuo Apple Account. Chi ha un abbonamento può cambiare o annullare il piano nello stesso punto, da “Gestisci abbonamento”.",
+     "q": "Come ripristino Pro?"
+    },
+    {
+     "a": "Su iPhone con iOS 18 o versioni successive. Le misure con la fotocamera richiedono un telefono compatibile con ARKit, e lo sono tutti gli iPhone che eseguono iOS 18. Non esiste una versione per iPad, Mac, Apple Watch o Android.",
+     "q": "Su quali dispositivi funziona Does It Fit?"
+    },
+    {
+     "a": "Sì. Una nuova installazione parte in pollici negli Stati Uniti e in centimetri nella maggior parte degli altri paesi, e puoi cambiare unità in Impostazioni. Ogni spazio e ogni oggetto mantiene l’unità con cui è stato salvato, e Verifica con uno Spazio converte dall’una all’altra.",
+     "q": "Funziona in pollici e in centimetri?"
+    },
+    {
+     "a": "In inglese e in altre 18 lingue, tra cui tedesco, francese, spagnolo, italiano, portoghese, olandese, giapponese, coreano, svedese, thailandese, indonesiano e vietnamita. Segue la lingua del tuo iPhone.",
+     "q": "In quali lingue è disponibile Does It Fit?"
+    },
+    {
+     "a": "Eagly è l’aquila dell’app. Ti accompagna al primo avvio, ti dà consigli mentre misuri con la fotocamera (stai fermo, più luce, un po’ più vicino) e reagisce ai tuoi risultati.",
+     "q": "Chi è Eagly?"
+    },
+    {
+     "a": "Il testo si ingrandisce con Dynamic Type, e alle dimensioni più grandi il layout si riorganizza. I risultati si leggono anche senza colori, perché sono pieni, tratteggiati o a righe. Ogni animazione ha una versione per “Riduci movimento”. VoiceOver legge le schede, le righe, i campi delle misure e i risultati, comprese le note di Eagly.",
+     "q": "Does It Fit? è accessibile?"
+    }
+   ],
+   "seo": {
+    "description": "Salva le misure degli spazi di casa e in negozio inserisci quelle del prodotto: Ci sta, Al limite o Non ci sta, lato per lato. App per iPhone, offline."
+   },
+   "tagline": "Salva le misure di qualsiasi spazio od oggetto di casa, poi in negozio controlla se un prodotto ci sta.",
+   "url": "/it/apps/doesitfit/"
+  },
   "earnlock": {
    "faq": [
     {
@@ -7077,6 +7353,75 @@
    },
    "tagline": "Een klembordgeschiedenis voor iPhone, iPad en Mac die elke kopie bewaart en je helpt hem terug te vinden.",
    "url": "/nl/apps/clippet/"
+  },
+  "doesitfit": {
+   "faq": [
+    {
+     "a": "Does It Fit? bewaart de maten van de ruimtes in je huis, zoals een tv-nis, een muur voor een spiegel of de plek voor de wasmachine, en van dingen die je hebt, zoals een legplank of een lampenkap. Zie je een product, dan typ je de breedte, hoogte en diepte in en vertelt de app of het ‘Past’, ‘Krap’ is of ‘Past niet’, met hoeveel elke zijde boven of onder de grens zit. Bij een ding vertelt de app of een vervanger dezelfde maat heeft.",
+     "q": "Wat doet Does It Fit?"
+    },
+    {
+     "a": "Ja, de download is gratis, en elke functie zit zonder tijdslimiet in de gratis versie: 3 ruimtes, 3 dingen, 10 pascontroles en 5 bewaarde producten. Met Pro worden ze allemaal onbeperkt. Je betaalt Pro per maand of per jaar, of één keer met ‘Levenslang ontgrendeld’. Er is geen gratis proefperiode en geen account.",
+     "q": "Is Does It Fit? gratis?"
+    },
+    {
+     "a": "Het zijn schattingen, goed voor een snelle controle, en dat zegt de app er ook bij. Bij elke meting met de camera staat de betrouwbaarheid, hoog, gemiddeld of laag, met wat die omlaag haalde, zoals weinig licht of een glimmend oppervlak, en je kunt het getal corrigeren voordat je het bewaart. Past het krap, controleer het dan met een meetlint.",
+     "q": "Hoe nauwkeurig meet de camera?"
+    },
+    {
+     "a": "Nee. Een lijn meten met de camera, ‘Meten als doos’ en ‘Meten met een pasje’ werken op elke iPhone waarop de app draait. Alleen voor ‘Snap & meet’, dat de maat van een doosvormig ding uit één foto haalt, en voor later meten op die foto heb je een iPhone Pro met LiDAR nodig.",
+     "q": "Heb ik een iPhone met LiDAR nodig?"
+    },
+    {
+     "a": "‘Past’ betekent dat elke zijde binnen de grenzen van de ruimte blijft en er speling over is. ‘Krap’ betekent dat een zijde binnen de grens blijft maar er dicht tegenaan zit; het ‘Pasbeleid’ (‘Exact’, ‘Ruim’ of ‘Streng’) bepaalt hoe dicht. ‘Past niet’ betekent dat minstens één zijde te groot is, of te klein als de ruimte een minimum heeft. Veiligheidsmarges gaan van het maximum af voordat de app vergelijkt. Laat je een zijde weg die de ruimte begrenst, dan is het antwoord ‘Onvolledig’.",
+     "q": "Wat betekenen ‘Past’, ‘Krap’ en ‘Past niet’?"
+    },
+    {
+     "a": "Nee. Je typt de maten van het product zelf in, wat in de grote velden van de winkelmodus een paar seconden kost. De app scant geen labels en leest geen links.",
+     "q": "Kan de app de maat van een productlabel of een website aflezen?"
+    },
+    {
+     "a": "Ja. Alles werkt zonder verbinding, ook het meten met de camera en de winkelmodus, dus een winkel zonder bereik is geen probleem. Alleen het kopen en herstellen van Pro loopt via de App Store.",
+     "q": "Werkt Does It Fit? offline?"
+    },
+    {
+     "a": "Nee. De app vraagt geen account, bevat geen analysetools, reclame of code van derden en maakt nooit verbinding met een server. Je ruimtes, dingen, foto’s en metingen blijven op je iPhone. De camera wordt alleen gebruikt om te meten en voor de foto’s die je maakt, en die foto’s komen nooit in je fotobibliotheek.",
+     "q": "Verzamelt Does It Fit? gegevens?"
+    },
+    {
+     "a": "Je gegevens worden niet via iCloud gesynchroniseerd. Ze gaan mee naar een nieuwe iPhone met een back-up van je iPhone of als je alles van je oude telefoon overzet. Pro krijg je terug met ‘Herstel aankopen’ in Instellingen.",
+     "q": "Kan ik mijn ruimtes naar een nieuwe iPhone overzetten?"
+    },
+    {
+     "a": "Open Instellingen met het tandwiel op Home en tik op ‘Herstel aankopen’. De app laat weten of er voor je Apple Account een aankoop is gevonden. Abonnees kunnen hun abonnement daar wijzigen of opzeggen onder ‘Beheer abonnement’.",
+     "q": "Hoe herstel ik Pro?"
+    },
+    {
+     "a": "Op iPhone met iOS 18 of nieuwer. Voor het meten met de camera is een telefoon nodig die ARKit ondersteunt, en dat doet elke iPhone met iOS 18. Er is geen versie voor iPad, Mac, Apple Watch of Android.",
+     "q": "Op welke apparaten werkt Does It Fit?"
+    },
+    {
+     "a": "Ja. Een nieuwe installatie begint in de Verenigde Staten in inches en in de meeste andere landen in centimeters, en je kunt wisselen in Instellingen. Elke ruimte en elk ding houdt de eenheid waarin die is bewaard, en ‘Controleer met een ruimte’ rekent om tussen de twee.",
+     "q": "Werkt de app in centimeters en inches?"
+    },
+    {
+     "a": "Ja. De app is er in het Engels en in 18 andere talen, waaronder Duits, Frans, Spaans, Italiaans, Portugees, Nederlands, Japans, Koreaans, Zweeds, Thai, Indonesisch en Vietnamees. Hij volgt de taal van je iPhone.",
+     "q": "Is Does It Fit? in het Nederlands?"
+    },
+    {
+     "a": "Eagly is de adelaar van de app. Hij leidt je rond als je de app voor het eerst opent, coacht je terwijl je met de camera meet (stilhouden, meer licht, iets dichterbij) en reageert op je resultaten.",
+     "q": "Wie is Eagly?"
+    },
+    {
+     "a": "De tekst wordt groter met Dynamic Type, en bij de grootste tekstgroottes past de indeling zich aan. Resultaten zijn ook zonder kleur te lezen: doorgetrokken, gestreept of gearceerd. Elke animatie heeft een versie voor ‘Verminderde beweging’. VoiceOver leest de kaarten, rijen, maatvelden en resultaten voor, ook de notities van Eagly.",
+     "q": "Is Does It Fit? toegankelijk?"
+    }
+   ],
+   "seo": {
+    "description": "Meetapp voor iPhone: bewaar de maten van elke plek in huis, typ in de winkel de maat van een product in en zie per zijde of het past. Werkt offline."
+   },
+   "tagline": "Bewaar de maat van elke plek en elk ding in huis, en check in de winkel of een product past.",
+   "url": "/nl/apps/doesitfit/"
   },
   "earnlock": {
    "faq": [
@@ -8730,6 +9075,75 @@
    },
    "tagline": "Um histórico da área de transferência para iPhone, iPad e Mac que guarda cada cópia e volta a encontrá-la.",
    "url": "/pt/apps/clippet/"
+  },
+  "doesitfit": {
+   "faq": [
+    {
+     "a": "O Does It Fit? guarda as medidas dos espaços da sua casa, como o nicho da televisão, a parede do espelho ou o vão da máquina de lavar, e dos objetos que tem, como uma prateleira ou um abajur. Quando encontra um produto, introduz a largura, a altura e a profundidade e a app diz se «Cabe», se é «Justo» ou se «Não cabe», com quanto sobra ou falta em cada lado. Para um objeto, diz se o substituto tem o mesmo tamanho.",
+     "q": "Para que serve o Does It Fit?"
+    },
+    {
+     "a": "Sim, descarregar é grátis, e todas as funcionalidades estão na versão grátis, sem limite de tempo: 3 espaços, 3 objetos, 10 verificações e 5 produtos guardados. O Pro torna tudo isto ilimitado. Pode pagar o Pro por mês ou por ano, ou uma só vez com o Desbloqueio vitalício. Não há período experimental gratuito nem conta.",
+     "q": "O Does It Fit? é grátis?"
+    },
+    {
+     "a": "São estimativas, boas para uma verificação rápida, e a app di-lo. Cada leitura da câmara mostra uma classificação de alta, média ou baixa confiança com o que a fez baixar, como pouca luz ou uma superfície brilhante, e o número pode ser corrigido antes de ser guardado. Para um encaixe justo, confirme com uma fita métrica.",
+     "q": "Qual é a precisão das medições com a câmara?"
+    },
+    {
+     "a": "Não. Medir uma linha com a câmara, «Medir como caixa» e «Medir com cartão» funcionam em todos os iPhone onde a app corre. Só «Foto e medida», que mede um objeto em forma de caixa a partir de uma foto, e as medições feitas mais tarde nessa foto precisam de um iPhone Pro com LiDAR.",
+     "q": "É preciso um iPhone com LiDAR?"
+    },
+    {
+     "a": "«Cabe» quer dizer que todos os lados estão dentro dos limites do espaço, com folga. «Justo» quer dizer que um lado está dentro do limite mas perto dele; o Critério de encaixe (Exato, Flexível ou Rigoroso) define quão perto. «Não cabe» quer dizer que pelo menos um lado é grande demais, ou pequeno demais se o espaço tiver um mínimo. As margens de segurança são descontadas do máximo antes da comparação. Se ficar em falta um lado que o espaço limita, a resposta é «Incompleto».",
+     "q": "O que querem dizer «Cabe», «Justo» e «Não cabe»?"
+    },
+    {
+     "a": "Não. As medidas do produto escrevem-se à mão, o que demora poucos segundos nos campos grandes do Modo loja. A app não lê etiquetas nem ligações.",
+     "q": "A app lê as medidas da etiqueta de um produto ou de um site?"
+    },
+    {
+     "a": "Sim. Tudo funciona sem ligação, incluindo as medições com a câmara e o Modo loja, por isso uma loja sem rede não é problema. Só a compra e a restauração do Pro passam pela App Store.",
+     "q": "O Does It Fit? funciona offline?"
+    },
+    {
+     "a": "Não. A app não tem conta, análise, publicidade nem código de terceiros, e nunca contacta um servidor. Os espaços, objetos, fotos e medidas ficam no iPhone. A câmara só é usada para medir e para as fotos que tira, e essas fotos nunca são adicionadas à fototeca.",
+     "q": "O Does It Fit? recolhe dados?"
+    },
+    {
+     "a": "Os dados não são sincronizados através do iCloud. Passam para um iPhone novo com uma cópia de segurança do iPhone ou com a transferência a partir do telemóvel antigo. O Pro volta com «Restaurar compras» em Definições.",
+     "q": "É possível passar os espaços para um iPhone novo?"
+    },
+    {
+     "a": "Abra Definições com a roda dentada do ecrã Início e toque em «Restaurar compras». A app diz se foi encontrada uma compra para a sua conta Apple. Quem tem uma subscrição pode alterar ou cancelar o plano no mesmo sítio, em «Gerir subscrição».",
+     "q": "Como se restaura o Pro?"
+    },
+    {
+     "a": "No iPhone com iOS 18 ou posterior. As medições com a câmara precisam de um telemóvel compatível com o ARKit, como são todos os iPhone com iOS 18. Não há versão para iPad, Mac, Apple Watch nem Android.",
+     "q": "Em que dispositivos funciona o Does It Fit?"
+    },
+    {
+     "a": "Sim. Uma instalação nova começa em polegadas nos Estados Unidos e em centímetros na maioria dos outros países, e pode mudar a unidade em Definições. Cada espaço e cada objeto mantém a unidade em que foi guardado, e «Verificar num Espaço» converte entre as duas.",
+     "q": "Funciona em centímetros e em polegadas?"
+    },
+    {
+     "a": "Em inglês e em mais 18 idiomas, entre eles o alemão, o francês, o espanhol, o italiano, o português, o neerlandês, o japonês, o coreano, o sueco, o tailandês, o indonésio e o vietnamita. A app segue o idioma do iPhone.",
+     "q": "Em que idiomas está o Does It Fit?"
+    },
+    {
+     "a": "O Eagly é a águia da app. Faz a visita guiada no primeiro arranque, dá indicações enquanto mede com a câmara (fique quieto, mais luz, um pouco mais perto) e reage aos resultados.",
+     "q": "Quem é o Eagly?"
+    },
+    {
+     "a": "O texto acompanha o tamanho definido no sistema, e os ecrãs reorganizam-se nos tamanhos maiores. Os resultados leem-se sem cor, em traço contínuo, tracejado ou trama. Cada animação tem uma versão para Reduzir movimento. O VoiceOver lê os cartões, as linhas, os campos de medidas e os resultados, incluindo as notas do Eagly.",
+     "q": "O Does It Fit? é acessível?"
+    }
+   ],
+   "seo": {
+    "description": "Saiba na loja se um móvel cabe: guarde as medidas de casa no iPhone, introduza as do produto e veja «Cabe», «Justo» ou «Não cabe». Funciona offline."
+   },
+   "tagline": "Guarde as medidas de qualquer espaço ou objeto lá de casa e confirme na loja se um produto cabe.",
+   "url": "/pt/apps/doesitfit/"
   },
   "earnlock": {
    "faq": [

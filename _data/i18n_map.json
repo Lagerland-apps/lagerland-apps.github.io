@@ -614,6 +614,33 @@
     "nl": "/nl/apps/clippet/terms/",
     "pt": "/pt/apps/clippet/terms/"
   },
+  "/apps/doesitfit/": {
+    "de": "/de/apps/doesitfit/",
+    "en": "/apps/doesitfit/",
+    "es": "/es/apps/doesitfit/",
+    "fr": "/fr/apps/doesitfit/",
+    "it": "/it/apps/doesitfit/",
+    "nl": "/nl/apps/doesitfit/",
+    "pt": "/pt/apps/doesitfit/"
+  },
+  "/apps/doesitfit/privacy/": {
+    "de": "/de/apps/doesitfit/privacy/",
+    "en": "/apps/doesitfit/privacy/",
+    "es": "/es/apps/doesitfit/privacy/",
+    "fr": "/fr/apps/doesitfit/privacy/",
+    "it": "/it/apps/doesitfit/privacy/",
+    "nl": "/nl/apps/doesitfit/privacy/",
+    "pt": "/pt/apps/doesitfit/privacy/"
+  },
+  "/apps/doesitfit/support/": {
+    "de": "/de/apps/doesitfit/support/",
+    "en": "/apps/doesitfit/support/",
+    "es": "/es/apps/doesitfit/support/",
+    "fr": "/fr/apps/doesitfit/support/",
+    "it": "/it/apps/doesitfit/support/",
+    "nl": "/nl/apps/doesitfit/support/",
+    "pt": "/pt/apps/doesitfit/support/"
+  },
   "/apps/earnlock/": {
     "de": "/de/apps/earnlock/",
     "en": "/apps/earnlock/",
