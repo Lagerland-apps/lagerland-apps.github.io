@@ -75,6 +75,8 @@
         <a href="{% include l.html url=ft_url %}"{% if l_en %} hreflang="en"{% endif %}>{{ t[ft_key] }}{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
         {%- endfor %}
         <a href="mailto:support@lagerland.app">{{ t.footer_email_us }}</a>
+        <a href="https://www.instagram.com/lagerlandapps/" rel="me noopener">{{ t.footer_instagram }}</a>
+        <a href="https://www.facebook.com/profile.php?id=61596677137504" rel="me noopener">{{ t.footer_facebook }}</a>
         <a href="{% include l.html url="/apps/gymlogger-x/coaches/" %}"{% if l_en %} hreflang="en"{% endif %}>{{ t.footer_for_coaches }}{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
       </div>
     </div>
