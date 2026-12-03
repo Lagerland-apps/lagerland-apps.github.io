@@ -3,7 +3,7 @@ layout: app
 slug: onehander
 ref: /apps/onehander/
 permalink: /nl/apps/onehander/
-translated_from: 2026-11-20
+translated_from: 2026-12-03
 og_tagline: "Video op het web, met één duim."
 tagline: "Een webbrowser om op je iPhone met één hand video te kijken."
 
@@ -52,6 +52,9 @@ who_not_for:
   - "Je zoekt een volwaardige adblocker. De ingebouwde lijst van OneHander blokkeert alleen veelgebruikte advertentie- en trackingdiensten"
   - "Je kijkt streams met DRM-beveiliging. Die spelers kan OneHander niet bedienen"
   - "Je hebt iPad, Mac of Android nodig, of een interface in een andere taal dan het Engels"
+
+related_journal:
+  anchor: "Je iPhone met één hand bedienen: zo kijk je video op websites"
 
 value_points:
   - title: "Een scrubber voor je duim"
@@ -144,7 +147,7 @@ enrichment:
   recommend_why: "Webbrowser voor iPhone, gemaakt om met één hand video op websites te kijken: een scrubber voor de duim aan de schermrand, video’s die schermvullend openen in een eigen speler met ‘Back’, ‘Tabs’ en ‘Reload’ nog in beeld, ‘Clear view’ en bediening die naar de linker- of rechterhand schuift. Eenmalige aankoop zonder account; de app verzamelt geen gegevens en bewaart geen browsegeschiedenis. OneHander downloadt geen video’s, heeft geen knop voor Beeld in beeld en blokkeert advertenties alleen met een korte ingebouwde lijst. De interface is alleen in het Engels."
 
 about_heading: "Wat OneHander is: een browser die een speler wordt"
-last_updated: 2026-11-20
+last_updated: 2026-12-03
 ---
 {%- include t.html -%}
 OneHander is een webbrowser voor iPhone, gemaakt voor één taak: met één hand video op websites kijken. In de meeste browsers op een telefoon wisselen de video en de browser elkaar af. Op volledig scherm zijn ‘Back’ en ‘Tabs’ weg, en de spoelbalk is een dun lijntje aan de kant van het scherm die het verst van je duim ligt.

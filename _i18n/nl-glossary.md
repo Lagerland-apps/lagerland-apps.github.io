@@ -1679,3 +1679,13 @@ Register across the six apps: **all six write je/jij** (no mix of forms except o
 
 ---
 
+
+
+## Added 2026-12-03 (Clippet, OneHander, Sabres & Rails journal posts)
+
+| English | English UI | Dutch | Source |
+|---|---|---|---|
+| Paste from Other Apps (iOS setting) | Paste from Other Apps / Ask / Deny / Allow | Plak uit andere apps / Vraag / Weiger / Sta toe | iOS 26.5 Preferences nl.lproj; Clippet catalog says "Plakken vanuit andere apps" (wrong, see ISSUES) |
+| Allow Paste (iOS prompt) | Allow Paste | Sta plakken toe | UIKitCore nl |
+| Allow Full Access (keyboard, iOS) | Allow Full Access | Geef volledige toegang | Preferences nl KEYBOARD_NETWORKING; Clippet catalog says "Sta volledige toegang toe" |
+| AutoFill | AutoFill | ‘Vul automatisch in’ | iOS 26.5 PasswordsSettings nl |

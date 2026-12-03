@@ -1926,3 +1926,11 @@ Not live: https://apps.apple.com/pt/app/id6829498729 returned HTTP 404 on 2026-1
 10. **Missing Portuguese**: only non-user-facing keys (`Soon` in InfoPlist, `%@ ` and `%@ %@` in Soon. widgets) and two Taskful Day Kit strings (`End focus session`, `Extend focus session`, fall back to English on the Watch). AppShortcuts/Siri catalogs exist and are 100 % Portuguese for Soon., Taskful Day (iPhone and Watch) and Clippet; Tare, WanderWiki and Xiangqiful have none. Tare, WanderWiki and Xiangqiful have no permission prompts to translate (Xiangqiful InfoPlist is just the display name).
 11. **Clippet is unreleased**: the store page and the lookup API return nothing for pt; the pt-PT listing under `~/Downloads/clipboard/marketing/aso/` is the only Portuguese store source and is unpublished ("aplicação" in the description against "app" in the UI; "cobrança" in the product descriptions).
 12. **Coverage correction to the Spanish glossary**: this run counted Clippet at 892 keys across 13 catalogs (638 main), consistent with the Spanish part.
+
+
+## Added 2026-12-03 (Clippet, OneHander and Sabres & Rails journal posts, comparisons and /for/offline-games/)
+
+| English | Portuguese (Portugal) | Source |
+|---|---|---|
+| Paste from Other Apps (iOS) | «Colar de outras apps»: Perguntar / Recusar / Permitir; alert «Permitir colar»; «Permitir acesso total» | Clippet pt-PT catalog; iOS UI not checked |
+| Sabres & Rails setup "Player" | «Humano» | pt/apps/sabres-and-rails |

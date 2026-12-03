@@ -4,17 +4,17 @@ ref: /for/
 permalink: /nl/for/
 translated_from: 2026-11-28
 title: "Voor wie"
-quick_answer: "Lagerland Apps groepeert zijn apps voor iPhone en Apple Watch naar wie ze gebruikt. In het Nederlands zijn er drie pagina’s: een voor wie in ploegendienst werkt en op wisselende tijden slaapt, een voor wie de Gezondheid-app intensief gebruikt en de gegevens al verzamelt, en een voor wie wil plannen zonder de druk van een reeks. Elke pagina raadt drie of vier apps aan, zegt wat elke app voor dat profiel doet en noemt de app om mee te beginnen. Een vierde pagina, voor onafhankelijke iOS-ontwikkelaars, is alleen in het Engels."
+quick_answer: "Lagerland Apps groepeert zijn apps voor iPhone, iPad en Apple Watch naar wie ze gebruikt. In het Nederlands zijn er vier pagina’s: een voor wie in ploegendienst werkt en op wisselende tijden slaapt, een voor wie de Gezondheid-app intensief gebruikt en de gegevens al verzamelt, een voor wie wil plannen zonder de druk van een reeks en een voor wie strategie- en puzzelspellen zonder internet en zonder reclame zoekt. Elke pagina raadt drie tot zes apps aan, zegt wat elke app voor dat profiel doet en noemt de app om mee te beginnen. Een vijfde pagina, voor onafhankelijke iOS-ontwikkelaars, is alleen in het Engels."
 seo:
-  title: "Lagerland Apps per profiel: iPhone en Apple Watch"
-  description: "Onze iPhone- en Apple Watch-apps voor drie profielen: wie in ploegendienst werkt, wie de Gezondheid-app intensief gebruikt en wie rustig wil plannen."
+  title: "Lagerland Apps per profiel: iPhone, iPad en Apple Watch"
+  description: "Onze apps voor vier profielen: wie in ploegendienst werkt, wie de Gezondheid-app intensief gebruikt, wie rustig wil plannen en wie offline wil spelen."
   keywords:
     - ploegendienst gezondheid
     - nachtdienst gezondheid
     - beste apple watch apps
     - apple watch apps gezondheid
     - productiviteit app iphone
-last_updated: 2026-11-19
+last_updated: 2026-12-03
 ---
 {%- include t.html -%}
 <script type="application/ld+json">
@@ -37,11 +37,12 @@ last_updated: 2026-11-19
   },
   "mainEntity": {
     "@type": "ItemList",
-    "numberOfItems": 3,
+    "numberOfItems": 4,
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "Ploegendienst en gezondheid: iPhone-apps voor slaap en herstel", "url": "{{ site.url }}{% include l.html url="/for/shift-workers/" %}" },
       { "@type": "ListItem", "position": 2, "name": "Beste Apple Watch-apps voor wie de Gezondheid-app intensief gebruikt", "url": "{{ site.url }}{% include l.html url="/for/apple-health-power-users/" %}" },
-      { "@type": "ListItem", "position": 3, "name": "Productiviteitsapps zonder reeksen en schuldgevoel", "url": "{{ site.url }}{% include l.html url="/for/calm-productivity/" %}" }
+      { "@type": "ListItem", "position": 3, "name": "Productiviteitsapps zonder reeksen en schuldgevoel", "url": "{{ site.url }}{% include l.html url="/for/calm-productivity/" %}" },
+      { "@type": "ListItem", "position": 4, "name": "Spelletjes zonder internet en zonder reclame", "url": "{{ site.url }}/nl/for/offline-games/" }
     ]
   }
 }
@@ -51,7 +52,7 @@ last_updated: 2026-11-19
   <div class="hero-left reveal">
     <p class="overline">Profiel → apps</p>
     <h1 class="h1">Apps voor hoe je<br><span class="gradient-text">leeft en werkt.</span></h1>
-    <p class="lead">Drie korte pagina’s die elk een paar van onze apps koppelen aan een soort rooster of werk, met de app om mee te beginnen.</p>
+    <p class="lead">Vier korte pagina’s die elk een paar van onze apps koppelen aan een soort rooster, werk of spel, met de app om mee te beginnen.</p>
   </div>
 </section>
 
@@ -70,6 +71,10 @@ last_updated: 2026-11-19
     <a class="card card-app" href="{% include l.html url="/for/calm-productivity/" %}">
       <div class="card-title">Voor plannen zonder de druk van een reeks</div>
       <div class="card-text">Een dagplanner die onafgemaakte taken naar vandaag schuift zonder rode lijst met te late taken, en een aftelling naar de datums die je belangrijk vindt.</div>
+    </a>
+    <a class="card card-app" href="/nl/for/offline-games/">
+      <div class="card-title">Voor wie zonder internet en zonder reclame wil spelen</div>
+      <div class="card-text">Zes strategie- en puzzelspellen voor iPhone en iPad die je in het vliegtuig speelt: een game over de Burgeroorlog met veldslagen die je zelf uitvecht, schaken, shogi en xiangqi met een engine op je apparaat, en twee logische puzzels. Je hebt geen account nodig en ziet geen reclame.</div>
     </a>
   </div>
   <p class="card-text">Er is ook een pagina die alleen in het Engels staat: <a href="{% include l.html url="/for/indie-ios-developers/" %}"{% if l_en %} hreflang="en"{% endif %}>voor onafhankelijke iOS-ontwikkelaars{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>.</p>

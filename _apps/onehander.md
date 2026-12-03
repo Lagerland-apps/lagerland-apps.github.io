@@ -148,6 +148,16 @@ screenshots:
 
 related_apps: ["mediakit", "wanderwiki", "earnlock"]
 
+alternatives_to:
+  - "Safari"
+  - "Brave"
+  - "Video Lite"
+  - "YubePiP"
+
+related_journal:
+  slug: "watch-web-video-one-handed-iphone"
+  anchor: "How to watch web video with one hand on iPhone"
+
 support:
   email: "support@lagerland.app"
   url: "/apps/onehander/support/"
@@ -159,7 +169,7 @@ release:
 
 show_body: true
 about_heading: "What OneHander is: a browser that turns into a player"
-last_updated: 2026-11-20
+last_updated: 2026-12-03
 ---
 OneHander is a web browser for iPhone made for one job: watching web video with one hand. In most phone browsers the video and the browser take turns. Fullscreen hides Back and Tabs, and the seek bar is a thin line on the far side of the screen from your thumb.
 

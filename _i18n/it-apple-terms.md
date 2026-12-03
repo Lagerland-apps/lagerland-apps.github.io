@@ -322,3 +322,20 @@ replace the "not verified" privacy-label rows above.
 | Share sheet | menu di condivisione |
 | Apple's standard EULA | Contratto di Licenza per utenti finali per le Applicazioni concesse in licenza (“Contratto EULA Standard”) (apple.com/legal/internet-services/itunes/it/terms.html) |
 | App Store "What's New" | Novità |
+
+
+## Added 2026-12-03 (Clippet, OneHander and Sabres & Rails journal posts, comparisons and /for/offline-games/)
+
+| English | Italian (Italy) as Apple writes it | Source |
+|---|---|---|
+| Reachability | “Accesso facilitato” (Impostazioni > Accessibilità > Tocco); never «Raggiungibilità»; not on iPhone Duo | https://support.apple.com/it-it/guide/iphone/iph145eba8e9/ios |
+| Safari tab layout | Impostazioni > App > Safari > Pannelli: Compatto, “In basso”, “In alto”; tab bar = «barra dei pannelli» | https://support.apple.com/it-it/guide/iphone/ipha9ffea1a3/ios |
+| Lock Rotation | “Blocco rotazione” (Centro di Controllo) | https://support.apple.com/it-it/guide/iphone/iph3badf94ec/ios |
+| Back Tap | “Tocco posteriore”, “Tocco doppio” / “Tocco triplo” | https://support.apple.com/it-it/guide/iphone/iphaa57e7885/ios |
+| One-handed keyboard | «Scrivere con una mano»; “Layout per mano destra” / sinistra | https://support.apple.com/it-it/guide/iphone/iph3c50f96e/ios |
+| AssistiveTouch | AssistiveTouch (Impostazioni > Accessibilità > Tocco); «pulsante del menu» | https://support.apple.com/it-it/guide/iphone/iph96b21954/ios |
+| Picture in Picture buttons | “Contrai video”, “Ripristina schermo intero” | https://support.apple.com/it-it/guide/iphone/iphcc3587b5d/ios |
+| AutoFill (passwords) | inserimento automatico | https://support.apple.com/it-it/guide/iphone/iphf9219d8c9/ios |
+| Paste and Match Style (Mac) | Incolla e mantieni lo stile (Opzione-Maiuscole-Comando-V) | https://support.apple.com/it-it/102650 |
+| Spotlight clipboard (Mac) | “Risultati dagli appunti”, “Cancella cronologia appunti” | https://support.apple.com/it-it/guide/mac-help/mchl54d95e8a/mac |
+| Minimize Video (Picture in Picture button) | il pulsante “Contrai video”; “Ripristina schermo intero” | https://support.apple.com/it-it/guide/iphone/iphcc3587b5d/ios |

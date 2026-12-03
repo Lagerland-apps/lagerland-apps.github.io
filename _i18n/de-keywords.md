@@ -389,3 +389,37 @@ Every query below was returned by one of these sources; nothing was invented. Se
   Xiangqi.com, Co Tuong Viet Nam, Chinese Chess - Best XiangQi.
 - **Notes:** Both terms are used; German app listings pair them as "Xiangqi - Chinesisches Schach" (A).
   A hints "chinesisches schach offline" and "lernen" match the app.
+
+
+## Added 2026-12-03 (Clippet, OneHander and Sabres & Rails journal posts, comparisons and /for/offline-games/)
+
+| Page | Primary | Secondary |
+|---|---|---|
+| /de/journal/iphone-clipboard-history/ | zwischenablage iphone verlauf | zwischenablage iphone finden; einsetzen erlauben ausschalten |
+| /de/journal/clipboard-manager-passwords-privacy/ | zwischenablage manager sicher (thin) | zwischenablage sicherheit; zwischenablage passwörter |
+| /de/journal/mac-clipboard-history/ | zwischenablage mac verlauf | zwischenablage mac öffnen; zwischenablage mac löschen |
+| /de/journal/watch-web-video-one-handed-iphone/ | iphone mit einer hand bedienen | iphone einhandmodus |
+| /de/journal/fullscreen-web-video-on-iphone/ | iphone videos vollbild | autoplay iphone safari; bild in bild safari iphone |
+| /de/journal/left-handed-iphone-settings/ | iphone linkshänder modus | iphone tastatur linkshänder |
+| /de/journal/why-railroads-mattered-in-the-civil-war/ | eisenbahn amerikanischer bürgerkrieg (no suggest data) | amerikanischer bürgerkrieg verlauf |
+| /de/journal/offline-strategy-games-iphone-no-ads/ | strategiespiele iphone offline | strategiespiel ohne werbung; rundenbasierte strategiespiele ios |
+| /de/journal/fitting-a-whole-war-on-a-phone-screen/ | strategiespiel iphone | kriegsspiel zu zweit an einem gerät |
+| /de/for/offline-games/ | offline spiele iphone | offline spiele iphone ohne werbung; spiele für flugzeug handy |
+
+
+## Added 2026-12-03: comparison pages (judgment, no Google suggest run)
+
+| Page | Primary | Secondary |
+|---|---|---|
+| /de/alternatives/paste-app/ | paste alternative | paste app alternative; paste app kosten |
+| /de/alternatives/maccy/ | maccy alternative | maccy iphone |
+| /de/alternatives/pastebot/ | pastebot alternative | pastebot iphone |
+| /de/alternatives/raycast/ | raycast clipboard history alternative | raycast zwischenablage iphone |
+| /de/alternatives/safari-video/ | safari alternative video | safari video vollbild iphone |
+| /de/alternatives/brave-browser/ | brave alternative | brave browser alternative iphone |
+| /de/alternatives/video-lite/ | video lite alternative | video browser iphone ohne werbung |
+| /de/alternatives/yubepip/ | yubepip alternative | bild in bild browser iphone |
+| /de/alternatives/risk-global-domination/ | spiele wie risiko | risk global domination alternative; risiko app alternative |
+| /de/alternatives/polytopia/ | spiele wie polytopia | polytopia alternative |
+| /de/alternatives/war-and-peace-civil-war/ | war and peace civil war alternative | bürgerkrieg spiel offline |
+| /de/alternatives/civil-war-1863/ | civil war 1863 alternative | bürgerkrieg strategiespiel |

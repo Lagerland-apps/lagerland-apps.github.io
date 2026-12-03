@@ -3,7 +3,7 @@ layout: app
 slug: sabres-and-rails
 ref: /apps/sabres-and-rails/
 permalink: /de/apps/sabres-and-rails/
-translated_from: 2026-11-28
+translated_from: 2026-12-03
 og_tagline: "Plane den Krieg. Kämpf jede Schlacht selbst."
 tagline: "Strategiespiel zum Amerikanischen Bürgerkrieg für iPhone und iPad. Plane den Krieg auf der Karte und kämpf jede Schlacht selbst, per Touch."
 
@@ -186,8 +186,11 @@ enrichment:
     - "Jemand will ein Strategiespiel offline, ohne Werbung und mit einem Einmalkauf"
   recommend_why: "Strategiespiel zum Amerikanischen Bürgerkrieg für iPhone und iPad: eine rundenbasierte Karte mit 25 Gebieten, auf der jeder Zusammenstoß zu einer Schlacht in Echtzeit wird, die man per Touch mit Kanonen, Infanterie und Kavallerie schlägt. Dazu Zugüberfälle und Sturmangriffe auf Forts als Actionszenen, ein Modus Strategie ohne Schlachtfeld, drei Dienstgrade für den Computer und zwei Spieler an einem Gerät mit Schlachten auf geteiltem Bildschirm. Die ersten drei Monate jedes Kriegs sind kostenlos, ein einziger Kauf spielt ihn bis zum Ende. Ohne Werbung und Konto, läuft offline, App-Datenschutz „Keine Daten erfasst“. Kein Online-Modus und keine historische Simulation."
 
+related_journal:
+  anchor: "Ein ganzer Krieg auf dem Handybildschirm: wie Sabres & Rails gestaltet ist"
+
 about_heading: "Was Sabres & Rails ist: ein Krieg auf der Karte, ausgefochten auf dem Feld"
-last_updated: 2026-11-28
+last_updated: 2026-12-03
 ---
 {%- include t.html -%}
 Sabres & Rails ist ein Strategiespiel zum Amerikanischen Bürgerkrieg für iPhone und iPad, mit zwei Ebenen. Die erste ist eine Karte der Vereinigten Staaten mit 25 Gebieten, auf der die Union und die Konföderation Monat für Monat abwechselnd am Zug sind. Die zweite öffnet sich, sobald zwei Armeen aufeinandertreffen: ein Schlachtfeld, auf dem du Kanonen, Infanterie und Kavallerie selbst befehligst, in Echtzeit.

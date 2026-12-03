@@ -3,7 +3,7 @@ layout: app
 slug: sabres-and-rails
 ref: /apps/sabres-and-rails/
 permalink: /pt/apps/sabres-and-rails/
-translated_from: 2026-11-28
+translated_from: 2026-12-03
 og_tagline: "Planeie a guerra. Trave cada batalha."
 tagline: "Estratégia da Guerra Civil Americana para iPhone e iPad. Planeia-se a guerra no mapa e trava-se cada batalha em pessoa, ao toque."
 quick_answer: "O Sabres & Rails é um jogo de estratégia da Guerra Civil Americana para iPhone e iPad. Os exércitos avançam por um mapa dos Estados Unidos com 25 territórios e, quando encontram o inimigo, abre-se a batalha, que se trava em pessoa, ao toque e em tempo real: apontar e disparar os canhões, fazer marchar a infantaria e disparar descargas, lançar a cavalaria à carga. Também há cenas de ação para assaltar comboios do ouro e tomar fortes; quem preferir pode deixá-las em Automático. Joga-se contra o computador, numa de três patentes de dificuldade, ou contra um amigo no mesmo dispositivo, e então os dois travam a mesma batalha ao mesmo tempo, com o ecrã dividido. A guerra começa em 1861, 1862, 1863 ou 1864, e o modo Estratégia permite jogá-la inteira no mapa. Descarregar o jogo é grátis, e cada guerra é grátis nos três primeiros meses do calendário do jogo; uma compra única, «A guerra toda», leva-a até ao fim. Funciona offline, não pede conta, não mostra anúncios e não recolhe dados."
@@ -168,8 +168,11 @@ founder:
     - "Pago por uma compra, nunca por anúncios nem por dados"
     - "VoiceOver no mapa e nos menus, tamanho do texto do sistema e suporte para Reduzir movimento"
 
+related_journal:
+  anchor: "Uma guerra inteira num ecrã de telemóvel: como foi desenhado o Sabres & Rails"
+
 about_heading: "O que é o Sabres & Rails: uma guerra no mapa, travada no campo"
-last_updated: 2026-11-28
+last_updated: 2026-12-03
 ---
 
 O Sabres & Rails é um jogo de estratégia da Guerra Civil Americana para iPhone e iPad, em duas camadas. A primeira é um mapa dos Estados Unidos dividido em 25 territórios, onde a União e a Confederação jogam à vez, mês a mês. A segunda abre-se sempre que dois exércitos se encontram: um campo de batalha onde se comandam em pessoa, e em tempo real, os canhões, a infantaria e a cavalaria.

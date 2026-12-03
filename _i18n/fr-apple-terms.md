@@ -287,3 +287,22 @@ Not checked: Magazines & Newspapers, Kids, other Games subcategories (Action, Ca
 | Reduce PDF size (Aperçu) | Fichier > Exporter, « Filtre Quartz », « Réduire la taille du fichier » | https://support.apple.com/fr-fr/guide/preview/prvw1509/mac (checked 2026-11-08) | |
 | Camera formats | « Haute efficacité », « Le plus compatible » (Réglages > Appareil photo > Formats) | https://support.apple.com/fr-fr/116944 (checked 2026-11-08) | |
 | Family Sharing citation | iphc90580097 is now « Obtenir des apps dans l’App Store » | checked 2026-11-08 | Replace the citation where it is used for parental controls |
+
+
+## Added 2026-12-03 (Clippet, OneHander and Sabres & Rails journal posts, comparisons and /for/offline-games/)
+
+| English | French (France) as Apple writes it | Source |
+|---|---|---|
+| Reachability | « Accès facile » (Réglages > Accessibilité > Toucher); not on iPhone Duo | https://support.apple.com/fr-fr/guide/iphone/iph145eba8e9/ios |
+| Safari tab layout | Compacte / En bas / En haut, section Onglets (Réglages > Apps > Safari) | https://support.apple.com/fr-fr/guide/iphone/ipha9ffea1a3/ios |
+| Back Tap | « Toucher le dos de l’appareil » ; « Toucher 2 fois » / « Toucher 3 fois » | https://support.apple.com/fr-fr/guide/iphone/iphaa57e7885/ios |
+| Lock Rotation | bouton de verrouillage de la rotation ; centre de contrôle (« Verrouiller la rotation » only on the iOS 27 page) | https://support.apple.com/fr-fr/guide/iphone/iph3badf94ec/ios |
+| Picture in Picture | Image dans l’image ; boutons Minimiser la vidéo / Revenir en plein écran | https://support.apple.com/fr-fr/guide/iphone/iphcc3587b5d/ios |
+| One-handed keyboard | bouton Emoji, touche Changer de clavier, disposition pour gaucher | https://support.apple.com/fr-fr/guide/iphone/iph3c50f96e/ios |
+| AssistiveTouch actions | Simple toucher, Double toucher, Appui long | https://support.apple.com/fr-fr/guide/iphone/iph96b21954/ios |
+| Universal Clipboard | presse-papiers universel ; « à moins de 10 mètres » | https://support.apple.com/fr-fr/guide/iphone/iph220ea8dca/ios |
+| Mac clipboard history | Commande + Barre d’espace, puis Commande + 4 ; macOS 26: « Recherche dans le presse-papiers », prompt « Activer » ; macOS 27: « Résultats du presse-papiers », 30 minutes / 8 heures / 7 jours, « Effacer l’historique du presse-papiers », prompt « Autoriser » | mchl40d5b86b, mchl54d95e8a |
+| Paste and Match Style | « coller et appliquer le style » (Option + Maj + Commande + V) | https://support.apple.com/fr-fr/102650 |
+| Password AutoFill | Remplissage automatique et mots de passe (Réglages > Général) | iphf9219d8c9 |
+| App Privacy purpose | « Publicités tierces » ; age section « Contient » › « Publicité » | French App Store (RISK, War and Peace), 2026-12-03 |
+| Paste from Other Apps; Allow Paste; Allow Full Access | « Coller depuis d’autres apps » (Demander / Refuser / Autoriser); « Autoriser à coller »; « Autoriser l’accès complet » (UNVERIFIED on an Apple fr-fr page) | |

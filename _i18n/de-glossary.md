@@ -1153,3 +1153,24 @@ Note: the catalog has an unused stale string, `paywall.benefit.opponents` "All 4
 - In-app purchases: `Premium Jahresabo 9,99 €` · `Premium Monatsabo 1,99 €` · `Unterstützer 5,99 €` · `Riesige Unterstützung 9,99 €` · `Kaffee 1,99 €` · `Premium Einmalkauf 22,99 €`
 - Sprachen: **Deutsch und 33 weitere**
 
+
+
+## Added 2026-12-03 (Clippet, OneHander and Sabres & Rails journal posts, comparisons and /for/offline-games/)
+
+| English | German | Source |
+|---|---|---|
+| Reachability | Einhandmodus („Einstellungen“ > „Bedienungshilfen“ > „Tippen“); not on iPhone Duo | support.apple.com/de-de/guide/iphone/iph145eba8e9/ios |
+| Safari tab layout Compact / Bottom / Top | „Kompakt“ / „Unten“ / „Oben“ (Einstellungen > Apps > Safari > Tabs) | support.apple.com/de-de/guide/iphone/ipha9ffea1a3/ios |
+| Lock Rotation | Ausrichtungssperre (Kontrollzentrum) | support.apple.com/de-de/guide/iphone/iph3badf94ec/ios |
+| Back Tap / Double Tap / Triple Tap | „Auf Rückseite tippen“ / „Doppeltippen“ / „Dreimal tippen“ | support.apple.com/de-de/guide/iphone/iphaa57e7885/ios |
+| Picture in Picture; Minimize Video; Restore Full Screen | Apple: „Bild in Bild“; site prose: Bild-in-Bild (house choice); „Video minimieren“; „Vollbild wiederherstellen“ | support.apple.com/de-de/guide/iphone/iphcc3587b5d/ios |
+| Emoji / Switch Keyboard key; left-handed layout | Taste „Emoji“ / „Tastatur wechseln“; Layout für Linkshänder | support.apple.com/de-de/guide/iphone/iph3c50f96e/ios |
+| AssistiveTouch menu button; single tap / double tap / long press | Menütaste für AssistiveTouch; Einfachtippen / Doppeltippen / Langes Drücken | support.apple.com/de-de/guide/iphone/iph96b21954/ios |
+| Universal Clipboard | universelle Zwischenablage (WLAN, Bluetooth, Handoff, max. 10 Meter) | support.apple.com/de-de/guide/iphone/iph220ea8dca/ios |
+| Paste from Other Apps: Ask / Deny / Allow | „Aus anderen Apps einsetzen“: „Fragen“ / „Ablehnen“ / „Erlauben“; prompt „Einsetzen erlauben“ | iOS Settings; no Apple page found |
+| Spotlight clipboard settings | „Ergebnisse aus Zwischenablage“, „Zwischenablageverlauf ist in Spotlight verfügbar“, „Zwischenablageverlauf löschen“ | support.apple.com/de-de/guide/mac-help/mchl54d95e8a/mac |
+| Paste and Match Style | „Einsetzen und Stil anpassen“ (Wahltaste-Umschalttaste-Befehlstaste-V) | support.apple.com/de-de/102650 |
+| App Privacy purposes | „Drittanbieter-Werbung“, „Nicht mit dir verknüpfte Daten“, „Analyse“, „App-Funktionalität“ | apps.apple.com/de |
+| Paste Pinboards / Paste Keyboard | Pinnwände / Paste-Tastatur | Paste's German App Store listing, 2026-12-03 |
+| RISK (Hasbro) | German brand „Risiko“ (IAP names „RISIKO …“); keep „RISK: Global Domination“ as the app name | German App Store, id1051334048 |
+| Content blockers (Safari); Writing Tools | Inhaltsblocker; Schreibtools (UNVERIFIED against Apple DE) | |

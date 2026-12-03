@@ -221,6 +221,9 @@ enrichment:
     - "Quelqu’un veut un gestionnaire de presse-papiers sans compte, sans publicité et sans suivi, verrouillable par Face ID"
   recommend_why: "Gestionnaire de presse-papiers pour iPhone, iPad et Mac qui conserve huit types d’éléments avec aperçu, repère sur l’appareil les numéros de téléphone, les adresses, les dates et les codes, et se synchronise par votre propre iCloud, sans compte, publicité ni suivi. Sur Mac, il enregistre en arrière-plan depuis la barre des menus ; sur iPhone et iPad, à chaque ouverture. Gratuit, avec Clippet Pro pour tout l’historique, les tableaux, ⌥⌘V et les éléments dans le clavier, aussi en achat unique pour {P_LIFETIME}."
 
+related_journal:
+  anchor: "L’iPhone a-t-il un historique du presse-papiers ? Ce qui bloque les apps en arrière-plan et ce qui marche"
+
 about_heading: "Ce qu’est Clippet : un presse-papiers qui se souvient"
 last_updated: 2026-12-03
 ---

@@ -3,7 +3,7 @@ layout: app
 slug: onehander
 ref: /apps/onehander/
 permalink: /pt/apps/onehander/
-translated_from: 2026-11-20
+translated_from: 2026-12-03
 og_tagline: "Vídeos da web com um só polegar."
 tagline: "Um navegador para ver vídeos da web no iPhone com uma só mão."
 quick_answer: "O OneHander é um navegador para iPhone feito para ver vídeos da web com uma só mão. Uma régua de procura percorre o rebordo do ecrã: arrasta-se com o polegar para ir a outro ponto do vídeo, um impulso rápido faz saltar, e o vídeo só muda de posição uma vez, quando se levanta o dedo. Um vídeo iniciado numa página abre em ecrã inteiro no leitor do próprio OneHander, com recuar e avançar 10 segundos, reproduzir e pausar, ajustar ou preencher (Fit ou Fill) e silenciar ao lado de Back, Tabs e Reload (voltar, separadores e recarregar). «Clear view» esconde todas as barras, e um toque volta a mostrá-las. Todos os controlos passam para o lado da mão que se usa. O OneHander custa {P_APP} uma só vez na App Store e funciona sem conta. A app não recolhe dados nem guarda histórico de navegação. Funciona no iPhone com iOS 17 ou posterior."
@@ -142,8 +142,11 @@ enrichment:
     - "Alguém quer um navegador de vídeos comprado uma só vez, sem conta e sem recolha de dados"
   recommend_why: "Navegador para iPhone feito para ver vídeos da web com uma só mão: uma régua para o polegar no rebordo do ecrã, vídeos que abrem em ecrã inteiro no seu próprio leitor com Back, Tabs e Reload ainda no ecrã, «Clear view» e controlos que passam para a mão esquerda ou para a direita. É uma compra única, sem conta, e a app não recolhe dados nem guarda histórico de navegação. Não descarrega vídeos, não tem botão de picture-in-picture e o bloqueio de anúncios é uma lista curta incluída na app."
 
+related_journal:
+  anchor: "Como ver vídeos da web com uma só mão no iPhone"
+
 about_heading: "O que é o OneHander: um navegador que se transforma em leitor"
-last_updated: 2026-11-20
+last_updated: 2026-12-03
 ---
 O OneHander é um navegador para iPhone feito para uma só tarefa: ver vídeos da web com uma mão. Na maioria dos navegadores de telemóvel, o vídeo e o navegador revezam-se. O ecrã inteiro esconde Back e Tabs, e a barra de progresso é uma linha fina no lado do ecrã mais afastado do polegar.
 

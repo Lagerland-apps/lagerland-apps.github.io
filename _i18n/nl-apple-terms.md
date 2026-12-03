@@ -288,3 +288,14 @@ All measured on the raw HTML of the pages listed above.
 | Apple's standard EULA | «Licentieovereenkomst voor eindgebruikers van de Gelicentieerde app (‘Standaard licentieovereenkomst voor eindgebruikers’)» | https://www.apple.com/nl/legal/internet-services/itunes/nl/terms.html |
 | receipt (App Store) | «ontvangstbewijs» | https://support.apple.com/nl-nl/118223 |
 | Version History (store) | «Versiegeschiedenis» | apps.apple.com/nl |
+
+| Picture in Picture (start) | no named button in Apple NL: «Tik … op [icoon] in het videovenster» | support.apple.com/nl-nl/guide/iphone/iphcc3587b5d/ios |
+| Reachability | ‘Bereikbaarheid’ (Instellingen > ‘Toegankelijkheid’ > ‘Aanraken’) | …/iph145eba8e9/ios |
+| Safari tab layout | ‘Tabbladen’: ‘Compact’, ‘Onder’, ‘Boven’ (Instellingen > ‘Apps’ > ‘Safari’); «tabbladbalk» | …/ipha9ffea1a3/ios |
+| Safari Reader | Reader (‘Toon Reader’, ‘Verberg Reader’) | …/iphdc30e3b86/ios |
+| Lock Rotation | ‘Rotatievergrendeling’ (bedieningspaneel) | …/iph3badf94ec/ios |
+| Back Tap | ‘Tik op achterkant’: ‘Dubbel tikken’ / ‘Driemaal tikken’ | …/iphaa57e7885/ios |
+| AssistiveTouch actions | menuknop; ‘Enkel tikken’, ‘Dubbel tikken’, ‘Lang indrukken’ | …/iph96b21954/ios |
+| Spotlight clipboard (Mac) | ‘Resultaten uit klembord’, ‘Klembordgeschiedenis is beschikbaar in Spotlight’, ‘Wis klembordgeschiedenis’ | …/mac-help/mchl54d95e8a/mac |
+| Paste and Match Style | ‘Plak en pas stijl aan’ (Option-Shift-Command-V) | support.apple.com/nl-nl/102650 |
+| Third-Party Advertising (privacy label) | ‘Reclame van derden’; Developer's Advertising = ‘Reclame of marketing van de ontwikkelaar’ | Dutch App Store |

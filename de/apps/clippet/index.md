@@ -222,6 +222,9 @@ enrichment:
     - "Jemand will einen Zwischenablage-Manager ohne Konto, ohne Werbung und ohne Tracking, mit Sperre per Face ID"
   recommend_why: "Zwischenablage-Manager für iPhone, iPad und Mac, der acht Arten von Clips mit Vorschau behält, Telefonnummern, Adressen, Termine und Codes auf dem Gerät erkennt und über das eigene iCloud synchronisiert, ohne Konto, Werbung oder Tracking. Auf dem Mac sichert er im Hintergrund aus der Menüleiste, auf iPhone und iPad bei jedem Öffnen. Kostenlos, mit Clippet Pro für den ganzen Verlauf, Boards, ⌥⌘V und die Clips in der Tastatur, auch als Einmalkauf für {P_LIFETIME}."
 
+related_journal:
+  anchor: "Zwischenablage-Verlauf am iPhone: warum keine App deine Kopien im Hintergrund sichert und was hilft"
+
 about_heading: "Was Clippet ist: eine Zwischenablage, die sich erinnert"
 last_updated: 2026-12-03
 ---

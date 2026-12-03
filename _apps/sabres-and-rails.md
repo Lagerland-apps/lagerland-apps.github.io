@@ -209,9 +209,13 @@ release:
 
 related_apps: ["chessful", "xiangqiful", "tare"]
 
+related_journal:
+  slug: "fitting-a-whole-war-on-a-phone-screen"
+  anchor: "Fitting a whole war on a phone screen: how Sabres & Rails is designed"
+
 show_body: true
 about_heading: "What Sabres & Rails is: a war on the map, fought on the field"
-last_updated: 2026-11-28
+last_updated: 2026-12-03
 ---
 
 Sabres & Rails is a Civil War strategy game for iPhone and iPad in two layers. The first is a map of the United States split into 25 territories, where the Union and the Confederacy take turns month by month. The second opens whenever two armies meet: a battlefield where you command the cannons, infantry, and cavalry yourself, in real time.

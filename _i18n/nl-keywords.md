@@ -810,3 +810,21 @@ Do not index or push the page live; the keywords are recorded for the launch.
 | wanderwiki | willekeurige wikipedia pagina | random wikipedia; wikipedia app; leuke weetjes app |
 | xiangqiful | chinees schaken | xiangqi; chinees schaken spelregels; xiangqi app |
 | clippet | klembord geschiedenis | klembord iphone; clipboard manager mac; kopieer geschiedenis |
+
+
+## Added 2026-12-03: Tier 3 batch 5 comparisons (Google NL suggest hl=nl gl=nl; Dutch searchers type the English brand forms)
+
+| page | primary | secondaries |
+|---|---|---|
+| paste-app | paste app mac | paste app iphone; paste app; paste app macos |
+| maccy | maccy | maccy app; maccy mac; maccy free |
+| pastebot | pastebot | pastebot alternative; pastebot 3; pastebot mac |
+| raycast | raycast clipboard history | raycast clipboard manager; raycast ios |
+| safari-video | safari video | youtube safari iphone; safari youtube picture in picture |
+| brave-browser | brave browser iphone | brave browser iphone youtube; brave youtube zonder reclame |
+| video-lite | video lite app | video lite; video lite ios |
+| yubepip | yubepip | yubepip app; pip youtube iphone |
+| risk-global-domination | risk app iphone | risk app; risk spel; risk global domination |
+| polytopia | polytopia app | battle of polytopia app; polytopia apple arcade |
+| war-and-peace-civil-war | war and peace civil war | war and peace civil war game |
+| civil-war-1863 | civil war 1863 | civil war 1863 game |

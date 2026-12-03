@@ -7296,7 +7296,7 @@
      "q": "Wat is Clippet?"
     },
     {
-     "a": "Nee. iOS laat geen enkele app het klembord op de achtergrond lezen, dus op iPhone en iPad bewaart Clippet je nieuwste kopie telkens als je de app opent. Zet ‘Plakken vanuit andere apps’ voor Clippet op ‘Sta toe’, dan bewaart Clippet zonder het eerst te vragen. Je kunt ook een kopie bewaren zonder de bibliotheek te openen: tik op ‘Plak laatste kopie’ in de widget Laatste knipsel, tik op ‘Bewaar’ in het Clippet-toetsenbord of stuur alles via het deelmenu naar Clippet. Op de Mac bewaart Clippet elke kopie op de achtergrond zolang de app draait.",
+     "a": "Nee. iOS laat geen enkele app het klembord op de achtergrond lezen, dus op iPhone en iPad bewaart Clippet je nieuwste kopie telkens als je de app opent. Zet ‘Plak uit andere apps’ voor Clippet op ‘Sta toe’, dan bewaart Clippet zonder het eerst te vragen. Je kunt ook een kopie bewaren zonder de bibliotheek te openen: tik op ‘Plak laatste kopie’ in de widget Laatste knipsel, tik op ‘Bewaar’ in het Clippet-toetsenbord of stuur alles via het deelmenu naar Clippet. Op de Mac bewaart Clippet elke kopie op de achtergrond zolang de app draait.",
      "q": "Bewaart Clippet mijn klembord op de achtergrond op iPhone?"
     },
     {
@@ -7308,7 +7308,7 @@
      "q": "Hoe plak ik uit mijn klembordgeschiedenis op de Mac?"
     },
     {
-     "a": "Open het knipsel in Clippet, tik op ‘Kopieer’ en plak het zoals gewoonlijk. Met Clippet Pro kun je die omweg overslaan: schakel in elke app over naar het Clippet-toetsenbord en tik op een tekst-, link- of codeknipsel om het te typen waar je bezig bent. Een afbeelding of bestand wordt gekopieerd, tot 8 MB, zodat jij het kunt plakken. Het toetsenbord heeft ‘Sta volledige toegang toe’ nodig om je knipsels te tonen.",
+     "a": "Open het knipsel in Clippet, tik op ‘Kopieer’ en plak het zoals gewoonlijk. Met Clippet Pro kun je die omweg overslaan: schakel in elke app over naar het Clippet-toetsenbord en tik op een tekst-, link- of codeknipsel om het te typen waar je bezig bent. Een afbeelding of bestand wordt gekopieerd, tot 8 MB, zodat jij het kunt plakken. Om je knipsels in het toetsenbord te tonen, moet ‘Geef volledige toegang’ aanstaan.",
      "q": "Hoe plak ik een bewaard knipsel op iPhone?"
     },
     {

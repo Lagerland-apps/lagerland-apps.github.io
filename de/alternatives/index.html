@@ -2,9 +2,9 @@
 layout: default
 ref: /alternatives/
 permalink: /de/alternatives/
-translated_from: 2026-11-28
+translated_from: 2026-12-03
 title: "Alternativen"
-quick_answer: "Die Vergleichsseiten stellen eine App von Lagerland Apps neben eine bekannte App, von der viele umsteigen, erklären, was sich wirklich unterscheidet, und sagen, wem welche App passt, auch wenn die bekannte App die bessere Wahl ist. Auf Deutsch gibt es bisher Vergleiche für Observa (Oura, Whoop, Athlytic, AutoSleep, Bevel, Welltory, Gentler Streak, HRV4Training), GymLogger X und LiftLog (Strong, Hevy, Fitbod, Alpha Progression, Caliber, Ladder, Jefit, StrongLifts 5x5), EarnLock (Opal, one sec, ScreenZen, Forest, Brick, Unpluq, Jomo), RightSplit (Splitwise, Tricount, Settle Up, Splid), AllPaid (Finanzguru), Taskful Day (Streaks, Habitica, Productive, Way of Life, HabitNow), Soon. (Countdown Star), Chessful (Lichess, Chess.com, Chessable), WanderWiki (Wikipedia-App), MediaKit (Compress Videos, Bildgröße, CloudConvert, Convertio, PDF Expert, Documents by Readdle, HandBrake) und AfterShift (RISE). Preise der anderen Apps nennen wir nur, wenn wir sie für Deutschland geprüft haben, und dann mit Datum."
+quick_answer: "Die Vergleichsseiten stellen eine App von Lagerland Apps neben eine bekannte App, von der viele umsteigen, erklären, was sich wirklich unterscheidet, und sagen, wem welche App passt, auch wenn die bekannte App die bessere Wahl ist. Auf Deutsch gibt es bisher Vergleiche für Observa (Oura, Whoop, Athlytic, AutoSleep, Bevel, Welltory, Gentler Streak, HRV4Training), GymLogger X und LiftLog (Strong, Hevy, Fitbod, Alpha Progression, Caliber, Ladder, Jefit, StrongLifts 5x5), EarnLock (Opal, one sec, ScreenZen, Forest, Brick, Unpluq, Jomo), RightSplit (Splitwise, Tricount, Settle Up, Splid), AllPaid (Finanzguru), Taskful Day (Streaks, Habitica, Productive, Way of Life, HabitNow), Soon. (Countdown Star), Chessful (Lichess, Chess.com, Chessable), WanderWiki (Wikipedia-App), MediaKit (Compress Videos, Bildgröße, CloudConvert, Convertio, PDF Expert, Documents by Readdle, HandBrake), AfterShift (RISE), Clippet (Paste, Maccy, Pastebot, Raycast), OneHander (Safari, Brave, Video Lite, YubePiP) und Sabres & Rails (RISK: Global Domination, The Battle of Polytopia, War and Peace: Civil War, Civil War: 1863). Preise der anderen Apps nennen wir nur, wenn wir sie für Deutschland geprüft haben, und dann mit Datum."
 seo:
   title: "Alternativen zu Splitwise, Opal, Strong, Oura und mehr"
   description: "Ehrliche Vergleiche mit Splitwise, Finanzguru, Strong, Fitbod, Opal, Forest, Oura, Whoop, AutoSleep und mehr, und wem welche App passt."
@@ -27,7 +27,10 @@ seo:
     - chess.com alternative
     - splid alternative
     - pdf expert alternative
-last_updated: 2026-11-19
+    - paste alternative
+    - maccy alternative
+    - spiele wie risiko
+last_updated: 2026-12-03
 ---
 {%- include t.html -%}
 {%- assign de_alt_count = site.pages | where: "lang", "de" | where_exp: "p", "p.url contains '/de/alternatives/'" | size | minus: 1 -%}
@@ -98,7 +101,19 @@ last_updated: 2026-11-19
       { "@type": "ListItem", "position": 43, "url": "{{ site.url }}/de/alternatives/chessable/", "name": "Chessable-Alternative: Chessful" },
       { "@type": "ListItem", "position": 44, "url": "{{ site.url }}/de/alternatives/pdf-expert/", "name": "PDF-Expert-Alternative: MediaKit" },
       { "@type": "ListItem", "position": 45, "url": "{{ site.url }}/de/alternatives/documents-by-readdle/", "name": "Documents-by-Readdle-Alternative: MediaKit" },
-      { "@type": "ListItem", "position": 46, "url": "{{ site.url }}/de/alternatives/handbrake/", "name": "HandBrake-Alternative: MediaKit" }
+      { "@type": "ListItem", "position": 46, "url": "{{ site.url }}/de/alternatives/handbrake/", "name": "HandBrake-Alternative: MediaKit" },
+      { "@type": "ListItem", "position": 47, "url": "{{ site.url }}/de/alternatives/paste-app/", "name": "Paste-Alternative: Clippet" },
+      { "@type": "ListItem", "position": 48, "url": "{{ site.url }}/de/alternatives/maccy/", "name": "Maccy-Alternative: Clippet" },
+      { "@type": "ListItem", "position": 49, "url": "{{ site.url }}/de/alternatives/pastebot/", "name": "Pastebot-Alternative: Clippet" },
+      { "@type": "ListItem", "position": 50, "url": "{{ site.url }}/de/alternatives/raycast/", "name": "Alternative zu Raycast Clipboard History: Clippet" },
+      { "@type": "ListItem", "position": 51, "url": "{{ site.url }}/de/alternatives/safari-video/", "name": "Safari-Alternative für Videos: OneHander" },
+      { "@type": "ListItem", "position": 52, "url": "{{ site.url }}/de/alternatives/brave-browser/", "name": "Brave-Alternative für Videos: OneHander" },
+      { "@type": "ListItem", "position": 53, "url": "{{ site.url }}/de/alternatives/video-lite/", "name": "Video-Lite-Alternative: OneHander" },
+      { "@type": "ListItem", "position": 54, "url": "{{ site.url }}/de/alternatives/yubepip/", "name": "YubePiP-Alternative: OneHander" },
+      { "@type": "ListItem", "position": 55, "url": "{{ site.url }}/de/alternatives/risk-global-domination/", "name": "Alternative zu RISK: Global Domination: Sabres & Rails" },
+      { "@type": "ListItem", "position": 56, "url": "{{ site.url }}/de/alternatives/polytopia/", "name": "Polytopia-Alternative: Sabres & Rails" },
+      { "@type": "ListItem", "position": 57, "url": "{{ site.url }}/de/alternatives/war-and-peace-civil-war/", "name": "Alternative zu War and Peace: Civil War: Sabres & Rails" },
+      { "@type": "ListItem", "position": 58, "url": "{{ site.url }}/de/alternatives/civil-war-1863/", "name": "Alternative zu Civil War: 1863: Sabres & Rails" }
     ]
   }
 }
@@ -433,6 +448,93 @@ last_updated: 2026-11-19
         <span class="pill">Werkzeuge</span>
         <h3 class="card-compared-title">MediaKit <span class="card-compared-vs">{{ t.alt_vs }}</span> HandBrake</h3>
         <p class="card-text">Du legst eine Zielgröße fest, und MediaKit komprimiert dein Video auf Mac und iPhone, ohne sie zu überschreiten. In Encoder-Einstellungen musst du dich nicht einarbeiten.</p>
+        <span class="card-compared-cta">{{ t.alt_read }}</span>
+      </a>
+    </div>
+  </div>
+  <div class="section reveal">
+    <h3 class="h2" style="margin-bottom:var(--s-2);">Zwischenablage</h3>
+    <div class="grid grid-2 stagger">
+      <a class="card card-compared" href="/de/alternatives/paste-app/">
+        <span class="pill">Werkzeuge</span>
+        <h3 class="card-compared-title">Clippet <span class="card-compared-vs">{{ t.alt_vs }}</span> Paste</h3>
+        <p class="card-text">Ein Verlauf der Zwischenablage auf iPhone, iPad und Mac mit einer kostenlosen Version, die bleibt, synchronisiert über dein eigenes iCloud. Paste liegt bei geteilten Pinnwänden und der Suche in Screenshots vorn.</p>
+        <span class="card-compared-cta">{{ t.alt_read }}</span>
+      </a>
+      <a class="card card-compared" href="/de/alternatives/maccy/">
+        <span class="pill">Werkzeuge</span>
+        <h3 class="card-compared-title">Clippet <span class="card-compared-vs">{{ t.alt_vs }}</span> Maccy</h3>
+        <p class="card-text">Der schnelle Mac-Verlauf von Maccy, erweitert auf iPhone und iPad, mit iCloud-Synchronisierung und Vorschau für acht Arten von Clips. Maccy bleibt kostenlos und Open Source.</p>
+        <span class="card-compared-cta">{{ t.alt_read }}</span>
+      </a>
+      <a class="card card-compared" href="/de/alternatives/pastebot/">
+        <span class="pill">Werkzeuge</span>
+        <h3 class="card-compared-title">Clippet <span class="card-compared-vs">{{ t.alt_vs }}</span> Pastebot</h3>
+        <p class="card-text">Ein Verlauf der Zwischenablage auf iPhone, iPad und Mac statt eines Werkzeugs nur für den Mac. Bei Filtern, Stacks und intelligenten Pastebins bleibt Pastebot vorn.</p>
+        <span class="card-compared-cta">{{ t.alt_read }}</span>
+      </a>
+      <a class="card card-compared" href="/de/alternatives/raycast/">
+        <span class="pill">Werkzeuge</span>
+        <h3 class="card-compared-title">Clippet <span class="card-compared-vs">{{ t.alt_vs }}</span> Raycast</h3>
+        <p class="card-text">Der Verlauf der Zwischenablage von Raycast bleibt auf dem Mac. Clippet synchronisiert acht Arten von Clips über dein eigenes iCloud auf iPhone und iPad, ohne Konto.</p>
+        <span class="card-compared-cta">{{ t.alt_read }}</span>
+      </a>
+    </div>
+  </div>
+  <div class="section reveal">
+    <h3 class="h2" style="margin-bottom:var(--s-2);">Videos im Browser</h3>
+    <div class="grid grid-2 stagger">
+      <a class="card card-compared" href="/de/alternatives/safari-video/">
+        <span class="pill">Werkzeuge</span>
+        <h3 class="card-compared-title">OneHander <span class="card-compared-vs">{{ t.alt_vs }}</span> Safari</h3>
+        <p class="card-text">Safari bleibt der Browser für den Alltag. OneHander lässt Back und Tabs neben dem Vollbild-Video und legt einen Scrubber unter deinen Daumen.</p>
+        <span class="card-compared-cta">{{ t.alt_read }}</span>
+      </a>
+      <a class="card card-compared" href="/de/alternatives/brave-browser/">
+        <span class="pill">Werkzeuge</span>
+        <h3 class="card-compared-title">OneHander <span class="card-compared-vs">{{ t.alt_vs }}</span> Brave</h3>
+        <p class="card-text">Brave blockiert kostenlos jede Werbung. OneHander ist der Player für eine Hand, mit Scrubber für den Daumen und den Browsertasten neben dem Video.</p>
+        <span class="card-compared-cta">{{ t.alt_read }}</span>
+      </a>
+      <a class="card card-compared" href="/de/alternatives/video-lite/">
+        <span class="pill">Werkzeuge</span>
+        <h3 class="card-compared-title">OneHander <span class="card-compared-vs">{{ t.alt_vs }}</span> Video Lite</h3>
+        <p class="card-text">Video Lite streamt Videos auf den Fernseher und lässt sie schweben, kostenlos mit Werbung. OneHander ist ein einziger Kauf, gemacht für Vollbild-Videos in einer Hand.</p>
+        <span class="card-compared-cta">{{ t.alt_read }}</span>
+      </a>
+      <a class="card card-compared" href="/de/alternatives/yubepip/">
+        <span class="pill">Werkzeuge</span>
+        <h3 class="card-compared-title">OneHander <span class="card-compared-vs">{{ t.alt_vs }}</span> YubePiP</h3>
+        <p class="card-text">YubePiP lässt Web-Videos per Bild-in-Bild schweben. OneHander gibt ihnen den ganzen Bildschirm, mit allen Bedienelementen auf deiner Seite.</p>
+        <span class="card-compared-cta">{{ t.alt_read }}</span>
+      </a>
+    </div>
+  </div>
+  <div class="section reveal">
+    <h3 class="h2" style="margin-bottom:var(--s-2);">Strategiespiele</h3>
+    <div class="grid grid-2 stagger">
+      <a class="card card-compared" href="/de/alternatives/risk-global-domination/">
+        <span class="pill">Spiele</span>
+        <h3 class="card-compared-title">Sabres &amp; Rails <span class="card-compared-vs">{{ t.alt_vs }}</span> RISK: Global Domination</h3>
+        <p class="card-text">Ein Bürgerkrieg auf einer Karte mit 25 Gebieten, in dem du jede Schlacht selbst per Touch schlägst, statt zu würfeln. Offline und ohne Werbung.</p>
+        <span class="card-compared-cta">{{ t.alt_read }}</span>
+      </a>
+      <a class="card card-compared" href="/de/alternatives/war-and-peace-civil-war/">
+        <span class="pill">Spiele</span>
+        <h3 class="card-compared-title">Sabres &amp; Rails <span class="card-compared-vs">{{ t.alt_vs }}</span> War and Peace: Civil War</h3>
+        <p class="card-text">Ein ganzer Krieg, den du offline bis zum Ende spielst, gegen den Computer oder einen Freund, statt eines Online-Aufbauspiels mit Timern und Paketen.</p>
+        <span class="card-compared-cta">{{ t.alt_read }}</span>
+      </a>
+      <a class="card card-compared" href="/de/alternatives/civil-war-1863/">
+        <span class="pill">Spiele</span>
+        <h3 class="card-compared-title">Sabres &amp; Rails <span class="card-compared-vs">{{ t.alt_vs }}</span> Civil War: 1863</h3>
+        <p class="card-text">Der ganze Krieg auf einer Karte mit Schlachten in Echtzeit statt rundenbasierter historischer Missionen. Entscheide, welche Art von General du sein willst.</p>
+        <span class="card-compared-cta">{{ t.alt_read }}</span>
+      </a>
+      <a class="card card-compared" href="/de/alternatives/polytopia/">
+        <span class="pill">Spiele</span>
+        <h3 class="card-compared-title">Sabres &amp; Rails <span class="card-compared-vs">{{ t.alt_vs }}</span> The Battle of Polytopia</h3>
+        <p class="card-text">Ein Krieg in Runden, dessen Schlachten du per Touch schlägst, neben dem beliebten 4X-Zivilisationsspiel. Beide verdienen einen Platz auf deinem Handy.</p>
         <span class="card-compared-cta">{{ t.alt_read }}</span>
       </a>
     </div>

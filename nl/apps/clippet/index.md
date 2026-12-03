@@ -94,6 +94,9 @@ who_not_for:
   - "Je hebt Android, Windows of een webapp nodig"
   - "Je wilt één klembord delen met een team"
 
+related_journal:
+  anchor: "Klembord op je iPhone bekijken: waarom er geen geschiedenis is en wat wel werkt"
+
 comparison_table:
   intro: "Elke rij beantwoordt een vraag die mensen stellen als ze een klembordmanager kiezen. Paste lijkt het meest op Clippet, met apps voor iPhone, iPad en Mac. Maccy en Pastebot bestaan alleen voor de Mac en doen dat werk goed. Clippet past bij je als je één gratis app wilt voor alle drie de apparaten, gesynchroniseerd via je eigen iCloud, die ook iets doet met de adressen, datums en codes die je kopieert."
   competitors: ["Clippet", "Paste", "Maccy", "Pastebot"]
@@ -131,7 +134,7 @@ how_it_works:
   intro: "Je kopieert zoals je altijd deed. Clippet bewaart de kopie, helpt je hem terug te vinden en zet hem terug waar je hem nodig hebt."
   steps:
     - title: "Kopieer zoals altijd"
-      detail: "Op de Mac bewaart Clippet elke kopie zolang de app draait, ook vanuit de menubalk. Op iPhone en iPad bewaart de app je nieuwste kopie telkens als je hem opent; zet ‘Plakken vanuit andere apps’ op ‘Sta toe’ en iOS vraagt er niet meer naar. De knop ‘Plak laatste kopie’ van de widget Laatste knipsel en de knop ‘Bewaar’ van het Clippet-toetsenbord bewaren een kopie zonder dat je de bibliotheek opent. Via het deelmenu stuur je alles vanuit elke app naar Clippet."
+      detail: "Op de Mac bewaart Clippet elke kopie zolang de app draait, ook vanuit de menubalk. Op iPhone en iPad bewaart de app je nieuwste kopie telkens als je hem opent; zet ‘Plak uit andere apps’ op ‘Sta toe’ en iOS vraagt er niet meer naar. De knop ‘Plak laatste kopie’ van de widget Laatste knipsel en de knop ‘Bewaar’ van het Clippet-toetsenbord bewaren een kopie zonder dat je de bibliotheek opent. Via het deelmenu stuur je alles vanuit elke app naar Clippet."
     - title: "Vind het terug"
       detail: "Zoeken leest de tekst, namen, tags, linktitels en bestandsnamen van elk knipsel, negeert hoofdletters en accenten en markeert wat overeenkomt. Blader per soort, zet de knipsels vast die je hergebruikt en geef een naam aan de knipsels die je later wilt terugvinden. Zoeken leest geen tekst in afbeeldingen."
     - title: "Doe er iets mee"
@@ -153,7 +156,7 @@ features:
   - title: "De Mac-menubalk en Snel plakken"
     description: "Je tien nieuwste knipsels staan één klik weg in de menubalk, en Clippet kan openen bij het inloggen. Met Clippet Pro opent ⌥⌘V Snel plakken boven elke app, met zoeken, typefilters en je 30 nieuwste knipsels; ⏎ plakt, ⌘⏎ plakt als platte tekst. Rechtstreeks in een andere app plakken vraagt om toestemming voor Toegankelijkheid in macOS."
   - title: "Het Clippet-toetsenbord"
-    description: "Schakel op iPhone en iPad in elke app over naar het Clippet-toetsenbord. Tik op een tekst-, link- of codeknipsel om het in te typen, of op een afbeelding of bestand om het te kopiëren. De lijst met knipsels hoort bij Clippet Pro; de lettertoetsen en Bewaar, dat de tekst bewaart die je net kopieerde, zijn gratis. Voor het tonen van knipsels is ‘Sta volledige toegang toe’ nodig, en het toetsenbord doet geen netwerkverzoeken."
+    description: "Schakel op iPhone en iPad in elke app over naar het Clippet-toetsenbord. Tik op een tekst-, link- of codeknipsel om het in te typen, of op een afbeelding of bestand om het te kopiëren. De lijst met knipsels hoort bij Clippet Pro; de lettertoetsen en Bewaar, dat de tekst bewaart die je net kopieerde, zijn gratis. Om knipsels te tonen, moet ‘Geef volledige toegang’ aanstaan, en het toetsenbord doet geen netwerkverzoeken."
   - title: "Widgets"
     description: "Laatste knipsel en Vastgezette knipsels op het beginscherm van iPhone en iPad en op het Mac-bureaublad, een widget voor het toegangsscherm op iPhone en iPad en een knop Snel toevoegen die ‘Voeg knipsel toe’ opent. De knop ‘Plak laatste kopie’ van de widget bewaart wat je net kopieerde. Met Appvergrendeling aan tonen de widgets geen knipsels."
   - title: "iCloud-synchronisatie en back-ups"
@@ -176,13 +179,13 @@ faq:
   - q: "Wat is Clippet?"
     a: "Clippet is een klembordmanager voor iPhone, iPad en Mac. De app houdt een geschiedenis bij van wat je kopieert (tekst, links, afbeeldingen, video’s, pdf’s, audio, bestanden en code) met een voorvertoning van elk knipsel, laat je knipsels zoeken, vastzetten, taggen en een naam geven, en vindt telefoonnummers, adressen, datums en codes erin. Knipsels synchroniseren via je eigen iCloud en je hebt geen account nodig."
   - q: "Bewaart Clippet mijn klembord op de achtergrond op iPhone?"
-    a: "Nee. iOS laat geen enkele app het klembord op de achtergrond lezen, dus op iPhone en iPad bewaart Clippet je nieuwste kopie telkens als je de app opent. Zet ‘Plakken vanuit andere apps’ voor Clippet op ‘Sta toe’, dan bewaart Clippet zonder het eerst te vragen. Je kunt ook een kopie bewaren zonder de bibliotheek te openen: tik op ‘Plak laatste kopie’ in de widget Laatste knipsel, tik op ‘Bewaar’ in het Clippet-toetsenbord of stuur alles via het deelmenu naar Clippet. Op de Mac bewaart Clippet elke kopie op de achtergrond zolang de app draait."
+    a: "Nee. iOS laat geen enkele app het klembord op de achtergrond lezen, dus op iPhone en iPad bewaart Clippet je nieuwste kopie telkens als je de app opent. Zet ‘Plak uit andere apps’ voor Clippet op ‘Sta toe’, dan bewaart Clippet zonder het eerst te vragen. Je kunt ook een kopie bewaren zonder de bibliotheek te openen: tik op ‘Plak laatste kopie’ in de widget Laatste knipsel, tik op ‘Bewaar’ in het Clippet-toetsenbord of stuur alles via het deelmenu naar Clippet. Op de Mac bewaart Clippet elke kopie op de achtergrond zolang de app draait."
   - q: "Synchroniseert Clippet tussen iPhone en Mac?"
     a: "Ja, en gratis. iCloud-synchronisatie houdt je knipsels, borden, tags en namen gelijk op iPhone, iPad en Mac via je eigen privé-iCloud-database. Lagerland Apps heeft geen server en kan je knipsels niet lezen. Synchronisatie aan- of uitzetten gaat in zodra de app opnieuw start."
   - q: "Hoe plak ik uit mijn klembordgeschiedenis op de Mac?"
     a: "Kies een van je tien nieuwste knipsels in de menubalk van Clippet om het te kopiëren en druk dan op ⌘V. Met Clippet Pro druk je in elke app op ⌥⌘V om Snel plakken te openen: zoek of kies een van je 30 nieuwste knipsels en druk op ⏎ om te plakken, of op ⌘⏎ om als platte tekst te plakken. Rechtstreeks in de app plakken vraagt om toestemming voor Toegankelijkheid in macOS; zonder die toestemming kopieert Clippet het knipsel en druk jij op ⌘V. De sneltoets kun je wijzigen in Instellingen."
   - q: "Hoe plak ik een bewaard knipsel op iPhone?"
-    a: "Open het knipsel in Clippet, tik op ‘Kopieer’ en plak het zoals gewoonlijk. Met Clippet Pro kun je die omweg overslaan: schakel in elke app over naar het Clippet-toetsenbord en tik op een tekst-, link- of codeknipsel om het te typen waar je bezig bent. Een afbeelding of bestand wordt gekopieerd, tot 8 MB, zodat jij het kunt plakken. Het toetsenbord heeft ‘Sta volledige toegang toe’ nodig om je knipsels te tonen."
+    a: "Open het knipsel in Clippet, tik op ‘Kopieer’ en plak het zoals gewoonlijk. Met Clippet Pro kun je die omweg overslaan: schakel in elke app over naar het Clippet-toetsenbord en tik op een tekst-, link- of codeknipsel om het te typen waar je bezig bent. Een afbeelding of bestand wordt gekopieerd, tot 8 MB, zodat jij het kunt plakken. Om je knipsels in het toetsenbord te tonen, moet ‘Geef volledige toegang’ aanstaan."
   - q: "Is Clippet gratis?"
     a: "Ja. Clippet is gratis te downloaden, en de gratis versie bewaart alle acht soorten knipsels, synchroniseert via iCloud en bevat zoeken, vastzetten, tags, Slimme acties, Appvergrendeling, widgets en de menubalk van de Mac. De gratis bibliotheek toont je vastgezette knipsels en de laatste 30 dagen. Clippet Pro voegt je hele geschiedenis, borden, Snel plakken op de Mac, je knipsels in het Clippet-toetsenbord en eigen acties toe voor {P_MONTHLY}/maand, {P_YEARLY}/jaar of {P_LIFETIME} eenmalig. De prijzen zijn die van de Nederlandse App Store; in andere landen toont de App Store bij het afrekenen de prijs in je eigen valuta."
   - q: "Wat gebeurt er met knipsels ouder dan 30 dagen zonder Clippet Pro?"

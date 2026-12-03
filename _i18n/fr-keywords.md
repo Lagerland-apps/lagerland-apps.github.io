@@ -708,3 +708,20 @@ separate suggestions, and people type both. Search Console data is not included 
 | wanderwiki | wikipedia aléatoire | wikipedia au hasard; wikipedia article aléatoire |
 | xiangqiful | échecs chinois | xiangqi; comment jouer aux échecs chinois |
 | clippet | historique presse papier iphone | gestionnaire presse papier mac; application presse papier iphone |
+
+
+## Added 2026-12-03 (Clippet, OneHander and Sabres & Rails journal posts, comparisons and /for/offline-games/)
+
+| Page | Primary | Secondary |
+|---|---|---|
+| journal/iphone-clipboard-history | historique presse papier iphone | voir historique presse papier iphone; autoriser à coller iphone |
+| journal/clipboard-manager-passwords-privacy | gestionnaire presse papier sécurisé | historique presse papier mot de passe |
+| journal/mac-clipboard-history | historique presse papier mac | voir historique copier coller mac; coller sans mise en forme mac |
+| journal/watch-web-video-one-handed-iphone | regarder vidéo une main iphone | utiliser iphone d’une main; accès facile iphone |
+| journal/fullscreen-web-video-on-iphone | vidéo plein écran iphone safari | image dans l’image safari iphone |
+| journal/left-handed-iphone-settings | iphone gaucher | mode gaucher iphone; clavier gaucher iphone |
+| journal/why-railroads-mattered-in-the-civil-war | chemins de fer guerre de sécession | cravates de sherman |
+| journal/offline-strategy-games-iphone-no-ads | jeux de stratégie hors ligne iphone | jeu de stratégie tour par tour sans pub |
+| journal/fitting-a-whole-war-on-a-phone-screen | jeu de stratégie avec batailles en temps réel | |
+| for/offline-games | jeux hors ligne iphone sans pub | jeux pour l’avion iphone; jeux sans wifi iphone |
+| alternatives/* (12 new, no research; « alternative X » form) | paste presse-papiers; maccy iphone; pastebot iphone; raycast historique presse-papier; vidéo plein écran safari iphone; brave navigateur vidéo iphone; navigateur vidéo sans publicité; navigateur vidéo plein écran iphone; jeu comme risk iphone; jeu comme polytopia; jeu guerre de sécession hors ligne; jeu guerre de sécession tour par tour | |

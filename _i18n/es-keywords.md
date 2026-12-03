@@ -959,3 +959,20 @@ Unreleased and unlisted: these keywords are for when it goes live.
 | wanderwiki | wikipedia aleatoria | wikipedia aleatorio; wikipedia al azar; app wikipedia |
 | xiangqiful | ajedrez chino | xiangqi; ajedrez chino como se juega; ajedrez chino reglas |
 | clippet | historial portapapeles iphone | historial portapapeles mac; gestor de portapapeles mac; app portapapeles iphone |
+
+
+## Added 2026-12-03 (Clippet, OneHander and Sabres & Rails journal posts, comparisons and /for/offline-games/)
+
+| Page | Primary | Secondary |
+|---|---|---|
+| journal/iphone-clipboard-history | portapapeles iphone | portapapeles iphone donde esta; quitar permitir pegar iphone |
+| journal/clipboard-manager-passwords-privacy | gestor de portapapeles | |
+| journal/mac-clipboard-history | portapapeles mac | ver historial portapapeles mac; historial portapapeles mac atajo |
+| journal/watch-web-video-one-handed-iphone | usar iphone con una mano | facil alcance iphone; tocar atras iphone |
+| journal/fullscreen-web-video-on-iphone | video pantalla completa iphone | playsinline |
+| journal/left-handed-iphone-settings | configurar iphone para zurdos | teclado una mano iphone |
+| journal/why-railroads-mattered-in-the-civil-war | (no suggest demand) | corbatas de sherman; asedio de petersburg; batalla de chattanooga |
+| journal/offline-strategy-games-iphone-no-ads | juegos de estrategia para iphone sin internet | juegos de estrategia sin conexion; juegos de estrategia por turnos |
+| journal/fitting-a-whole-war-on-a-phone-screen | juego de estrategia para movil | |
+| for/offline-games | juegos sin conexion iphone | juegos sin conexion para el avion |
+| alternatives/* (12 new, not checked in Google suggest) | alternativa a paste; alternativa a maccy; alternativa a pastebot; raycast historial portapapeles; alternativa a safari para ver videos; alternativa a brave; alternativa a video lite; alternativa a yubepip; juegos como risk para iphone; juegos como polytopia; alternativa a war and peace civil war; alternativa a civil war 1863 | |

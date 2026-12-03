@@ -202,6 +202,9 @@ faq:
   - q: "Clippet è disponibile in italiano?"
     a: "Sì. L’interfaccia di Clippet è tradotta in 40 lingue, tra cui italiano, tedesco, francese, spagnolo, giapponese, cinese, arabo ed ebraico."
 
+related_journal:
+  anchor: "iPhone ha una cronologia degli appunti? Perché le app non salvano le copie in background e cosa funziona"
+
 enrichment:
   use_cases:
     - "Tenere una cronologia ricercabile degli appunti su iPhone, iPad e Mac, con testi, link, immagini, video, PDF, audio, file e codice"

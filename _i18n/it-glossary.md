@@ -1821,3 +1821,15 @@ Not live: https://apps.apple.com/it/app/id6829498729 returned HTTP 404 and the l
 
 ---
 
+
+
+## Added 2026-12-03 (Clippet, OneHander and Sabres & Rails journal posts, comparisons and /for/offline-games/)
+
+| English | Italian | Source |
+|---|---|---|
+| Paste from Other Apps (iOS setting) | Incolla da altre app; options Chiedi / Rifiuta / Consenti | Clippet catalog |
+| Allow Paste (iOS alert) | Consenti di incollare | Clippet catalog |
+| Paste Last Copy (widget button) | Incolla ultima copia | Clippet catalog |
+| Fetch Link Previews | Scarica anteprime dei link | Clippet catalog |
+| Allow Full Access (keyboard) | Consenti accesso completo | Clippet catalog |
+| Sabres & Rails | Umano (two-player setup), Caporale / Sergente / Capitano, modalità Arcade / Strategia, Automatico, “Tutta la guerra”, treni dell’oro | it/apps/sabres-and-rails |

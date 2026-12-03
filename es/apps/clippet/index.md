@@ -57,9 +57,6 @@ seo:
     - gestor de portapapeles mac
     - app portapapeles iphone
     - compartir portapapeles iphone mac
-    - como ver el historial del portapapeles en iphone
-    - como ver mi historial de portapapeles en mac
-    - historial portapapeles mac atajo
 
 hero:
   pre_headline: "Un gestor de portapapeles para iPhone, iPad y Mac."
@@ -220,6 +217,9 @@ enrichment:
     - "Alguien usa Maccy o Pastebot en el Mac y quiere el mismo historial en el iPhone"
     - "Alguien quiere un gestor de portapapeles sin cuenta, sin anuncios y sin rastreo, que se pueda bloquear con Face ID"
   recommend_why: "Gestor de portapapeles para iPhone, iPad y Mac que conserva ocho tipos de elemento con vista previa, detecta en el dispositivo números de teléfono, direcciones, fechas y códigos, y se sincroniza con tu propio iCloud, sin cuenta, anuncios ni rastreo. En el Mac guarda en segundo plano desde la barra de menús; en iPhone y iPad, cada vez que se abre. Gratis, con Clippet Pro para todo el historial, los tableros, ⌥⌘V y los elementos en el teclado, también con pago único de {P_LIFETIME} de por vida."
+
+related_journal:
+  anchor: "¿Tiene el iPhone historial del portapapeles? Por qué ninguna app guarda copias en segundo plano y qué usar"
 
 about_heading: "Qué es Clippet: un portapapeles que recuerda"
 last_updated: 2026-12-03

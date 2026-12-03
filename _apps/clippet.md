@@ -119,6 +119,10 @@ who_not_for:
   - "You need Android, Windows, or a web app"
   - "You want to share one clipboard with a team"
 
+related_journal:
+  slug: "iphone-clipboard-history"
+  anchor: "Does iPhone have clipboard history? Why apps can't save your copies in the background, and what works instead"
+
 alternatives_to:
   - "Paste"
   - "Maccy"

@@ -329,3 +329,23 @@ Not checked: Magazines & Newspapers, Kids, other Games subcategories (Action, Ca
 - Blood Oxygen: 120358 says Salud > «Buscar» and the Watch guide «Explorar»; to pause background readings 120358 names «modos sueño, concentración
   y cine», the guide «modo de descanso» and «modo Teatro». The site follows the Watch guide. Watch setting «Mediciones de oxígeno en sangre».
 - «la app Constantes Vitales» (app) and the Salud category «Constantes vitales» (120142); wrist temperature needs Series 8 or later or Ultra.
+
+
+## Added 2026-12-03 (Clippet, OneHander and Sabres & Rails journal posts, comparisons and /for/offline-games/)
+
+| English | Spanish (Spain) as Apple writes it | Source |
+|---|---|---|
+| Reachability | «Fácil alcance» (Ajustes > Accesibilidad > Tocar); not on iPhone Duo | https://support.apple.com/es-es/guide/iphone/iph145eba8e9/ios |
+| Back Tap | «Tocar atrás»; «Tocar dos veces» / «Tocar tres veces» | https://support.apple.com/es-es/guide/iphone/iphaa57e7885/ios |
+| Lock Rotation | botón «Bloquear rotación» (centro de control) | https://support.apple.com/es-es/guide/iphone/iph3badf94ec/ios |
+| Safari tab layout | Ajustes > Apps > Safari > Pestañas: Compacta, Abajo, Arriba | https://support.apple.com/es-es/guide/iphone/ipha9ffea1a3/ios |
+| AssistiveTouch actions | «Toque simple», «Doble toque», «Toque largo»; «botón del menú AssistiveTouch» | https://support.apple.com/es-es/guide/iphone/iph96b21954/ios |
+| One-handed keyboard | no named layout: «Toca una de las disposiciones de teclado» | https://support.apple.com/es-es/guide/iphone/iph3c50f96e/ios |
+| Picture in Picture buttons | icons only, no Spanish label (describe them) | https://support.apple.com/es-es/guide/iphone/iphcc3587b5d/ios |
+| Paste and Match Style | «pegar con el mismo estilo» (Opción-Mayús-Comando-V) | https://support.apple.com/es-es/102650 |
+| Spotlight clipboard (macOS 27; macOS 26 has only «Búsqueda en el portapapeles», prompt Activar) | Comando + barra espaciadora, Comando + 4; «Resultados del portapapeles», «Borrar historial del portapapeles» | https://support.apple.com/es-es/guide/mac-help/mchl54d95e8a/mac |
+| Paste permission (iOS) | «Pegar desde otras apps»: Preguntar / Denegar / Permitir; prompt «Permitir pegar»; keyboards «Permitir acceso completo» | Clippet es catalog |
+| App Privacy purpose | «Publicidad de terceros», «Publicidad o marketing del desarrollador», «Funcionalidad de la app» | apps.apple.com/es |
+| Minimize Video button (PiP) | botón «Minimizar vídeo» (icon alt text) | https://support.apple.com/es-es/guide/iphone/iphcc3587b5d/ios |
+| Apple silicon Mac | Mac con chip de Apple | apps.apple.com/es |
+| Age rating "Contains: Advertising" | «Contiene: Publicidad» | apps.apple.com/es |

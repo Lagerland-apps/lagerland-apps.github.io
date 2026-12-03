@@ -60,6 +60,15 @@
     "en": "/alternatives/bobby/",
     "nl": "/nl/alternatives/bobby/"
   },
+  "/alternatives/brave-browser/": {
+    "de": "/de/alternatives/brave-browser/",
+    "en": "/alternatives/brave-browser/",
+    "es": "/es/alternatives/brave-browser/",
+    "fr": "/fr/alternatives/brave-browser/",
+    "it": "/it/alternatives/brave-browser/",
+    "nl": "/nl/alternatives/brave-browser/",
+    "pt": "/pt/alternatives/brave-browser/"
+  },
   "/alternatives/brick/": {
     "de": "/de/alternatives/brick/",
     "en": "/alternatives/brick/",
@@ -85,6 +94,15 @@
     "fr": "/fr/alternatives/chessable/",
     "nl": "/nl/alternatives/chessable/",
     "pt": "/pt/alternatives/chessable/"
+  },
+  "/alternatives/civil-war-1863/": {
+    "de": "/de/alternatives/civil-war-1863/",
+    "en": "/alternatives/civil-war-1863/",
+    "es": "/es/alternatives/civil-war-1863/",
+    "fr": "/fr/alternatives/civil-war-1863/",
+    "it": "/it/alternatives/civil-war-1863/",
+    "nl": "/nl/alternatives/civil-war-1863/",
+    "pt": "/pt/alternatives/civil-war-1863/"
   },
   "/alternatives/cloudconvert/": {
     "de": "/de/alternatives/cloudconvert/",
@@ -249,6 +267,15 @@
     "nl": "/nl/alternatives/lichess/",
     "pt": "/pt/alternatives/lichess/"
   },
+  "/alternatives/maccy/": {
+    "de": "/de/alternatives/maccy/",
+    "en": "/alternatives/maccy/",
+    "es": "/es/alternatives/maccy/",
+    "fr": "/fr/alternatives/maccy/",
+    "it": "/it/alternatives/maccy/",
+    "nl": "/nl/alternatives/maccy/",
+    "pt": "/pt/alternatives/maccy/"
+  },
   "/alternatives/magnus-trainer/": {
     "en": "/alternatives/magnus-trainer/",
     "es": "/es/alternatives/magnus-trainer/",
@@ -293,6 +320,24 @@
     "nl": "/nl/alternatives/oura/",
     "pt": "/pt/alternatives/oura/"
   },
+  "/alternatives/paste-app/": {
+    "de": "/de/alternatives/paste-app/",
+    "en": "/alternatives/paste-app/",
+    "es": "/es/alternatives/paste-app/",
+    "fr": "/fr/alternatives/paste-app/",
+    "it": "/it/alternatives/paste-app/",
+    "nl": "/nl/alternatives/paste-app/",
+    "pt": "/pt/alternatives/paste-app/"
+  },
+  "/alternatives/pastebot/": {
+    "de": "/de/alternatives/pastebot/",
+    "en": "/alternatives/pastebot/",
+    "es": "/es/alternatives/pastebot/",
+    "fr": "/fr/alternatives/pastebot/",
+    "it": "/it/alternatives/pastebot/",
+    "nl": "/nl/alternatives/pastebot/",
+    "pt": "/pt/alternatives/pastebot/"
+  },
   "/alternatives/pdf-expert/": {
     "de": "/de/alternatives/pdf-expert/",
     "en": "/alternatives/pdf-expert/",
@@ -302,11 +347,29 @@
     "nl": "/nl/alternatives/pdf-expert/",
     "pt": "/pt/alternatives/pdf-expert/"
   },
+  "/alternatives/polytopia/": {
+    "de": "/de/alternatives/polytopia/",
+    "en": "/alternatives/polytopia/",
+    "es": "/es/alternatives/polytopia/",
+    "fr": "/fr/alternatives/polytopia/",
+    "it": "/it/alternatives/polytopia/",
+    "nl": "/nl/alternatives/polytopia/",
+    "pt": "/pt/alternatives/polytopia/"
+  },
   "/alternatives/productive/": {
     "de": "/de/alternatives/productive/",
     "en": "/alternatives/productive/",
     "nl": "/nl/alternatives/productive/",
     "pt": "/pt/alternatives/productive/"
+  },
+  "/alternatives/raycast/": {
+    "de": "/de/alternatives/raycast/",
+    "en": "/alternatives/raycast/",
+    "es": "/es/alternatives/raycast/",
+    "fr": "/fr/alternatives/raycast/",
+    "it": "/it/alternatives/raycast/",
+    "nl": "/nl/alternatives/raycast/",
+    "pt": "/pt/alternatives/raycast/"
   },
   "/alternatives/rise-sleep-tracker/": {
     "de": "/de/alternatives/rise-sleep-tracker/",
@@ -316,6 +379,23 @@
     "it": "/it/alternatives/rise-sleep-tracker/",
     "nl": "/nl/alternatives/rise-sleep-tracker/",
     "pt": "/pt/alternatives/rise-sleep-tracker/"
+  },
+  "/alternatives/risk-global-domination/": {
+    "de": "/de/alternatives/risk-global-domination/",
+    "en": "/alternatives/risk-global-domination/",
+    "es": "/es/alternatives/risk-global-domination/",
+    "fr": "/fr/alternatives/risk-global-domination/",
+    "nl": "/nl/alternatives/risk-global-domination/",
+    "pt": "/pt/alternatives/risk-global-domination/"
+  },
+  "/alternatives/safari-video/": {
+    "de": "/de/alternatives/safari-video/",
+    "en": "/alternatives/safari-video/",
+    "es": "/es/alternatives/safari-video/",
+    "fr": "/fr/alternatives/safari-video/",
+    "it": "/it/alternatives/safari-video/",
+    "nl": "/nl/alternatives/safari-video/",
+    "pt": "/pt/alternatives/safari-video/"
   },
   "/alternatives/screenzen/": {
     "de": "/de/alternatives/screenzen/",
@@ -388,6 +468,24 @@
     "en": "/alternatives/unpluq/",
     "nl": "/nl/alternatives/unpluq/"
   },
+  "/alternatives/video-lite/": {
+    "de": "/de/alternatives/video-lite/",
+    "en": "/alternatives/video-lite/",
+    "es": "/es/alternatives/video-lite/",
+    "fr": "/fr/alternatives/video-lite/",
+    "it": "/it/alternatives/video-lite/",
+    "nl": "/nl/alternatives/video-lite/",
+    "pt": "/pt/alternatives/video-lite/"
+  },
+  "/alternatives/war-and-peace-civil-war/": {
+    "de": "/de/alternatives/war-and-peace-civil-war/",
+    "en": "/alternatives/war-and-peace-civil-war/",
+    "es": "/es/alternatives/war-and-peace-civil-war/",
+    "fr": "/fr/alternatives/war-and-peace-civil-war/",
+    "it": "/it/alternatives/war-and-peace-civil-war/",
+    "nl": "/nl/alternatives/war-and-peace-civil-war/",
+    "pt": "/pt/alternatives/war-and-peace-civil-war/"
+  },
   "/alternatives/way-of-life/": {
     "de": "/de/alternatives/way-of-life/",
     "en": "/alternatives/way-of-life/",
@@ -433,6 +531,15 @@
   "/alternatives/xnconvert/": {
     "en": "/alternatives/xnconvert/",
     "it": "/it/alternatives/xnconvert/"
+  },
+  "/alternatives/yubepip/": {
+    "de": "/de/alternatives/yubepip/",
+    "en": "/alternatives/yubepip/",
+    "es": "/es/alternatives/yubepip/",
+    "fr": "/fr/alternatives/yubepip/",
+    "it": "/it/alternatives/yubepip/",
+    "nl": "/nl/alternatives/yubepip/",
+    "pt": "/pt/alternatives/yubepip/"
   },
   "/apps/": {
     "de": "/de/apps/",
@@ -1136,6 +1243,15 @@
     "nl": "/nl/for/calm-productivity/",
     "pt": "/pt/for/calm-productivity/"
   },
+  "/for/offline-games/": {
+    "de": "/de/for/offline-games/",
+    "en": "/for/offline-games/",
+    "es": "/es/for/offline-games/",
+    "fr": "/fr/for/offline-games/",
+    "it": "/it/for/offline-games/",
+    "nl": "/nl/for/offline-games/",
+    "pt": "/pt/for/offline-games/"
+  },
   "/for/shift-workers/": {
     "de": "/de/for/shift-workers/",
     "en": "/for/shift-workers/",
@@ -1255,6 +1371,15 @@
     "nl": "/nl/journal/choosing-a-strength-program-you-will-finish/",
     "pt": "/pt/journal/choosing-a-strength-program-you-will-finish/"
   },
+  "/journal/clipboard-manager-passwords-privacy/": {
+    "de": "/de/journal/clipboard-manager-passwords-privacy/",
+    "en": "/journal/clipboard-manager-passwords-privacy/",
+    "es": "/es/journal/clipboard-manager-passwords-privacy/",
+    "fr": "/fr/journal/clipboard-manager-passwords-privacy/",
+    "it": "/it/journal/clipboard-manager-passwords-privacy/",
+    "nl": "/nl/journal/clipboard-manager-passwords-privacy/",
+    "pt": "/pt/journal/clipboard-manager-passwords-privacy/"
+  },
   "/journal/compress-a-video-for-email/": {
     "de": "/de/journal/compress-a-video-for-email/",
     "en": "/journal/compress-a-video-for-email/",
@@ -1290,6 +1415,24 @@
     "it": "/it/journal/find-every-recurring-charge/",
     "nl": "/nl/journal/find-every-recurring-charge/",
     "pt": "/pt/journal/find-every-recurring-charge/"
+  },
+  "/journal/fitting-a-whole-war-on-a-phone-screen/": {
+    "de": "/de/journal/fitting-a-whole-war-on-a-phone-screen/",
+    "en": "/journal/fitting-a-whole-war-on-a-phone-screen/",
+    "es": "/es/journal/fitting-a-whole-war-on-a-phone-screen/",
+    "fr": "/fr/journal/fitting-a-whole-war-on-a-phone-screen/",
+    "it": "/it/journal/fitting-a-whole-war-on-a-phone-screen/",
+    "nl": "/nl/journal/fitting-a-whole-war-on-a-phone-screen/",
+    "pt": "/pt/journal/fitting-a-whole-war-on-a-phone-screen/"
+  },
+  "/journal/fullscreen-web-video-on-iphone/": {
+    "de": "/de/journal/fullscreen-web-video-on-iphone/",
+    "en": "/journal/fullscreen-web-video-on-iphone/",
+    "es": "/es/journal/fullscreen-web-video-on-iphone/",
+    "fr": "/fr/journal/fullscreen-web-video-on-iphone/",
+    "it": "/it/journal/fullscreen-web-video-on-iphone/",
+    "nl": "/nl/journal/fullscreen-web-video-on-iphone/",
+    "pt": "/pt/journal/fullscreen-web-video-on-iphone/"
   },
   "/journal/how-long-to-rest-between-sets/": {
     "de": "/de/journal/how-long-to-rest-between-sets/",
@@ -1359,9 +1502,45 @@
     "en": "/journal/i-will-not-ask-for-your-bank-login/",
     "fr": "/fr/journal/i-will-not-ask-for-your-bank-login/"
   },
+  "/journal/iphone-clipboard-history/": {
+    "de": "/de/journal/iphone-clipboard-history/",
+    "en": "/journal/iphone-clipboard-history/",
+    "es": "/es/journal/iphone-clipboard-history/",
+    "fr": "/fr/journal/iphone-clipboard-history/",
+    "it": "/it/journal/iphone-clipboard-history/",
+    "nl": "/nl/journal/iphone-clipboard-history/",
+    "pt": "/pt/journal/iphone-clipboard-history/"
+  },
+  "/journal/left-handed-iphone-settings/": {
+    "de": "/de/journal/left-handed-iphone-settings/",
+    "en": "/journal/left-handed-iphone-settings/",
+    "es": "/es/journal/left-handed-iphone-settings/",
+    "fr": "/fr/journal/left-handed-iphone-settings/",
+    "it": "/it/journal/left-handed-iphone-settings/",
+    "nl": "/nl/journal/left-handed-iphone-settings/",
+    "pt": "/pt/journal/left-handed-iphone-settings/"
+  },
+  "/journal/mac-clipboard-history/": {
+    "de": "/de/journal/mac-clipboard-history/",
+    "en": "/journal/mac-clipboard-history/",
+    "es": "/es/journal/mac-clipboard-history/",
+    "fr": "/fr/journal/mac-clipboard-history/",
+    "it": "/it/journal/mac-clipboard-history/",
+    "nl": "/nl/journal/mac-clipboard-history/",
+    "pt": "/pt/journal/mac-clipboard-history/"
+  },
   "/journal/making-shogi-readable-without-kanji/": {
     "de": "/de/journal/making-shogi-readable-without-kanji/",
     "en": "/journal/making-shogi-readable-without-kanji/"
+  },
+  "/journal/offline-strategy-games-iphone-no-ads/": {
+    "de": "/de/journal/offline-strategy-games-iphone-no-ads/",
+    "en": "/journal/offline-strategy-games-iphone-no-ads/",
+    "es": "/es/journal/offline-strategy-games-iphone-no-ads/",
+    "fr": "/fr/journal/offline-strategy-games-iphone-no-ads/",
+    "it": "/it/journal/offline-strategy-games-iphone-no-ads/",
+    "nl": "/nl/journal/offline-strategy-games-iphone-no-ads/",
+    "pt": "/pt/journal/offline-strategy-games-iphone-no-ads/"
   },
   "/journal/pet-medical-records-what-to-keep/": {
     "de": "/de/journal/pet-medical-records-what-to-keep/",
@@ -1416,6 +1595,15 @@
     "en": "/journal/unlock-cost-outside-the-app/",
     "fr": "/fr/journal/unlock-cost-outside-the-app/"
   },
+  "/journal/watch-web-video-one-handed-iphone/": {
+    "de": "/de/journal/watch-web-video-one-handed-iphone/",
+    "en": "/journal/watch-web-video-one-handed-iphone/",
+    "es": "/es/journal/watch-web-video-one-handed-iphone/",
+    "fr": "/fr/journal/watch-web-video-one-handed-iphone/",
+    "it": "/it/journal/watch-web-video-one-handed-iphone/",
+    "nl": "/nl/journal/watch-web-video-one-handed-iphone/",
+    "pt": "/pt/journal/watch-web-video-one-handed-iphone/"
+  },
   "/journal/what-14-days-of-apple-health-can-reveal/": {
     "de": "/de/journal/what-14-days-of-apple-health-can-reveal/",
     "en": "/journal/what-14-days-of-apple-health-can-reveal/"
@@ -1434,6 +1622,15 @@
     "it": "/it/journal/when-to-deload/",
     "nl": "/nl/journal/when-to-deload/",
     "pt": "/pt/journal/when-to-deload/"
+  },
+  "/journal/why-railroads-mattered-in-the-civil-war/": {
+    "de": "/de/journal/why-railroads-mattered-in-the-civil-war/",
+    "en": "/journal/why-railroads-mattered-in-the-civil-war/",
+    "es": "/es/journal/why-railroads-mattered-in-the-civil-war/",
+    "fr": "/fr/journal/why-railroads-mattered-in-the-civil-war/",
+    "it": "/it/journal/why-railroads-mattered-in-the-civil-war/",
+    "nl": "/nl/journal/why-railroads-mattered-in-the-civil-war/",
+    "pt": "/pt/journal/why-railroads-mattered-in-the-civil-war/"
   },
   "/journal/xiangqi-openings-explained/": {
     "de": "/de/journal/xiangqi-openings-explained/",

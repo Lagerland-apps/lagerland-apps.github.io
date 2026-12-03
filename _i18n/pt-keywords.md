@@ -1020,3 +1020,32 @@ Unreleased and unlisted: these keywords are for when it goes live.
 - **Shogiful vs Xiangqiful:** both use "xadrez japonês" and "xadrez chinês" (different heads), but G returns
   `xiangqi vs shogi` and `xiangqi or shogi`; link the two pages to each other.
 - **Soon vs Taskful Day:** no overlap (`contador de dias` vs `lista de tarefas`).
+
+
+## Added 2026-12-03 (Clippet, OneHander and Sabres & Rails journal posts, comparisons and /for/offline-games/)
+
+| Page | Primary | Secondary |
+|---|---|---|
+| journal/iphone-clipboard-history | área de transferência iphone | histórico; ver; onde fica; permitir colar iphone |
+| journal/clipboard-manager-passwords-privacy | gestor da área de transferência seguro | (no Google suggest demand) |
+| journal/mac-clipboard-history | área de transferência mac | histórico; atalho; ver; limpar |
+| journal/watch-web-video-one-handed-iphone | usar iphone com uma mão | iphone modo uma mão |
+| journal/fullscreen-web-video-on-iphone | vídeo em ecrã inteiro iphone | picture in picture iphone |
+| journal/left-handed-iphone-settings | iphone para canhotos | modo canhoto iphone |
+| journal/why-railroads-mattered-in-the-civil-war | caminhos de ferro guerra civil americana | (no suggest demand) |
+| journal/offline-strategy-games-iphone-no-ads | jogos de estratégia offline iphone | jogos de estrategia offline para ios |
+| journal/fitting-a-whole-war-on-a-phone-screen | jogo guerra civil americana iphone | |
+| for/offline-games | jogos offline sem anúncios | jogos para jogar no avião sem internet |
+
+| alternatives/paste-app | paste app | paste app mac; paste app ios («alternativa ao paste» returns pastebin/pastry) |
+| alternatives/maccy | maccy | maccy iphone; maccy app |
+| alternatives/pastebot | pastebot | pastebot 3; pastebot ios |
+| alternatives/raycast | raycast clipboard history | raycast clipboard sync |
+| alternatives/safari-video | alternativa a safari para iphone | alternativa safari |
+| alternatives/brave-browser | brave browser | brave playlist ios; navegador iphone com adblock |
+| alternatives/video-lite | video lite app | video lite |
+| alternatives/yubepip | yubepip | yubepip app |
+| alternatives/risk-global-domination | jogos risk | risk global domination («risk jogo de tabuleiro» = board game) |
+| alternatives/polytopia | polytopia | the battle of polytopia |
+| alternatives/war-and-peace-civil-war | war and peace civil war | war and peace jogo |
+| alternatives/civil-war-1863 | civil war 1863 | civil war 1863 game |

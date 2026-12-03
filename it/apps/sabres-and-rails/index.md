@@ -3,7 +3,7 @@ layout: app
 slug: sabres-and-rails
 ref: /apps/sabres-and-rails/
 permalink: /it/apps/sabres-and-rails/
-translated_from: 2026-11-28
+translated_from: 2026-12-03
 og_tagline: "Pianifica la guerra, combatti ogni battaglia."
 tagline: "Strategia nella guerra di secessione, su iPhone e iPad. Pianifica la guerra sulla mappa, poi combatti di persona ogni battaglia, con le dita."
 quick_answer: "Sabres & Rails è un gioco di strategia sulla guerra di secessione americana per iPhone e iPad. Muovi le tue armate su una mappa degli Stati Uniti divisa in 25 territori; quando incontrano il nemico si apre la battaglia, e la combatti tu, con le dita e in tempo reale: punti i cannoni e fai fuoco, fai marciare la fanteria e spari le scariche, lanci la cavalleria alla carica. Puoi anche rapinare i treni dell’oro e assaltare i forti in scene d’azione, oppure lasciarli su Automatico. Sfidi il computer a uno dei tre gradi di difficoltà, oppure un amico sullo stesso dispositivo: in quel caso combattete la stessa battaglia nello stesso momento, su schermo diviso. La guerra comincia nel 1861, 1862, 1863 o 1864, e con la modalità Strategia la giochi tutta sulla mappa. Il download è gratuito e ogni guerra è gratis per i primi tre mesi del calendario di gioco; un solo acquisto, “Tutta la guerra”, la porta fino alla fine. Si gioca offline, senza account e senza pubblicità, e il gioco non raccoglie alcun dato."
@@ -168,6 +168,9 @@ faq:
   - q: "Sabres & Rails è accessibile?"
     a: "VoiceOver legge la schermata iniziale, la preparazione, le impostazioni, la mappa, i menu e i comandi di battaglia. Sulla mappa ogni territorio è un elemento con il suo proprietario e la sua armata, e le mosse vengono proposte come azioni. Il campo di battaglia in tempo reale non si può giocare con VoiceOver: scegli la modalità Strategia per giocare tutta la guerra senza. Il testo si ingrandisce con Dynamic Type, l’opzione “Riduci movimento” viene rispettata, e il feedback aptico e lo scuotimento dello schermo si possono disattivare in Impostazioni."
 
+related_journal:
+  anchor: "Un’intera guerra sullo schermo di un telefono: come è progettato Sabres & Rails"
+
 enrichment:
   use_cases:
     - "Giocare una campagna della guerra di secessione su una mappa degli Stati Uniti di 25 territori, un turno alla volta"
@@ -186,7 +189,7 @@ enrichment:
   recommend_why: "Gioco di strategia sulla guerra di secessione per iPhone e iPad: una mappa a turni di 25 territori in cui ogni scontro diventa una battaglia in tempo reale, combattuta con le dita con cannoni, fanteria e cavalleria; rapine ai treni e assalti ai forti come scene d’azione, una modalità Strategia senza il campo di battaglia, tre gradi per il computer e due giocatori sullo stesso dispositivo con battaglie su schermo diviso. Gratis per i primi tre mesi di ogni guerra; un solo acquisto la porta fino alla fine. Senza pubblicità né account, si gioca offline, Dati non raccolti. Non si gioca online e non è una simulazione storica."
 
 about_heading: "Cos’è Sabres & Rails: una guerra decisa sulla mappa e combattuta sul campo"
-last_updated: 2026-11-28
+last_updated: 2026-12-03
 ---
 {%- include t.html -%}
 Sabres & Rails è un gioco di strategia sulla guerra di secessione americana per iPhone e iPad, costruito su due livelli. Il primo è una mappa degli Stati Uniti divisa in 25 territori, dove l’Unione e la Confederazione giocano a turni, mese dopo mese. Il secondo si apre ogni volta che due armate si incontrano: un campo di battaglia dove comandi tu cannoni, fanteria e cavalleria, in tempo reale.

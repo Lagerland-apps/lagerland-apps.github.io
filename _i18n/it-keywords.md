@@ -775,3 +775,37 @@ Search Console data is not included.
   document; the page must say Pawza keeps the digital record and does not replace the official one.
 - **Observa:** write "(SDNN)" in the HRV explanation; `hrv rmssd valori normali` (G) is a suggest the page must not
   chase.
+
+
+## Added 2026-12-03 (Clippet, OneHander and Sabres & Rails journal posts, comparisons and /for/offline-games/)
+
+| Page | Primary | Secondary |
+|---|---|---|
+| journal/iphone-clipboard-history | cronologia appunti iphone | cronologia appunti copiati iphone; cronologia copia e incolla iphone; incolla da altre app iphone |
+| journal/clipboard-manager-passwords-privacy | password copiata negli appunti | come copiare e incollare una password; appunti privacy |
+| journal/mac-clipboard-history | cronologia appunti mac | cronologia copia e incolla mac; appunti mac dove sono; incolla e mantieni lo stile |
+| journal/watch-web-video-one-handed-iphone | iphone con una mano | usare iphone con una mano; accesso facilitato iphone; barra safari in basso; tocco posteriore iphone |
+| journal/fullscreen-web-video-on-iphone | video a schermo intero su iphone | schermo intero safari iphone; picture in picture iphone |
+| journal/left-handed-iphone-settings | iphone per mancini | impostazioni iphone per mancini; spostare tastiera a sinistra iphone; tastiera a una mano iphone |
+| journal/why-railroads-mattered-in-the-civil-war | guerra di secessione americana | guerra civile americana; battaglia di chickamauga (no demand for «ferrovie» phrasings) |
+| journal/offline-strategy-games-iphone-no-ads | giochi di strategia offline | giochi strategia offline ios; migliori giochi di strategia iphone; giochi di guerra offline |
+| journal/fitting-a-whole-war-on-a-phone-screen | miglior gioco di strategia mobile | giochi per due sullo stesso telefono |
+| for/offline-games | giochi offline senza pubblicità | giochi offline iphone; giochi iphone offline per aereo; giochi senza internet iphone |
+
+
+## Added 2026-12-03: comparison pages (Google suggest hl=it gl=it)
+
+| Page | Primary | Secondary |
+|---|---|---|
+| paste-app (Clippet) | paste app alternative | paste alternative mac; paste app ios (Italians search in English; «alternativa a paste» returns pastebin/pastry) |
+| maccy (Clippet) | maccy alternative | maccy app; maccy free |
+| pastebot (Clippet) | pastebot alternative | pastebot 3; pastebot vs paste |
+| raycast (Clippet) | raycast clipboard history | raycast clipboard ios; raycast clipboard sync |
+| safari-video (OneHander) | alternativa a safari per iphone | video safari iphone; schermo intero safari iphone |
+| brave-browser (OneHander) | alternativa a brave browser | brave iphone; brave iphone play in background |
+| video-lite (OneHander) | video lite alternative | video lite app iphone (bare «video lite» is Italian TV clips) |
+| yubepip (OneHander) | yubepip | yubepip app; pip browser ios |
+| polytopia (Sabres & Rails) | giochi simili a polytopia | polytopia alternative; the battle of polytopia |
+| war-and-peace-civil-war (Sabres & Rails) | war and peace civil war | war and peace gioco |
+| civil-war-1863 (Sabres & Rails) | civil war 1863 game | gioco sulla guerra civile americana |
+| risk-global-domination | (no Italian page: RISK: Global Domination is not sold on the Italian App Store, checked 2026-12-03) | |

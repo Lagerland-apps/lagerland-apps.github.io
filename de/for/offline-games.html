@@ -1,0 +1,123 @@
+---
+layout: default
+ref: /for/offline-games/
+permalink: /de/for/offline-games/
+translated_from: 2026-12-03
+title: "Offline-Spiele ohne Werbung"
+quick_answer: "Strategie- und Puzzlespiele, die du auf iPhone und iPad offline und ohne Werbung spielst, macht Lagerland Apps sechs. Sabres & Rails ist ein Strategiespiel zum Amerikanischen Bürgerkrieg, in dem du jede Schlacht selbst per Touch schlägst, allein oder mit einem Freund am selben Gerät. Chessful, Shogiful und Xiangqiful bringen dir Schach, Shogi und chinesisches Schach (Xiangqi) bei, mit einer Engine auf deinem Gerät, die jede Partie auswertet; alle drei laufen auch auf dem Mac. Tare ist ein Logikrätsel ohne Worte mit hängenden Waagen, bei dem jedes Level genau eine Lösung hat, und Millrace ist ein Kachel-Puzzle mit einer bewiesenen kürzesten Lösung für jedes Level. Jedes davon ist ein kostenloser Download mit einem echten kostenlosen Teil, braucht kein Konto und zeigt keine Werbung."
+seo:
+  title: "Offline-Spiele ohne Werbung für iPhone und iPad"
+  description: "Sechs Strategie- und Puzzlespiele offline, ohne Werbung und ohne Konto: ein Spiel zum Bürgerkrieg, Apps für Schach, Shogi und Xiangqi und zwei Logikrätsel."
+  keywords:
+    - offline spiele iphone
+    - offline spiele iphone ohne werbung
+    - spiele ohne werbung offline
+    - strategiespiele iphone offline
+    - offline puzzle spiele iphone
+    - spiele für flugzeug handy
+    - spiele ohne internet iphone
+last_updated: 2026-12-03
+---
+{%- include t.html -%}
+{%- assign slugs = "sabres-and-rails,chessful,shogiful,xiangqiful,tare,millrace" | split: "," -%}
+{%- assign apps_for = '' | split: '' -%}
+{%- for slug in slugs -%}{%- assign m = site.apps | where: "slug", slug | first -%}{%- if m and m.status == "live" -%}{%- assign apps_for = apps_for | push: m -%}{%- endif -%}{%- endfor -%}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "{{ site.url }}/de/for/offline-games/#webpage",
+  "url": "{{ site.url }}/de/for/offline-games/",
+  "name": {{ page.seo.title | jsonify }},
+  "description": {{ page.seo.description | jsonify }},
+  "isPartOf": { "@id": "{{ site.url }}/de/#website" },
+  "about": { "@id": "{{ site.url }}/#organization" },
+  "inLanguage": "de",
+  "audience": { "@type": "PeopleAudience", "audienceType": "Spielerinnen und Spieler, die Strategie- und Puzzlespiele offline und ohne Werbung suchen" },
+  "breadcrumb": {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Lagerland Apps", "item": "{{ site.url }}/de/" },
+      { "@type": "ListItem", "position": 2, "name": "Offline-Spiele", "item": "{{ site.url }}/de/for/offline-games/" }
+    ]
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "de",
+  "mainEntity": [
+    { "@type": "Question", "name": "Welche guten Offline-Spiele ohne Werbung gibt es fürs iPhone?", "acceptedAnswer": { "@type": "Answer", "text": "Lagerland Apps macht sechs, und keines davon zeigt Werbung. Nimm Sabres & Rails für ein Strategiespiel zum Bürgerkrieg mit Schlachten, die du per Touch schlägst, Chessful, Shogiful oder Xiangqiful, um Schach, Shogi oder Xiangqi gegen eine Engine auf deinem Gerät zu lernen und zu spielen, und Tare oder Millrace für ein Logikrätsel, bei dem jedes Level eine bewiesene Lösung hat. Alle sechs laufen auf iPhone und iPad und spielen sich ohne Internetverbindung." } },
+    { "@type": "Question", "name": "Welche dieser Spiele können zwei Leute an einem Gerät spielen?", "acceptedAnswer": { "@type": "Answer", "text": "Sabres & Rails ist genau dafür gemacht. Zwei Spieler sind auf der Karte abwechselnd am Zug, auf einem iPhone oder iPad, und treffen ihre Armeen aufeinander, kämpfen beide gleichzeitig dieselbe Schlacht auf geteiltem Bildschirm. Einen Online-Modus hat keines der sechs Spiele." } },
+    { "@type": "Question", "name": "Funktionieren diese Spiele ohne WLAN, zum Beispiel im Flugzeug?", "acceptedAnswer": { "@type": "Answer", "text": "Ja. Sabres & Rails, Chessful, Xiangqiful, Tare und Millrace haben ihre Level, Engines und Spielstände auf dem Gerät und brauchen zum Spielen keine Verbindung. Auch Shogiful läuft offline, sobald der App Store nach der Installation die Datei mit dem neuronalen Netz seiner Engine geladen hat. Kaufen und Wiederherstellen laufen über Apple und brauchen eine Verbindung." } },
+    { "@type": "Question", "name": "Sind diese Spiele kostenlos?", "acceptedAnswer": { "@type": "Answer", "text": "Jedes ist ein kostenloser Download mit einem echten kostenlosen Teil. In Sabres & Rails ist jeder Krieg für seine ersten drei Monate im Spielkalender kostenlos, und ein Kauf für {P_IAP:The Whole War@sabres-and-rails} spielt ihn bis zum Ende. Chessful, Shogiful und Xiangqiful sind kostenlos, mit Tageslimits für Analysen, Aufgaben und Coach-Hinweise, und Pro (Chessful) oder Premium (Shogiful, Xiangqiful) gibt es als Abo oder als Einmalkauf. Bei Tare sind die ersten 20 Level kostenlos, und ein Kauf für {P_IAP:Tare Full Access@tare} öffnet die übrigen 180. Bei Millrace ist die ganze Kampagne kostenlos, dazu gibt es freiwillige Theme-Pakete und Rückgängig-Pakete." } },
+    { "@type": "Question", "name": "Erfassen diese Spiele Daten oder brauchen sie ein Konto?", "acceptedAnswer": { "@type": "Answer", "text": "Keines der sechs braucht ein Konto oder zeigt Werbung, und keines enthält Analyse- oder Werbe-SDKs von Drittanbietern. Deine Partien, dein Fortschritt und deine Spielstände bleiben auf dem Gerät, auf dem du spielst. Was jede App genau tut, steht in ihrer Datenschutzerklärung und auf der Seite zur App-Tracking-Transparenz." } }
+  ]
+}
+</script>
+
+<section class="hero hero--home">
+  <div class="hero-left reveal">
+    <p class="overline">Für alle, die das Spiel wollen und sonst nichts</p>
+    <h1 class="h1">Strategie- und Puzzlespiele offline,<br><span class="gradient-text">ohne Werbung zwischen den Zügen.</span></h1>
+    <p class="lead">Viele kostenlose Spiele halten alle paar Minuten für eine Werbung an, verlangen ein Konto oder starten nur mit Verbindung. Diese sechs laufen im Flugzeug, behalten deine Spielstände auf dem Gerät und lassen dich einen echten Teil jedes Spiels ausprobieren, bevor du etwas bezahlst.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="#stack">Die Spiele ansehen</a>
+      <a class="btn btn-secondary" href="#faq">Häufige Fragen</a>
+    </div>
+  </div>
+</section>
+
+{% include quick-answer.html %}
+
+<section class="section reveal">
+  <h2 class="h2">Was macht ein gutes Offline-Spiel aus?</h2>
+  <p class="lead">Es startet, wenn du es öffnest, mit oder ohne Netz. Seine Level, seine Engine und seine Spielstände liegen auf deinem Gerät, ein Flug oder ein Funkloch ändert also nichts.</p>
+  <p class="lead">Außerdem sagt es klar, was kostenlos ist und was Geld kostet. Jedes dieser Spiele hat einen kostenlosen Teil, den du so lange spielen kannst, wie du willst, und der bezahlte Teil ist ein klarer Kauf oder ein freiwilliges Upgrade.</p>
+  <p class="lead">Du suchst auch Strategiespiele anderer Studios? Der Beitrag <a href="{% include l.html url="/journal/offline-strategy-games-iphone-no-ads/" %}"{% if l_en %} hreflang="en"{% endif %}>Rundenbasierte Strategiespiele fürs iPhone, offline und ohne Werbung{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a> vergleicht sechs, mit dem, was jedes kostet, und einem Test, mit dem du jedes Spiel vor einem Flug prüfst.</p>
+</section>
+
+<section id="stack" class="section--lg reveal">
+  <div class="section-center">
+    <p class="overline">Die Spiele</p>
+    <h2 class="h2">Die sechs Spiele</h2>
+  </div>
+  <div class="grid grid-2 stagger">
+    {%- for app in apps_for -%}{% include app-card.html app=app %}{%- endfor -%}
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">Mit welchem Spiel fängst du an?</h2>
+  <div class="grid grid-2 stagger">
+    <div class="card"><div class="card-title">Sabres &amp; Rails → ein Krieg, den du Schlacht für Schlacht befehligst</div><div class="card-text">Zieh die Armeen der Union oder der Konföderation über eine Karte der Vereinigten Staaten mit 25 Gebieten. Treffen Armeen aufeinander, richtest du die Kanonen aus, lässt die Infanterie marschieren und schickst die Kavallerie zum Angriff, per Touch und in Echtzeit. Spiel gegen den Computer in drei Dienstgraden oder gegen einen Freund am selben Gerät, auf geteiltem Bildschirm. Jeder Krieg ist für seine ersten drei Monate im Spielkalender kostenlos. Vergleich es mit <a href="{% include l.html url="/alternatives/risk-global-domination/" %}"{% if l_en %} hreflang="en"{% endif %}>RISK: Global Domination{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a> oder <a href="{% include l.html url="/alternatives/polytopia/" %}"{% if l_en %} hreflang="en"{% endif %}>The Battle of Polytopia{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>, oder lies, <a href="{% include l.html url="/journal/fitting-a-whole-war-on-a-phone-screen/" %}"{% if l_en %} hreflang="en"{% endif %}>wie es einen ganzen Krieg auf einen Handybildschirm bringt{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>.</div></div>
+    <div class="card"><div class="card-title">Chessful, Shogiful, Xiangqiful → ein klassisches Brettspiel lernen</div><div class="card-text">Jede der drei Apps bringt dir ihr Spiel vom ersten Zug an bei, spielt mit 40 Engine-Gegnern gegen dich und wertet jede Partie auf deinem Gerät aus: Sie erklärt jeden Fehler und macht Training daraus. Chessful ist Schach, Shogiful ist Shogi, auf Wunsch mit Steinen ohne Kanji, und Xiangqiful ist chinesisches Schach mit Figuren im westlichen Stil. Alle drei laufen auf iPhone, iPad und Mac.</div></div>
+    <div class="card"><div class="card-title">Tare → ein Rätsel ohne Worte mit einer einzigen Regel</div><div class="card-text">Häng Gewichte an ein gemaltes Mobile, bis jeder Balken im Gleichgewicht ist, und erschließ die verdeckten Gewichte aus Bildkarten. Bei allen 200 Leveln ist geprüft, dass sie genau eine Lösung haben, und es gibt weder Timer noch Leben. Die ersten 20 Level sind kostenlos.</div></div>
+    <div class="card"><div class="card-title">Millrace → ein Kachel-Puzzle, das du perfekt lösen kannst</div><div class="card-text">Jedes der 64 Level gibt dir ein festes Spielfeld, eine feste Warteschlange ankommender Kacheln und ein Zuglimit, und ein Solver hat die kürzeste Lösung bewiesen, du siehst also, wie nah du an die perfekte Lösung herangekommen bist. Die Kampagne, Freies Spiel und die Tagesherausforderung sind kostenlos.</div></div>
+  </div>
+</section>
+
+<section id="faq" class="section reveal">
+  <div class="section-center"><p class="overline">Fragen</p><h2 class="h2">Häufige Fragen</h2></div>
+  <div class="faq">
+    <details class="faq-item" open><summary>Welche guten Offline-Spiele ohne Werbung gibt es fürs iPhone?</summary><div class="faq-a">Lagerland Apps macht sechs, und keines davon zeigt Werbung. Nimm Sabres &amp; Rails für ein Strategiespiel zum Bürgerkrieg mit Schlachten, die du per Touch schlägst, Chessful, Shogiful oder Xiangqiful, um Schach, Shogi oder Xiangqi gegen eine Engine auf deinem Gerät zu lernen und zu spielen, und Tare oder Millrace für ein Logikrätsel, bei dem jedes Level eine bewiesene Lösung hat. Alle sechs laufen auf iPhone und iPad und spielen sich ohne Internetverbindung.</div></details>
+    <details class="faq-item"><summary>Welche dieser Spiele können zwei Leute an einem Gerät spielen?</summary><div class="faq-a">Sabres &amp; Rails ist genau dafür gemacht. Zwei Spieler sind auf der Karte abwechselnd am Zug, auf einem iPhone oder iPad, und treffen ihre Armeen aufeinander, kämpfen beide gleichzeitig dieselbe Schlacht auf geteiltem Bildschirm. Einen Online-Modus hat keines der sechs Spiele.</div></details>
+    <details class="faq-item"><summary>Funktionieren diese Spiele ohne WLAN, zum Beispiel im Flugzeug?</summary><div class="faq-a">Ja. Sabres &amp; Rails, Chessful, Xiangqiful, Tare und Millrace haben ihre Level, Engines und Spielstände auf dem Gerät und brauchen zum Spielen keine Verbindung. Auch Shogiful läuft offline, sobald der App Store nach der Installation die Datei mit dem neuronalen Netz seiner Engine geladen hat. Kaufen und Wiederherstellen laufen über Apple und brauchen eine Verbindung.</div></details>
+    <details class="faq-item"><summary>Sind diese Spiele kostenlos?</summary><div class="faq-a">Jedes ist ein kostenloser Download mit einem echten kostenlosen Teil. In Sabres &amp; Rails ist jeder Krieg für seine ersten drei Monate im Spielkalender kostenlos, und ein Kauf für {P_IAP:The Whole War@sabres-and-rails} spielt ihn bis zum Ende. Chessful, Shogiful und Xiangqiful sind kostenlos, mit Tageslimits für Analysen, Aufgaben und Coach-Hinweise, und Pro (Chessful) oder Premium (Shogiful, Xiangqiful) gibt es als Abo oder als Einmalkauf. Bei Tare sind die ersten 20 Level kostenlos, und ein Kauf für {P_IAP:Tare Full Access@tare} öffnet die übrigen 180. Bei Millrace ist die ganze Kampagne kostenlos, dazu gibt es freiwillige Theme-Pakete und Rückgängig-Pakete.</div></details>
+    <details class="faq-item"><summary>Erfassen diese Spiele Daten oder brauchen sie ein Konto?</summary><div class="faq-a">Keines der sechs braucht ein Konto oder zeigt Werbung, und keines enthält Analyse- oder Werbe-SDKs von Drittanbietern. Deine Partien, dein Fortschritt und deine Spielstände bleiben auf dem Gerät, auf dem du spielst. Was jede App genau tut, steht in ihrer Datenschutzerklärung und auf der <a href="{% include l.html url="/transparency/" %}"{% if l_en %} hreflang="en"{% endif %}>Seite zur App-Tracking-Transparenz{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>.</div></details>
+  </div>
+</section>
+
+<section class="cta-section reveal">
+  <p class="overline">Hier anfangen</p>
+  <h2 class="h2">Fang mit Sabres &amp; Rails an</h2>
+  <p class="lead">Es ist das neueste der sechs Spiele. Jeder Krieg ist für seine ersten drei Monate kostenlos, mit einem Freund am selben Gerät oder gegen den Computer.</p>
+  <div class="actions">
+    <a class="btn btn-primary" href="{% include l.html url="/apps/sabres-and-rails/" %}"{% if l_en %} hreflang="en"{% endif %}>Mehr über Sabres &amp; Rails{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+    <a class="btn btn-secondary" href="{% include l.html url="/apps/" %}"{% if l_en %} hreflang="en"{% endif %}>Alle Apps ansehen{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>

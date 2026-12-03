@@ -3,7 +3,7 @@ layout: app
 slug: sabres-and-rails
 ref: /apps/sabres-and-rails/
 permalink: /nl/apps/sabres-and-rails/
-translated_from: 2026-11-28
+translated_from: 2026-12-03
 og_tagline: "Plan de oorlog. Vecht elke veldslag zelf uit."
 tagline: "Strategie in de Amerikaanse Burgeroorlog, voor iPhone en iPad. Plan de oorlog op de kaart en vecht daarna elke veldslag zelf uit, met je vingers."
 
@@ -78,6 +78,9 @@ who_not_for:
   - "Je wilt een historische simulatie. De kaart, de startjaren en de regels zijn een spelversie van de oorlog"
   - "Je speelt op een Mac, op Android of op een iPad in Split View. Sabres & Rails draait schermvullend in de liggende stand op iPhone en iPad met iOS 26 of nieuwer"
   - "Je speelt met VoiceOver en wilt de veldslagen in realtime spelen. VoiceOver leest de kaart, de menu’s en de besturing van de veldslag voor, maar het slagveld zelf niet; met de Strategie-modus speel je de oorlog zonder dat slagveld"
+
+related_journal:
+  anchor: "Een hele oorlog op een telefoonscherm: zo is Sabres & Rails ontworpen"
 
 value_points:
   - title: "Elke veldslag vecht je zelf uit"
@@ -170,7 +173,7 @@ founder:
     - "VoiceOver op de kaart en in de menu’s, Dynamic Type en ondersteuning voor ‘Verminderde beweging’"
 
 about_heading: "Wat Sabres & Rails is: een oorlog op de kaart, uitgevochten op het slagveld"
-last_updated: 2026-11-28
+last_updated: 2026-12-03
 ---
 {%- include t.html -%}
 Sabres & Rails is een strategiegame over de Amerikaanse Burgeroorlog voor iPhone en iPad, in twee lagen. De eerste is een kaart van de Verenigde Staten, verdeeld in 25 gebieden, waarop de Unie en de Confederatie maand voor maand om de beurt aan zet zijn. De tweede opent zodra twee legers elkaar treffen: een slagveld waarop je de kanonnen, de infanterie en de cavalerie zelf aanvoert, in realtime.

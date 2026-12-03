@@ -3,7 +3,7 @@ layout: app
 slug: sabres-and-rails
 ref: /apps/sabres-and-rails/
 permalink: /fr/apps/sabres-and-rails/
-translated_from: 2026-11-28
+translated_from: 2026-12-03
 og_tagline: "Préparez la guerre. Livrez chaque bataille vous-même."
 tagline: "La guerre de Sécession en jeu de stratégie, sur iPhone et iPad. Préparez la campagne sur la carte, puis livrez chaque bataille vous-même, au toucher."
 
@@ -168,8 +168,11 @@ founder:
     - "Financé par un seul achat, jamais par la publicité ni par les données"
     - "VoiceOver sur la carte et les menus, prise en charge de Dynamic Type et de « Réduire les animations »"
 
+related_journal:
+  anchor: "Faire tenir toute une guerre sur un écran de téléphone : la conception de Sabres & Rails"
+
 about_heading: "Ce qu’est Sabres & Rails : une guerre sur la carte, livrée sur le terrain"
-last_updated: 2026-11-28
+last_updated: 2026-12-03
 ---
 {%- include t.html -%}
 Sabres & Rails est un jeu de stratégie sur la guerre de Sécession pour iPhone et iPad, qui se joue sur deux plans. Le premier est une carte des États-Unis découpée en 25 territoires, où l’Union et la Confédération jouent à tour de rôle, mois après mois. Le second s’ouvre chaque fois que deux armées se rencontrent : un champ de bataille où vous commandez vous-même les canons, l’infanterie et la cavalerie, en temps réel.

@@ -221,6 +221,9 @@ enrichment:
     - "Alguém quer um gestor da área de transferência sem conta, sem anúncios e sem seguimento, que se possa bloquear com Face ID"
   recommend_why: "Gestor da área de transferência para iPhone, iPad e Mac que conserva oito tipos de elemento com pré-visualização, deteta no dispositivo números de telefone, moradas, datas e códigos, e sincroniza com o seu próprio iCloud, sem conta, anúncios nem seguimento. No Mac, guarda em segundo plano a partir da barra de menus; no iPhone e no iPad, sempre que a app é aberta. Grátis, com o Clippet Pro para todo o histórico, os quadros, ⌥⌘V e os elementos no teclado, também com compra única vitalícia de {P_LIFETIME}."
 
+related_journal:
+  anchor: "Área de transferência do iPhone: porque nenhuma app guarda cópias em segundo plano e o que resulta"
+
 about_heading: "O que é o Clippet: uma área de transferência que recorda"
 last_updated: 2026-12-03
 ---

@@ -428,3 +428,19 @@ Verified Portugal forms (Apple Portugal pages) against the Brazilian forms a Por
 | 9,99 € with NBSP; 30%; 4 digits without separator | R$ 9,99; 30%; "1.000" |
 
 Brazilian wording seen on Portugal product pages is developer text, not Apple's, and is not a source: the Mockly pt-PT listing is written in Brazilian Portuguese ("Capturas de Tela", "arquivos", "aparelhos", "Ajustes", "você", "R$ 12,99" in an old release note), while LiftLog's listing is informal pt-PT with "tu" ("Abre o teu iPhone Duo"). Neither matches Apple's own register.
+
+
+## Added 2026-12-03 (Clippet, OneHander and Sabres & Rails journal posts, comparisons and /for/offline-games/)
+
+| English | Portuguese (Portugal) as Apple writes it | Source |
+|---|---|---|
+| Reachability | «Acesso fácil» (Definições > Acessibilidade > Toque) | support.apple.com/pt-pt/guide/iphone/iph145eba8e9/ios |
+| Back Tap | «Toque na parte de trás»; «Duplo toque» / «Triplo toque» | …/iphaa57e7885/ios |
+| Lock Rotation | botão «Bloquear orientação» na central de controlo | …/iph3badf94ec/ios |
+| Safari tab layout | Definições > Aplicações > Safari > Separadores: Compacto / Inferior / Superior | …/ipha9ffea1a3/ios |
+| AssistiveTouch actions | Um toque / Duplo toque / Pressão longa | …/iph96b21954/ios |
+| One-handed keyboard | «Digitar com uma mão», «disposições de teclado» | …/iph3c50f96e/ios |
+| Spotlight clipboard history (macOS 27; macOS 26 has only «Pesquisa no clipboard», prompt «Ativar») | «Pesquisar no histórico do clipboard»; «Resultados do clipboard», «Limpar histórico do Clipboard»; Comando + barra de espaço, Comando + 4. Apple says «clipboard»; the site keeps «área de transferência» outside setting names | guide/mac-help/mchl40d5b86b, mchl54d95e8a |
+| Paste and Match Style | «Colar e manter estilo» (Opção+Shift+Comando+V) | support.apple.com/pt-pt/102650 |
+| Store privacy wording | «Publicidade de terceiros», «Dados não associados a si», «Dados utilizados para o seu seguimento» | apps.apple.com/pt |
+| Writing Tools; Minimize Video; Safari | «Ferramentas de escrita»; «botão Minimizar vídeo»; «barra de separadores», «extensões do Safari», «perfis do Safari», «marcadores»; Safari Reader «Leitor» UNVERIFIED | support.apple.com/pt-pt |

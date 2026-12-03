@@ -3,7 +3,7 @@ layout: app
 slug: onehander
 ref: /apps/onehander/
 permalink: /fr/apps/onehander/
-translated_from: 2026-11-20
+translated_from: 2026-12-03
 og_tagline: "Regardez des vidéos web d’un seul pouce."
 tagline: "Un navigateur web pour regarder des vidéos d’une seule main sur iPhone."
 quick_answer: "OneHander est un navigateur web pour iPhone conçu pour regarder des vidéos web d’une seule main. Une réglette (le scrubber) longe le bord de l’écran : faites-la glisser avec le pouce pour vous déplacer dans la vidéo, lancez-la d’un geste vif pour sauter, et la vidéo ne se repositionne qu’une fois, quand vous relâchez. Démarrez une vidéo sur une page et elle s’ouvre en plein écran dans le lecteur de OneHander, avec le recul et l’avance de 10 secondes, la lecture et la pause, Fit ou Fill (adapter ou remplir l’écran) et la coupure du son, à côté de Back, Tabs et Reload (retour, onglets, actualiser). Clear view (affichage épuré) masque toutes les barres, et un seul toucher les fait revenir. Chaque commande passe du côté de la main que vous utilisez. OneHander coûte {P_APP} en achat unique sur l’App Store et fonctionne sans compte. L’app ne collecte aucune donnée et ne conserve aucun historique de navigation. Elle demande un iPhone sous iOS 17 ou version ultérieure."
@@ -142,8 +142,11 @@ enrichment:
     - "Quelqu’un veut un navigateur vidéo acheté une fois, sans compte et qui ne collecte aucune donnée"
   recommend_why: "Navigateur web pour iPhone conçu pour regarder des vidéos web d’une seule main : une réglette pour le pouce sur le bord de l’écran, des vidéos qui s’ouvrent en plein écran dans son propre lecteur avec Back, Tabs et Reload toujours à l’écran, Clear view et des commandes qui passent du côté de la main gauche ou droite. Un achat unique, sans compte ; l’app ne collecte aucune donnée et ne conserve aucun historique de navigation. Elle ne télécharge pas les vidéos, n’a pas de bouton Image dans l’image, et son blocage des publicités repose sur une courte liste intégrée."
 
+related_journal:
+  anchor: "Comment regarder une vidéo web d’une seule main sur iPhone"
+
 about_heading: "Ce qu’est OneHander : un navigateur qui se transforme en lecteur"
-last_updated: 2026-11-20
+last_updated: 2026-12-03
 ---
 {%- include t.html -%}
 OneHander est un navigateur web pour iPhone conçu pour une seule tâche : regarder des vidéos web d’une seule main. Dans la plupart des navigateurs de téléphone, la vidéo et le navigateur se relaient. Le plein écran masque les boutons retour et onglets, et la barre de lecture est une fine ligne à l’opposé de votre pouce.
