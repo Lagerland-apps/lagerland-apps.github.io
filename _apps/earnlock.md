@@ -4,7 +4,7 @@ slug: earnlock
 name: "EarnLock"
 tagline: "Lock distracting apps until you earn them with steps."
 quick_answer: "EarnLock is an iPhone app that keeps the apps you lose time to locked until you have moved enough that day, with Apple Health keeping score. Reach half your goal and some of them open for about an hour, once a day; reach all of it and they all stay open until midnight. Locking one app or category with a step goal is free for good, every widget included, and Premium ({P_MONTHLY}/month or {P_YEARLY}/year, each starting with a {TRIAL}, or {P_LIFETIME} once) adds unlimited apps, active minutes and calories, the Apple Watch app, and Smart Schedules. There is no account, and your data stays on your iPhone."
-category: lifestyle
+category: productivity
 status: live
 jump_nav: true
 
@@ -308,7 +308,7 @@ ratings:
   count: 0
   last_synced: "2026-05-22"
   display_label: "New release"
-last_updated: 2026-11-08
+last_updated: 2026-12-03
 ---
 EarnLock is an iPhone app that keeps the apps you lose time to locked until you reach a daily activity goal. Apple Health keeps score: steps on the free tier, or active minutes or active calories with Premium. Reach half your goal and some of your locked apps open for about an hour, once a day. Reach all of it and they all stay open until midnight, when everything locks again and the day starts over.
 
