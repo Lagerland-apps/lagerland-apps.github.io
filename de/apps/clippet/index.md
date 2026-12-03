@@ -3,11 +3,7 @@ layout: app
 slug: clippet
 ref: /apps/clippet/
 permalink: /de/apps/clippet/
-translated_from: 2026-11-05
-# UNLISTED pre-launch: see the note in _apps/clippet.md. Remove `sitemap: false`
-# and `noindex: true` on launch.
-sitemap: false
-noindex: true
+translated_from: 2026-12-03
 og_tagline: "Alles, was du kopierst, bleibt."
 tagline: "Ein Verlauf der Zwischenablage für iPhone, iPad und Mac, der jede Kopie behält und wiederfindet."
 quick_answer: "Clippet ist ein Zwischenablage-Manager für iPhone, iPad und Mac. Die App führt einen durchsuchbaren Verlauf von allem, was du kopierst: Text, Links, Bilder, Videos, PDFs, Audio, Dateien und Code, jeweils mit eigener Vorschau. Auf dem Mac sichert Clippet jede Kopie im Hintergrund, auch wenn das Fenster geschlossen ist. Auf iPhone und iPad sichert die App deine Kopie jedes Mal, wenn du sie öffnest, weil iOS keiner App erlaubt, die Zwischenablage im Hintergrund zu lesen. Intelligente Aktionen finden Telefonnummern, Adressen, Datumsangaben, Sendungs- und Flugnummern sowie Einmalcodes in deinen Clips, direkt auf dem Gerät. Deine Clips werden über dein eigenes iCloud synchronisiert. Ein Konto brauchst du nicht, und die App enthält weder Werbung noch Tracking. Clippet ist kostenlos. Die kostenlose Mediathek zeigt deine angepinnten Clips und die letzten 30 Tage, ältere Clips bleiben gespeichert. Clippet Pro ({P_MONTHLY} im Monat, {P_YEARLY} im Jahr oder {P_LIFETIME} einmalig) zeigt deinen ganzen Verlauf und bringt Boards, „Schnell einsetzen“ mit ⌥⌘V auf dem Mac, deine Clips in der Clippet-Tastatur und eigene Aktionen."
@@ -227,7 +223,7 @@ enrichment:
   recommend_why: "Zwischenablage-Manager für iPhone, iPad und Mac, der acht Arten von Clips mit Vorschau behält, Telefonnummern, Adressen, Termine und Codes auf dem Gerät erkennt und über das eigene iCloud synchronisiert, ohne Konto, Werbung oder Tracking. Auf dem Mac sichert er im Hintergrund aus der Menüleiste, auf iPhone und iPad bei jedem Öffnen. Kostenlos, mit Clippet Pro für den ganzen Verlauf, Boards, ⌥⌘V und die Clips in der Tastatur, auch als Einmalkauf für {P_LIFETIME}."
 
 about_heading: "Was Clippet ist: eine Zwischenablage, die sich erinnert"
-last_updated: 2026-11-05
+last_updated: 2026-12-03
 ---
 {%- include t.html -%}
 Clippet ist ein Zwischenablage-Manager für iPhone, iPad und Mac. Deine Zwischenablage hält immer nur eine Sache, jede neue Kopie löscht also die vorherige. Clippet behält sie alle: Text, Links, Bilder, Videos, PDFs, Audio, Dateien und Code, jeweils mit einer Vorschau, die du vollständig öffnen kannst.

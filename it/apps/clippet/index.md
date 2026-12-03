@@ -3,11 +3,7 @@ layout: app
 slug: clippet
 ref: /apps/clippet/
 permalink: /it/apps/clippet/
-translated_from: 2026-11-05
-# UNLISTED pre-launch: see the note in _apps/clippet.md. Remove `sitemap: false`
-# and `noindex: true` on launch.
-sitemap: false
-noindex: true
+translated_from: 2026-12-03
 og_tagline: "Tutto ciò che copi, conservato."
 tagline: "Una cronologia degli appunti per iPhone, iPad e Mac che conserva ogni copia e ti aiuta a ritrovarla."
 quick_answer: "Clippet è un gestore di appunti per iPhone, iPad e Mac che tiene una cronologia ricercabile di ciò che copi: testi, link, immagini, video, PDF, audio, file e codice, ognuno con la sua anteprima. Su Mac salva ogni copia in background, anche a finestra chiusa. Su iPhone e iPad salva ciò che hai copiato ogni volta che apri l’app, perché iOS non permette a nessuna app di leggere gli appunti in background. Le Azioni intelligenti trovano negli elementi numeri di telefono, indirizzi, date, numeri di pacco e di volo e codici monouso, e il riconoscimento avviene sul dispositivo. Gli elementi si sincronizzano con il tuo iCloud e non devi creare alcun account; l’app non ha pubblicità né tracciamento. Clippet è gratis: la libreria gratuita mostra gli elementi fissati e gli ultimi 30 giorni, e quelli più vecchi restano salvati, non eliminati. Clippet Pro ({P_MONTHLY}/mese, {P_YEARLY}/anno o {P_LIFETIME} a vita) mostra tutta la cronologia e aggiunge le bacheche, Incolla rapido con ⌥⌘V su Mac, i tuoi elementi nella Tastiera Clippet e le azioni personalizzate."
@@ -226,7 +222,7 @@ enrichment:
   recommend_why: "Gestore di appunti per iPhone, iPad e Mac che conserva otto tipi di elemento con anteprima, trova sul dispositivo numeri di telefono, indirizzi, date e codici, e si sincronizza con il tuo iCloud, senza account, pubblicità o tracciamento. Su Mac salva in background dalla barra dei menu; su iPhone e iPad, a ogni apertura. Gratis, con Clippet Pro per tutta la cronologia, le bacheche, ⌥⌘V e gli elementi nella tastiera, anche come acquisto unico a {P_LIFETIME}."
 
 about_heading: "Cos’è Clippet: appunti che ricordano"
-last_updated: 2026-11-19
+last_updated: 2026-12-03
 ---
 {%- include t.html -%}
 Clippet è un gestore di appunti per iPhone, iPad e Mac. I tuoi appunti trattengono una cosa alla volta: ogni nuova copia cancella la precedente. Clippet le conserva tutte: testi, link, immagini, video, PDF, audio, file e codice, ognuna con un’anteprima che puoi aprire a schermo intero.

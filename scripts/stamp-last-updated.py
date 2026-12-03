@@ -12,7 +12,7 @@ Usage (run from the repo root):
   python3 scripts/stamp-last-updated.py --backfill         # pages with no last_updated get their last git commit date
   add --date YYYY-MM-DD to force a date, --dry-run to only print.
 
-Never touched: privacy pages (their last_updated is the policy's effective
+Never touched: privacy and terms pages (their last_updated is the policy's effective
 date; change it by hand when the policy text changes), files without front
 matter, and anything outside the content folders below. Translated pages in the
 language folders (de/, fr/, ... TRANSLATION.md) are content too; their privacy
@@ -63,6 +63,8 @@ def stamp(path, date, only_if_missing=False, dry=False):
     fm, rest = parts
     if re.search(r"^layout:\s*privacy\s*$", fm, re.M) or "/privacy/" in "/" + path.replace(os.sep, "/"):
         return "skip (privacy policy date is set by hand)"
+    if "/terms/" in "/" + path.replace(os.sep, "/"):
+        return "skip (terms date is set by hand, like a privacy policy)"
     has = re.search(r"^last_updated:.*$", fm, re.M)
     if has and only_if_missing:
         return "skip (already has last_updated)"

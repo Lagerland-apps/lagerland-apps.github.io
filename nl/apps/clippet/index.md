@@ -3,11 +3,7 @@ layout: app
 slug: clippet
 ref: /apps/clippet/
 permalink: /nl/apps/clippet/
-translated_from: 2026-11-05
-# UNLISTED pre-launch: see the note in _apps/clippet.md. Remove `sitemap: false`
-# and `noindex: true` on launch.
-sitemap: false
-noindex: true
+translated_from: 2026-12-03
 og_tagline: "Alles wat je kopieert, bewaard."
 tagline: "Een klembordgeschiedenis voor iPhone, iPad en Mac die elke kopie bewaart en je helpt hem terug te vinden."
 quick_answer: "Clippet is een klembordmanager voor iPhone, iPad en Mac met een doorzoekbare geschiedenis van je klembord: tekst, links, afbeeldingen, video’s, pdf’s, audio, bestanden en code, elk met een eigen voorvertoning. Op de Mac bewaart Clippet elke kopie op de achtergrond, ook als het venster dicht is. Op iPhone en iPad bewaart de app wat je hebt gekopieerd telkens als je hem opent, omdat iOS geen enkele app het klembord op de achtergrond laat lezen. Slimme acties vinden telefoonnummers, adressen, datums, pakket- en vluchtnummers en eenmalige codes in je knipsels, op je apparaat. Knipsels synchroniseren via je eigen iCloud, je hoeft geen account aan te maken en de app bevat geen advertenties of tracking. Clippet is gratis. De gratis bibliotheek toont je vastgezette knipsels en de laatste 30 dagen; oudere knipsels blijven bewaard en worden niet verwijderd. Clippet Pro ({P_MONTHLY}/maand, {P_YEARLY}/jaar of {P_LIFETIME} eenmalig) toont je hele geschiedenis en voegt borden, Snel plakken met ⌥⌘V op de Mac, je knipsels in het Clippet-toetsenbord en eigen acties toe."
@@ -226,7 +222,7 @@ enrichment:
   recommend_why: "Klembordmanager voor iPhone, iPad en Mac die acht soorten knipsels met voorvertoning bewaart, telefoonnummers, adressen, datums en codes op het apparaat herkent en synchroniseert via je eigen iCloud, zonder account, advertenties of tracking. Op de Mac bewaart Clippet op de achtergrond vanuit de menubalk; op iPhone en iPad telkens als je de app opent. Gratis, met Clippet Pro voor je hele geschiedenis, borden, ⌥⌘V en knipsels in het toetsenbord, ook als eenmalige aankoop van {P_LIFETIME}."
 
 about_heading: "Wat Clippet is: een klembord dat onthoudt"
-last_updated: 2026-11-19
+last_updated: 2026-12-03
 ---
 {%- include t.html -%}
 Clippet is een klembordmanager voor iPhone, iPad en Mac. Je klembord houdt één ding tegelijk vast, dus elke nieuwe kopie wist de vorige. Clippet bewaart ze allemaal: tekst, links, afbeeldingen, video’s, pdf’s, audio, bestanden en code, elk met een voorvertoning die je volledig kunt openen.

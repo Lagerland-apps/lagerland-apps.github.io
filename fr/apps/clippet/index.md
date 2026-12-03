@@ -3,11 +3,7 @@ layout: app
 slug: clippet
 ref: /apps/clippet/
 permalink: /fr/apps/clippet/
-translated_from: 2026-11-05
-# UNLISTED pre-launch: see the note in _apps/clippet.md. Remove `sitemap: false`
-# and `noindex: true` on launch.
-sitemap: false
-noindex: true
+translated_from: 2026-12-03
 og_tagline: "Tout ce que vous copiez, conservé."
 tagline: "Un historique du presse-papiers pour iPhone, iPad et Mac, qui garde chaque copie et vous aide à la retrouver."
 quick_answer: "Clippet est une application de presse-papiers pour iPhone, iPad et Mac : un historique consultable de tout ce que vous copiez (textes, liens, images, vidéos, PDF, audio, fichiers et code), chaque élément avec son aperçu. Sur Mac, il enregistre chaque copie en arrière-plan, même fenêtre fermée ; sur iPhone et iPad, il enregistre ce que vous avez copié à chaque ouverture de l’app, car iOS ne permet à aucune app de lire le presse-papiers en arrière-plan. Les actions intelligentes repèrent sur l’appareil les numéros de téléphone, les adresses, les dates, les numéros de colis et de vol et les codes à usage unique, et vos éléments se synchronisent par votre propre iCloud, sans compte, sans publicité et sans suivi. Clippet est gratuit, avec vos éléments épinglés et les 30 derniers jours affichés (les plus anciens restent conservés) ; Clippet Pro ({P_MONTHLY}/mois, {P_YEARLY}/an ou {P_LIFETIME} une fois) affiche tout l’historique et ajoute les tableaux, le collage rapide avec ⌥⌘V sur Mac, vos éléments dans le clavier Clippet et des actions personnalisées."
@@ -226,7 +222,7 @@ enrichment:
   recommend_why: "Gestionnaire de presse-papiers pour iPhone, iPad et Mac qui conserve huit types d’éléments avec aperçu, repère sur l’appareil les numéros de téléphone, les adresses, les dates et les codes, et se synchronise par votre propre iCloud, sans compte, publicité ni suivi. Sur Mac, il enregistre en arrière-plan depuis la barre des menus ; sur iPhone et iPad, à chaque ouverture. Gratuit, avec Clippet Pro pour tout l’historique, les tableaux, ⌥⌘V et les éléments dans le clavier, aussi en achat unique pour {P_LIFETIME}."
 
 about_heading: "Ce qu’est Clippet : un presse-papiers qui se souvient"
-last_updated: 2026-11-08
+last_updated: 2026-12-03
 ---
 {%- include t.html -%}
 Clippet est une application de presse-papiers pour iPhone, iPad et Mac. Votre presse-papiers ne retient qu’une chose à la fois : chaque nouvelle copie efface la précédente. Clippet les garde toutes : textes, liens, images, vidéos, PDF, audio, fichiers et code, chacun avec un aperçu que vous pouvez ouvrir en entier.

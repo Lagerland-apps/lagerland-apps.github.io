@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generated_at": "2026-11-28T12:57:11.607Z",
+    "generated_at": "2026-12-03T00:23:50.567Z",
     "source": "App Store Connect API",
-    "live_app_count": 22,
+    "live_app_count": 23,
     "territories": [
       {
         "code": "USA",
@@ -1031,8 +1031,7 @@
     "appmeta-pulse": {
       "live": true,
       "platforms": [
-        "iOS",
-        "macOS"
+        "iOS"
       ],
       "app_price": {
         "free": true,
@@ -1882,8 +1881,12 @@
       ]
     },
     "clippet": {
-      "live": false,
-      "platforms": [],
+      "live": true,
+      "platforms": [
+        "iOS",
+        "iPadOS",
+        "macOS"
+      ],
       "app_price": {
         "free": true,
         "prices": {
@@ -1957,7 +1960,234 @@
           }
         }
       },
-      "plans": {},
+      "plans": {
+        "monthly": {
+          "family_sharing": true,
+          "free_trial": null,
+          "prices": {
+            "USA": {
+              "amount": "1.99",
+              "currency": "USD"
+            },
+            "DEU": {
+              "amount": "1.99",
+              "currency": "EUR"
+            },
+            "FRA": {
+              "amount": "1.99",
+              "currency": "EUR"
+            },
+            "ITA": {
+              "amount": "1.99",
+              "currency": "EUR"
+            },
+            "ESP": {
+              "amount": "1.99",
+              "currency": "EUR"
+            },
+            "PRT": {
+              "amount": "1.99",
+              "currency": "EUR"
+            },
+            "CHN": {
+              "amount": "15.0",
+              "currency": "CNY"
+            },
+            "JPN": {
+              "amount": "300",
+              "currency": "JPY"
+            },
+            "KOR": {
+              "amount": "3300",
+              "currency": "KRW"
+            },
+            "IDN": {
+              "amount": "19000",
+              "currency": "IDR"
+            },
+            "MEX": {
+              "amount": "39.0",
+              "currency": "MXN"
+            },
+            "BRA": {
+              "amount": "12.9",
+              "currency": "BRL"
+            },
+            "POL": {
+              "amount": "9.99",
+              "currency": "PLN"
+            },
+            "TUR": {
+              "amount": "99.99",
+              "currency": "TRY"
+            },
+            "NLD": {
+              "amount": "1.99",
+              "currency": "EUR"
+            },
+            "RUS": {
+              "amount": "199.0",
+              "currency": "RUB"
+            },
+            "SAU": {
+              "amount": "9.99",
+              "currency": "SAR"
+            }
+          }
+        },
+        "yearly": {
+          "family_sharing": true,
+          "free_trial": {
+            "label": "7-day free trial",
+            "duration": "1 week",
+            "varies": false
+          },
+          "prices": {
+            "USA": {
+              "amount": "9.99",
+              "currency": "USD"
+            },
+            "DEU": {
+              "amount": "9.99",
+              "currency": "EUR"
+            },
+            "FRA": {
+              "amount": "9.99",
+              "currency": "EUR"
+            },
+            "ITA": {
+              "amount": "9.99",
+              "currency": "EUR"
+            },
+            "ESP": {
+              "amount": "9.99",
+              "currency": "EUR"
+            },
+            "PRT": {
+              "amount": "9.99",
+              "currency": "EUR"
+            },
+            "CHN": {
+              "amount": "68.0",
+              "currency": "CNY"
+            },
+            "JPN": {
+              "amount": "1500",
+              "currency": "JPY"
+            },
+            "KOR": {
+              "amount": "17000",
+              "currency": "KRW"
+            },
+            "IDN": {
+              "amount": "99000",
+              "currency": "IDR"
+            },
+            "MEX": {
+              "amount": "199.0",
+              "currency": "MXN"
+            },
+            "BRA": {
+              "amount": "59.9",
+              "currency": "BRL"
+            },
+            "POL": {
+              "amount": "49.99",
+              "currency": "PLN"
+            },
+            "TUR": {
+              "amount": "499.99",
+              "currency": "TRY"
+            },
+            "NLD": {
+              "amount": "9.99",
+              "currency": "EUR"
+            },
+            "RUS": {
+              "amount": "899.0",
+              "currency": "RUB"
+            },
+            "SAU": {
+              "amount": "39.99",
+              "currency": "SAR"
+            }
+          }
+        },
+        "lifetime": {
+          "family_sharing": true,
+          "free_trial": null,
+          "prices": {
+            "USA": {
+              "amount": "19.99",
+              "currency": "USD"
+            },
+            "DEU": {
+              "amount": "22.99",
+              "currency": "EUR"
+            },
+            "FRA": {
+              "amount": "22.99",
+              "currency": "EUR"
+            },
+            "ITA": {
+              "amount": "22.99",
+              "currency": "EUR"
+            },
+            "ESP": {
+              "amount": "22.99",
+              "currency": "EUR"
+            },
+            "PRT": {
+              "amount": "22.99",
+              "currency": "EUR"
+            },
+            "CHN": {
+              "amount": "148.0",
+              "currency": "CNY"
+            },
+            "JPN": {
+              "amount": "3000",
+              "currency": "JPY"
+            },
+            "KOR": {
+              "amount": "33000",
+              "currency": "KRW"
+            },
+            "IDN": {
+              "amount": "199000",
+              "currency": "IDR"
+            },
+            "MEX": {
+              "amount": "399.0",
+              "currency": "MXN"
+            },
+            "BRA": {
+              "amount": "129.9",
+              "currency": "BRL"
+            },
+            "POL": {
+              "amount": "99.99",
+              "currency": "PLN"
+            },
+            "TUR": {
+              "amount": "1299.99",
+              "currency": "TRY"
+            },
+            "NLD": {
+              "amount": "22.99",
+              "currency": "EUR"
+            },
+            "RUS": {
+              "amount": "1790.0",
+              "currency": "RUB"
+            },
+            "SAU": {
+              "amount": "89.99",
+              "currency": "SAR"
+            }
+          }
+        }
+      },
       "other_iaps": []
     },
     "doesitfit": {

@@ -3,11 +3,7 @@ layout: app
 slug: clippet
 ref: /apps/clippet/
 permalink: /es/apps/clippet/
-translated_from: 2026-11-05
-# UNLISTED pre-launch: see the note in _apps/clippet.md. Remove `sitemap: false`
-# and `noindex: true` on launch.
-sitemap: false
-noindex: true
+translated_from: 2026-12-03
 og_tagline: "Todo lo que copias, guardado."
 tagline: "Un historial del portapapeles para iPhone, iPad y Mac que guarda cada copia y te la vuelve a encontrar."
 quick_answer: "Clippet es una app de historial del portapapeles para iPhone, iPad y Mac: un registro con búsqueda de todo lo que copias (textos, enlaces, imágenes, vídeos, PDF, audio, archivos y código), cada elemento con su vista previa. En el Mac guarda cada copia en segundo plano, incluso con la ventana cerrada. En iPhone y iPad guarda lo que copiaste cada vez que abres la app, porque iOS no deja que ninguna app lea el portapapeles en segundo plano. Las acciones inteligentes detectan en el dispositivo números de teléfono, direcciones, fechas, números de paquete y de vuelo y códigos de un solo uso. Tus elementos se sincronizan con tu propio iCloud sin crear ninguna cuenta, y la app no lleva anuncios ni rastreo. Clippet es gratis, y la biblioteca gratuita muestra tus elementos fijados y los últimos 30 días (los más antiguos se conservan, no se borran). Clippet Pro ({P_MONTHLY}/mes, {P_YEARLY}/año o {P_LIFETIME} de por vida) muestra todo el historial y añade tableros, «Pegado rápido» con ⌥⌘V en el Mac, tus elementos en el teclado de Clippet y acciones personalizadas."
@@ -226,7 +222,7 @@ enrichment:
   recommend_why: "Gestor de portapapeles para iPhone, iPad y Mac que conserva ocho tipos de elemento con vista previa, detecta en el dispositivo números de teléfono, direcciones, fechas y códigos, y se sincroniza con tu propio iCloud, sin cuenta, anuncios ni rastreo. En el Mac guarda en segundo plano desde la barra de menús; en iPhone y iPad, cada vez que se abre. Gratis, con Clippet Pro para todo el historial, los tableros, ⌥⌘V y los elementos en el teclado, también con pago único de {P_LIFETIME} de por vida."
 
 about_heading: "Qué es Clippet: un portapapeles que recuerda"
-last_updated: 2026-11-19
+last_updated: 2026-12-03
 ---
 {%- include t.html -%}
 Clippet es un gestor de portapapeles para iPhone, iPad y Mac. Tu portapapeles solo retiene una cosa a la vez: cada copia nueva borra la anterior. Clippet las guarda todas: textos, enlaces, imágenes, vídeos, PDF, audio, archivos y código, cada uno con una vista previa que puedes abrir completa.

@@ -61,6 +61,16 @@ apps:
     required_reason_apis:
       - "UserDefaults (CA92.1)"
     notes: "A análise das partidas é feita pelo motor incluído na app, não por um serviço na nuvem."
+  clippet:
+    network_calls: "A base de dados privada do iCloud do próprio utilizador, para a sincronização (ativada por omissão, pode ser desativada). Ao guardar uma ligação, a app pede à página a pré-visualização; pode desativá-lo nas Definições. Mapas, uma pesquisa na web, uma transportadora ou o Google Tradutor só abrem quando toca nessa ação. O Clippet não tem servidor próprio."
+    data_leaves_device: "Só para o iCloud do utilizador, enquanto a sincronização com o iCloud estiver ativada."
+    analytics: "Nenhuma."
+    required_reason_apis:
+      - "UserDefaults (CA92.1, 1C8F.1)"
+      - "Hora de arranque do sistema (35F9.1)"
+      - "Espaço em disco (E174.1)"
+      - "Data e hora de ficheiro (C617.1, 3B52.1)"
+    notes: "O PrivacyInfo.xcprivacy, na app e em cada extensão, declara NSPrivacyTracking como false, sem domínios de seguimento e sem tipos de dados recolhidos, e a secção «Privacidade da app» da App Store indica «Dados não recolhidos». O teclado do Clippet não faz pedidos de rede e nunca lê o campo onde se escreve. Os clips com um número de cartão ficam fora das cópias de segurança, e as suas cópias expiram ao fim de dois minutos."
   earnlock:
     network_calls: "Nenhuma. O EarnLock não tem servidor; o HealthKit e o Family Controls são frameworks locais."
     data_leaves_device: "Não."

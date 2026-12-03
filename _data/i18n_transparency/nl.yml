@@ -61,6 +61,16 @@ apps:
     required_reason_apis:
       - "UserDefaults (CA92.1)"
     notes: "De analyse van je partijen doet de engine die in de app zit, niet een clouddienst."
+  clippet:
+    network_calls: "Je eigen privédatabase in iCloud voor synchronisatie (standaard aan, uit te zetten). Bewaar je een link, dan vraagt de app die pagina om een voorvertoning; dat zet je uit in Instellingen. Kaarten, een webzoekopdracht, een pakketbezorger of Google Translate openen alleen als je op die actie tikt. Clippet heeft geen eigen server."
+    data_leaves_device: "Alleen je iCloud, zolang iCloud-synchronisatie aan staat."
+    analytics: "Geen."
+    required_reason_apis:
+      - "UserDefaults (CA92.1, 1C8F.1)"
+      - "Opstarttijd van het systeem (35F9.1)"
+      - "Schijfruimte (E174.1)"
+      - "Bestandstijdstempel (C617.1, 3B52.1)"
+    notes: "PrivacyInfo.xcprivacy in de app en in elke extensie zet NSPrivacyTracking op false, zonder trackingdomeinen en zonder verzamelde gegevenstypen, en het privacylabel in de App Store zegt ‘Er worden geen gegevens verzameld’. Het Clippet-toetsenbord doet geen netwerkverzoeken en leest nooit het tekstveld waarin je typt. Clips met een kaartnummer blijven buiten back-ups, en hun kopieën verlopen na twee minuten."
   earnlock:
     network_calls: "Geen. EarnLock heeft geen server; HealthKit en Family Controls zijn lokale frameworks."
     data_leaves_device: "Nee."

@@ -2,7 +2,7 @@
 layout: default
 ref: /black-friday/
 permalink: /pt/black-friday/
-translated_from: 2026-11-20
+translated_from: 2026-12-03
 title: "Black Friday: compra única, a meio preço"
 quick_answer: "Na Black Friday da Lagerland Apps, a compra vitalícia (um pagamento único) de 18 apps para iPhone, iPad e Mac tem 50% de desconto. Entre elas estão o Observa, o Chessful, o Taskful Day e o AllPaid. A ligação de resgate de cada app abre a App Store com o código de oferta BLACKFRIDAY2026 já preenchido, e o código funciona até à Cyber Monday, 30 de novembro de 2026. Cada país paga metade do seu próprio preço vitalício. As subscrições e as versões grátis ficam como estão."
 seo:
@@ -31,7 +31,7 @@ faq:
     a: "Abra a app e toque em «Restaurar compras» nas definições da app ou no ecrã de compra. A app verifica a conta Apple e ativa o desbloqueio."
   - q: "Quando acaba a promoção da Black Friday?"
     a: "O código funciona até ao fim da Cyber Monday, 30 de novembro de 2026. Depois disso, todas as compras vitalícias voltam ao preço habitual."
-last_updated: 2026-11-20
+last_updated: 2026-12-03
 ---
 {%- include t.html -%}
 {%- include sale.html -%}
@@ -99,6 +99,7 @@ last_updated: 2026-11-20
 </script>
 
 <section class="bf-hero">
+  {%- if bf_live %}
   <div class="bf bf-hero__live">
     <span class="bf-hero__mark" aria-hidden="true">&frac12;</span>
     <h1 class="h1">Black Friday: compra única, a meio preço</h1>
@@ -108,6 +109,7 @@ last_updated: 2026-11-20
       {% include bf-code.html %}
     </div>
   </div>
+  {%- endif %}
   <div class="bf-ended"{% if bf_live %} hidden{% endif %}>
     {% if bf_live %}<h2 class="h1">{{ t.bf_ended_title }}</h2>{% else %}<h1 class="h1">{{ t.bf_ended_title }}</h1>{% endif %}
     <p class="lead">{{ t.bf_ended_text }}</p>

@@ -3,11 +3,7 @@ layout: app
 slug: clippet
 ref: /apps/clippet/
 permalink: /pt/apps/clippet/
-translated_from: 2026-11-05
-# UNLISTED pre-launch: see the note in _apps/clippet.md. Remove `sitemap: false`
-# and `noindex: true` on launch.
-sitemap: false
-noindex: true
+translated_from: 2026-12-03
 og_tagline: "Tudo o que se copia, guardado."
 tagline: "Um histórico da área de transferência para iPhone, iPad e Mac que guarda cada cópia e volta a encontrá-la."
 quick_answer: "O Clippet é uma app de histórico da área de transferência para iPhone, iPad e Mac: um registo com pesquisa de tudo o que se copia (texto, ligações, imagens, vídeos, PDF, áudio, ficheiros e código), cada elemento com a sua pré-visualização. No Mac, guarda cada cópia em segundo plano, mesmo com a janela fechada. No iPhone e no iPad, guarda o que foi copiado sempre que a app é aberta, porque o iOS não deixa nenhuma app ler a área de transferência em segundo plano. As ações inteligentes encontram, no dispositivo, números de telefone, moradas, datas, números de encomenda e de voo e códigos de utilização única. Os elementos sincronizam com o seu próprio iCloud, sem criar nenhuma conta, e a app não tem anúncios nem seguimento. O Clippet é grátis, e a biblioteca gratuita mostra os elementos afixados e os últimos 30 dias (os mais antigos ficam guardados, não são apagados). O Clippet Pro ({P_MONTHLY}/mês, {P_YEARLY}/ano ou {P_LIFETIME} numa única compra) mostra todo o histórico e acrescenta quadros, a Colagem rápida com ⌥⌘V no Mac, os elementos no teclado do Clippet e ações personalizadas."
@@ -226,7 +222,7 @@ enrichment:
   recommend_why: "Gestor da área de transferência para iPhone, iPad e Mac que conserva oito tipos de elemento com pré-visualização, deteta no dispositivo números de telefone, moradas, datas e códigos, e sincroniza com o seu próprio iCloud, sem conta, anúncios nem seguimento. No Mac, guarda em segundo plano a partir da barra de menus; no iPhone e no iPad, sempre que a app é aberta. Grátis, com o Clippet Pro para todo o histórico, os quadros, ⌥⌘V e os elementos no teclado, também com compra única vitalícia de {P_LIFETIME}."
 
 about_heading: "O que é o Clippet: uma área de transferência que recorda"
-last_updated: 2026-11-19
+last_updated: 2026-12-03
 ---
 {%- include t.html -%}
 O Clippet é um gestor da área de transferência para iPhone, iPad e Mac. A área de transferência só retém uma coisa de cada vez: cada nova cópia apaga a anterior. O Clippet guarda-as todas: texto, ligações, imagens, vídeos, PDF, áudio, ficheiros e código, cada um com uma pré-visualização que se pode abrir por inteiro.

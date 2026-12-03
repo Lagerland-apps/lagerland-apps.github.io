@@ -237,7 +237,9 @@ function slugMap() {
 }
 
 const OVERRIDES_PATH = path.join(ROOT, "_data/asc_master_overrides.json");
-const overrides = fs.existsSync(OVERRIDES_PATH) ? JSON.parse(fs.readFileSync(OVERRIDES_PATH, "utf8")).products || {} : {};
+const overridesFile = fs.existsSync(OVERRIDES_PATH) ? JSON.parse(fs.readFileSync(OVERRIDES_PATH, "utf8")) : {};
+const overrides = overridesFile.products || {};
+const platformOverrides = overridesFile.platforms || {}; // { "<slug>": { "macos": { "live": true, "note": "..." } } }
 const slugs = slugMap();
 const JSON_PATH = path.join(ROOT, "_data/asc_master.json");
 const previous = ONLY && fs.existsSync(JSON_PATH) ? JSON.parse(fs.readFileSync(JSON_PATH, "utf8")) : null;
@@ -283,6 +285,19 @@ if (previous) {
   result.push(...previous.apps.filter((a) => !ids.has(a.id)));
 }
 result.sort((a, b) => a.name.localeCompare(b.name));
+// Manual overlay: a platform the owner declares live while the API still reports it "pending"
+// (e.g. a Mac version listed on the site on its release day, ahead of App Store Connect).
+// It only ever lifts "pending" to "live"; once the API says "live" the entry is reported as removable.
+for (const a of result) for (const [k, o] of Object.entries(platformOverrides[a.slug] || {})) {
+  if (!o || o.live !== true) continue;
+  if (a.platforms[k] === "pending") {
+    a.platforms[k] = "live";
+    a.platform_detail[k] = { ...(a.platform_detail[k] || {}), owner_override: o.note || "declared live by the owner" };
+    process.stderr.write(`override: ${a.slug} ${k} pending -> live (asc_master_overrides.json)\n`);
+  } else if (a.platforms[k] === "live") {
+    process.stderr.write(`override: ${a.slug} ${k} is live in App Store Connect now; remove its entry from asc_master_overrides.json\n`);
+  }
+}
 // Manual overlay: whether a product is shown in the app's own UI (not knowable from the API).
 for (const a of result) for (const p of a.products) {
   delete p.offered_in_app; delete p.offered_note;

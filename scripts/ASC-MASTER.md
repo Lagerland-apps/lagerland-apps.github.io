@@ -162,6 +162,11 @@ Connect but are not offered to users are declared by `product_id` in `_data/asc_
 `offered_note`, and the CSV/MD show "NO (not for sale)". Currently: the MediaKit and WanderWiki weekly plans.
 Products without an entry have no `offered_in_app` field (unknown, assume offered). Site code must skip
 `offered_in_app == false` products when listing plans. Remove the entry when a plan goes live in the app.
+The same file has a second, rarer section, `platforms`, keyed by app slug: a platform the owner declares live
+while the API still reports it `pending` (`{"clippet": {"macos": {"live": true, "note": "…"}}}`). It only lifts
+`pending` to `live`, records the note as `platform_detail.<platform>.owner_override`, and the script prints a line
+whenever it applies one. Once App Store Connect reports the platform live, the script says the entry can go:
+delete it then. Currently: Clippet macOS (owner, 2026-12-03).
 This file is the only hand-written data; everything else is fetched.
 
 ## Reading the output

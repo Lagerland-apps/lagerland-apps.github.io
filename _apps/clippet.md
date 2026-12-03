@@ -4,32 +4,10 @@ slug: clippet
 name: "Clippet"
 tagline: "A clipboard history for iPhone, iPad, and Mac that keeps every copy and finds it again."
 
-# ── UNLISTED: PRE-LAUNCH ──────────────────────────────────────────────────────
-# Clippet is not released yet. `status` is deliberately NOT "live": every listing
-# on this site filters on `where: "status", "live"` (home, /apps/, llms.txt,
-# llms-full.txt, ai-index.json, ai-sitemap.xml, footer, you-might-like,
-# /lagerland-apps/, the /for/ hubs, the language hubs), so this page exists at
-# its URL and appears nowhere else. `sitemap: false` keeps it out of
-# sitemap.xml and `noindex: true` keeps it out of search results.
-#
-# The URLs are needed before release: the app links /apps/clippet/privacy/
-# (purchase screen) and /apps/clippet/terms/ (Settings > About), and App Review
-# opens them.
-#
-# ON LAUNCH: follow ~/Downloads/githubcode/CLIPPET-LAUNCH.md (outside the repo).
-# In short: set status to "live", delete `sitemap: false` and `noindex: true`
-# here and in every apps/clippet/* and de/apps/clippet/* page, set the release
-# dates, add the transparency row, re-run the ASC sync, build, audit, push.
-status: upcoming
-sitemap: false
-noindex: true
-# ──────────────────────────────────────────────────────────────────────────────
+status: live
 
 quick_answer: "Clippet is a clipboard manager for iPhone, iPad, and Mac that keeps a searchable history of what you copy: text, links, images, videos, PDFs, audio, files, and code, each with its own preview. On the Mac it saves every copy in the background, even with its window closed. On iPhone and iPad it saves what you copied each time you open the app, because iOS doesn't let any app read the clipboard in the background. Smart Actions find phone numbers, addresses, dates, parcel and flight numbers, and one-time codes in your clips, on the device. Clips sync through your own iCloud with no account to create, and the app carries no ads or tracking. Clippet is free, and the free library shows your pinned clips and the last 30 days, with older clips kept, not deleted. Clippet Pro ({P_MONTHLY}/month, {P_YEARLY}/year, or {P_LIFETIME} once) shows your whole history and adds boards, Quick Paste on ⌥⌘V on the Mac, your clips in the Clippet keyboard, and custom actions."
 category: utilities
-# Pre-launch only: MASTER.md marks iPhone, iPad and macOS as pending (⏳); the catalog lists live platforms only.
-# Ignored once the catalog has them (_includes/app-facts.html). Delete on launch.
-prelaunch_platforms: ["iOS", "iPadOS", "macOS"]
 
 app_store_url: "https://apps.apple.com/app/id6829498729"
 
@@ -267,13 +245,13 @@ support:
   url: "/apps/clippet/support/"
 
 release:
-  first_release: "2026-11-05"
-  last_updated: "2026-11-05"
-  version: "1.0"
+  first_release: "2026-12-01"
+  last_updated: "2026-12-02"
+  version: "1.1"
 
 show_body: true
 about_heading: "What Clippet is: a clipboard that remembers"
-last_updated: 2026-11-05
+last_updated: 2026-12-03
 ---
 Clippet is a clipboard manager for iPhone, iPad, and Mac. Your clipboard holds one thing at a time, so every new copy erases the one before it. Clippet keeps them all: text, links, images, videos, PDFs, audio, files, and code, each with a preview you can open in full.
 

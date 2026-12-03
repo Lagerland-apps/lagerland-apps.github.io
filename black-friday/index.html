@@ -96,6 +96,7 @@ last_updated: 2026-11-20
 </script>
 
 <section class="bf-hero">
+  {%- if bf_live %}
   <div class="bf bf-hero__live">
     <span class="bf-hero__mark" aria-hidden="true">&frac12;</span>
     <h1 class="h1">Black Friday: pay once, pay half</h1>
@@ -105,6 +106,7 @@ last_updated: 2026-11-20
       {% include bf-code.html %}
     </div>
   </div>
+  {%- endif %}
   <div class="bf-ended"{% if bf_live %} hidden{% endif %}>
     {% if bf_live %}<h2 class="h1">{{ t.bf_ended_title }}</h2>{% else %}<h1 class="h1">{{ t.bf_ended_title }}</h1>{% endif %}
     <p class="lead">{{ t.bf_ended_text }}</p>

@@ -106,6 +106,25 @@ apps:
     permissions: []
     notes: "Game analysis is performed by the locally bundled engine, not a cloud service."
 
+  - slug: clippet
+    manifest_source: source
+    tracking_declared: false
+    tracking_domains: 0
+    third_party_sdks: 0
+    third_party_sdks_list: []
+    account_required: false
+    network_calls: "Your own iCloud private database for sync (on by default; you can turn it off). When you save a link, the app asks that page for its preview, which you can turn off in Settings. Maps, a web search, a parcel carrier, or Google Translate opens only when you tap that action. Clippet has no server of its own."
+    data_leaves_device: "Your iCloud only, while iCloud Sync is on."
+    analytics: "None."
+    collected_data: []
+    required_reason_apis:
+      - "UserDefaults (CA92.1, 1C8F.1)"
+      - "System boot time (35F9.1)"
+      - "Disk space (E174.1)"
+      - "File timestamp (C617.1, 3B52.1)"
+    permissions: []
+    notes: "PrivacyInfo.xcprivacy in the app and in each extension declares NSPrivacyTracking false with no tracking domains and no collected data types, and Apple's App Store label reads Data Not Collected. The Clippet keyboard makes no network requests and never reads the text field you type in. Clips holding a card number are left out of backups, and their copies expire after two minutes."
+
   - slug: earnlock
     manifest_source: submission
     tracking_declared: false
