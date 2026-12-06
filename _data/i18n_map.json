@@ -1180,6 +1180,33 @@
     "nl": "/nl/apps/wanderwiki/support/",
     "pt": "/pt/apps/wanderwiki/support/"
   },
+  "/apps/whileback/": {
+    "de": "/de/apps/whileback/",
+    "en": "/apps/whileback/",
+    "es": "/es/apps/whileback/",
+    "fr": "/fr/apps/whileback/",
+    "it": "/it/apps/whileback/",
+    "nl": "/nl/apps/whileback/",
+    "pt": "/pt/apps/whileback/"
+  },
+  "/apps/whileback/privacy/": {
+    "de": "/de/apps/whileback/privacy/",
+    "en": "/apps/whileback/privacy/",
+    "es": "/es/apps/whileback/privacy/",
+    "fr": "/fr/apps/whileback/privacy/",
+    "it": "/it/apps/whileback/privacy/",
+    "nl": "/nl/apps/whileback/privacy/",
+    "pt": "/pt/apps/whileback/privacy/"
+  },
+  "/apps/whileback/support/": {
+    "de": "/de/apps/whileback/support/",
+    "en": "/apps/whileback/support/",
+    "es": "/es/apps/whileback/support/",
+    "fr": "/fr/apps/whileback/support/",
+    "it": "/it/apps/whileback/support/",
+    "nl": "/nl/apps/whileback/support/",
+    "pt": "/pt/apps/whileback/support/"
+  },
   "/apps/xiangqiful/": {
     "de": "/de/apps/xiangqiful/",
     "en": "/apps/xiangqiful/",

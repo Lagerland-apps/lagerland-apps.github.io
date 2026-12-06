@@ -1689,3 +1689,52 @@ Register across the six apps: **all six write je/jij** (no mix of forms except o
 | Allow Paste (iOS prompt) | Allow Paste | Sta plakken toe | UIKitCore nl |
 | Allow Full Access (keyboard, iOS) | Allow Full Access | Geef volledige toegang | Preferences nl KEYBOARD_NETWORKING; Clippet catalog says "Sta volledige toegang toe" |
 | AutoFill | AutoFill | ‘Vul automatisch in’ | iOS 26.5 PasswordsSettings nl |
+
+## Added 2026-12-06: Whileback (`whileback`, source `sincewhen/`, ID 6842517371, unreleased, pages unlisted)
+
+### Dutch coverage
+- 5 catalogs, `nl` complete: `sincewhen/Localizable.xcstrings` 311 / 311 (292 strings + 19 plural variations), `sincewhenWidgets/Localizable.xcstrings` 74 / 74 (70 + 4), `AppShortcuts.xcstrings` 2 / 2 (string sets), `InfoPlist.xcstrings` (app and widgets) 1 / 2 each: `CFBundleDisplayName` = "Whileback", `CFBundleName` has no `nl` value (not shown to users).
+- Siri phrases (AppShortcuts): "Log ${event} in ${applicationName}", "${event} loggen in ${applicationName}", "Noteer ${event} in ${applicationName}"; "Wanneer was ${event} voor het laatst in ${applicationName}", "Wanneer heb ik ${event} voor het laatst gelogd in ${applicationName}", "Hoelang geleden was ${event} in ${applicationName}". The site quotes the first form with the starter name: “Wanneer was Planten water geven voor het laatst in Whileback?” (the app's own Siri tip uses the same form).
+- The UI is translated into 32 languages besides English (owner decision 2026-12-06: the pages may say so). **Verdict: app is in Dutch: yes.** Dutch store metadata (`docs/appstore/nl-NL/metadata.md`) is a draft that needs a native review; no Dutch captions file yet (the localized slides exist on the site).
+
+### Register
+- je throughout ("Je activiteiten en logs blijven op je apparaten", "wanneer het jou uitkomt"); buttons are bare-stem imperatives ("Archiveer", "Zet vast", "Wijzig", "Verwijder", "Zoek", "Herstel aankopen", "Maak nu reservekopie"). No u/uw found.
+
+### Glossary
+| English term on site | English UI string (key) | Dutch UI string (catalog, verbatim) | Note |
+|---|---|---|---|
+| event | New event / Edit event | activiteit / Nieuwe activiteit / Wijzig activiteit | the app's word for a tracked thing; the site also says «klus» or «ding» in prose |
+| tile | (tile) | tegel ("Tik op de tegel als het gedaan is") | |
+| dial / hand | (hand winds back to 12) | wijzer, wijzerplaat (store text); "De wijzer draait terug naar 12" | site: «een wijzerplaat als van een kookwekker» |
+| Undo | Undo | Herstel | Apple NL's Undo; "Herstel blijft %lld seconden staan" |
+| A little overdue | A little overdue | Al even verwacht | never «te laat» or «achterstallig» |
+| Usually every 7 days | Usually every %lld days | Meestal om de %lld dagen (one: "Meestal elke dag") | `Usual rhythm` = "Gebruikelijk ritme"; `Usual: %lld days` = "Meestal: %lld dagen" |
+| Still learning your rhythm | Still learning your rhythm | Leert je ritme nog kennen | |
+| Set the rhythm myself | Set the rhythm myself | Stel het ritme zelf in | |
+| Expected | Expected / Expected in %lld days | Verwacht / Verwacht over %lld dagen | |
+| Home, Insights, Logs (tabs) | Home / Insights / Logs | Home / Inzichten / Logs | "Home" stays English (the app's own main screen, never «beginscherm») |
+| Today, Tomorrow, Recently done | Today / Tomorrow / Recently done | Vandaag / Morgen / Onlangs gedaan | Insights sections; `Logs this month` = "Logs deze maand"; `Most logged this month` = "Meest gelogd deze maand" |
+| Log it / See details (notification) | notification.action.logNow / viewDetails | Log het / Bekijk details | body: "%1$@ %2$@ is meestal rond deze tijd." |
+| Log sheet: Now, Yesterday, Custom | Now / Yesterday / Custom | Nu / Gisteren / Aangepast | `Add a note (optional)` = "Voeg een notitie toe (optioneel)"; `Date and time` = "Datum en tijd"; `Log yesterday` = "Log voor gisteren"; `Log with date…` = "Log met datum…" |
+| Pin to the top / Archive | Pin to the top / Archive | Zet bovenaan vast / Archiveer | `Pinned` = "Vastgezet"; `Unarchive` = "Zet terug" |
+| Quick log | Quick log | Snel loggen | |
+| History | History / Overview | Geschiedenis / Overzicht | |
+| Back up now / backup | Back up now / Backup | Maak nu reservekopie / Reservekopie | the app says «reservekopie», never «back-up»; the site keeps «back-up» only for a device backup (privacy page) |
+| Export | Export as JSON / Export as CSV | Exporteer als JSON / Exporteer als CSV | |
+| iCloud sync | iCloud sync | iCloud-synchronisatie | |
+| Restore purchases | Restore purchases | Herstel aankopen | verb first, like Clippet |
+| Siri & Shortcuts / Open Event | Siri & Shortcuts / Open Event | Siri en Opdrachten / Open activiteit | `When Did I Last` (intent title) = "Wanneer voor het laatst" |
+| Start with an empty Home | Start with an empty Home | Begin zonder activiteiten | |
+| Widgets | Timer, Four Timers, Log Grid, Event Grid, Paper Tape, Year Register, Emoji Calendar, Year Console (iPad) | Timer, Vier timers, Lograster, Activiteitenraster, Papierstrook, Jaarregister, Emojikalender, Jaarconsole | `Log from Widget` = "Log vanuit widget" |
+| 12 starter events | Water plants, Change sheets, Vacuum, Smoke detector, Oil change, Car wash, Flea treatment, Haircut, Replace razor, Dentist, Medication, Call mom | Planten water geven, Bed verschonen, Stofzuigen, Rookmelder, Olie verversen, Auto wassen, Vlooienmiddel, Kapper, Nieuw scheermesje, Tandarts, Medicatie, Mama bellen | never market ‘Medicatie’ for medication safety |
+| Starter categories | Home, Pets, Car, Health, Self-care, People | Thuis, Huisdieren, Auto, Gezondheid, Zelfzorg, Mensen | |
+| Free plan | Free plan | Gratis versie | `Three events free, forever.` = "Drie activiteiten gratis, voor altijd." |
+| Reminders | Reminders / Reminder notifications | Herinneringen / Herinneringsmeldingen | "Een seintje, nooit gezeur." |
+
+### Paid tier names in the Dutch UI
+- Tier: **Whileback Pro** (never translated). Plans: `Monthly` = "Maandelijks", `Monthly plan` = "Maandabonnement", `Yearly plan` = "Jaarabonnement", `Yearly — best value` = "Jaarlijks — voordeligst" (no bare "Yearly" key; the site uses «Jaarlijks»), **`Lifetime` = "Eenmalige aankoop"** (`Lifetime — yours forever` = "Eenmalig — voor altijd van jou"; the site's plan card is named «Eenmalige aankoop», not «Levenslang» as in the sibling apps). `Shared with you through Family Sharing.` = "Met je gedeeld via Delen met gezin."
+- No free trial. Restore: "Herstel aankopen"; failure: "Deze Apple Account heeft geen aankoop van Whileback Pro om te herstellen."
+
+### Dutch App Store listing (draft, `docs/appstore/nl-NL/metadata.md`, 2026-12-06)
+- Name **"Whileback: Laatst gedaan"**, subtitle **"Huishouden, auto & huisdieren"**. Keywords: wanneer, keer, geleden, planten, water, kapper, apk, onderhoud, vlooien, schoonmaak, herinnering, routine, adhd. Not live: the app is unreleased.
+- Site keywords (no measured demand; chosen from the store research and common phrasing): primary `wanneer heb ik voor het laatst`; secondary `laatst gedaan app`, `hoe lang geleden app`, `huishouden app iphone`, `huishoudelijke taken bijhouden`, `vlooienmiddel bijhouden`, `onderhoud auto bijhouden app`, `habit tracker zonder streaks`. Re-check against Search Console after launch.

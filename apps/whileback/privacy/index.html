@@ -1,0 +1,139 @@
+---
+layout: privacy
+
+# The app's paywall and App Store Connect's Privacy Policy URL point here
+# (SystemURL.privacyPolicy in the app).
+#
+# UNLISTED pre-launch: see the note in _apps/whileback.md. Remove
+# `sitemap: false` and `noindex: true` on launch.
+#
+# Every statement below is checked against the app's APP_BLUEPRINT.md §2, §5,
+# §6 and §8 and docs/appstore/privacy-label.md (verified against the code on
+# 2026-12-05; re-checked 2026-12-06: no mail composer, review prompt, Keychain,
+# pasteboard, location or camera code): no account; no network code of its own
+# (no URLSession, URLRequest or Network framework); no third-party code (no
+# SPM, CocoaPods or Carthage); no analytics, crash reporting, ads, IDFA, ATT,
+# identifierForVendor or MetricKit; SwiftData store in the App Group container;
+# CloudKit private database only when the person turns on sync (Pro, off by
+# default); Whileback_Latest.json in the person's iCloud Drive (or the app's
+# Documents folder when iCloud Drive is off); preferences in UserDefaults;
+# local alert-only notifications at 10:00; App Intents; StoreKit 2; os.Logger
+# on device only. Privacy manifests: no tracking, no collected data,
+# UserDefaults CA92.1 and 1C8F.1. Planned App Privacy answer: Data Not Collected.
+sitemap: false
+noindex: true
+
+seo:
+  title: "Whileback Privacy Policy: No Account, No Data Collected"
+  description: "Whileback privacy policy: no account, no ads, no analytics, no data collected. Your events and logs stay on your device and in your own iCloud."
+  keywords:
+    - "whileback privacy policy"
+    - "whileback app privacy"
+    - "whileback data collection"
+    - "last done log privacy"
+    - "chore tracker app no data collected"
+
+title: "Privacy Policy"
+app_name: "Whileback"
+slug: whileback
+last_updated: 2026-12-06
+
+overview: >
+  Whileback is an app for iPhone and iPad, made by Lagerland Apps, that logs
+  when you last did something and shows how long it's been. It has no account
+  system, no server of its own, no analytics and no advertising, and it
+  contains no networking code of its own and no third-party code. The only
+  connections it makes go through Apple's own services, and only when you use
+  them: iCloud sync, the iCloud Drive backup, and the App Store. This policy
+  explains what Whileback keeps on your device and what Apple handles for it.
+
+data_collection: none
+
+data_storage: >
+  Everything you enter in Whileback is stored on your device, in the app's own
+  storage that it shares with its widgets. That covers your events (name,
+  emoji, color, category, whether it is pinned or archived, its reminder
+  setting and rhythm), your logs (the date and time, and the note if you add
+  one), your categories, and the app's settings. Whileback also saves a backup
+  file, Whileback_Latest.json, in a Whileback folder in your own iCloud Drive
+  after changes and when you leave the app, or in the app's own folder on the
+  device when iCloud Drive is off. You can open that file in the Files app.
+  If you have Whileback Pro and turn on iCloud sync, which is off by default,
+  your events, logs and categories are also stored in your own private iCloud
+  database so they appear on your other devices. Private iCloud data and your
+  iCloud Drive files can be read only with your Apple Account; Lagerland Apps
+  has no access to them. Deleting the app
+  removes everything it stored on the device; the backup file stays in your
+  iCloud Drive until you delete it, and synced data stays in your iCloud until
+  you delete it in your Apple Account's iCloud settings. If you back up your
+  device to iCloud or a computer, the app's data may be included in that backup
+  under your Apple settings.
+
+third_parties: >
+  Whileback contains no third-party analytics, advertising, attribution,
+  crash-reporting or tracking code; every framework it uses is Apple's, and its
+  privacy manifests declare no tracking and no collected data. The app never
+  contacts Lagerland Apps. Its diagnostic messages stay on your device in
+  Apple's system log. Apple services are involved only when you use them.
+  <strong>iCloud:</strong> iCloud sync (Pro) and the backup file use your own
+  iCloud account, under Apple's privacy policy. Whileback checks only whether
+  iCloud is available, to show the sync status.
+  <strong>Purchases:</strong> Whileback Pro is sold through the App Store. If
+  you buy or restore it, Apple handles the payment under its own privacy
+  policy; Whileback never sees your payment details or your Apple Account and
+  receives only Apple's confirmation that the purchase belongs to you, also
+  when it is shared through Family Sharing. Subscriptions are managed and
+  cancelled in Apple's own settings.
+  <strong>Reminders:</strong> reminders are local notifications that your
+  device schedules itself. Nothing is sent to a server.
+  <strong>Siri and Shortcuts:</strong> when you ask Siri when you last did
+  something, or log an event with Siri or a shortcut, the app reads or writes
+  that event on your device and returns the answer to Siri or your shortcut.
+  Siri's handling of your voice request is covered by Apple's privacy policy.
+  <strong>Export:</strong> an export creates a JSON or CSV file and opens the
+  share sheet. The file goes only where you choose to send it.
+
+your_rights:
+  - >
+    Lagerland Apps does not hold any of your personal data: what Whileback
+    stores stays on your device and in your own iCloud, and you can delete it
+    in the app, in your iCloud settings, or by deleting the app. If you write
+    to us, we use your email only to answer you. You can ask us to delete that
+    correspondence, and you have the right to complain to your data protection
+    authority.
+
+sensitive_data: >
+  Whileback asks for no camera, microphone, photo, location, contacts, health
+  or tracking permission. The only permission it can ask for is notifications,
+  and only when you turn on your first reminder; reminders show an alert with
+  no sound and no badge. What you choose to log, such as a dentist visit or a
+  medication, stays in your events and notes on your device and in your own
+  iCloud. There is no account to create, no email address to hand over, and no
+  sign-in of any kind.
+
+refund_requests:
+  intro: >
+    If you ask Apple for a refund of a Whileback Pro purchase, Apple may ask us
+    for information to help it decide. By making a purchase, you agree that we
+    may answer with the following information about that purchase:
+  items:
+    - "whether the purchase was delivered and Whileback Pro could be used"
+    - "whether we would prefer that Apple approve or decline the refund"
+  closing: >
+    We don’t send any other data, because Whileback keeps your data on your
+    device and in your own iCloud, and we don’t have it. Apple makes the final
+    decision on every refund.
+
+children: >
+  Whileback has no accounts, chat or advertising, and because it collects no
+  personal information from anyone, it collects none from children. Parents can
+  manage purchases with Ask to Buy and app use with Screen Time.
+
+changes: >
+  We may update this privacy policy from time to time. Any change will be
+  published on this page before the version of Whileback it describes is
+  released, and the date above will change with it.
+
+contact_email: "support@lagerland.app"
+back_url: "/apps/whileback/"
+---

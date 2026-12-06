@@ -1490,4 +1490,74 @@ Not live: https://apps.apple.com/fr/app/id6829498729 and the US page both return
 - Terms used (from the listing file): Smart Actions = Actions intelligentes; boards = tableaux; Quick Add = Ajout rapide; Home Screen = écran d’accueil; menu bar = barre des menus; app switcher = sélecteur d’app; Quick Look = Coup d’œil; widget = widget; photo library = photothèque; open at login = se lancer à l’ouverture de session; clipboard = presse-papiers; clip = élément; clip card = vignette; tags = tags; pin = épingler. Register: vous.
 - Category (blueprint suggestion, not confirmed): Utilities primary, Productivity secondary. Langues line: not available (page not live); the blueprint says 40 locales.
 
+## French glossary, batch 5: whileback
 
+### 7. Whileback (`whileback`, source `sincewhen/`, ID 6842517371, NOT released; site pages unlisted)
+
+Built 2026-12-06 from the English page `_apps/whileback.md`, the blueprint `~/Downloads/sincewhen/APP_BLUEPRINT.md` (§4, §8, §10) and the catalogs, for the unlisted French pages `/fr/apps/whileback/` (+ privacy, support). The blueprint (§7, §8) still says "English only"; the catalogs now carry 32 languages besides English (SW-32), and the owner decided on 2026-12-06 that the pages may say so.
+
+### French coverage
+| Catalog | keys | `fr` translated | % |
+|---|---|---|---|
+| sincewhen/Localizable.xcstrings (main app, paywall) | 311 | 311 | 100 % |
+| sincewhen/AppShortcuts.xcstrings (Siri phrases, string sets) | 2 | 2 | 100 % |
+| sincewhen/InfoPlist.xcstrings | 1 | 1 | 100 % |
+| sincewhenWidgets/Localizable.xcstrings | 74 | 74 | 100 % |
+| sincewhenWidgets/InfoPlist.xcstrings | 1 | 1 | 100 % |
+
+Siri phrases (string sets): "Noter ${event} dans ${applicationName}", "Note ${event} dans ${applicationName}", "Enregistre ${event} dans ${applicationName}"; "À quand remonte ${event} dans ${applicationName}", "C’était quand, ${event}, dans ${applicationName}", "Quand ai-je noté ${event} pour la dernière fois dans ${applicationName}". In-app hint: « Essayez « Noter Arroser les plantes dans Whileback » ou « À quand remonte Arroser les plantes dans Whileback ? » ». The site quotes the « À quand remonte … dans Whileback ? » form. **Verdict: app is in French: yes.**
+
+### Glossary
+| English term on site | English UI string (key) | French UI string (verbatim) | Note |
+|---|---|---|---|
+| Event | `Event` / `Events` / `New event` | Activité / Activités / Nouvelle activité | the site says « activité » throughout |
+| Log (noun) | `Logs` (tab), `Total logs`, `Last logged` | Entrées (onglet), Total des entrées, Dernière entrée | |
+| Log (verb), Log it | `Log`, `notification.action.logNow` = "Log it" | Noter | widget button and notification action are both « Noter » |
+| Logging with Siri (Pro) | `Unlimited events, iCloud sync, and logging with Siri.` | « Activités illimitées, synchronisation iCloud et saisie avec Siri. » | site: « la saisie avec Siri » |
+| Tile | (`Tap the tile when it’s done`) | tuile (« Touchez la tuile quand c’est fait ») | |
+| Home (tab) | `Home` | Accueil | the Home Screen is « l’écran d’accueil » (Apple) |
+| Insights (tab) | `Insights` | Bilan | |
+| Today / Tomorrow | `Today` / `Tomorrow` | Aujourd’hui / Demain | |
+| Recently done | `Recently done` | Faites récemment | |
+| A little overdue | `A little overdue` | Date un peu passée | site prose: « ce dont la date est un peu passée » |
+| Usually every 7 days | `Usually every %lld days` | Habituellement tous les %lld jours (one: « Habituellement tous les jours ») | |
+| Usual rhythm | `Usual rhythm` / `Rhythm` | Rythme habituel / Rythme | |
+| Still learning your rhythm | `Still learning your rhythm` | Apprentissage de votre rythme en cours | |
+| Expected (today, tomorrow) | `Expected`, `Expected today`, `Expected tomorrow` | Prévu, Prévu aujourd’hui, Prévu demain | |
+| Just now | `Just now` | À l’instant | |
+| Undo | `Undo` | Annuler | |
+| See details | `notification.action.viewDetails` | Voir les détails | the tile menu item `View insights` is also « Voir les détails » |
+| Log yesterday | `Log yesterday` | Noter pour hier | |
+| Now / Yesterday / Custom | `Now` / `Yesterday` / `Custom` | Maintenant / Hier / Personnalisé | log sheet |
+| Add a note | `Add a note (optional)` | Ajouter une note (facultatif) | |
+| History / Overview | `History` / `Overview` | Historique / Résumé | event details |
+| Days between logs / Logs per month | `Days between logs` / `Logs per month` | Jours entre les entrées / Entrées par mois | charts |
+| Logs this month / Most logged | `Logs this month` / `Most logged this month` | Entrées ce mois-ci / La plus fréquente ce mois-ci | Insights |
+| Pin / Pin to the top / Unpin | `Pin` / `Pin to the top` / `Unpin` | Épingler / Épingler en haut / Désépingler | `Pinned` = Épinglées |
+| Archive | `Archive` / `Archived events` | Archiver / Activités archivées | |
+| Categories / All | `Categories` / `All` | Catégories / Tout | |
+| Search / Sort | `Search` / `Sort by` | Rechercher / Trier par | |
+| Quick log | `Quick log` | Saisie rapide | orange button; not used on the site |
+| Set the rhythm myself | `Set the rhythm myself` | Définir le rythme moi-même | |
+| Open Event (Shortcuts action) | `Open Event` | Ouvrir une activité | |
+| Reminders | `Reminder` / `Reminders` | Rappel / Rappels | notification body: « %1$@ %2$@ : c’est généralement le moment. » |
+| iCloud sync | `iCloud sync` | Synchronisation iCloud | |
+| Back up now | `Back up now` | Sauvegarder maintenant | |
+| Export as JSON / CSV | `Export as JSON` / `Export as CSV` | Exporter en JSON / Exporter en CSV | |
+| Restore purchases | `Restore purchases` | Restaurer les achats | |
+| Widgets | `Timer`, `Four Timers`, `Log Grid`, `Event Grid`, `Paper Tape`, `Year Register`, `Emoji Calendar`, `Year Console` | Minuteur, Quatre minuteurs, Grille des entrées, Grille d’activité, Bande papier, Registre annuel, Calendrier emoji, Console annuelle | |
+| Starter events | `starter.waterPlants`, `changeSheets`, `vacuum`, `smokeDetector`, `oilChange`, `carWash`, `fleaTreatment`, `haircut`, `replaceRazor`, `dentist`, `medication`, `callMom` | Arroser les plantes, Changer les draps, Aspirateur, Détecteur de fumée, Vidange, Lavage auto, Antipuces, Coiffeur, Changer la lame, Dentiste, Médicaments, Appeler maman | never market « Médicaments » for medication safety |
+| Free plan / three events free | `Free plan`, `Three events free, forever. Pro removes the limits.` | Forfait gratuit, « Trois activités gratuites, pour toujours. Pro supprime les limites. » | the site says « Pro lève la limite » (pricing line) |
+
+Register: vous (41 strings with vous/votre/vos, 0 with tu/ton/ta/tes/toi). The one apparent exception, `Hey Siri, log it` = « Dis Siri, note-le », is Apple’s wake phrase, not the app addressing the user. Several French values keep an em dash (`A little overdue — whenever you're ready`, `Yearly — best value`, `Export is free, always — your data is yours.`); the site never copies those sentences.
+
+### Paid tier names (as the French UI shows them)
+**"Whileback Pro"** (never translated); plan labels Mensuel / Annuel (`Yearly — best value` = « Annuel — le plus avantageux ») / À vie; `Monthly plan` / `Yearly plan` = « Forfait mensuel » / « Forfait annuel »; « Restaurer les achats »; Family Sharing line « Partagé avec vous via le partage familial. » The site’s plan cards say Gratuit, Pro · Mensuel, Pro · Annuel, À vie.
+
+### French App Store listing
+Not live (unreleased). The prepared listing `~/Downloads/sincewhen/docs/appstore/fr-FR/metadata.md` (generated by SW-32, awaiting native review; reference only):
+- Name: **Whileback : la dernière fois**
+- Subtitle: **Ménage, auto, plantes, animaux**
+- Keywords: quand, date, historique, suivi, rappel, tâches, maison, entretien, vidange, coiffeur, arroser, chien, chat, tdah
+- Terms used: Accueil, Bilan, Entrées, tuile, « Date un peu passée », Annuler, Noter, activité, Whileback Pro, écran d’accueil, écran verrouillé, app Fichiers. Register: vous.
+- Category: Productivité (primary), Style de vie (secondary). Its description links the English privacy URL; once French is set up in App Store Connect, the fr-FR Privacy Policy URL should be `/fr/apps/whileback/privacy/` (TRANSLATION.md 6.2).

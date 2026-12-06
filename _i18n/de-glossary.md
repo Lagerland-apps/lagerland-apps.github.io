@@ -1174,3 +1174,73 @@ Note: the catalog has an unused stale string, `paywall.benefit.opponents` "All 4
 | Paste Pinboards / Paste Keyboard | Pinnwände / Paste-Tastatur | Paste's German App Store listing, 2026-12-03 |
 | RISK (Hasbro) | German brand „Risiko“ (IAP names „RISIKO …“); keep „RISK: Global Domination“ as the app name | German App Store, id1051334048 |
 | Content blockers (Safari); Writing Tools | Inhaltsblocker; Schreibtools (UNVERIFIED against Apple DE) | |
+
+---
+
+## Whileback (`whileback`, source `sincewhen/`, ID 6842517371), added 2026-12-06
+
+Unlisted pre-launch app (pages carry `sitemap: false` and `noindex: true`). Extracted 2026-12-06 from the app's string
+catalogs (read-only) and the German App Store draft `~/Downloads/sincewhen/docs/appstore/de-DE/metadata.md`.
+
+### German coverage
+| Catalog | keys | `de` translated | % |
+|---|---|---|---|
+| sincewhen/Localizable.xcstrings (main app, includes the paywall) | 311 | 311 | 100 % |
+| sincewhenWidgets/Localizable.xcstrings | 74 | 74 | 100 % |
+| sincewhen/AppShortcuts.xcstrings (Siri phrases, string sets) | 2 | 2 | 100 % |
+| sincewhen/InfoPlist.xcstrings | 2 | 1 | display name "Whileback" only; `CFBundleName` has no `de` (not shown to users) |
+
+The blueprint still says "English only" (§7, §8); the owner decided on 2026-12-06 that the pages may say the UI is in
+German and 31 more languages (SW-32). **Verdict: app is in German: yes** (re-check before launch).
+
+### Glossary
+| English term on site | English UI string (key) | German UI string | Note |
+|---|---|---|---|
+| event | `Event` / `Events` / `New event` | Aktivität / Aktivitäten / Neue Aktivität | the site says „Aktivität“, never „Ereignis“ |
+| log (noun) / to log | `Logs` / `Log` / `Log now` | Einträge / Eintragen / Jetzt eintragen | |
+| tile | `Tap the tile when it’s done` | Kachel | |
+| Home (tab) | `Home` | Home | the site calls the screen „Startseite“ in alt texts, „Home“ when naming the tab |
+| Insights (tab) | `Insights` | Einblicke | |
+| Logs (tab) | `Logs` | Einträge | |
+| History / Overview | `History` / `Overview` | Verlauf / Überblick | |
+| A little overdue | `A little overdue` | Etwas überfällig | |
+| Usually every 7 days | `Usually every %lld days` | Üblicherweise alle %lld Tage | one: „Üblicherweise jeden Tag“ |
+| Still learning your rhythm | `Still learning your rhythm` | Dein Rhythmus wird noch gelernt | |
+| Set the rhythm myself | `Set the rhythm myself` | Rhythmus selbst festlegen | |
+| Expected today / tomorrow | `Expected today` / `Expected tomorrow` | Heute erwartet / Morgen erwartet | Insights sections `Today` / `Tomorrow` → Heute / Morgen |
+| Recently done | `Recently done` | Kürzlich erledigt | |
+| Just now | `Just now` | Gerade eben | |
+| Undo | `Undo` | Widerrufen | |
+| Now / Yesterday / Custom | `Now` / `Yesterday` / `Custom` | Jetzt / Gestern / Manuell | |
+| Log yesterday / Log with date | `Log yesterday` / `Log with date…` | Für gestern eintragen / Mit Datum eintragen … | |
+| View insights | `View insights` | Einblicke ansehen | |
+| Pin to the top / Pin / Archive | `Pin to the top` / `Pin` / `Archive` | Oben anheften / Anheften / Archivieren | |
+| Quick log | `Quick log` | Schnell eintragen | |
+| Start with an empty Home | `Start with an empty Home` | Mit leerem Home starten | |
+| Log it / See details (notification) | `notification.action.logNow` / `notification.action.viewDetails` | Eintragen / Details | |
+| notification text | `notification.due.body` "%1$@ %2$@ is usually about now." | „%1$@ %2$@ ist meistens um diese Zeit dran.“ | |
+| Open Event (Shortcuts action) | `Open Event` | Aktivität öffnen | |
+| When Did I Last (Shortcuts action) | `When Did I Last` | Wann zuletzt | |
+| Siri phrases | `When did I last ${event} in ${applicationName}` / `Log ${event} in ${applicationName}` | „Wann habe ich zuletzt ${event} in ${applicationName} eingetragen“ (+2 variants) / „${event} in ${applicationName} eintragen“ (+2) | in-app example: „Wann habe ich zuletzt Pflanzen gießen in Whileback eingetragen?“ |
+| Back up now | `Back up now` | Jetzt sichern | |
+| Export as JSON / CSV | `Export as JSON` / `Export as CSV` | Als JSON exportieren / Als CSV exportieren | |
+| iCloud sync | `iCloud sync` | iCloud-Sync | site prose writes „iCloud-Synchronisierung“ (site glossary) |
+| Restore purchases | `Restore purchases` | Käufe wiederherstellen | |
+| Whileback Pro / Pro | `Whileback Pro` / `Pro` | Whileback Pro / Pro | never translated |
+| Free plan | `Free plan` | Kostenloser Plan | plan card name on the site: „Kostenlos“ |
+| Monthly / Yearly / Lifetime | `Monthly` / `Yearly — best value` / `Lifetime — yours forever` | Monatlich / Jährlich – bestes Angebot / Einmalkauf – gehört für immer dir | plan cards: „Pro · Monatlich“, „Pro · Jährlich“, „Einmalkauf“; `Monthly plan` / `Yearly plan` → Monatsabo / Jahresabo |
+| Three events free, forever | same | Drei Aktivitäten kostenlos, für immer. | |
+| Widgets | `Timer`, `Four Timers`, `Log Grid`, `Event Grid`, `Paper Tape`, `Year Register`, `Emoji Calendar`, `Year Console` | Timer, Vier Timer, Eintragsraster, Aktivitätsraster, Papierstreifen, Jahresregister, Emoji-Kalender, Jahreskonsole | Year Console on iPad only |
+| 12 starter events | `starter.*`: Water plants, Change sheets, Vacuum, Smoke detector, Oil change, Car wash, Flea treatment, Haircut, Replace razor, Dentist, Medication, Call mom | Pflanzen gießen, Bettwäsche wechseln, Staubsaugen, Rauchmelder, Ölwechsel, Autowäsche, Flohschutz, Friseur, Rasierklinge wechseln, Zahnarzt, Medikamente, Mama anrufen | never market „Medikamente“ for medication safety |
+| Starter categories | `starterCategory.*`: Home, Car, Pets, Health, Self-care, People | Zuhause, Auto, Haustiere, Gesundheit, Körperpflege, Familie | |
+| kitchen-timer dial | (no UI string) | site: „Zifferblatt wie bei einem Küchenwecker“, „Küchenwecker-Zifferblatt“ | the store draft writes the variant „Ziffernblatt“ |
+| colors | `Sage`, `Clay`, `Plum`, `Slate`, `Teal`, `Graphite`, `Tobacco`, `Avocado` | Salbei, Terrakotta, Pflaume, Schiefer, Petrol, Graphit, Tabak, Avocado | |
+
+Other notes: several German UI strings contain en dashes („Etwas überfällig – wann immer es dir passt“,
+„Jährlich – bestes Angebot“); site copy quotes only the dash-free strings. The app saves with `Save` → „Sichern“.
+
+### German App Store listing (draft, not yet in App Store Connect)
+- Name: **Whileback: Zuletzt erledigt** (English: "Whileback", so it differs)
+- Subtitle: **Haushalt, Haustiere & Auto**
+- In-app purchases: not yet live; no German store prices to check.
+- Sprachen: not yet shown (app unreleased)

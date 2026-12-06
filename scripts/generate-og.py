@@ -83,6 +83,7 @@ ACCENT = {
     "soon":          "#9D8CF5",
     "taskful-day":   "#3FC79A",
     "tare":          "#4BA3E3",
+    "whileback":     "#C2531C",
     "wanderwiki":    "#2FAACB",
     "xiangqiful":    "#DDAA45",
 }
@@ -95,6 +96,7 @@ TAGLINE = {
     "millrace":      "A puzzle with a right answer.",
     "onehander":     "Watch web video with one thumb.",
     "sabres-and-rails": "Plan the war. Fight every battle yourself.",
+    "whileback":     "Tap when it's done. See how long it's been.",
     "gymlogger-x":   "Log lifts fast. Built for the gym.",
     "taskful-day":   "Plan the day. Finish it — calmly.",
     "tare":          "Balance every beam. Deduce the rest.",
@@ -109,6 +111,7 @@ META = {
     "chessful":      "Free · Mistake analysis · iPhone · iPad · Mac",
     "clippet":       "Free · Your own iCloud · No account · iPhone · iPad · Mac",
     "doesitfit":     "Free to start · Fits, Tight Fit, Does Not Fit · Offline · iPhone",
+    "whileback":     "Free for 3 events · No account · iPhone · iPad",
     "earnlock":      "$19.99 lifetime · No account · iPhone + Watch",
     "gymlogger-x":   "Free · Apple Watch · No account · iPhone",
     "liftlog":       "Pay once · Feels like equipment · iPhone",

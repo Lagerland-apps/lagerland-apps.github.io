@@ -1833,3 +1833,67 @@ Not live: https://apps.apple.com/it/app/id6829498729 returned HTTP 404 and the l
 | Fetch Link Previews | Scarica anteprime dei link | Clippet catalog |
 | Allow Full Access (keyboard) | Consenti accesso completo | Clippet catalog |
 | Sabres & Rails | Umano (two-player setup), Caporale / Sergente / Capitano, modalità Arcade / Strategia, Automatico, “Tutta la guerra”, treni dell’oro | it/apps/sabres-and-rails |
+
+---
+
+### Whileback (`whileback`, source `~/Downloads/sincewhen/`, ID 6842517371, NOT released; iPhone and iPad)
+
+Built 2026-12-06 from the string catalogs and the prepared listing `docs/appstore/it/metadata.md` (SW-32, unreviewed).
+
+#### Italian coverage
+| Catalog | keys | `it` translated | % |
+|---|---|---|---|
+| sincewhen/Localizable.xcstrings (app, paywall, notifications, starters) | 311 | 311 | 100 % |
+| sincewhen/AppShortcuts.xcstrings | 2 | 2 | 100 % |
+| sincewhen/InfoPlist.xcstrings | 2 | 1 | display name only (CFBundleName empty in every language) |
+| sincewhenWidgets/Localizable.xcstrings | 74 | 74 | 100 % |
+
+**Verdict: app is in Italian: yes** (in development, SW-32; the blueprint §7 still says English only, owner decision 2026-12-06 lets the pages say it). Register: tu ("Tocca il riquadro quando l’hai fatto", "Scegline fino a 3"). The app is feminine ("Whileback non è riuscita ad aprire…"). Italian UI strings keep em dashes in a few places ("Un po’ oltre il solito — quando vuoi", "A vita — tuo per sempre", "Annuale — più conveniente"): never copy them onto the site.
+
+Siri phrases (verbatim): "Registra ${event} in ${applicationName}", "Segna ${event} su ${applicationName}", "Annota ${event} in ${applicationName}"; "Quando ho registrato ${event} l’ultima volta in ${applicationName}", "Quand’è stata l’ultima volta di ${event} in ${applicationName}", "Quando ho fatto ${event} l’ultima volta su ${applicationName}". The app's own hint: “Prova “Registra Annaffiare le piante in Whileback” o “Quando ho registrato Annaffiare le piante l’ultima volta in Whileback?””. In prose the site paraphrases ("chiedi a Siri quando hai annaffiato le piante l’ultima volta"); the feature card quotes the hint phrase.
+
+#### Glossary
+| English term on site | English UI string | Italian UI string (verbatim) | Note |
+|---|---|---|---|
+| event | `Event` / `New event` | Evento / Nuovo evento | |
+| log (noun) / logs | `%lld logs` / `Logs` (tab) | registrazione, registrazioni / Registrazioni | never «registri» (sheet tell); "Total logs" = Registrazioni totali |
+| log (verb) / Log it | `Log` / `Log now` / notification `Log it` | Registra / Registra ora / Registra | the notification button is plain "Registra" |
+| See details (notification) | `See details` | Dettagli | |
+| tile | (text) `Tap the tile when it’s done` | riquadro ("Tocca il riquadro quando l’hai fatto") | |
+| dial / hand | (text) | quadrante (store listing) / lancetta ("La lancetta torna sulle 12") | "kitchen-timer dial" = quadrante da timer da cucina (site wording) |
+| Undo | `Undo` | Annulla | |
+| Now / Yesterday / Custom | | Ora / Ieri / Personalizzato | log sheet = «pannello di registrazione» on the site (no UI name) |
+| Log yesterday / Log with date… | | Registra ieri / Registra con data… | |
+| View insights (tile menu) | `View insights` | Vedi dettagli | |
+| Insights (tab) | `Insights` | Panoramica | the event screen's `Overview` segment is "Riepilogo" |
+| Today / Tomorrow / Recently done | | Oggi / Domani / Fatti di recente | `Recently logged` = Registrati di recente |
+| A little overdue | `A little overdue` | Un po’ oltre il solito | |
+| Usually every 7 days | `Usually every %lld days` | Di solito ogni 7 giorni (one: "Di solito ogni giorno") | |
+| Still learning your rhythm | | Sto ancora imparando il tuo ritmo | |
+| Usual rhythm / Last logged / Expected | | Ritmo abituale / Ultima volta / Previsto | `Expected tomorrow` = Previsto domani |
+| Set the rhythm myself | | Imposto io il ritmo | |
+| History | `History` | Cronologia | |
+| Pin to the top / Pinned | | Fissa in alto / Fissati | |
+| Archive / Unarchive | | Archivia / Ripristina | |
+| Quick log | `Quick log` | Registrazione rapida | |
+| Back up now | `Back up now` | Esegui backup ora | |
+| Export | `Export as JSON` / `Export as CSV` | Esporta in JSON / Esporta in CSV | |
+| iCloud sync | `iCloud sync` | Sincronizzazione iCloud | |
+| Restore purchases | `Restore purchases` | Ripristina acquisti | |
+| Free plan | `Free plan` | Piano gratuito | plan card name on the site: Gratis |
+| Open Event (shortcut action) | `Open Event` | Apri evento | |
+| Start with an empty Home | | Inizia con una Home vuota | the Home tab is "Home"; the iOS Home Screen stays «schermata Home» |
+| Widgets | Timer, Four Timers, Log Grid, Event Grid, Paper Tape, Year Register, Emoji Calendar, Year Console | Timer, Quattro timer, Griglia registrazioni, Griglia evento, Nastro di carta, Registro annuale, Calendario emoji, Console annuale | |
+| Starter events | Water plants, Change sheets, Vacuum, Smoke detector, Oil change, Car wash, Flea treatment, Haircut, Replace razor, Dentist, Medication, Call mom | Annaffiare le piante, Cambiare le lenzuola, Aspirapolvere, Rilevatore di fumo, Cambio olio, Lavaggio auto, Antipulci, Taglio di capelli, Cambiare la lametta, Dentista, Farmaci, Chiamare la mamma | |
+| Starter categories | Home, Pets, Car, Health, Self-care, People | Casa, Animali, Auto, Salute, Cura di sé, Persone | |
+| Colors | Clay, Sage, Slate, Plum, Teal, Avocado, Graphite, Tobacco | Argilla, Salvia, Ardesia, Prugna, Verde petrolio, Avocado, Grafite, Tabacco | |
+| streak | (none in UI) | «serie di giorni consecutivi» on the site, only to say there are none | |
+
+#### Paid tier names in the Italian UI
+**Whileback Pro** (never translated). Plans: Mensile ("Piano mensile"), Annuale ("Piano annuale"), A vita; "Pagamento unico"; "Tre eventi gratis, per sempre."; "Eventi illimitati, sincronizzazione iCloud e registrazione con Siri."; "Condiviso con te tramite In famiglia."; paywall line "Nessun account. Nessun tracciamento. Disdici quando vuoi."
+
+#### Italian App Store listing (prepared, not live)
+- Name: **Whileback: L’ultima volta**
+- Subtitle: **Casa, auto, piante e animali**
+- Keywords: faccende,pulizie,promemoria,routine,abitudini,annaffiare,cane,gatto,tagliando,olio,parrucchiere,adhd
+- The listing writes "Testo dinamico" for Dynamic Type; the site keeps "Dynamic Type" (as on every Italian app page).

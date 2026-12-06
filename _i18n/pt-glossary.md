@@ -1934,3 +1934,73 @@ Not live: https://apps.apple.com/pt/app/id6829498729 returned HTTP 404 on 2026-1
 |---|---|---|
 | Paste from Other Apps (iOS) | «Colar de outras apps»: Perguntar / Recusar / Permitir; alert «Permitir colar»; «Permitir acesso total» | Clippet pt-PT catalog; iOS UI not checked |
 | Sabres & Rails setup "Player" | «Humano» | pt/apps/sabres-and-rails |
+
+## Added 2026-12-06: Whileback
+
+### Whileback (`whileback`, source `sincewhen/`, ID 6842517371, NOT released; iPhone and iPad)
+
+### Portuguese coverage (pt-PT)
+| Catalog | keys | `pt-PT` translated | % |
+|---|---|---|---|
+| sincewhen/Localizable.xcstrings (main app, includes paywall) | 311 | 311 | 100 % |
+| sincewhen/AppShortcuts.xcstrings (Siri phrases) | 2 | 2 | 100 % |
+| sincewhen/InfoPlist.xcstrings | 2 | 1 | only `CFBundleName` missing (not user-visible; display name "Whileback") |
+| sincewhenWidgets/Localizable.xcstrings | 74 | 74 | 100 % |
+| sincewhenWidgets/InfoPlist.xcstrings | 2 | 1 | as above |
+
+Nothing user-visible is missing. **Verdict: app is in European Portuguese: yes** (SW-32, in development on 2026-12-06; the owner decided the pages may say so). Register: formal third person ("Toque", "Mantenha premido", "Adicione", "o seu ritmo", "Partilhado consigo"), the same as the site.
+
+### Glossary
+| English term on site | English UI string (key) | pt-PT UI string (catalog, verbatim) | Note |
+|---|---|---|---|
+| Home (tab) | `Home` | Início | the app's own screen: «o ecrã Início», never «ecrã principal» |
+| Insights (tab) | `Insights` | Resumo | `View insights` → "Ver resumo" |
+| Logs (tab) | `Logs` | Registos | log (noun) = registo; to log = registar |
+| tile | (text) | mosaico | "Toque no mosaico quando estiver feito" |
+| dial | (text) | mostrador (store listing) / temporizador (UI) | site: «mostrador de temporizador de cozinha» |
+| event | `Event` / `New event` | Evento / Novo evento | |
+| A little overdue | `A little overdue` | Passou do habitual | in «» on the site |
+| Usually every N days | `Usually every %lld days` | Normalmente a cada %lld dias (one: "Normalmente todos os dias") | "a cada" is listed as a Brazilian leftover for Soon.; quoted as the UI writes it (slide 2 also says «A CADA 7 DIAS») |
+| Still learning your rhythm | `Still learning your rhythm` | Ainda a aprender o seu ritmo | |
+| Usual rhythm / Expected / Last logged / Total logs | same | Ritmo habitual / Previsto / Último registo / Total de registos | `Expected today` / `Expected tomorrow` → "Previsto hoje" / "Previsto amanhã" |
+| Today / Tomorrow | `Today` / `Tomorrow` | Hoje / Amanhã | |
+| Recently done | `Recently done` | Feitos recentemente | |
+| Logs this month / Most logged this month | same | Registos este mês / Mais registado este mês | |
+| Log it (notification button) | `notification.action.logNow` | Registar | |
+| See details (notification button) | `notification.action.viewDetails` | Ver detalhes | |
+| notification text | `notification.due.body` | "%1$@ %2$@ costuma ser por esta altura." | |
+| Undo | `Undo` | Anular | |
+| Now / Yesterday / Custom | same | Agora / Ontem / Personalizado | `Log yesterday` → "Registar ontem"; `Log with date…` → "Registar com data…" |
+| History | `History` | Histórico | `Overview` → "Geral" |
+| Pin to the top / Pin / Unpin | same | Afixar no topo / Afixar / Desafixar | Apple's pt-PT verb (Soon. says "Fixar") |
+| Archive | `Archive` | Arquivar | |
+| Quick log | `Quick log` | Registo rápido | |
+| Set the rhythm myself | `Set the rhythm myself` | Definir o ritmo manualmente | |
+| Back up now | `Back up now` | Fazer cópia agora | `Backup` → "Cópia de segurança" |
+| Export as JSON / CSV | same | Exportar como JSON / Exportar como CSV | |
+| iCloud sync | `iCloud sync` | Sincronização com a iCloud | FLAG: the app makes iCloud feminine ("a sua iCloud", "a iCloud Drive"); the site writes «o iCloud», «o iCloud Drive» (sheet rule) |
+| Restore purchases | `Restore purchases` | Restaurar compras | |
+| Whileback Pro | `Whileback Pro` | Whileback Pro | never translated |
+| Free plan | `Free plan` | Plano gratuito | plan card name on the site: «Grátis» |
+| Monthly / Yearly / Lifetime | same | Mensal / Anual / Vitalício | `Paid once` → "Pagamento único"; `Yearly — best value` → "Anual — melhor preço" |
+| Open Event (Shortcuts action) | `Open Event` | Abrir evento | |
+| Siri phrases | AppShortcuts | "Registar ${event} no ${applicationName}"; "Quando foi a última vez de ${event} no ${applicationName}" | the site quotes «Quando foi a última vez de regar as plantas no Whileback?» |
+| Widgets | `Timer`, `Four Timers`, `Log Grid`, `Event Grid`, `Paper Tape`, `Year Register`, `Emoji Calendar`, `Year Console` | Temporizador, Quatro temporizadores, Grelha de registos, Grelha do evento, Fita de papel, Registo do ano, Calendário de emojis, Consola do ano | Year Console is iPad only |
+| Starter events | `starter.*` | Regar as plantas, Mudar os lençóis, Aspirar, Detetor de fumo, Mudar o óleo, Lavar o carro, Desparasitação, Cortar o cabelo, Trocar a lâmina, Dentista, Medicação, Ligar à mãe | categories: Casa, Carro, Animais, Saúde, Pessoas, Autocuidado |
+| Sort | `Expected soonest` | Mais próximos | |
+| streak (only to say there are none) | (none in the UI) | sequência | the word Soon. and Taskful Day use |
+
+Top 10 for the site: mosaico; registo / registar; Início; Resumo; Registos; «Passou do habitual»; «Normalmente a cada 7 dias»; Anular; Afixar; Vitalício.
+
+### Portuguese App Store listing (prepared, not live)
+Source: `~/Downloads/sincewhen/docs/appstore/pt-PT/metadata.md` (generated by SW-32, needs a native review; unpublished, reference only).
+- Name: **Whileback: Última vez que fiz**
+- Subtitle: **Casa, carro, plantas e animais**
+- Keywords: quando,foi,registo,tarefas,domésticas,regar,cabeleireiro,óleo,desparasitação,cão,gato,rotina,phda
+- Description terms: mosaico, mostrador, «Passou do habitual», Anular, Resumo, Registos, Registar, ritmo habitual, "na sua iCloud Drive" (feminine), "texto dinâmico"; register formal. The description says "Lembretes opcionais por volta do dia" and "Um widget para o ecrã bloqueado"; the site keeps the English page's wording (10:00 on the expected day; Lock Screen sizes of Timer).
+
+### Flags
+1. The app says «Sem contas. Sem rastreio.» on the paywall: «rastreio» is the word the site never uses (Brazilian; Apple Portugal: «seguimento»). App-side wording, not quoted on the site.
+2. iCloud is feminine across the app («a sua iCloud», «a iCloud Drive», «iCloud cheia»); Apple Portugal and the site write «o iCloud» and «o iCloud Drive».
+3. «Normalmente a cada %lld dias» uses «a cada», listed as a Brazilian leftover for Soon.; Portugal also says «de %lld em %lld dias». Quoted on the site as the UI writes it.
+4. «Conta Apple» is capitalised in one UI sentence ("Esta Conta Apple não tem…"); Apple Portugal writes «conta Apple» in prose.

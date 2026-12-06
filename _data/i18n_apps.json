@@ -1655,6 +1655,71 @@
    "tagline": "Durch Wikipedia wischen, ein Gedanke nach dem anderen.",
    "url": "/de/apps/wanderwiki/"
   },
+  "whileback": {
+   "faq": [
+    {
+     "a": "Whileback zeigt, wie lange es her ist, dass du etwas zuletzt gemacht hast. Du legst die Dinge an, die alle paar Wochen anstehen, etwa Pflanzen gießen, Flohschutz oder Ölwechsel, und tippst jedes Mal auf eine Kachel, wenn du eins davon erledigst. Die Kachel zeigt die Zeit seitdem, und nach ein paar Einträgen zeigt die App, wie oft du es üblicherweise machst und wann es als Nächstes erwartet wird.",
+     "q": "Was macht Whileback?"
+    },
+    {
+     "a": "Ja, der Download ist kostenlos, und der kostenlose Plan hat kein Zeitlimit. Er umfasst bis zu 3 Aktivitäten, archivierte mitgezählt, mit Eintragen per Tipp, dem gelernten Rhythmus, Kalender, Diagrammen, Einblicken, Erinnerungen, allen Widgets, Backup und Export. Whileback Pro bringt unbegrenzt viele Aktivitäten, die iCloud-Synchronisierung zwischen deinen Geräten und das Eintragen mit Siri, monatlich, jährlich oder mit einem Einmalkauf. Eine kostenlose Testphase gibt es nicht, ein Konto auch nicht.",
+     "q": "Ist Whileback kostenlos?"
+    },
+    {
+     "a": "Nein. Es gibt keine Streaks, Ziele, Punkte oder Tagespensen, und die App zählt nie, was du nicht gemacht hast. Gedacht ist sie für Dinge ohne festen Termin, bei denen du wissen willst, wie lange es her ist. Läuft etwas über seine übliche Zeit hinaus, zeigt die Kachel „Etwas überfällig“ und wartet, bis du dazu kommst.",
+     "q": "Ist Whileback ein Habit-Tracker?"
+    },
+    {
+     "a": "Aus den Abständen zwischen deinen Einträgen. Sobald eine Aktivität drei Einträge hat, ermittelt Whileback einen typischen Abstand, gewichtet neuere Abstände stärker und ignoriert Ausreißer, etwa eine Lücke von sechs Monaten, die du nicht eingetragen hast. Bis dahin steht dort „Dein Rhythmus wird noch gelernt“. Du kannst für jede Aktivität auch selbst einen festen Rhythmus festlegen.",
+     "q": "Woher weiß Whileback, wie oft ich etwas mache?"
+    },
+    {
+     "a": "Ja. Wähl „Gestern“ oder „Manuell“ mit beliebigem Datum und beliebiger Uhrzeit und füg auf Wunsch eine Notiz hinzu. Das Fenster zum Eintragen bleibt offen, sodass du mehrere vergangene Termine hintereinander eintragen kannst. Jeden Eintrag kannst du später im „Verlauf“ der Aktivität oder im Tab „Einträge“ bearbeiten oder löschen.",
+     "q": "Kann ich etwas eintragen, das ich früher gemacht habe?"
+    },
+    {
+     "a": "Erinnerungen sind aus, bis du für eine Aktivität eine einschaltest. Am erwarteten Tag dieser Aktivität sagt dir um 10:00 Uhr eine Mitteilung, dass sie meistens um diese Zeit dran ist, mit der Taste „Eintragen“, die einträgt, ohne die App zu öffnen. Erinnerungen machen keinen Ton, setzen kein Kennzeichen und wiederholen sich nicht, wenn der Tag vorbei ist. Nach der Erlaubnis für Mitteilungen fragt die App erst, wenn du deine erste Erinnerung einschaltest.",
+     "q": "Wie funktionieren die Erinnerungen?"
+    },
+    {
+     "a": "Sieben Widgets für den Home-Bildschirm auf dem iPhone und acht auf dem iPad: Timer, Vier Timer, Eintragsraster, Aktivitätsraster, Papierstreifen, Jahresregister, Emoji-Kalender und, nur auf dem iPad, Jahreskonsole. Die Widgets „Timer“ und „Vier Timer“ haben Tasten zum Eintragen, und jedes Widget ist kostenlos. Außerdem gibt es den Timer in Größen für den Sperrbildschirm; sie zeigen eine Aktivität, ohne Taste zum Eintragen.",
+     "q": "Welche Widgets hat Whileback?"
+    },
+    {
+     "a": "Ja, mit Whileback Pro. Die iCloud-Synchronisierung ist standardmäßig aus. Schaltest du sie ein, werden deine Aktivitäten und Einträge über deine eigene private iCloud synchronisiert; dafür muss jedes Gerät bei iCloud angemeldet sein. Alles wird zuerst auf dem Gerät gespeichert, deshalb funktioniert die App weiter, wenn iCloud nicht verfügbar ist.",
+     "q": "Synchronisiert Whileback zwischen iPhone und iPad?"
+    },
+    {
+     "a": "Ja, beides kostenlos. Nach Änderungen und wenn du die App verlässt, sichert Whileback eine Backup-Datei in iCloud Drive, in einem Ordner „Whileback“, den du in der App „Dateien“ öffnen kannst; mit „Jetzt sichern“ legst du jederzeit eine an. Außerdem kannst du jede Aktivität und jeden Eintrag als JSON-Datei exportieren oder jeden Eintrag als CSV-Tabelle. Eine Backup-Datei importieren kann die App nicht.",
+     "q": "Kann ich meine Daten sichern oder exportieren?"
+    },
+    {
+     "a": "Nein. Es gibt kein Konto, keine Analyse-Tools, keine Werbung und keinen Code von Drittanbietern, und die App baut selbst keine Netzwerkverbindungen auf. Deine Aktivitäten bleiben auf deinem Gerät, in deinem eigenen Backup in iCloud Drive und, wenn du die Synchronisierung einschaltest, in deiner eigenen privaten iCloud. Lagerland Apps kann nichts davon lesen.",
+     "q": "Erfasst Whileback Daten?"
+    },
+    {
+     "a": "Nichts wird gesperrt, versteckt oder gelöscht. Jede Aktivität bleibt erhalten, und du kannst sie weiter eintragen; die iCloud-Synchronisierung hört auf. Für mehr als die 3 kostenlosen Aktivitäten brauchst du wieder Pro. Auf dem Whileback-Pro-Bildschirm findest du „Käufe wiederherstellen“.",
+     "q": "Was passiert mit meinen Aktivitäten, wenn Pro endet?"
+    },
+    {
+     "a": "Auf iPhone und iPad mit iOS oder iPadOS 26.5 oder neuer, auch auf dem iPhone Duo, zu- oder aufgeklappt. Auf dem iPad bekommst du eine Seitenleiste und Tastaturkurzbefehle. Eine Version für Mac, Apple Watch oder Android gibt es nicht.",
+     "q": "Auf welchen Geräten läuft Whileback?"
+    },
+    {
+     "a": "Auf Englisch und in 32 weiteren Sprachen, darunter Deutsch, Französisch, Spanisch, Italienisch, Portugiesisch, Niederländisch, Japanisch, Koreanisch und Chinesisch. Die App richtet sich nach der Sprache deines Geräts.",
+     "q": "In welchen Sprachen gibt es Whileback?"
+    },
+    {
+     "a": "Ja. Text wächst mit „Größerer Text“ (Dynamic Type) bis zu den größten Schriftgrößen der Bedienungshilfen, und bei großer Schrift werden aus den Kacheln einspaltige Zeilen. VoiceOver liest jede Kachel als ein Element vor, mit der Zeit seit dem letzten Mal und dem erwarteten Tag, und die Diagramme haben Audiografiken. „Bewegung reduzieren“, „Kontrast erhöhen“ und „Transparenz reduzieren“ werden unterstützt, und der Status wird nie nur durch Farbe angezeigt.",
+     "q": "Ist Whileback barrierefrei?"
+    }
+   ],
+   "seo": {
+    "description": "Wann hast du zuletzt die Pflanzen gegossen oder die Bettwäsche gewechselt? Ein Tipp trägt es ein, und Whileback lernt, wie oft du es meist machst."
+   },
+   "tagline": "Für alles, was alle paar Wochen ansteht: Sieh, wie lange es her ist, dass du es zuletzt erledigt hast.",
+   "url": "/de/apps/whileback/"
+  },
   "xiangqiful": {
    "faq": [
     {
@@ -3372,6 +3437,71 @@
    },
    "tagline": "Desliza por Wikipedia, una idea tras otra.",
    "url": "/es/apps/wanderwiki/"
+  },
+  "whileback": {
+   "faq": [
+    {
+     "a": "Whileback registra cuánto tiempo ha pasado desde la última vez que hiciste algo. Añades las cosas que tocan cada pocas semanas, como regar las plantas, el antipulgas o el cambio de aceite, y tocas un mosaico cada vez que haces una. El mosaico muestra el tiempo que ha pasado y, tras unos cuantos registros, la app muestra cada cuánto lo sueles hacer y cuándo vuelve a tocar.",
+     "q": "¿Qué hace Whileback?"
+    },
+    {
+     "a": "Sí, la descarga es gratis y el plan gratuito no tiene límite de tiempo. Incluye hasta 3 eventos, contando los archivados, con registro con un toque, el ritmo aprendido, calendario, gráficos, Resumen, recordatorios, todos los widgets, copia de seguridad y exportación. Whileback Pro añade eventos ilimitados, sincronización con iCloud entre tus dispositivos y registro con Siri, con pago mensual, anual o único. No hay prueba gratuita ni cuenta.",
+     "q": "¿Es gratis Whileback?"
+    },
+    {
+     "a": "No. No tiene rachas, objetivos, puntuaciones ni metas diarias, y nunca cuenta lo que no hiciste. Es para las cosas sin fecha fija, cuando quieres saber cuánto tiempo ha pasado. Cuando algo pasa de su tiempo habitual, el mosaico dice «Ya toca» y espera a que te pongas con ello.",
+     "q": "¿Es Whileback una app de hábitos?"
+    },
+    {
+     "a": "Por los intervalos entre tus registros. Cuando un evento tiene tres registros, Whileback calcula un intervalo típico, da más peso a los intervalos recientes e ignora los valores atípicos, como un hueco de seis meses que se te olvidó registrar. Hasta entonces dice «Aún aprendiendo tu ritmo». También puedes fijar tú un ritmo para cualquier evento.",
+     "q": "¿Cómo sabe Whileback cada cuánto hago algo?"
+    },
+    {
+     "a": "Sí. Elige Ayer, o Personalizado con cualquier fecha y hora, y añade una nota si quieres. La hoja de registro sigue abierta, así que puedes introducir varias fechas pasadas seguidas. Más tarde puedes editar o eliminar cualquier registro desde el Historial del evento o desde la pestaña Registros.",
+     "q": "¿Puedo registrar algo que hice en el pasado?"
+    },
+    {
+     "a": "Los recordatorios están desactivados hasta que activas uno en un evento. El día previsto de ese evento, una notificación a las 10:00 te dice que suele tocar por estas fechas, con un botón Registrar que lo registra sin abrir la app. Los recordatorios no suenan, no ponen globo en el icono y no se repiten cuando pasa el día. La app solo pide permiso para las notificaciones cuando activas tu primer recordatorio.",
+     "q": "¿Cómo funcionan los recordatorios?"
+    },
+    {
+     "a": "Siete widgets para la pantalla de inicio en el iPhone y ocho en el iPad: Temporizador, «Cuatro temporizadores», «Cuadrícula de registros», «Cuadrícula de evento», «Cinta de papel», «Registro anual», «Calendario de emojis» y, solo en el iPad, «Consola anual». Temporizador y «Cuatro temporizadores» tienen botones para registrar, y todos los widgets son gratis. Temporizador también tiene tamaños para la pantalla de bloqueo, que muestran un evento sin botón para registrar.",
+     "q": "¿Qué widgets tiene Whileback?"
+    },
+    {
+     "a": "Sí, con Whileback Pro. La sincronización con iCloud está desactivada por defecto; cuando la activas, tus eventos y registros se sincronizan a través de tu propio iCloud privado, y para eso necesitas una cuenta de iCloud en cada dispositivo. Todo se guarda primero en el dispositivo, así que la app sigue funcionando cuando iCloud no está disponible.",
+     "q": "¿Se sincroniza Whileback entre el iPhone y el iPad?"
+    },
+    {
+     "a": "Sí, y las dos cosas son gratis. Whileback guarda una copia de seguridad en iCloud Drive, en una carpeta Whileback que puedes abrir en la app Archivos, después de los cambios y cuando sales de la app; «Hacer copia ahora» guarda una en el momento. También puedes exportar todos los eventos y registros en un archivo JSON, o todos los registros en una hoja de cálculo CSV. La app no puede importar un archivo de copia de seguridad.",
+     "q": "¿Puedo hacer una copia de seguridad o exportar mis datos?"
+    },
+    {
+     "a": "No. No hay cuenta, analíticas, publicidad ni código de terceros, y la app no abre conexiones de red propias. Tus eventos se quedan en tu dispositivo, en tu propia copia de seguridad de iCloud Drive y, si activas la sincronización, en tu propio iCloud privado. Lagerland Apps no puede leer nada de eso.",
+     "q": "¿Recopila datos Whileback?"
+    },
+    {
+     "a": "No se bloquea, oculta ni elimina nada. Todos los eventos se quedan y puedes seguir registrándolos, y la sincronización con iCloud se detiene. Para añadir eventos por encima de los 3 gratuitos vuelves a necesitar Pro. «Restaurar compras» está en la pantalla de Whileback Pro.",
+     "q": "¿Qué pasa con mis eventos si Pro termina?"
+    },
+    {
+     "a": "En iPhone y iPad con iOS o iPadOS 26.5 o posterior, también en el iPhone Duo, plegado o abierto. En el iPad tienes una barra lateral y atajos de teclado. No hay versión para Mac, Apple Watch ni Android.",
+     "q": "¿En qué dispositivos funciona Whileback?"
+    },
+    {
+     "a": "En inglés y en 32 idiomas más, entre ellos el español, el alemán, el francés, el italiano, el portugués, el neerlandés, el japonés, el coreano y el chino. La app usa el idioma de tu dispositivo.",
+     "q": "¿En qué idiomas está Whileback?"
+    },
+    {
+     "a": "Sí. El texto sigue el tamaño de texto del sistema (Dynamic Type) hasta los tamaños de accesibilidad, y con el texto grande los mosaicos pasan a filas en una sola columna. VoiceOver lee cada mosaico como un solo elemento, con el tiempo que ha pasado y cuándo está previsto, y los gráficos se pueden escuchar como gráficos de audio. La app es compatible con «Reducir movimiento», «Aumentar contraste» y «Reducir transparencia», y nunca indica el estado solo con el color.",
+     "q": "¿Es accesible Whileback?"
+    }
+   ],
+   "seo": {
+    "description": "Mira cuánto hace que regaste las plantas o cambiaste las sábanas. Un toque lo registra y Whileback aprende cada cuánto lo sueles hacer. iPhone y iPad."
+   },
+   "tagline": "Mira cuánto tiempo ha pasado desde la última vez que lo hiciste, para esas cosas que tocan cada pocas semanas.",
+   "url": "/es/apps/whileback/"
   },
   "xiangqiful": {
    "faq": [
@@ -5091,6 +5221,71 @@
    "tagline": "Glissez à travers Wikipédia, une idée après l’autre.",
    "url": "/fr/apps/wanderwiki/"
   },
+  "whileback": {
+   "faq": [
+    {
+     "a": "Whileback indique depuis combien de temps vous avez fait quelque chose pour la dernière fois. Vous ajoutez ce qui revient toutes les quelques semaines, comme arroser les plantes, un antipuces ou une vidange, et vous touchez une tuile chaque fois que vous le faites. La tuile affiche le temps écoulé et, après quelques entrées, l’app montre à quel rythme vous le faites d’habitude et quand c’est prévu la prochaine fois.",
+     "q": "Que fait Whileback ?"
+    },
+    {
+     "a": "Oui, le téléchargement est gratuit, et la version gratuite n’a pas de limite de durée. Elle couvre 3 activités au plus, archivées comprises, avec la saisie d’une touche, le rythme appris, le calendrier, les graphiques, le Bilan, les rappels, tous les widgets, la sauvegarde et l’export. Whileback Pro ajoute les activités illimitées, la synchronisation iCloud entre vos appareils et la saisie avec Siri, au mois, à l’année ou en une seule fois. Il n’y a ni essai gratuit ni compte.",
+     "q": "Whileback est-elle gratuite ?"
+    },
+    {
+     "a": "Non. Elle n’a ni séries, ni objectifs, ni scores, ni cible quotidienne, et elle ne compte jamais ce que vous n’avez pas fait. Elle sert pour ce qui n’a pas de date fixe, quand vous voulez savoir depuis combien de temps c’est fait. Quand une activité dépasse son intervalle habituel, la tuile affiche « Date un peu passée » et attend que vous vous en occupiez.",
+     "q": "Whileback est-elle une app de suivi d’habitudes ?"
+    },
+    {
+     "a": "Grâce aux intervalles entre vos entrées. Dès qu’une activité a trois entrées, Whileback calcule un intervalle type, donne plus de poids aux intervalles récents et écarte les valeurs aberrantes, comme un trou de six mois que vous avez oublié de noter. D’ici là, elle affiche « Apprentissage de votre rythme en cours ». Vous pouvez aussi fixer vous-même un rythme pour n’importe quelle activité.",
+     "q": "Comment Whileback sait-elle à quel rythme je fais quelque chose ?"
+    },
+    {
+     "a": "Oui. Choisissez Hier, ou Personnalisé avec n’importe quelle date et heure, et ajoutez une note si vous voulez. La fiche de saisie reste ouverte : vous pouvez saisir plusieurs dates passées d’affilée. Vous pouvez modifier ou supprimer n’importe quelle entrée plus tard, depuis l’historique de l’activité ou depuis l’onglet Entrées.",
+     "q": "Peut-on noter une activité faite dans le passé ?"
+    },
+    {
+     "a": "Les rappels restent désactivés tant que vous n’en activez pas un pour une activité. Le jour prévu de cette activité, une notification à 10 h vous dit que c’est généralement le moment, avec un bouton « Noter » qui la note sans ouvrir l’app. Les rappels ne font aucun son, n’ajoutent pas de pastille et ne se répètent pas une fois le jour passé. L’autorisation des notifications n’est demandée que lorsque vous activez votre premier rappel.",
+     "q": "Comment fonctionnent les rappels ?"
+    },
+    {
+     "a": "Sept widgets pour l’écran d’accueil sur iPhone et huit sur iPad : Minuteur, Quatre minuteurs, Grille des entrées, Grille d’activité, Bande papier, Registre annuel, Calendrier emoji et, sur iPad seulement, Console annuelle. Minuteur et Quatre minuteurs ont des boutons « Noter », et tous les widgets sont gratuits. Minuteur existe aussi en tailles pour l’écran verrouillé, qui affichent une activité sans bouton « Noter ».",
+     "q": "Quels widgets propose Whileback ?"
+    },
+    {
+     "a": "Oui, avec Whileback Pro. La synchronisation iCloud est désactivée par défaut ; quand vous l’activez, vos activités et vos entrées se synchronisent via votre propre iCloud privé, ce qui demande un compte iCloud sur chaque appareil. Tout est d’abord enregistré sur l’appareil, donc l’app continue de fonctionner quand iCloud n’est pas disponible.",
+     "q": "Whileback se synchronise-t-elle entre iPhone et iPad ?"
+    },
+    {
+     "a": "Oui, les deux gratuitement. Whileback enregistre un fichier de sauvegarde dans iCloud Drive, dans un dossier Whileback que vous pouvez ouvrir dans l’app Fichiers, après des modifications et quand vous quittez l’app ; « Sauvegarder maintenant » en enregistre un à la demande. Vous pouvez aussi exporter chaque activité et chaque entrée dans un fichier JSON, ou chaque entrée dans un tableur CSV. L’app ne peut pas importer un fichier de sauvegarde.",
+     "q": "Peut-on sauvegarder ou exporter ses données ?"
+    },
+    {
+     "a": "Non. Il n’y a ni compte, ni outil d’analyse, ni publicité, ni code tiers, et l’app n’établit aucune connexion réseau d’elle-même. Vos activités restent sur votre appareil, dans votre propre sauvegarde iCloud Drive et dans votre propre iCloud privé si vous activez la synchronisation. Lagerland Apps ne peut rien en lire.",
+     "q": "Whileback collecte-t-elle des données ?"
+    },
+    {
+     "a": "Rien n’est verrouillé, masqué ni supprimé. Chaque activité reste et vous pouvez continuer à la noter, et la synchronisation iCloud s’arrête. Pour ajouter des activités au-delà des 3 gratuites, il faut de nouveau Pro. « Restaurer les achats » se trouve sur l’écran Whileback Pro.",
+     "q": "Que deviennent mes activités si Pro prend fin ?"
+    },
+    {
+     "a": "Sur iPhone et iPad avec iOS ou iPadOS 26.5 ou version ultérieure, y compris l’iPhone Duo, plié ou ouvert. Sur iPad, vous avez une barre latérale et des raccourcis clavier. Il n’existe pas de version pour Mac, Apple Watch ou Android.",
+     "q": "Sur quels appareils fonctionne Whileback ?"
+    },
+    {
+     "a": "Oui. L’app est disponible en anglais et dans 32 autres langues, dont le français, l’allemand, l’espagnol, l’italien, le portugais, le néerlandais, le japonais, le coréen et le chinois. Elle suit la langue de votre appareil.",
+     "q": "Whileback existe-t-elle en français ?"
+    },
+    {
+     "a": "Oui. Le texte suit Dynamic Type jusqu’aux tailles d’accessibilité, et les tuiles deviennent des lignes sur une seule colonne quand il est grand. VoiceOver lit chaque tuile comme un seul élément, avec le temps écoulé et la date prévue, et les graphiques s’écoutent grâce aux graphiques audio. « Réduire les animations », « Augmenter le contraste » et « Réduire la transparence » sont pris en charge, et l’état n’est jamais indiqué par la couleur seule.",
+     "q": "Whileback est-elle accessible ?"
+    }
+   ],
+   "seo": {
+    "description": "Arroser les plantes, changer les draps, la vidange : voyez depuis combien de temps c’est fait. Une touche pour noter, et Whileback apprend votre rythme."
+   },
+   "tagline": "Voyez à quand remonte la dernière fois, pour tout ce qui revient toutes les quelques semaines.",
+   "url": "/fr/apps/whileback/"
+  },
   "xiangqiful": {
    "faq": [
     {
@@ -6804,6 +6999,71 @@
    },
    "tagline": "Scorri Wikipedia, un’idea alla volta.",
    "url": "/it/apps/wanderwiki/"
+  },
+  "whileback": {
+   "faq": [
+    {
+     "a": "Whileback tiene il conto del tempo passato dall’ultima volta che hai fatto qualcosa. Aggiungi le cose che tornano ogni qualche settimana, come annaffiare le piante, l’antipulci o il cambio dell’olio, e tocchi un riquadro ogni volta che ne fai una. Il riquadro mostra il tempo trascorso e, dopo qualche registrazione, l’app mostra ogni quanto la fai di solito e quando è prevista di nuovo.",
+     "q": "Cosa fa Whileback?"
+    },
+    {
+     "a": "Sì, il download è gratuito e il piano gratuito non ha limiti di tempo. Comprende fino a 3 eventi, archiviati compresi, con registrazione con un tocco, ritmo appreso, calendario, grafici, Panoramica, promemoria, tutti i widget, backup ed esportazione. Whileback Pro aggiunge eventi illimitati, la sincronizzazione iCloud tra i tuoi dispositivi e la registrazione con Siri, con pagamento mensile, annuale o una volta sola. Non c’è una prova gratuita e non serve un account.",
+     "q": "Whileback è gratis?"
+    },
+    {
+     "a": "No. Non ha serie di giorni consecutivi, obiettivi, punteggi né traguardi giornalieri, e non conta mai quello che non hai fatto. È pensata per le cose senza una data fissa, quando vuoi sapere quanto tempo è passato. Quando qualcosa supera il suo tempo abituale, il riquadro dice “Un po’ oltre il solito” e aspetta finché non te ne occupi.",
+     "q": "Whileback è un’app per le abitudini?"
+    },
+    {
+     "a": "Dagli intervalli tra le tue registrazioni. Quando un evento ha tre registrazioni, Whileback calcola un intervallo tipico, dà più peso agli intervalli recenti e ignora i valori anomali, come un vuoto di sei mesi che hai dimenticato di registrare. Fino ad allora dice “Sto ancora imparando il tuo ritmo”. Puoi anche impostare tu un ritmo fisso per qualsiasi evento.",
+     "q": "Come fa Whileback a sapere ogni quanto faccio una cosa?"
+    },
+    {
+     "a": "Sì. Scegli Ieri, oppure Personalizzato con qualsiasi data e ora, e aggiungi una nota facoltativa. Il pannello di registrazione resta aperto, così puoi inserire diverse date passate una dopo l’altra. Puoi modificare o eliminare ogni registrazione in seguito, dalla Cronologia dell’evento o dalla scheda Registrazioni.",
+     "q": "Posso registrare qualcosa che ho fatto in passato?"
+    },
+    {
+     "a": "I promemoria restano disattivati finché non ne attivi uno per un evento. Nel giorno previsto per quell’evento, una notifica alle 10:00 ti dice che di solito è più o meno ora, con un pulsante Registra che lo registra senza aprire l’app. I promemoria non fanno suoni, non aggiungono badge e non si ripetono dopo che il giorno è passato. Il permesso per le notifiche viene chiesto solo quando attivi il tuo primo promemoria.",
+     "q": "Come funzionano i promemoria?"
+    },
+    {
+     "a": "Sette widget per la schermata Home su iPhone e otto su iPad: Timer, Quattro timer, Griglia registrazioni, Griglia evento, Nastro di carta, Registro annuale, Calendario emoji e, solo su iPad, Console annuale. Timer e Quattro timer hanno i pulsanti per registrare, e tutti i widget sono gratuiti. Timer esiste anche nelle dimensioni per la schermata di blocco, che mostrano un evento senza pulsante per registrare.",
+     "q": "Quali widget ha Whileback?"
+    },
+    {
+     "a": "Sì, con Whileback Pro. La sincronizzazione iCloud è disattivata per impostazione predefinita; quando la attivi, eventi e registrazioni si sincronizzano tramite il tuo iCloud privato, che richiede un account iCloud su ogni dispositivo. Tutto viene salvato prima sul dispositivo, così l’app continua a funzionare quando iCloud non è disponibile.",
+     "q": "Whileback si sincronizza tra iPhone e iPad?"
+    },
+    {
+     "a": "Sì, entrambe le cose gratis. Whileback salva un file di backup su iCloud Drive, in una cartella Whileback che puoi aprire nell’app File, dopo le modifiche e quando esci dall’app; “Esegui backup ora” ne salva uno quando vuoi. Puoi anche esportare ogni evento e ogni registrazione in un file JSON, oppure ogni registrazione in un foglio di calcolo CSV. L’app non può importare un file di backup.",
+     "q": "Posso fare il backup o esportare i miei dati?"
+    },
+    {
+     "a": "No. Non ci sono account, strumenti di analisi, pubblicità né codice di terze parti, e l’app non effettua connessioni di rete proprie. I tuoi eventi restano sul tuo dispositivo, nel backup sul tuo iCloud Drive e nel tuo iCloud privato, se attivi la sincronizzazione. Lagerland Apps non può leggere nulla di tutto questo.",
+     "q": "Whileback raccoglie dati?"
+    },
+    {
+     "a": "Niente viene bloccato, nascosto o eliminato. Ogni evento resta e puoi continuare a registrarlo, mentre la sincronizzazione iCloud si interrompe. Per aggiungere eventi oltre i 3 gratuiti serve di nuovo Pro. “Ripristina acquisti” si trova nella schermata Whileback Pro.",
+     "q": "Cosa succede ai miei eventi se Pro termina?"
+    },
+    {
+     "a": "Su iPhone e iPad con iOS o iPadOS 26.5 o versioni successive, compreso l’iPhone Duo, chiuso o aperto. Su iPad hai una barra laterale e le scorciatoie da tastiera. Non esiste una versione per Mac, Apple Watch o Android.",
+     "q": "Su quali dispositivi funziona Whileback?"
+    },
+    {
+     "a": "In inglese e in altre 32 lingue, tra cui italiano, tedesco, francese, spagnolo, portoghese, olandese, giapponese, coreano e cinese. L’app segue la lingua del tuo dispositivo.",
+     "q": "In quali lingue è disponibile Whileback?"
+    },
+    {
+     "a": "Sì. Il testo segue Dynamic Type fino alle dimensioni per l’accessibilità, e quando è grande i riquadri diventano righe su una sola colonna. VoiceOver legge ogni riquadro come un unico elemento, con quanto tempo è passato e quando è previsto, e i grafici si possono ascoltare come grafici audio. L’app funziona con “Riduci movimento”, “Aumenta contrasto” e “Riduci trasparenza”, e lo stato non viene mai indicato solo dal colore.",
+     "q": "Whileback è accessibile?"
+    }
+   ],
+   "seo": {
+    "description": "Guarda quanto tempo è passato dall’ultima volta che hai annaffiato le piante o cambiato le lenzuola. Un tocco lo registra e Whileback impara il tuo ritmo."
+   },
+   "tagline": "Guarda quanto tempo è passato dall’ultima volta che l’hai fatto, per le cose che tornano ogni qualche settimana.",
+   "url": "/it/apps/whileback/"
   },
   "xiangqiful": {
    "faq": [
@@ -8531,6 +8791,71 @@
    "tagline": "Veeg door Wikipedia, één idee per keer.",
    "url": "/nl/apps/wanderwiki/"
   },
+  "whileback": {
+   "faq": [
+    {
+     "a": "Whileback houdt bij hoelang het geleden is dat je iets voor het laatst deed. Je voegt de dingen toe die om de paar weken terugkomen, zoals de planten water geven, een vlooienmiddel of de olie verversen, en tikt op een tegel telkens als je er een doet. De tegel toont de tijd sindsdien, en na een paar logs laat de app zien hoe vaak je het meestal doet en wanneer het weer verwacht wordt.",
+     "q": "Wat doet Whileback?"
+    },
+    {
+     "a": "Ja, de download is gratis, en de gratis versie heeft geen tijdslimiet. Daarin zitten, voor maximaal 3 activiteiten (gearchiveerde meegeteld), loggen met één tik, het geleerde ritme, de kalender, grafieken, Inzichten, herinneringen, alle widgets, de reservekopie en export. Whileback Pro voegt onbeperkt activiteiten, iCloud-synchronisatie tussen je apparaten en loggen met Siri toe, per maand, per jaar of met een eenmalige aankoop. Er is geen gratis proefperiode, en een account heb je niet nodig.",
+     "q": "Is Whileback gratis?"
+    },
+    {
+     "a": "Nee. De app kent geen reeksen, doelen, scores of dagelijkse streefgetallen, en telt nooit wat je niet deed. Whileback is voor dingen zonder vaste datum, waarbij je wilt weten hoelang het geleden is. Is iets langer geleden dan gebruikelijk, dan staat er ‘Al even verwacht’ op de tegel en wacht die tot je eraan toekomt.",
+     "q": "Is Whileback een habit tracker?"
+    },
+    {
+     "a": "Uit de tijd tussen je logs. Zodra een activiteit drie logs heeft, berekent Whileback een gebruikelijke tussentijd, laat recente tussenpozen zwaarder meetellen en negeert uitschieters, zoals een gat van zes maanden dat je vergat te loggen. Tot die tijd staat er ‘Leert je ritme nog kennen’. Je kunt voor elke activiteit ook zelf een vast ritme instellen.",
+     "q": "Hoe weet Whileback hoe vaak ik iets doe?"
+    },
+    {
+     "a": "Ja. Kies ‘Gisteren’, of ‘Aangepast’ met elke datum en tijd, en voeg eventueel een notitie toe. Het logvenster blijft open, zodat je meerdere eerdere datums achter elkaar kunt invoeren. Elke log kun je later wijzigen of verwijderen via ‘Geschiedenis’ van de activiteit of via het tabblad Logs.",
+     "q": "Kan ik iets loggen dat ik eerder deed?"
+    },
+    {
+     "a": "Herinneringen staan uit tot je er een aanzet voor een activiteit. Op de verwachte dag van die activiteit zegt een melding om 10:00 uur dat het meestal rond deze tijd is, met de knop ‘Log het’, die het logt zonder de app te openen. Herinneringen maken geen geluid, zetten geen badge en worden niet herhaald als de dag voorbij is. Om toestemming voor meldingen wordt pas gevraagd als je je eerste herinnering aanzet.",
+     "q": "Hoe werken herinneringen?"
+    },
+    {
+     "a": "Zeven widgets voor het beginscherm op de iPhone en acht op de iPad: Timer, Vier timers, Lograster, Activiteitenraster, Papierstrook, Jaarregister, Emojikalender en, alleen op de iPad, Jaarconsole. Timer en Vier timers hebben logknoppen, en elke widget is gratis. Er zijn ook formaten van Timer voor het toegangsscherm, die één activiteit tonen zonder logknop.",
+     "q": "Welke widgets heeft Whileback?"
+    },
+    {
+     "a": "Ja, met Whileback Pro. iCloud-synchronisatie staat standaard uit; zet je die aan, dan worden je activiteiten en logs gesynchroniseerd via je eigen privé-iCloud, waarvoor op elk apparaat een iCloud-account nodig is. Alles wordt eerst op het apparaat bewaard, dus de app blijft werken als iCloud niet beschikbaar is.",
+     "q": "Synchroniseert Whileback tussen iPhone en iPad?"
+    },
+    {
+     "a": "Ja, allebei gratis. Whileback bewaart na wijzigingen en als je de app verlaat een reservekopie in iCloud Drive, in een map Whileback die je in de Bestanden-app kunt openen; met ‘Maak nu reservekopie’ bewaar je er meteen een. Je kunt ook elke activiteit en log exporteren als JSON-bestand, of elke log als CSV-spreadsheet. De app kan geen reservekopie importeren.",
+     "q": "Kan ik een reservekopie maken of mijn gegevens exporteren?"
+    },
+    {
+     "a": "Nee. De app vraagt geen account, bevat geen analysetools, reclame of code van derden en maakt zelf geen netwerkverbindingen. Je activiteiten blijven op je apparaat, in je eigen reservekopie in iCloud Drive en in je eigen privé-iCloud als je synchronisatie aanzet. Lagerland Apps kan er niets van lezen.",
+     "q": "Verzamelt Whileback gegevens?"
+    },
+    {
+     "a": "Er wordt niets vergrendeld, verborgen of verwijderd. Elke activiteit blijft bewaard en je kunt die blijven loggen, en iCloud-synchronisatie stopt. Voor meer activiteiten dan de 3 gratis heb je weer Pro nodig. ‘Herstel aankopen’ staat op het scherm van Whileback Pro.",
+     "q": "Wat gebeurt er met mijn activiteiten als Pro stopt?"
+    },
+    {
+     "a": "Op iPhone en iPad met iOS of iPadOS 26.5 of nieuwer, ook op de iPhone Duo, dichtgevouwen of open. Op de iPad krijg je een navigatiekolom en toetscombinaties. Er is geen versie voor Mac, Apple Watch of Android.",
+     "q": "Op welke apparaten werkt Whileback?"
+    },
+    {
+     "a": "In het Engels en 32 andere talen, waaronder Nederlands, Duits, Frans, Spaans, Italiaans, Portugees, Japans, Koreaans en Chinees. De app volgt de taal van je apparaat.",
+     "q": "In welke talen is Whileback beschikbaar?"
+    },
+    {
+     "a": "Ja. Tekst volgt Dynamic Type tot en met de toegankelijkheidsformaten, en bij grote tekst worden de tegels rijen in één kolom. VoiceOver leest elke tegel voor als één element, met hoelang het geleden is en wanneer het verwacht wordt, en de grafieken hebben audiografieken. ‘Verminderde beweging’, ‘Verhoog contrast’ en ‘Verminder transparantie’ worden ondersteund, en een status wordt nooit alleen met kleur aangegeven.",
+     "q": "Is Whileback toegankelijk?"
+    }
+   ],
+   "seo": {
+    "description": "Zie hoelang het geleden is dat je de planten water gaf of het bed verschoonde. Eén tik logt het, en Whileback leert hoe vaak je het meestal doet."
+   },
+   "tagline": "Voor de dingen die om de paar weken terugkomen: zie hoelang het geleden is dat je ze voor het laatst deed.",
+   "url": "/nl/apps/whileback/"
+  },
   "xiangqiful": {
    "faq": [
     {
@@ -10240,6 +10565,71 @@
    },
    "tagline": "Deslize pela Wikipédia, uma ideia de cada vez.",
    "url": "/pt/apps/wanderwiki/"
+  },
+  "whileback": {
+   "faq": [
+    {
+     "a": "O Whileback mostra há quanto tempo fez algo pela última vez. Acrescentam-se as coisas que voltam de poucas em poucas semanas, como regar as plantas, a desparasitação ou a mudança de óleo, e toca-se num mosaico sempre que se faz uma delas. O mosaico mostra o tempo que passou e, ao fim de alguns registos, a app mostra com que frequência costuma fazê-la e quando está prevista a próxima vez.",
+     "q": "Para que serve o Whileback?"
+    },
+    {
+     "a": "Sim, descarregar é grátis, e o plano gratuito não tem limite de tempo. Inclui até 3 eventos, contando os arquivados, com registo num toque, o ritmo aprendido, calendário, gráficos, Resumo, lembretes, todos os widgets, cópia de segurança e exportação. O Whileback Pro acrescenta eventos ilimitados, sincronização com o iCloud entre dispositivos e registo com a Siri, por mês, por ano ou com um pagamento único. Não há período experimental gratuito nem conta.",
+     "q": "O Whileback é grátis?"
+    },
+    {
+     "a": "Não. Não tem sequências, objetivos, pontuações nem metas diárias, e nunca conta o que ficou por fazer. Serve para coisas sem data fixa, quando se quer saber há quanto tempo foi. Quando algo passa do tempo habitual, o mosaico diz «Passou do habitual» e espera até que dê jeito.",
+     "q": "O Whileback é uma app de hábitos?"
+    },
+    {
+     "a": "Pelos intervalos entre os registos. Quando um evento tem três registos, o Whileback calcula um intervalo típico, dá mais peso aos intervalos recentes e ignora valores fora do comum, como um intervalo de seis meses em que se esqueceu de registar. Até lá, diz «Ainda a aprender o seu ritmo». Também é possível definir um ritmo fixo para qualquer evento.",
+     "q": "Como sabe o Whileback com que frequência faço uma coisa?"
+    },
+    {
+     "a": "Sim. Escolha Ontem, ou Personalizado com qualquer data e hora, e acrescente uma nota opcional. A folha de registo fica aberta, para introduzir várias datas passadas seguidas. Qualquer registo pode ser editado ou apagado mais tarde, no Histórico do evento ou no separador Registos.",
+     "q": "É possível registar algo feito no passado?"
+    },
+    {
+     "a": "Os lembretes estão desativados até ser ativado um para um evento. No dia previsto desse evento, uma notificação às 10:00 avisa que costuma ser por esta altura, com um botão Registar que o regista sem abrir a app. Os lembretes não fazem som, não acrescentam indicador no ícone e não se repetem depois de o dia passar. A permissão para notificações só é pedida quando se ativa o primeiro lembrete.",
+     "q": "Como funcionam os lembretes?"
+    },
+    {
+     "a": "Sete widgets para o ecrã principal no iPhone e oito no iPad: Temporizador, Quatro temporizadores, Grelha de registos, Grelha do evento, Fita de papel, Registo do ano, Calendário de emojis e, só no iPad, Consola do ano. O Temporizador e os Quatro temporizadores têm botões para registar, e todos os widgets são grátis. Há também tamanhos do Temporizador para o ecrã bloqueado, que mostram um evento sem botão para registar.",
+     "q": "Que widgets tem o Whileback?"
+    },
+    {
+     "a": "Sim, com o Whileback Pro. A sincronização com o iCloud vem desativada; quando é ativada, os eventos e os registos sincronizam através do seu iCloud privado, o que exige uma conta iCloud em cada dispositivo. Tudo é guardado primeiro no dispositivo, por isso a app continua a funcionar quando o iCloud não está disponível.",
+     "q": "O Whileback sincroniza entre iPhone e iPad?"
+    },
+    {
+     "a": "Sim, as duas coisas, e de graça. O Whileback guarda um ficheiro de cópia de segurança no iCloud Drive, numa pasta Whileback que se pode abrir na app Ficheiros, depois das alterações e ao sair da app; «Fazer cópia agora» guarda uma no momento. Também é possível exportar todos os eventos e registos num ficheiro JSON, ou todos os registos numa folha de cálculo CSV. A app não consegue importar um ficheiro de cópia de segurança.",
+     "q": "É possível fazer cópia de segurança ou exportar os dados?"
+    },
+    {
+     "a": "Não. Não há conta, análise, publicidade nem código de terceiros, e a app não faz ligações de rede próprias. Os eventos ficam no dispositivo, na cópia de segurança do seu iCloud Drive e, se ativar a sincronização, no seu iCloud privado. A Lagerland Apps não consegue ler nada disso.",
+     "q": "O Whileback recolhe dados?"
+    },
+    {
+     "a": "Nada fica bloqueado, escondido nem apagado. Todos os eventos ficam e continua a ser possível registá-los, e a sincronização com o iCloud para. Para acrescentar eventos além dos 3 gratuitos, é preciso voltar a ter o Pro. «Restaurar compras» está no ecrã Whileback Pro.",
+     "q": "O que acontece aos eventos se o Pro terminar?"
+    },
+    {
+     "a": "No iPhone e no iPad com iOS ou iPadOS 26.5 ou posterior, incluindo o iPhone Duo, dobrado ou aberto. No iPad há uma barra lateral e atalhos de teclado. Não há versão para Mac, Apple Watch nem Android.",
+     "q": "Em que dispositivos funciona o Whileback?"
+    },
+    {
+     "a": "Em inglês e em mais 32 idiomas, entre eles o português, o alemão, o francês, o espanhol, o italiano, o neerlandês, o japonês, o coreano e o chinês. A app segue o idioma do dispositivo.",
+     "q": "Em que idiomas está o Whileback?"
+    },
+    {
+     "a": "Sim. O texto acompanha o tamanho definido no sistema até aos tamanhos de acessibilidade, e os mosaicos passam a linhas numa só coluna quando o texto é grande. O VoiceOver lê cada mosaico como um só elemento, com o tempo que passou e quando está previsto, e os gráficos podem ser ouvidos com os gráficos de áudio. Reduzir movimento, Aumentar contraste e Reduzir transparência são respeitados, e o estado nunca é indicado só pela cor.",
+     "q": "O Whileback é acessível?"
+    }
+   ],
+   "seo": {
+    "description": "Quando foi a última vez que regou as plantas ou mudou os lençóis? Um toque regista e o Whileback aprende com que frequência costuma fazê-lo."
+   },
+   "tagline": "Veja há quanto tempo fez pela última vez as coisas que voltam de poucas em poucas semanas.",
+   "url": "/pt/apps/whileback/"
   },
   "xiangqiful": {
    "faq": [
