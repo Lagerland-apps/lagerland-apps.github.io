@@ -225,3 +225,12 @@ apps:
     permissions:
       - "Notifiche (richieste la prima volta che salvi un articolo): un promemoria locale al giorno, con orario modificabile o disattivabile in Impostazioni"
     notes: "Client di Wikipedia. Gli articoli vengono scaricati dall’API pubblica di Wikipedia, come in una visita sul web."
+  whileback:
+    network_calls: "Nessuna propria. Il file di backup va nel tuo iCloud Drive e, con Whileback Pro, la sincronizzazione iCloud facoltativa usa il tuo iCloud privato. Gli acquisti sono gestiti da Apple."
+    data_leaves_device: "Solo verso il tuo iCloud: il file di backup in iCloud Drive e i tuoi eventi finché la sincronizzazione iCloud è attiva."
+    analytics: "Nessuna."
+    required_reason_apis:
+      - "UserDefaults (CA92.1, 1C8F.1)"
+    permissions:
+      - "Notifiche (richieste quando attivi il primo promemoria): un promemoria silenzioso nel giorno previsto di un evento"
+    notes: "PrivacyInfo.xcprivacy, nell’app e nell’estensione dei widget, dichiara NSPrivacyTracking false, senza domini di tracciamento né tipi di dati raccolti, e l’etichetta di App Store indica “Dati non raccolti”. Non c’è un account né un server di Lagerland."

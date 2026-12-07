@@ -225,3 +225,12 @@ apps:
     permissions:
       - "Notifications (demandées la première fois que vous enregistrez un article) : un rappel local quotidien, à l’heure modifiable ou désactivable dans Réglages"
     notes: "Client Wikipédia. Les articles sont récupérés via l’API publique de Wikipédia, comme lors d’une visite sur le web."
+  whileback:
+    network_calls: "Aucun en propre. Le fichier de sauvegarde va dans votre propre iCloud Drive et, avec Whileback Pro, la synchronisation iCloud facultative utilise votre propre iCloud privé. Les achats sont gérés par Apple."
+    data_leaves_device: "Uniquement vers votre iCloud : le fichier de sauvegarde dans iCloud Drive, et vos activités tant que la synchronisation iCloud est activée."
+    analytics: "Aucun."
+    required_reason_apis:
+      - "UserDefaults (CA92.1, 1C8F.1)"
+    permissions:
+      - "Notifications (demandées quand vous activez votre premier rappel) : un rappel silencieux le jour prévu d’une activité"
+    notes: "PrivacyInfo.xcprivacy, dans l’app et dans l’extension de widgets, déclare NSPrivacyTracking à false, sans domaine de suivi et sans type de données collectées, et l’étiquette de l’App Store indique « Données non collectées ». Il n’y a ni compte ni serveur Lagerland."

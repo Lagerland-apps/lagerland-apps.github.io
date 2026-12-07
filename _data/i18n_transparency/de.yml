@@ -221,3 +221,12 @@ apps:
     permissions:
       - "Mitteilungen (Abfrage beim ersten Speichern eines Artikels): eine lokale tägliche Erinnerung, Uhrzeit änderbar oder in den Einstellungen abschaltbar"
     notes: "Wikipedia-Client. Artikel kommen über die öffentliche API von Wikipedia, wie bei einem Besuch der Website."
+  whileback:
+    network_calls: "Keine eigenen. Die Backup-Datei landet in deinem eigenen iCloud Drive, und mit Whileback Pro nutzt die optionale iCloud-Synchronisierung deine eigene private iCloud. Käufe wickelt Apple ab."
+    data_leaves_device: "Nur in dein iCloud: die Backup-Datei in iCloud Drive und deine Aktivitäten, solange die iCloud-Synchronisierung an ist."
+    analytics: "Keine."
+    required_reason_apis:
+      - "UserDefaults (CA92.1, 1C8F.1)"
+    permissions:
+      - "Mitteilungen (Abfrage, wenn du die erste Erinnerung einschaltest): eine stille Erinnerung am erwarteten Tag einer Aktivität"
+    notes: "PrivacyInfo.xcprivacy in der App und in der Widget-Erweiterung setzt NSPrivacyTracking auf false, ohne Tracking-Domains und ohne erfasste Datentypen, und Apples Angabe im App Store lautet „Keine Daten erfasst“. Es gibt kein Konto und keinen Server von Lagerland."

@@ -1662,7 +1662,7 @@
      "q": "Was macht Whileback?"
     },
     {
-     "a": "Ja, der Download ist kostenlos, und der kostenlose Plan hat kein Zeitlimit. Er umfasst bis zu 3 Aktivitäten, archivierte mitgezählt, mit Eintragen per Tipp, dem gelernten Rhythmus, Kalender, Diagrammen, Einblicken, Erinnerungen, allen Widgets, Backup und Export. Whileback Pro bringt unbegrenzt viele Aktivitäten, die iCloud-Synchronisierung zwischen deinen Geräten und das Eintragen mit Siri, monatlich, jährlich oder mit einem Einmalkauf. Eine kostenlose Testphase gibt es nicht, ein Konto auch nicht.",
+     "a": "Ja, der Download ist kostenlos, und der kostenlose Plan hat kein Zeitlimit. Er umfasst bis zu 3 Aktivitäten, archivierte mitgezählt, mit Eintragen per Tipp, dem gelernten Rhythmus, Kalender, Diagrammen, Einblicken, Erinnerungen, allen Widgets, Backup und Export. Whileback Pro bringt unbegrenzt viele Aktivitäten, die iCloud-Synchronisierung zwischen deinen Geräten und das Eintragen mit Siri, für {P_MONTHLY} im Monat oder {P_YEARLY} im Jahr oder {P_LIFETIME} einmalig. Bei einem neuen Abo kannst du beide Abos zuerst {TRIAL}. Die Preise gelten für den deutschen App Store. Ein Konto brauchst du nicht.",
      "q": "Ist Whileback kostenlos?"
     },
     {
@@ -3445,7 +3445,7 @@
      "q": "¿Qué hace Whileback?"
     },
     {
-     "a": "Sí, la descarga es gratis y el plan gratuito no tiene límite de tiempo. Incluye hasta 3 eventos, contando los archivados, con registro con un toque, el ritmo aprendido, calendario, gráficos, Resumen, recordatorios, todos los widgets, copia de seguridad y exportación. Whileback Pro añade eventos ilimitados, sincronización con iCloud entre tus dispositivos y registro con Siri, con pago mensual, anual o único. No hay prueba gratuita ni cuenta.",
+     "a": "Sí, la descarga es gratis y el plan gratuito no tiene límite de tiempo. Incluye hasta 3 eventos, contando los archivados, con registro con un toque, el ritmo aprendido, calendario, gráficos, Resumen, recordatorios, todos los widgets, copia de seguridad y exportación. Whileback Pro añade eventos ilimitados, sincronización con iCloud entre tus dispositivos y registro con Siri, por {P_MONTHLY} al mes o {P_YEARLY} al año, cada uno con {TRIAL} para nuevos suscriptores, o {P_LIFETIME} en un pago único. Los precios son los del App Store de España. No necesitas cuenta.",
      "q": "¿Es gratis Whileback?"
     },
     {
@@ -5228,7 +5228,7 @@
      "q": "Que fait Whileback ?"
     },
     {
-     "a": "Oui, le téléchargement est gratuit, et la version gratuite n’a pas de limite de durée. Elle couvre 3 activités au plus, archivées comprises, avec la saisie d’une touche, le rythme appris, le calendrier, les graphiques, le Bilan, les rappels, tous les widgets, la sauvegarde et l’export. Whileback Pro ajoute les activités illimitées, la synchronisation iCloud entre vos appareils et la saisie avec Siri, au mois, à l’année ou en une seule fois. Il n’y a ni essai gratuit ni compte.",
+     "a": "Oui, le téléchargement est gratuit, et la version gratuite n’a pas de limite de durée. Elle couvre 3 activités au plus, archivées comprises, avec la saisie d’une touche, le rythme appris, le calendrier, les graphiques, le Bilan, les rappels, tous les widgets, la sauvegarde et l’export. Whileback Pro ajoute les activités illimitées, la synchronisation iCloud entre vos appareils et la saisie avec Siri, pour {P_MONTHLY} par mois ou {P_YEARLY} par an, chacun avec {TRIAL} pour les nouveaux abonnés, ou {P_LIFETIME} en une seule fois. Les prix sont ceux de l’App Store français. Aucun compte n’est nécessaire.",
      "q": "Whileback est-elle gratuite ?"
     },
     {
@@ -7007,7 +7007,7 @@
      "q": "Cosa fa Whileback?"
     },
     {
-     "a": "Sì, il download è gratuito e il piano gratuito non ha limiti di tempo. Comprende fino a 3 eventi, archiviati compresi, con registrazione con un tocco, ritmo appreso, calendario, grafici, Panoramica, promemoria, tutti i widget, backup ed esportazione. Whileback Pro aggiunge eventi illimitati, la sincronizzazione iCloud tra i tuoi dispositivi e la registrazione con Siri, con pagamento mensile, annuale o una volta sola. Non c’è una prova gratuita e non serve un account.",
+     "a": "Sì, il download è gratuito e il piano gratuito non ha limiti di tempo. Comprende fino a 3 eventi, archiviati compresi, con registrazione con un tocco, ritmo appreso, calendario, grafici, Panoramica, promemoria, tutti i widget, backup ed esportazione. Whileback Pro aggiunge eventi illimitati, la sincronizzazione iCloud tra i tuoi dispositivi e la registrazione con Siri, a {P_MONTHLY} al mese o {P_YEARLY} all’anno, ciascuno con {TRIAL} per chi si abbona per la prima volta, oppure a {P_LIFETIME} una volta sola. I prezzi sono quelli di App Store in Italia. Non serve un account.",
      "q": "Whileback è gratis?"
     },
     {
@@ -8798,7 +8798,7 @@
      "q": "Wat doet Whileback?"
     },
     {
-     "a": "Ja, de download is gratis, en de gratis versie heeft geen tijdslimiet. Daarin zitten, voor maximaal 3 activiteiten (gearchiveerde meegeteld), loggen met één tik, het geleerde ritme, de kalender, grafieken, Inzichten, herinneringen, alle widgets, de reservekopie en export. Whileback Pro voegt onbeperkt activiteiten, iCloud-synchronisatie tussen je apparaten en loggen met Siri toe, per maand, per jaar of met een eenmalige aankoop. Er is geen gratis proefperiode, en een account heb je niet nodig.",
+     "a": "Ja, de download is gratis, en de gratis versie heeft geen tijdslimiet. Daarin zitten, voor maximaal 3 activiteiten (gearchiveerde meegeteld), loggen met één tik, het geleerde ritme, de kalender, grafieken, Inzichten, herinneringen, alle widgets, de reservekopie en export. Whileback Pro voegt onbeperkt activiteiten, iCloud-synchronisatie tussen je apparaten en loggen met Siri toe, voor {P_MONTHLY} per maand of {P_YEARLY} per jaar, elk met een {TRIAL} voor nieuwe abonnees, of eenmalig {P_LIFETIME}. De prijzen zijn die van de Nederlandse App Store. Een account heb je niet nodig.",
      "q": "Is Whileback gratis?"
     },
     {
@@ -10573,7 +10573,7 @@
      "q": "Para que serve o Whileback?"
     },
     {
-     "a": "Sim, descarregar é grátis, e o plano gratuito não tem limite de tempo. Inclui até 3 eventos, contando os arquivados, com registo num toque, o ritmo aprendido, calendário, gráficos, Resumo, lembretes, todos os widgets, cópia de segurança e exportação. O Whileback Pro acrescenta eventos ilimitados, sincronização com o iCloud entre dispositivos e registo com a Siri, por mês, por ano ou com um pagamento único. Não há período experimental gratuito nem conta.",
+     "a": "Sim, descarregar é grátis, e o plano gratuito não tem limite de tempo. Inclui até 3 eventos, contando os arquivados, com registo num toque, o ritmo aprendido, calendário, gráficos, Resumo, lembretes, todos os widgets, cópia de segurança e exportação. O Whileback Pro acrescenta eventos ilimitados, sincronização com o iCloud entre dispositivos e registo com a Siri, por {P_MONTHLY} por mês ou {P_YEARLY} por ano, cada um com {TRIAL} para novos subscritores, ou {P_LIFETIME} num pagamento único. Os preços são os da App Store de Portugal. Não é preciso conta.",
      "q": "O Whileback é grátis?"
     },
     {

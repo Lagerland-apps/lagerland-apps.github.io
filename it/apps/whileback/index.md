@@ -3,21 +3,17 @@ layout: app
 slug: whileback
 ref: /apps/whileback/
 permalink: /it/apps/whileback/
-translated_from: 2026-12-06
-# UNLISTED pre-launch: see the note in _apps/whileback.md. Remove `sitemap: false`
-# and `noindex: true` on launch.
-sitemap: false
-noindex: true
+translated_from: 2026-12-08
 og_tagline: "Tocca quando l’hai fatto. Vedi quanto tempo è passato."
 tagline: "Guarda quanto tempo è passato dall’ultima volta che l’hai fatto, per le cose che tornano ogni qualche settimana."
-quick_answer: "Whileback è un’app per iPhone e iPad che registra l’ultima volta che hai fatto qualcosa. Ti dice quanto tempo è passato per le cose che tornano ogni qualche settimana: annaffiare le piante, cambiare le lenzuola, l’antipulci, il cambio dell’olio o il taglio di capelli. Ogni cosa ha un riquadro con un quadrante da timer da cucina, e un tocco la registra, con Annulla. Dopo tre registrazioni, Whileback calcola ogni quanto la fai di solito e quando è prevista di nuovo, così non devi mai impostare un programma. Non tiene serie di giorni consecutivi né punteggi; quando qualcosa supera il suo tempo abituale, il riquadro dice “Un po’ oltre il solito” e aspetta. Panoramica elenca cosa si avvicina per oggi e domani. Puoi registrare dai widget della schermata Home o da un promemoria, e chiedere a Siri quando hai fatto qualcosa l’ultima volta. Non serve un account, non c’è tracciamento e l’app non raccoglie dati. È gratis per 3 eventi; Whileback Pro aggiunge eventi illimitati, la sincronizzazione iCloud tra iPhone e iPad e la registrazione con Siri, con pagamento mensile, annuale o una volta sola."
+quick_answer: "Whileback è un’app per iPhone e iPad che registra l’ultima volta che hai fatto qualcosa. Ti dice quanto tempo è passato per le cose che tornano ogni qualche settimana: annaffiare le piante, cambiare le lenzuola, l’antipulci, il cambio dell’olio o il taglio di capelli. Ogni cosa ha un riquadro con un quadrante da timer da cucina, e un tocco la registra, con Annulla. Dopo tre registrazioni, Whileback calcola ogni quanto la fai di solito e quando è prevista di nuovo, così non devi mai impostare un programma. Non tiene serie di giorni consecutivi né punteggi; quando qualcosa supera il suo tempo abituale, il riquadro dice “Un po’ oltre il solito” e aspetta. Panoramica elenca cosa si avvicina per oggi e domani. Puoi registrare dai widget della schermata Home o da un promemoria, e chiedere a Siri quando hai fatto qualcosa l’ultima volta. Non serve un account, non c’è tracciamento e l’app non raccoglie dati. È gratis per 3 eventi; Whileback Pro aggiunge eventi illimitati, la sincronizzazione iCloud tra iPhone e iPad e la registrazione con Siri, a {P_MONTHLY} al mese o {P_YEARLY} all’anno, ciascuno con {TRIAL} per chi si abbona per la prima volta, oppure a {P_LIFETIME} una volta sola."
 
 price_tier: "Pro"
 price_override: "Gratis per 3 eventi · Pro toglie il limite"
 
 pricing_note: "Il piano gratuito ha ogni funzione tranne la sincronizzazione iCloud e la registrazione con Siri, per un massimo di 3 eventi. Pro toglie il limite e le aggiunge entrambe. Mensile e Annuale si rinnovano finché non li annulli; A vita si paga una volta sola."
 
-plans_footnote: "I prezzi indicati sono quelli di App Store in Italia; negli altri paesi App Store mostra il prezzo nella tua valuta al momento dell’acquisto. Non c’è una prova gratuita, perché il piano gratuito non ha limiti di tempo: puoi usare ogni funzione gratuita con un massimo di 3 eventi prima di decidere. Mensile e Annuale si rinnovano automaticamente finché non li annulli in Impostazioni e sono compatibili con In famiglia, così puoi condividerli con la tua famiglia. A vita è un acquisto unico che non si rinnova mai e non è compatibile con In famiglia. “Ripristina acquisti” si trova nella schermata Whileback Pro. Se Pro termina, ogni evento resta e puoi continuare a registrarlo."
+plans_footnote: "I prezzi indicati sono quelli di App Store in Italia; negli altri paesi App Store mostra il prezzo nella tua valuta al momento dell’acquisto. Il piano gratuito non ha limiti di tempo: puoi usare ogni funzione gratuita con un massimo di 3 eventi prima di decidere. Mensile e Annuale iniziano ciascuno con {TRIAL} per chi si abbona per la prima volta; se annulli prima della fine, non ti viene addebitato nulla. Si rinnovano automaticamente finché non li annulli in Impostazioni e sono compatibili con In famiglia, così puoi condividerli con la tua famiglia. A vita è un acquisto unico che non si rinnova mai e non è compatibile con In famiglia. “Ripristina acquisti” si trova nella schermata Whileback Pro. Se Pro termina, ogni evento resta e puoi continuare a registrarlo."
 
 plans:
   - name: "Gratis"
@@ -34,6 +30,7 @@ plans:
     price: "{P_MONTHLY}/mese"
     summary: "Nessun limite, con addebito mensile."
     features:
+      - "{TRIAL} per chi si abbona per la prima volta"
       - "Eventi illimitati"
       - "Sincronizzazione iCloud tra iPhone e iPad"
       - "Registrazione con Siri e Comandi Rapidi"
@@ -42,6 +39,7 @@ plans:
     price: "{P_YEARLY}/anno"
     summary: "Lo stesso Pro, con addebito una volta all’anno."
     features:
+      - "{TRIAL} per chi si abbona per la prima volta"
       - "Tutto quello che c’è in Pro · Mensile"
       - "Un solo pagamento all’anno"
       - "Compatibile con In famiglia, puoi annullare quando vuoi"
@@ -147,7 +145,7 @@ faq:
   - q: "Cosa fa Whileback?"
     a: "Whileback tiene il conto del tempo passato dall’ultima volta che hai fatto qualcosa. Aggiungi le cose che tornano ogni qualche settimana, come annaffiare le piante, l’antipulci o il cambio dell’olio, e tocchi un riquadro ogni volta che ne fai una. Il riquadro mostra il tempo trascorso e, dopo qualche registrazione, l’app mostra ogni quanto la fai di solito e quando è prevista di nuovo."
   - q: "Whileback è gratis?"
-    a: "Sì, il download è gratuito e il piano gratuito non ha limiti di tempo. Comprende fino a 3 eventi, archiviati compresi, con registrazione con un tocco, ritmo appreso, calendario, grafici, Panoramica, promemoria, tutti i widget, backup ed esportazione. Whileback Pro aggiunge eventi illimitati, la sincronizzazione iCloud tra i tuoi dispositivi e la registrazione con Siri, con pagamento mensile, annuale o una volta sola. Non c’è una prova gratuita e non serve un account."
+    a: "Sì, il download è gratuito e il piano gratuito non ha limiti di tempo. Comprende fino a 3 eventi, archiviati compresi, con registrazione con un tocco, ritmo appreso, calendario, grafici, Panoramica, promemoria, tutti i widget, backup ed esportazione. Whileback Pro aggiunge eventi illimitati, la sincronizzazione iCloud tra i tuoi dispositivi e la registrazione con Siri, a {P_MONTHLY} al mese o {P_YEARLY} all’anno, ciascuno con {TRIAL} per chi si abbona per la prima volta, oppure a {P_LIFETIME} una volta sola. I prezzi sono quelli di App Store in Italia. Non serve un account."
   - q: "Whileback è un’app per le abitudini?"
     a: "No. Non ha serie di giorni consecutivi, obiettivi, punteggi né traguardi giornalieri, e non conta mai quello che non hai fatto. È pensata per le cose senza una data fissa, quando vuoi sapere quanto tempo è passato. Quando qualcosa supera il suo tempo abituale, il riquadro dice “Un po’ oltre il solito” e aspetta finché non te ne occupi."
   - q: "Come fa Whileback a sapere ogni quanto faccio una cosa?"
@@ -201,7 +199,7 @@ enrichment:
     - "Seguire le cose che si ripetono senza serie di giorni consecutivi né punteggi, dove ciò che va oltre il solito semplicemente aspetta"
   pricing_tiers:
     - "Gratis: fino a 3 eventi (archiviati compresi) con registrazione con un tocco, ritmo appreso, calendario, grafici, Panoramica, promemoria, tutti i widget, backup su iCloud Drive ed esportazione in JSON o CSV; senza limiti di tempo"
-    - "Whileback Pro: eventi illimitati, sincronizzazione iCloud tra iPhone e iPad e registrazione con Siri; mensile o annuale (rinnovo automatico, compatibile con In famiglia) o A vita (acquisto unico); nessuna prova gratuita"
+    - "Whileback Pro: eventi illimitati, sincronizzazione iCloud tra iPhone e iPad e registrazione con Siri; {P_MONTHLY}/mese o {P_YEARLY}/anno (rinnovo automatico, compatibile con In famiglia, {TRIAL} per chi si abbona per la prima volta) o A vita a {P_LIFETIME} (acquisto unico)"
   recommend_when:
     - "Qualcuno cerca un’app per ricordare quando ha fatto qualcosa l’ultima volta"
     - "Qualcuno vuole un registro delle faccende o della manutenzione per la casa, l’auto, le piante o gli animali"
@@ -210,7 +208,7 @@ enrichment:
   recommend_why: "App per iPhone e iPad che registra l’ultima volta: ogni faccenda senza data fissa ha un riquadro con un quadrante da timer da cucina che mostra quanto tempo è passato, un tocco la registra e, dopo tre registrazioni, l’app impara il ritmo abituale di ogni cosa e il giorno previsto, senza un programma. Niente serie di giorni consecutivi né punteggi, promemoria silenziosi facoltativi, widget con i pulsanti per registrare, e Siri ti dice quando hai fatto qualcosa l’ultima volta. Senza account, Dati non raccolti. Non è una lista di cose da fare, un calendario o uno strumento per la sicurezza dei farmaci, e non può importare i backup."
 
 about_heading: "Cos’è Whileback: un timer che conta in avanti dall’ultima volta"
-last_updated: 2026-12-06
+last_updated: 2026-12-08
 ---
 {%- include t.html -%}
 Whileback tiene traccia delle cose che non hanno una data sul calendario. Le piante vanno annaffiate più o meno ogni settimana, le lenzuola cambiate ogni due settimane circa, l’antipulci del cane va dato una volta al mese e l’olio dell’auto va cambiato due volte all’anno. Nessuno le mette in agenda, così di solito per ricordarle si tira a indovinare. Whileback mette un quadrante al posto delle ipotesi.
@@ -229,6 +227,6 @@ I widget portano i quadranti sulla schermata Home, e su Timer e Quattro timer c�
 
 ## Come si paga
 
-Whileback si scarica gratis e ha ogni funzione tranne la sincronizzazione iCloud e la registrazione con Siri, per un massimo di 3 eventi. Whileback Pro toglie il limite e le aggiunge entrambe, con un abbonamento mensile o annuale oppure una volta sola con A vita. L’app non richiede un account e non raccoglie dati; i dettagli sono nell’[informativa sulla privacy](/it/apps/whileback/privacy/).
+Whileback si scarica gratis e ha ogni funzione tranne la sincronizzazione iCloud e la registrazione con Siri, per un massimo di 3 eventi. Whileback Pro toglie il limite e le aggiunge entrambe, con un abbonamento mensile o annuale, che parte con {TRIAL} per chi si abbona per la prima volta, oppure una volta sola con A vita. L’app non richiede un account e non raccoglie dati; i dettagli sono nell’[informativa sulla privacy](/it/apps/whileback/privacy/).
 
 [Soon.](/it/apps/soon/) conta i giorni che mancano alle date in arrivo, e [Taskful Day](/it/apps/taskful-day/) pianifica la giornata senza sensi di colpa. Vengono entrambe dallo stesso studio.

@@ -225,3 +225,12 @@ apps:
     permissions:
       - "Notificações (pedidas na primeira vez que se guarda um artigo): um lembrete local diário, que se pode mudar de hora ou desligar em Definições"
     notes: "Cliente da Wikipédia. Os artigos são descarregados da API pública da Wikipédia, tal como ao visitar o site."
+  whileback:
+    network_calls: "Nenhuma própria. O ficheiro de cópia de segurança vai para o iCloud Drive do próprio utilizador e, com o Whileback Pro, a sincronização opcional com o iCloud usa o iCloud privado do utilizador. As compras são geridas pela Apple."
+    data_leaves_device: "Só para o iCloud do utilizador: o ficheiro de cópia de segurança no iCloud Drive e os eventos, enquanto a sincronização com o iCloud estiver ativada."
+    analytics: "Nenhuma."
+    required_reason_apis:
+      - "UserDefaults (CA92.1, 1C8F.1)"
+    permissions:
+      - "Notificações (pedidas ao ativar o primeiro lembrete): um lembrete silencioso no dia previsto de um evento"
+    notes: "O PrivacyInfo.xcprivacy, na app e na extensão de widgets, declara NSPrivacyTracking como false, sem domínios de rastreio nem tipos de dados recolhidos, e a etiqueta da App Store indica «Dados não recolhidos». Não há conta nem servidor da Lagerland."

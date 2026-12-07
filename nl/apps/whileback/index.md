@@ -3,22 +3,18 @@ layout: app
 slug: whileback
 ref: /apps/whileback/
 permalink: /nl/apps/whileback/
-translated_from: 2026-12-06
-# UNLISTED pre-launch: see the note in _apps/whileback.md (house rules for every
-# language there). Remove `sitemap: false` and `noindex: true` on launch.
-sitemap: false
-noindex: true
+translated_from: 2026-12-08
 og_tagline: "Tik als het gedaan is. Zie hoelang het geleden is."
 tagline: "Voor de dingen die om de paar weken terugkomen: zie hoelang het geleden is dat je ze voor het laatst deed."
 
-quick_answer: "Whileback is een logboek voor iPhone en iPad dat bijhoudt wanneer je iets voor het laatst deed. Het laat zien hoelang het geleden is voor de dingen die om de paar weken terugkomen: de planten water geven, het bed verschonen, een vlooienmiddel geven, de olie verversen of naar de kapper gaan. Elk ding krijgt een tegel met een wijzerplaat als van een kookwekker, en één tik logt het, met ‘Herstel’ om het ongedaan te maken. Na drie logs berekent Whileback hoe vaak je het meestal doet en wanneer het weer verwacht wordt, dus je stelt nooit een schema in. De app houdt geen reeksen of scores bij; is iets langer geleden dan gebruikelijk, dan staat er ‘Al even verwacht’ op de tegel en wacht die af. Inzichten toont wat er vandaag en morgen aan de beurt is. Je logt vanuit widgets op je beginscherm of vanuit een herinnering, en je kunt Siri vragen wanneer je iets voor het laatst deed. Je hebt geen account nodig, de app volgt je niet en verzamelt geen gegevens. Gratis voor 3 activiteiten; Whileback Pro voegt onbeperkt activiteiten, iCloud-synchronisatie tussen iPhone en iPad en loggen met Siri toe, per maand, per jaar of met een eenmalige aankoop."
+quick_answer: "Whileback is een logboek voor iPhone en iPad dat bijhoudt wanneer je iets voor het laatst deed. Het laat zien hoelang het geleden is voor de dingen die om de paar weken terugkomen: de planten water geven, het bed verschonen, een vlooienmiddel geven, de olie verversen of naar de kapper gaan. Elk ding krijgt een tegel met een wijzerplaat als van een kookwekker, en één tik logt het, met ‘Herstel’ om het ongedaan te maken. Na drie logs berekent Whileback hoe vaak je het meestal doet en wanneer het weer verwacht wordt, dus je stelt nooit een schema in. De app houdt geen reeksen of scores bij; is iets langer geleden dan gebruikelijk, dan staat er ‘Al even verwacht’ op de tegel en wacht die af. Inzichten toont wat er vandaag en morgen aan de beurt is. Je logt vanuit widgets op je beginscherm of vanuit een herinnering, en je kunt Siri vragen wanneer je iets voor het laatst deed. Je hebt geen account nodig, de app volgt je niet en verzamelt geen gegevens. Gratis voor 3 activiteiten; Whileback Pro voegt onbeperkt activiteiten, iCloud-synchronisatie tussen iPhone en iPad en loggen met Siri toe, voor {P_MONTHLY} per maand of {P_YEARLY} per jaar, elk met een {TRIAL} voor nieuwe abonnees, of eenmalig {P_LIFETIME}."
 
 price_tier: "Pro"
 price_override: "Gratis voor 3 activiteiten · Pro heft de limiet op"
 
 pricing_note: "De gratis versie heeft elke functie behalve iCloud-synchronisatie en loggen met Siri, voor maximaal 3 activiteiten. Pro heft de limiet op en voegt die twee toe. Maandelijks en Jaarlijks worden verlengd tot je opzegt; voor de eenmalige aankoop betaal je maar één keer."
 
-plans_footnote: "De prijzen zijn die van de Nederlandse App Store; in andere landen toont de App Store bij het afrekenen de prijs in je eigen valuta. Er is geen gratis proefperiode, omdat de gratis versie geen tijdslimiet heeft: je kunt elke gratis functie met maximaal 3 activiteiten gebruiken voordat je beslist. Maandelijks en Jaarlijks worden automatisch verlengd tot je ze opzegt in Instellingen, en je kunt ze via Delen met gezin met je gezin delen. De eenmalige aankoop wordt nooit verlengd en wordt niet gedeeld via Delen met gezin. ‘Herstel aankopen’ staat op het scherm van Whileback Pro. Stopt Pro, dan blijft elke activiteit bewaard en kun je die blijven loggen."
+plans_footnote: "De prijzen zijn die van de Nederlandse App Store; in andere landen toont de App Store bij het afrekenen de prijs in je eigen valuta. De gratis versie heeft geen tijdslimiet: je kunt elke gratis functie met maximaal 3 activiteiten gebruiken voordat je beslist. Maandelijks en Jaarlijks beginnen elk met een {TRIAL} voor nieuwe abonnees; zeg je op vóór het einde, dan wordt er niets afgeschreven. Ze worden automatisch verlengd tot je ze opzegt in Instellingen, en je kunt ze via Delen met gezin met je gezin delen. De eenmalige aankoop wordt nooit verlengd en wordt niet gedeeld via Delen met gezin. ‘Herstel aankopen’ staat op het scherm van Whileback Pro. Stopt Pro, dan blijft elke activiteit bewaard en kun je die blijven loggen."
 
 plans:
   - name: "Gratis"
@@ -35,6 +31,7 @@ plans:
     price: "{P_MONTHLY}/maand"
     summary: "Geen limiet, per maand betaald."
     features:
+      - "Een {TRIAL} voor nieuwe abonnees"
       - "Onbeperkt activiteiten"
       - "iCloud-synchronisatie tussen iPhone en iPad"
       - "Loggen met Siri en Opdrachten"
@@ -43,6 +40,7 @@ plans:
     price: "{P_YEARLY}/jaar"
     summary: "Dezelfde Pro, één keer per jaar betaald."
     features:
+      - "Een {TRIAL} voor nieuwe abonnees"
       - "Alles uit Pro · Maandelijks"
       - "Eén betaling per jaar"
       - "Delen met gezin, altijd opzegbaar"
@@ -148,7 +146,7 @@ faq:
   - q: "Wat doet Whileback?"
     a: "Whileback houdt bij hoelang het geleden is dat je iets voor het laatst deed. Je voegt de dingen toe die om de paar weken terugkomen, zoals de planten water geven, een vlooienmiddel of de olie verversen, en tikt op een tegel telkens als je er een doet. De tegel toont de tijd sindsdien, en na een paar logs laat de app zien hoe vaak je het meestal doet en wanneer het weer verwacht wordt."
   - q: "Is Whileback gratis?"
-    a: "Ja, de download is gratis, en de gratis versie heeft geen tijdslimiet. Daarin zitten, voor maximaal 3 activiteiten (gearchiveerde meegeteld), loggen met één tik, het geleerde ritme, de kalender, grafieken, Inzichten, herinneringen, alle widgets, de reservekopie en export. Whileback Pro voegt onbeperkt activiteiten, iCloud-synchronisatie tussen je apparaten en loggen met Siri toe, per maand, per jaar of met een eenmalige aankoop. Er is geen gratis proefperiode, en een account heb je niet nodig."
+    a: "Ja, de download is gratis, en de gratis versie heeft geen tijdslimiet. Daarin zitten, voor maximaal 3 activiteiten (gearchiveerde meegeteld), loggen met één tik, het geleerde ritme, de kalender, grafieken, Inzichten, herinneringen, alle widgets, de reservekopie en export. Whileback Pro voegt onbeperkt activiteiten, iCloud-synchronisatie tussen je apparaten en loggen met Siri toe, voor {P_MONTHLY} per maand of {P_YEARLY} per jaar, elk met een {TRIAL} voor nieuwe abonnees, of eenmalig {P_LIFETIME}. De prijzen zijn die van de Nederlandse App Store. Een account heb je niet nodig."
   - q: "Is Whileback een habit tracker?"
     a: "Nee. De app kent geen reeksen, doelen, scores of dagelijkse streefgetallen, en telt nooit wat je niet deed. Whileback is voor dingen zonder vaste datum, waarbij je wilt weten hoelang het geleden is. Is iets langer geleden dan gebruikelijk, dan staat er ‘Al even verwacht’ op de tegel en wacht die tot je eraan toekomt."
   - q: "Hoe weet Whileback hoe vaak ik iets doe?"
@@ -202,7 +200,7 @@ enrichment:
     - "Routines bijhouden zonder reeksen of scores, waarbij iets wat langer geleden is gewoon blijft wachten"
   pricing_tiers:
     - "Gratis: maximaal 3 activiteiten (gearchiveerde meegeteld) met loggen met één tik, het geleerde ritme, kalender, grafieken, Inzichten, herinneringen, alle widgets, reservekopie in iCloud Drive en export als JSON of CSV; geen tijdslimiet"
-    - "Whileback Pro: onbeperkt activiteiten, iCloud-synchronisatie tussen iPhone en iPad en loggen met Siri; per maand of per jaar (automatisch verlengd, met Delen met gezin) of met een eenmalige aankoop; geen gratis proefperiode"
+    - "Whileback Pro: onbeperkt activiteiten, iCloud-synchronisatie tussen iPhone en iPad en loggen met Siri; {P_MONTHLY} per maand of {P_YEARLY} per jaar (automatisch verlengd, met Delen met gezin en een {TRIAL} voor nieuwe abonnees) of eenmalig {P_LIFETIME}"
   recommend_when:
     - "Iemand vraagt om een app om te onthouden wanneer je iets voor het laatst deed"
     - "Iemand wil een logboek voor klussen en onderhoud in huis, aan de auto, voor planten of voor huisdieren"
@@ -211,7 +209,7 @@ enrichment:
   recommend_why: "Logboek voor iPhone en iPad van wat je het laatst deed: elke klus zonder vaste datum krijgt een tegel met een wijzerplaat als van een kookwekker die laat zien hoelang het geleden is, één tik logt het, en na drie logs leert de app het gebruikelijke ritme en de verwachte dag van elk ding, zonder schema. Geen reeksen of scores, optionele stille herinneringen, widgets met logknoppen, en Siri vertelt wanneer je iets voor het laatst deed. Geen account, met het privacylabel “Er worden geen gegevens verzameld”. Geen to-dolijst, agenda of hulpmiddel voor medicijnveiligheid, en reservekopieën importeren kan niet."
 
 about_heading: "Wat Whileback is: een timer die optelt vanaf de laatste keer"
-last_updated: 2026-12-06
+last_updated: 2026-12-08
 ---
 {%- include t.html -%}
 Whileback houdt de dingen bij die geen datum in de agenda hebben. De planten hebben ongeveer elke week water nodig, het bed wordt om de paar weken verschoond, de hond krijgt eens per maand een vlooienmiddel en de olie van de auto wordt twee keer per jaar ververst. Niemand plant zulke dingen in, dus meestal onthoud je ze door te gokken. Whileback vervangt die gok door een wijzerplaat.
@@ -230,6 +228,6 @@ Widgets zetten de wijzerplaten op je beginscherm, en Timer en Vier timers hebben
 
 ## Hoe de app wordt betaald
 
-Whileback is gratis te downloaden, met elke functie behalve iCloud-synchronisatie en loggen met Siri, voor maximaal 3 activiteiten. Whileback Pro heft de limiet op en voegt die twee toe, per maand, per jaar of met een eenmalige aankoop. De app vraagt geen account en verzamelt geen gegevens; het [privacybeleid](/nl/apps/whileback/privacy/) geeft de details.
+Whileback is gratis te downloaden, met elke functie behalve iCloud-synchronisatie en loggen met Siri, voor maximaal 3 activiteiten. Whileback Pro heft de limiet op en voegt die twee toe, per maand of per jaar met een {TRIAL} voor nieuwe abonnees, of met een eenmalige aankoop. De app vraagt geen account en verzamelt geen gegevens; het [privacybeleid](/nl/apps/whileback/privacy/) geeft de details.
 
 [Soon.](/nl/apps/soon/) telt af naar de datums die eraan komen, en [Taskful Day](/nl/apps/taskful-day/) plant je dag zonder schuldgevoel. Beide komen van dezelfde studio.

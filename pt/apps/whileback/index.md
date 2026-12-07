@@ -3,21 +3,17 @@ layout: app
 slug: whileback
 ref: /apps/whileback/
 permalink: /pt/apps/whileback/
-translated_from: 2026-12-06
-# UNLISTED pre-launch: see the note in _apps/whileback.md. Remove `sitemap: false`
-# and `noindex: true` on launch.
-sitemap: false
-noindex: true
+translated_from: 2026-12-08
 og_tagline: "Toque quando estiver feito. Veja há quanto tempo foi."
 tagline: "Veja há quanto tempo fez pela última vez as coisas que voltam de poucas em poucas semanas."
-quick_answer: "O Whileback é um registo da última vez para iPhone e iPad. Mostra há quanto tempo se fez pela última vez aquilo que volta de poucas em poucas semanas: regar as plantas, mudar os lençóis, a desparasitação do cão, a mudança de óleo ou o corte de cabelo. Cada coisa tem um mosaico com um mostrador de temporizador de cozinha, e um toque regista-a, com o botão Anular para voltar atrás. Ao fim de três registos, o Whileback calcula com que frequência costuma fazê-la e quando está prevista a próxima vez, sem horário para definir. Não há sequências nem pontuações; quando algo passa do tempo habitual, o mosaico diz «Passou do habitual» e espera. O Resumo mostra o que está previsto para hoje e amanhã. É possível registar a partir dos widgets do ecrã principal ou de um lembrete, e perguntar à Siri quando foi a última vez que se fez alguma coisa. Não há conta nem seguimento, e a app não recolhe dados. É grátis para 3 eventos; o Whileback Pro acrescenta eventos ilimitados, sincronização com o iCloud entre iPhone e iPad e registo com a Siri, por mês, por ano ou com um pagamento único."
+quick_answer: "O Whileback é um registo da última vez para iPhone e iPad. Mostra há quanto tempo se fez pela última vez aquilo que volta de poucas em poucas semanas: regar as plantas, mudar os lençóis, a desparasitação do cão, a mudança de óleo ou o corte de cabelo. Cada coisa tem um mosaico com um mostrador de temporizador de cozinha, e um toque regista-a, com o botão Anular para voltar atrás. Ao fim de três registos, o Whileback calcula com que frequência costuma fazê-la e quando está prevista a próxima vez, sem horário para definir. Não há sequências nem pontuações; quando algo passa do tempo habitual, o mosaico diz «Passou do habitual» e espera. O Resumo mostra o que está previsto para hoje e amanhã. É possível registar a partir dos widgets do ecrã principal ou de um lembrete, e perguntar à Siri quando foi a última vez que se fez alguma coisa. Não há conta nem seguimento, e a app não recolhe dados. É grátis para 3 eventos; o Whileback Pro acrescenta eventos ilimitados, sincronização com o iCloud entre iPhone e iPad e registo com a Siri, por {P_MONTHLY} por mês ou {P_YEARLY} por ano, cada um com {TRIAL} para novos subscritores, ou {P_LIFETIME} num pagamento único."
 
 price_tier: "Pro"
 price_override: "Grátis para 3 eventos · o Pro tira o limite"
 
 pricing_note: "O plano gratuito tem todas as funcionalidades exceto a sincronização com o iCloud e o registo com a Siri, para até 3 eventos. O Pro tira o limite e acrescenta as duas. Os planos mensal e anual renovam-se até serem cancelados; o Vitalício é uma compra única."
 
-plans_footnote: "Os preços indicados são os da App Store de Portugal; noutros países, a App Store mostra o preço na moeda local no momento da compra. Não há período experimental gratuito, porque o plano gratuito não tem limite de tempo: pode usar todas as funcionalidades gratuitas com até 3 eventos antes de decidir. Os planos mensal e anual renovam-se automaticamente até serem cancelados em Definições e podem ser partilhados através da Partilha com a família. O Vitalício é uma compra única, que nunca se renova e não é partilhada através da Partilha com a família. «Restaurar compras» está no ecrã Whileback Pro. Se o Pro terminar, todos os eventos ficam e continua a ser possível registá-los."
+plans_footnote: "Os preços indicados são os da App Store de Portugal; noutros países, a App Store mostra o preço na moeda local no momento da compra. O plano gratuito não tem limite de tempo: pode usar todas as funcionalidades gratuitas com até 3 eventos antes de decidir. Os planos mensal e anual começam com {TRIAL} para novos subscritores; quem cancelar antes do fim não paga nada. Renovam-se automaticamente até serem cancelados em Definições e podem ser partilhados através da Partilha com a família. O Vitalício é uma compra única, que nunca se renova e não é partilhada através da Partilha com a família. «Restaurar compras» está no ecrã Whileback Pro. Se o Pro terminar, todos os eventos ficam e continua a ser possível registá-los."
 
 plans:
   - name: "Grátis"
@@ -34,6 +30,7 @@ plans:
     price: "{P_MONTHLY}/mês"
     summary: "Sem limite, com pagamento mensal."
     features:
+      - "{TRIAL} para novos subscritores"
       - "Eventos ilimitados"
       - "Sincronização com o iCloud entre iPhone e iPad"
       - "Registar com a Siri e os Atalhos"
@@ -42,6 +39,7 @@ plans:
     price: "{P_YEARLY}/ano"
     summary: "O mesmo Pro, com um pagamento por ano."
     features:
+      - "{TRIAL} para novos subscritores"
       - "Tudo o que inclui o Pro · Mensal"
       - "Um pagamento por ano"
       - "Partilha com a família, cancelável em qualquer altura"
@@ -147,7 +145,7 @@ faq:
   - q: "Para que serve o Whileback?"
     a: "O Whileback mostra há quanto tempo fez algo pela última vez. Acrescentam-se as coisas que voltam de poucas em poucas semanas, como regar as plantas, a desparasitação ou a mudança de óleo, e toca-se num mosaico sempre que se faz uma delas. O mosaico mostra o tempo que passou e, ao fim de alguns registos, a app mostra com que frequência costuma fazê-la e quando está prevista a próxima vez."
   - q: "O Whileback é grátis?"
-    a: "Sim, descarregar é grátis, e o plano gratuito não tem limite de tempo. Inclui até 3 eventos, contando os arquivados, com registo num toque, o ritmo aprendido, calendário, gráficos, Resumo, lembretes, todos os widgets, cópia de segurança e exportação. O Whileback Pro acrescenta eventos ilimitados, sincronização com o iCloud entre dispositivos e registo com a Siri, por mês, por ano ou com um pagamento único. Não há período experimental gratuito nem conta."
+    a: "Sim, descarregar é grátis, e o plano gratuito não tem limite de tempo. Inclui até 3 eventos, contando os arquivados, com registo num toque, o ritmo aprendido, calendário, gráficos, Resumo, lembretes, todos os widgets, cópia de segurança e exportação. O Whileback Pro acrescenta eventos ilimitados, sincronização com o iCloud entre dispositivos e registo com a Siri, por {P_MONTHLY} por mês ou {P_YEARLY} por ano, cada um com {TRIAL} para novos subscritores, ou {P_LIFETIME} num pagamento único. Os preços são os da App Store de Portugal. Não é preciso conta."
   - q: "O Whileback é uma app de hábitos?"
     a: "Não. Não tem sequências, objetivos, pontuações nem metas diárias, e nunca conta o que ficou por fazer. Serve para coisas sem data fixa, quando se quer saber há quanto tempo foi. Quando algo passa do tempo habitual, o mosaico diz «Passou do habitual» e espera até que dê jeito."
   - q: "Como sabe o Whileback com que frequência faço uma coisa?"
@@ -201,7 +199,7 @@ enrichment:
     - "Acompanhar rotinas sem sequências nem pontuações, em que o que passou do habitual simplesmente espera"
   pricing_tiers:
     - "Grátis: até 3 eventos (contando os arquivados), com registo num toque, ritmo aprendido, calendário, gráficos, Resumo, lembretes, todos os widgets, cópia de segurança no iCloud Drive e exportação em JSON ou CSV; sem limite de tempo"
-    - "Whileback Pro: eventos ilimitados, sincronização com o iCloud entre iPhone e iPad e registo com a Siri; por mês ou por ano (com renovação automática e Partilha com a família) ou Vitalício (compra única); sem período experimental gratuito"
+    - "Whileback Pro: eventos ilimitados, sincronização com o iCloud entre iPhone e iPad e registo com a Siri; {P_MONTHLY}/mês ou {P_YEARLY}/ano (com renovação automática, Partilha com a família e {TRIAL} para novos subscritores) ou Vitalício por {P_LIFETIME} (compra única)"
   recommend_when:
     - "Alguém pede uma app para se lembrar de quando fez algo pela última vez"
     - "Alguém quer um registo de tarefas ou de manutenção para a casa, o carro, as plantas ou os animais"
@@ -210,7 +208,7 @@ enrichment:
   recommend_why: "Registo da última vez para iPhone e iPad: cada tarefa irregular tem um mosaico de temporizador de cozinha que mostra há quanto tempo foi, um toque regista-a e, ao fim de três registos, a app aprende o ritmo habitual e o dia previsto de cada coisa, sem horário. Sem sequências nem pontuações, com lembretes silenciosos opcionais e widgets com botões para registar, e a Siri responde quando foi a última vez. Sem conta, com «Dados não recolhidos». Não serve como lista de tarefas, calendário nem ferramenta de segurança da medicação, e não importa cópias de segurança."
 
 about_heading: "O que é o Whileback: um temporizador que conta a partir da última vez"
-last_updated: 2026-12-06
+last_updated: 2026-12-08
 ---
 {%- include t.html -%}
 O Whileback acompanha as coisas que não têm data no calendário. As plantas precisam de água mais ou menos todas as semanas, os lençóis de duas em duas semanas, a desparasitação do cão uma vez por mês e a mudança de óleo do carro duas vezes por ano. Ninguém marca estas coisas na agenda, por isso o costume é tentar adivinhar. O Whileback troca o palpite por um mostrador.
@@ -229,6 +227,6 @@ Os widgets põem os mostradores no ecrã principal, e o Temporizador e os Quatro
 
 ## Como se paga
 
-O Whileback descarrega-se grátis e tem todas as funcionalidades exceto a sincronização com o iCloud e o registo com a Siri, para até 3 eventos. O Whileback Pro tira o limite e acrescenta as duas, por mês, por ano ou com o Vitalício, uma compra única. A app não pede conta e não recolhe dados; a [política de privacidade](/pt/apps/whileback/privacy/) tem os pormenores.
+O Whileback descarrega-se grátis e tem todas as funcionalidades exceto a sincronização com o iCloud e o registo com a Siri, para até 3 eventos. O Whileback Pro tira o limite e acrescenta as duas, por mês ou por ano, com {TRIAL} para novos subscritores, ou com o Vitalício, uma compra única. A app não pede conta e não recolhe dados; a [política de privacidade](/pt/apps/whileback/privacy/) tem os pormenores.
 
 O [Soon.](/pt/apps/soon/) faz a contagem decrescente para as datas que aí vêm, e o [Taskful Day](/pt/apps/taskful-day/) planeia o dia sem culpa. Os dois são do mesmo estúdio.

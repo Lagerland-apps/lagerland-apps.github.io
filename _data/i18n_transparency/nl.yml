@@ -225,3 +225,12 @@ apps:
     permissions:
       - "Meldingen (gevraagd als je voor het eerst een artikel bewaart): één lokale herinnering per dag, met een instelbare tijd of uit te zetten in Instellingen"
     notes: "Wikipedia-client. Artikelen worden opgehaald via de openbare API van Wikipedia, net als bij een bezoek aan de website."
+  whileback:
+    network_calls: "Geen eigen verbindingen. Het reservekopiebestand gaat naar je eigen iCloud Drive, en met Whileback Pro gebruikt de optionele iCloud-synchronisatie je eigen privé-iCloud. Aankopen worden door Apple afgehandeld."
+    data_leaves_device: "Alleen naar je iCloud: het reservekopiebestand in iCloud Drive, en je activiteiten zolang iCloud-synchronisatie aanstaat."
+    analytics: "Geen."
+    required_reason_apis:
+      - "UserDefaults (CA92.1, 1C8F.1)"
+    permissions:
+      - "Meldingen (gevraagd als je je eerste herinnering aanzet): één stille herinnering op de verwachte dag van een activiteit"
+    notes: "PrivacyInfo.xcprivacy in de app en in de widgetextensie zet NSPrivacyTracking op false, zonder trackingdomeinen en zonder verzamelde gegevenstypen, en het privacylabel in de App Store zegt ‘Er worden geen gegevens verzameld’. Er is geen account en geen server van Lagerland."

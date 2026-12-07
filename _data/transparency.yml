@@ -435,3 +435,20 @@ apps:
     permissions:
       - "Notifications (asked the first time you save an article): one local daily reminder, retimable or off in Settings"
     notes: "Wikipedia client. Articles are fetched from Wikipedia's public API just like a web visit."
+
+  - slug: whileback
+    manifest_source: source
+    tracking_declared: false
+    tracking_domains: 0
+    third_party_sdks: 0
+    third_party_sdks_list: []
+    account_required: false
+    network_calls: "None of its own. The backup file goes to your own iCloud Drive, and with Whileback Pro, optional iCloud sync uses your own private iCloud. Apple handles purchases."
+    data_leaves_device: "Your iCloud only: the backup file in iCloud Drive, and your events while iCloud sync is on."
+    analytics: "None."
+    collected_data: []
+    required_reason_apis:
+      - "UserDefaults (CA92.1, 1C8F.1)"
+    permissions:
+      - "Notifications (asked when you turn on your first reminder): one silent reminder on an event's expected day"
+    notes: "PrivacyInfo.xcprivacy in the app and in the widget extension declares NSPrivacyTracking false with no tracking domains and no collected data types, and Apple's App Store label reads Data Not Collected. There is no account and no Lagerland server."

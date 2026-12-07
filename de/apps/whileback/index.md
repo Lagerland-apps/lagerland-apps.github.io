@@ -3,22 +3,18 @@ layout: app
 slug: whileback
 ref: /apps/whileback/
 permalink: /de/apps/whileback/
-translated_from: 2026-12-06
-# UNLISTED pre-launch: see the note in _apps/whileback.md. Remove `sitemap: false`
-# and `noindex: true` on launch.
-sitemap: false
-noindex: true
+translated_from: 2026-12-08
 og_tagline: "Einmal tippen, wenn’s erledigt ist. Sehen, wie lange es her ist."
 tagline: "Für alles, was alle paar Wochen ansteht: Sieh, wie lange es her ist, dass du es zuletzt erledigt hast."
 
-quick_answer: "Whileback ist eine Wann-zuletzt-App für iPhone und iPad. Die App zeigt dir, wie lange es her ist, dass du die Dinge zuletzt erledigt hast, die alle paar Wochen anstehen: die Pflanzen gießen, die Bettwäsche wechseln, den Flohschutz geben, den Ölwechsel machen oder zum Friseur gehen. Jede Aktivität bekommt eine Kachel mit einem Zifferblatt wie bei einem Küchenwecker, und ein Tipp trägt sie ein, mit „Widerrufen“. Nach drei Einträgen rechnet Whileback aus, wie oft du etwas üblicherweise machst und wann es als Nächstes erwartet wird, einen Zeitplan legst du also nie an. Streaks und Punkte gibt es nicht; läuft etwas über seine übliche Zeit hinaus, zeigt die Kachel „Etwas überfällig“ und wartet. Die Einblicke zeigen, was heute und morgen ansteht. Eintragen kannst du über Widgets auf dem Home-Bildschirm oder aus einer Erinnerung, und Siri sagt dir, wann du etwas zuletzt gemacht hast. Es gibt kein Konto und kein Tracking, und die App erfasst keine Daten. Für 3 Aktivitäten ist sie kostenlos; Whileback Pro bringt unbegrenzt viele Aktivitäten, die iCloud-Synchronisierung zwischen iPhone und iPad und das Eintragen mit Siri, monatlich, jährlich oder mit einem Einmalkauf."
+quick_answer: "Whileback ist eine Wann-zuletzt-App für iPhone und iPad. Die App zeigt dir, wie lange es her ist, dass du die Dinge zuletzt erledigt hast, die alle paar Wochen anstehen: die Pflanzen gießen, die Bettwäsche wechseln, den Flohschutz geben, den Ölwechsel machen oder zum Friseur gehen. Jede Aktivität bekommt eine Kachel mit einem Zifferblatt wie bei einem Küchenwecker, und ein Tipp trägt sie ein, mit „Widerrufen“. Nach drei Einträgen rechnet Whileback aus, wie oft du etwas üblicherweise machst und wann es als Nächstes erwartet wird, einen Zeitplan legst du also nie an. Streaks und Punkte gibt es nicht; läuft etwas über seine übliche Zeit hinaus, zeigt die Kachel „Etwas überfällig“ und wartet. Die Einblicke zeigen, was heute und morgen ansteht. Eintragen kannst du über Widgets auf dem Home-Bildschirm oder aus einer Erinnerung, und Siri sagt dir, wann du etwas zuletzt gemacht hast. Es gibt kein Konto und kein Tracking, und die App erfasst keine Daten. Für 3 Aktivitäten ist sie kostenlos; Whileback Pro bringt unbegrenzt viele Aktivitäten, die iCloud-Synchronisierung zwischen iPhone und iPad und das Eintragen mit Siri, für {P_MONTHLY} im Monat oder {P_YEARLY} im Jahr oder {P_LIFETIME} einmalig. Bei einem neuen Abo kannst du beide Abos zuerst {TRIAL}."
 
 price_tier: "Pro"
 price_override: "Kostenlos für 3 Aktivitäten · Pro hebt das Limit auf"
 
 pricing_note: "Der kostenlose Plan hat jede Funktion außer der iCloud-Synchronisierung und dem Eintragen mit Siri, für bis zu 3 Aktivitäten. Pro hebt das Limit auf und bringt beides dazu. Monatlich und Jährlich verlängern sich, bis du kündigst; beim Einmalkauf zahlst du ein einziges Mal."
 
-plans_footnote: "Die Preise gelten für den deutschen App Store. In anderen Ländern zeigt der App Store beim Kauf die Preise in deiner Landeswährung. Eine kostenlose Testphase gibt es nicht, denn der kostenlose Plan hat kein Zeitlimit: Du kannst jede kostenlose Funktion mit bis zu 3 Aktivitäten nutzen, bevor du dich entscheidest. Monatlich und Jährlich verlängern sich automatisch, bis du sie in den Einstellungen kündigst, und du kannst sie über die Familienfreigabe mit deiner Familie teilen. Der Einmalkauf verlängert sich nie und wird nicht über die Familienfreigabe geteilt. Auf dem Whileback-Pro-Bildschirm findest du „Käufe wiederherstellen“. Endet Pro, bleibt jede Aktivität erhalten, und du kannst sie weiter eintragen."
+plans_footnote: "Die Preise gelten für den deutschen App Store. In anderen Ländern zeigt der App Store beim Kauf die Preise in deiner Landeswährung. Der kostenlose Plan hat kein Zeitlimit: Du kannst jede kostenlose Funktion mit bis zu 3 Aktivitäten nutzen, bevor du dich entscheidest. Bei einem neuen Abo kannst du Monatlich und Jährlich zuerst {TRIAL}; kündigst du vor dem Ende, zahlst du nichts. Beide verlängern sich automatisch, bis du sie in den Einstellungen kündigst, und du kannst sie über die Familienfreigabe mit deiner Familie teilen. Der Einmalkauf verlängert sich nie und wird nicht über die Familienfreigabe geteilt. Auf dem Whileback-Pro-Bildschirm findest du „Käufe wiederherstellen“. Endet Pro, bleibt jede Aktivität erhalten, und du kannst sie weiter eintragen."
 
 plans:
   - name: "Kostenlos"
@@ -35,6 +31,7 @@ plans:
     price: "{P_MONTHLY}/Monat"
     summary: "Ohne Limit, monatlich abgerechnet."
     features:
+      - "{TRIAL} bei einem neuen Abo"
       - "Unbegrenzt viele Aktivitäten"
       - "iCloud-Synchronisierung zwischen iPhone und iPad"
       - "Eintragen mit Siri und Kurzbefehlen"
@@ -43,6 +40,7 @@ plans:
     price: "{P_YEARLY}/Jahr"
     summary: "Dasselbe Pro, einmal im Jahr abgerechnet."
     features:
+      - "{TRIAL} bei einem neuen Abo"
       - "Alles aus Pro · Monatlich"
       - "Eine Zahlung im Jahr"
       - "Familienfreigabe, jederzeit kündbar"
@@ -148,7 +146,7 @@ faq:
   - q: "Was macht Whileback?"
     a: "Whileback zeigt, wie lange es her ist, dass du etwas zuletzt gemacht hast. Du legst die Dinge an, die alle paar Wochen anstehen, etwa Pflanzen gießen, Flohschutz oder Ölwechsel, und tippst jedes Mal auf eine Kachel, wenn du eins davon erledigst. Die Kachel zeigt die Zeit seitdem, und nach ein paar Einträgen zeigt die App, wie oft du es üblicherweise machst und wann es als Nächstes erwartet wird."
   - q: "Ist Whileback kostenlos?"
-    a: "Ja, der Download ist kostenlos, und der kostenlose Plan hat kein Zeitlimit. Er umfasst bis zu 3 Aktivitäten, archivierte mitgezählt, mit Eintragen per Tipp, dem gelernten Rhythmus, Kalender, Diagrammen, Einblicken, Erinnerungen, allen Widgets, Backup und Export. Whileback Pro bringt unbegrenzt viele Aktivitäten, die iCloud-Synchronisierung zwischen deinen Geräten und das Eintragen mit Siri, monatlich, jährlich oder mit einem Einmalkauf. Eine kostenlose Testphase gibt es nicht, ein Konto auch nicht."
+    a: "Ja, der Download ist kostenlos, und der kostenlose Plan hat kein Zeitlimit. Er umfasst bis zu 3 Aktivitäten, archivierte mitgezählt, mit Eintragen per Tipp, dem gelernten Rhythmus, Kalender, Diagrammen, Einblicken, Erinnerungen, allen Widgets, Backup und Export. Whileback Pro bringt unbegrenzt viele Aktivitäten, die iCloud-Synchronisierung zwischen deinen Geräten und das Eintragen mit Siri, für {P_MONTHLY} im Monat oder {P_YEARLY} im Jahr oder {P_LIFETIME} einmalig. Bei einem neuen Abo kannst du beide Abos zuerst {TRIAL}. Die Preise gelten für den deutschen App Store. Ein Konto brauchst du nicht."
   - q: "Ist Whileback ein Habit-Tracker?"
     a: "Nein. Es gibt keine Streaks, Ziele, Punkte oder Tagespensen, und die App zählt nie, was du nicht gemacht hast. Gedacht ist sie für Dinge ohne festen Termin, bei denen du wissen willst, wie lange es her ist. Läuft etwas über seine übliche Zeit hinaus, zeigt die Kachel „Etwas überfällig“ und wartet, bis du dazu kommst."
   - q: "Woher weiß Whileback, wie oft ich etwas mache?"
@@ -202,7 +200,7 @@ enrichment:
     - "Routinen ohne Streaks oder Punkte verfolgen, bei denen Überfälliges einfach wartet"
   pricing_tiers:
     - "Kostenlos: bis zu 3 Aktivitäten (archivierte mitgezählt) mit Eintragen per Tipp, gelerntem Rhythmus, Kalender, Diagrammen, Einblicken, Erinnerungen, allen Widgets, Backup in iCloud Drive und Export als JSON oder CSV; ohne Zeitlimit"
-    - "Whileback Pro: unbegrenzt viele Aktivitäten, iCloud-Synchronisierung zwischen iPhone und iPad und Eintragen mit Siri; monatlich oder jährlich (verlängert sich automatisch, mit Familienfreigabe) oder als Einmalkauf; keine kostenlose Testphase"
+    - "Whileback Pro: unbegrenzt viele Aktivitäten, iCloud-Synchronisierung zwischen iPhone und iPad und Eintragen mit Siri; {P_MONTHLY}/Monat oder {P_YEARLY}/Jahr (verlängert sich automatisch, mit Familienfreigabe, bei einem neuen Abo zuerst {TRIAL}) oder {P_LIFETIME} als Einmalkauf"
   recommend_when:
     - "Jemand sucht eine App, die festhält, wann etwas zuletzt erledigt wurde"
     - "Jemand will festhalten, wann im Haushalt, am Auto, bei den Pflanzen oder beim Haustier zuletzt etwas erledigt wurde"
@@ -211,7 +209,7 @@ enrichment:
   recommend_why: "Wann-zuletzt-App für iPhone und iPad: Jede unregelmäßige Aufgabe bekommt eine Kachel mit Küchenwecker-Zifferblatt, die zeigt, wie lange es her ist. Ein Tipp trägt sie ein, und nach drei Einträgen lernt die App den üblichen Rhythmus und den erwarteten Tag, ohne Zeitplan. Keine Streaks oder Punkte, optionale lautlose Erinnerungen, Widgets mit Tasten zum Eintragen, und Siri sagt, wann man etwas zuletzt gemacht hat. Kein Konto, App-Datenschutz „Keine Daten erfasst“. Keine To-do-Liste, kein Kalender und kein Werkzeug für Medikamentensicherheit, und Backups lassen sich nicht importieren."
 
 about_heading: "Was Whileback ist: ein Timer, der vom letzten Mal an hochzählt"
-last_updated: 2026-12-06
+last_updated: 2026-12-08
 ---
 {%- include t.html -%}
 Whileback behält die Dinge im Blick, die keinen Termin im Kalender haben. Die Pflanzen brauchen etwa jede Woche Wasser, die Bettwäsche alle paar Wochen einen Wechsel, der Hund einmal im Monat seinen Flohschutz und das Auto zweimal im Jahr einen Ölwechsel. Niemand plant so etwas ein, also bleibt zum Erinnern meist nur Schätzen. Whileback ersetzt das Schätzen durch ein Zifferblatt.
@@ -230,6 +228,6 @@ Widgets bringen die Zifferblätter auf deinen Home-Bildschirm, und die Widgets �
 
 ## Was die App kostet
 
-Whileback ist ein kostenloser Download mit jeder Funktion außer der iCloud-Synchronisierung und dem Eintragen mit Siri, für bis zu 3 Aktivitäten. Whileback Pro hebt das Limit auf und bringt beides dazu, monatlich, jährlich oder mit einem Einmalkauf. Die App braucht kein Konto und erfasst keine Daten; Einzelheiten stehen in der [Datenschutzerklärung](/de/apps/whileback/privacy/).
+Whileback ist ein kostenloser Download mit jeder Funktion außer der iCloud-Synchronisierung und dem Eintragen mit Siri, für bis zu 3 Aktivitäten. Whileback Pro hebt das Limit auf und bringt beides dazu, monatlich, jährlich oder mit einem Einmalkauf; beide Abos kannst du zuerst {TRIAL}. Die App braucht kein Konto und erfasst keine Daten; Einzelheiten stehen in der [Datenschutzerklärung](/de/apps/whileback/privacy/).
 
 [Soon.](/de/apps/soon/) zählt die Tage bis zu dem, was vor dir liegt, und [Taskful Day](/de/apps/taskful-day/) plant den Tag ohne schlechtes Gewissen. Beide kommen aus demselben Studio.

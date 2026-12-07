@@ -4,51 +4,26 @@ slug: whileback
 name: "Whileback"
 tagline: "See how long it's been since you last did it, for the things that come up every few weeks."
 
-# ── UNLISTED: PRE-LAUNCH ──────────────────────────────────────────────────────
-# Whileback is not released yet. `status` is deliberately NOT "live": every
-# listing on this site filters on `where: "status", "live"` (home, /apps/,
-# llms.txt, llms-full.txt, ai-index.json, ai-sitemap.xml, footer,
-# you-might-like, /lagerland-apps/, the /for/ hubs, the language hubs), so this
-# page exists at its URL and appears nowhere else. `sitemap: false` keeps it
-# out of sitemap.xml and `noindex: true` keeps it out of search results.
-#
-# The URLs are needed before release: the app's paywall and App Store
-# Connect's Privacy Policy URL point to /apps/whileback/privacy/, its Support
-# URL is /apps/whileback/support/, and App Review opens them.
-#
-# Facts: ~/Downloads/sincewhen/APP_BLUEPRINT.md (§1 to §8, §10; verified
-# 2026-12-05). House rules for every language, from the blueprint and the
-# app's copy rules (docs/appstore/metadata.md):
+# Facts: ~/Downloads/sincewhen/APP_BLUEPRINT.md (§1 to §8, §10). Prices, trial,
+# platforms and Family Sharing: MASTER.md via _data/catalog.json (tokens only).
+# House rules for every language, from the blueprint and the app's copy rules:
 # - Never claim streaks, scores, goals or a to-do list; "expected" dates are
 #   estimates from past logs. Never use the words streak (except to say there
 #   are none), missed, failed or should about the user.
 # - Never market reminders or the Medication starter for medication safety.
 # - Free plan = 3 events, archived ones included. Pro = unlimited events,
 #   iCloud sync, logging with Siri. Asking Siri "When did I last…" is free.
-# - No restore or import from a backup file (v1.1). No Mac, Watch or Android.
+# - No restore or import from a backup file. No Mac, Watch or Android.
 # - Seven Home Screen widgets on iPhone, eight on iPad; log buttons on Timer and
 #   Four Timers only; the Lock Screen widget has no log button.
 # - Don't quote the app's onboarding headline (it repeats a competitor's line).
 # - "Whileback" and "Whileback Pro" are never translated.
-# - App languages: the UI is translated into 32 languages besides English
-#   (SW-32, in development on 2026-12-06; owner decision 2026-12-06: the pages
-#   may say so). Re-check before launch (ISSUES.md).
-# Prices stay out of the prose until the three Pro products are approved (a
-# token for a product the catalog doesn't list would print literally); the
-# plan cards below hide themselves until then.
-# Screenshots: the 6 C-moments App Store slides (updated 2026-12-07, app UI localized per language), 990 px WebP;
-# per-language sets for de fr es it pt nl ja ko id es-mx pt-br zh pl tr ru ar.
-#
-# ON LAUNCH: follow ~/Downloads/githubcode/WHILEBACK-LAUNCH.md (outside the repo).
-status: upcoming
-sitemap: false
-noindex: true
-# Pre-launch only: the catalog lists live platforms only. Ignored once the
-# catalog has them (_includes/app-facts.html). Delete on launch.
-prelaunch_platforms: ["iOS", "iPadOS"]
-# ──────────────────────────────────────────────────────────────────────────────
+# - The app is in English and 32 more languages (1.0, App Store 2026-12-07).
+# Screenshots: the 6 C-moments App Store slides, 990 px WebP; per-language sets
+# for de fr es it pt nl ja ko id es-mx pt-br zh pl tr ru ar.
+status: live
 
-quick_answer: "Whileback is a last-done log for iPhone and iPad. It tells you how long it's been since you last did the things that come up every few weeks: watering the plants, changing the sheets, a flea treatment, an oil change, or a haircut. Each thing gets a tile with a kitchen-timer dial, and one tap logs it, with Undo. After three logs, Whileback works out how often you usually do it and when it's next expected, so you never set a schedule. It keeps no streaks or scores; when something runs past its usual time, the tile says “A little overdue” and waits. Insights lists what's coming up today and tomorrow. You can log from Home Screen widgets or a reminder, and ask Siri when you last did something. There's no account and no tracking, and the app collects no data. It's free for 3 events; Whileback Pro adds unlimited events, iCloud sync between iPhone and iPad, and logging with Siri, paid monthly, yearly, or once."
+quick_answer: "Whileback is a last-done log for iPhone and iPad. It tells you how long it's been since you last did the things that come up every few weeks: watering the plants, changing the sheets, a flea treatment, an oil change, or a haircut. Each thing gets a tile with a kitchen-timer dial, and one tap logs it, with Undo. After three logs, Whileback works out how often you usually do it and when it's next expected, so you never set a schedule. It keeps no streaks or scores; when something runs past its usual time, the tile says “A little overdue” and waits. Insights lists what's coming up today and tomorrow. You can log from Home Screen widgets or a reminder, and ask Siri when you last did something. There's no account and no tracking, and the app collects no data. It's free for 3 events; Whileback Pro adds unlimited events, iCloud sync between iPhone and iPad, and logging with Siri. Pro costs {P_MONTHLY} a month or {P_YEARLY} a year, each with a {TRIAL} for new subscribers, or {P_LIFETIME} once."
 category: productivity
 
 app_store_url: "https://apps.apple.com/app/id6842517371"
@@ -60,7 +35,7 @@ price_override: "Free for 3 events · Pro removes the limit"
 
 pricing_note: "The free plan has every feature except iCloud sync and logging with Siri, for up to 3 events. Pro removes the limit and adds both. Monthly and Yearly renew until you cancel; Lifetime is paid once."
 
-plans_footnote: "Prices in USD; the App Store shows your local price at checkout. There is no free trial, because the free plan has no time limit: you can use every free feature with up to 3 events before you decide. Monthly and Yearly renew automatically until you cancel them in Settings, and you can share them with your family through Family Sharing. Lifetime is a one-time purchase that never renews and isn't shared through Family Sharing. Restore purchases is on the Whileback Pro screen. If Pro ends, every event stays and you can keep logging it."
+plans_footnote: "Prices in USD; the App Store shows your local price at checkout. The free plan has no time limit, so you can use every free feature with up to 3 events before you decide. Monthly and Yearly each start with a {TRIAL} for new subscribers; cancel before it ends and you aren't charged. They renew automatically until you cancel them in Settings, and you can share them with your family through Family Sharing. Lifetime is a one-time purchase that never renews and isn't shared through Family Sharing. Restore purchases is on the Whileback Pro screen. If Pro ends, every event stays and you can keep logging it."
 
 plans:
   - name: "Free"
@@ -78,6 +53,7 @@ plans:
     kind: monthly
     summary: "No limit, billed monthly."
     features:
+      - "{TRIAL} for new subscribers"
       - "Unlimited events"
       - "iCloud sync between iPhone and iPad"
       - "Log with Siri and Shortcuts"
@@ -87,6 +63,7 @@ plans:
     kind: yearly
     summary: "The same Pro, billed once a year."
     features:
+      - "{TRIAL} for new subscribers"
       - "Everything in Pro · Monthly"
       - "One payment a year"
       - "Family Sharing, cancel anytime"
@@ -203,7 +180,7 @@ faq:
   - q: "What does Whileback do?"
     a: "Whileback tracks how long it's been since you last did something. You add the things that come up every few weeks, like watering the plants, a flea treatment, or an oil change, and tap a tile each time you do one. The tile shows the time since, and after a few logs the app shows how often you usually do it and when it's next expected."
   - q: "Is Whileback free?"
-    a: "Yes, the download is free, and the free plan has no time limit. It covers up to 3 events, archived ones included, with one-tap logging, the learned rhythm, calendar, charts, Insights, reminders, all the widgets, backup, and export. Whileback Pro adds unlimited events, iCloud sync between your devices, and logging with Siri, paid monthly, yearly, or once. There is no free trial and no account."
+    a: "Yes, the download is free, and the free plan has no time limit. It covers up to 3 events, archived ones included, with one-tap logging, the learned rhythm, calendar, charts, Insights, reminders, all the widgets, backup, and export. Whileback Pro adds unlimited events, iCloud sync between your devices, and logging with Siri. It costs {P_MONTHLY} a month or {P_YEARLY} a year, each with a {TRIAL} for new subscribers, or {P_LIFETIME} once. Prices are in USD; the App Store shows your local price. There's no account."
   - q: "Is Whileback a habit tracker?"
     a: "No. It has no streaks, goals, scores, or daily targets, and it never counts what you didn't do. It's for things without a fixed date, where you want to know how long it's been. When something runs past its usual time, the tile reads “A little overdue” and waits until you get to it."
   - q: "How does Whileback know how often I do something?"
@@ -260,15 +237,15 @@ support:
   url: "/apps/whileback/support/"
 
 release:
-  first_release: "2026-12-06"
-  last_updated: "2026-12-06"
+  first_release: "2026-12-07"
+  last_updated: "2026-12-07"
   version: "1.0"
 
 related_apps: ["soon", "taskful-day", "pawza"]
 
 show_body: true
 about_heading: "What Whileback is: a timer that counts up from the last time"
-last_updated: 2026-12-06
+last_updated: 2026-12-08
 ---
 
 Whileback keeps track of the things that have no date in the calendar. The plants need water every week or so, the sheets every couple of weeks, the dog's flea treatment once a month, and the car's oil change twice a year. Nobody schedules these, so the usual way to remember is a guess. Whileback replaces the guess with a dial.
@@ -287,6 +264,6 @@ Widgets put the dials on your Home Screen, and Timer and Four Timers have a log 
 
 ## How it's paid for
 
-Whileback is a free download with every feature except iCloud sync and logging with Siri, for up to 3 events. Whileback Pro removes the limit and adds both, monthly, yearly, or once with Lifetime. The app needs no account and collects no data; the [privacy policy](/apps/whileback/privacy/) has the details.
+Whileback is a free download with every feature except iCloud sync and logging with Siri, for up to 3 events. Whileback Pro removes the limit and adds both, monthly or yearly with a {TRIAL} for new subscribers, or once with Lifetime. The app needs no account and collects no data; the [privacy policy](/apps/whileback/privacy/) has the details.
 
 [Soon.](/apps/soon/) counts down to the dates ahead, and [Taskful Day](/apps/taskful-day/) plans the day without guilt. Both come from the same studio.
