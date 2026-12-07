@@ -36,7 +36,7 @@ tagline: "See how long it's been since you last did it, for the things that come
 # Prices stay out of the prose until the three Pro products are approved (a
 # token for a product the catalog doesn't list would print literally); the
 # plan cards below hide themselves until then.
-# Screenshots: the 6 C-moments App Store slides (2026-12-06), 990 px WebP;
+# Screenshots: the 6 C-moments App Store slides (updated 2026-12-07, app UI localized per language), 990 px WebP;
 # per-language sets for de fr es it pt nl ja ko id es-mx pt-br zh pl tr ru ar.
 #
 # ON LAUNCH: follow ~/Downloads/githubcode/WHILEBACK-LAUNCH.md (outside the repo).
