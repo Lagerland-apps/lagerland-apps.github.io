@@ -1203,7 +1203,7 @@ German and 31 more languages (SW-32). **Verdict: app is in German: yes** (re-che
 | Insights (tab) | `Insights` | Einblicke | |
 | Logs (tab) | `Logs` | Einträge | |
 | History / Overview | `History` / `Overview` | Verlauf / Überblick | |
-| A little overdue | `A little overdue` | Etwas überfällig | |
+| A little overdue | `A little overdue` | Länger her als sonst | the catalog changed in SW-32 (sincewhen ac9be10); the old site wording „Etwas überfällig“ was replaced on the site 2026-12-08. The App Store draft `docs/appstore/de-DE/metadata.md` still says „Etwas überfällig“ |
 | Usually every 7 days | `Usually every %lld days` | Üblicherweise alle %lld Tage | one: „Üblicherweise jeden Tag“ |
 | Still learning your rhythm | `Still learning your rhythm` | Dein Rhythmus wird noch gelernt | |
 | Set the rhythm myself | `Set the rhythm myself` | Rhythmus selbst festlegen | |
@@ -1236,7 +1236,7 @@ German and 31 more languages (SW-32). **Verdict: app is in German: yes** (re-che
 | kitchen-timer dial | (no UI string) | site: „Zifferblatt wie bei einem Küchenwecker“, „Küchenwecker-Zifferblatt“ | the store draft writes the variant „Ziffernblatt“ |
 | colors | `Sage`, `Clay`, `Plum`, `Slate`, `Teal`, `Graphite`, `Tobacco`, `Avocado` | Salbei, Terrakotta, Pflaume, Schiefer, Petrol, Graphit, Tabak, Avocado | |
 
-Other notes: several German UI strings contain en dashes („Etwas überfällig – wann immer es dir passt“,
+Other notes: several German UI strings contain en dashes („Länger her als sonst – wann immer es dir passt“,
 „Jährlich – bestes Angebot“); site copy quotes only the dash-free strings. The app saves with `Save` → „Sichern“.
 
 ### German App Store listing (draft, not yet in App Store Connect)
@@ -1244,3 +1244,27 @@ Other notes: several German UI strings contain en dashes („Etwas überfällig 
 - Subtitle: **Haushalt, Haustiere & Auto**
 - In-app purchases: not yet live; no German store prices to check.
 - Sprachen: not yet shown (app unreleased)
+
+
+
+## Added 2026-12-08 (Whileback comparisons and journal posts)
+
+| English | German | Source |
+|---|---|---|
+| Last Time Tracker (competitor) | German App Store name „Letztes Mal“, subtitle „Pflege, Routine, Gewohnheiten“; page titles say „Letztes Mal (Last Time Tracker)“ | apps.apple.com/de/app/id534982023, 2026-12-08 |
+| Morning Digest; Overdue / This Week / Later; App Lock; complications | „Morgenübersicht“; „Überfällig“ / „Diese Woche“ / „Später“; „App-Sperre“; „Komplikationen“ | Letztes Mal's German listing, 2026-12-08 |
+| Coffee / Beer / Big Fan tips | „Kaffee“ / „Bier“ / „Großer Fan“ (2,99 € / 9,99 € / 22,99 €) | same |
+| Days Since (competitor) | German store name „Days Since: Sober Day Counter“, subtitle „Alkoholfrei & Rauchfrei“; UI English only | apps.apple.com/de/app/id1445348921, 2026-12-08 |
+| Tody Premium+ Family | „Premium+ Familie“; Tody's subtitle „Intelligentere Putzen“; FairShare, Dusty, „Preise“, „monatlicher Wettkampf“ | apps.apple.com/de/app/id595339588, 2026-12-08 |
+| Sweepy (competitor) | German store name „Sweepy: Dein Putzplan“; coins „Münzen“, leaderboard „Bestenliste“ (also „Rangliste“), „Streak-Verlauf“, „Tageshausarbeitsplan“, „mehrere Haushalte“ | apps.apple.com/de/app/id1498897320, 2026-12-08 |
+| Data Linked to You / Data Not Linked to You | „Mit dir verknüpfte Daten“ / „Nicht mit dir verknüpfte Daten“ | apps.apple.com/de |
+| last-done log (Whileback category term) | Wann-zuletzt-Protokoll; Wann-zuletzt-App | house choice |
+| household maintenance log | Wartungsprotokoll für den Haushalt | house choice |
+| chore tracker without streaks | Haushalts-Tracker ohne Streaks / Haushalts-App ohne Streaks | house choice |
+| Log it (notification button) | Taste „Eintragen“ (`notification.action.logNow`) | sincewhen/Localizable.xcstrings |
+| Logs tab / History / Categories | „Einträge“ / „Verlauf“ / „Kategorien“ (starter categories Zuhause, Auto, Haustiere) | sincewhen/Localizable.xcstrings |
+| camera roll; Files app | Mediathek (Fotos); Dateien-App | Apple DE usage (UNVERIFIED against a support page this session) |
+| furnace / HVAC filter | Luftfilter einer Warmluftheizung oder Klimaanlage (US systems; ENERGY STAR marked as a US source) | house choice |
+| annual car inspection | Hauptuntersuchung (no interval stated) | house choice |
+| tire rotation | Reifenwechsel (local substitute in the maintenance-log table) | house choice |
+

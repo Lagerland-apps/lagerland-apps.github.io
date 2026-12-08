@@ -725,3 +725,19 @@ separate suggestions, and people type both. Search Console data is not included 
 | journal/fitting-a-whole-war-on-a-phone-screen | jeu de stratégie avec batailles en temps réel | |
 | for/offline-games | jeux hors ligne iphone sans pub | jeux pour l’avion iphone; jeux sans wifi iphone |
 | alternatives/* (12 new, no research; « alternative X » form) | paste presse-papiers; maccy iphone; pastebot iphone; raycast historique presse-papier; vidéo plein écran safari iphone; brave navigateur vidéo iphone; navigateur vidéo sans publicité; navigateur vidéo plein écran iphone; jeu comme risk iphone; jeu comme polytopia; jeu guerre de sécession hors ligne; jeu guerre de sécession tour par tour | |
+
+
+## Added 2026-12-08 (Whileback comparisons, journal posts)
+
+Google suggest fr/FR checked 2026-12-08: « tous les combien changer » suggests draps, pneus, brosse à dents, filtre à air; « à quelle fréquence changer » suggests draps, brosse à dents, filtre à air, linge de lit; « application ménage » suggests gratuite, couple, colocation, maison; « carnet d’entretien maison » exists; « sweepy application » and « tody application » exist; « application dernière fois » and « suivi habitudes sans » return nothing.
+
+| Page | Primary | Secondary |
+|---|---|---|
+| journal/how-often-to-change-sheets-and-air-filters | tous les combien changer les draps | à quelle fréquence changer les draps; tous les combien changer de brosse à dents; à quelle fréquence changer le filtre à air |
+| journal/chores-without-streaks | suivi des tâches ménagères sans série | application suivi tâches ménagères; application ménage sans pression |
+| journal/household-maintenance-log | carnet d’entretien maison | suivi entretien maison application; carnet d’entretien voiture |
+| alternatives/last-time-tracker | alternative last time tracker | application dernière fois (its French store name) |
+| alternatives/days-since-app | alternative days since | compteur de jours depuis la dernière fois |
+| alternatives/tody | alternative tody | tody application; application ménage gratuite |
+| alternatives/sweepy | alternative sweepy | sweepy application; application planning ménage sans compte |
+| for/calm-productivity (added) | suivi des tâches ménagères sans série | |

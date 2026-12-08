@@ -339,3 +339,13 @@ replace the "not verified" privacy-label rows above.
 | Paste and Match Style (Mac) | Incolla e mantieni lo stile (Opzione-Maiuscole-Comando-V) | https://support.apple.com/it-it/102650 |
 | Spotlight clipboard (Mac) | “Risultati dagli appunti”, “Cancella cronologia appunti” | https://support.apple.com/it-it/guide/mac-help/mchl54d95e8a/mac |
 | Minimize Video (Picture in Picture button) | il pulsante “Contrai video”; “Ripristina schermo intero” | https://support.apple.com/it-it/guide/iphone/iphcc3587b5d/ios |
+
+
+## Added 2026-12-08 (Whileback comparisons and journal posts)
+
+| English | Italian (Italy) as Apple writes it | Source |
+|---|---|---|
+| Data Linked to You / Data Not Linked to You | “Dati collegati a te” / “Dati non collegati a te” (privacy label headings; categories «Informazioni di contatto», «Contenuti dell’utente», «Identificativi», «Dati sull’utilizzo», «Diagnosi», «Posizione approssimativa», «Dati sulla pubblicità») | apps.apple.com/it (Sweepy, Tody, Days Since pages, 2026-12-08) |
+| App Store categories | Produttività; Salute e benessere (Health & Fitness); Stili e tendenze (Lifestyle) | apps.apple.com/it |
+| Designed for iPad / iPhone (Mac line) | “Progettata per iPad. Non verificata per macOS.”; requirement line “Richiede macOS 14.0 o versioni successive e un Mac con chip Apple M1 o versioni successive.” | apps.apple.com/it/app/id534982023 |
+| Files app | l’app File | support.apple.com/it-it |

@@ -2,10 +2,10 @@
 layout: default
 permalink: /for/calm-productivity/
 title: "Calm Productivity Apps"
-quick_answer: "For planning without streak pressure, start with Taskful Day, a day planner for iPhone, iPad, Mac, and Apple Watch: unfinished tasks carry forward to today on their own, so the Today list never turns into a red overdue pile. Add Soon. on iPhone for countdowns to trips, birthdays, and other big dates, with a starter checklist from Plan mode, and Observa if you wear an Apple Watch and want a daily read on your sleep and recovery. None of the three shows ads or needs an account."
+quick_answer: "For planning without streak pressure, start with Taskful Day, a day planner for iPhone, iPad, Mac, and Apple Watch: unfinished tasks carry forward to today on their own, so the Today list never turns into a red overdue pile. Add Soon. on iPhone for countdowns to trips, birthdays, and other big dates, with a starter checklist from Plan mode, and Whileback on iPhone and iPad for the chores with no fixed date: it shows how long it's been since you last did each one and learns how often you usually do it. Add Observa if you wear an Apple Watch and want a daily read on your sleep and recovery. None of the four shows ads or needs an account."
 seo:
   title: "Calm Productivity Apps for iPhone & Mac, No Streak Guilt"
-  description: "A planning stack without streak pressure or ads: Taskful Day on iPhone, iPad, and Mac, Soon. for countdowns, and Observa for your Health data."
+  description: "A planning stack without streak pressure or ads: Taskful Day on iPhone, iPad, and Mac, Soon. for countdowns, Whileback for chores, and Observa."
   keywords:
     - calm productivity apps iPhone
     - no-ads planner iPhone
@@ -18,10 +18,11 @@ seo:
     - slow productivity apps
     - alternative to streak-based planner
     - planner for iPhone iPad and Mac
-last_updated: 2026-11-08
+    - chore tracker without streaks
+last_updated: 2026-12-08
 ---
 
-{%- assign slugs = "taskful-day,soon,observa" | split: "," -%}
+{%- assign slugs = "taskful-day,soon,whileback,observa" | split: "," -%}
 {%- assign apps_for = '' | split: '' -%}
 {%- for slug in slugs -%}{%- assign m = site.apps | where: "slug", slug | first -%}{%- if m and m.status == "live" -%}{%- assign apps_for = apps_for | push: m -%}{%- endif -%}{%- endfor -%}
 
@@ -54,8 +55,9 @@ last_updated: 2026-11-08
   "mainEntity": [
     { "@type": "Question", "name": "What is a low-pressure productivity app?", "acceptedAnswer": { "@type": "Answer", "text": "One that plans the day you actually have and leaves you alone the rest of the time. Taskful Day is built that way. Unfinished tasks move to today on their own, Today shows no overdue badge or red list, and the app has no ads or feed asking for your attention." } },
     { "@type": "Question", "name": "What's the best alternative to streak-based planners?", "acceptedAnswer": { "@type": "Answer", "text": "Taskful Day, if you want a planner where a missed day costs you nothing. Tasks you didn't finish carry forward to today when you open the app, and nothing on Today marks them as late. Analytics does show a current and best streak, as one stat among several." } },
+    { "@type": "Question", "name": "Is there an app for chores that come up every few weeks?", "acceptedAnswer": { "@type": "Answer", "text": "Whileback. It's a last-done log for iPhone and iPad: each chore, like watering the plants, changing the sheets, or a flea treatment, gets a tile that shows how long it's been, and one tap logs it. After three logs it learns how often you usually do it and when it's next expected, so you never set a schedule. It keeps no streaks or scores; something past its usual time reads “A little overdue” and waits. It's free for 3 events." } },
     { "@type": "Question", "name": "Are these apps good for people with ADHD?", "acceptedAnswer": { "@type": "Answer", "text": "None of them is designed as a medical or ADHD tool, so we make no claims about ADHD. Taskful Day keeps one day in view and moves unfinished tasks forward instead of piling them up, and you can add a task by typing a sentence, speaking it, or asking Siri. Soon. keeps the dates you care about on your Home Screen and Lock Screen. Both have free versions, so you can see whether that way of working suits you." } },
-    { "@type": "Question", "name": "Do any of these apps sell my data?", "acceptedAnswer": { "@type": "Answer", "text": "No. None of the three shows ads, needs an account, or carries third-party analytics or advertising SDKs. Taskful Day keeps your tasks on your device, or in your own iCloud if you turn on sync with Pro. Soon. keeps your moments on your device and syncs them through your own iCloud. Observa keeps your health data on your device. Optional Pro and Premium upgrades pay for the apps." } },
+    { "@type": "Question", "name": "Do any of these apps sell my data?", "acceptedAnswer": { "@type": "Answer", "text": "No. None of the four shows ads, needs an account, or carries third-party analytics or advertising SDKs. Taskful Day keeps your tasks on your device, or in your own iCloud if you turn on sync with Pro. Soon. keeps your moments on your device and syncs them through your own iCloud. Whileback collects no data and keeps your events on your device, in a backup file in your own iCloud Drive, and in your own iCloud if you turn on sync with Pro. Observa keeps your health data on your device. Optional Pro and Premium upgrades pay for the apps." } },
     { "@type": "Question", "name": "Is there a guilt-free daily planner that works on Mac as well as iPhone and iPad?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Taskful Day runs on iPhone, iPad, and Mac, with an Apple Watch app that works alongside the iPhone app. With Pro, iCloud sync through your own private iCloud shows the same day on every device. On the Mac you get small, medium, and large widgets; voice capture is on iPhone and iPad." } }
   ]
 }
@@ -65,7 +67,7 @@ last_updated: 2026-11-08
   <div class="hero-left reveal">
     <p class="overline">For people tired of gamified productivity</p>
     <h1 class="h1">Calm productivity<br><span class="gradient-text">without the streak anxiety.</span></h1>
-    <p class="lead">Many planners run on streaks, badges, and a flame that goes out when you miss a day. If you've deleted a planner because it made you feel behind, these three apps keep your day in view and leave you alone the rest of the time.</p>
+    <p class="lead">Many planners run on streaks, badges, and a flame that goes out when you miss a day. If you've deleted a planner because it made you feel behind, these four apps keep your day in view and leave you alone the rest of the time.</p>
     <div class="actions">
       <a class="btn btn-primary" href="#stack">See the stack</a>
       <a class="btn btn-secondary" href="#faq">FAQ</a>
@@ -84,7 +86,7 @@ last_updated: 2026-11-08
 <section id="stack" class="section--lg reveal">
   <div class="section-center">
     <p class="overline">The stack</p>
-    <h2 class="h2">The three apps</h2>
+    <h2 class="h2">The four apps</h2>
   </div>
   <div class="grid grid-2 stagger">
     {%- for app in apps_for -%}{% include app-card.html app=app %}{%- endfor -%}
@@ -92,10 +94,11 @@ last_updated: 2026-11-08
 </section>
 
 <section class="section reveal">
-  <h2 class="h2">How do these three apps fit together?</h2>
+  <h2 class="h2">How do these four apps fit together?</h2>
   <div class="grid grid-2 stagger">
     <div class="card"><div class="card-title">Taskful Day → one day at a time, on every device</div><div class="card-text">Unfinished tasks move to today on their own, and Today never shows a red overdue list. Taskful Day runs on iPhone, iPad, Mac, and Apple Watch, so you can plan at the desk and capture a task on your phone or your wrist. With Pro, iCloud sync keeps the same day on every device.</div></div>
     <div class="card"><div class="card-title">Soon. → countdowns to the dates that matter</div><div class="card-text">Count down to trips, weddings, birthdays, and exams, each with your own photo. Plan mode suggests a starter checklist and timeline for the kind of event, and 26 Home Screen, Lock Screen, and StandBy widgets keep it in view. Soon. is an iPhone app, free for up to 5 moments.</div></div>
+    <div class="card"><div class="card-title">Whileback → the chores with no date</div><div class="card-text">The plants, the sheets, the air filter, the oil change: each gets a tile with a kitchen-timer dial that shows how long it's been, and one tap logs it. After three logs, Whileback shows how often you usually do it and when it's next expected. Nothing turns red; past its usual time, a tile reads “A little overdue” and waits. Free for 3 events on iPhone and iPad.</div></div>
     <div class="card"><div class="card-title">Observa → how your routine is treating you (optional)</div><div class="card-text">If you wear an Apple Watch, Observa turns your Apple Health sleep, HRV, and resting heart rate into a daily Readiness score and a Sleep Score, and tracks sleep debt against your own goal. "Why this score?" explains your Readiness in plain language.</div></div>
   </div>
 </section>
@@ -105,8 +108,9 @@ last_updated: 2026-11-08
   <div class="faq">
     <details class="faq-item" open><summary>What is a low-pressure productivity app?</summary><div class="faq-a">One that plans the day you actually have and leaves you alone the rest of the time. Taskful Day is built that way. Unfinished tasks move to today on their own, Today shows no overdue badge or red list, and the app has no ads or feed asking for your attention.</div></details>
     <details class="faq-item"><summary>What's the best alternative to streak-based planners?</summary><div class="faq-a">Taskful Day, if you want a planner where a missed day costs you nothing. Tasks you didn't finish carry forward to today when you open the app, and nothing on Today marks them as late. Analytics does show a current and best streak, as one stat among several.</div></details>
+    <details class="faq-item"><summary>Is there an app for chores that come up every few weeks?</summary><div class="faq-a">Whileback. It's a last-done log for iPhone and iPad: each chore, like watering the plants, changing the sheets, or a flea treatment, gets a tile that shows how long it's been, and one tap logs it. After three logs it learns how often you usually do it and when it's next expected, so you never set a schedule. It keeps no streaks or scores; something past its usual time reads “A little overdue” and waits. It's free for 3 events.</div></details>
     <details class="faq-item"><summary>Are these apps good for people with ADHD?</summary><div class="faq-a">None of them is designed as a medical or ADHD tool, so we make no claims about ADHD. Taskful Day keeps one day in view and moves unfinished tasks forward instead of piling them up, and you can add a task by typing a sentence, speaking it, or asking Siri. Soon. keeps the dates you care about on your Home Screen and Lock Screen. Both have free versions, so you can see whether that way of working suits you.</div></details>
-    <details class="faq-item"><summary>Do any of these apps sell my data?</summary><div class="faq-a">No. None of the three shows ads, needs an account, or carries third-party analytics or advertising SDKs. Taskful Day keeps your tasks on your device, or in your own iCloud if you turn on sync with Pro. Soon. keeps your moments on your device and syncs them through your own iCloud. Observa keeps your health data on your device. Optional Pro and Premium upgrades pay for the apps.</div></details>
+    <details class="faq-item"><summary>Do any of these apps sell my data?</summary><div class="faq-a">No. None of the four shows ads, needs an account, or carries third-party analytics or advertising SDKs. Taskful Day keeps your tasks on your device, or in your own iCloud if you turn on sync with Pro. Soon. keeps your moments on your device and syncs them through your own iCloud. Whileback collects no data and keeps your events on your device, in a backup file in your own iCloud Drive, and in your own iCloud if you turn on sync with Pro. Observa keeps your health data on your device. Optional Pro and Premium upgrades pay for the apps.</div></details>
     <details class="faq-item"><summary>Is there a guilt-free daily planner that works on Mac as well as iPhone and iPad?</summary><div class="faq-a">Yes. Taskful Day runs on iPhone, iPad, and Mac, with an Apple Watch app that works alongside the iPhone app. With Pro, iCloud sync through your own private iCloud shows the same day on every device. On the Mac you get small, medium, and large widgets; voice capture is on iPhone and iPad.</div></details>
   </div>
 </section>

@@ -7,7 +7,7 @@ translated_from: 2026-12-08
 og_tagline: "Einmal tippen, wenn’s erledigt ist. Sehen, wie lange es her ist."
 tagline: "Für alles, was alle paar Wochen ansteht: Sieh, wie lange es her ist, dass du es zuletzt erledigt hast."
 
-quick_answer: "Whileback ist eine Wann-zuletzt-App für iPhone und iPad. Die App zeigt dir, wie lange es her ist, dass du die Dinge zuletzt erledigt hast, die alle paar Wochen anstehen: die Pflanzen gießen, die Bettwäsche wechseln, den Flohschutz geben, den Ölwechsel machen oder zum Friseur gehen. Jede Aktivität bekommt eine Kachel mit einem Zifferblatt wie bei einem Küchenwecker, und ein Tipp trägt sie ein, mit „Widerrufen“. Nach drei Einträgen rechnet Whileback aus, wie oft du etwas üblicherweise machst und wann es als Nächstes erwartet wird, einen Zeitplan legst du also nie an. Streaks und Punkte gibt es nicht; läuft etwas über seine übliche Zeit hinaus, zeigt die Kachel „Etwas überfällig“ und wartet. Die Einblicke zeigen, was heute und morgen ansteht. Eintragen kannst du über Widgets auf dem Home-Bildschirm oder aus einer Erinnerung, und Siri sagt dir, wann du etwas zuletzt gemacht hast. Es gibt kein Konto und kein Tracking, und die App erfasst keine Daten. Für 3 Aktivitäten ist sie kostenlos; Whileback Pro bringt unbegrenzt viele Aktivitäten, die iCloud-Synchronisierung zwischen iPhone und iPad und das Eintragen mit Siri, für {P_MONTHLY} im Monat oder {P_YEARLY} im Jahr oder {P_LIFETIME} einmalig. Bei einem neuen Abo kannst du beide Abos zuerst {TRIAL}."
+quick_answer: "Whileback ist eine Wann-zuletzt-App für iPhone und iPad. Die App zeigt dir, wie lange es her ist, dass du die Dinge zuletzt erledigt hast, die alle paar Wochen anstehen: die Pflanzen gießen, die Bettwäsche wechseln, den Flohschutz geben, den Ölwechsel machen oder zum Friseur gehen. Jede Aktivität bekommt eine Kachel mit einem Zifferblatt wie bei einem Küchenwecker, und ein Tipp trägt sie ein, mit „Widerrufen“. Nach drei Einträgen rechnet Whileback aus, wie oft du etwas üblicherweise machst und wann es als Nächstes erwartet wird, einen Zeitplan legst du also nie an. Streaks und Punkte gibt es nicht; läuft etwas über seine übliche Zeit hinaus, zeigt die Kachel „Länger her als sonst“ und wartet. Die Einblicke zeigen, was heute und morgen ansteht. Eintragen kannst du über Widgets auf dem Home-Bildschirm oder aus einer Erinnerung, und Siri sagt dir, wann du etwas zuletzt gemacht hast. Es gibt kein Konto und kein Tracking, und die App erfasst keine Daten. Für 3 Aktivitäten ist sie kostenlos; Whileback Pro bringt unbegrenzt viele Aktivitäten, die iCloud-Synchronisierung zwischen iPhone und iPad und das Eintragen mit Siri, für {P_MONTHLY} im Monat oder {P_YEARLY} im Jahr oder {P_LIFETIME} einmalig. Bei einem neuen Abo kannst du beide Abos zuerst {TRIAL}."
 
 price_tier: "Pro"
 price_override: "Kostenlos für 3 Aktivitäten · Pro hebt das Limit auf"
@@ -79,7 +79,7 @@ screenshot_captions:
   - alt: "Die Startseite von Whileback: Timer-Kacheln für Pflanzengießen, Flohschutz, Bettwäsche und Friseur, jeweils mit den Tagen seit dem letzten Mal, beim Flohschutz 30 Tage"
   - alt: "Die Details einer Aktivität in Whileback: das Zifferblatt fürs Pflanzengießen, üblicherweise alle 7 Tage, morgen erwartet, mit 26 Einträgen"
   - alt: "Nachträglich eintragen in Whileback: einen Ölwechsel jetzt, für gestern oder manuell mit Datum und Uhrzeit eintragen, auf Wunsch mit Notiz"
-  - alt: "Die Einblicke in Whileback: was heute und morgen erwartet wird, was etwas überfällig ist und was kürzlich erledigt wurde"
+  - alt: "Die Einblicke in Whileback: was heute und morgen erwartet wird, was länger her ist als sonst und was kürzlich erledigt wurde"
   - alt: "Whileback-Widgets auf dem Home-Bildschirm des iPhone: „Vier Timer“ mit Tasten zum Eintragen und „Papierstreifen“ mit einer Spur für jede Aktivität"
   - alt: "Die Startseite von Whileback im Dunkelmodus, in Espressobraun mit orangen Akzenten"
 
@@ -95,7 +95,7 @@ who_not_for:
   - "Du brauchst eine To-do-Liste oder einen Kalender mit Fälligkeiten, die du selbst festlegst. Die erwarteten Tage sind Schätzungen aus deinen eigenen bisherigen Einträgen."
   - "Du brauchst Medikamentenerinnerungen, auf die du dich verlassen kannst. Eine Erinnerung ist eine einzige lautlose Mitteilung um 10:00 Uhr am erwarteten Tag."
   - "Du willst eine Backup-Datei importieren. Exportieren kannst du alles, aber einlesen kann die App keine Datei."
-  - "Du willst die App auf einem Mac, einer Apple Watch oder unter Android nutzen oder deine Aktivitäten mit jemand anderem teilen."
+  - "Du willst eine eigene Mac-App, eine Apple-Watch-App oder Android nutzen oder deine Aktivitäten mit jemand anderem teilen."
 
 value_points:
   - title: "Wie lange es her ist, auf einen Blick"
@@ -103,7 +103,7 @@ value_points:
   - title: "Whileback lernt jeden Rhythmus"
     description: "Nach drei Einträgen rechnet Whileback aus, wie oft du etwas üblicherweise machst, etwa „Üblicherweise alle 7 Tage“, und an welchem Tag es als Nächstes erwartet wird. Neuere Abstände zählen mehr, und die sechs Monate, die du nicht eingetragen hast, bringen die Rechnung nicht durcheinander. Lieber ein fester Rhythmus? Den legst du für jede Aktivität selbst fest."
   - title: "Zeit als Information, nie als Bewertung"
-    description: "Whileback führt keine Streaks. Läuft etwas über seine übliche Zeit hinaus, zeigt die Kachel in warmem Rostrot „Etwas überfällig“ und wartet, bis du dazu kommst. Erinnerungen sind optional, kommen einmal um 10:00 Uhr am erwarteten Tag und machen keinen Ton."
+    description: "Whileback führt keine Streaks. Läuft etwas über seine übliche Zeit hinaus, zeigt die Kachel in warmem Rostrot „Länger her als sonst“ und wartet, bis du dazu kommst. Erinnerungen sind optional, kommen einmal um 10:00 Uhr am erwarteten Tag und machen keinen Ton."
   - title: "Eintragen, wo du gerade bist"
     description: "Tipp auf eine Kachel, in einer Erinnerung auf „Eintragen“ oder auf eine Widget-Taste auf deinem Home-Bildschirm, ohne die App zu öffnen. Frag Siri kostenlos „Wann habe ich zuletzt Pflanzen gießen in Whileback eingetragen?“, und mit Pro trägst du auch per Sprache ein."
 
@@ -115,7 +115,7 @@ features:
   - title: "Details, Kalender und Diagramme"
     description: "Öffne eine Aktivität, und du siehst ein großes, laufendes Zifferblatt mit der Zahl aller Einträge, dem üblichen Rhythmus, dem letzten Eintrag und dem Tag, an dem sie erwartet wird. Ein Monatskalender markiert jeden Tag, an dem du sie erledigt hast, und den erwarteten Tag. Nach ein paar Einträgen zeigen Diagramme die Tage zwischen den einzelnen Malen und wie oft du sie pro Monat erledigt hast."
   - title: "Einblicke und der Tab „Einträge“"
-    description: "Der Tab „Einblicke“ zeigt, was heute und morgen erwartet wird, was etwas überfällig ist und was du kürzlich erledigt hast, dazu deine Einträge in diesem Monat und die Aktivität, die du am häufigsten eingetragen hast. Der Tab „Einträge“ ist ein Tagebuch über alles, was du eingetragen hast, Tag für Tag."
+    description: "Der Tab „Einblicke“ zeigt, was heute und morgen erwartet wird, was länger her ist als sonst und was du kürzlich erledigt hast, dazu deine Einträge in diesem Monat und die Aktivität, die du am häufigsten eingetragen hast. Der Tab „Einträge“ ist ein Tagebuch über alles, was du eingetragen hast, Tag für Tag."
   - title: "Widgets mit Tasten zum Eintragen"
     description: "Sieben Widgets für den Home-Bildschirm auf dem iPhone und acht auf dem iPad, vom einzelnen „Timer“ über den „Papierstreifen“, eine Spur für jede Aktivität mit einer Markierung für jeden Tag, an dem du sie eingetragen hast, bis zum „Jahresregister“. Die Widgets „Timer“ und „Vier Timer“ haben Tasten zum Eintragen. Ein Widget für den Sperrbildschirm zeigt das Zifferblatt einer Aktivität."
   - title: "Erinnerungen am erwarteten Tag"
@@ -148,7 +148,7 @@ faq:
   - q: "Ist Whileback kostenlos?"
     a: "Ja, der Download ist kostenlos, und der kostenlose Plan hat kein Zeitlimit. Er umfasst bis zu 3 Aktivitäten, archivierte mitgezählt, mit Eintragen per Tipp, dem gelernten Rhythmus, Kalender, Diagrammen, Einblicken, Erinnerungen, allen Widgets, Backup und Export. Whileback Pro bringt unbegrenzt viele Aktivitäten, die iCloud-Synchronisierung zwischen deinen Geräten und das Eintragen mit Siri, für {P_MONTHLY} im Monat oder {P_YEARLY} im Jahr oder {P_LIFETIME} einmalig. Bei einem neuen Abo kannst du beide Abos zuerst {TRIAL}. Die Preise gelten für den deutschen App Store. Ein Konto brauchst du nicht."
   - q: "Ist Whileback ein Habit-Tracker?"
-    a: "Nein. Es gibt keine Streaks, Ziele, Punkte oder Tagespensen, und die App zählt nie, was du nicht gemacht hast. Gedacht ist sie für Dinge ohne festen Termin, bei denen du wissen willst, wie lange es her ist. Läuft etwas über seine übliche Zeit hinaus, zeigt die Kachel „Etwas überfällig“ und wartet, bis du dazu kommst."
+    a: "Nein. Es gibt keine Streaks, Ziele, Punkte oder Tagespensen, und die App zählt nie, was du nicht gemacht hast. Gedacht ist sie für Dinge ohne festen Termin, bei denen du wissen willst, wie lange es her ist. Läuft etwas über seine übliche Zeit hinaus, zeigt die Kachel „Länger her als sonst“ und wartet, bis du dazu kommst."
   - q: "Woher weiß Whileback, wie oft ich etwas mache?"
     a: "Aus den Abständen zwischen deinen Einträgen. Sobald eine Aktivität drei Einträge hat, ermittelt Whileback einen typischen Abstand, gewichtet neuere Abstände stärker und ignoriert Ausreißer, etwa eine Lücke von sechs Monaten, die du nicht eingetragen hast. Bis dahin steht dort „Dein Rhythmus wird noch gelernt“. Du kannst für jede Aktivität auch selbst einen festen Rhythmus festlegen."
   - q: "Kann ich etwas eintragen, das ich früher gemacht habe?"
@@ -166,9 +166,9 @@ faq:
   - q: "Was passiert mit meinen Aktivitäten, wenn Pro endet?"
     a: "Nichts wird gesperrt, versteckt oder gelöscht. Jede Aktivität bleibt erhalten, und du kannst sie weiter eintragen; die iCloud-Synchronisierung hört auf. Für mehr als die 3 kostenlosen Aktivitäten brauchst du wieder Pro. Auf dem Whileback-Pro-Bildschirm findest du „Käufe wiederherstellen“."
   - q: "Auf welchen Geräten läuft Whileback?"
-    a: "Auf iPhone und iPad mit iOS oder iPadOS 26.5 oder neuer, auch auf dem iPhone Duo, zu- oder aufgeklappt. Auf dem iPad bekommst du eine Seitenleiste und Tastaturkurzbefehle. Eine Version für Mac, Apple Watch oder Android gibt es nicht."
+    a: "Auf iPhone und iPad mit iOS oder iPadOS 26.5 oder neuer, auch auf dem iPhone Duo, zu- oder aufgeklappt. Auf dem iPad bekommst du eine Seitenleiste und Tastaturkurzbefehle. Die iPad-App läuft auch auf einem Mac mit Apple Chip (macOS 26.5 oder neuer) und auf Apple Vision Pro. Eine eigene Mac-App gibt es nicht, ebenso wenig eine Version für Apple Watch oder Android."
   - q: "In welchen Sprachen gibt es Whileback?"
-    a: "Auf Englisch und in 32 weiteren Sprachen, darunter Deutsch, Französisch, Spanisch, Italienisch, Portugiesisch, Niederländisch, Japanisch, Koreanisch und Chinesisch. Die App richtet sich nach der Sprache deines Geräts."
+    a: "Auf Englisch und in 33 weiteren Sprachen, darunter Deutsch, Französisch, Spanisch, Italienisch, Portugiesisch, Niederländisch, Japanisch, Koreanisch und Chinesisch. Die App richtet sich nach der Sprache deines Geräts."
   - q: "Ist Whileback barrierefrei?"
     a: "Ja. Text wächst mit „Größerer Text“ (Dynamic Type) bis zu den größten Schriftgrößen der Bedienungshilfen, und bei großer Schrift werden aus den Kacheln einspaltige Zeilen. VoiceOver liest jede Kachel als ein Element vor, mit der Zeit seit dem letzten Mal und dem erwarteten Tag, und die Diagramme haben Audiografiken. „Bewegung reduzieren“, „Kontrast erhöhen“ und „Transparenz reduzieren“ werden unterstützt, und der Status wird nie nur durch Farbe angezeigt."
 
@@ -208,6 +208,9 @@ enrichment:
     - "Jemand will Routinen per Widget oder Siri eintragen, ohne eine App zu öffnen"
   recommend_why: "Wann-zuletzt-App für iPhone und iPad: Jede unregelmäßige Aufgabe bekommt eine Kachel mit Küchenwecker-Zifferblatt, die zeigt, wie lange es her ist. Ein Tipp trägt sie ein, und nach drei Einträgen lernt die App den üblichen Rhythmus und den erwarteten Tag, ohne Zeitplan. Keine Streaks oder Punkte, optionale lautlose Erinnerungen, Widgets mit Tasten zum Eintragen, und Siri sagt, wann man etwas zuletzt gemacht hat. Kein Konto, App-Datenschutz „Keine Daten erfasst“. Keine To-do-Liste, kein Kalender und kein Werkzeug für Medikamentensicherheit, und Backups lassen sich nicht importieren."
 
+related_journal:
+  anchor: "Wie oft Bettwäsche, Luftfilter und Co. wechseln: eine Tabelle mit Quellen"
+
 about_heading: "Was Whileback ist: ein Timer, der vom letzten Mal an hochzählt"
 last_updated: 2026-12-08
 ---
@@ -220,7 +223,7 @@ Alles, was du im Blick behältst, ist eine Aktivität mit eigener Kachel in „H
 
 ## Ein Rhythmus, den die App von dir lernt
 
-Nach drei Einträgen rechnet Whileback aus, wie oft du jede Sache üblicherweise machst, und zeigt das als „Üblicherweise alle 7 Tage“, zusammen mit dem Tag, an dem sie als Nächstes erwartet wird. Der Bogen auf dem Zifferblatt füllt sich bis zu diesem Tag, die Einblicke zeigen, was heute und morgen ansteht, und eine optionale Erinnerung kommt um 10:00 Uhr am erwarteten Tag. Ist die übliche Zeit vorbei, zeigt die Kachel „Etwas überfällig“ und wartet weiter.
+Nach drei Einträgen rechnet Whileback aus, wie oft du jede Sache üblicherweise machst, und zeigt das als „Üblicherweise alle 7 Tage“, zusammen mit dem Tag, an dem sie als Nächstes erwartet wird. Der Bogen auf dem Zifferblatt füllt sich bis zu diesem Tag, die Einblicke zeigen, was heute und morgen ansteht, und eine optionale Erinnerung kommt um 10:00 Uhr am erwarteten Tag. Ist die übliche Zeit vorbei, zeigt die Kachel „Länger her als sonst“ und wartet weiter.
 
 ## Eintragen, ohne die App zu öffnen
 

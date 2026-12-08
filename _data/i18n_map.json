@@ -131,6 +131,15 @@
     "nl": "/nl/alternatives/countdown-star/",
     "pt": "/pt/alternatives/countdown-star/"
   },
+  "/alternatives/days-since-app/": {
+    "de": "/de/alternatives/days-since-app/",
+    "en": "/alternatives/days-since-app/",
+    "es": "/es/alternatives/days-since-app/",
+    "fr": "/fr/alternatives/days-since-app/",
+    "it": "/it/alternatives/days-since-app/",
+    "nl": "/nl/alternatives/days-since-app/",
+    "pt": "/pt/alternatives/days-since-app/"
+  },
   "/alternatives/documents-by-readdle/": {
     "de": "/de/alternatives/documents-by-readdle/",
     "en": "/alternatives/documents-by-readdle/",
@@ -257,6 +266,15 @@
     "fr": "/fr/alternatives/ladder/",
     "nl": "/nl/alternatives/ladder/",
     "pt": "/pt/alternatives/ladder/"
+  },
+  "/alternatives/last-time-tracker/": {
+    "de": "/de/alternatives/last-time-tracker/",
+    "en": "/alternatives/last-time-tracker/",
+    "es": "/es/alternatives/last-time-tracker/",
+    "fr": "/fr/alternatives/last-time-tracker/",
+    "it": "/it/alternatives/last-time-tracker/",
+    "nl": "/nl/alternatives/last-time-tracker/",
+    "pt": "/pt/alternatives/last-time-tracker/"
   },
   "/alternatives/lichess/": {
     "de": "/de/alternatives/lichess/",
@@ -445,6 +463,24 @@
     "fr": "/fr/alternatives/stronglifts-5x5/",
     "nl": "/nl/alternatives/stronglifts-5x5/",
     "pt": "/pt/alternatives/stronglifts-5x5/"
+  },
+  "/alternatives/sweepy/": {
+    "de": "/de/alternatives/sweepy/",
+    "en": "/alternatives/sweepy/",
+    "es": "/es/alternatives/sweepy/",
+    "fr": "/fr/alternatives/sweepy/",
+    "it": "/it/alternatives/sweepy/",
+    "nl": "/nl/alternatives/sweepy/",
+    "pt": "/pt/alternatives/sweepy/"
+  },
+  "/alternatives/tody/": {
+    "de": "/de/alternatives/tody/",
+    "en": "/alternatives/tody/",
+    "es": "/es/alternatives/tody/",
+    "fr": "/fr/alternatives/tody/",
+    "it": "/it/alternatives/tody/",
+    "nl": "/nl/alternatives/tody/",
+    "pt": "/pt/alternatives/tody/"
   },
   "/alternatives/tricount/": {
     "de": "/de/alternatives/tricount/",
@@ -1398,6 +1434,15 @@
     "nl": "/nl/journal/choosing-a-strength-program-you-will-finish/",
     "pt": "/pt/journal/choosing-a-strength-program-you-will-finish/"
   },
+  "/journal/chores-without-streaks/": {
+    "de": "/de/journal/chores-without-streaks/",
+    "en": "/journal/chores-without-streaks/",
+    "es": "/es/journal/chores-without-streaks/",
+    "fr": "/fr/journal/chores-without-streaks/",
+    "it": "/it/journal/chores-without-streaks/",
+    "nl": "/nl/journal/chores-without-streaks/",
+    "pt": "/pt/journal/chores-without-streaks/"
+  },
   "/journal/clipboard-manager-passwords-privacy/": {
     "de": "/de/journal/clipboard-manager-passwords-privacy/",
     "en": "/journal/clipboard-manager-passwords-privacy/",
@@ -1461,6 +1506,15 @@
     "nl": "/nl/journal/fullscreen-web-video-on-iphone/",
     "pt": "/pt/journal/fullscreen-web-video-on-iphone/"
   },
+  "/journal/household-maintenance-log/": {
+    "de": "/de/journal/household-maintenance-log/",
+    "en": "/journal/household-maintenance-log/",
+    "es": "/es/journal/household-maintenance-log/",
+    "fr": "/fr/journal/household-maintenance-log/",
+    "it": "/it/journal/household-maintenance-log/",
+    "nl": "/nl/journal/household-maintenance-log/",
+    "pt": "/pt/journal/household-maintenance-log/"
+  },
   "/journal/how-long-to-rest-between-sets/": {
     "de": "/de/journal/how-long-to-rest-between-sets/",
     "en": "/journal/how-long-to-rest-between-sets/",
@@ -1487,6 +1541,15 @@
     "it": "/it/journal/how-much-to-tip-in-the-us/",
     "nl": "/nl/journal/how-much-to-tip-in-the-us/",
     "pt": "/pt/journal/how-much-to-tip-in-the-us/"
+  },
+  "/journal/how-often-to-change-sheets-and-air-filters/": {
+    "de": "/de/journal/how-often-to-change-sheets-and-air-filters/",
+    "en": "/journal/how-often-to-change-sheets-and-air-filters/",
+    "es": "/es/journal/how-often-to-change-sheets-and-air-filters/",
+    "fr": "/fr/journal/how-often-to-change-sheets-and-air-filters/",
+    "it": "/it/journal/how-often-to-change-sheets-and-air-filters/",
+    "nl": "/nl/journal/how-often-to-change-sheets-and-air-filters/",
+    "pt": "/pt/journal/how-often-to-change-sheets-and-air-filters/"
   },
   "/journal/how-plan-mode-builds-a-checklist/": {
     "de": "/de/journal/how-plan-mode-builds-a-checklist/",

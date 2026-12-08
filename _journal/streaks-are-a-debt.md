@@ -28,7 +28,7 @@ mentioned_apps:
   - taskful-day
 read_time: "5 min read"
 excerpt: "Streaks are sold as motivation and work as debt. This essay covers why Taskful Day keeps the streak off its Today screen, how unfinished tasks carry forward in its place, and what the design tradeoff buys."
-last_updated: 2026-11-08
+last_updated: 2026-12-08
 ---
 
 Last Saturday's post made the polite case against guilt-driven fitness apps. This week's is the structural one, and it's a specific argument about [Taskful Day](/apps/taskful-day/), the daily planner this studio ships.
@@ -81,4 +81,4 @@ I don't expect Taskful Day to match the daily-active-user numbers of a streak-dr
 
 Streak counters work for the app. They're brittle and punishing, they corrupt the metric they claim to measure, and they teach users to lie to their tools. Keeping them out of the plan has a small craft cost and a real product cost, and both are worth paying.
 
-If you want a planner that doesn't hold a missed day against you, [Taskful Day](/apps/taskful-day/) is what this studio offers.
+If you want a planner that doesn't hold a missed day against you, [Taskful Day](/apps/taskful-day/) is what this studio offers. For the chores that come every few weeks rather than every day, [a chore tracker without streaks](/journal/chores-without-streaks/) explains what helps instead.

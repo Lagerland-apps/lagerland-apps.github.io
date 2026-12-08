@@ -809,3 +809,17 @@ Search Console data is not included.
 | war-and-peace-civil-war (Sabres & Rails) | war and peace civil war | war and peace gioco |
 | civil-war-1863 (Sabres & Rails) | civil war 1863 game | gioco sulla guerra civile americana |
 | risk-global-domination | (no Italian page: RISK: Global Domination is not sold on the Italian App Store, checked 2026-12-03) | |
+
+
+## Added 2026-12-08 (Whileback; Google suggest hl=it gl=it, 2026-12-08)
+
+| Page | Primary | Secondary |
+|---|---|---|
+| journal/how-often-to-change-sheets-and-air-filters | ogni quanto cambiare le lenzuola | ogni quanto lavare le lenzuola; ogni quanto lavare gli asciugamani; ogni quanto cambiare spazzolino; ogni quanto cambiare olio motore; ogni quanto decalcificare macchina caffè; ogni quanto cambiare filtro acqua frigo; ogni quanto cambiare filtro aria (suggest shows the car filter; the page covers the home filter) |
+| journal/chores-without-streaks | app faccende domestiche | app gestione faccende domestiche; app abitudini (no suggest for «senza serie» or «habit tracker senza» phrasings) |
+| journal/household-maintenance-log | registro manutenzione casa | libretto manutenzione casa; app manutenzione casa (bare «registro manutenzione» is workplace/antincendio compliance) |
+| alternatives/last-time-tracker | last time app | the Italian store name is «Last Time»; «app ultima volta» has no suggest |
+| alternatives/days-since-app | days since app | days since app iphone; days since app widget |
+| alternatives/tody | tody app | tody app gratis; tody app vs sweepy |
+| alternatives/sweepy | sweepy app | app pulizie casa gratis; app organizzazione pulizie casa |
+| for/calm-productivity (Whileback added) | migliori app produttività iphone | app faccende domestiche |

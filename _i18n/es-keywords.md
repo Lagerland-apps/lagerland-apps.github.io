@@ -976,3 +976,13 @@ Unreleased and unlisted: these keywords are for when it goes live.
 | journal/fitting-a-whole-war-on-a-phone-screen | juego de estrategia para movil | |
 | for/offline-games | juegos sin conexion iphone | juegos sin conexion para el avion |
 | alternatives/* (12 new, not checked in Google suggest) | alternativa a paste; alternativa a maccy; alternativa a pastebot; raycast historial portapapeles; alternativa a safari para ver videos; alternativa a brave; alternativa a video lite; alternativa a yubepip; juegos como risk para iphone; juegos como polytopia; alternativa a war and peace civil war; alternativa a civil war 1863 | |
+
+
+## Added 2026-12-08 (Whileback comparisons and journal posts; not checked in Google suggest)
+
+| Page | Primary | Secondary |
+|---|---|---|
+| journal/how-often-to-change-sheets-and-air-filters | cada cuanto cambiar las sabanas | cada cuanto cambiar el cepillo de dientes; cada cuanto cambiar el filtro del aire acondicionado; cada cuanto cambiar el aceite del coche |
+| journal/chores-without-streaks | app tareas del hogar sin rachas | app de hábitos sin rachas; 66 dias para crear un habito |
+| journal/household-maintenance-log | registro de mantenimiento del hogar | app mantenimiento hogar; plantilla mantenimiento hogar excel |
+| alternatives/* (4 new) | alternativa a last time tracker; alternativa a days since; alternativa a tody; alternativa a sweepy | last time app; sweepy en español |

@@ -3,7 +3,7 @@ layout: journal
 slug: desparasitar-gato-e-cao
 permalink: /pt/journal/desparasitar-gato-e-cao/
 local_only: true
-last_updated: 2026-11-19
+last_updated: 2026-12-08
 date: 2026-11-19
 title: "Desparasitar gato e cão: de quanto em quanto tempo e a partir de que idade"
 seo:
@@ -138,7 +138,7 @@ Esta página não recomenda produtos nem dá doses. A ESCCAP escreve que as prá
 
 ## Registar as datas com o Pawza
 
-Um intervalo só ajuda quando se sabe a data da última desparasitação. O artigo sobre [o que deve ficar no registo médico de um animal](/journal/pet-medical-records-what-to-keep/){: hreflang="en"} (em inglês) inclui a prevenção de parasitas, com o produto, a dose e as datas, entre as partes de um registo completo. Para as vacinas, há o [calendário de vacinação do cachorro e do gatinho](/pt/journal/puppy-and-kitten-vaccination-schedule/).
+Um intervalo só ajuda quando se sabe a data da última desparasitação. O artigo sobre [o que deve ficar no registo médico de um animal](/journal/pet-medical-records-what-to-keep/){: hreflang="en"} (em inglês) inclui a prevenção de parasitas, com o produto, a dose e as datas, entre as partes de um registo completo. Para as vacinas, há o [calendário de vacinação do cachorro e do gatinho](/pt/journal/puppy-and-kitten-vaccination-schedule/). A desparasitação aparece também, ao lado dos lençóis, do filtro do ar e da mudança de óleo, na [tabela de referência sobre com que frequência fazer as tarefas da casa](/pt/journal/how-often-to-change-sheets-and-air-filters/).
 
 O [Pawza](/pt/apps/pawza/) é uma app de boletim sanitário para animais de companhia, para iPhone e iPad, da Lagerland Apps. Não traz um calendário de desparasitação nem escolhe o produto: as datas são as que o veterinário indicar. Um tratamento pode ser registado como medicamento, com a dose e um lembrete repetido. Um toque em Dado na notificação regista a toma. Os medicamentos, as vacinas e os lembretes fazem parte do plano grátis, que cobre um animal.
 

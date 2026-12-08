@@ -1836,7 +1836,7 @@ Not live: https://apps.apple.com/it/app/id6829498729 returned HTTP 404 and the l
 
 ---
 
-### Whileback (`whileback`, source `~/Downloads/sincewhen/`, ID 6842517371, NOT released; iPhone and iPad)
+### Whileback (`whileback`, source `~/Downloads/sincewhen/`, ID 6842517371, live on the App Store since 2026-12-07; iPhone and iPad)
 
 Built 2026-12-06 from the string catalogs and the prepared listing `docs/appstore/it/metadata.md` (SW-32, unreviewed).
 
@@ -1892,8 +1892,21 @@ Siri phrases (verbatim): "Registra ${event} in ${applicationName}", "Segna ${eve
 #### Paid tier names in the Italian UI
 **Whileback Pro** (never translated). Plans: Mensile ("Piano mensile"), Annuale ("Piano annuale"), A vita; "Pagamento unico"; "Tre eventi gratis, per sempre."; "Eventi illimitati, sincronizzazione iCloud e registrazione con Siri."; "Condiviso con te tramite In famiglia."; paywall line "Nessun account. Nessun tracciamento. Disdici quando vuoi."
 
-#### Italian App Store listing (prepared, not live)
+#### Italian App Store listing (live since 2026-12-07)
 - Name: **Whileback: L’ultima volta**
 - Subtitle: **Casa, auto, piante e animali**
 - Keywords: faccende,pulizie,promemoria,routine,abitudini,annaffiare,cane,gatto,tagliando,olio,parrucchiere,adhd
 - The listing writes "Testo dinamico" for Dynamic Type; the site keeps "Dynamic Type" (as on every Italian app page).
+
+
+## Added 2026-12-08 (Whileback comparisons, journal posts and /for/calm-productivity/)
+
+| English | Italian | Source |
+|---|---|---|
+| Whileback store listing (live) | **Whileback: L’ultima volta**, category Produttività (also Stili e tendenze); live on the Italian App Store, checked 2026-12-08 via the iTunes lookup API (country=it) | apps.apple.com/it/app/id6842517371 |
+| last-done log (product noun) | «registro dell’ultima volta»; «un’app che registra l’ultima volta» | site wording, it/apps/whileback |
+| log sheet | «pannello di registrazione» (no UI name) | it/apps/whileback |
+| Last Time Tracker (competitor) | Italian store name **Last Time**; its own Italian UI labels: In ritardo, Questa settimana, Più avanti; Riepilogo mattutino; Blocco app; tips Caffè, Birra, Grande fan | apps.apple.com/it/app/id534982023 |
+| Days Since (competitor) | Italian store name **Days Since: Quit Habit Counter** (US: Quit Habit Tracker); English UI only | apps.apple.com/it/app/id1445348921 |
+| Sweepy (competitor) | Italian store name **Sweepy: Programma Pulizie**; Italian UI; IAP names stay English (Sweepy - Monthly / Yearly), so the site writes «abbonamento mensile/annuale», not an invented Italian plan name | apps.apple.com/it/app/id1498897320 |
+| Tody (competitor) | **Tody**; no Italian UI; IAPs Premium Solo, Premium+ Duo / Family / Team; feature names FairShare, Prizes, Dusty kept in English | apps.apple.com/it/app/id595339588 |

@@ -190,3 +190,14 @@ In-app purchase price format: `2,99 €`. Comma decimal, then a **NO-BREAK SPACE
 | Apple Push Notification service (APNs) | „Apple Push-Benachrichtigungsdienst (APNS)“; silent pushes: „stille Push-Benachrichtigungen“ | support.apple.com/de-de/guide/security/aside/sec19eabb530/web (checked 2026-10-27) | „Mitteilungen“ stays right for notifications the user sees |
 | Background App Refresh | „Hintergrundaktualisierung“ (Einstellungen > „Allgemein“ > „Hintergrundaktualisierung“) | support.apple.com/de-de/118408 (checked 2026-10-27) | Not „Hintergrundaktualisierung von Apps“ |
 | Delete data from iCloud (storage path) | „iCloud“ > „Speicher“ (oder „Accountspeicher verwalten“) > „Daten aus iCloud löschen“ | support.apple.com/de-de/108922 (checked 2026-10-27) | Apple also writes „Daten auf iCloud löschen“ for some apps |
+
+
+## Added 2026-12-08 (Whileback comparisons and journal posts)
+
+| English | German as used | Source | Note |
+|---|---|---|---|
+| Data Linked to You / Data Not Linked to You / Data Not Collected | „Mit dir verknüpfte Daten“ / „Nicht mit dir verknüpfte Daten“ / „Keine Daten erfasst“ | German App Store listings (Sweepy, Tody, Letztes Mal), 2026-12-08 | |
+| Usage Data, Product Interaction, Diagnostics, Coarse Location | Nutzungsdaten, Produktinteraktion, Diagnose, ungefährer Standort | German App Store listings, 2026-12-08 | |
+| Designed for iPhone; Not verified for macOS | „Entwickelt für iPhone“; „Nicht für macOS überprüft“ | German App Store (Days Since), 2026-12-08 | |
+| Files app; Photos Library (camera roll) | Dateien-App; Mediathek | | UNVERIFIED against an Apple DE support page in this session |
+| Apple silicon (Mac) | „Mac mit Apple Chip“ | house wording already on /de/apps/whileback/ | |

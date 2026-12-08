@@ -1707,7 +1707,7 @@ Register across the six apps: **all six write je/jij** (no mix of forms except o
 | tile | (tile) | tegel ("Tik op de tegel als het gedaan is") | |
 | dial / hand | (hand winds back to 12) | wijzer, wijzerplaat (store text); "De wijzer draait terug naar 12" | site: «een wijzerplaat als van een kookwekker» |
 | Undo | Undo | Herstel | Apple NL's Undo; "Herstel blijft %lld seconden staan" |
-| A little overdue | A little overdue | Al even verwacht | never «te laat» or «achterstallig» |
+| A little overdue | A little overdue | Al een tijdje verwacht | never «te laat» or «achterstallig»; corrected 2026-12-08: the shipped 1.0 catalog (sincewhen ac9be10) says "Al een tijdje verwacht" ("Al een tijdje verwacht — wanneer het jou uitkomt"), not "Al even verwacht" as first noted here; site pages fixed, store draft still says "Al even" |
 | Usually every 7 days | Usually every %lld days | Meestal om de %lld dagen (one: "Meestal elke dag") | `Usual rhythm` = "Gebruikelijk ritme"; `Usual: %lld days` = "Meestal: %lld dagen" |
 | Still learning your rhythm | Still learning your rhythm | Leert je ritme nog kennen | |
 | Set the rhythm myself | Set the rhythm myself | Stel het ritme zelf in | |
@@ -1738,3 +1738,18 @@ Register across the six apps: **all six write je/jij** (no mix of forms except o
 ### Dutch App Store listing (draft, `docs/appstore/nl-NL/metadata.md`, 2026-12-06)
 - Name **"Whileback: Laatst gedaan"**, subtitle **"Huishouden, auto & huisdieren"**. Keywords: wanneer, keer, geleden, planten, water, kapper, apk, onderhoud, vlooien, schoonmaak, herinnering, routine, adhd. Not live: the app is unreleased.
 - Site keywords (no measured demand; chosen from the store research and common phrasing): primary `wanneer heb ik voor het laatst`; secondary `laatst gedaan app`, `hoe lang geleden app`, `huishouden app iphone`, `huishoudelijke taken bijhouden`, `vlooienmiddel bijhouden`, `onderhoud auto bijhouden app`, `habit tracker zonder streaks`. Re-check against Search Console after launch.
+
+
+## Added 2026-12-08 (Whileback comparisons and journal posts)
+
+| English | English UI | Dutch | Source |
+|---|---|---|---|
+| Last Time Tracker (competitor) | Last Time Tracker (US store name) | Last Time (NL store name; Dutch listing) | apps.apple.com/nl/app/id534982023; features in the NL listing: «Ochtendoverzicht» (Morning Digest), groups «Te laat, Deze week en Later», «App-vergrendeling», «Opdrachten en Siri»; tips «Koffie», «Bier», «Grote fan» |
+| Days Since: Quit Habit Tracker | Days Since | Days Since: Sober Dagen Teller (subtitle «Stoppen met roken en drinken»); UI English only | apps.apple.com/nl/app/id1445348921 |
+| Sweepy: Home Cleaning Schedule | Sweepy | Sweepy: Schoonmaakschema (subtitle «Plan Uw Huisklusjes», u-form) | apps.apple.com/nl/app/id1498897320 |
+| Tody IAP Premium+ Family | Premium+ Family | Premium+ Familie | apps.apple.com/nl/app/id595339588 |
+| warm rust (overdue colour) | | warm roestrood | Whileback store draft nl-NL, nl app page |
+| Log sheet options | Now / Yesterday / Custom | ‘Nu’, ‘Gisteren’, ‘Aangepast’ | sincewhen Localizable.xcstrings nl |
+| Undo shown for 5 seconds | Undo stays up for %lld seconds | Herstel blijft %lld seconden staan | sincewhen Localizable.xcstrings nl |
+| interval / gap (prose) | | tussenpoos (also «tussentijd» on the app page) | site prose choice |
+| last-done tracker (prose) | | een logboek van wanneer je iets voor het laatst deed; «tracker voor wat je het laatst deed» | site prose choice, no Dutch term in use |

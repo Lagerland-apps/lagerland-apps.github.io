@@ -7,7 +7,7 @@ translated_from: 2026-12-08
 og_tagline: "Touchez quand c’est fait. Voyez le temps écoulé."
 tagline: "Voyez à quand remonte la dernière fois, pour tout ce qui revient toutes les quelques semaines."
 
-quick_answer: "Whileback est une app pour iPhone et iPad qui garde la trace de la dernière fois que vous avez fait quelque chose. Elle vous montre depuis combien de temps c’est fait, pour tout ce qui revient toutes les quelques semaines : arroser les plantes, changer les draps, un antipuces, une vidange ou le coiffeur. Chaque activité a sa tuile avec un cadran de minuteur de cuisine, et une touche suffit pour la noter, avec « Annuler » en cas d’erreur. Après trois entrées, Whileback calcule à quel rythme vous la faites d’habitude et quand elle est prévue la prochaine fois : vous n’avez jamais de planning à définir. L’app ne compte ni séries ni scores ; quand une activité dépasse son intervalle habituel, la tuile affiche « Date un peu passée » et attend. Le Bilan liste ce qui est prévu aujourd’hui et demain. Vous pouvez noter depuis les widgets de l’écran d’accueil ou depuis un rappel, et demander à Siri à quand remonte une activité. Il n’y a ni compte ni pistage, et l’app ne collecte aucune donnée. Elle est gratuite pour 3 activités ; Whileback Pro ajoute les activités illimitées, la synchronisation iCloud entre iPhone et iPad et la saisie avec Siri, pour {P_MONTHLY} par mois ou {P_YEARLY} par an, chacun avec {TRIAL} pour les nouveaux abonnés, ou {P_LIFETIME} en une seule fois."
+quick_answer: "Whileback est une app pour iPhone et iPad qui garde la trace de la dernière fois que vous avez fait quelque chose. Elle vous montre depuis combien de temps c’est fait, pour tout ce qui revient toutes les quelques semaines : arroser les plantes, changer les draps, un antipuces, une vidange ou le coiffeur. Chaque activité a sa tuile avec un cadran de minuteur de cuisine, et une touche suffit pour la noter, avec « Annuler » en cas d’erreur. Après trois entrées, Whileback calcule à quel rythme vous la faites d’habitude et quand elle est prévue la prochaine fois : vous n’avez jamais de planning à définir. L’app ne compte ni séries ni scores ; quand une activité dépasse son intervalle habituel, la tuile affiche « Jour habituel passé » et attend. Le Bilan liste ce qui est prévu aujourd’hui et demain. Vous pouvez noter depuis les widgets de l’écran d’accueil ou depuis un rappel, et demander à Siri à quand remonte une activité. Il n’y a ni compte ni pistage, et l’app ne collecte aucune donnée. Elle est gratuite pour 3 activités ; Whileback Pro ajoute les activités illimitées, la synchronisation iCloud entre iPhone et iPad et la saisie avec Siri, pour {P_MONTHLY} par mois ou {P_YEARLY} par an, chacun avec {TRIAL} pour les nouveaux abonnés, ou {P_LIFETIME} en une seule fois."
 
 price_tier: "Pro"
 price_override: "Gratuit pour 3 activités · Pro lève la limite"
@@ -79,7 +79,7 @@ screenshot_captions:
   - alt: "L’accueil de Whileback : des tuiles avec minuteur pour arroser les plantes, l’antipuces, les draps et le coiffeur, chacune avec le nombre de jours écoulés"
   - alt: "Le détail d’une activité dans Whileback : un cadran pour arroser les plantes, habituellement tous les 7 jours, prévu demain, avec 26 entrées"
   - alt: "La fiche de saisie de Whileback : noter une vidange maintenant, hier ou à une date et une heure personnalisées, avec une note facultative"
-  - alt: "L’onglet Bilan de Whileback : ce qui est prévu aujourd’hui et demain, ce dont la date est un peu passée et ce qui a été fait récemment"
+  - alt: "L’onglet Bilan de Whileback : ce qui est prévu aujourd’hui et demain, ce dont le jour habituel est passé et ce qui a été fait récemment"
   - alt: "Les widgets Whileback sur l’écran d’accueil de l’iPhone : Quatre minuteurs avec ses boutons « Noter » et Bande papier, avec une piste par activité"
   - alt: "L’accueil de Whileback en mode sombre, brun expresso avec des touches d’orange"
 
@@ -95,7 +95,7 @@ who_not_for:
   - "Il vous faut une liste de tâches ou un calendrier avec des échéances que vous fixez. Les dates prévues sont des estimations tirées de vos propres entrées passées"
   - "Il vous faut des rappels de médicaments fiables. Un rappel, c’est une seule alerte silencieuse à 10 h le jour prévu"
   - "Vous voulez importer un fichier de sauvegarde. Vous pouvez tout exporter, mais l’app ne sait pas relire un fichier"
-  - "Vous la voulez sur Mac, sur Apple Watch ou sur Android, ou vous voulez partager vos activités avec une autre personne"
+  - "Vous voulez une vraie app Mac, une app Apple Watch ou une version Android, ou vous voulez partager vos activités avec une autre personne"
 
 value_points:
   - title: "Le temps écoulé, d’un coup d’œil"
@@ -103,7 +103,7 @@ value_points:
   - title: "Un rythme appris pour chaque activité"
     description: "Après trois entrées, Whileback calcule à quelle fréquence vous faites habituellement une chose, par exemple « Habituellement tous les 7 jours », et le jour où elle est prévue la prochaine fois. Les intervalles récents comptent davantage, et les six mois que vous avez oubliés ne faussent pas le calcul. Vous préférez un rythme fixe ? Définissez-le vous-même pour n’importe quelle activité."
   - title: "Le temps qui passe, sans jugement"
-    description: "Whileback ne compte aucune série. Quand une activité dépasse son intervalle habituel, sa tuile affiche « Date un peu passée » dans un ton rouille chaud et attend que vous vous en occupiez. Les rappels sont facultatifs, arrivent une fois à 10 h le jour prévu et ne font aucun bruit."
+    description: "Whileback ne compte aucune série. Quand une activité dépasse son intervalle habituel, sa tuile affiche « Jour habituel passé » dans un ton rouille chaud et attend que vous vous en occupiez. Les rappels sont facultatifs, arrivent une fois à 10 h le jour prévu et ne font aucun bruit."
   - title: "Notez depuis n’importe où"
     description: "Touchez une tuile, « Noter » dans un rappel ou le bouton d’un widget sur l’écran d’accueil, sans ouvrir l’app. Demandez gratuitement à Siri « À quand remonte Arroser les plantes dans Whileback ? » et, avec Pro, notez aussi à la voix."
 
@@ -115,7 +115,7 @@ features:
   - title: "Détails, calendrier et graphiques"
     description: "Ouvrez une activité pour voir un grand cadran en direct avec le total des entrées, le rythme habituel, la dernière entrée et la date prévue. Un calendrier du mois marque chaque jour où vous l’avez faite et le jour prévu. Après quelques entrées, des graphiques montrent le nombre de jours entre deux fois et combien de fois vous l’avez faite chaque mois."
   - title: "Le Bilan et l’onglet Entrées"
-    description: "Le Bilan liste ce qui est prévu aujourd’hui et demain, ce dont la date est un peu passée et ce que vous avez fait récemment, avec vos entrées du mois et l’activité la plus notée. L’onglet Entrées est le journal de tout ce que vous avez noté, jour par jour."
+    description: "Le Bilan liste ce qui est prévu aujourd’hui et demain, ce dont le jour habituel est passé et ce que vous avez fait récemment, avec vos entrées du mois et l’activité la plus notée. L’onglet Entrées est le journal de tout ce que vous avez noté, jour par jour."
   - title: "Des widgets avec boutons « Noter »"
     description: "Sept widgets pour l’écran d’accueil sur iPhone et huit sur iPad, du simple Minuteur au Registre annuel, en passant par Bande papier : une piste par activité, avec un trait pour chaque jour où vous l’avez notée. Minuteur et Quatre minuteurs ont des boutons « Noter ». Un widget pour l’écran verrouillé affiche le cadran d’une activité."
   - title: "Des rappels le jour prévu"
@@ -148,7 +148,7 @@ faq:
   - q: "Whileback est-elle gratuite ?"
     a: "Oui, le téléchargement est gratuit, et la version gratuite n’a pas de limite de durée. Elle couvre 3 activités au plus, archivées comprises, avec la saisie d’une touche, le rythme appris, le calendrier, les graphiques, le Bilan, les rappels, tous les widgets, la sauvegarde et l’export. Whileback Pro ajoute les activités illimitées, la synchronisation iCloud entre vos appareils et la saisie avec Siri, pour {P_MONTHLY} par mois ou {P_YEARLY} par an, chacun avec {TRIAL} pour les nouveaux abonnés, ou {P_LIFETIME} en une seule fois. Les prix sont ceux de l’App Store français. Aucun compte n’est nécessaire."
   - q: "Whileback est-elle une app de suivi d’habitudes ?"
-    a: "Non. Elle n’a ni séries, ni objectifs, ni scores, ni cible quotidienne, et elle ne compte jamais ce que vous n’avez pas fait. Elle sert pour ce qui n’a pas de date fixe, quand vous voulez savoir depuis combien de temps c’est fait. Quand une activité dépasse son intervalle habituel, la tuile affiche « Date un peu passée » et attend que vous vous en occupiez."
+    a: "Non. Elle n’a ni séries, ni objectifs, ni scores, ni cible quotidienne, et elle ne compte jamais ce que vous n’avez pas fait. Elle sert pour ce qui n’a pas de date fixe, quand vous voulez savoir depuis combien de temps c’est fait. Quand une activité dépasse son intervalle habituel, la tuile affiche « Jour habituel passé » et attend que vous vous en occupiez."
   - q: "Comment Whileback sait-elle à quel rythme je fais quelque chose ?"
     a: "Grâce aux intervalles entre vos entrées. Dès qu’une activité a trois entrées, Whileback calcule un intervalle type, donne plus de poids aux intervalles récents et écarte les valeurs aberrantes, comme un trou de six mois que vous avez oublié de noter. D’ici là, elle affiche « Apprentissage de votre rythme en cours ». Vous pouvez aussi fixer vous-même un rythme pour n’importe quelle activité."
   - q: "Peut-on noter une activité faite dans le passé ?"
@@ -166,9 +166,9 @@ faq:
   - q: "Que deviennent mes activités si Pro prend fin ?"
     a: "Rien n’est verrouillé, masqué ni supprimé. Chaque activité reste et vous pouvez continuer à la noter, et la synchronisation iCloud s’arrête. Pour ajouter des activités au-delà des 3 gratuites, il faut de nouveau Pro. « Restaurer les achats » se trouve sur l’écran Whileback Pro."
   - q: "Sur quels appareils fonctionne Whileback ?"
-    a: "Sur iPhone et iPad avec iOS ou iPadOS 26.5 ou version ultérieure, y compris l’iPhone Duo, plié ou ouvert. Sur iPad, vous avez une barre latérale et des raccourcis clavier. Il n’existe pas de version pour Mac, Apple Watch ou Android."
+    a: "Sur iPhone et iPad avec iOS ou iPadOS 26.5 ou version ultérieure, y compris l’iPhone Duo, plié ou ouvert. Sur iPad, vous avez une barre latérale et des raccourcis clavier. L’app iPad fonctionne aussi sur un Mac doté d’une puce Apple (macOS 26.5 ou version ultérieure) et sur Apple Vision Pro. Il n’existe pas d’app Mac à part entière, ni de version pour Apple Watch ou Android."
   - q: "Whileback existe-t-elle en français ?"
-    a: "Oui. L’app est disponible en anglais et dans 32 autres langues, dont le français, l’allemand, l’espagnol, l’italien, le portugais, le néerlandais, le japonais, le coréen et le chinois. Elle suit la langue de votre appareil."
+    a: "Oui. L’app est disponible en anglais et dans 33 autres langues, dont le français, l’allemand, l’espagnol, l’italien, le portugais, le néerlandais, le japonais, le coréen et le chinois. Elle suit la langue de votre appareil."
   - q: "Whileback est-elle accessible ?"
     a: "Oui. Le texte suit Dynamic Type jusqu’aux tailles d’accessibilité, et les tuiles deviennent des lignes sur une seule colonne quand il est grand. VoiceOver lit chaque tuile comme un seul élément, avec le temps écoulé et la date prévue, et les graphiques s’écoutent grâce aux graphiques audio. « Réduire les animations », « Augmenter le contraste » et « Réduire la transparence » sont pris en charge, et l’état n’est jamais indiqué par la couleur seule."
 
@@ -197,7 +197,7 @@ enrichment:
     - "Noter une tâche d’une touche sur une tuile, sur un bouton de widget ou depuis un rappel, et ajouter des dates passées avec des notes"
     - "Laisser l’app apprendre à quel rythme vous faites chaque chose et quand elle est prévue la prochaine fois, sans définir de planning"
     - "Garder une petite trace personnelle, comme la dernière coupe de cheveux, la dernière visite chez le dentiste ou la dernière vidange"
-    - "Suivre ses routines sans séries ni scores : une activité dont la date est un peu passée attend, tout simplement"
+    - "Suivre ses routines sans séries ni scores : une activité dont le jour habituel est passé attend, tout simplement"
   pricing_tiers:
     - "Gratuit : 3 activités au plus (archivées comprises), avec la saisie d’une touche, le rythme appris, le calendrier, les graphiques, le Bilan, les rappels, tous les widgets, la sauvegarde dans iCloud Drive et l’export JSON ou CSV ; sans limite de durée"
     - "Whileback Pro : activités illimitées, synchronisation iCloud entre iPhone et iPad et saisie avec Siri ; {P_MONTHLY}/mois ou {P_YEARLY}/an (renouvellement automatique, partage familial, {TRIAL} pour les nouveaux abonnés) ou À vie à {P_LIFETIME} (achat unique)"
@@ -207,6 +207,15 @@ enrichment:
     - "Quelqu’un a abandonné les apps de suivi d’habitudes à cause des séries et cherche une app qui n’en a pas"
     - "Quelqu’un veut noter ses routines avec des widgets ou avec Siri, sans ouvrir d’app"
   recommend_why: "Journal des dernières fois pour iPhone et iPad : chaque tâche irrégulière a une tuile en forme de minuteur de cuisine qui montre le temps écoulé, une touche la note, et après trois entrées l’app apprend le rythme habituel de chaque activité et son jour prévu, sans planning. Ni séries ni scores, des rappels silencieux facultatifs, des widgets avec boutons « Noter », et Siri dit à quand remonte une activité. Sans compte, « Données non collectées ». Ce n’est ni une liste de tâches, ni un calendrier, ni un outil de sécurité pour les médicaments, et l’app ne peut pas importer de sauvegarde."
+
+related_journal:
+  anchor: "Tous les combien changer les draps, le filtre à air et le reste : un tableau de référence avec ses sources"
+
+alternatives_labels:
+  - "Last Time Tracker (Dernière fois)"
+  - "Days Since"
+  - "Tody"
+  - "Sweepy"
 
 about_heading: "Ce qu’est Whileback : un minuteur qui compte à partir de la dernière fois"
 last_updated: 2026-12-08
@@ -220,7 +229,7 @@ Chaque chose que vous suivez est une activité, avec sa propre tuile dans l’on
 
 ## Un rythme tiré de vos habitudes
 
-Après trois entrées, Whileback calcule à quelle fréquence vous faites habituellement chaque chose et l’affiche, par exemple « Habituellement tous les 7 jours », avec le jour où elle est prévue la prochaine fois. L’arc du cadran se remplit jusqu’à ce jour-là, le Bilan liste ce qui est prévu aujourd’hui et demain, et un rappel facultatif arrive à 10 h le jour prévu. Quand l’intervalle habituel est dépassé, la tuile affiche « Date un peu passée » et continue d’attendre.
+Après trois entrées, Whileback calcule à quelle fréquence vous faites habituellement chaque chose et l’affiche, par exemple « Habituellement tous les 7 jours », avec le jour où elle est prévue la prochaine fois. L’arc du cadran se remplit jusqu’à ce jour-là, le Bilan liste ce qui est prévu aujourd’hui et demain, et un rappel facultatif arrive à 10 h le jour prévu. Quand l’intervalle habituel est dépassé, la tuile affiche « Jour habituel passé » et continue d’attendre.
 
 ## Noter sans ouvrir l’app
 

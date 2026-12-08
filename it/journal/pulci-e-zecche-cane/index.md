@@ -3,7 +3,7 @@ layout: journal
 slug: pulci-e-zecche-cane
 permalink: /it/journal/pulci-e-zecche-cane/
 local_only: true
-last_updated: 2026-11-19
+last_updated: 2026-12-08
 date: 2026-11-19
 title: "Come proteggere il cane da pulci e zecche e cosa fare se trovi una zecca"
 seo:
@@ -167,7 +167,7 @@ Il gatto ha bisogno di prodotti registrati per lui. ESCCAP avverte che alcuni pr
 
 ## Tenere traccia dei trattamenti con Pawza
 
-Se il tuo cane ha una protezione a intervalli, aiuta sapere quando hai dato l’ultima dose. L’articolo su [cosa tenere nella cartella clinica di un animale](/journal/pet-medical-records-what-to-keep/){: hreflang="en"} (in inglese) mette la prevenzione antiparassitaria tra le voci da annotare, con le date.
+Se il tuo cane ha una protezione a intervalli, aiuta sapere quando hai dato l’ultima dose. L’articolo su [cosa tenere nella cartella clinica di un animale](/journal/pet-medical-records-what-to-keep/){: hreflang="en"} (in inglese) mette la prevenzione antiparassitaria tra le voci da annotare, con le date. Se vuoi annotare l’antipulci insieme agli altri lavori che tornano a intervalli, come il cambio dell’olio o il filtro dell’aria, leggi [come tenere un registro della manutenzione di casa che userai davvero](/it/journal/household-maintenance-log/).
 
 [Pawza](/it/apps/pawza/) è un’app per iPhone e iPad dello studio Lagerland Apps, che pubblica questo sito. Nel piano gratuito, che copre un animale, puoi aggiungere una terapia con la dose e un promemoria ripetuto, e poi toccare Somministrato sulla notifica per registrare ogni dose. I promemoria possono essere singoli o ripetersi ogni giorno, settimana, mese o anno, e hanno sei categorie: vaccino, farmaco, pasto, toelettatura, visita dal veterinario e personalizzato. La terapia conserva la dose e lo storico delle dosi. Il prodotto e il ritmo restano una decisione tua e del veterinario: Pawza registra quello che inserisci. Pawza tiene le schede, non è un dispositivo medico e non dà consigli veterinari.
 

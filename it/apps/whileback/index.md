@@ -94,7 +94,7 @@ who_not_for:
   - "Ti serve una lista di cose da fare o un calendario con scadenze decise da te. Le date previste sono stime basate sulle tue registrazioni passate"
   - "Ti servono promemoria per i farmaci su cui poter contare. Un promemoria è un solo avviso silenzioso alle 10:00 del giorno previsto"
   - "Vuoi importare un file di backup. Puoi esportare tutto, ma l’app non può importare un file"
-  - "La vuoi su Mac, su Apple Watch o su Android, oppure vuoi condividere i tuoi eventi con un’altra persona"
+  - "Vuoi un’app per Mac vera e propria, un’app per Apple Watch o una versione per Android, oppure vuoi condividere i tuoi eventi con un’altra persona"
 
 value_points:
   - title: "Quanto tempo è passato, a colpo d’occhio"
@@ -165,11 +165,14 @@ faq:
   - q: "Cosa succede ai miei eventi se Pro termina?"
     a: "Niente viene bloccato, nascosto o eliminato. Ogni evento resta e puoi continuare a registrarlo, mentre la sincronizzazione iCloud si interrompe. Per aggiungere eventi oltre i 3 gratuiti serve di nuovo Pro. “Ripristina acquisti” si trova nella schermata Whileback Pro."
   - q: "Su quali dispositivi funziona Whileback?"
-    a: "Su iPhone e iPad con iOS o iPadOS 26.5 o versioni successive, compreso l’iPhone Duo, chiuso o aperto. Su iPad hai una barra laterale e le scorciatoie da tastiera. Non esiste una versione per Mac, Apple Watch o Android."
+    a: "Su iPhone e iPad con iOS o iPadOS 26.5 o versioni successive, compreso l’iPhone Duo, chiuso o aperto. Su iPad hai una barra laterale e le scorciatoie da tastiera. L’app per iPad funziona anche su un Mac con chip Apple (macOS 26.5 o versioni successive) e su Apple Vision Pro. Non esiste un’app per Mac vera e propria né una versione per Apple Watch o Android."
   - q: "In quali lingue è disponibile Whileback?"
-    a: "In inglese e in altre 32 lingue, tra cui italiano, tedesco, francese, spagnolo, portoghese, olandese, giapponese, coreano e cinese. L’app segue la lingua del tuo dispositivo."
+    a: "In inglese e in altre 33 lingue, tra cui italiano, tedesco, francese, spagnolo, portoghese, olandese, giapponese, coreano e cinese. L’app segue la lingua del tuo dispositivo."
   - q: "Whileback è accessibile?"
     a: "Sì. Il testo segue Dynamic Type fino alle dimensioni per l’accessibilità, e quando è grande i riquadri diventano righe su una sola colonna. VoiceOver legge ogni riquadro come un unico elemento, con quanto tempo è passato e quando è previsto, e i grafici si possono ascoltare come grafici audio. L’app funziona con “Riduci movimento”, “Aumenta contrasto” e “Riduci trasparenza”, e lo stato non viene mai indicato solo dal colore."
+
+related_journal:
+  anchor: "Ogni quanto cambiare le lenzuola, il filtro dell’aria e il resto"
 
 privacy:
   data_collection: "nessuna"

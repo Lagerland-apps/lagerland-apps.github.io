@@ -349,3 +349,11 @@ Not checked: Magazines & Newspapers, Kids, other Games subcategories (Action, Ca
 | Minimize Video button (PiP) | botón «Minimizar vídeo» (icon alt text) | https://support.apple.com/es-es/guide/iphone/iphcc3587b5d/ios |
 | Apple silicon Mac | Mac con chip de Apple | apps.apple.com/es |
 | Age rating "Contains: Advertising" | «Contiene: Publicidad» | apps.apple.com/es |
+
+
+## Added 2026-12-08 (Whileback comparisons and journal posts)
+
+| English | Spanish (Spain) as Apple writes it | Source |
+|---|---|---|
+| App Store category Health & Fitness / Productivity / Lifestyle | Salud y forma física / Productividad / Estilo de vida | apps.apple.com/es |
+| "Designed for iPad. Not verified for macOS." | «Diseñado para iPad. No verificado para macOS.» | apps.apple.com/es/app/id595339588 |

@@ -1891,3 +1891,17 @@ Not live. The es-ES draft (`docs/appstore/es-ES/metadata.md`, unpublished, refer
 1. Insights is «Resumen» in Whileback, not «Análisis» as in the other apps; don't harmonize.
 2. The blueprint still says the app is English only (§7, §8, §10 "Available in many languages ❌"); owner decision 2026-12-06 overrides it for the site.
 3. The English site quotes the Siri question without the app name ("When did I last water the plants?"); every App Shortcuts phrase in both languages needs «en Whileback», so the Spanish page always includes it.
+
+### Added 2026-12-08 (Whileback comparisons and journal posts)
+| English on the site | Spanish on the site | Note |
+|---|---|---|
+| last-done log | registro de la última vez | the category name everywhere (pages, llms.txt) |
+| A little overdue (state, prose) | «Ya toca» / «cuando algo ya toca» | never «atrasado», «vencido» or «te lo saltaste» about the reader |
+| the dial winds back to twelve | la esfera (la aguja) vuelve a las doce | |
+| 12 DAYS (tile readout) | «12 D» | system-formatted abbreviated duration, see the readout row above |
+| starter events quoted in posts | «Cambiar sábanas», «Detector de humo», «Cambio de aceite», «Antipulgas», «Corte de pelo» | `starter.*`, verbatim |
+| Last Time Tracker | Last Time Tracker (Spanish App Store name: «Last Time», subtitle «Recuerda las cosas importantes») | pages keep the English name and say the Spanish store name once |
+| Days Since: Quit Habit Tracker | Days Since (Spanish App Store name: «Days Since: Sober Streaks», subtitle «Quit Habit Tracker») | English-only app |
+| Tody / Sweepy: Home Cleaning Schedule | Tody / Sweepy | Tody is in Spanish; Sweepy is not (de, fr, en, it, ja, nl, ru, uk) |
+| furnace or air-conditioner filter | el filtro de la calefacción o del aire acondicionado | Spanish homes rarely have a furnace |
+| annual car inspection | la ITV | |

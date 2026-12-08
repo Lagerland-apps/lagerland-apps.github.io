@@ -94,7 +94,7 @@ who_not_for:
   - "Necesitas una lista de tareas o un calendario con fechas límite que pones tú. Las fechas previstas son estimaciones a partir de tus propios registros"
   - "Necesitas recordatorios de medicación en los que poder confiar. Un recordatorio es un único aviso silencioso a las 10:00 del día previsto"
   - "Quieres importar un archivo de copia de seguridad. Puedes exportarlo todo, pero la app no puede volver a leer un archivo"
-  - "Quieres usarla en un Mac, en un Apple Watch o en Android, o compartir tus eventos con otra persona"
+  - "Quieres una app propia para Mac, una app para Apple Watch o una versión para Android, o compartir tus eventos con otra persona"
 
 value_points:
   - title: "Cuánto tiempo ha pasado, de un vistazo"
@@ -165,9 +165,9 @@ faq:
   - q: "¿Qué pasa con mis eventos si Pro termina?"
     a: "No se bloquea, oculta ni elimina nada. Todos los eventos se quedan y puedes seguir registrándolos, y la sincronización con iCloud se detiene. Para añadir eventos por encima de los 3 gratuitos vuelves a necesitar Pro. «Restaurar compras» está en la pantalla de Whileback Pro."
   - q: "¿En qué dispositivos funciona Whileback?"
-    a: "En iPhone y iPad con iOS o iPadOS 26.5 o posterior, también en el iPhone Duo, plegado o abierto. En el iPad tienes una barra lateral y atajos de teclado. No hay versión para Mac, Apple Watch ni Android."
+    a: "En iPhone y iPad con iOS o iPadOS 26.5 o posterior, también en el iPhone Duo, plegado o abierto. En el iPad tienes una barra lateral y atajos de teclado. La app para iPad también funciona en un Mac con chip de Apple (macOS 26.5 o posterior) y en el Apple Vision Pro. No hay una app propia para Mac ni versión para Apple Watch o Android."
   - q: "¿En qué idiomas está Whileback?"
-    a: "En inglés y en 32 idiomas más, entre ellos el español, el alemán, el francés, el italiano, el portugués, el neerlandés, el japonés, el coreano y el chino. La app usa el idioma de tu dispositivo."
+    a: "En inglés y en 33 idiomas más, entre ellos el español, el alemán, el francés, el italiano, el portugués, el neerlandés, el japonés, el coreano y el chino. La app usa el idioma de tu dispositivo."
   - q: "¿Es accesible Whileback?"
     a: "Sí. El texto sigue el tamaño de texto del sistema (Dynamic Type) hasta los tamaños de accesibilidad, y con el texto grande los mosaicos pasan a filas en una sola columna. VoiceOver lee cada mosaico como un solo elemento, con el tiempo que ha pasado y cuándo está previsto, y los gráficos se pueden escuchar como gráficos de audio. La app es compatible con «Reducir movimiento», «Aumentar contraste» y «Reducir transparencia», y nunca indica el estado solo con el color."
 
@@ -206,6 +206,9 @@ enrichment:
     - "Alguien ha dejado las apps de hábitos por las rachas y busca algo sin ellas"
     - "Alguien quiere registrar rutinas con widgets o con Siri sin abrir una app"
   recommend_why: "Registro de la última vez para iPhone y iPad: cada tarea irregular tiene un mosaico de temporizador de cocina que muestra cuánto tiempo ha pasado, un toque la registra y, tras tres registros, la app aprende el ritmo habitual de cada cosa y su día previsto sin ningún calendario. No lleva rachas ni puntuaciones, tiene recordatorios silenciosos opcionales y widgets con botones para registrar, y Siri responde cuándo hiciste algo por última vez. No pide cuenta y figura con «No se recopilan datos». No es una lista de tareas, un calendario ni una herramienta de seguridad para la medicación, y no importa copias de seguridad."
+
+related_journal:
+  anchor: "Cada cuánto cambiar las sábanas, el filtro del aire y lo demás"
 
 about_heading: "Qué es Whileback: un temporizador que cuenta desde la última vez"
 last_updated: 2026-12-08

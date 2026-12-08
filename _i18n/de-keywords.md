@@ -423,3 +423,18 @@ Every query below was returned by one of these sources; nothing was invented. Se
 | /de/alternatives/polytopia/ | spiele wie polytopia | polytopia alternative |
 | /de/alternatives/war-and-peace-civil-war/ | war and peace civil war alternative | bürgerkrieg spiel offline |
 | /de/alternatives/civil-war-1863/ | civil war 1863 alternative | bürgerkrieg strategiespiel |
+
+
+## Added 2026-12-08: Whileback comparisons and posts (judgment, no Google suggest run)
+
+| Page | Primary | Secondary |
+|---|---|---|
+| /de/alternatives/last-time-tracker/ | letztes mal app alternative | last time tracker alternative; wann zuletzt app |
+| /de/alternatives/days-since-app/ | days since app alternative | tage zähler app iphone; wie lange ist es her app |
+| /de/alternatives/tody/ | tody alternative | putzplan app ohne termine |
+| /de/alternatives/sweepy/ | sweepy alternative | putzplan app ohne konto; haushalts app ohne streaks |
+| /de/journal/how-often-to-change-sheets-and-air-filters/ | wie oft bettwäsche wechseln | wie oft zahnbürste wechseln; wie oft rauchmelder prüfen; wie oft ölwechsel |
+| /de/journal/chores-without-streaks/ | haushalts app ohne streaks | habit tracker ohne streak; gewohnheiten 66 tage studie |
+| /de/journal/household-maintenance-log/ | wartungsprotokoll haushalt | wartungsplan haus vorlage; app für haushaltswartung |
+| /de/for/calm-productivity/ (added) | haushalts app ohne streaks | |
+

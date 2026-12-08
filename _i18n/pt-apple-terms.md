@@ -444,3 +444,14 @@ Brazilian wording seen on Portugal product pages is developer text, not Apple's,
 | Paste and Match Style | «Colar e manter estilo» (Opção+Shift+Comando+V) | support.apple.com/pt-pt/102650 |
 | Store privacy wording | «Publicidade de terceiros», «Dados não associados a si», «Dados utilizados para o seu seguimento» | apps.apple.com/pt |
 | Writing Tools; Minimize Video; Safari | «Ferramentas de escrita»; «botão Minimizar vídeo»; «barra de separadores», «extensões do Safari», «perfis do Safari», «marcadores»; Safari Reader «Leitor» UNVERIFIED | support.apple.com/pt-pt |
+
+
+## Added 2026-12-08 (Whileback comparisons and journal posts)
+
+| English | Portuguese (Portugal) as Apple writes it | Source |
+|---|---|---|
+| Data Not Collected / Data Linked to You / Data Not Linked to You | «Dados não recolhidos» / «Dados associados a si» / «Dados não associados a si» | apps.apple.com/pt (Last Time, Tody, Sweepy, 2026-12-08) |
+| Health & Fitness / Productivity / Lifestyle | Saúde e fitness / Produtividade / Estilo de vida | apps.apple.com/pt |
+| Apple silicon Mac; "Designed for iPhone/iPad, not verified for macOS" | Mac com chip da Apple; «Desenvolvida para iPad», «Não verificada para macOS» | apps.apple.com/pt (Sweepy, Tody) |
+| Files app | app Ficheiros | already in the sheet; used in household-maintenance-log |
+| Watch complications | complicações (mostrador do relógio) | Last Time pt listing; Apple Portugal Watch guide UNVERIFIED this session |

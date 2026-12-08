@@ -2,9 +2,9 @@
 layout: default
 ref: /alternatives/
 permalink: /de/alternatives/
-translated_from: 2026-12-03
+translated_from: 2026-12-08
 title: "Alternativen"
-quick_answer: "Die Vergleichsseiten stellen eine App von Lagerland Apps neben eine bekannte App, von der viele umsteigen, erklären, was sich wirklich unterscheidet, und sagen, wem welche App passt, auch wenn die bekannte App die bessere Wahl ist. Auf Deutsch gibt es bisher Vergleiche für Observa (Oura, Whoop, Athlytic, AutoSleep, Bevel, Welltory, Gentler Streak, HRV4Training), GymLogger X und LiftLog (Strong, Hevy, Fitbod, Alpha Progression, Caliber, Ladder, Jefit, StrongLifts 5x5), EarnLock (Opal, one sec, ScreenZen, Forest, Brick, Unpluq, Jomo), RightSplit (Splitwise, Tricount, Settle Up, Splid), AllPaid (Finanzguru), Taskful Day (Streaks, Habitica, Productive, Way of Life, HabitNow), Soon. (Countdown Star), Chessful (Lichess, Chess.com, Chessable), WanderWiki (Wikipedia-App), MediaKit (Compress Videos, Bildgröße, CloudConvert, Convertio, PDF Expert, Documents by Readdle, HandBrake), AfterShift (RISE), Clippet (Paste, Maccy, Pastebot, Raycast), OneHander (Safari, Brave, Video Lite, YubePiP) und Sabres & Rails (RISK: Global Domination, The Battle of Polytopia, War and Peace: Civil War, Civil War: 1863). Preise der anderen Apps nennen wir nur, wenn wir sie für Deutschland geprüft haben, und dann mit Datum."
+quick_answer: "Die Vergleichsseiten stellen eine App von Lagerland Apps neben eine bekannte App, von der viele umsteigen, erklären, was sich wirklich unterscheidet, und sagen, wem welche App passt, auch wenn die bekannte App die bessere Wahl ist. Auf Deutsch gibt es bisher Vergleiche für Observa (Oura, Whoop, Athlytic, AutoSleep, Bevel, Welltory, Gentler Streak, HRV4Training), GymLogger X und LiftLog (Strong, Hevy, Fitbod, Alpha Progression, Caliber, Ladder, Jefit, StrongLifts 5x5), EarnLock (Opal, one sec, ScreenZen, Forest, Brick, Unpluq, Jomo), RightSplit (Splitwise, Tricount, Settle Up, Splid), AllPaid (Finanzguru), Taskful Day (Streaks, Habitica, Productive, Way of Life, HabitNow), Soon. (Countdown Star), Whileback (Letztes Mal, Days Since, Tody, Sweepy), Chessful (Lichess, Chess.com, Chessable), WanderWiki (Wikipedia-App), MediaKit (Compress Videos, Bildgröße, CloudConvert, Convertio, PDF Expert, Documents by Readdle, HandBrake), AfterShift (RISE), Clippet (Paste, Maccy, Pastebot, Raycast), OneHander (Safari, Brave, Video Lite, YubePiP) und Sabres & Rails (RISK: Global Domination, The Battle of Polytopia, War and Peace: Civil War, Civil War: 1863). Preise der anderen Apps nennen wir nur, wenn wir sie für Deutschland geprüft haben, und dann mit Datum."
 seo:
   title: "Alternativen zu Splitwise, Opal, Strong, Oura und mehr"
   description: "Ehrliche Vergleiche mit Splitwise, Finanzguru, Strong, Fitbod, Opal, Forest, Oura, Whoop, AutoSleep und mehr, und wem welche App passt."
@@ -30,7 +30,9 @@ seo:
     - paste alternative
     - maccy alternative
     - spiele wie risiko
-last_updated: 2026-12-03
+    - tody alternative
+    - sweepy alternative
+last_updated: 2026-12-08
 ---
 {%- include t.html -%}
 {%- assign de_alt_count = site.pages | where: "lang", "de" | where_exp: "p", "p.url contains '/de/alternatives/'" | size | minus: 1 -%}
@@ -113,7 +115,11 @@ last_updated: 2026-12-03
       { "@type": "ListItem", "position": 55, "url": "{{ site.url }}/de/alternatives/risk-global-domination/", "name": "Alternative zu RISK: Global Domination: Sabres & Rails" },
       { "@type": "ListItem", "position": 56, "url": "{{ site.url }}/de/alternatives/polytopia/", "name": "Polytopia-Alternative: Sabres & Rails" },
       { "@type": "ListItem", "position": 57, "url": "{{ site.url }}/de/alternatives/war-and-peace-civil-war/", "name": "Alternative zu War and Peace: Civil War: Sabres & Rails" },
-      { "@type": "ListItem", "position": 58, "url": "{{ site.url }}/de/alternatives/civil-war-1863/", "name": "Alternative zu Civil War: 1863: Sabres & Rails" }
+      { "@type": "ListItem", "position": 58, "url": "{{ site.url }}/de/alternatives/civil-war-1863/", "name": "Alternative zu Civil War: 1863: Sabres & Rails" },
+      { "@type": "ListItem", "position": 59, "url": "{{ site.url }}/de/alternatives/last-time-tracker/", "name": "Alternative zu Letztes Mal (Last Time Tracker): Whileback" },
+      { "@type": "ListItem", "position": 60, "url": "{{ site.url }}/de/alternatives/days-since-app/", "name": "Days-Since-Alternative: Whileback" },
+      { "@type": "ListItem", "position": 61, "url": "{{ site.url }}/de/alternatives/tody/", "name": "Tody-Alternative: Whileback" },
+      { "@type": "ListItem", "position": 62, "url": "{{ site.url }}/de/alternatives/sweepy/", "name": "Sweepy-Alternative: Whileback" }
     ]
   }
 }
@@ -334,7 +340,7 @@ last_updated: 2026-12-03
   </div>
 
   <div class="section reveal">
-    <h3 class="h2" style="margin-bottom:var(--s-2);">Tagesplanung, Gewohnheiten und Countdowns</h3>
+    <h3 class="h2" style="margin-bottom:var(--s-2);">Tagesplanung, Gewohnheiten, Haushalt und Countdowns</h3>
     <div class="grid grid-2 stagger">
       <a class="card card-compared" href="/de/alternatives/streaks-app/">
         <span class="pill">Planung</span>
@@ -370,6 +376,30 @@ last_updated: 2026-12-03
         <span class="pill">Planung</span>
         <h3 class="card-compared-title">Soon. <span class="card-compared-vs">{{ t.alt_vs }}</span> Countdown Star</h3>
         <p class="card-text">Countdowns mit eigenem Foto, kostenloser Checkliste je nach Art des Ereignisses und 26 Widgets, ohne Werbung, Tracking und Konto.</p>
+        <span class="card-compared-cta">{{ t.alt_read }}</span>
+      </a>
+      <a class="card card-compared" href="/de/alternatives/last-time-tracker/">
+        <span class="pill">Produktivität</span>
+        <h3 class="card-compared-title">Whileback <span class="card-compared-vs">{{ t.alt_vs }}</span> Letztes Mal</h3>
+        <p class="card-text">Ein Wann-zuletzt-Protokoll, das du mit 3 Aktivitäten kostenlos startest, mit gelerntem Rhythmus und Widgets zum Eintragen. Letztes Mal hat die Apple-Watch-App.</p>
+        <span class="card-compared-cta">{{ t.alt_read }}</span>
+      </a>
+      <a class="card card-compared" href="/de/alternatives/days-since-app/">
+        <span class="pill">Produktivität</span>
+        <h3 class="card-compared-title">Whileback <span class="card-compared-vs">{{ t.alt_vs }}</span> Days Since</h3>
+        <p class="card-text">Für die Aufgaben, die du immer wieder erledigst, nicht für Gewohnheiten, mit denen du aufhörst. Zum Zählen der Tage seit dem Aufhören passt Days Since besser.</p>
+        <span class="card-compared-cta">{{ t.alt_read }}</span>
+      </a>
+      <a class="card card-compared" href="/de/alternatives/tody/">
+        <span class="pill">Produktivität</span>
+        <h3 class="card-compared-title">Whileback <span class="card-compared-vs">{{ t.alt_vs }}</span> Tody</h3>
+        <p class="card-text">Ein persönliches Protokoll, wann du etwas zuletzt gemacht hast, ob Putzen oder nicht. Tody plant das Putzen Raum für Raum für einen gemeinsamen Haushalt.</p>
+        <span class="card-compared-cta">{{ t.alt_read }}</span>
+      </a>
+      <a class="card card-compared" href="/de/alternatives/sweepy/">
+        <span class="pill">Produktivität</span>
+        <h3 class="card-compared-title">Whileback <span class="card-compared-vs">{{ t.alt_vs }}</span> Sweepy</h3>
+        <p class="card-text">Wann du jede Aufgabe zuletzt erledigt hast, ohne Streaks, Münzen und Konto. Sweepy verteilt das Putzen auf den ganzen Haushalt.</p>
         <span class="card-compared-cta">{{ t.alt_read }}</span>
       </a>
     </div>

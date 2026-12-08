@@ -306,3 +306,12 @@ Not checked: Magazines & Newspapers, Kids, other Games subcategories (Action, Ca
 | Password AutoFill | Remplissage automatique et mots de passe (Réglages > Général) | iphf9219d8c9 |
 | App Privacy purpose | « Publicités tierces » ; age section « Contient » › « Publicité » | French App Store (RISK, War and Peace), 2026-12-03 |
 | Paste from Other Apps; Allow Paste; Allow Full Access | « Coller depuis d’autres apps » (Demander / Refuser / Autoriser); « Autoriser à coller »; « Autoriser l’accès complet » (UNVERIFIED on an Apple fr-fr page) | |
+
+
+## Added 2026-12-08 (Whileback comparisons and journal posts)
+
+| English | French (France) as Apple writes it | Source |
+|---|---|---|
+| Data Not Linked to You / Data Linked to You | « Données n’établissant aucun lien avec vous » / « Données établissant un lien avec vous »; data types « Données d’utilisation », « Diagnostic », « Coordonnées », « Identifiant de l’utilisateur », « Identifiant de l’appareil », « Emplacement approximatif », « Données publicitaires » | French App Store (Days Since, Tody, Sweepy), 2026-12-08 |
+| Designed for iPad / iPhone (Mac line) | « Conçue pour iPad. Non validée pour macOS. » / « Conçue pour iPhone. Non validée pour macOS. » | same pages |
+| Requires a Mac with Apple silicon | « Nécessite macOS … et un Mac doté d’une puce Apple M1 ou une version ultérieure »; site prose « un Mac doté d’une puce Apple » | same pages |

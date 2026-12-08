@@ -13,12 +13,15 @@ tagline: "See how long it's been since you last did it, for the things that come
 # - Never market reminders or the Medication starter for medication safety.
 # - Free plan = 3 events, archived ones included. Pro = unlimited events,
 #   iCloud sync, logging with Siri. Asking Siri "When did I last…" is free.
-# - No restore or import from a backup file. No Mac, Watch or Android.
+# - No restore or import from a backup file. No Mac app of its own (the iPad
+#   app runs on Apple silicon Macs and Vision Pro; owner 2026-12-08), no Watch
+#   or Android.
 # - Seven Home Screen widgets on iPhone, eight on iPad; log buttons on Timer and
 #   Four Timers only; the Lock Screen widget has no log button.
 # - Don't quote the app's onboarding headline (it repeats a competitor's line).
 # - "Whileback" and "Whileback Pro" are never translated.
-# - The app is in English and 32 more languages (1.0, App Store 2026-12-07).
+# - The app is in English and 33 more languages, as the App Store counts them
+#   (34 incl. both Chinese scripts; 38 localizations with regional variants).
 # Screenshots: the 6 C-moments App Store slides, 990 px WebP; per-language sets
 # for de fr es it pt nl ja ko id es-mx pt-br zh pl tr ru ar.
 status: live
@@ -129,7 +132,17 @@ who_not_for:
   - "You need a to-do list or a calendar with due dates you set. Expected dates are estimates from your own past logs"
   - "You need medication reminders you can rely on. A reminder is one silent alert at 10:00 on the expected day"
   - "You want to import a backup file. You can export everything, but the app can't read a file back in"
-  - "You want it on a Mac, an Apple Watch, or Android, or want to share your events with another person"
+  - "You want a Mac app of its own, an Apple Watch app, or Android, or want to share your events with another person"
+
+related_journal:
+  slug: "how-often-to-change-sheets-and-air-filters"
+  anchor: "How often to change the sheets, the air filter, and the rest"
+
+alternatives_to:
+  - "Last Time Tracker"
+  - "Days Since"
+  - "Tody"
+  - "Sweepy"
 
 value_points:
   - title: "How long it's been, at a glance"
@@ -200,9 +213,9 @@ faq:
   - q: "What happens to my events if Pro ends?"
     a: "Nothing is locked, hidden, or deleted. Every event stays and you can keep logging it, and iCloud sync stops. Adding events beyond the free 3 needs Pro again. Restore purchases is on the Whileback Pro screen."
   - q: "Which devices does Whileback run on?"
-    a: "iPhone and iPad with iOS or iPadOS 26.5 or later, including the iPhone Duo, folded or open. On iPad you get a sidebar and keyboard shortcuts. There's no Mac, Apple Watch, or Android version."
+    a: "iPhone and iPad with iOS or iPadOS 26.5 or later, including the iPhone Duo, folded or open. On iPad you get a sidebar and keyboard shortcuts. The iPad app also runs on a Mac with Apple silicon (macOS 26.5 or later) and on Apple Vision Pro. There's no Mac app of its own, and no Apple Watch or Android version."
   - q: "Which languages is Whileback in?"
-    a: "English and 32 more, including German, French, Spanish, Italian, Portuguese, Dutch, Japanese, Korean, and Chinese. The app follows your device's language."
+    a: "English and 33 more, including German, French, Spanish, Italian, Portuguese, Dutch, Japanese, Korean, and Chinese. The app follows your device's language."
   - q: "Is Whileback accessible?"
     a: "Yes. Text follows Dynamic Type up to the accessibility sizes, and tiles turn into single-column rows when it's large. VoiceOver reads each tile as one element with how long it's been and when it's expected, and the charts have audio graphs. Reduce Motion, Increase Contrast, and Reduce Transparency are supported, and status is never shown by color alone."
 

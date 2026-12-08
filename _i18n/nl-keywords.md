@@ -828,3 +828,17 @@ Do not index or push the page live; the keywords are recorded for the launch.
 | polytopia | polytopia app | battle of polytopia app; polytopia apple arcade |
 | war-and-peace-civil-war | war and peace civil war | war and peace civil war game |
 | civil-war-1863 | civil war 1863 | civil war 1863 game |
+
+
+## Added 2026-12-08: Whileback comparisons and posts (Google NL suggest hl=nl gl=nl, 8 December 2026)
+
+| page | primary | secondaries |
+|---|---|---|
+| last-time-tracker | last time app | last time app iphone; last time tracker alternatief (the NL store name is «Last Time») |
+| days-since-app | days since app | days since app iphone; days since app widget |
+| tody | tody app | tody app review; schoonmaakschema app |
+| sweepy | sweepy app | sweepy app gratis; schoonmaakschema app gratis |
+| how-often-to-change-sheets-and-air-filters | hoe vaak beddengoed wassen | hoe vaak lakens verschonen; hoe vaak tandenborstel vervangen; hoe vaak olie verversen auto; hoe vaak rookmelders testen; hoe vaak rookmelder vervangen |
+| chores-without-streaks | huishoud app | huishoud app gratis; huishouden bijhouden app; taken bijhouden app; habit tracker zonder streaks (no suggest data) |
+| household-maintenance-log | onderhoud huis checklist | onderhoud huis bijhouden; onderhoudsschema huis; logboek onderhoud |
+| for/calm-productivity (added) | huishoud app zonder streaks | |

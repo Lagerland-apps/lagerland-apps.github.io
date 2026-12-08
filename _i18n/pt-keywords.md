@@ -1049,3 +1049,17 @@ Unreleased and unlisted: these keywords are for when it goes live.
 | alternatives/polytopia | polytopia | the battle of polytopia |
 | alternatives/war-and-peace-civil-war | war and peace civil war | war and peace jogo |
 | alternatives/civil-war-1863 | civil war 1863 | civil war 1863 game |
+
+
+## Added 2026-12-08 (Whileback journal posts, comparisons and /for/calm-productivity/; judgment, no Google suggest run)
+
+| Page | Primary | Secondary |
+|---|---|---|
+| journal/how-often-to-change-sheets-and-air-filters | de quanto em quanto tempo mudar os lençóis | com que frequência lavar os lençóis; quando mudar a escova de dentes; filtro do ar condicionado; filtro de água do frigorífico; descalcificar máquina de café; mudar o óleo |
+| journal/chores-without-streaks | app de tarefas domésticas sem sequências | app de hábitos sem sequências; tarefas que não são diárias |
+| journal/household-maintenance-log | registo de manutenção da casa | app de manutenção da casa; registo de manutenção do carro |
+| alternatives/last-time-tracker | last time tracker | last time app (Portugal storefront name «Last Time») |
+| alternatives/days-since-app | days since app | contador de dias desde a última vez |
+| alternatives/tody | tody app | tody limpeza |
+| alternatives/sweepy | sweepy app | sweepy limpeza |
+| for/calm-productivity (added) | app de tarefas domésticas sem sequências | |

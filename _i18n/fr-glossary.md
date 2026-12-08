@@ -1519,7 +1519,7 @@ Siri phrases (string sets): "Noter ${event} dans ${applicationName}", "Note ${ev
 | Insights (tab) | `Insights` | Bilan | |
 | Today / Tomorrow | `Today` / `Tomorrow` | Aujourd’hui / Demain | |
 | Recently done | `Recently done` | Faites récemment | |
-| A little overdue | `A little overdue` | Date un peu passée | site prose: « ce dont la date est un peu passée » |
+| A little overdue | `A little overdue` | Jour habituel passé | corrected 2026-12-08: the catalog (commit ac9be10, SW-32) says « Jour habituel passé »; « Date un peu passée » came from the prepared store metadata and is wrong. Site prose: « ce dont le jour habituel est passé » |
 | Usually every 7 days | `Usually every %lld days` | Habituellement tous les %lld jours (one: « Habituellement tous les jours ») | |
 | Usual rhythm | `Usual rhythm` / `Rhythm` | Rythme habituel / Rythme | |
 | Still learning your rhythm | `Still learning your rhythm` | Apprentissage de votre rythme en cours | |
@@ -1559,5 +1559,19 @@ Not live (unreleased). The prepared listing `~/Downloads/sincewhen/docs/appstore
 - Name: **Whileback : la dernière fois**
 - Subtitle: **Ménage, auto, plantes, animaux**
 - Keywords: quand, date, historique, suivi, rappel, tâches, maison, entretien, vidange, coiffeur, arroser, chien, chat, tdah
-- Terms used: Accueil, Bilan, Entrées, tuile, « Date un peu passée », Annuler, Noter, activité, Whileback Pro, écran d’accueil, écran verrouillé, app Fichiers. Register: vous.
+- Terms used: Accueil, Bilan, Entrées, tuile, « Date un peu passée » (the catalog says « Jour habituel passé »; the metadata needs fixing, see ISSUES), Annuler, Noter, activité, Whileback Pro, écran d’accueil, écran verrouillé, app Fichiers. Register: vous.
 - Category: Productivité (primary), Style de vie (secondary). Its description links the English privacy URL; once French is set up in App Store Connect, the fr-FR Privacy Policy URL should be `/fr/apps/whileback/privacy/` (TRANSLATION.md 6.2).
+
+
+## Added 2026-12-08 (Whileback comparisons, journal posts and /for/calm-productivity/)
+
+| English | French on the site | Source / note |
+|---|---|---|
+| A little overdue (Whileback) | « Jour habituel passé » | Localizable.xcstrings fr (checked 2026-12-08); replaces « Date un peu passée » on fr/apps/whileback/ and fr/llms.txt |
+| last-done log | journal des dernières fois | house term, as on fr/apps/whileback/ |
+| streak | série | as on the Taskful Day and EarnLock pages |
+| Last Time Tracker | Last Time Tracker; French store name « Dernière fois » (subtitle « Habitudes, routines et rappels ») | apps.apple.com/fr/app/id534982023, 2026-12-08 |
+| Morning Digest; Overdue / This Week / Later (Last Time Tracker) | récapitulatif du matin; En retard / Cette semaine / Plus tard; tips Café, Bière, Grand fan | same page (French description) |
+| Days Since: Quit Habit Tracker | Days Since; French store name « Days Since: Arreter de fumer » (sic, no accent), subtitle « Stop Alcool, Cigarette, Tabac »; UI English only | apps.apple.com/fr/app/id1445348921 |
+| Tody | Tody (masculine, as its French description says « il ») | apps.apple.com/fr/app/id595339588 |
+| Sweepy: Home Cleaning Schedule | French store name « Sweepy: Planning de ménage »; leaderboard « classement »; coins written « jetons » on the site (not « pièces », which also means rooms) | apps.apple.com/fr/app/id1498897320 |

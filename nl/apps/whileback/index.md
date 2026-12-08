@@ -7,7 +7,7 @@ translated_from: 2026-12-08
 og_tagline: "Tik als het gedaan is. Zie hoelang het geleden is."
 tagline: "Voor de dingen die om de paar weken terugkomen: zie hoelang het geleden is dat je ze voor het laatst deed."
 
-quick_answer: "Whileback is een logboek voor iPhone en iPad dat bijhoudt wanneer je iets voor het laatst deed. Het laat zien hoelang het geleden is voor de dingen die om de paar weken terugkomen: de planten water geven, het bed verschonen, een vlooienmiddel geven, de olie verversen of naar de kapper gaan. Elk ding krijgt een tegel met een wijzerplaat als van een kookwekker, en één tik logt het, met ‘Herstel’ om het ongedaan te maken. Na drie logs berekent Whileback hoe vaak je het meestal doet en wanneer het weer verwacht wordt, dus je stelt nooit een schema in. De app houdt geen reeksen of scores bij; is iets langer geleden dan gebruikelijk, dan staat er ‘Al even verwacht’ op de tegel en wacht die af. Inzichten toont wat er vandaag en morgen aan de beurt is. Je logt vanuit widgets op je beginscherm of vanuit een herinnering, en je kunt Siri vragen wanneer je iets voor het laatst deed. Je hebt geen account nodig, de app volgt je niet en verzamelt geen gegevens. Gratis voor 3 activiteiten; Whileback Pro voegt onbeperkt activiteiten, iCloud-synchronisatie tussen iPhone en iPad en loggen met Siri toe, voor {P_MONTHLY} per maand of {P_YEARLY} per jaar, elk met een {TRIAL} voor nieuwe abonnees, of eenmalig {P_LIFETIME}."
+quick_answer: "Whileback is een logboek voor iPhone en iPad dat bijhoudt wanneer je iets voor het laatst deed. Het laat zien hoelang het geleden is voor de dingen die om de paar weken terugkomen: de planten water geven, het bed verschonen, een vlooienmiddel geven, de olie verversen of naar de kapper gaan. Elk ding krijgt een tegel met een wijzerplaat als van een kookwekker, en één tik logt het, met ‘Herstel’ om het ongedaan te maken. Na drie logs berekent Whileback hoe vaak je het meestal doet en wanneer het weer verwacht wordt, dus je stelt nooit een schema in. De app houdt geen reeksen of scores bij; is iets langer geleden dan gebruikelijk, dan staat er ‘Al een tijdje verwacht’ op de tegel en wacht die af. Inzichten toont wat er vandaag en morgen aan de beurt is. Je logt vanuit widgets op je beginscherm of vanuit een herinnering, en je kunt Siri vragen wanneer je iets voor het laatst deed. Je hebt geen account nodig, de app volgt je niet en verzamelt geen gegevens. Gratis voor 3 activiteiten; Whileback Pro voegt onbeperkt activiteiten, iCloud-synchronisatie tussen iPhone en iPad en loggen met Siri toe, voor {P_MONTHLY} per maand of {P_YEARLY} per jaar, elk met een {TRIAL} voor nieuwe abonnees, of eenmalig {P_LIFETIME}."
 
 price_tier: "Pro"
 price_override: "Gratis voor 3 activiteiten · Pro heft de limiet op"
@@ -79,7 +79,7 @@ screenshot_captions:
   - alt: "Het scherm Home van Whileback: timertegels voor planten water geven, het vlooienmiddel, het bed verschonen en de kapper, elk met het aantal dagen sinds de laatste keer"
   - alt: "De details van een activiteit in Whileback: een wijzerplaat voor planten water geven, meestal om de 7 dagen, morgen verwacht, met 26 logs"
   - alt: "Het logvenster in Whileback: log de olie verversen nu, gisteren of op een zelfgekozen datum en tijd, met een optionele notitie"
-  - alt: "Inzichten in Whileback: wat vandaag en morgen verwacht wordt, wat ‘Al even verwacht’ is en wat onlangs gedaan is"
+  - alt: "Inzichten in Whileback: wat vandaag en morgen verwacht wordt, wat ‘Al een tijdje verwacht’ is en wat onlangs gedaan is"
   - alt: "Widgets van Whileback op het beginscherm van de iPhone: Vier timers met logknoppen en Papierstrook met een spoor voor elke activiteit"
   - alt: "Het scherm Home van Whileback in de donkere modus, in espressobruin met oranje accenten"
 
@@ -95,7 +95,16 @@ who_not_for:
   - "Je hebt een to-dolijst nodig of een agenda met deadlines die je zelf instelt. Verwachte datums zijn schattingen op basis van je eigen eerdere logs"
   - "Je hebt medicijnherinneringen nodig waarop je kunt vertrouwen. Een herinnering is één stille melding om 10:00 uur op de verwachte dag"
   - "Je wilt een reservekopie importeren. Je kunt alles exporteren, maar de app kan een bestand niet terug inlezen"
-  - "Je wilt de app op een Mac, een Apple Watch of Android, of wilt je activiteiten met iemand anders delen"
+  - "Je wilt een eigen Mac-app, een Apple Watch-app of een Android-versie, of wilt je activiteiten met iemand anders delen"
+
+related_journal:
+  anchor: "Hoe vaak verschoon je het bed, vervang je het filter en de rest? Een tabel met bronnen"
+
+alternatives_labels:
+  - "Last Time"
+  - "Days Since"
+  - "Tody"
+  - "Sweepy"
 
 value_points:
   - title: "In één oogopslag hoelang het geleden is"
@@ -103,7 +112,7 @@ value_points:
   - title: "De app leert het ritme van elke klus"
     description: "Na drie logs berekent Whileback hoe vaak je iets meestal doet, zoals ‘Meestal om de 7 dagen’, en op welke dag het weer verwacht wordt. Recente tussenpozen tellen zwaarder, en een half jaar dat je vergat te loggen brengt de app niet van slag. Wil je liever een vast ritme, dan stel je dat voor elke activiteit zelf in."
   - title: "Tijd als informatie, nooit als score"
-    description: "Whileback houdt geen reeksen bij. Is iets langer geleden dan gebruikelijk, dan staat er ‘Al even verwacht’ op de tegel, in een warm roestrood, en wacht die tot jij eraan toekomt. Herinneringen zijn optioneel, komen één keer om 10:00 uur op de verwachte dag en maken geen geluid."
+    description: "Whileback houdt geen reeksen bij. Is iets langer geleden dan gebruikelijk, dan staat er ‘Al een tijdje verwacht’ op de tegel, in een warm roestrood, en wacht die tot jij eraan toekomt. Herinneringen zijn optioneel, komen één keer om 10:00 uur op de verwachte dag en maken geen geluid."
   - title: "Log het waar je ook bent"
     description: "Tik op een tegel, tik op ‘Log het’ in een herinnering of tik op een widgetknop op je beginscherm, zonder de app te openen. Vraag Siri gratis “Wanneer was Planten water geven voor het laatst in Whileback?”, en log met Pro ook met je stem."
 
@@ -115,7 +124,7 @@ features:
   - title: "Details, kalender en grafieken"
     description: "Open een activiteit voor een grote wijzerplaat die live meeloopt, met het totaal aantal logs, het gebruikelijke ritme, wanneer je het laatst logde en wanneer het verwacht wordt. Een maandkalender markeert elke dag waarop je het deed en de verwachte dag. Na een paar logs tonen grafieken de dagen tussen elke keer en hoe vaak je het per maand deed."
   - title: "Inzichten en het tabblad Logs"
-    description: "Inzichten toont wat er vandaag en morgen aan de beurt is, wat ‘Al even verwacht’ is en wat je onlangs deed, met je logs van deze maand en de activiteit die je het vaakst logde. Het tabblad Logs is een dagboek van alles wat je hebt gelogd, dag voor dag."
+    description: "Inzichten toont wat er vandaag en morgen aan de beurt is, wat ‘Al een tijdje verwacht’ is en wat je onlangs deed, met je logs van deze maand en de activiteit die je het vaakst logde. Het tabblad Logs is een dagboek van alles wat je hebt gelogd, dag voor dag."
   - title: "Widgets met logknoppen"
     description: "Zeven widgets voor het beginscherm op de iPhone en acht op de iPad, van één Timer tot Papierstrook (een spoor per activiteit, met een streepje voor elke dag waarop je die logde) en Jaarregister. Timer en Vier timers hebben logknoppen. Een widget voor het toegangsscherm toont de wijzerplaat van één activiteit."
   - title: "Herinneringen op de verwachte dag"
@@ -148,7 +157,7 @@ faq:
   - q: "Is Whileback gratis?"
     a: "Ja, de download is gratis, en de gratis versie heeft geen tijdslimiet. Daarin zitten, voor maximaal 3 activiteiten (gearchiveerde meegeteld), loggen met één tik, het geleerde ritme, de kalender, grafieken, Inzichten, herinneringen, alle widgets, de reservekopie en export. Whileback Pro voegt onbeperkt activiteiten, iCloud-synchronisatie tussen je apparaten en loggen met Siri toe, voor {P_MONTHLY} per maand of {P_YEARLY} per jaar, elk met een {TRIAL} voor nieuwe abonnees, of eenmalig {P_LIFETIME}. De prijzen zijn die van de Nederlandse App Store. Een account heb je niet nodig."
   - q: "Is Whileback een habit tracker?"
-    a: "Nee. De app kent geen reeksen, doelen, scores of dagelijkse streefgetallen, en telt nooit wat je niet deed. Whileback is voor dingen zonder vaste datum, waarbij je wilt weten hoelang het geleden is. Is iets langer geleden dan gebruikelijk, dan staat er ‘Al even verwacht’ op de tegel en wacht die tot je eraan toekomt."
+    a: "Nee. De app kent geen reeksen, doelen, scores of dagelijkse streefgetallen, en telt nooit wat je niet deed. Whileback is voor dingen zonder vaste datum, waarbij je wilt weten hoelang het geleden is. Is iets langer geleden dan gebruikelijk, dan staat er ‘Al een tijdje verwacht’ op de tegel en wacht die tot je eraan toekomt."
   - q: "Hoe weet Whileback hoe vaak ik iets doe?"
     a: "Uit de tijd tussen je logs. Zodra een activiteit drie logs heeft, berekent Whileback een gebruikelijke tussentijd, laat recente tussenpozen zwaarder meetellen en negeert uitschieters, zoals een gat van zes maanden dat je vergat te loggen. Tot die tijd staat er ‘Leert je ritme nog kennen’. Je kunt voor elke activiteit ook zelf een vast ritme instellen."
   - q: "Kan ik iets loggen dat ik eerder deed?"
@@ -166,9 +175,9 @@ faq:
   - q: "Wat gebeurt er met mijn activiteiten als Pro stopt?"
     a: "Er wordt niets vergrendeld, verborgen of verwijderd. Elke activiteit blijft bewaard en je kunt die blijven loggen, en iCloud-synchronisatie stopt. Voor meer activiteiten dan de 3 gratis heb je weer Pro nodig. ‘Herstel aankopen’ staat op het scherm van Whileback Pro."
   - q: "Op welke apparaten werkt Whileback?"
-    a: "Op iPhone en iPad met iOS of iPadOS 26.5 of nieuwer, ook op de iPhone Duo, dichtgevouwen of open. Op de iPad krijg je een navigatiekolom en toetscombinaties. Er is geen versie voor Mac, Apple Watch of Android."
+    a: "Op iPhone en iPad met iOS of iPadOS 26.5 of nieuwer, ook op de iPhone Duo, dichtgevouwen of open. Op de iPad krijg je een navigatiekolom en toetscombinaties. De iPad-app werkt ook op een Mac met Apple-chip (macOS 26.5 of nieuwer) en op Apple Vision Pro. Een eigen Mac-app is er niet, en ook geen versie voor Apple Watch of Android."
   - q: "In welke talen is Whileback beschikbaar?"
-    a: "In het Engels en 32 andere talen, waaronder Nederlands, Duits, Frans, Spaans, Italiaans, Portugees, Japans, Koreaans en Chinees. De app volgt de taal van je apparaat."
+    a: "In het Engels en 33 andere talen, waaronder Nederlands, Duits, Frans, Spaans, Italiaans, Portugees, Japans, Koreaans en Chinees. De app volgt de taal van je apparaat."
   - q: "Is Whileback toegankelijk?"
     a: "Ja. Tekst volgt Dynamic Type tot en met de toegankelijkheidsformaten, en bij grote tekst worden de tegels rijen in één kolom. VoiceOver leest elke tegel voor als één element, met hoelang het geleden is en wanneer het verwacht wordt, en de grafieken hebben audiografieken. ‘Verminderde beweging’, ‘Verhoog contrast’ en ‘Verminder transparantie’ worden ondersteund, en een status wordt nooit alleen met kleur aangegeven."
 
@@ -220,7 +229,7 @@ Elk ding dat je bijhoudt, is een activiteit met een eigen tegel op Home: een naa
 
 ## Een ritme dat de app van jou leert
 
-Na drie logs berekent Whileback hoe vaak je elk ding meestal doet en toont dat als ‘Meestal om de 7 dagen’, met de dag waarop het weer verwacht wordt. De boog van de wijzerplaat vult zich naar die dag toe, Inzichten toont wat er vandaag en morgen aan de beurt is, en een optionele herinnering komt om 10:00 uur op de verwachte dag. Ben je later dan gebruikelijk, dan staat er ‘Al even verwacht’ op de tegel en blijft die wachten.
+Na drie logs berekent Whileback hoe vaak je elk ding meestal doet en toont dat als ‘Meestal om de 7 dagen’, met de dag waarop het weer verwacht wordt. De boog van de wijzerplaat vult zich naar die dag toe, Inzichten toont wat er vandaag en morgen aan de beurt is, en een optionele herinnering komt om 10:00 uur op de verwachte dag. Ben je later dan gebruikelijk, dan staat er ‘Al een tijdje verwacht’ op de tegel en blijft die wachten.
 
 ## Loggen zonder de app te openen
 

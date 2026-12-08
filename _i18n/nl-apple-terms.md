@@ -299,3 +299,6 @@ All measured on the raw HTML of the pages listed above.
 | Spotlight clipboard (Mac) | ‘Resultaten uit klembord’, ‘Klembordgeschiedenis is beschikbaar in Spotlight’, ‘Wis klembordgeschiedenis’ | …/mac-help/mchl54d95e8a/mac |
 | Paste and Match Style | ‘Plak en pas stijl aan’ (Option-Shift-Command-V) | support.apple.com/nl-nl/102650 |
 | Third-Party Advertising (privacy label) | ‘Reclame van derden’; Developer's Advertising = ‘Reclame of marketing van de ontwikkelaar’ | Dutch App Store |
+| Files app | ‘Bestanden’-app («de Bestanden-app») | Dutch iOS |
+| Privacy label sections | ‘Aan jou gekoppelde gegevens’ / ‘Niet aan jou gekoppelde gegevens’ / ‘Er worden geen gegevens verzameld’; categories ‘Ruwe locatie’, ‘Reclamegegevens’, ‘Product-interactie’, ‘Gebruikers-ID’, ‘Apparaat-ID’ | Dutch App Store (Sweepy, 2026-12-08) |
+| Mac with Apple silicon (iPad app on Mac) | «Mac met Apple-chip»; store line «Vereist macOS … en een Mac met Apple M1-chip of nieuwer» | Dutch App Store |

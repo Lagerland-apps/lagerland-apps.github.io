@@ -1666,7 +1666,7 @@
      "q": "Ist Whileback kostenlos?"
     },
     {
-     "a": "Nein. Es gibt keine Streaks, Ziele, Punkte oder Tagespensen, und die App zählt nie, was du nicht gemacht hast. Gedacht ist sie für Dinge ohne festen Termin, bei denen du wissen willst, wie lange es her ist. Läuft etwas über seine übliche Zeit hinaus, zeigt die Kachel „Etwas überfällig“ und wartet, bis du dazu kommst.",
+     "a": "Nein. Es gibt keine Streaks, Ziele, Punkte oder Tagespensen, und die App zählt nie, was du nicht gemacht hast. Gedacht ist sie für Dinge ohne festen Termin, bei denen du wissen willst, wie lange es her ist. Läuft etwas über seine übliche Zeit hinaus, zeigt die Kachel „Länger her als sonst“ und wartet, bis du dazu kommst.",
      "q": "Ist Whileback ein Habit-Tracker?"
     },
     {
@@ -1702,11 +1702,11 @@
      "q": "Was passiert mit meinen Aktivitäten, wenn Pro endet?"
     },
     {
-     "a": "Auf iPhone und iPad mit iOS oder iPadOS 26.5 oder neuer, auch auf dem iPhone Duo, zu- oder aufgeklappt. Auf dem iPad bekommst du eine Seitenleiste und Tastaturkurzbefehle. Eine Version für Mac, Apple Watch oder Android gibt es nicht.",
+     "a": "Auf iPhone und iPad mit iOS oder iPadOS 26.5 oder neuer, auch auf dem iPhone Duo, zu- oder aufgeklappt. Auf dem iPad bekommst du eine Seitenleiste und Tastaturkurzbefehle. Die iPad-App läuft auch auf einem Mac mit Apple Chip (macOS 26.5 oder neuer) und auf Apple Vision Pro. Eine eigene Mac-App gibt es nicht, ebenso wenig eine Version für Apple Watch oder Android.",
      "q": "Auf welchen Geräten läuft Whileback?"
     },
     {
-     "a": "Auf Englisch und in 32 weiteren Sprachen, darunter Deutsch, Französisch, Spanisch, Italienisch, Portugiesisch, Niederländisch, Japanisch, Koreanisch und Chinesisch. Die App richtet sich nach der Sprache deines Geräts.",
+     "a": "Auf Englisch und in 33 weiteren Sprachen, darunter Deutsch, Französisch, Spanisch, Italienisch, Portugiesisch, Niederländisch, Japanisch, Koreanisch und Chinesisch. Die App richtet sich nach der Sprache deines Geräts.",
      "q": "In welchen Sprachen gibt es Whileback?"
     },
     {
@@ -3485,11 +3485,11 @@
      "q": "¿Qué pasa con mis eventos si Pro termina?"
     },
     {
-     "a": "En iPhone y iPad con iOS o iPadOS 26.5 o posterior, también en el iPhone Duo, plegado o abierto. En el iPad tienes una barra lateral y atajos de teclado. No hay versión para Mac, Apple Watch ni Android.",
+     "a": "En iPhone y iPad con iOS o iPadOS 26.5 o posterior, también en el iPhone Duo, plegado o abierto. En el iPad tienes una barra lateral y atajos de teclado. La app para iPad también funciona en un Mac con chip de Apple (macOS 26.5 o posterior) y en el Apple Vision Pro. No hay una app propia para Mac ni versión para Apple Watch o Android.",
      "q": "¿En qué dispositivos funciona Whileback?"
     },
     {
-     "a": "En inglés y en 32 idiomas más, entre ellos el español, el alemán, el francés, el italiano, el portugués, el neerlandés, el japonés, el coreano y el chino. La app usa el idioma de tu dispositivo.",
+     "a": "En inglés y en 33 idiomas más, entre ellos el español, el alemán, el francés, el italiano, el portugués, el neerlandés, el japonés, el coreano y el chino. La app usa el idioma de tu dispositivo.",
      "q": "¿En qué idiomas está Whileback?"
     },
     {
@@ -5232,7 +5232,7 @@
      "q": "Whileback est-elle gratuite ?"
     },
     {
-     "a": "Non. Elle n’a ni séries, ni objectifs, ni scores, ni cible quotidienne, et elle ne compte jamais ce que vous n’avez pas fait. Elle sert pour ce qui n’a pas de date fixe, quand vous voulez savoir depuis combien de temps c’est fait. Quand une activité dépasse son intervalle habituel, la tuile affiche « Date un peu passée » et attend que vous vous en occupiez.",
+     "a": "Non. Elle n’a ni séries, ni objectifs, ni scores, ni cible quotidienne, et elle ne compte jamais ce que vous n’avez pas fait. Elle sert pour ce qui n’a pas de date fixe, quand vous voulez savoir depuis combien de temps c’est fait. Quand une activité dépasse son intervalle habituel, la tuile affiche « Jour habituel passé » et attend que vous vous en occupiez.",
      "q": "Whileback est-elle une app de suivi d’habitudes ?"
     },
     {
@@ -5268,11 +5268,11 @@
      "q": "Que deviennent mes activités si Pro prend fin ?"
     },
     {
-     "a": "Sur iPhone et iPad avec iOS ou iPadOS 26.5 ou version ultérieure, y compris l’iPhone Duo, plié ou ouvert. Sur iPad, vous avez une barre latérale et des raccourcis clavier. Il n’existe pas de version pour Mac, Apple Watch ou Android.",
+     "a": "Sur iPhone et iPad avec iOS ou iPadOS 26.5 ou version ultérieure, y compris l’iPhone Duo, plié ou ouvert. Sur iPad, vous avez une barre latérale et des raccourcis clavier. L’app iPad fonctionne aussi sur un Mac doté d’une puce Apple (macOS 26.5 ou version ultérieure) et sur Apple Vision Pro. Il n’existe pas d’app Mac à part entière, ni de version pour Apple Watch ou Android.",
      "q": "Sur quels appareils fonctionne Whileback ?"
     },
     {
-     "a": "Oui. L’app est disponible en anglais et dans 32 autres langues, dont le français, l’allemand, l’espagnol, l’italien, le portugais, le néerlandais, le japonais, le coréen et le chinois. Elle suit la langue de votre appareil.",
+     "a": "Oui. L’app est disponible en anglais et dans 33 autres langues, dont le français, l’allemand, l’espagnol, l’italien, le portugais, le néerlandais, le japonais, le coréen et le chinois. Elle suit la langue de votre appareil.",
      "q": "Whileback existe-t-elle en français ?"
     },
     {
@@ -7047,11 +7047,11 @@
      "q": "Cosa succede ai miei eventi se Pro termina?"
     },
     {
-     "a": "Su iPhone e iPad con iOS o iPadOS 26.5 o versioni successive, compreso l’iPhone Duo, chiuso o aperto. Su iPad hai una barra laterale e le scorciatoie da tastiera. Non esiste una versione per Mac, Apple Watch o Android.",
+     "a": "Su iPhone e iPad con iOS o iPadOS 26.5 o versioni successive, compreso l’iPhone Duo, chiuso o aperto. Su iPad hai una barra laterale e le scorciatoie da tastiera. L’app per iPad funziona anche su un Mac con chip Apple (macOS 26.5 o versioni successive) e su Apple Vision Pro. Non esiste un’app per Mac vera e propria né una versione per Apple Watch o Android.",
      "q": "Su quali dispositivi funziona Whileback?"
     },
     {
-     "a": "In inglese e in altre 32 lingue, tra cui italiano, tedesco, francese, spagnolo, portoghese, olandese, giapponese, coreano e cinese. L’app segue la lingua del tuo dispositivo.",
+     "a": "In inglese e in altre 33 lingue, tra cui italiano, tedesco, francese, spagnolo, portoghese, olandese, giapponese, coreano e cinese. L’app segue la lingua del tuo dispositivo.",
      "q": "In quali lingue è disponibile Whileback?"
     },
     {
@@ -8802,7 +8802,7 @@
      "q": "Is Whileback gratis?"
     },
     {
-     "a": "Nee. De app kent geen reeksen, doelen, scores of dagelijkse streefgetallen, en telt nooit wat je niet deed. Whileback is voor dingen zonder vaste datum, waarbij je wilt weten hoelang het geleden is. Is iets langer geleden dan gebruikelijk, dan staat er ‘Al even verwacht’ op de tegel en wacht die tot je eraan toekomt.",
+     "a": "Nee. De app kent geen reeksen, doelen, scores of dagelijkse streefgetallen, en telt nooit wat je niet deed. Whileback is voor dingen zonder vaste datum, waarbij je wilt weten hoelang het geleden is. Is iets langer geleden dan gebruikelijk, dan staat er ‘Al een tijdje verwacht’ op de tegel en wacht die tot je eraan toekomt.",
      "q": "Is Whileback een habit tracker?"
     },
     {
@@ -8838,11 +8838,11 @@
      "q": "Wat gebeurt er met mijn activiteiten als Pro stopt?"
     },
     {
-     "a": "Op iPhone en iPad met iOS of iPadOS 26.5 of nieuwer, ook op de iPhone Duo, dichtgevouwen of open. Op de iPad krijg je een navigatiekolom en toetscombinaties. Er is geen versie voor Mac, Apple Watch of Android.",
+     "a": "Op iPhone en iPad met iOS of iPadOS 26.5 of nieuwer, ook op de iPhone Duo, dichtgevouwen of open. Op de iPad krijg je een navigatiekolom en toetscombinaties. De iPad-app werkt ook op een Mac met Apple-chip (macOS 26.5 of nieuwer) en op Apple Vision Pro. Een eigen Mac-app is er niet, en ook geen versie voor Apple Watch of Android.",
      "q": "Op welke apparaten werkt Whileback?"
     },
     {
-     "a": "In het Engels en 32 andere talen, waaronder Nederlands, Duits, Frans, Spaans, Italiaans, Portugees, Japans, Koreaans en Chinees. De app volgt de taal van je apparaat.",
+     "a": "In het Engels en 33 andere talen, waaronder Nederlands, Duits, Frans, Spaans, Italiaans, Portugees, Japans, Koreaans en Chinees. De app volgt de taal van je apparaat.",
      "q": "In welke talen is Whileback beschikbaar?"
     },
     {
@@ -10613,11 +10613,11 @@
      "q": "O que acontece aos eventos se o Pro terminar?"
     },
     {
-     "a": "No iPhone e no iPad com iOS ou iPadOS 26.5 ou posterior, incluindo o iPhone Duo, dobrado ou aberto. No iPad há uma barra lateral e atalhos de teclado. Não há versão para Mac, Apple Watch nem Android.",
+     "a": "No iPhone e no iPad com iOS ou iPadOS 26.5 ou posterior, incluindo o iPhone Duo, dobrado ou aberto. No iPad há uma barra lateral e atalhos de teclado. A app para iPad também funciona num Mac com chip da Apple (macOS 26.5 ou posterior) e no Apple Vision Pro. Não há uma app própria para Mac nem versão para Apple Watch ou Android.",
      "q": "Em que dispositivos funciona o Whileback?"
     },
     {
-     "a": "Em inglês e em mais 32 idiomas, entre eles o português, o alemão, o francês, o espanhol, o italiano, o neerlandês, o japonês, o coreano e o chinês. A app segue o idioma do dispositivo.",
+     "a": "Em inglês e em mais 33 idiomas, entre eles o português, o alemão, o francês, o espanhol, o italiano, o neerlandês, o japonês, o coreano e o chinês. A app segue o idioma do dispositivo.",
      "q": "Em que idiomas está o Whileback?"
     },
     {
