@@ -330,8 +330,8 @@ about_heading: "What Shogiful does: shogi play, game analysis, and training"
 
 ratings:
   value: "3.7"
-  count: 21
-  last_synced: "2026-11-25"
+  count: 22
+  last_synced: "2026-12-09"
 related_apps: ["xiangqiful", "chessful"]
 last_updated: 2026-11-13
 ---

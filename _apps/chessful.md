@@ -321,9 +321,9 @@ release:
   last_updated: "2026-11-13"
 
 ratings:
-  value: "4.3"
-  count: 20
-  last_synced: "2026-12-05"
+  value: "4.4"
+  count: 21
+  last_synced: "2026-12-09"
 
 related_journal:
   slug: forty-chess-opponents
