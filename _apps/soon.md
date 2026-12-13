@@ -299,8 +299,8 @@ release:
 
 ratings:
   value: "5.0"
-  count: 3
-  last_synced: "2026-08-01"
+  count: 4
+  last_synced: "2026-12-13"
 # Surface the Plan mode journal post on the app page.
 related_journal:
   slug: how-plan-mode-builds-a-checklist
