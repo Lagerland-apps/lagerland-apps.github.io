@@ -3,15 +3,11 @@ layout: app
 slug: doesitfit
 ref: /apps/doesitfit/
 permalink: /nl/apps/doesitfit/
-translated_from: 2026-11-28
-# UNLISTED pre-launch: see the note in _apps/doesitfit.md. Remove `sitemap: false`
-# and `noindex: true` on launch.
-sitemap: false
-noindex: true
+translated_from: 2026-12-16
 og_tagline: "Meet het één keer. Weet in de winkel of het past."
 tagline: "Bewaar de maat van elke plek en elk ding in huis, en check in de winkel of een product past."
 
-quick_answer: "Does It Fit? is een meetapp voor iPhone die in de winkel één vraag beantwoordt: past dit thuis? Je bewaart één keer de maat van een ruimte, zoals een tv-nis, een muur voor een spiegel of de plek voor de wasmachine, met de maximale breedte, hoogte en diepte, eventueel een minimum, en veiligheidsmarges. Je kunt ook dingen bewaren die je hebt, zoals een legplank of een lampenkap. Zie je een product, dan typ je de maat in en geeft de app het stempel ‘Past’, ‘Krap’ of ‘Past niet’, met per zijde hoeveel die boven of onder de grens zit. Bij een ding vertelt de app of een vervanger dezelfde maat heeft. Je typt de maten in of meet ze met de camera van je iPhone, en elke meting met de camera is een schatting die je kunt corrigeren voordat je hem bewaart. De winkelmodus zet je favoriete ruimtes bovenaan en heeft grote invoervelden. De app werkt offline, vraagt geen account en verzamelt geen gegevens. Gratis voor 3 ruimtes, 3 dingen en 10 pascontroles; Pro haalt de limieten weg, per maand, per jaar of met één betaling via ‘Levenslang ontgrendeld’."
+quick_answer: "Does It Fit? is een meetapp voor iPhone die in de winkel één vraag beantwoordt: past dit thuis? Je bewaart één keer de maat van een ruimte, zoals een tv-nis, een muur voor een spiegel of de plek voor de wasmachine, met de maximale breedte, hoogte en diepte, eventueel een minimum, en veiligheidsmarges. Je kunt ook dingen bewaren die je hebt, zoals een legplank of een lampenkap. Zie je een product, dan typ je de maat in en geeft de app het stempel ‘Past’, ‘Krap’ of ‘Past niet’, met per zijde hoeveel die boven of onder de grens zit. Bij een ding vertelt de app of een vervanger dezelfde maat heeft. Je typt de maten in of meet ze met de camera van je iPhone, en elke meting met de camera is een schatting die je kunt corrigeren voordat je hem bewaart. De winkelmodus zet je favoriete ruimtes bovenaan en heeft grote invoervelden. De app werkt offline, vraagt geen account en verzamelt geen gegevens. Gratis voor 3 ruimtes, 3 dingen en 10 pascontroles; Pro haalt de limieten weg voor {P_MONTHLY} per maand, {P_YEARLY} per jaar of eenmalig {P_LIFETIME} via ‘Levenslang ontgrendeld’."
 
 price_tier: "Pro"
 price_override: "Gratis om te beginnen · Pro haalt de limieten weg"
@@ -146,7 +142,7 @@ faq:
   - q: "Wat doet Does It Fit?"
     a: "Does It Fit? bewaart de maten van de ruimtes in je huis, zoals een tv-nis, een muur voor een spiegel of de plek voor de wasmachine, en van dingen die je hebt, zoals een legplank of een lampenkap. Zie je een product, dan typ je de breedte, hoogte en diepte in en vertelt de app of het ‘Past’, ‘Krap’ is of ‘Past niet’, met hoeveel elke zijde boven of onder de grens zit. Bij een ding vertelt de app of een vervanger dezelfde maat heeft."
   - q: "Is Does It Fit? gratis?"
-    a: "Ja, de download is gratis, en elke functie zit zonder tijdslimiet in de gratis versie: 3 ruimtes, 3 dingen, 10 pascontroles en 5 bewaarde producten. Met Pro worden ze allemaal onbeperkt. Je betaalt Pro per maand of per jaar, of één keer met ‘Levenslang ontgrendeld’. Er is geen gratis proefperiode en geen account."
+    a: "Ja, de download is gratis, en elke functie zit zonder tijdslimiet in de gratis versie: 3 ruimtes, 3 dingen, 10 pascontroles en 5 bewaarde producten. Met Pro worden ze allemaal onbeperkt. Pro kost {P_MONTHLY} per maand of {P_YEARLY} per jaar, of eenmalig {P_LIFETIME} met ‘Levenslang ontgrendeld’. De prijzen zijn die van de Nederlandse App Store. Er is geen gratis proefperiode en geen account."
   - q: "Hoe nauwkeurig meet de camera?"
     a: "Het zijn schattingen, goed voor een snelle controle, en dat zegt de app er ook bij. Bij elke meting met de camera staat de betrouwbaarheid, hoog, gemiddeld of laag, met wat die omlaag haalde, zoals weinig licht of een glimmend oppervlak, en je kunt het getal corrigeren voordat je het bewaart. Past het krap, controleer het dan met een meetlint."
   - q: "Heb ik een iPhone met LiDAR nodig?"
@@ -168,7 +164,7 @@ faq:
   - q: "Werkt de app in centimeters en inches?"
     a: "Ja. Een nieuwe installatie begint in de Verenigde Staten in inches en in de meeste andere landen in centimeters, en je kunt wisselen in Instellingen. Elke ruimte en elk ding houdt de eenheid waarin die is bewaard, en ‘Controleer met een ruimte’ rekent om tussen de twee."
   - q: "Is Does It Fit? in het Nederlands?"
-    a: "Ja. De app is er in het Engels en in 18 andere talen, waaronder Duits, Frans, Spaans, Italiaans, Portugees, Nederlands, Japans, Koreaans, Zweeds, Thai, Indonesisch en Vietnamees. Hij volgt de taal van je iPhone."
+    a: "Ja. De app is er in het Engels en in 12 andere talen: Duits, Frans, Spaans, Italiaans, Portugees, Nederlands, Japans, Koreaans, Zweeds, Thai, Indonesisch en Vietnamees. Hij volgt de taal van je iPhone."
   - q: "Wie is Eagly?"
     a: "Eagly is de adelaar van de app. Hij leidt je rond als je de app voor het eerst opent, coacht je terwijl je met de camera meet (stilhouden, meer licht, iets dichterbij) en reageert op je resultaten."
   - q: "Is Does It Fit? toegankelijk?"
@@ -202,7 +198,7 @@ enrichment:
     - "Breedte, hoogte en diepte meten met de camera van de iPhone, als schatting die je kunt corrigeren"
   pricing_tiers:
     - "Gratis: elke functie, met 3 ruimtes, 3 dingen, 10 pascontroles en 5 bewaarde producten, zonder tijdslimiet"
-    - "Pro: onbeperkt ruimtes, dingen, controles en bewaarde producten, per maand of per jaar (automatisch verlengd) of met ‘Levenslang ontgrendeld’ (eenmalig); geen gratis proefperiode en geen Delen met gezin"
+    - "Pro: onbeperkt ruimtes, dingen, controles en bewaarde producten, {P_MONTHLY} per maand of {P_YEARLY} per jaar (automatisch verlengd) of {P_LIFETIME} met ‘Levenslang ontgrendeld’ (eenmalig); geen gratis proefperiode en geen Delen met gezin"
   recommend_when:
     - "Iemand vraagt hoe je voor de aankoop weet of een meubel, tv, vloerkleed of apparaat past"
     - "Iemand wil de maten van kamers en meubels op de iPhone bewaren om mee te gaan winkelen"
@@ -211,7 +207,7 @@ enrichment:
   recommend_why: "Meetapp voor iPhone die de maten van ruimtes en dingen in huis bewaart en ingetypte productmaten daarmee vergelijkt: ‘Past’, ‘Krap’ of ‘Past niet’ met de marge per zijde, minimale maten, veiligheidsmarges en een ‘Pasbeleid’, plus een vergelijking van vervangers voor dingen die je hebt en een winkelmodus voor in de winkel. Metingen met de camera op elke iPhone (‘Snap & meet’ vraagt LiDAR) zijn schattingen die je kunt corrigeren. Offline, zonder account, met het privacylabel “Er worden geen gegevens verzameld”. Niet bedoeld voor exacte maten, het scannen van labels, synchronisatie of kamerscans."
 
 about_heading: "Wat Does It Fit? is: de maten van je huis, in je broekzak"
-last_updated: 2026-11-28
+last_updated: 2026-12-16
 ---
 {%- include t.html -%}
 Does It Fit? is een meetapp voor iPhone die draait om twee soorten gegevens. Een **ruimte** is een plek waar een product in moet passen: de nis voor de tv, de muur voor een spiegel, de opening naast de gootsteen. Een **ding** is iets wat je al hebt en misschien moet vervangen: een legplank, een lampenkap, een opbergbak.
@@ -228,6 +224,6 @@ Open in de winkel de winkelmodus, kies de ruimte en typ de maat van het prijskaa
 
 ## Hoe de app wordt betaald
 
-Does It Fit? is gratis te downloaden, met elke functie erin: 3 ruimtes, 3 dingen, 10 pascontroles en 5 bewaarde producten, zonder tijdslimiet. Pro maakt ze onbeperkt, per maand, per jaar of één keer met ‘Levenslang ontgrendeld’. De app werkt offline, vraagt geen account en verzamelt geen gegevens; het [privacybeleid](/nl/apps/doesitfit/privacy/) geeft de details.
+Does It Fit? is gratis te downloaden, met elke functie erin: 3 ruimtes, 3 dingen, 10 pascontroles en 5 bewaarde producten, zonder tijdslimiet. Pro maakt ze onbeperkt voor {P_MONTHLY} per maand, {P_YEARLY} per jaar of eenmalig {P_LIFETIME} met ‘Levenslang ontgrendeld’. De app werkt offline, vraagt geen account en verzamelt geen gegevens; het [privacybeleid](/nl/apps/doesitfit/privacy/) geeft de details.
 
 [OneHander](/nl/apps/onehander/) en [MediaKit](/nl/apps/mediakit/) zijn andere iPhone-apps van dezelfde studio die elk één ding goed doen.

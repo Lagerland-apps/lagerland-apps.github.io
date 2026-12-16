@@ -4,42 +4,22 @@ slug: doesitfit
 name: "Does It Fit?"
 tagline: "Save the size of any space or thing at home, then check in the store whether a product fits."
 
-# ── UNLISTED: PRE-LAUNCH ──────────────────────────────────────────────────────
-# Does It Fit? is not released yet. `status` is deliberately NOT "live": every
-# listing on this site filters on `where: "status", "live"` (home, /apps/,
-# llms.txt, llms-full.txt, ai-index.json, ai-sitemap.xml, footer,
-# you-might-like, /lagerland-apps/, the /for/ hubs, the language hubs), so this
-# page exists at its URL and appears nowhere else. `sitemap: false` keeps it
-# out of sitemap.xml and `noindex: true` keeps it out of search results.
-#
-# The URLs are needed before release: the app's Settings and App Store
-# Connect's Privacy Policy URL point to /apps/doesitfit/privacy/, its Support
-# URL is /apps/doesitfit/support/, and App Review opens them.
-#
-# Facts: ~/Downloads/doesitfit/APP_BLUEPRINT.md (§1 to §8, §10). Most §10 claims
-# are still "needs device test" (owner decision 2026-11-28: write them now, the
-# pages stay unlisted, and re-check §10 before launch; ISSUES.md I-0479).
+# Facts: ~/Downloads/doesitfit/APP_BLUEPRINT.md (§1 to §8, §10). Prices, trial,
+# platforms and Family Sharing: MASTER.md via _data/catalog.json (tokens only).
+# Most §10 claims were written before the device tests (owner decision
+# 2026-11-28; ISSUES.md I-0479): if a test fails, remove the claim here and in
+# all six translations.
 # House rules from §8 for every language: camera sizes are always "estimates",
 # never a precision figure; Snap & Measure and Measure on Photo are iPhone Pro
 # (LiDAR) only and for Things only; no OCR or label scanning; no sync or
 # sharing; Fit Check doesn't try turning a product. "Does It Fit?", Eagly and
-# Pro are never translated. Store name: "Does It Fit? Measure".
-# Prices stay out of the prose until the three Pro products are approved (a
-# token for a product the catalog doesn't list would print literally); the
-# plan cards below hide themselves until then.
-# Screenshots: the 8 captioned App Store slides (2026-11-28), 990 px WebP, light
-# mode; per-language sets for de fr es it pt nl ja ko id es-mx pt-br.
-#
-# ON LAUNCH: follow ~/Downloads/githubcode/DOESITFIT-LAUNCH.md (outside the repo).
-status: upcoming
-sitemap: false
-noindex: true
-# Pre-launch only: MASTER.md marks iPhone as pending (⏳); the catalog lists live platforms only.
-# Ignored once the catalog has it (_includes/app-facts.html). Delete on launch.
-prelaunch_platforms: ["iOS"]
-# ──────────────────────────────────────────────────────────────────────────────
+# Pro are never translated. Store name: "Does It Fit? Tape Measure AR".
+# The app is in 13 languages (1.0, App Store 2026-12-15).
+# Screenshots: the 8 captioned App Store slides, 990 px WebP, light mode;
+# per-language sets for de fr es it pt nl ja ko id es-mx pt-br.
+status: live
 
-quick_answer: "Does It Fit? is a measuring app for iPhone that answers one question in the store: will this fit at home? You save the size of a space once, such as a TV niche, a mirror wall, or the gap for the washer, with its maximum width, height, and depth, an optional minimum, and safety margins. You can also save things you own, like a shelf board or a lamp shade. When you find a product, you type its size, and the app stamps Fits, Tight Fit, or Does Not Fit and shows how much each side is over or under. For a thing, it tells you whether a replacement is the same size. You can type sizes or measure them with the iPhone camera, and every camera reading is an estimate you can correct before saving. Store Mode lists your favorite spaces first and has large number fields. The app works offline, needs no account, and collects no data. It's free for 3 spaces, 3 things, and 10 fit checks; Pro removes the limits, monthly, yearly, or with a one-time Lifetime Unlock."
+quick_answer: "Does It Fit? is a measuring app for iPhone that answers one question in the store: will this fit at home? You save the size of a space once, such as a TV niche, a mirror wall, or the gap for the washer, with its maximum width, height, and depth, an optional minimum, and safety margins. You can also save things you own, like a shelf board or a lamp shade. When you find a product, you type its size, and the app stamps Fits, Tight Fit, or Does Not Fit and shows how much each side is over or under. For a thing, it tells you whether a replacement is the same size. You can type sizes or measure them with the iPhone camera, and every camera reading is an estimate you can correct before saving. Store Mode lists your favorite spaces first and has large number fields. The app works offline, needs no account, and collects no data. It's free for 3 spaces, 3 things, and 10 fit checks; Pro removes the limits for {P_MONTHLY} a month, {P_YEARLY} a year, or {P_LIFETIME} once with Lifetime Unlock."
 category: utilities
 
 app_store_url: "https://apps.apple.com/app/id6835022404"
@@ -193,7 +173,7 @@ faq:
   - q: "What does Does It Fit? do?"
     a: "Does It Fit? saves the size of the spaces in your home, like a TV niche, a mirror wall, or the gap for the washer, and of things you own, like a shelf board or a lamp shade. When you find a product, you type its width, height, and depth, and the app tells you whether it Fits, is a Tight Fit, or Does Not Fit, with how much each side is over or under. For a thing, it tells you whether a replacement is the same size."
   - q: "Is Does It Fit? free?"
-    a: "Yes, the download is free, and every feature is in the free version with no time limit: 3 spaces, 3 things, 10 fit checks, and 5 saved products. Pro makes all of them unlimited. You can pay for Pro monthly or yearly, or once with Lifetime Unlock. There is no free trial and no account."
+    a: "Yes, the download is free, and every feature is in the free version with no time limit: 3 spaces, 3 things, 10 fit checks, and 5 saved products. Pro makes all of them unlimited. Pro costs {P_MONTHLY} a month or {P_YEARLY} a year, or {P_LIFETIME} once with Lifetime Unlock. Prices are in USD; the App Store shows your local price. There is no free trial and no account."
   - q: "How accurate are the camera measurements?"
     a: "They're estimates, good for a quick check, and the app says so. Every camera reading shows a High, Medium, or Low confidence rating with what lowered it, such as dim light or a shiny surface, and you can correct the number before saving it. For a tight fit, check with a tape measure."
   - q: "Do I need an iPhone with LiDAR?"
@@ -215,7 +195,7 @@ faq:
   - q: "Does it work in inches and centimeters?"
     a: "Yes. A new install starts in inches in the United States and in centimeters in most other countries, and you can switch in Settings. Each space and thing keeps the unit it was saved in, and Check Against a Space converts between the two."
   - q: "Which languages is Does It Fit? in?"
-    a: "English and 18 more languages, including German, French, Spanish, Italian, Portuguese, Dutch, Japanese, Korean, Swedish, Thai, Indonesian, and Vietnamese. It follows your iPhone's language."
+    a: "English and 12 more languages: German, French, Spanish, Italian, Portuguese, Dutch, Japanese, Korean, Swedish, Thai, Indonesian, and Vietnamese. It follows your iPhone's language."
   - q: "Who is Eagly?"
     a: "Eagly is the app's eagle. He shows you around on first launch, coaches you while you measure with the camera (hold still, more light, a bit closer), and reacts to your results."
   - q: "Is Does It Fit? accessible?"
@@ -252,15 +232,15 @@ support:
   url: "/apps/doesitfit/support/"
 
 release:
-  first_release: "2026-11-28"
-  last_updated: "2026-11-28"
+  first_release: "2026-12-15"
+  last_updated: "2026-12-15"
   version: "1.0"
 
 related_apps: ["onehander", "mediakit", "allpaid"]
 
 show_body: true
 about_heading: "What Does It Fit? is: your home's sizes, in your pocket"
-last_updated: 2026-11-28
+last_updated: 2026-12-16
 ---
 
 Does It Fit? is a measuring app for iPhone built around two kinds of records. A **space** is somewhere a product has to fit: the niche for the TV, the wall for a mirror, the gap next to the sink. A **thing** is something you already own and may need to replace: a shelf board, a lamp shade, a storage bin.
@@ -277,6 +257,6 @@ In the store, open Store Mode, pick the space, and type the size from the produc
 
 ## How it's paid for
 
-Does It Fit? is a free download with every feature included: 3 spaces, 3 things, 10 fit checks, and 5 saved products, with no time limit. Pro makes them unlimited, monthly, yearly, or once with Lifetime Unlock. The app works offline, needs no account, and collects no data; the [privacy policy](/apps/doesitfit/privacy/) has the details.
+Does It Fit? is a free download with every feature included: 3 spaces, 3 things, 10 fit checks, and 5 saved products, with no time limit. Pro makes them unlimited for {P_MONTHLY} a month, {P_YEARLY} a year, or {P_LIFETIME} once with Lifetime Unlock. The app works offline, needs no account, and collects no data; the [privacy policy](/apps/doesitfit/privacy/) has the details.
 
 [OneHander](/apps/onehander/) and [MediaKit](/apps/mediakit/) are other single-purpose iPhone tools from the same studio.

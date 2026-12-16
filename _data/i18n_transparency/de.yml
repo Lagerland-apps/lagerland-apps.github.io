@@ -230,3 +230,12 @@ apps:
     permissions:
       - "Mitteilungen (Abfrage, wenn du die erste Erinnerung einschaltest): eine stille Erinnerung am erwarteten Tag einer Aktivität"
     notes: "PrivacyInfo.xcprivacy in der App und in der Widget-Erweiterung setzt NSPrivacyTracking auf false, ohne Tracking-Domains und ohne erfasste Datentypen, und Apples Angabe im App Store lautet „Keine Daten erfasst“. Es gibt kein Konto und keinen Server von Lagerland."
+  doesitfit:
+    network_calls: "Keine. Die App enthält keinen Netzwerkcode. Käufe wickelt Apple ab."
+    data_leaves_device: "Nichts. Eine Feedback-Mail verlässt das Gerät nur, wenn du sie selbst aus Mail sendest, und der Entwurf zeigt alles, was darin steht."
+    analytics: "Keine."
+    required_reason_apis:
+      - "UserDefaults (CA92.1)"
+    permissions:
+      - "Kamera (optional; Maße eintippen geht immer): Messen mit AR oder mit einer Karte, Fotos von Plätzen und Gegenständen und die Ansicht im Raum. Die Bilder werden auf dem Gerät verarbeitet, und Fotos landen nie in deiner Fotomediathek"
+    notes: "PrivacyInfo.xcprivacy setzt NSPrivacyTracking auf false, ohne Tracking-Domains und ohne erfasste Datentypen, und Apples Angabe im App Store lautet „Keine Daten erfasst“. Es gibt kein Konto und keinen Server von Lagerland."

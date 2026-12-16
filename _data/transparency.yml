@@ -452,3 +452,20 @@ apps:
     permissions:
       - "Notifications (asked when you turn on your first reminder): one silent reminder on an event's expected day"
     notes: "PrivacyInfo.xcprivacy in the app and in the widget extension declares NSPrivacyTracking false with no tracking domains and no collected data types, and Apple's App Store label reads Data Not Collected. There is no account and no Lagerland server."
+
+  - slug: doesitfit
+    manifest_source: source
+    tracking_declared: false
+    tracking_domains: 0
+    third_party_sdks: 0
+    third_party_sdks_list: []
+    account_required: false
+    network_calls: "None. The app has no network code. Apple handles purchases."
+    data_leaves_device: "Nothing. A feedback email leaves only if you send it yourself from Mail, and the draft shows everything in it."
+    analytics: "None."
+    collected_data: []
+    required_reason_apis:
+      - "UserDefaults (CA92.1)"
+    permissions:
+      - "Camera (optional; typing sizes always works): measuring with AR or a card, photos of spaces and things, and the room preview. Frames are processed on the device, and photos are never added to your photo library"
+    notes: "PrivacyInfo.xcprivacy declares NSPrivacyTracking false with no tracking domains and no collected data types, and Apple's App Store label reads Data Not Collected. There is no account and no Lagerland server."

@@ -234,3 +234,12 @@ apps:
     permissions:
       - "Notificações (pedidas ao ativar o primeiro lembrete): um lembrete silencioso no dia previsto de um evento"
     notes: "O PrivacyInfo.xcprivacy, na app e na extensão de widgets, declara NSPrivacyTracking como false, sem domínios de rastreio nem tipos de dados recolhidos, e a etiqueta da App Store indica «Dados não recolhidos». Não há conta nem servidor da Lagerland."
+  doesitfit:
+    network_calls: "Nenhuma. A app não tem código de rede. As compras são geridas pela Apple."
+    data_leaves_device: "Nada. Um e-mail de comentários só sai se for o próprio utilizador a enviá-lo a partir do Mail, e o rascunho mostra tudo o que contém."
+    analytics: "Nenhuma."
+    required_reason_apis:
+      - "UserDefaults (CA92.1)"
+    permissions:
+      - "Câmara (opcional; escrever as medidas funciona sempre): medir com RA ou com um cartão, fotografias de espaços e objetos, e a pré-visualização na divisão. As imagens são processadas no dispositivo e as fotografias nunca são adicionadas à fototeca"
+    notes: "O PrivacyInfo.xcprivacy declara NSPrivacyTracking como false, sem domínios de rastreio nem tipos de dados recolhidos, e a etiqueta da App Store indica «Dados não recolhidos». Não há conta nem servidor da Lagerland."

@@ -234,3 +234,12 @@ apps:
     permissions:
       - "Notifications (demandées quand vous activez votre premier rappel) : un rappel silencieux le jour prévu d’une activité"
     notes: "PrivacyInfo.xcprivacy, dans l’app et dans l’extension de widgets, déclare NSPrivacyTracking à false, sans domaine de suivi et sans type de données collectées, et l’étiquette de l’App Store indique « Données non collectées ». Il n’y a ni compte ni serveur Lagerland."
+  doesitfit:
+    network_calls: "Aucun. L’app ne contient aucun code réseau. Les achats sont gérés par Apple."
+    data_leaves_device: "Rien. Un e-mail de commentaire ne part que si vous l’envoyez vous-même depuis Mail, et le brouillon montre tout ce qu’il contient."
+    analytics: "Aucun."
+    required_reason_apis:
+      - "UserDefaults (CA92.1)"
+    permissions:
+      - "Appareil photo (facultatif ; la saisie des dimensions fonctionne toujours) : mesure en RA ou avec une carte, photos des espaces et des objets, et aperçu dans la pièce. Les images sont traitées sur l’appareil, et les photos ne sont jamais ajoutées à votre photothèque"
+    notes: "PrivacyInfo.xcprivacy déclare NSPrivacyTracking à false, sans domaine de suivi et sans type de données collectées, et l’étiquette de l’App Store indique « Données non collectées ». Il n’y a ni compte ni serveur Lagerland."

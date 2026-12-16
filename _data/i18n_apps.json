@@ -469,7 +469,7 @@
      "q": "Was macht Does It Fit? eigentlich?"
     },
     {
-     "a": "Ja, der Download ist kostenlos, und jede Funktion steckt ohne Zeitlimit in der Gratisversion: 3 Plätze, 3 Gegenstände, 10 Fit-Checks und 5 gespeicherte Produkte. Mit Pro ist all das unbegrenzt. Pro bezahlst du monatlich oder jährlich oder einmal mit der Lifetime-Freischaltung. Eine kostenlose Testphase gibt es nicht, ein Konto auch nicht.",
+     "a": "Ja, der Download ist kostenlos, und jede Funktion steckt ohne Zeitlimit in der Gratisversion: 3 Plätze, 3 Gegenstände, 10 Fit-Checks und 5 gespeicherte Produkte. Mit Pro ist all das unbegrenzt. Pro kostet {P_MONTHLY} im Monat, {P_YEARLY} im Jahr oder einmalig {P_LIFETIME} mit der Lifetime-Freischaltung. Die Preise gelten für den deutschen App Store. Eine kostenlose Testphase gibt es nicht, ein Konto auch nicht.",
      "q": "Ist Does It Fit? kostenlos?"
     },
     {
@@ -513,7 +513,7 @@
      "q": "Funktioniert die App in Zentimetern und Zoll?"
     },
     {
-     "a": "Ja. Die App gibt es auf Englisch und in 18 weiteren Sprachen, darunter Deutsch, Französisch, Spanisch, Italienisch, Portugiesisch, Niederländisch, Japanisch, Koreanisch, Schwedisch, Thailändisch, Indonesisch und Vietnamesisch. Sie richtet sich nach der Sprache deines iPhone.",
+     "a": "Ja. Die App gibt es auf Englisch und in 12 weiteren Sprachen: Deutsch, Französisch, Spanisch, Italienisch, Portugiesisch, Niederländisch, Japanisch, Koreanisch, Schwedisch, Thailändisch, Indonesisch und Vietnamesisch. Sie richtet sich nach der Sprache deines iPhone.",
      "q": "Gibt es Does It Fit? auf Deutsch?"
     },
     {
@@ -2276,7 +2276,7 @@
      "q": "¿Qué hace Does It Fit?"
     },
     {
-     "a": "Sí, la descarga es gratis y todas las funciones están en la versión gratuita, sin límite de tiempo: 3 espacios, 3 objetos, 10 comprobaciones y 5 productos guardados. Pro lo hace todo ilimitado. Puedes pagar Pro cada mes o cada año, o una sola vez con el Desbloqueo de por vida. No hay prueba gratuita ni cuenta.",
+     "a": "Sí, la descarga es gratis y todas las funciones están en la versión gratuita, sin límite de tiempo: 3 espacios, 3 objetos, 10 comprobaciones y 5 productos guardados. Pro lo hace todo ilimitado. Pro cuesta {P_MONTHLY} al mes o {P_YEARLY} al año, o {P_LIFETIME} una sola vez con el Desbloqueo de por vida. Los precios son los del App Store de España. No hay prueba gratuita ni cuenta.",
      "q": "¿Es gratis Does It Fit?"
     },
     {
@@ -2320,7 +2320,7 @@
      "q": "¿Funciona en centímetros y en pulgadas?"
     },
     {
-     "a": "Sí. La app está en inglés y en 18 idiomas más, entre ellos el alemán, el francés, el español, el italiano, el portugués, el neerlandés, el japonés, el coreano, el sueco, el tailandés, el indonesio y el vietnamita. Usa el idioma de tu iPhone.",
+     "a": "Sí. La app está en inglés y en 12 idiomas más: el alemán, el francés, el español, el italiano, el portugués, el neerlandés, el japonés, el coreano, el sueco, el tailandés, el indonesio y el vietnamita. Usa el idioma de tu iPhone.",
      "q": "¿Está Does It Fit? en español?"
     },
     {
@@ -4059,7 +4059,7 @@
      "q": "Que fait Does It Fit? ?"
     },
     {
-     "a": "Oui, le téléchargement est gratuit, et toutes les fonctions sont dans la version gratuite, sans limite de durée : 3 espaces, 3 objets, 10 vérifications et 5 produits enregistrés. Pro les rend tous illimités. Vous pouvez payer Pro au mois ou à l’année, ou une seule fois avec le déblocage à vie. Il n’y a ni essai gratuit ni compte.",
+     "a": "Oui, le téléchargement est gratuit, et toutes les fonctions sont dans la version gratuite, sans limite de durée : 3 espaces, 3 objets, 10 vérifications et 5 produits enregistrés. Pro les rend tous illimités. Pro coûte {P_MONTHLY} par mois ou {P_YEARLY} par an, ou {P_LIFETIME} une seule fois avec le déblocage à vie. Les prix sont ceux de l’App Store français. Il n’y a ni essai gratuit ni compte.",
      "q": "Does It Fit? est-elle gratuite ?"
     },
     {
@@ -4103,7 +4103,7 @@
      "q": "L’app fonctionne-t-elle en centimètres et en pouces ?"
     },
     {
-     "a": "Oui. L’app est disponible en anglais et dans 18 autres langues, dont l’allemand, le français, l’espagnol, l’italien, le portugais, le néerlandais, le japonais, le coréen, le suédois, le thaï, l’indonésien et le vietnamien. Elle suit la langue de votre iPhone.",
+     "a": "Oui. L’app est disponible en anglais et dans 12 autres langues : l’allemand, le français, l’espagnol, l’italien, le portugais, le néerlandais, le japonais, le coréen, le suédois, le thaï, l’indonésien et le vietnamien. Elle suit la langue de votre iPhone.",
      "q": "Does It Fit? existe-t-elle en français ?"
     },
     {
@@ -5842,7 +5842,7 @@
      "q": "Cosa fa Does It Fit?"
     },
     {
-     "a": "Sì, il download è gratuito e ogni funzione è inclusa nella versione gratuita, senza limiti di tempo: 3 spazi, 3 oggetti, 10 verifiche e 5 prodotti salvati. Pro li rende tutti illimitati. Puoi pagare Pro ogni mese o ogni anno, oppure una volta sola con lo Sblocco a vita. Non c’è una prova gratuita e non serve un account.",
+     "a": "Sì, il download è gratuito e ogni funzione è inclusa nella versione gratuita, senza limiti di tempo: 3 spazi, 3 oggetti, 10 verifiche e 5 prodotti salvati. Pro li rende tutti illimitati. Pro costa {P_MONTHLY} al mese o {P_YEARLY} all’anno, oppure {P_LIFETIME} una volta sola con lo Sblocco a vita. I prezzi sono quelli di App Store in Italia. Non c’è una prova gratuita e non serve un account.",
      "q": "Does It Fit? è gratis?"
     },
     {
@@ -5886,7 +5886,7 @@
      "q": "Funziona in pollici e in centimetri?"
     },
     {
-     "a": "In inglese e in altre 18 lingue, tra cui tedesco, francese, spagnolo, italiano, portoghese, olandese, giapponese, coreano, svedese, thailandese, indonesiano e vietnamita. Segue la lingua del tuo iPhone.",
+     "a": "In inglese e in altre 12 lingue: tedesco, francese, spagnolo, italiano, portoghese, olandese, giapponese, coreano, svedese, thailandese, indonesiano e vietnamita. Segue la lingua del tuo iPhone.",
      "q": "In quali lingue è disponibile Does It Fit?"
     },
     {
@@ -7621,7 +7621,7 @@
      "q": "Wat doet Does It Fit?"
     },
     {
-     "a": "Ja, de download is gratis, en elke functie zit zonder tijdslimiet in de gratis versie: 3 ruimtes, 3 dingen, 10 pascontroles en 5 bewaarde producten. Met Pro worden ze allemaal onbeperkt. Je betaalt Pro per maand of per jaar, of één keer met ‘Levenslang ontgrendeld’. Er is geen gratis proefperiode en geen account.",
+     "a": "Ja, de download is gratis, en elke functie zit zonder tijdslimiet in de gratis versie: 3 ruimtes, 3 dingen, 10 pascontroles en 5 bewaarde producten. Met Pro worden ze allemaal onbeperkt. Pro kost {P_MONTHLY} per maand of {P_YEARLY} per jaar, of eenmalig {P_LIFETIME} met ‘Levenslang ontgrendeld’. De prijzen zijn die van de Nederlandse App Store. Er is geen gratis proefperiode en geen account.",
      "q": "Is Does It Fit? gratis?"
     },
     {
@@ -7665,7 +7665,7 @@
      "q": "Werkt de app in centimeters en inches?"
     },
     {
-     "a": "Ja. De app is er in het Engels en in 18 andere talen, waaronder Duits, Frans, Spaans, Italiaans, Portugees, Nederlands, Japans, Koreaans, Zweeds, Thai, Indonesisch en Vietnamees. Hij volgt de taal van je iPhone.",
+     "a": "Ja. De app is er in het Engels en in 12 andere talen: Duits, Frans, Spaans, Italiaans, Portugees, Nederlands, Japans, Koreaans, Zweeds, Thai, Indonesisch en Vietnamees. Hij volgt de taal van je iPhone.",
      "q": "Is Does It Fit? in het Nederlands?"
     },
     {
@@ -9408,7 +9408,7 @@
      "q": "Para que serve o Does It Fit?"
     },
     {
-     "a": "Sim, descarregar é grátis, e todas as funcionalidades estão na versão grátis, sem limite de tempo: 3 espaços, 3 objetos, 10 verificações e 5 produtos guardados. O Pro torna tudo isto ilimitado. Pode pagar o Pro por mês ou por ano, ou uma só vez com o Desbloqueio vitalício. Não há período experimental gratuito nem conta.",
+     "a": "Sim, descarregar é grátis, e todas as funcionalidades estão na versão grátis, sem limite de tempo: 3 espaços, 3 objetos, 10 verificações e 5 produtos guardados. O Pro torna tudo isto ilimitado. O Pro custa {P_MONTHLY} por mês ou {P_YEARLY} por ano, ou {P_LIFETIME} uma só vez com o Desbloqueio vitalício. Os preços são os da App Store de Portugal. Não há período experimental gratuito nem conta.",
      "q": "O Does It Fit? é grátis?"
     },
     {
@@ -9452,7 +9452,7 @@
      "q": "Funciona em centímetros e em polegadas?"
     },
     {
-     "a": "Em inglês e em mais 18 idiomas, entre eles o alemão, o francês, o espanhol, o italiano, o português, o neerlandês, o japonês, o coreano, o sueco, o tailandês, o indonésio e o vietnamita. A app segue o idioma do iPhone.",
+     "a": "Em inglês e em mais 12 idiomas: o alemão, o francês, o espanhol, o italiano, o português, o neerlandês, o japonês, o coreano, o sueco, o tailandês, o indonésio e o vietnamita. A app segue o idioma do iPhone.",
      "q": "Em que idiomas está o Does It Fit?"
     },
     {

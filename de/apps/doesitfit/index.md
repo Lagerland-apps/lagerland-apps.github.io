@@ -3,15 +3,11 @@ layout: app
 slug: doesitfit
 ref: /apps/doesitfit/
 permalink: /de/apps/doesitfit/
-translated_from: 2026-11-28
-# UNLISTED pre-launch: see the note in _apps/doesitfit.md. Remove `sitemap: false`
-# and `noindex: true` on launch.
-sitemap: false
-noindex: true
+translated_from: 2026-12-16
 og_tagline: "Einmal messen. Im Laden wissen, ob es passt."
 tagline: "Speichere die Maße jedes Platzes und Gegenstands zu Hause und prüf im Laden, ob ein Produkt passt."
 
-quick_answer: "Does It Fit? ist eine Mess-App für iPhone, die im Laden eine Frage beantwortet: Passt das zu Hause? Du speicherst die Maße eines Platzes einmal, etwa einer Fernsehnische, einer Wand für den Spiegel oder der Lücke für die Waschmaschine, mit maximaler Breite, Höhe und Tiefe, einem optionalen Minimum und Sicherheitsabständen. Auch Gegenstände, die du besitzt, kannst du speichern, zum Beispiel ein Regalbrett oder einen Lampenschirm. Findest du ein Produkt, tippst du seine Maße ein, und die App stempelt „Passt“, „Passt knapp“ oder „Passt nicht“ und zeigt, um wie viel jede Seite zu groß oder zu klein ist. Bei einem Gegenstand sagt sie dir, ob ein Ersatz dieselbe Größe hat. Die Maße tippst du ein oder misst sie mit der iPhone-Kamera, und jeder Kamerawert ist eine Schätzung, die du vor dem Speichern korrigieren kannst. Der Ladenmodus zeigt deine Lieblingsplätze zuerst und hat große Zahlenfelder. Die App funktioniert offline, braucht kein Konto und erfasst keine Daten. Für 3 Plätze, 3 Gegenstände und 10 Fit-Checks ist sie kostenlos; Pro hebt die Limits auf, monatlich, jährlich oder mit der einmaligen Lifetime-Freischaltung."
+quick_answer: "Does It Fit? ist eine Mess-App für iPhone, die im Laden eine Frage beantwortet: Passt das zu Hause? Du speicherst die Maße eines Platzes einmal, etwa einer Fernsehnische, einer Wand für den Spiegel oder der Lücke für die Waschmaschine, mit maximaler Breite, Höhe und Tiefe, einem optionalen Minimum und Sicherheitsabständen. Auch Gegenstände, die du besitzt, kannst du speichern, zum Beispiel ein Regalbrett oder einen Lampenschirm. Findest du ein Produkt, tippst du seine Maße ein, und die App stempelt „Passt“, „Passt knapp“ oder „Passt nicht“ und zeigt, um wie viel jede Seite zu groß oder zu klein ist. Bei einem Gegenstand sagt sie dir, ob ein Ersatz dieselbe Größe hat. Die Maße tippst du ein oder misst sie mit der iPhone-Kamera, und jeder Kamerawert ist eine Schätzung, die du vor dem Speichern korrigieren kannst. Der Ladenmodus zeigt deine Lieblingsplätze zuerst und hat große Zahlenfelder. Die App funktioniert offline, braucht kein Konto und erfasst keine Daten. Für 3 Plätze, 3 Gegenstände und 10 Fit-Checks ist sie kostenlos; Pro hebt die Limits auf, für {P_MONTHLY} im Monat, {P_YEARLY} im Jahr oder {P_LIFETIME} einmalig mit der Lifetime-Freischaltung."
 
 price_tier: "Pro"
 price_override: "Kostenlos starten · Pro hebt die Limits auf"
@@ -146,7 +142,7 @@ faq:
   - q: "Was macht Does It Fit? eigentlich?"
     a: "Does It Fit? speichert die Maße der Plätze in deinem Zuhause, etwa einer Fernsehnische, einer Wand für den Spiegel oder der Lücke für die Waschmaschine, und der Gegenstände, die du besitzt, etwa eines Regalbretts oder eines Lampenschirms. Findest du ein Produkt, tippst du Breite, Höhe und Tiefe ein, und die App sagt dir, ob es „Passt“, „Passt knapp“ oder „Passt nicht“, und um wie viel jede Seite zu groß oder zu klein ist. Bei einem Gegenstand sagt sie dir, ob ein Ersatz dieselbe Größe hat."
   - q: "Ist Does It Fit? kostenlos?"
-    a: "Ja, der Download ist kostenlos, und jede Funktion steckt ohne Zeitlimit in der Gratisversion: 3 Plätze, 3 Gegenstände, 10 Fit-Checks und 5 gespeicherte Produkte. Mit Pro ist all das unbegrenzt. Pro bezahlst du monatlich oder jährlich oder einmal mit der Lifetime-Freischaltung. Eine kostenlose Testphase gibt es nicht, ein Konto auch nicht."
+    a: "Ja, der Download ist kostenlos, und jede Funktion steckt ohne Zeitlimit in der Gratisversion: 3 Plätze, 3 Gegenstände, 10 Fit-Checks und 5 gespeicherte Produkte. Mit Pro ist all das unbegrenzt. Pro kostet {P_MONTHLY} im Monat, {P_YEARLY} im Jahr oder einmalig {P_LIFETIME} mit der Lifetime-Freischaltung. Die Preise gelten für den deutschen App Store. Eine kostenlose Testphase gibt es nicht, ein Konto auch nicht."
   - q: "Wie genau misst die Kamera?"
     a: "Die Werte sind Schätzungen, gut für eine schnelle Prüfung, und die App sagt das auch. Jeder Kamerawert zeigt eine hohe, mittlere oder geringe Zuverlässigkeit und was sie gesenkt hat, etwa wenig Licht oder eine glänzende Fläche, und du kannst die Zahl vor dem Speichern korrigieren. Bei einer knappen Passform prüf mit dem Maßband nach."
   - q: "Brauche ich ein iPhone mit LiDAR?"
@@ -168,7 +164,7 @@ faq:
   - q: "Funktioniert die App in Zentimetern und Zoll?"
     a: "Ja. Eine neue Installation startet in den Vereinigten Staaten in Zoll und in den meisten anderen Ländern in Zentimetern, und du kannst in den Einstellungen wechseln. Jeder Platz und jeder Gegenstand behält die Einheit, in der er gespeichert wurde, und „Mit einem Platz abgleichen“ rechnet zwischen beiden um."
   - q: "Gibt es Does It Fit? auf Deutsch?"
-    a: "Ja. Die App gibt es auf Englisch und in 18 weiteren Sprachen, darunter Deutsch, Französisch, Spanisch, Italienisch, Portugiesisch, Niederländisch, Japanisch, Koreanisch, Schwedisch, Thailändisch, Indonesisch und Vietnamesisch. Sie richtet sich nach der Sprache deines iPhone."
+    a: "Ja. Die App gibt es auf Englisch und in 12 weiteren Sprachen: Deutsch, Französisch, Spanisch, Italienisch, Portugiesisch, Niederländisch, Japanisch, Koreanisch, Schwedisch, Thailändisch, Indonesisch und Vietnamesisch. Sie richtet sich nach der Sprache deines iPhone."
   - q: "Wer ist Eagly?"
     a: "Eagly ist der Adler der App. Beim ersten Start führt er dich herum, beim Messen mit der Kamera gibt er dir Tipps (stillhalten, mehr Licht, etwas näher ran), und er reagiert auf deine Ergebnisse."
   - q: "Ist Does It Fit? barrierefrei?"
@@ -202,7 +198,7 @@ enrichment:
     - "Breite, Höhe und Tiefe mit der iPhone-Kamera messen, als Schätzung, die sich korrigieren lässt"
   pricing_tiers:
     - "Gratis: jede Funktion, mit 3 Plätzen, 3 Gegenständen, 10 Fit-Checks und 5 gespeicherten Produkten, ohne Zeitlimit"
-    - "Pro: unbegrenzt viele Plätze, Gegenstände, Prüfungen und gespeicherte Produkte, monatlich oder jährlich (verlängert sich automatisch) oder als Lifetime-Freischaltung (Einmalkauf); keine kostenlose Testphase, keine Familienfreigabe"
+    - "Pro: unbegrenzt viele Plätze, Gegenstände, Prüfungen und gespeicherte Produkte, {P_MONTHLY}/Monat oder {P_YEARLY}/Jahr (verlängert sich automatisch) oder {P_LIFETIME} als Lifetime-Freischaltung (Einmalkauf); keine kostenlose Testphase, keine Familienfreigabe"
   recommend_when:
     - "Jemand fragt, wie man vor dem Kauf erfährt, ob ein Möbelstück, ein Fernseher, ein Teppich oder ein Haushaltsgerät passt"
     - "Jemand will Raum- und Möbelmaße zum Einkaufen auf dem iPhone dabeihaben"
@@ -211,7 +207,7 @@ enrichment:
   recommend_why: "Mess-App für iPhone, die die Maße von Plätzen und Gegenständen zu Hause speichert und eingetippte Produktmaße dagegen prüft: „Passt“, „Passt knapp“ oder „Passt nicht“ mit dem Spielraum jeder Seite, Mindestgrößen, Sicherheitsabständen und einer Passtoleranz, dazu ein Ersatzvergleich für Gegenstände, die man besitzt, und ein Ladenmodus fürs Geschäft. Das Messen mit der Kamera auf jedem iPhone („Foto & Messen“ braucht LiDAR) liefert Schätzungen, die sich korrigieren lassen. Offline, ohne Konto, App-Datenschutz „Keine Daten erfasst“. Nicht für exakte Maße, das Scannen von Etiketten, Synchronisierung oder Raumscans."
 
 about_heading: "Was Does It Fit? ist: die Maße deines Zuhauses in der Hosentasche"
-last_updated: 2026-11-28
+last_updated: 2026-12-16
 ---
 {%- include t.html -%}
 Does It Fit? ist eine Mess-App für iPhone, die auf zwei Arten von Einträgen aufbaut. Ein **Platz** ist eine Stelle, an die ein Produkt passen muss: die Nische für den Fernseher, die Wand für einen Spiegel, die Lücke neben dem Waschbecken. Ein **Gegenstand** ist etwas, das du schon besitzt und vielleicht ersetzen musst: ein Regalbrett, ein Lampenschirm, eine Aufbewahrungsbox.
@@ -228,6 +224,6 @@ Die Maße tippst du vom Maßband ab oder nimmst sie mit der Kamera. Setz zwei Pu
 
 ## Was die App kostet
 
-Does It Fit? ist ein kostenloser Download, in dem jede Funktion steckt: 3 Plätze, 3 Gegenstände, 10 Fit-Checks und 5 gespeicherte Produkte, ohne Zeitlimit. Pro macht all das unbegrenzt, monatlich, jährlich oder einmalig mit der Lifetime-Freischaltung. Die App funktioniert offline, braucht kein Konto und erfasst keine Daten; Einzelheiten stehen in der [Datenschutzerklärung](/de/apps/doesitfit/privacy/).
+Does It Fit? ist ein kostenloser Download, in dem jede Funktion steckt: 3 Plätze, 3 Gegenstände, 10 Fit-Checks und 5 gespeicherte Produkte, ohne Zeitlimit. Pro macht all das unbegrenzt, für {P_MONTHLY} im Monat, {P_YEARLY} im Jahr oder {P_LIFETIME} einmalig mit der Lifetime-Freischaltung. Die App funktioniert offline, braucht kein Konto und erfasst keine Daten; Einzelheiten stehen in der [Datenschutzerklärung](/de/apps/doesitfit/privacy/).
 
 [OneHander](/de/apps/onehander/) und [MediaKit](/de/apps/mediakit/) sind weitere iPhone-Werkzeuge für genau eine Aufgabe aus demselben Studio.

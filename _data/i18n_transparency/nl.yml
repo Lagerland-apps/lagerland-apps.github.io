@@ -234,3 +234,12 @@ apps:
     permissions:
       - "Meldingen (gevraagd als je je eerste herinnering aanzet): één stille herinnering op de verwachte dag van een activiteit"
     notes: "PrivacyInfo.xcprivacy in de app en in de widgetextensie zet NSPrivacyTracking op false, zonder trackingdomeinen en zonder verzamelde gegevenstypen, en het privacylabel in de App Store zegt ‘Er worden geen gegevens verzameld’. Er is geen account en geen server van Lagerland."
+  doesitfit:
+    network_calls: "Geen. De app bevat geen netwerkcode. Aankopen worden door Apple afgehandeld."
+    data_leaves_device: "Niets. Een feedbackmail gaat alleen weg als je die zelf vanuit Mail verstuurt, en het concept laat alles zien wat erin staat."
+    analytics: "Geen."
+    required_reason_apis:
+      - "UserDefaults (CA92.1)"
+    permissions:
+      - "Camera (optioneel; maten intypen werkt altijd): meten met AR of met een kaart, foto’s van ruimtes en dingen, en de weergave in je kamer. Beelden worden op het apparaat verwerkt, en foto’s komen nooit in je fotobibliotheek"
+    notes: "PrivacyInfo.xcprivacy zet NSPrivacyTracking op false, zonder trackingdomeinen en zonder verzamelde gegevenstypen, en het privacylabel in de App Store zegt ‘Er worden geen gegevens verzameld’. Er is geen account en geen server van Lagerland."
