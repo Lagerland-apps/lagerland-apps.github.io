@@ -604,6 +604,79 @@
    "tagline": "Sperr ablenkende Apps, bis du sie dir mit Schritten verdient hast.",
    "url": "/de/apps/earnlock/"
   },
+  "goful": {
+   "faq": [
+    {
+     "a": "Goful ist eine Go-App für iPhone, iPad und Mac, die einem Kreislauf folgt: spielen, herausfinden, warum du verloren hast, und genau daran trainieren. Du spielst gegen 40 Computergegner von 25 Kyu bis 5 Dan, die Engine KataGo wertet jede Partie auf deinem Gerät aus und bewertet jeden Zug in Punkten, und die gefundenen Fehler werden zu Aufgaben in deinem täglichen Training. Dazu kommen 79 Lektionen, klassische Leben-und-Tod-Aufgaben und sieben Sets aus Brett und Steinen. Die App funktioniert offline, ohne Konto und ohne Werbung.",
+     "q": "Was ist Goful?"
+    },
+    {
+     "a": "Ja. Go ist der aus dem Japanischen stammende Name, unter dem das Spiel auch im Deutschen bekannt ist; auf Chinesisch heißt es Weiqi, auf Koreanisch Baduk. Schwarz und Weiß setzen abwechselnd Steine auf die Schnittpunkte eines Rasters, meist 19×19, und wer mehr Gebiet umschließt, gewinnt. Goful spielt es auf Brettern mit 9×9, 13×13 und 19×19, nach japanischen oder chinesischen Regeln.",
+     "q": "Ist Go dasselbe Spiel wie Baduk und Weiqi?"
+    },
+    {
+     "a": "Ja. Bist du neu im Go, siehst du beim ersten Start, wie die Schlagregel auf dem Brett funktioniert, und schlägst danach selbst einen Stein. Der Lernpfad „Grundlagen“ beginnt beim ersten Stein, und die Gegnerleiter fängt bei 25 Kyu an. Spielst du schon, überspringt die Einführung die Regeln, und der Einstufungstest gibt dir einen Startrang.",
+     "q": "Eignet sich Goful für absolute Anfänger?"
+    },
+    {
+     "a": "KataGo, eine starke Open-Source-Engine für Go, mit ihrem offiziellen neuronalen Netz. Beides ist in die App eingebaut und läuft vollständig auf deinem Gerät, die Auswertung braucht also keine Cloud und kein Konto. Goful macht aus den Ergebnissen von KataGo Züge, die in Punkten bewertet sind, und Fehler, die mit Go-Begriffen benannt sind. KataGo steht unter der MIT-Lizenz, und unter Einstellungen › Danksagungen findest du die Lizenzhinweise.",
+     "q": "Welche Engine nutzt Goful?"
+    },
+    {
+     "a": "Es gibt 40 Gegner auf acht Stufen, mit Rängen von 25 Kyu bis 5 Dan. Jeder Gegner ist KataGo, abgeschwächt nach seinem eigenen Rang und Spielstil. Die Ränge sind Gofuls eigene Bezeichnungen, weder an menschliche Ränge angeglichen noch an Spielern mit Wertung gemessen. Zwei Gegner sind von Anfang an offen, und besiegst du einen zweimal, öffnet sich der nächste. Alle 40 sind kostenlos und unbegrenzt spielbar.",
+     "q": "Wie stark sind die Gegner?"
+    },
+    {
+     "a": "Nein. Goful ist eine Einzelspieler-App ohne Konten, Server oder Online-Partien. Die App soll dich zwischen den Partien besser machen, die du mit Menschen spielst, ob im Verein oder online.",
+     "q": "Kann ich gegen andere Menschen spielen?"
+    },
+    {
+     "a": "Ja. Partien, Engine, Auswertungen, Lektionen, Training und Fortschritt laufen auf deinem Gerät. Eine Verbindung brauchst du nur für das, was Apple abwickelt: Premium kaufen oder wiederherstellen und Game Center, falls du es nutzt. Ein bezahltes Premium bleibt 7 Tage lang auch ohne Verbindung aktiv.",
+     "q": "Funktioniert Goful offline?"
+    },
+    {
+     "a": "Goful ist kostenlos zu laden, und die kostenlose Version hat kein Zeitlimit: unbegrenzt viele Partien gegen alle 40 Gegner, jedes Set aus Brett und Steinen, jede Lektion außer dem Lernpfad „Fortgeschritten“, das Vorgabe-Dojo und der Einstufungstest, 2 Partieauswertungen am Tag in der schnellen Tiefe, 3 Trainingsaufgaben am Tag, 2 Coach-Hinweise am Tag und der Fortschrittsverlauf der letzten 7 Tage. Goful Premium hebt die Tageslimits auf, wertet in voller Tiefe aus und bringt die Lektionen aus „Fortgeschritten“, jede Schlagübung und deinen ganzen Verlauf. Premium gibt es als Monatlich oder Jährlich, bei einem neuen Abo jeweils mit kostenloser Testphase, oder als Lebenslang, und alle drei unterstützen die Familienfreigabe. Werbung gibt es in keiner der beiden Versionen.",
+     "q": "Ist Goful kostenlos? Was bringt Premium?"
+    },
+    {
+     "a": "Dein Rang ergibt sich aus deinen Ergebnissen gegen Gofuls Gegner, berechnet mit der Wertungsformel der EGF anhand ihrer Kyu- und Dan-Bezeichnungen. Solange du noch nicht genug gespielt hast, kommt er aus dem Einstufungstest: zwölf Stellungen ohne Hinweise, umgerechnet in einen Rang zwischen 25 Kyu und 1 Dan. Beides sind Gofuls eigene Schätzungen und nicht an Spielern mit Wertung geeicht. Sieh den Rang also als Maß für deinen Fortschritt, nicht als offizielle Einstufung.",
+     "q": "Wie bestimmt Goful meinen Rang?"
+    },
+    {
+     "a": "Aus gemeinfreien Quellen: Go-Klassikern wie dem Xuanxuan Qijing und dem Igo Hatsuyōron, Arthur Smiths „The Game of Go“ (1908), dem Go-Klassiker in dreizehn Kapiteln und den Zehn Geboten des Go. Jede Aufgabe behält die Lösung des Buches und wurde mit KataGo geprüft, und in die App kommen nur Aufgaben, die diese Prüfungen bestehen. Unter Einstellungen › Danksagungen ist jede Quelle genannt.",
+     "q": "Woher stammen die Leben-und-Tod-Aufgaben und die Lektionen?"
+    },
+    {
+     "a": "Nein. Goful wertet die Partien aus, die du in der App gegen ihre Gegner spielst. Auf dem Mac und auf einem iPad mit Tastatur kannst du eine Partie als SGF kopieren und in einem anderen Programm öffnen.",
+     "q": "Kann ich Partien auswerten, die ich anderswo gespielt habe?"
+    },
+    {
+     "a": "Drei freiwillige Möglichkeiten, die App zu unterstützen: „Ein Kaffee“, „Unterstützer“ und „Großes Dankeschön“. Damit schaltest du nichts frei, denn Premium enthält bereits jede Funktion. Es sind Einmalkäufe, die Apple abwickelt.",
+     "q": "Was sind die Trinkgelder in den Einstellungen?"
+    },
+    {
+     "a": "Nein. Deine Partien, Auswertungen und dein Trainingsfortschritt bleiben auf dem Gerät, das du benutzt, und es gibt kein Konto und keinen Server, über die sie sich synchronisieren könnten. Ein einziger Premium-Kauf gilt dagegen mit demselben Apple Account auf iPhone, iPad und Mac; auf einem weiteren Gerät tippst du auf „Käufe wiederherstellen“, um ihn freizuschalten.",
+     "q": "Synchronisiert sich mein Fortschritt zwischen iPhone, iPad und Mac?"
+    },
+    {
+     "a": "Ja, kostenlos. Zur Wahl stehen sieben Sets, gestaltet in Blender: Honinbo, Jadepavillon, Hanok, Nacht in Kyoto, Gletscher, Himmlisch und Sumi-e. Jedes gibt es in 2D und 3D, und während einer Partie kannst du zwischen dem flachen Brett und dem 3D-Brett wechseln. In den Einstellungen gibt es außerdem Steine mit hohem Kontrast, Koordinaten, Zugnummern, eine Markierung des letzten Zuges und die Option, jeden Zug zu bestätigen.",
+     "q": "Kann ich Brett und Steine ändern?"
+    },
+    {
+     "a": "Nur wenn du willst. Die Anmeldung wird in den Einstellungen angeboten und nie erzwungen. Deine Ergebnisse fließen in 56 Erfolge und 8 Bestenlisten ein: Wertung, beste und wöchentliche Genauigkeit, Siegesserie, besiegte Gegner, Trainingsserie, gelöste Aufgaben und Gesamtstärke. Nichts in der App hängt von Game Center ab.",
+     "q": "Nutzt Goful Game Center?"
+    },
+    {
+     "a": "Ja. Deutsch ist eine der 39 Sprachen der App: Englisch, Arabisch, Katalanisch, Chinesisch (vereinfacht und traditionell), Kroatisch, Tschechisch, Dänisch, Niederländisch, Finnisch, Französisch, Deutsch, Griechisch, Hebräisch, Hindi, Ungarisch, Indonesisch, Italienisch, Japanisch, Koreanisch, Malaiisch, Norwegisch, Polnisch, Portugiesisch, Rumänisch, Russisch, Slowakisch, Spanisch, Schwedisch, Thai, Türkisch, Ukrainisch und Vietnamesisch, dazu regionale Fassungen von Englisch, Französisch, Portugiesisch und Spanisch. Japanisch, Koreanisch und Chinesisch verwenden ihre eigenen Go-Begriffe; die übrigen Sprachen, Deutsch eingeschlossen, behalten die japanischen Begriffe wie Atari, Sente und Joseki.",
+     "q": "Gibt es Goful auf Deutsch?"
+    }
+   ],
+   "seo": {
+    "description": "Go (Baduk, Weiqi) gegen 40 KI-Gegner spielen, dann zeigt dir KataGo, wo du Punkte verloren hast. Aus Fehlern werden Aufgaben. iPhone, iPad und Mac."
+   },
+   "tagline": "Spiel Go gegen 40 Gegner, sieh, wo du Punkte verloren hast, und trainiere mit deinen eigenen Fehlern.",
+   "url": "/de/apps/goful/"
+  },
   "gymlogger-x": {
    "faq": [
     {
@@ -2407,6 +2480,79 @@
    "tagline": "Bloquea las apps que te distraen hasta que te las hayas ganado caminando.",
    "url": "/es/apps/earnlock/"
   },
+  "goful": {
+   "faq": [
+    {
+     "a": "Goful es una app de Go para iPhone, iPad y Mac que gira en torno a un ciclo: jugar, descubrir por qué has perdido y entrenar justo eso. Juegas contra 40 rivales con IA de 25 kyu a 5 dan, el motor KataGo revisa cada partida en tu dispositivo y mide cada jugada en puntos, y los errores que encuentra se convierten en problemas de tu entrenamiento diario. También tiene 79 lecciones, problemas clásicos de vida y muerte y siete conjuntos de tablero y piedras. Funciona sin conexión, sin cuenta y sin anuncios.",
+     "q": "¿Qué es Goful?"
+    },
+    {
+     "a": "Sí. Go es el nombre de origen japonés que se usa en español, igual que en inglés; en chino el juego se llama weiqi y en coreano, baduk. Dos jugadores colocan piedras negras y blancas en las intersecciones de una cuadrícula, normalmente de 19×19, y gana quien rodea más territorio. Goful lo juega en tableros de 9×9, 13×13 y 19×19, con reglas japonesas o chinas.",
+     "q": "¿El Go es el mismo juego que el baduk y el weiqi?"
+    },
+    {
+     "a": "Sí. La primera vez que abres la app, si nunca has jugado, ves la regla de captura representada en el tablero y después haces tú una captura. El itinerario Fundamentos empieza desde la primera piedra, y la escalera de rivales arranca en 25 kyu. Si ya juegas, la introducción se salta las reglas y la Evaluación de nivel te da un nivel inicial.",
+     "q": "¿Sirve Goful para quien empieza de cero?"
+    },
+    {
+     "a": "KataGo, un potente motor de Go de código abierto, con su red neuronal oficial. Los dos están integrados en la app y funcionan por completo en tu dispositivo, así que las revisiones no necesitan ni nube ni cuenta. Goful convierte la salida de KataGo en jugadas puntuadas en puntos y en errores nombrados con el vocabulario del Go. KataGo tiene licencia MIT, y Ajustes > Agradecimientos muestra sus avisos de licencia.",
+     "q": "¿Qué motor usa Goful?"
+    },
+    {
+     "a": "Hay 40 rivales en ocho categorías, etiquetados de 25 kyu a 5 dan. Cada uno es KataGo debilitado según su propio nivel y su estilo de juego. Los niveles son etiquetas propias de Goful: no se han equiparado con niveles humanos ni medido frente a jugadores con clasificación. Al principio hay dos rivales abiertos, y vencer dos veces a uno abre el siguiente. Los 40 son gratis, con partidas ilimitadas.",
+     "q": "¿Qué nivel tienen los rivales?"
+    },
+    {
+     "a": "No. Goful es una app para un solo jugador y no tiene cuentas, servidores ni partidas en línea. Está pensada para que mejores entre las partidas que juegas con otras personas, en un club o en línea.",
+     "q": "¿Puedo jugar contra otras personas?"
+    },
+    {
+     "a": "Sí. Partidas, motor, revisiones, lecciones, entrenamiento y progreso funcionan en tu dispositivo. Solo hace falta conexión para lo que gestiona Apple: comprar o restaurar Premium, y Game Center si lo usas. Un Premium de pago sigue activo 7 días sin conexión.",
+     "q": "¿Funciona Goful sin conexión?"
+    },
+    {
+     "a": "Goful se descarga gratis y la versión gratuita no tiene límite de tiempo: partidas ilimitadas contra los 40 rivales, todos los conjuntos de tablero, todas las lecciones menos las del itinerario Avanzado, el Dojo de handicap y la Evaluación de nivel, 2 revisiones de partida al día en análisis rápido, 3 problemas de entrenamiento al día, 2 pistas del entrenador al día y los últimos 7 días de historial de progreso. Goful Premium quita los límites diarios, hace las revisiones a máxima profundidad y añade las lecciones avanzadas, todos los ejercicios de captura y todo tu historial. Puedes elegir Mensual o Anual, cada uno con una prueba gratuita para los nuevos suscriptores, o De por vida, y las tres opciones admiten En familia. No hay anuncios en ninguna de las dos versiones.",
+     "q": "¿Es gratis Goful? ¿Qué añade Premium?"
+    },
+    {
+     "a": "Tu nivel sale de tus resultados contra los rivales de Goful, con la fórmula de puntuación de la EGF aplicada a sus etiquetas de kyu y dan. Mientras no has jugado lo suficiente, sale de la Evaluación de nivel: doce posiciones que respondes sin pistas y que dan un nivel de 25 kyu a 1 dan. Las dos son estimaciones propias de Goful y no están calibradas con jugadores con clasificación, así que toma el nivel como una forma de seguir tu progreso, no como un grado oficial.",
+     "q": "¿Cómo calcula Goful mi nivel?"
+    },
+    {
+     "a": "De fuentes de dominio público: clásicos del Go como el Xuanxuan Qijing y el Igo Hatsuyōron, The Game of Go de Arthur Smith (1908), el Clásico del weiqi en trece capítulos y los Diez Preceptos del Go. Cada problema conserva la respuesta del propio libro y se comprobó con KataGo, y solo se incluyen los problemas que superan las comprobaciones. Ajustes > Agradecimientos cita cada fuente.",
+     "q": "¿De dónde salen los problemas de vida y muerte y las lecciones?"
+    },
+    {
+     "a": "No. Goful revisa las partidas que juegas en la app contra sus rivales. En el Mac, y en un iPad con teclado, puedes copiar una partida como SGF para abrirla en otro programa.",
+     "q": "¿Puedo revisar partidas que he jugado en otro sitio?"
+    },
+    {
+     "a": "Tres formas opcionales de apoyar la app: «Un café», Colaborador y «Muchas gracias». No desbloquean nada, porque Premium ya incluye todas las funciones. Son compras únicas que gestiona Apple.",
+     "q": "¿Qué son las propinas de Ajustes?"
+    },
+    {
+     "a": "No. Tus partidas, revisiones y progreso de entrenamiento se quedan en el dispositivo que usas, y no hay cuenta ni servidor con el que sincronizarlos. Eso sí, una compra de Premium cubre iPhone, iPad y Mac con la misma cuenta de Apple; en otro dispositivo, usa «Restaurar compras» para desbloquearlo.",
+     "q": "¿Se sincroniza mi progreso entre iPhone, iPad y Mac?"
+    },
+    {
+     "a": "Sí, y gratis. Elige entre siete conjuntos creados con Blender: Honinbo, Pabellón de Jade, Hanok, Noche de Kioto, Glaciar, Celestial y Sumi-e. Cada uno está en 2D y en 3D, y puedes pasar del tablero plano al 3D en mitad de una partida. En Ajustes también hay piedras de alto contraste, coordenadas, números de jugada, una marca de la última jugada y la opción de confirmar cada jugada.",
+     "q": "¿Puedo cambiar el tablero y las piedras?"
+    },
+    {
+     "a": "Solo si tú quieres. Puedes iniciar sesión desde Ajustes y nunca es obligatorio. Tus resultados alimentan 56 logros y 8 clasificaciones: puntuación, mejor precisión y precisión semanal, racha de victorias, rivales derrotados, racha de entrenamiento, problemas resueltos y habilidad global. Nada en la app depende de Game Center.",
+     "q": "¿Usa Goful Game Center?"
+    },
+    {
+     "a": "En 39: inglés, árabe, catalán, chino (simplificado y tradicional), croata, checo, danés, neerlandés, finés, francés, alemán, griego, hebreo, hindi, húngaro, indonesio, italiano, japonés, coreano, malayo, noruego, polaco, portugués, rumano, ruso, eslovaco, español, sueco, tailandés, turco, ucraniano y vietnamita, con versiones regionales del inglés, el francés, el portugués y el español. El japonés, el coreano y el chino usan sus propios términos de Go; los demás idiomas mantienen los términos japoneses, como atari, sente y joseki.",
+     "q": "¿En qué idiomas está Goful?"
+    }
+   ],
+   "seo": {
+    "description": "Juega al Go (baduk, weiqi) contra 40 rivales con IA y mira con KataGo dónde has perdido puntos. Tus errores vuelven como problemas. iPhone, iPad y Mac."
+   },
+   "tagline": "Juega al Go contra 40 rivales, mira dónde has perdido puntos y entrena con tus propios errores.",
+   "url": "/es/apps/goful/"
+  },
   "gymlogger-x": {
    "faq": [
     {
@@ -4189,6 +4335,83 @@
    },
    "tagline": "Bloquez les apps qui vous distraient jusqu’à ce que vous les ayez gagnées en marchant.",
    "url": "/fr/apps/earnlock/"
+  },
+  "goful": {
+   "faq": [
+    {
+     "a": "Goful est une application de jeu de go pour iPhone, iPad et Mac, construite autour d’une boucle : jouer, comprendre pourquoi vous avez perdu, puis vous entraîner sur ce point. Vous affrontez 40 adversaires IA de 25 kyu à 5 dan, le moteur KataGo analyse chaque partie sur votre appareil et note chaque coup en points, et les erreurs qu’il trouve deviennent des problèmes dans votre entraînement du jour. L’app propose aussi 79 leçons, des problèmes de vie et mort classiques et sept ensembles de goban et de pierres. Elle fonctionne hors ligne, sans compte ni publicité.",
+     "q": "Qu’est-ce que Goful ?"
+    },
+    {
+     "a": "Oui. Go est le nom d’origine japonaise, employé en français comme en anglais ; le jeu s’appelle weiqi en chinois et baduk en coréen. Deux joueurs posent des pierres noires et blanches sur les intersections d’une grille, généralement de 19×19, et celui qui entoure le plus de territoire gagne. Goful le propose sur des gobans de 9×9, 13×13 et 19×19, avec les règles japonaises ou chinoises.",
+     "q": "Le go, le baduk et le weiqi sont-ils le même jeu ?"
+    },
+    {
+     "a": "Oui. Au premier lancement, vous voyez la règle de capture jouée sur le goban, puis vous faites vous-même une capture. Le parcours Les bases part de la première pierre, et l’échelle des adversaires commence à 25 kyu. Si vous jouez déjà, l’introduction passe les règles, et l’Évaluation du niveau vous donne un rang de départ.",
+     "q": "Goful convient-il aux grands débutants ?"
+    },
+    {
+     "a": "KataGo, un puissant moteur de go open source, avec son réseau de neurones officiel. Les deux sont intégrés à l’app et fonctionnent entièrement sur votre appareil : l’analyse n’a besoin ni de cloud ni de compte. Goful transforme la sortie de KataGo en coups notés en points et en erreurs nommées dans le vocabulaire du go. KataGo est sous licence MIT, et Réglages › Remerciements affiche ses mentions de licence.",
+     "q": "Quel moteur Goful utilise-t-il ?"
+    },
+    {
+     "a": "Il y a 40 adversaires répartis en huit paliers, étiquetés de 25 kyu à 5 dan. Chacun est une version de KataGo affaiblie selon son rang et son style de jeu. Ces rangs sont les étiquettes propres à Goful : ils ne correspondent pas à des rangs humains et n’ont pas été mesurés face à des joueurs classés. Deux adversaires sont ouverts au départ, et battre un adversaire deux fois ouvre le suivant. Les 40 sont gratuits, et le nombre de parties est illimité.",
+     "q": "Quelle est la force des adversaires ?"
+    },
+    {
+     "a": "Non. Goful est une app solo, sans compte, sans serveur et sans parties en ligne. Elle sert à progresser entre les parties que vous jouez avec d’autres, en club ou en ligne.",
+     "q": "Puis-je jouer contre d’autres joueurs ?"
+    },
+    {
+     "a": "Oui. Parties, moteur, analyses, leçons, entraînement et progression fonctionnent sur votre appareil. Une connexion n’est nécessaire que pour ce que gère Apple : acheter ou restaurer Premium, et Game Center si vous l’utilisez. Un Premium payé reste actif 7 jours sans connexion.",
+     "q": "Goful fonctionne-t-il hors ligne ?"
+    },
+    {
+     "a": "Goful se télécharge gratuitement, et l’offre gratuite n’a pas de limite de durée : parties illimitées contre les 40 adversaires, tous les ensembles de goban, toutes les leçons sauf le parcours Avancé, le Dojo du handicap et l’Évaluation du niveau, 2 analyses rapides de partie par jour, 3 problèmes d’entraînement par jour, 2 conseils du coach par jour et les 7 derniers jours d’historique de progression. Goful Premium lève les limites quotidiennes, mène les analyses en profondeur maximale et ajoute les leçons du parcours Avancé, tous les exercices de capture et tout votre historique. Il existe en formule mensuelle ou annuelle, chacune avec un essai gratuit pour les nouveaux abonnés, ou en achat unique À vie, et les trois formules prennent en charge le partage familial. Il n’y a aucune publicité, dans l’une comme dans l’autre offre.",
+     "q": "Goful est-il gratuit ? Qu’apporte Premium ?"
+    },
+    {
+     "a": "Votre rang vient de vos résultats contre les adversaires de Goful, avec la formule de classement de l’EGF (Fédération européenne de go) appliquée à leurs étiquettes kyu et dan. Tant que vous n’avez pas assez joué, il vient de l’Évaluation du niveau : douze positions à résoudre sans indice, ramenées à un rang entre 25 kyu et 1 dan. Ce sont deux estimations propres à Goful, sans calibrage face à des joueurs classés : voyez ce rang comme un moyen de suivre vos progrès, pas comme un grade officiel.",
+     "q": "Comment Goful calcule-t-il mon rang ?"
+    },
+    {
+     "a": "De sources du domaine public : des classiques du go comme le Xuanxuan Qijing et l’Igo Hatsuyōron, The Game of Go d’Arthur Smith (1908), le Classique du weiqi en treize chapitres et les Dix préceptes du go. Chaque problème garde la réponse du livre et a été vérifié avec KataGo, et seuls les problèmes qui passent les vérifications entrent dans l’app. Réglages › Remerciements cite chaque source.",
+     "q": "D’où viennent les problèmes de vie et mort et les leçons ?"
+    },
+    {
+     "a": "Non. Goful analyse les parties que vous jouez dans l’app contre ses adversaires. Sur Mac, et sur un iPad avec clavier, vous pouvez copier une partie au format SGF pour l’ouvrir dans un autre programme.",
+     "q": "Puis-je analyser des parties jouées ailleurs ?"
+    },
+    {
+     "a": "Ce sont trois moyens facultatifs de soutenir l’app : « Un café », « Soutien » et « Un grand merci ». Ils ne débloquent rien, puisque Premium comprend déjà toutes les fonctions. Ce sont des achats uniques gérés par Apple.",
+     "q": "À quoi servent les pourboires dans les Réglages ?"
+    },
+    {
+     "a": "Non. Vos parties, vos analyses et votre progression d’entraînement restent sur l’appareil que vous utilisez, et aucun compte ni serveur ne permet de les synchroniser. Un seul achat Premium couvre en revanche iPhone, iPad et Mac avec le même compte Apple ; sur un autre appareil, touchez « Restaurer les achats » pour le débloquer.",
+     "q": "Ma progression se synchronise-t-elle entre iPhone, iPad et Mac ?"
+    },
+    {
+     "a": "Oui, gratuitement. Choisissez parmi sept ensembles créés avec Blender : Honinbo, Pavillon de jade, Hanok, Nuit de Kyoto, Glacier, Céleste et Sumi-e. Chacun existe en 2D et en 3D, et vous pouvez passer du goban plat au goban 3D en cours de partie. Les Réglages proposent aussi des pierres à fort contraste, les coordonnées, les numéros de coup, un marqueur du dernier coup et une option pour confirmer chaque coup.",
+     "q": "Peut-on changer le goban et les pierres ?"
+    },
+    {
+     "a": "Seulement si vous le souhaitez. La connexion est proposée dans les Réglages, jamais imposée. Vos résultats alimentent 56 succès et 8 classements : classement estimé, meilleure précision de partie, précision hebdomadaire, plus longue série de victoires, adversaires battus, série d’entraînement, problèmes résolus et niveau global. Rien dans l’app ne dépend de Game Center.",
+     "q": "Goful fonctionne-t-il avec Game Center ?"
+    },
+    {
+     "a": "En 39 langues : anglais, allemand, arabe, catalan, chinois (simplifié et traditionnel), coréen, croate, danois, espagnol, finnois, français, grec, hébreu, hindi, hongrois, indonésien, italien, japonais, malais, néerlandais, norvégien, polonais, portugais, roumain, russe, slovaque, suédois, tchèque, thaï, turc, ukrainien et vietnamien, avec des versions régionales de l’anglais, du français, du portugais et de l’espagnol. Le japonais, le coréen et le chinois utilisent leurs propres termes de go ; les autres langues gardent les termes japonais comme atari, sente et joseki.",
+     "q": "Dans quelles langues Goful est-il disponible ?"
+    },
+    {
+     "a": "Oui. Toute l’interface de Goful est en français, leçons, revue de partie et écran d’achat compris. Le français de France et celui du Canada font partie des 39 langues de l’app.",
+     "q": "Goful existe-t-il en français ?"
+    }
+   ],
+   "seo": {
+    "description": "Jouez au go (baduk, weiqi) contre 40 adversaires IA, puis KataGo vous montre où vous avez perdu des points. Vos erreurs deviennent des problèmes."
+   },
+   "tagline": "Jouez au go contre 40 adversaires, voyez où vous avez perdu des points et entraînez-vous sur vos propres erreurs.",
+   "url": "/fr/apps/goful/"
   },
   "gymlogger-x": {
    "faq": [
@@ -5973,6 +6196,83 @@
    "tagline": "Blocca le app che ti distraggono finché non te le guadagni con i passi.",
    "url": "/it/apps/earnlock/"
   },
+  "goful": {
+   "faq": [
+    {
+     "a": "Goful è un’app di Go per iPhone, iPad e Mac basata su un unico ciclo: giochi, scopri perché hai perso e ti alleni proprio su quello. Giochi contro 40 avversari al computer da 25 kyu a 5 dan, il motore KataGo rivede ogni partita sul tuo dispositivo e valuta ogni mossa in punti, e gli errori che trova diventano problemi nel tuo allenamento quotidiano. Ci sono anche 79 lezioni, problemi classici di vita e morte e sette set di goban e pietre. Funziona offline, senza account né pubblicità.",
+     "q": "Che cos’è Goful?"
+    },
+    {
+     "a": "Sì. Go è il nome di origine giapponese, usato anche in italiano; in cinese il gioco si chiama weiqi e in coreano baduk. Due giocatori posano pietre nere e bianche sulle intersezioni di una griglia, di solito 19×19, e vince chi circonda più territorio. Goful lo propone su goban 9×9, 13×13 e 19×19, con regole giapponesi o cinesi.",
+     "q": "Il Go è lo stesso gioco del baduk e del weiqi?"
+    },
+    {
+     "a": "Sì. Al primo avvio, chi è nuovo al gioco vede la regola della cattura mostrata sul goban e poi fa una cattura da sé. Il percorso Fondamenti parte dalla prima pietra e la scala degli avversari comincia da 25 kyu. Se giochi già, l’introduzione salta le regole e la Valutazione del livello ti dà un livello di partenza.",
+     "q": "Goful va bene per chi parte da zero?"
+    },
+    {
+     "a": "KataGo, un potente motore di Go open source, con la sua rete neurale ufficiale. Entrambi sono integrati nell’app e girano interamente sul tuo dispositivo, quindi le analisi non richiedono né cloud né account. Goful trasforma l’output di KataGo in mosse valutate in punti ed errori con un nome in termini di Go. KataGo è distribuito con licenza MIT, e in Impostazioni > Riconoscimenti trovi le sue note di licenza.",
+     "q": "Che motore usa Goful?"
+    },
+    {
+     "a": "Ci sono 40 avversari in otto fasce, con livelli da 25 kyu a 5 dan. Ognuno è KataGo indebolito secondo il proprio livello e il proprio stile di gioco. I livelli sono etichette di Goful: non corrispondono ai gradi di giocatori umani e non sono stati misurati contro giocatori con un rating. All’inizio sono aperti due avversari, e battere un avversario due volte apre il successivo. Tutti e 40 sono gratuiti, con partite illimitate.",
+     "q": "Quanto sono forti gli avversari?"
+    },
+    {
+     "a": "No. Goful è un’app per giocare da solo, senza account, server né partite online. Serve a migliorare tra le partite che giochi con altre persone, al circolo oppure online.",
+     "q": "Posso giocare contro altre persone?"
+    },
+    {
+     "a": "Sì. Partite, motore, analisi, lezioni, allenamento e progressi girano tutti sul tuo dispositivo. Serve una connessione solo per ciò che gestisce Apple: acquistare o ripristinare Premium e Game Center, se lo usi. Un Premium acquistato resta attivo per 7 giorni anche senza connessione.",
+     "q": "Goful funziona offline?"
+    },
+    {
+     "a": "Goful si scarica gratis e il piano gratuito non ha limiti di tempo: partite illimitate contro tutti e 40 gli avversari, tutti i set di goban, tutte le lezioni tranne il percorso Avanzato, il Dojo Handicap e la Valutazione del livello, 2 analisi di partita al giorno alla profondità rapida, 3 problemi di allenamento al giorno, 2 suggerimenti del coach al giorno e gli ultimi 7 giorni di cronologia dei progressi. Goful Premium toglie i limiti giornalieri, analizza a piena profondità e aggiunge le lezioni del percorso Avanzato, tutti gli esercizi di cattura e tutta la tua cronologia. È disponibile come Mensile o Annuale, ciascuno con una prova gratuita per chi si abbona per la prima volta, oppure come A vita, e tutte e tre le formule funzionano con In famiglia. Non c’è pubblicità in nessuno dei due piani.",
+     "q": "Goful è gratis? Cosa aggiunge Premium?"
+    },
+    {
+     "a": "Il tuo livello deriva dai tuoi risultati contro gli avversari di Goful, con la formula di rating della Federazione europea di Go (EGF) applicata alle loro etichette kyu e dan. Finché non hai giocato abbastanza partite, deriva dalla Valutazione del livello: dodici posizioni a cui rispondi senza suggerimenti, tradotte in un livello da 25 kyu a 1 dan. Entrambe sono stime di Goful e non sono calibrate su giocatori con un rating, quindi usa il livello per seguire i tuoi progressi, non come un grado ufficiale.",
+     "q": "Come calcola il mio livello Goful?"
+    },
+    {
+     "a": "Da fonti di pubblico dominio: classici del Go come lo Xuanxuan Qijing e l’Igo Hatsuyōron, The Game of Go (1908) di Arthur Smith, il Classico del Weiqi in tredici capitoli e i Dieci precetti del Go. Ogni problema conserva la soluzione del libro ed è stato verificato con KataGo, e nell’app entrano solo i problemi che superano i controlli. In Impostazioni > Riconoscimenti è citata ogni fonte.",
+     "q": "Da dove vengono i problemi di vita e morte e le lezioni?"
+    },
+    {
+     "a": "No. Goful analizza le partite che giochi nell’app contro i suoi avversari. Sul Mac, e su iPad con una tastiera, puoi copiare una partita in formato SGF per aprirla in un altro programma.",
+     "q": "Posso analizzare partite giocate altrove?"
+    },
+    {
+     "a": "Sono tre modi facoltativi per sostenere l’app: “Un caffè”, Sostenitore e “Grazie di cuore”. Non sbloccano nulla, perché Premium include già tutte le funzioni. Sono acquisti unici gestiti da Apple.",
+     "q": "A cosa servono le mance nelle Impostazioni?"
+    },
+    {
+     "a": "No. Le tue partite, le analisi e i progressi di allenamento restano sul dispositivo che usi, e non c’è nessun account né server attraverso cui sincronizzarli. Un solo acquisto di Premium vale invece per iPhone, iPad e Mac con lo stesso Apple Account; su un altro dispositivo usa “Ripristina acquisti” per sbloccarlo.",
+     "q": "I miei progressi si sincronizzano tra iPhone, iPad e Mac?"
+    },
+    {
+     "a": "Sì, gratis. Scegli tra sette set realizzati in Blender: Honinbo, Padiglione di Giada, Hanok, Notte di Kyoto, Ghiacciaio, Celeste e Sumi-e. Ognuno è disponibile in 2D e 3D, e durante una partita puoi passare dal goban piatto a quello 3D. Nelle Impostazioni trovi anche le pietre ad alto contrasto, le coordinate, i numeri delle mosse, l’indicatore dell’ultima mossa e un’opzione per confermare ogni mossa.",
+     "q": "Posso cambiare goban e pietre?"
+    },
+    {
+     "a": "Solo se vuoi. L’accesso ti viene proposto nelle Impostazioni e non è mai obbligatorio. I tuoi risultati alimentano 56 obiettivi e 8 classifiche: punteggio, miglior precisione e precisione settimanale, serie di vittorie, avversari sconfitti, serie di allenamento, problemi risolti e abilità complessiva. Nell’app nulla dipende da Game Center.",
+     "q": "Goful usa Game Center?"
+    },
+    {
+     "a": "Sì. Tutta l’interfaccia di Goful è in italiano, comprese le lezioni, l’analisi della partita e la schermata di acquisto. L’italiano è una delle 39 lingue dell’app.",
+     "q": "Goful è disponibile in italiano?"
+    },
+    {
+     "a": "In 39: inglese, arabo, catalano, cinese (semplificato e tradizionale), croato, ceco, danese, olandese, finlandese, francese, tedesco, greco, ebraico, hindi, ungherese, indonesiano, italiano, giapponese, coreano, malese, norvegese, polacco, portoghese, rumeno, russo, slovacco, spagnolo, svedese, thailandese, turco, ucraino e vietnamita, con versioni regionali di inglese, francese, portoghese e spagnolo. Giapponese, coreano e cinese usano i propri termini di Go; le altre lingue, italiano compreso, mantengono i termini giapponesi come atari, sente e joseki.",
+     "q": "In quali lingue è disponibile Goful?"
+    }
+   ],
+   "seo": {
+    "description": "Gioca a Go (baduk, weiqi) contro 40 avversari IA, poi KataGo ti mostra dove hai perso punti. I tuoi errori diventano problemi. iPhone, iPad e Mac."
+   },
+   "tagline": "Gioca a Go contro 40 avversari, scopri dove hai perso punti e allenati sui tuoi errori.",
+   "url": "/it/apps/goful/"
+  },
   "gymlogger-x": {
    "faq": [
     {
@@ -7751,6 +8051,79 @@
    },
    "tagline": "Vergrendel afleidende apps tot je ze verdient met stappen.",
    "url": "/nl/apps/earnlock/"
+  },
+  "goful": {
+   "faq": [
+    {
+     "a": "Goful is een Go-app voor iPhone, iPad en Mac, gebouwd rond één kringloop: spelen, ontdekken waarom je verloor en daarop trainen. Je speelt tegen 40 computertegenstanders van 25 kyu tot 5 dan, de KataGo-engine analyseert elke partij op je apparaat en geeft elke zet een score in punten, en de fouten die hij vindt worden puzzels in je dagelijkse training. Verder zijn er 79 lessen, klassieke leven-en-doodproblemen en zeven sets met bord en stenen. De app werkt offline, zonder account en zonder advertenties.",
+     "q": "Wat is Goful?"
+    },
+    {
+     "a": "Ja. Go is de naam die uit het Japans komt en die ook in het Nederlands gebruikt wordt; in het Chinees heet het spel weiqi en in het Koreaans baduk. Twee spelers zetten zwarte en witte stenen op de kruispunten van een raster, meestal 19×19, en wie meer gebied omsluit, wint. Goful speelt het op borden van 9×9, 13×13 en 19×19, met Japanse of Chinese regels.",
+     "q": "Is Go hetzelfde spel als baduk en weiqi?"
+    },
+    {
+     "a": "Ja. Bij de eerste start ziet een nieuwe speler de regel van het slaan op het bord uitgespeeld en slaat daarna zelf een steen. De leerlijn Basis begint bij de eerste steen en de ladder met tegenstanders begint op 25 kyu. Speel je al, dan slaat de introductie de regels over en geeft de Niveautest je een startrang.",
+     "q": "Is Goful geschikt voor complete beginners?"
+    },
+    {
+     "a": "KataGo, een sterke opensource-engine voor Go, met zijn officiële neurale netwerk. Beide zitten in de app en draaien volledig op je apparaat, dus voor analyses is geen cloud en geen account nodig. Goful zet de uitvoer van KataGo om in zetten met een score in punten en fouten met een naam in Go-termen. KataGo valt onder de MIT-licentie, en Instellingen > Dankbetuigingen toont de licentievermeldingen.",
+     "q": "Welke engine gebruikt Goful?"
+    },
+    {
+     "a": "Er zijn 40 tegenstanders in acht niveaus, met rangen van 25 kyu tot 5 dan. Elk is KataGo, afgezwakt volgens een eigen rang en speelstijl. De rangen zijn labels van Goful zelf: ze zijn niet afgestemd op menselijke rangen en niet gemeten tegen spelers met een rating. Twee tegenstanders zijn vanaf het begin open, en versla je er een twee keer, dan gaat de volgende open. Alle 40 zijn gratis, met onbeperkt partijen.",
+     "q": "Hoe sterk zijn de tegenstanders?"
+    },
+    {
+     "a": "Nee. Goful is een app om alleen te spelen, zonder accounts, servers of online partijen. De app is bedoeld om je beter te maken tussen de partijen die je met mensen speelt, op een club of online.",
+     "q": "Kan ik tegen andere mensen spelen?"
+    },
+    {
+     "a": "Ja. Partijen, de engine, analyses, lessen, training en voortgang draaien allemaal op je apparaat. Alleen voor wat Apple afhandelt is een verbinding nodig: Premium kopen of herstellen, en Game Center als je dat gebruikt. Een betaald Premium blijft 7 dagen actief zonder verbinding.",
+     "q": "Werkt Goful zonder internet?"
+    },
+    {
+     "a": "Goful is gratis te downloaden en de gratis versie heeft geen tijdslimiet: onbeperkt partijen tegen alle 40 tegenstanders, elke bordset, elke les behalve de leerlijn Gevorderd, de Voorgift-dojo en de Niveautest, 2 snelle partijanalyses per dag, 3 trainingspuzzels per dag, 2 coachtips per dag en je voortgangsgeschiedenis van de laatste 7 dagen. Goful Premium haalt de dagelijkse limieten weg, analyseert op volle diepte en voegt de lessen van Gevorderd, alle slagoefeningen en je hele geschiedenis toe. Je kiest Maandelijks of Jaarlijks, elk met een gratis proefperiode voor nieuwe abonnees, of Levenslang, en alle drie ondersteunen Delen met gezin. In geen van beide versies zitten advertenties.",
+     "q": "Is Goful gratis? Wat voegt Premium toe?"
+    },
+    {
+     "a": "Je rang komt uit je resultaten tegen de tegenstanders van Goful, berekend met de ratingformule van de EGF tegen hun kyu- en danlabels. Zolang je nog niet genoeg hebt gespeeld, komt hij uit de Niveautest: twaalf stellingen die je zonder hints beantwoordt, omgezet in een rang van 25 kyu tot 1 dan. Beide zijn eigen schattingen van Goful en niet gekalibreerd tegen spelers met een rating. Gebruik de rang dus om je voortgang te volgen, niet als officiële graad.",
+     "q": "Hoe bepaalt Goful mijn rang?"
+    },
+    {
+     "a": "Uit bronnen in het publieke domein: Go-klassiekers zoals de Xuanxuan Qijing en de Igo Hatsuyōron, The Game of Go (1908) van Arthur Smith, de Klassieker van Go in dertien hoofdstukken en de Tien voorschriften van Go. Elk probleem behoudt het antwoord uit het boek en is gecontroleerd met KataGo, en alleen problemen die de controles doorstaan, komen in de app. Instellingen > Dankbetuigingen vermeldt elke bron.",
+     "q": "Waar komen de leven-en-doodproblemen en de lessen vandaan?"
+    },
+    {
+     "a": "Nee. Goful analyseert de partijen die je in de app tegen de tegenstanders speelt. Op de Mac, en op een iPad met toetsenbord, kun je een partij als SGF kopiëren om die in een ander programma te openen.",
+     "q": "Kan ik partijen analyseren die ik ergens anders heb gespeeld?"
+    },
+    {
+     "a": "Het zijn optionele manieren om de app te steunen: ‘Een kop koffie’, ‘Supporter’ en ‘Hartelijk dank’. Ze ontgrendelen niets, want Premium bevat al elke functie. Het zijn eenmalige aankopen die Apple afhandelt.",
+     "q": "Waar zijn de fooien in Instellingen voor?"
+    },
+    {
+     "a": "Nee. Je partijen, analyses en trainingsvoortgang blijven op het apparaat dat je gebruikt, en er is geen account of server om via te synchroniseren. Eén Premium-aankoop geldt wel voor iPhone, iPad en Mac met dezelfde Apple Account; gebruik op een ander apparaat ‘Aankopen herstellen’ om Premium te ontgrendelen.",
+     "q": "Synchroniseert mijn voortgang tussen iPhone, iPad en Mac?"
+    },
+    {
+     "a": "Ja, gratis. Kies uit zeven sets, gemaakt in Blender: Honinbo, Jadepaviljoen, Hanok, Kyoto bij nacht, Gletsjer, Hemels en Sumi-e. Elke set is er in 2D en 3D, en tijdens een partij kun je wisselen tussen het platte bord en het 3D-bord. In Instellingen vind je ook stenen met hoog contrast, coördinaten, zetnummers, een markering voor de laatste zet en een optie om elke zet te bevestigen.",
+     "q": "Kan ik het bord en de stenen aanpassen?"
+    },
+    {
+     "a": "Alleen als je dat wilt. Inloggen wordt aangeboden in Instellingen en is nooit verplicht. Je resultaten tellen mee voor 56 prestaties en 8 ranglijsten: rating, beste en wekelijkse nauwkeurigheid, winstreeks, verslagen tegenstanders, trainingsreeks, opgeloste puzzels en algehele vaardigheid. Niets in de app hangt af van Game Center.",
+     "q": "Gebruikt Goful Game Center?"
+    },
+    {
+     "a": "Ja, Nederlands is een van de 39 talen van de app: Engels, Arabisch, Catalaans, Chinees (vereenvoudigd en traditioneel), Kroatisch, Tsjechisch, Deens, Nederlands, Fins, Frans, Duits, Grieks, Hebreeuws, Hindi, Hongaars, Indonesisch, Italiaans, Japans, Koreaans, Maleis, Noors, Pools, Portugees, Roemeens, Russisch, Slowaaks, Spaans, Zweeds, Thai, Turks, Oekraïens en Vietnamees, met regionale versies van Engels, Frans, Portugees en Spaans. Japans, Koreaans en Chinees gebruiken hun eigen Go-termen; de andere talen houden de Japanse termen aan, zoals atari, sente en joseki.",
+     "q": "Is Goful in het Nederlands, en in welke talen nog meer?"
+    }
+   ],
+   "seo": {
+    "description": "Speel Go (baduk, weiqi) tegen 40 AI-tegenstanders en laat KataGo zien waar je punten verloor. Je fouten worden puzzels. Voor iPhone, iPad en Mac."
+   },
+   "tagline": "Speel Go tegen 40 tegenstanders, zie waar je punten verloor en train op je eigen fouten.",
+   "url": "/nl/apps/goful/"
   },
   "gymlogger-x": {
    "faq": [
@@ -9538,6 +9911,79 @@
    },
    "tagline": "Bloquear as apps que distraem até as ganhar com passos.",
    "url": "/pt/apps/earnlock/"
+  },
+  "goful": {
+   "faq": [
+    {
+     "a": "O Goful é uma app de Go para iPhone, iPad e Mac construída à volta de um ciclo: jogar, perceber porque se perdeu e treinar isso mesmo. Joga-se contra 40 adversários controlados pelo computador, de 25 kyu a 5 dan, o motor KataGo revê cada partida no dispositivo e avalia cada lance em pontos, e os erros que encontra passam a ser problemas do treino diário. Tem também 79 lições, problemas clássicos de vida e morte e sete conjuntos de tabuleiro e pedras. Funciona sem ligação à internet, sem conta e sem anúncios.",
+     "q": "O que é o Goful?"
+    },
+    {
+     "a": "Sim. Go é o nome de origem japonesa, usado em português como em inglês; em chinês, o jogo chama-se weiqi e, em coreano, baduk. Dois jogadores colocam pedras pretas e brancas nas interseções de uma grelha, normalmente de 19×19, e ganha quem cercar mais território. O Goful joga-o em tabuleiros de 9×9, 13×13 e 19×19, com regras japonesas ou chinesas.",
+     "q": "O Go é o mesmo jogo que o baduk e o weiqi?"
+    },
+    {
+     "a": "Sim. Na primeira utilização, quem é novo no jogo vê a regra da captura demonstrada no tabuleiro e depois faz uma captura. O percurso Fundamentos começa na primeira pedra, e a escada de adversários começa nos 25 kyu. Para quem já joga, a introdução salta as regras, e a Avaliação de nível dá um nível inicial.",
+     "q": "O Goful serve para quem nunca jogou Go?"
+    },
+    {
+     "a": "O KataGo, um potente motor de Go de código aberto, com a sua rede neuronal oficial. Os dois estão integrados na app e correm inteiramente no dispositivo, por isso as análises não precisam de nuvem nem de conta. O Goful transforma o resultado do KataGo em lances avaliados em pontos e em erros nomeados em termos de Go. O KataGo tem licença MIT, e os avisos da licença estão em Definições > Agradecimentos.",
+     "q": "Que motor usa o Goful?"
+    },
+    {
+     "a": "Há 40 adversários em oito escalões, identificados de 25 kyu a 5 dan. Cada um é o KataGo enfraquecido de acordo com o seu nível e o seu estilo de jogo. Os níveis são etiquetas do próprio Goful: não foram equiparados a níveis de jogadores humanos nem medidos contra jogadores com classificação. Dois adversários estão abertos desde o início, e vencer um duas vezes abre o seguinte. Os 40 são grátis, com partidas ilimitadas.",
+     "q": "Qual é a força dos adversários?"
+    },
+    {
+     "a": "Não. O Goful é uma app para um só jogador, sem contas, sem servidores e sem partidas online. Serve para melhorar entre as partidas jogadas com outras pessoas, num clube ou online.",
+     "q": "É possível jogar contra outras pessoas?"
+    },
+    {
+     "a": "Sim. Partidas, motor, análises, lições, treino e progresso correm no dispositivo. Só é preciso ligação para o que a Apple trata: comprar ou restaurar o Premium e, para quem o usar, o Game Center. Um Premium pago continua ativo durante 7 dias sem ligação.",
+     "q": "O Goful funciona sem ligação à internet?"
+    },
+    {
+     "a": "O Goful descarrega-se grátis, e a versão grátis não tem limite de tempo: partidas ilimitadas contra os 40 adversários, todos os conjuntos de tabuleiro, todas as lições exceto as do percurso Avançado, o Dojo de Handicap e a Avaliação de nível, 2 análises de partidas por dia na profundidade rápida, 3 problemas de treino por dia, 2 dicas do treinador por dia e o histórico de progresso dos últimos 7 dias. O Goful Premium tira os limites diários, faz as análises em profundidade total e acrescenta as lições avançadas, todos os exercícios de captura e o histórico completo. Existe em versão mensal ou anual, ambas com um período experimental gratuito para novos subscritores, ou vitalícia, e as três suportam a Partilha com a família. Não há anúncios em nenhuma das versões.",
+     "q": "O Goful é grátis? O que acrescenta o Premium?"
+    },
+    {
+     "a": "O nível vem dos resultados contra os adversários do Goful, com a fórmula de classificação da EGF aplicada aos níveis kyu e dan que lhes estão atribuídos. Enquanto não houver partidas suficientes, vem da Avaliação de nível: doze posições respondidas sem dicas, convertidas num nível entre 25 kyu e 1 dan. Os dois são estimativas do próprio Goful e não estão calibrados com jogadores com classificação, por isso o nível serve para acompanhar a evolução, não como um grau oficial.",
+     "q": "Como é que o Goful calcula o nível?"
+    },
+    {
+     "a": "De fontes do domínio público: clássicos do Go como o Xuanxuan Qijing e o Igo Hatsuyōron, «The Game of Go» (1908), de Arthur Smith, o Clássico do Go em Treze Capítulos e os Dez Preceitos do Go. Cada problema mantém a resposta do próprio livro e foi verificado com o KataGo, e só entram na app os problemas que passam nas verificações. Definições > Agradecimentos indica todas as fontes.",
+     "q": "De onde vêm os problemas de vida e morte e as lições?"
+    },
+    {
+     "a": "Não. O Goful analisa as partidas jogadas na app contra os seus adversários. No Mac, e no iPad com teclado, é possível copiar uma partida como SGF para a abrir noutro programa.",
+     "q": "É possível analisar partidas jogadas noutro sítio?"
+    },
+    {
+     "a": "São três formas opcionais de apoiar a app: «Um café», Apoiante e «Muito obrigado». Não desbloqueiam nada, porque o Premium já inclui todas as funcionalidades. São compras únicas tratadas pela Apple.",
+     "q": "Para que servem as gorjetas das Definições?"
+    },
+    {
+     "a": "Não. As partidas, as análises e o progresso do treino ficam no dispositivo em que se joga, e não há conta nem servidor que permitam sincronizar. Uma só compra do Premium cobre o iPhone, o iPad e o Mac com a mesma conta Apple; noutro dispositivo, «Restaurar compras» desbloqueia-o.",
+     "q": "O progresso sincroniza-se entre o iPhone, o iPad e o Mac?"
+    },
+    {
+     "a": "Sim, e grátis. Escolhe-se um de sete conjuntos feitos no Blender: Honinbo, Pavilhão de Jade, Hanok, Noite de Kyoto, Glaciar, Celestial e Sumi-e. Cada um existe em 2D e em 3D, e é possível trocar entre o tabuleiro plano e o 3D durante a partida. As Definições têm ainda pedras de alto contraste, coordenadas, números dos lances, um marcador do último lance e a opção de confirmar cada lance.",
+     "q": "É possível mudar o tabuleiro e as pedras?"
+    },
+    {
+     "a": "Só para quem quiser. O início de sessão é proposto nas Definições e nunca é obrigatório. Os resultados alimentam 56 conquistas e 8 tabelas de classificação: classificação, melhor precisão, precisão semanal, série de vitórias, adversários derrotados, série de treino, problemas resolvidos e competência geral. Nada na app depende do Game Center.",
+     "q": "O Goful usa o Game Center?"
+    },
+    {
+     "a": "Em 39: inglês, árabe, catalão, chinês (simplificado e tradicional), croata, checo, dinamarquês, neerlandês, finlandês, francês, alemão, grego, hebraico, hindi, húngaro, indonésio, italiano, japonês, coreano, malaio, norueguês, polaco, português, romeno, russo, eslovaco, espanhol, sueco, tailandês, turco, ucraniano e vietnamita, com versões regionais do inglês, do francês, do português e do espanhol. O japonês, o coreano e o chinês usam os seus próprios termos de Go; as outras línguas mantêm os termos japoneses, como atari, sente e joseki.",
+     "q": "Em que línguas está disponível o Goful?"
+    }
+   ],
+   "seo": {
+    "description": "Jogar Go (baduk, weiqi) contra 40 adversários de IA e ver com o KataGo onde se perderam pontos. Os erros passam a ser problemas. iPhone, iPad e Mac."
+   },
+   "tagline": "Jogar Go contra 40 adversários, ver onde se perderam pontos e treinar com os próprios erros.",
+   "url": "/pt/apps/goful/"
   },
   "gymlogger-x": {
    "faq": [

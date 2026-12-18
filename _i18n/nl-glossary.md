@@ -1753,3 +1753,60 @@ Register across the six apps: **all six write je/jij** (no mix of forms except o
 | Undo shown for 5 seconds | Undo stays up for %lld seconds | Herstel blijft %lld seconden staan | sincewhen Localizable.xcstrings nl |
 | interval / gap (prose) | | tussenpoos (also «tussentijd» on the app page) | site prose choice |
 | last-done tracker (prose) | | een logboek van wanneer je iets voor het laatst deed; «tracker voor wat je het laatst deed» | site prose choice, no Dutch term in use |
+
+## Added 2026-12-18: Goful (`goful`, source `~/Downloads/Go/`, ID 6846838496, unreleased, pages unlisted)
+
+### Dutch coverage
+- `Go/Localizable.xcstrings`: 3,164 keys, `nl` has a value for every key except 24 plural-only keys (`%lld` variations, which carry their own plural forms). **Verdict: app is in Dutch: yes.** Blueprint §7: 39 languages, all machine-written, no native review.
+- Dutch App Store listing (`Marketing/AppStore/1.0/nl.json`, in App Store Connect, not live): promotional text and description in je-form; “Beheers Go. Steen voor steen.” Name **“Goful: Go, bordspel, strategie”**, subtitle **“Puzzels, lessen, analyse en AI”** (`Docs/ASO/keywords/proposal.json`, nl-NL). Store keywords: spel, spellen, puzzel, games, zonder, internet, offline, denkspellen, logica, breinbrekers, leren, beginners.
+- Site keywords (Google suggest hl=nl gl=nl, 2026-12-18; no Dutch Search Console data): `go spel`, `go spelen`, `go spelen tegen computer`, `go bordspel`, `go leren spelen`, `go spel app`, `baduk`, `tsumego`. `weiqi` and `katago` show no Dutch suggestions. Primary for the title: «Go spelen tegen de computer».
+
+### Register
+- je throughout (“Speel tegen 40 tegenstanders”, “Je hebt nog geen rating”). No u/uw found. The game is written «Go» with a capital in the app; compounds with a hyphen on the site: «Go-app», «Go-termen», «Go-partijen», «Go-boeken». The app's lesson text once writes «go-bord» (lowercase): don't copy it.
+
+### Glossary
+| English term on site | English UI string (key) | Dutch UI string (catalog, verbatim) | Note |
+|---|---|---|---|
+| game | (partij) | partij / partijen | never «spel» for one game; «spel» is the game of Go itself |
+| game review | Game review (`analysis.title`) | Partijanalyse | verb «analyseren»; `Analyse the game` (`game.over.analyze`) = ‘Analyseer de partij’; Dashboard button `Analyse` = ‘Analyseer’ |
+| quick depth / full depth | Full-depth analysis (`analysis.deep`) | Volledige analyse; paywall «Analyse op volle diepte» | no quick-depth string; the site says «snelle analyse» vs «op volle diepte» |
+| move ratings | Brilliant, Best, Good, Inaccuracy, Mistake, Blunder (`analysis.class.*`) | Briljant, Beste, Goed, Onnauwkeurig, Fout, Blunder | lowercase in running prose |
+| accuracy / score lead / winning chance | Accuracy / Score lead / Winning chance | Nauwkeurigheid / Voorsprong in punten / Winkans | |
+| 13 mistake types | Ignored atari, Self-atari, Missed capture, Ladder misread, Life and death, Missed tesuji, Dead group, Overplay, Slow move, Unneeded defence, Wrong direction, Opening mistake, Endgame loss (`mistake.type.*`) | Atari genegeerd, Zelf-atari, Gemiste slag, Ladder verkeerd gelezen, Leven en dood, Gemiste tesuji, Dode groep, Overspelen, Trage zet, Onnodige verdediging, Verkeerde richting, Openingsfout, Eindspelverlies | prose: «een genegeerde atari», «een verkeerd gelezen ladder». The app's English says «Unneeded defence» (British), the site's English «unneeded defense» |
+| opponent tiers | Novice … Master (`opponent.tier.*`) | Starter, Beginner, Vrijblijvend, Middelgevorderd, Clubspeler, Gevorderd, Expert, Meester | site: «van Starter tot Meester» |
+| rank / rank seal | Your rank / Rank seal / Rank ladder | Je niveau / Rangzegel / Rangladder; `Rank up` = Rang omhoog | the app mixes «niveau» and «rang» for rank; the site uses «rang» (tiers are «niveaus»). Flag below |
+| rating | Rating | Rating | |
+| handicap / handicap stones | Handicap Dojo; handicap stones | Voorgift-dojo; voorgiftstenen | the lessons also say «handicapsteen»; flag below |
+| liberties / capture | liberties / captured | vrijheden / geslagen, slaan, «slag» | capture rule on site: «de regel van het slaan» |
+| ladder / ladder breaker | ladder / Ladder breaker | ladder / Ladderbreker | |
+| star point | Star point | Sterpunt | |
+| modules | Tsumego Trail, Capture Drills, Joseki Lab, Fuseki Compass, Yose Counting, Handicap Dojo, Skill Assessment, Tesuji Gym (`module.*.title`) | Tsumego-pad, Slagoefeningen, Joseki-lab, Fuseki-kompas, Yose tellen, Voorgift-dojo, Niveautest, Tesuji-gym | never mention Tesuji-gym on the site (house rule) |
+| lesson tracks | Fundamentals, Capturing, Life & Death, Fuseki, Joseki, Middlegame, Yose, Advanced (`lessonTrack.*.title`) | Basis, Slaan, Leven & dood, Fuseki, Joseki, Middenspel, Yose, Gevorderd | «track» = «spoor» in the app («Acht sporen»); the site says «leerlijn». Flag below |
+| game phases | Fuseki / Chuban / Yose (`phase.*`) | Fuseki / Chuban / Yose | |
+| life-and-death problems | (trail.intro) | «leven-en-dood-problemen» | site spelling «leven-en-doodproblemen» (Dutch coordination rule); flag below |
+| Joseki Lab families | Avalanche / Star point | Lawine / Sterpunt | |
+| Fuseki build orders | Build orders | Opbouwvolgordes | |
+| skill radar | Skill radar | Vaardigheidsradar | |
+| tabs | Play, Analysis, Training, Dashboard, Progress (`tab.*`) | Spelen, Analyse, Training, Overzicht, Voortgang | |
+| daily challenge | Today’s challenge: %@ | Uitdaging van vandaag: %@ | |
+| coach / coach hints | Best move / Territory (`coach.*`); “Today’s coach hints are used up” | Beste zet / Gebied; «De coachtips van vandaag zijn op» | site: «coachtips»; tips for money are «fooien» |
+| seven sets | Honinbo, Jade Pavilion, Hanok, Kyoto Night, Glacier, Celestial, Sumi-e (`set.*.name`) | Honinbo, Jadepaviljoen, Hanok, Kyoto bij nacht, Gletsjer, Hemels, Sumi-e | the app localizes four names; the site uses the app's. «board set» = «bordset» (`paywall.setsFree`) |
+| High-contrast stones | High-contrast stones | Stenen met hoog contrast | |
+| Settings rows | Coordinates, Move numbers, Last-move marker, Confirm each move, Coach in games, Reset all data, Recommend to a friend | Coördinaten, Zetnummers, Markering laatste zet, Elke zet bevestigen, Coach in partijen, Alle gegevens resetten, Aanbevelen aan een vriend | |
+| Acknowledgements | Acknowledgements | Dankbetuigingen | path: Instellingen > Dankbetuigingen |
+| Copy SGF / Copy Position | Copy SGF / Copy Position | SGF kopiëren / Stelling kopiëren | |
+| tips | A coffee / Supporter / Big thanks (`settings.tip.*`) | Een kop koffie / Supporter / Hartelijk dank | the English site now quotes these UI names |
+| Game Center leaderboards | Estimated Rating, Best Game Accuracy, Weekly Accuracy, Longest Win Streak, Opponents Defeated, Training Streak, Puzzles Solved, Overall Skill | Geschatte rating, Beste partijnauwkeurigheid, Wekelijkse nauwkeurigheid, Langste winstreeks, Verslagen tegenstanders, Trainingsreeks, Opgeloste puzzels, Algehele vaardigheid | |
+| board / flat / 3D | flat board | plat bord, 3D-bord | |
+
+### Paid tier names in the Dutch UI
+- Tier: **Goful Premium** (`paywall.eyebrow`, never translated). Plans: Maandelijks, Jaarlijks, Levenslang (`paywall.plan.*`); `Restore purchases` = ‘Aankopen herstellen’; `One-time purchase` = Eenmalige aankoop; `Start free trial` = Gratis proberen; Family Sharing = Delen met gezin. Site plan cards: Gratis / Premium · Maandelijks / Premium · Jaarlijks / Levenslang.
+
+### Flags (app-side, not fixed on the site)
+- The app says «Apple ID» in its Dutch strings (same as the English ones) (`paywall.restore.none.message`, `paywall.terms.*`, `settings.reset.confirm.message`, `paywall.lifetime.warning.message`); Apple NL now writes «Apple Account».
+- `paywall.continueFree` «Doorgaan met het gratis abonnement» and `paywall.hero.progressLocked.subtitle` «Het gratis abonnement»: the free tier is not an abonnement; «de gratis versie» reads better.
+- «Track» as «spoor/sporen» (`lessons.hub.intro` «Acht sporen», `lessons.track.empty`) is literal; «leerlijn» is the Dutch word.
+- Rank as both «niveau» (`dashboard.rank.title`, `assessment.recap.title`) and «rang» (`progression.title`, `rankSeal.*`, `rankUp.title`).
+- Handicap stone as both «voorgiftsteen» and «handicapsteen» (`lesson.fuseki.03.s1.body`, `lesson.joseki.*`); also «handicappunt».
+- «leven-en-dood-problemen» (`trail.intro`): standard spelling is «leven-en-doodproblemen».
+- English genitive calques in lessons: «Whites vijf methoden», «Whites derde zet» (`lesson.joseki.04.s1.body`, `lesson.joseki.06.s1.body`) next to «Wits hane» elsewhere; «Wits» is correct. `lesson.cap.08.*` keeps «throw-in» untranslated.

@@ -1575,3 +1575,68 @@ Not live (unreleased). The prepared listing `~/Downloads/sincewhen/docs/appstore
 | Days Since: Quit Habit Tracker | Days Since; French store name « Days Since: Arreter de fumer » (sic, no accent), subtitle « Stop Alcool, Cigarette, Tabac »; UI English only | apps.apple.com/fr/app/id1445348921 |
 | Tody | Tody (masculine, as its French description says « il ») | apps.apple.com/fr/app/id595339588 |
 | Sweepy: Home Cleaning Schedule | French store name « Sweepy: Planning de ménage »; leaderboard « classement »; coins written « jetons » on the site (not « pièces », which also means rooms) | apps.apple.com/fr/app/id1498897320 |
+
+
+## French glossary, batch 6: goful
+
+### 8. Goful (`goful`, source `~/Downloads/Go/`, ID 6846838496, NOT released; site pages unlisted)
+
+Built 2026-12-18 from the English page `_apps/goful.md`, the blueprint `~/Downloads/Go/APP_BLUEPRINT.md` (§3, §4, §7, §8, §10), the catalog and the approved French listing `Marketing/AppStore/1.0/fr.json`, for the unlisted French pages `/fr/apps/goful/` (+ privacy, support).
+
+### French coverage
+| Catalog | keys | `fr` translated | % |
+|---|---|---|---|
+| Go/Localizable.xcstrings (whole app: lessons, drills, paywall, Game Center text) | 3164 | 3164 (24 of them as plural variations) | 100 % |
+
+Locales in the catalog: 39 (fr and fr-CA both present). **Verdict: app is in French: yes.**
+
+Register: **tu** throughout (304 strings with tu/ton/ta/tes/toi, 0 with vous). The French App Store listing is also tu (« Affronte 40 adversaires IA… »), while the French screenshots use vous (« Maîtrisez le Go, pierre à pierre. »). The site stays vous: the six example_insights cards quote the app's `explanation.<type>.1.*` strings with only the verb forms and possessives turned into vous (as on the Xiangqiful page); no tu sentence is quoted.
+
+Spelling of the game: « le go », « jeu de go » in lowercase on the site (French dictionary use, and the catalog's « contenu de go »); the listing and the screenshots capitalize « le Go ».
+
+### Glossary
+| English term on site | English UI string (key) | French UI string (verbatim) | Note |
+|---|---|---|---|
+| Go board | `newGame.size` Board size; `settings.board.set` Board and stones | Taille du goban; Goban et pierres | the site says « goban »; the app also says « plateau » in explanations |
+| board and stone sets | `paywall.setsFree` "All seven board sets…" | « Les sept jeux de goban… » | the site uses the listing's « ensembles de goban et de pierres » (listing wins for marketing phrases) |
+| Set names | `set.*.name` | Honinbo, Pavillon de jade, Hanok, Nuit de Kyoto, Glacier, Céleste, Sumi-e | Jade Pavilion, Kyoto Night and Celestial are localized by the app, so the site uses the French names |
+| made in Blender | `acknowledgements.art.inHouse` | « modélisé, texturé et rendu pour Goful dans Blender » | site: « créés avec Blender » (listing wording); never « fait main » |
+| Tabs | `tab.dashboard` / `tab.play` / `tab.analysis` / `tab.training` / `tab.progress` | Accueil / Jouer / Analyse / Entraînement / Progrès | the Dashboard is « l’Accueil » |
+| Tsumego Trail | `module.tsumegoTrail.title` | Parcours tsumego | |
+| Capture Drills | `module.captureDrills.title` | Exercices de capture | |
+| Joseki Lab | `module.josekiLab.title` | Labo de joseki | |
+| Fuseki Compass | `module.fusekiCompass.title` | Boussole du fuseki | |
+| Yose Counting | `module.yoseCounting.title` | Comptage du yose | |
+| Handicap Dojo | `module.handicapDojo.title` | Dojo du handicap | |
+| Skill Assessment | `module.skillAssessment.title` / `assessment.title` | Évaluation du niveau | |
+| Daily plan / today's challenge | `module.dailyPlan.title`, `play.daily.title` | Plan du jour; « Défi du jour : %@ » | |
+| Lesson tracks | `lessonTrack.*.title` | Les bases, Capture, Vie et mort, Fuseki, Joseki, Milieu de partie, Yose, Avancé | |
+| Opponent tiers | `opponent.tier.*` | Novice … Maître (Débutant, Occasionnel, Intermédiaire, Joueur de club, Avancé, Expert) | the site says « paliers » (listing) |
+| Move ratings | `analysis.class.*` | Brillant, Meilleur, Bon, Imprécision, Erreur, Gaffe | |
+| Mistake types | `mistake.type.*` | Atari ignoré, Self-atari, Capture manquée, Échelle mal lue, Vie et mort, Tesuji manqué, Groupe mort, Jeu trop ambitieux, Coup lent, Défense inutile, Mauvaise direction, Erreur d’ouverture, Perte en fin de partie | flags: « Self-atari » is left in English (French Go players say « auto-atari »); the tag « Perte en fin de partie » sits beside explanation text that says « en finale » |
+| Analyse (result card) | `game.over.analyze` / `dashboard.lastGame.analyse` | Analyser la partie / Analyser | |
+| Full-depth analysis | `analysis.deep`, paywall | « Analyse en pleine profondeur » (`analysis.deep`) and « en profondeur maximale » (paywall) | two renderings in the app; the site uses « en profondeur maximale »; the quick depth is « analyses rapides » on the site (no UI string) |
+| Coach hints | `coach.bestMove`, `coach.ownership`, `paywall.hero.coachLimit.title` | Meilleur coup, Territoire; « Les conseils du coach d’aujourd’hui sont épuisés » | site: « conseils du coach » |
+| Score lead / winning chance | `analysis.chart.scoreLead` / `analysis.chart.winrate` | Avance au score / Chances de gain | |
+| Rank / rating / rank seal | `assessment.recap.title`, `chart.rating`, `rankSeal.label` | Ton niveau / Classement / Sceau de rang | site: « rang » for the kyu/dan rank, « classement » for the rating |
+| Skill radar / weakness trends | `progress.radar.title` / `progress.weaknesses.title` | Radar des compétences / Tendances des points faibles | |
+| Game phases | `phase.opening/middle/endgame` | Fuseki, Chuban, Yose | |
+| Insight (Dashboard) | `dashboard.insight.title` | Constat | |
+| Settings › Acknowledgements | `settings.title`, `acknowledgements.title` | Réglages › Remerciements | |
+| Reset all data | `settings.reset.title` | Réinitialiser toutes les données | |
+| Recommend to a friend | `settings.share.title` | Recommander à un ami | |
+| Tips | `settings.tip.coffee/supporter/huge` | Un café, Soutien, Un grand merci | the English site says "Coffee, Supporter, and Huge Support" while the English UI says "A coffee", "Supporter", "Big thanks" (see report) |
+| Restore purchases | `paywall.restore` | Restaurer les achats | |
+| Plans | `paywall.plan.monthly/yearly/lifetime` | Mensuelle / Annuelle / À vie (formule) | site plan cards: Premium · Mensuel, Premium · Annuel, À vie, as on the Xiangqiful page |
+| Game Center leaderboards | `gc.leaderboard.*.title` | Classement estimé, Meilleure précision de partie, Précision hebdomadaire, Plus longue série de victoires, Adversaires battus, Série d’entraînement, Problèmes résolus, Niveau global; achievements « Succès » | |
+| Board options | `settings.board.*` | Pierres à fort contraste, Coordonnées, Numéros de coup, Marqueur du dernier coup, Confirmer chaque coup | |
+| Copy SGF / Copy Position | `command.copySGF` / `command.copyPosition` | Copier le SGF / Copier la position | |
+| Joseki families | `joseki.family.*.name` | Hoshi … Avalanche | « du hoshi à l’avalanche » |
+| Book titles | lesson bodies | « le Classique du weiqi (Qijing) », « les Dix préceptes » (also « Dix Préceptes »: inconsistent capitals in the app) | site: « le Classique du weiqi en treize chapitres », « les Dix préceptes du go »; Smith's The Game of Go stays in English (no published French translation found) |
+| Apple ID | `paywall.restore.none.message`, `paywall.terms.trial` | « identifiant Apple » | Apple now says « compte Apple »; the site says « compte Apple » (app-side wording to update) |
+
+### Paid tier names (as the French UI shows them)
+**"Goful Premium"** (never translated), eyebrow `paywall.eyebrow` = « Goful Premium »; « Fonction Premium »; plans Mensuelle / Annuelle / À vie; « Essai gratuit de %lld jours »; « Restaurer les achats »; Family Sharing sheet « partage familial ».
+
+### French App Store listing
+Not live (unreleased). Prepared name **Goful : jeu de go et stratégie**, subtitle **Puzzles, leçons, IA hors ligne** (`Docs/ASO/keywords/proposal.json`, fr-FR; fr-CA identical). Keywords: jeux, sans, wifi, connexion, internet, société, réflexion, logique, plateau, apprendre, débutant, problèmes. Description terms used on the site: « adversaires IA », « paliers », « gobans et leurs pierres », « ensembles de goban et de pierres créés avec Blender », « problèmes », « hors ligne ». Register tu.

@@ -1,0 +1,135 @@
+---
+layout: privacy
+
+# The app's paywall and Settings (SupportLinks.privacyURL in the app) and App
+# Store Connect's Privacy Policy URL point here.
+#
+# UNLISTED pre-launch: see the note in _apps/goful.md. Remove
+# `sitemap: false` and `noindex: true` on launch.
+#
+# Every statement below is checked against the app's APP_BLUEPRINT.md §2, §5,
+# §6 and §8 (verified against the code on 2026-12-17): no account; no network
+# code of its own; no SPM or CocoaPods dependencies; the KataGo engine (MIT)
+# and its network compiled in, with no networking; no analytics, ads, tracking
+# or ATT; SwiftData with cloudKitDatabase .none; UserDefaults; daily free-use
+# counts in the Keychain (survive a reinstall, purged after 7 days); os.Logger
+# on the device only; no NS…UsageDescription keys, no notifications, no
+# extensions; StoreKit 2; Game Center sign-in offered from Settings, never at
+# launch; Copy Position / Copy SGF to the clipboard on the user's command;
+# outbound links in SupportLinks.swift. Privacy manifest: no tracking, no
+# collected data; UserDefaults CA92.1, system boot time 35F9.1, file
+# timestamps C617.1. Planned App Privacy answer: Data Not Collected.
+sitemap: false
+noindex: true
+
+seo:
+  title: "Goful Privacy Policy: No Account, No Data Collected"
+  description: "Goful collects no data: no tracking, no ads, no account. Your Go games, reviews, and training stay on your device. What it stores and what Apple handles."
+  keywords:
+    - "goful privacy policy"
+    - "goful privacy"
+    - "goful data collection"
+    - "go game app privacy"
+    - "baduk app no tracking"
+
+title: "Privacy Policy"
+app_name: "Goful"
+last_updated: 2026-12-18
+
+overview: >
+  Goful is a Go (baduk, weiqi) app for iPhone, iPad and Mac by Lagerland Apps.
+  It has no account system, no servers of its own, no analytics and no
+  advertising, and it contains no networking code of its own: KataGo, the
+  engine that plays and reviews your games, runs entirely on your device. This
+  policy explains what Goful keeps on your device, what Apple handles when you
+  choose to use its services, and what happens when you copy a game or follow
+  a link.
+
+data_collection: none
+
+data_storage: >
+  Everything Goful records stays on your device. That includes the games you
+  play (the moves, the result, the opponent, the board size, the rules and the
+  date), KataGo's review of them (move ratings, the mistakes it found and the
+  better moves), your lesson, puzzle and drill progress and the review schedule
+  behind it, your Handicap Dojo sessions and Skill Assessment results, your
+  place on the opponent ladder, your rank, rating, skill scores and streaks,
+  and your settings (board set, flat or 3D board, display options, sound and
+  haptics). It also keeps the day's free-use counts and a cached copy of your
+  Premium status, so the app knows what you own when you are offline. All of
+  this is stored with Apple's SwiftData and UserDefaults on the device only,
+  except the daily free-use counts, which are kept in the device's Keychain so
+  that a reinstall doesn't reset them; they hold only a count per feature per
+  day and are deleted after 7 days. Nothing is uploaded, synced to iCloud or
+  shared with anyone. If the app runs into an error, it writes a note to the
+  device's own log, which never leaves the device through Goful. If you back up
+  your device to iCloud or a computer, your Goful data may be included in that
+  backup under your Apple settings; Apple acts as the storage provider and
+  Goful has no access to it. Reset all data in Settings deletes your games and
+  progress, and deleting the app removes them from your device.
+
+third_parties: >
+  Goful contains no third-party analytics, advertising, attribution,
+  crash-reporting or tracking SDKs. The one piece of outside software in it is
+  the open-source KataGo engine with its neural network, which is compiled into
+  the app, runs on your device and makes no network connections. The app's
+  privacy manifest declares no collected data types, no tracking and no
+  tracking domains. Two optional Apple services involve Apple when you use
+  them. Purchases (Goful Premium and the optional tips) are handled entirely by
+  Apple through the App Store under Apple's own privacy policy; Goful never
+  sees your payment details or your Apple Account, and receives only Apple's
+  confirmation of what you own. Game Center is used only if you sign in to it,
+  which Goful offers in Settings and never requires. When you are signed in,
+  the app reports your scores to eight leaderboards (rating, best game
+  accuracy, accuracy this week, win streak, opponents defeated, training
+  streak, puzzles solved and overall skill) and your progress on its 56
+  achievements. Apple processes these under its own privacy policy, and other
+  players may see your leaderboard scores according to your Game Center
+  settings. Signing out of Game Center stops the reporting, and nothing in the
+  app depends on it. When you copy a position or a game record (on the Mac or
+  with an iPad keyboard), it goes to the clipboard and only where you paste it;
+  when you use Recommend to a friend, the share sheet sends Goful's App Store
+  link only where you choose. Finally, a few links open outside the app: this
+  policy, Apple's standard Terms of Use, Goful's App Store page and its review
+  page, Apple's subscription management page, and an email to support. Once you
+  follow one of them, that website's or app's own privacy practices apply, and
+  an email you send us is used only to answer you.
+
+sensitive_data: >
+  Goful asks for no permissions. It does not access your camera, photos,
+  microphone, location, contacts, calendars or health data, it sends no
+  notifications, and it collects no health, financial or biometric information.
+  There is no account to create, no email address to hand over, and no sign-in
+  of Goful's own.
+
+refund_requests:
+  intro: >
+    If you ask Apple for a refund of a Goful purchase, Apple may ask us for
+    information to help it decide. By making a purchase, you agree that we may
+    answer with the following information about that purchase:
+  items:
+    - "whether the purchase was delivered and unlocked in the app"
+    - "whether a free version of the app was available before you bought it"
+    - "whether we would prefer that Apple approve or decline the refund"
+  closing: >
+    We don’t send your games, training history, or any other personal data, because Goful keeps that data on your device and we don’t have it.
+    Apple makes the final decision on every refund.
+
+children: >
+  Goful is intended for general audiences and is not specifically directed at
+  children under the age of 13. It contains no advertising, no chat, no
+  user-generated content and no accounts, and because it collects no personal
+  information from anyone, it collects none from children. Purchases go through
+  Apple, so parents can manage them with Ask to Buy, Family Sharing and Screen
+  Time. We do not knowingly collect personal information from children.
+
+changes: >
+  We may update this privacy policy from time to time, for example if a future
+  version of Goful adds a feature that changes what is stored or where. Any
+  change will be published on this page before the version it describes is
+  released, and this policy will always describe the version of Goful currently
+  on the App Store.
+
+contact_email: "support@lagerland.app"
+back_url: "/apps/goful/"
+---

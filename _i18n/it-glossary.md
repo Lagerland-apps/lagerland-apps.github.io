@@ -1910,3 +1910,73 @@ Siri phrases (verbatim): "Registra ${event} in ${applicationName}", "Segna ${eve
 | Days Since (competitor) | Italian store name **Days Since: Quit Habit Counter** (US: Quit Habit Tracker); English UI only | apps.apple.com/it/app/id1445348921 |
 | Sweepy (competitor) | Italian store name **Sweepy: Programma Pulizie**; Italian UI; IAP names stay English (Sweepy - Monthly / Yearly), so the site writes «abbonamento mensile/annuale», not an invented Italian plan name | apps.apple.com/it/app/id1498897320 |
 | Tody (competitor) | **Tody**; no Italian UI; IAPs Premium Solo, Premium+ Duo / Family / Team; feature names FairShare, Prizes, Dusty kept in English | apps.apple.com/it/app/id595339588 |
+
+### Goful (`goful`, source `~/Downloads/Go/`, ID 6846838496, NOT released; iPhone, iPad, Mac by owner decision 2026-12-18)
+
+Built 2026-12-18 from `Go/Localizable.xcstrings`, the approved Italian listing `Marketing/AppStore/1.0/it.json` and
+`Docs/ASO/keywords/proposal.json` (key `it`).
+
+#### Italian coverage
+| Catalog | keys | `it` translated | % |
+|---|---|---|---|
+| Go/Localizable.xcstrings (app, lessons, drills, paywall, Game Center text) | 3164 | 3164 (3140 plain + 24 plural variations) | 100 % |
+
+**Verdict: app is in Italian: yes.** Register: tu ("Gioca contro 40 avversari", "Tocca una volta per mirare"); a few
+masculine forms addressed to the reader ("Benvenuto in Premium", "Questa settimana sei salito a %@", "dopo essere stato in
+svantaggio"). The app keeps the Japanese Go loanwords (atari, sente, gote, joseki, fuseki, yose, tsumego, tesuji, komi,
+hoshi, kyu, dan).
+
+Italian App Store (prepared 1.0, unreleased): name **Goful: Go, gioco di strategia**, subtitle **Problemi, lezioni e IA
+offline**, keywords `giochi,senza,internet,tavolo,logica,rompicapo,enigmi,mentali,imparare,principianti,partita,analisi`.
+Listing vocabulary: «Gioca a Go contro 40 avversari IA», «fascia dopo fascia», «problemi personalizzati», «sette set di
+goban e pietre realizzati in Blender», «Padroneggia il Go. Pietra dopo pietra.».
+
+Google suggest (hl=it, gl=it, 2026-12-18): `gioco del go`, `gioco del go app`, `app per giocare a go`, `migliore app per
+giocare a go`, `app per imparare a giocare a go`, `go gioco da tavolo`, `go gioco cinese/giapponese/coreano`,
+`gioco del go regole`, `come si gioca a go`, `go baduk`, `weiqi`, `tsumego`. Italian writes «il Go» (capital G, as the
+listing).
+
+#### Glossary
+| English term on site | English UI string (key) | Italian UI string (verbatim) | Note |
+|---|---|---|---|
+| Tabs | `tab.dashboard`, `tab.play`, `tab.training`, `tab.analysis`, `tab.progress` | Dashboard, Gioca, Allenamento, Analisi, Progressi | |
+| board | (text) | goban | FLAG: gender mixed: masculine «il/del/sul goban» 68 times, feminine «la/della/sulla goban» 36 times (e.g. `explanation.missedLifeDeath.1.tip`, `explanation.slowMove.1.tip`, `explanation.endgamePointLoss.1.tip`). The site writes «il goban»; the three example cards quote those tips with the masculine article |
+| flat board / 3D board | `onboarding.style.subtitle`, `settings.board.highContrast.hint` | goban piatto / in 3D | |
+| Board and stones (set) | `settings.board.set` | Goban e pietre | «set di goban e pietre» on the site (listing) |
+| Seven sets | `set.*.name` | Honinbo, Padiglione di Giada, Hanok, Notte di Kyoto, Ghiacciaio, Celeste, Sumi-e | four set names are localized in the app, so the Italian pages use them |
+| Move ratings | `analysis.class.brilliant/best/good/inaccuracy/mistake/blunder` | Brillante, Migliore, Buona, Imprecisione, Errore, Errore grave | |
+| 13 mistake types | `mistake.type.*` | Atari ignorato, Auto-atari, Cattura mancata, Scala letta male, Vita e morte, Tesuji mancato, Gruppo morto, Gioco eccessivo, Mossa lenta, Difesa superflua, Direzione sbagliata, Errore d’apertura, Perdita nel finale | `unnecessaryDefense` English UI is "Unneeded defence" (British) |
+| ladder / ladder breaker | `capture.motif.ladderBreaker` | scala / rompiscala | «scala» also used for the opponent ladder and the «scala kyu e dan» |
+| star point | `board.point.star` | punto stella (also «hoshi» in `newGame.handicap.note`) | |
+| Opponent tiers | `opponent.tier.*` | Novizio, Principiante, Occasionale, Giocatore di club, Intermedio, Avanzato, Esperto, Maestro | tiers = «fasce» (listing) |
+| rank | `dashboard.rank.title` | Il tuo livello | «livello» 39 strings; «rango» in `rankSeal.*` (“Sigillo di rango”) and the paywall; site: «livello», «grado» for "official rank" |
+| rating | `chart.rating` / `progress.rating.history` | Punteggio / Rating | FLAG: two words for the same chart; Game Center «Punteggio stimato» |
+| Today’s challenge | `play.daily.title` | Sfida di oggi: %@ | |
+| Analyse (result card) | `game.over.analyze` | Analizza la partita | |
+| Full-depth analysis | `analysis.deep` | Analisi a piena profondità | quick depth: «profondità rapida» on the site (no UI string) |
+| Coach hints | `coach.bestMove`, `coach.ownership` | Mossa migliore, Territorio | «suggerimenti del coach» (`paywall.hero.coachLimit.title`); never «allenatore» (0 strings) |
+| Lesson tracks | `lessonTrack.*.title` | Fondamenti, Catturare, Vita e morte, Fuseki, Joseki, Mediogioco, Yose, Avanzato | |
+| Modules | `module.*.title` | Percorso Tsumego, Esercizi di cattura, Laboratorio Joseki, Bussola del Fuseki, Conteggio Yose, Dojo Handicap, Lezioni | |
+| Skill Assessment | `module.skillAssessment.title` / `assessment.title` | Valutazione del livello / Valutazione delle abilità | FLAG: two names for one module; the site uses «Valutazione del livello» (Training list name) |
+| Skill radar | `progress.radar.title` | Radar delle abilità | |
+| Points lost per phase | `progress.phases.title`; `phase.*` | Punti persi per fase; Fuseki, Chuban, Yose | |
+| Weakness trends | `progress.weaknesses.title` | Tendenze dei punti deboli | |
+| Insight (Dashboard) | `dashboard.insight.title` | Spunto | |
+| Handicap stones | `newGame.handicap` | Pietre di handicap | |
+| Rules | `newGame.rules.japanese/chinese` | Giapponesi / Cinesi | |
+| Settings path | `settings.about.acknowledgements` | Riconoscimenti | «Impostazioni > Riconoscimenti» |
+| Reset all data | `settings.reset.title` | Reimposta tutti i dati | |
+| Recommend to a friend | `settings.share.title` | Consiglia a un amico | |
+| Display options | `settings.board.*` | Coordinate, Numeri delle mosse, Indicatore dell’ultima mossa, Conferma ogni mossa, Pietre ad alto contrasto | |
+| Game Center | `settings.gameCenter.signIn`, `gc.leaderboard.*.title` | Accedi a Game Center; Punteggio stimato, Miglior precisione in partita, Precisione settimanale, Serie di vittorie più lunga, Avversari sconfitti, Serie di allenamento, Problemi risolti, Abilità complessiva; Obiettivi, Classifiche | |
+| Tips | `settings.tip.coffee/supporter/huge` | Un caffè, Sostenitore, Grazie di cuore | FLAG: the English site says "Coffee, Supporter, and Huge Support" (IAP names); the English UI says "A coffee", "Supporter", "Big thanks". The Italian page uses the app's labels |
+| Sources | lesson strings | Classico del Weiqi (Qijing), Dieci Precetti | site: «il Classico del Weiqi in tredici capitoli», «i Dieci precetti del Go» (sentence case); Smith's The Game of Go stays English (no Italian edition found) |
+| spaced repetition | `tesuji.back.schedule` | «a intervalli progressivi» | site: «ripetizione a intervalli» (as Xiangqiful) |
+
+#### Paid tier names in the Italian UI
+**Goful Premium** (never translated). Plans: Mensile, Annuale, A vita (`paywall.plan.*`); "Acquisto singolo"
+(`paywall.oneTime`); "Sblocca per sempre"; "Inizia la prova gratuita"; "Ripristina acquisti"; "Continua con il piano
+gratuito". FLAG: the paywall says «ID Apple» (7 strings, e.g. `paywall.terms.renewing`) and «Condivisione in famiglia»
+(`paywall.family.*`, with the path «Impostazioni › il tuo nome › Condivisione in famiglia»); Apple Italy now writes
+«Apple Account» and «In famiglia», which the site uses. `paywall.lifetime.warning.message` «per non essere addebitato»
+is ungrammatical («per non ricevere addebiti»).

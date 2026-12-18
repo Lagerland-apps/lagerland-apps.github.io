@@ -1268,3 +1268,67 @@ Other notes: several German UI strings contain en dashes („Länger her als son
 | annual car inspection | Hauptuntersuchung (no interval stated) | house choice |
 | tire rotation | Reifenwechsel (local substitute in the maintenance-log table) | house choice |
 
+
+
+## Goful (`goful`, source `~/Downloads/Go/`, ID 6846838496), added 2026-12-18
+
+Unlisted pre-launch app (pages carry `sitemap: false` and `noindex: true`). Extracted 2026-12-18 from the app's string
+catalog (read-only), the German App Store listing `~/Downloads/Go/Marketing/AppStore/1.0/de.json` and
+`~/Downloads/Go/Docs/ASO/keywords/proposal.json` (`de-DE`).
+
+### German coverage
+| Catalog | keys | `de` translated | % |
+|---|---|---|---|
+| Go/Localizable.xcstrings (main app, includes the paywall, lessons and drill notes) | 3164 | 3164 | 100 % |
+
+There are no widget, extension or InfoPlist catalogs. Blueprint §7: machine-written (Claude), no native review.
+**Verdict: app is in German: yes.**
+
+### Glossary
+| English term on site | English UI string (key) | German UI string | Note |
+|---|---|---|---|
+| Tabs | `Dashboard`, `Play`, `Training`, `Analysis`, `Progress` (`tab.*`) | Übersicht, Spielen, Training, Analyse, Fortschritt | the site calls the Dashboard „die Übersicht“ |
+| Game review | `Game review` (`analysis.title`) | Partieauswertung | site: „Partieauswertung“, „auswerten“ |
+| Analyse (result card button) | `Analyse the game` (`game.over.analyze`) | Partie analysieren | English site says "Tap Analyse"; the button reads "Analyse the game" |
+| Move ratings | `Brilliant`, `Best`, `Good`, `Inaccuracy`, `Mistake`, `Blunder` (`analysis.class.*`) | Brillant, Bester, Gut, Ungenauigkeit, Fehler, Patzer | the coach button is „Bester Zug“ |
+| Accuracy / Score lead / Winning chance | `analysis.row.accuracy`, `analysis.chart.scoreLead`, `analysis.chart.winrate` | Genauigkeit / Punktevorsprung / Gewinnchance | |
+| Rating | `chart.rating` / `progress.rating.history` | Wertung / Rating | FLAG: the app mixes „Wertung“, „Rating“ and „Ratingschritt“ (paywall). Site writes „Wertung“ |
+| Rank seal | `rankSeal.label %@` | Rangsiegel | |
+| Skill radar | `Skill radar` | Fähigkeitsradar | |
+| Insight (Dashboard) | `dashboard.insight.title` | Erkenntnis | |
+| 13 mistake types | `mistake.type.*`: Ignored atari, Self-atari, Missed capture, Ladder misread, Life and death, Missed tesuji, Dead group, Overplay, Slow move, Unneeded defence, Wrong direction, Opening mistake, Endgame loss | atari ignoriert, Selbst-atari, Schlag verpasst, Leiter falsch gelesen, Leben und Tod, tesuji verpasst, Tote Gruppe, Überzogen, Langsamer Zug, Unnötige Verteidigung, Falsche Richtung, Eröffnungsfehler, Endspielverlust | FLAG: lowercase nouns („atari ignoriert“, „Selbst-atari“, „tesuji verpasst“); the site capitalizes them (Atari, Tesuji). „Überzogen“ (an adjective) reads oddly as a label for "Overplay". „Endspielverlust“ while the phase is called „Yose“ |
+| Go loanwords | atari, sente, gote, joseki, fuseki, yose, komi, kyu, dan | app: mostly lowercase in running text (atari 24× vs Atari 3×, sente 76× vs Sente 16×, „25 kyu bis 5 dan“) | FLAG: German capitalizes nouns. Site prose writes Atari, Sente, Gote, Joseki, Fuseki, Yose, Komi, Kyu, Dan; the example cards quote the app verbatim („im atari“, „sente-Züge“, „gote-Züge“) |
+| Ladder (of opponents) | `diagnostic.persistence.progressNotSaved` | Leiter („Leiterfortschritt“, „Kyu/Dan-Leiter“) | the same word as the Go ladder (shicho); site says „Gegnerleiter“ or „Leiter der Gegner“ where it could be ambiguous |
+| Opponent tiers | `opponent.tier.*` | Neuling, Anfänger, Gelegenheitsspieler, Mittelstufe, Vereinsspieler, Fortgeschritten, Experte, Meister (order not checked) | site names only the ends: „Neuling“ bis „Meister“ |
+| Today's challenge | `play.daily.title %@` | Heutige Herausforderung | |
+| New game / Pass / Undo | `newGame.title`, `game.pass`, `game.undo` | Neue Partie / Passen / Rückgängig | |
+| Rules / Komi / Handicap | `newGame.rules.japanese` / `chinese`, `newGame.komi` | Japanisch / Chinesisch, Komi; site: „Vorgabe“, „Vorgabesteine“ | |
+| Coach buttons | `coach.bestMove`, `coach.ownership` | Bester Zug, Gebiet | Settings `settings.coach.show` „Coach in Partien“ |
+| Lesson tracks | `lessonTrack.*`: Fundamentals, Capturing, Life & Death, Fuseki, Joseki, Middlegame, Yose, Advanced | Grundlagen, Schlagen, Leben & Tod, Fuseki, Joseki, Mittelspiel, Yose, Fortgeschritten | |
+| Modules | `module.*.title`: Tsumego Trail, Capture Drills, Joseki Lab, Fuseki Compass, Yose Counting, Handicap Dojo, Skill Assessment | Tsumego-Pfad, Schlagübungen, Joseki-Labor, Fuseki-Kompass, Yose-Zählen, Vorgabe-Dojo, Einstufungstest | FLAG: `assessment.title` says „Einstufung“, the module „Einstufungstest“; site uses „Einstufungstest“. Tesuji Gym („Tesuji-Gym“) is never named on the site |
+| Puzzles | `gc.leaderboard.puzzles_solved.title` etc. | Aufgaben, Trainingsaufgaben | the paywall says „Rätsel“ once (`paywall.benefit.training.detail`) |
+| Game phases | `phase.opening` / `middle` / `endgame` | Fuseki / Chuban / Yose | |
+| Board sets | `set.*.name`: Honinbo, Jade Pavilion, Hanok, Kyoto Night, Glacier, Celestial, Sumi-e | Honinbo, Jadepavillon, Hanok, Nacht in Kyoto, Gletscher, Himmlisch, Sumi-e | the app localizes four set names; the site follows the app |
+| Board and stones (setting) | `settings.board.set` | Brett und Steine; site: „Set aus Brett und Steinen“ | store listing: „Sets aus Brett und Steinen“ |
+| Display options | `settings.board.*` | Steine mit hohem Kontrast, Koordinaten, Zugnummern, Markierung des letzten Zuges, Jeden Zug bestätigen | |
+| Copy SGF / Copy Position | `command.copySGF` / `command.copyPosition` | SGF kopieren / Stellung kopieren | |
+| Reset all data | `settings.reset.title` | Alle Daten zurücksetzen | |
+| Recommend to a friend | `settings.share.title` | Einem Freund empfehlen | |
+| Acknowledgements | `acknowledgements.title` | Danksagungen | site: „Einstellungen › Danksagungen“ |
+| Game Center leaderboards | `gc.leaderboard.*.title` | Geschätzte Wertung, Beste Partiegenauigkeit, Wöchentliche Genauigkeit, Längste Siegesserie, Besiegte Gegner, Trainingsserie, Gelöste Aufgaben, Gesamtstärke | Game Center text not live until the next Game Center version submission (blueprint §7) |
+| Achievements / Leaderboards | `settings.gameCenter.*` | Erfolge / Bestenlisten | |
+| Goful Premium | `paywall.eyebrow` | Goful Premium | never translated |
+| Monthly / Yearly / Lifetime | `paywall.plan.*` | Monatlich / Jährlich / Lebenslang | plan cards: „Premium · Monatlich“, „Premium · Jährlich“, „Lebenslang“ |
+| Free plan | `paywall.continueFree` | kostenloser Tarif | site: „kostenlose Version“, plan card „Kostenlos“ |
+| Restore purchases | `paywall.restore` | Käufe wiederherstellen | |
+| Family Sharing | `paywall.family.title` | Familienfreigabe | |
+| Tips | `settings.tip.coffee` / `supporter` / `huge` | Ein Kaffee / Unterstützer / Großes Dankeschön | English page now names the UI strings (A coffee, Supporter, Big thanks) |
+| Ten Precepts of Go | `lesson.adv.03.s5.question` | Zehn Gebote (des Go) | |
+| ladder breaker / star point / avalanche | `capture.motif.ladderBreaker`, `board.point.star`, `joseki.drill.ref_avalanche_*` | Leiterbrecher / Sternpunkt / Lawine | |
+
+### German App Store listing
+- Name: **Goful: Go – Brettspiel mit KI** (English: "Goful: Go Strategy Board Game", so it differs; the German name has an en dash, which the site never copies)
+- Subtitle: **Strategie, Rätsel & Lektionen**
+- Keywords field: spiele, spiel, ohne, internet, brettspiele, denkspiele, puzzle, logik, lernen, anfänger, analyse, offline
+- In-app purchases: not yet approved; no German store prices to check.
+- Site keyword research (Google suggest de/DE, 2026-12-18): `go spiel app` (primary), `go spielen lernen`, `go spiel gegen ki`, `go spielen gegen computer`, `go brettspiel app`, `go spiel für anfänger`, `go lernen app`, `tsumego` (mostly English results). „go app“ alone is useless (Strabag, Munich transit).

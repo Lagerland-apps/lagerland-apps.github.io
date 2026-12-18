@@ -811,6 +811,33 @@
     "nl": "/nl/apps/earnlock/support/",
     "pt": "/pt/apps/earnlock/support/"
   },
+  "/apps/goful/": {
+    "de": "/de/apps/goful/",
+    "en": "/apps/goful/",
+    "es": "/es/apps/goful/",
+    "fr": "/fr/apps/goful/",
+    "it": "/it/apps/goful/",
+    "nl": "/nl/apps/goful/",
+    "pt": "/pt/apps/goful/"
+  },
+  "/apps/goful/privacy/": {
+    "de": "/de/apps/goful/privacy/",
+    "en": "/apps/goful/privacy/",
+    "es": "/es/apps/goful/privacy/",
+    "fr": "/fr/apps/goful/privacy/",
+    "it": "/it/apps/goful/privacy/",
+    "nl": "/nl/apps/goful/privacy/",
+    "pt": "/pt/apps/goful/privacy/"
+  },
+  "/apps/goful/support/": {
+    "de": "/de/apps/goful/support/",
+    "en": "/apps/goful/support/",
+    "es": "/es/apps/goful/support/",
+    "fr": "/fr/apps/goful/support/",
+    "it": "/it/apps/goful/support/",
+    "nl": "/nl/apps/goful/support/",
+    "pt": "/pt/apps/goful/support/"
+  },
   "/apps/gymlogger-x/": {
     "de": "/de/apps/gymlogger-x/",
     "en": "/apps/gymlogger-x/",

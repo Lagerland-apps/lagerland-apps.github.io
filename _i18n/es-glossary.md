@@ -1905,3 +1905,75 @@ Not live. The es-ES draft (`docs/appstore/es-ES/metadata.md`, unpublished, refer
 | Tody / Sweepy: Home Cleaning Schedule | Tody / Sweepy | Tody is in Spanish; Sweepy is not (de, fr, en, it, ja, nl, ru, uk) |
 | furnace or air-conditioner filter | el filtro de la calefacción o del aire acondicionado | Spanish homes rarely have a furnace |
 | annual car inspection | la ITV | |
+
+## Goful (`goful`, source `~/Downloads/Go/`, ID 6846838496, NOT released; added 2026-12-18)
+
+Built from the English page `_apps/goful.md`, the app's string catalog `Go/Localizable.xcstrings` (read 2026-12-18),
+the approved es listing `Marketing/AppStore/1.0/es.json` and `Docs/ASO/keywords/proposal.json` (es-ES).
+
+### Spanish coverage
+| Catalog | keys | `es` translated | % |
+|---|---|---|---|
+| Go/Localizable.xcstrings | 3164 | 3164 | 100 % |
+
+Register: tú. Blueprint §7: machine-written, no native review yet. Spanish (Spain) and Spanish (Mexico) are both among
+the 39 languages. **Verdict: app is in Spanish: yes.**
+
+### Glossary
+| English term on site | English UI string (key) | Spanish UI string (verbatim) | Note |
+|---|---|---|---|
+| Go | (listing) | Go | capitalised, as the es listing writes it («Juega al Go»); baduk, weiqi lowercase |
+| Dashboard / Play / Training / Analysis / Progress (tabs) | `tab.*` | Panel / Jugar / Entrenar / Análisis / Progreso | |
+| Tsumego Trail | `module.tsumegoTrail.title` | Ruta de tsumego | |
+| Capture Drills | `module.captureDrills.title` | Ejercicios de captura | |
+| Joseki Lab | `module.josekiLab.title` | Laboratorio de joseki | |
+| Fuseki Compass | `module.fusekiCompass.title` | Brújula de fuseki | sections «Órdenes de construcción» (build orders) and «Elige el punto»; the site says «secuencias de apertura» |
+| Yose Counting | `module.yoseCounting.title` | Conteo de yose | |
+| Handicap Dojo | `module.handicapDojo.title` | Dojo de handicap | |
+| Skill Assessment | `module.skillAssessment.title` | Evaluación de nivel | |
+| Daily plan / today's challenge | `module.dailyPlan.title`, `play.daily.title` | Plan diario / «Reto de hoy» | |
+| rank / rating | `dashboard.rank.title`, `chart.rating` | nivel («Tu nivel») / Puntuación | the app also says «rango» («Sello de rango», «Subida de rango»); the site writes «nivel» for the rank, «sello de rango» for the red seal |
+| skill radar | `progress.radar.title` | Radar de habilidades | |
+| insight (Dashboard card) | `dashboard.insight.title` | Observación | |
+| opponent tiers | `opponent.tier.*` | Novato, Principiante, Aficionado, Intermedio, Jugador de club, Avanzado, Experto, Maestro | site: «ocho categorías» (keeps «nivel» for the rank) |
+| lesson tracks | `lessonTrack.*.title` | Fundamentos, Captura, Vida y muerte, Fuseki, Joseki, Medio juego, Yose, Avanzado | «itinerario» for track, as on Xiangqiful |
+| move ratings | `analysis.class.*` | Brillante, La mejor, Buena, Imprecisión, Error, Grave error | |
+| full-depth analysis | `analysis.deep` | Análisis a máxima profundidad | quick depth has no UI string; site: «en análisis rápido» |
+| game review | `paywall.hero.analysisLimit.title` | revisión («la segunda revisión gratuita de hoy») | |
+| Analyse (result card / last game) | `game.over.analyze` / `dashboard.lastGame.analyse` | Analizar la partida / Analizar | |
+| score lead / win rate | `analysis.chart.scoreLead`, `progress.record.winRate` | Ventaja en puntos / Porcentaje de victorias | |
+| coach hints: Best move / Territory | `coach.bestMove`, `coach.ownership` | Mejor jugada / Territorio | «pistas del entrenador» (`paywall.hero.coachLimit.title`) |
+| mistake types | `mistake.type.*` | Atari ignorado, Autoatari, Captura perdida, Escalera mal leída, Vida y muerte, Tesuji perdido, Grupo muerto, Exceso de agresividad, Jugada lenta, Defensa innecesaria, Dirección equivocada, Error de apertura, Pérdida en el final | see flags 1 |
+| board and stone sets | `set.*.name` | Honinbo, Pabellón de Jade, Hanok, Noche de Kioto, Glaciar, Celestial, Sumi-e | three set names are localized; the site uses the app's names. «conjuntos de tablero y piedras» (listing), never «juego» (reads as game) |
+| made in Blender | (listing) | creados con Blender | |
+| high-contrast stones | `settings.board.highContrast` | Piedras de alto contraste | |
+| Settings › Acknowledgements | `settings.about.acknowledgements` | Ajustes > Agradecimientos | the screen title itself is «Créditos» (`acknowledgements.title`), see flags 2 |
+| Reset all data | `settings.reset.title` | Restablecer todos los datos | |
+| Recommend to a friend | `settings.share.title` | Recomendar a un amigo | |
+| Copy SGF / Copy Position | `command.copySGF`, `command.copyPosition` | Copiar SGF / Copiar posición | |
+| tips: Coffee, Supporter, Huge Support | `settings.tip.coffee/supporter/huge` | Un café / Colaborador / Muchas gracias | English UI: "A coffee", "Supporter", "Big thanks" (the English page says "Huge Support"), see flags 3 |
+| Restore purchases | `paywall.restore` | Restaurar compras | |
+| Goful Premium | `paywall.eyebrow` | Goful Premium | never translated |
+| Monthly / Yearly / Lifetime | `paywall.plan.*` | Mensual / Anual / De por vida | |
+| Ten Precepts of Go / Classic of Go in Thirteen Chapters | `lesson.adv.*` | Diez Preceptos / «El Clásico del Weiqi (Qijing)» | site: «los Diez Preceptos del Go», «el Clásico del weiqi en trece capítulos»; Smith's The Game of Go stays in English (no Spanish edition found) |
+| Game Center leaderboards | `gc.leaderboard.*` | Puntuación estimada, Mejor precisión en una partida, Rivales derrotados, Habilidad global, Problemas resueltos, Racha de entrenamiento | «clasificaciones», «logros» |
+
+### Paid tier names in the Spanish UI
+**Goful Premium** (never translated); plans Mensual, Anual, De por vida; «Prueba gratuita de %lld días»; «Compra única».
+Site plan cards: Gratis, Premium · Mensual, Premium · Anual, De por vida.
+
+### Spanish App Store listing
+Approved 1.0 text (`Marketing/AppStore/1.0/es.json`); name **Goful: Go, juego de estrategia**, subtitle **Problemas,
+lecciones e IA** (proposal.json es-ES). Keywords: juegos, sin, internet, conexión, offline, mesa, mentales,
+rompecabezas, lógica, aprender, principiante, tablero. Terms used: «rivales con IA», «dónde has perdido puntos»,
+«conjuntos de tablero y piedras creados con Blender», «problemas personalizados».
+
+### Flags
+1. «Captura perdida» and «Tesuji perdido» are literal: they read as "a lost capture / lost tesuji". Spanish would say
+   «Captura no vista» / «Tesuji pasado por alto» (Xiangqiful writes «mate pasado por alto»). The site quotes the app.
+2. Acknowledgements is «Agradecimientos» in Settings but the screen title is «Créditos».
+3. Family Sharing is «Compartir en familia» in most paywall strings but «En familia» in `paywall.family.sheet.howTo`
+   (Apple's name); the app also writes «ID de Apple» (Apple Spain now says «cuenta de Apple») and «La App Store»
+   (feminine, `paywall.unavailable`). The site writes En familia, cuenta de Apple, el App Store.
+4. Rank is «nivel» on most screens and «rango» on others («Sin rango», «Sello de rango», «Subida de rango»).
+5. Fuseki Compass's «Órdenes de construcción» calques the gaming term "build orders".
