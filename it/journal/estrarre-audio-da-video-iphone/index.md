@@ -3,7 +3,7 @@ layout: journal
 slug: estrarre-audio-da-video-iphone
 permalink: /it/journal/estrarre-audio-da-video-iphone/
 local_only: true
-last_updated: 2026-11-19
+last_updated: 2026-12-20
 date: 2026-11-19
 title: "Come estrarre l’audio da un video su iPhone e sul Mac"
 seo:
@@ -16,7 +16,7 @@ seo:
     - "estrarre audio da video iphone comandi rapidi"
     - "estrarre solo audio da video iphone"
 lede: "Su iPhone, Apple spiega come modificare l’audio di un video in Foto e come aggiungere solo l’audio di un clip a un progetto iMovie; sul Mac, la guida di QuickTime Player spiega come estrarre la traccia audio dal Finder. Qui trovi i passaggi che Apple documenta e come ricavare l’audio in un file con MediaKit, che lavora sul dispositivo e non scrive in MP3."
-quick_answer: "Su iPhone, Apple spiega come modificare l’audio di un video in Foto e come aggiungere a un progetto iMovie solo l’audio di un clip, con Altro e poi “Solo audio”. Per avere l’audio in un file c’è MediaKit, un’app per iPhone e Mac: lo strumento Estrai, nella categoria Audio, estrae la traccia audio da un video sul dispositivo, senza caricarlo. Estrai si usa senza pagare nei primi 3 giorni dopo l’installazione, poi serve Pro. MediaKit scrive l’audio in M4A (AAC), WAV, AIFF, ALAC o CAF, non in MP3. Sul Mac, Apple documenta anche l’estrazione della traccia audio dal Finder."
+quick_answer: "Su iPhone, Apple spiega come modificare l’audio di un video in Foto e come aggiungere a un progetto iMovie solo l’audio di un clip, con Altro e poi “Solo audio”. Per avere l’audio in un file c’è MediaKit, un’app per iPhone, iPad e Mac: lo strumento Estrai, nella categoria Audio, estrae la traccia audio da un video sul dispositivo, senza caricarlo. Estrai si usa senza pagare nei primi 3 giorni dopo l’installazione, poi serve Pro. MediaKit scrive l’audio in M4A (AAC), WAV, AIFF, ALAC o CAF, non in MP3. Sul Mac, Apple documenta anche l’estrazione della traccia audio dal Finder."
 excerpt: "Estrarre l’audio da un video su iPhone: cosa documenta Apple per Foto, iMovie, Comandi Rapidi e Mac, lo strumento Estrai di MediaKit, cosa resta gratuito, i formati di uscita (niente MP3) e perché un estrattore online carica il video su un server."
 faq:
   - q: "Come estrarre l’audio da un video su iPhone?"
@@ -53,16 +53,16 @@ Sul Mac la pagina su QuickTime Player descrive un’altra strada, nel Finder. Fa
 
 ## Estrarre l’audio con MediaKit
 
-MediaKit riunisce più di 150 strumenti per video, audio, immagini, PDF, archivi ed ebook, su iPhone e su Mac. Ogni strumento funziona sul dispositivo e il video non viene caricato da nessuna parte. Nella categoria Audio, lo strumento Estrai ha questa descrizione nell’app: “Estrae la traccia audio da un video”.
+MediaKit riunisce più di 150 strumenti per video, audio, immagini, PDF, archivi ed ebook, su iPhone, iPad e Mac. Ogni strumento funziona sul dispositivo e il video non viene caricato da nessuna parte. Nella categoria Audio, lo strumento Estrai ha questa descrizione nell’app: “Estrae la traccia audio da un video”.
 
 I passaggi, in ordine:
 
-1. Aggiungi il video. Su iPhone scegli il file da Foto o dal selettore dei file, oppure invialo dal foglio di condivisione con “Invia a MediaKit”.
+1. Aggiungi il video. Su iPhone e iPad scegli il file da Foto o dal selettore dei file, oppure invialo dal foglio di condivisione con “Invia a MediaKit”.
 2. Scegli Estrai nella categoria Audio e imposta le opzioni.
 3. Tocca Esegui. Prima, la schermata dello strumento mostra una stima delle dimensioni del risultato.
-4. Salva o condividi il file audio. Su iPhone resta anche nella scheda “Libreria”.
+4. Salva o condividi il file audio. Su iPhone e iPad resta anche nella scheda “Libreria”.
 
-MediaKit richiede iOS 17 o successivo su iPhone e macOS 14.6 o successivo sul Mac.
+MediaKit richiede iOS 18 o successivo su iPhone, iPadOS 18 o successivo su iPad e macOS 14.6 o successivo sul Mac.
 
 ## Cosa è gratuito
 
@@ -95,7 +95,7 @@ MediaKit non invia nulla: l’app non fa richieste di rete per conto suo e funzi
 - Non è un editor video con timeline: è un insieme di strumenti con uno scopo ciascuno.
 - Le sei azioni di Comandi Rapidi che l’app aggiunge su iPhone e Mac non includono l’estrazione dell’audio.
 
-Quanto al costo, Converti audio resta gratuito, un file alla volta. Gli altri strumenti, tra cui Estrai e Muto, funzionano per 3 giorni, con un’esportazione per esecuzione e senza pagamento, poi richiedono Pro: {P_MONTHLY@mediakit}/mese, {P_YEARLY@mediakit}/anno o {P_LIFETIME@mediakit} a vita. I prezzi indicati sono quelli di App Store in Italia. Un solo acquisto vale per iPhone e Mac. Comprimi video, che resta gratuito, serve quando il file da inviare è troppo pesante: l’articolo su come [comprimere un video per l’email](/journal/compress-a-video-for-email/){: hreflang="en"} (in inglese) spiega i limiti di dimensione.
+Quanto al costo, Converti audio resta gratuito, un file alla volta. Gli altri strumenti, tra cui Estrai e Muto, funzionano per 3 giorni, con un’esportazione per esecuzione e senza pagamento, poi richiedono Pro: {P_MONTHLY@mediakit}/mese, {P_YEARLY@mediakit}/anno o {P_LIFETIME@mediakit} a vita. I prezzi indicati sono quelli di App Store in Italia. Un solo acquisto vale per iPhone, iPad e Mac. Comprimi video, che resta gratuito, serve quando il file da inviare è troppo pesante: l’articolo su come [comprimere un video per l’email](/journal/compress-a-video-for-email/){: hreflang="en"} (in inglese) spiega i limiti di dimensione.
 
 ## Quale strumento scegliere
 

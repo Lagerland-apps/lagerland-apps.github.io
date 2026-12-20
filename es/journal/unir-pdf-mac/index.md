@@ -3,12 +3,12 @@ layout: journal
 slug: unir-pdf-mac
 permalink: /es/journal/unir-pdf-mac/
 local_only: true
-last_updated: 2026-11-19
+last_updated: 2026-12-20
 date: 2026-11-19
 title: "Unir PDF en Mac: arrastrar miniaturas en Vista Previa o usar MediaKit"
 seo:
   title: "Unir PDF en Mac: miniaturas en Vista Previa o MediaKit"
-  description: "Cómo unir PDF en Mac: los pasos de Apple en Vista Previa, la herramienta «Combinar» de MediaKit en Mac e iPhone, y qué opción es gratis."
+  description: "Cómo unir PDF en Mac: los pasos de Apple en Vista Previa, la herramienta «Combinar» de MediaKit en Mac, iPhone y iPad, y qué opción es gratis."
   keywords:
     - "unir pdf mac"
     - "unir dos pdf mac"
@@ -18,9 +18,9 @@ seo:
     - "unir pdf macbook"
     - "unir documentos pdf mac"
     - "combinar archivos pdf en mac"
-lede: "Un contrato en un PDF y sus anexos en otros tres: antes de enviarlos o subirlos a un formulario, a menudo conviene tenerlo todo en un solo archivo. En el Mac puedes unirlos con Vista Previa, que ya está en el Mac, o con MediaKit, que los ordena en una lista y también funciona en iPhone."
-quick_answer: "Para unir PDF en Mac con Vista Previa, abre los PDF, selecciona Visualización > Miniaturas en cada uno y arrastra las miniaturas de la barra lateral de un PDF a la del otro. Para añadir un PDF entero, Apple aconseja arrastrar su icono desde el Finder hasta la barra lateral. Vista Previa guarda los cambios automáticamente, avisa Apple, así que duplica antes los originales con Archivo > Duplicar si quieres conservarlos. MediaKit, una app de Lagerland Apps para Mac e iPhone, une PDF en el dispositivo con su herramienta «Combinar». No es una de sus cinco herramientas gratis para siempre: funciona sin pagar durante los 3 primeros días y después requiere Pro."
-excerpt: "Unir PDF en Mac: los pasos de Apple en Vista Previa (miniaturas y barra lateral), la herramienta «Combinar» de MediaKit en Mac y iPhone, qué es gratis y qué supone unir PDF en una web."
+lede: "Un contrato en un PDF y sus anexos en otros tres: antes de enviarlos o subirlos a un formulario, a menudo conviene tenerlo todo en un solo archivo. En el Mac puedes unirlos con Vista Previa, que ya está en el Mac, o con MediaKit, que los ordena en una lista y también funciona en iPhone y iPad."
+quick_answer: "Para unir PDF en Mac con Vista Previa, abre los PDF, selecciona Visualización > Miniaturas en cada uno y arrastra las miniaturas de la barra lateral de un PDF a la del otro. Para añadir un PDF entero, Apple aconseja arrastrar su icono desde el Finder hasta la barra lateral. Vista Previa guarda los cambios automáticamente, avisa Apple, así que duplica antes los originales con Archivo > Duplicar si quieres conservarlos. MediaKit, una app de Lagerland Apps para Mac, iPhone y iPad, une PDF en el dispositivo con su herramienta «Combinar». No es una de sus cinco herramientas gratis para siempre: funciona sin pagar durante los 3 primeros días y después requiere Pro."
+excerpt: "Unir PDF en Mac: los pasos de Apple en Vista Previa (miniaturas y barra lateral), la herramienta «Combinar» de MediaKit en Mac, iPhone y iPad, qué es gratis y qué supone unir PDF en una web."
 faq:
   - q: "¿Cómo unir dos PDF en Mac?"
     a: "Con Vista Previa: abre los dos PDF, selecciona Visualización > Miniaturas en cada uno y arrastra las miniaturas que quieras de la barra lateral de un PDF a la del otro, según la guía de Apple. Las páginas pueden quedar al final o entre las que ya hay, y se reordenan arrastrándolas. En MediaKit, abre «Combinar» en la categoría PDF, suelta al menos dos archivos y ordénalos en la lista."
@@ -33,7 +33,7 @@ faq:
   - q: "¿Cómo cambiar el orden de las páginas de un PDF en Mac?"
     a: "En Vista Previa, selecciona Visualización > Miniaturas, o Visualización > Hoja de contactos, y arrastra las páginas a su nueva posición, según la guía de Apple. En MediaKit, el orden entre archivos se cambia en la lista «Orden de combinación», y la categoría PDF incluye la herramienta «Reordenar páginas»."
   - q: "¿Se pueden unir PDF desde el iPhone?"
-    a: "Los pasos de Apple de este artículo son para Vista Previa, en el Mac. En el iPhone (iOS 17 o posterior), MediaKit tiene la misma herramienta «Combinar» en la categoría PDF, con una lista que se reordena arrastrando. «Combinar PDF» es además una acción de la app Atajos en iPhone y Mac."
+    a: "Los pasos de Apple de este artículo son para Vista Previa, en el Mac. En el iPhone (iOS 18 o posterior) y en el iPad (iPadOS 18 o posterior), MediaKit tiene la misma herramienta «Combinar» en la categoría PDF, con una lista que se reordena arrastrando. «Combinar PDF» es además una acción de la app Atajos en iPhone y Mac."
   - q: "¿Qué pasa con un PDF protegido con contraseña?"
     a: "MediaKit avisa de que el archivo está protegido con contraseña y de que hay que desbloquearlo primero, con la herramienta «Desbloquear» de la categoría PDF. La guía de Apple para combinar PDF no trata este caso."
   - q: "¿Es seguro unir PDF en una web?"
@@ -43,7 +43,7 @@ mentioned_apps:
 read_time: "6 min de lectura"
 ---
 
-Vista Previa, la app del Mac para ver PDF e imágenes, une PDF cuando arrastras las miniaturas de las páginas de un documento a otro. Apple describe ese camino en su guía y avisa de que la app guarda los cambios automáticamente, así que conviene duplicar antes los originales. [MediaKit](/es/apps/mediakit/), una app de Lagerland Apps, el estudio que publica este sitio, ofrece otra vía en Mac y en iPhone: una herramienta «Combinar» que ordena los archivos en una lista y trabaja en el dispositivo. No está entre sus cinco herramientas gratis para siempre.
+Vista Previa, la app del Mac para ver PDF e imágenes, une PDF cuando arrastras las miniaturas de las páginas de un documento a otro. Apple describe ese camino en su guía y avisa de que la app guarda los cambios automáticamente, así que conviene duplicar antes los originales. [MediaKit](/es/apps/mediakit/), una app de Lagerland Apps, el estudio que publica este sitio, ofrece otra vía en Mac, iPhone y iPad: una herramienta «Combinar» que ordena los archivos en una lista y trabaja en el dispositivo. No está entre sus cinco herramientas gratis para siempre.
 
 ## ¿Cómo unir PDF con Vista Previa?
 
@@ -73,7 +73,7 @@ Otra página de la guía, [«Añadir, eliminar o mover páginas en un archivo PD
 
 ## ¿Cómo unir PDF en Mac con MediaKit?
 
-MediaKit funciona en Mac con macOS 14.6 o posterior y en iPhone con iOS 17 o posterior. Su herramienta para unir PDF se llama «Combinar» y está en la categoría PDF. Trabaja en el dispositivo: no sube los archivos a ningún sitio ni pide cuenta.
+MediaKit funciona en Mac con macOS 14.6 o posterior, en iPhone con iOS 18 o posterior y en iPad con iPadOS 18 o posterior. Su herramienta para unir PDF se llama «Combinar» y está en la categoría PDF. Trabaja en el dispositivo: no sube los archivos a ningún sitio ni pide cuenta.
 
 En el Mac, los pasos son estos:
 
@@ -89,11 +89,11 @@ Si lo que tienes son imágenes, la herramienta «Imágenes a PDF» las reúne en
 
 ### Qué es gratis y qué requiere Pro
 
-«Combinar» no está entre las cinco herramientas de MediaKit gratis sin límite de tiempo, que son comprimir vídeo, comprimir imagen, cambiar el tamaño de una imagen, convertir audio y comprimir PDF. Durante los 3 primeros días tras instalar la app, «Combinar» y las demás herramientas funcionan sin pagar, con una exportación por ejecución, y una unión de varios PDF cuenta como una sola exportación. Después requieren Pro, igual que el procesamiento por lotes. Pro cuesta {P_MONTHLY@mediakit}/mes, {P_YEARLY@mediakit}/año o {P_LIFETIME@mediakit} de por vida (precios del App Store de España), y una sola compra cubre iPhone y Mac.
+«Combinar» no está entre las cinco herramientas de MediaKit gratis sin límite de tiempo, que son comprimir vídeo, comprimir imagen, cambiar el tamaño de una imagen, convertir audio y comprimir PDF. Durante los 3 primeros días tras instalar la app, «Combinar» y las demás herramientas funcionan sin pagar, con una exportación por ejecución, y una unión de varios PDF cuenta como una sola exportación. Después requieren Pro, igual que el procesamiento por lotes. Pro cuesta {P_MONTHLY@mediakit}/mes, {P_YEARLY@mediakit}/año o {P_LIFETIME@mediakit} de por vida (precios del App Store de España), y una sola compra cubre iPhone, iPad y Mac.
 
-## ¿Y desde el iPhone?
+## ¿Y desde el iPhone o el iPad?
 
-Los pasos de Apple de arriba son para Vista Previa, en el Mac. En el iPhone, MediaKit tiene la misma herramienta «Combinar» en la categoría PDF. Hasta que añades dos archivos, la lista indica «Añade 2 o más archivos para combinar»; después los reordenas arrastrándolos. También puedes enviarle los PDF desde el menú de compartir. La app no tiene versión para iPad.
+Los pasos de Apple de arriba son para Vista Previa, en el Mac. En el iPhone y en el iPad, MediaKit tiene la misma herramienta «Combinar» en la categoría PDF. Hasta que añades dos archivos, la lista indica «Añade 2 o más archivos para combinar»; después los reordenas arrastrándolos. También puedes enviarle los PDF desde el menú de compartir.
 
 Si usas la app Atajos, «Combinar PDF» es una de las seis acciones de MediaKit, en iPhone y en Mac.
 
@@ -107,7 +107,7 @@ Si unes un contrato, una nómina o un escaneo, MediaKit evita ese viaje: ninguna
 
 | | Vista Previa | MediaKit |
 |---|---|---|
-| Dónde | Mac (la guía de Apple citada) | Mac e iPhone, no iPad |
+| Dónde | Mac (la guía de Apple citada) | Mac, iPhone y iPad |
 | Cómo se unen | Arrastrando miniaturas entre barras laterales, o un PDF desde el Finder | Lista «Orden de combinación» con los archivos que sueltas |
 | Cambiar el orden | Arrastrar miniaturas | Arrastrar un archivo o usar sus flechas |
 | Páginas concretas | Se arrastran solo las miniaturas que quieras | «Intervalos de páginas», iguales para cada archivo |
@@ -115,7 +115,7 @@ Si unes un contrato, una nómina o un escaneo, MediaKit evita ese viaje: ninguna
 | Coste | Ya está en el Mac; la guía no menciona ningún pago | No es de las cinco herramientas gratis para siempre: 3 días sin pagar y después Pro |
 | Automatizar | La guía de Apple no lo menciona | Acción «Combinar PDF» en Atajos |
 
-Vista Previa basta si te resulta cómodo arrastrar miniaturas entre ventanas. MediaKit encaja mejor si prefieres una lista ordenable con intervalos de páginas y marcadores, si unes desde el iPhone o si quieres lanzar la unión desde Atajos. Para anotar o editar a fondo un PDF, la [comparativa con PDF Expert](/es/alternatives/pdf-expert/) explica cuándo conviene una app dedicada.
+Vista Previa basta si te resulta cómodo arrastrar miniaturas entre ventanas. MediaKit encaja mejor si prefieres una lista ordenable con intervalos de páginas y marcadores, si unes desde el iPhone o el iPad, o si quieres lanzar la unión desde Atajos. Para anotar o editar a fondo un PDF, la [comparativa con PDF Expert](/es/alternatives/pdf-expert/) explica cuándo conviene una app dedicada.
 
 ## Si el PDF unido pesa demasiado
 

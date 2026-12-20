@@ -3,10 +3,10 @@ layout: app
 slug: mediakit
 ref: /apps/mediakit/
 permalink: /it/apps/mediakit/
-translated_from: 2026-11-08
+translated_from: 2026-12-20
 tagline: "Più di 150 strumenti per video, audio, immagini, PDF e molto altro, direttamente sul tuo dispositivo."
 og_tagline: "Più di 150 strumenti, sul tuo dispositivo."
-quick_answer: "MediaKit comprime video, PDF e altri file su iPhone e Mac senza caricarli online. L’app ha più di 150 strumenti per comprimere, convertire e modificare video, audio, immagini, PDF, archivi ed ebook. Ognuno funziona sul tuo dispositivo e non c’è nessun account da creare. Cinque strumenti restano gratuiti per sempre (Comprimi video, Comprimi immagine, Ridimensiona, Converti audio e Comprimi PDF), e nei tuoi primi 3 giorni puoi usare tutti gli altri su un file alla volta, senza pagare. Pro aggiunge tutti gli strumenti e l’elaborazione in batch a {P_MONTHLY}/mese, {P_YEARLY}/anno o {P_LIFETIME} a vita, e un solo acquisto vale per iPhone e Mac."
+quick_answer: "MediaKit comprime video, PDF e altri file su iPhone, iPad e Mac senza caricarli online. L’app ha più di 150 strumenti per comprimere, convertire e modificare video, audio, immagini, PDF, archivi ed ebook. Ognuno funziona sul tuo dispositivo e non c’è nessun account da creare. Cinque strumenti restano gratuiti per sempre (Comprimi video, Comprimi immagine, Ridimensiona, Converti audio e Comprimi PDF), e nei tuoi primi 3 giorni puoi usare tutti gli altri su un file alla volta, senza pagare. Pro aggiunge tutti gli strumenti e l’elaborazione in batch a {P_MONTHLY}/mese, {P_YEARLY}/anno o {P_LIFETIME} a vita, e un solo acquisto vale per iPhone, iPad e Mac."
 price_lead: "Gratis"
 price_tier: "Pro"
 pricing_note: "Puoi annullare un abbonamento in qualsiasi momento. Cinque strumenti restano gratuiti senza limiti di tempo."
@@ -44,29 +44,31 @@ plans:
     features:
       - "Tutto quello che c’è in Pro · Annuale"
       - "Acquisto unico, senza rinnovo"
-      - "Un solo acquisto vale per iPhone e Mac"
+      - "Un solo acquisto vale per iPhone, iPad e Mac"
       - "In famiglia incluso"
       - "“Ripristina acquisti” è in Impostazioni, sotto “Il tuo piano”"
 
 seo:
   title: "Comprimere video iPhone e Mac senza caricarli | MediaKit"
-  description: "Comprimi video su iPhone e Mac senza caricarli online. MediaKit ha più di 150 strumenti per video, audio, immagini e PDF, e cinque sono gratuiti."
+  description: "Comprimi video su iPhone, iPad e Mac senza caricarli online. MediaKit ha più di 150 strumenti per video, audio, immagini e PDF, e cinque sono gratuiti."
   keywords:
     - comprimere video iphone
     - comprimere video mac
+    - comprimere video ipad
     - comprimere pdf iphone
     - convertire video in mp4 iphone
     - convertitore video iphone
+    - convertitore video ipad
     - app comprimere video iphone
     - ridurre dimensione video iphone
 
 hero:
   pre_headline: "Per chi crea contenuti, chi fa podcast e chiunque preferisca non caricare file personali su un sito di conversione"
-  headline: "Comprimi video su iPhone e Mac. MediaKit ha più di 150 strumenti, e nessuno carica i tuoi file."
+  headline: "Comprimi video su iPhone, iPad e Mac. MediaKit ha più di 150 strumenti, e nessuno carica i tuoi file."
   secondary: "Trascina un video, una foto, un PDF, un file audio, un archivio o un ebook e MediaKit ti propone gli strumenti adatti. Ogni strumento funziona sul tuo dispositivo."
   subheadline: "Prima di premere Esegui, la schermata dello strumento stima le dimensioni del risultato. Dopo, il risultato mostra lo spazio risparmiato accanto a un confronto affiancato. Cinque strumenti restano gratuiti per sempre, e nei tuoi primi 3 giorni puoi usare tutti gli altri senza pagare."
   cta_label: "Scarica gratis"
-  alt: "MediaKit: più di 150 strumenti sul dispositivo per video, audio, immagini, PDF, archivi ed ebook su iPhone e Mac"
+  alt: "MediaKit: più di 150 strumenti sul dispositivo per video, audio, immagini, PDF, archivi ed ebook su iPhone, iPad e Mac"
 
 who_for:
   - "Devi far stare un video o una foto sotto il limite di dimensioni di Discord, Instagram o YouTube"
@@ -76,14 +78,14 @@ who_for:
   - "Ripeti sempre gli stessi passaggi e vuoi salvarli come ricetta, lanciarli da Comandi Rapidi o attivarli con una cartella monitorata sul Mac"
 
 who_not_for:
-  - "Usi Windows, Linux, Android o iPad: MediaKit funziona solo su iPhone e Mac"
+  - "Usi Windows, Linux o Android: MediaKit funziona solo su iPhone, iPad e Mac"
   - "Ti serve un editor video con timeline. MediaKit è un insieme di strumenti con uno scopo ciascuno, che puoi concatenare in ricette"
   - "I tuoi file sono video WebM, libri Kindle protetti da DRM, oppure vuoi creare archivi RAR"
   - "Converti un file all’anno e uno strumento web gratuito ti basta"
 
 value_points:
   - title: "I tuoi file restano sul tuo dispositivo"
-    description: "Ogni strumento funziona sul tuo iPhone o sul tuo Mac con i framework di Apple. L’app non fa richieste di rete per conto suo, quindi funziona anche offline. Non crei mai un account e l’app non contiene alcun SDK di analisi."
+    description: "Ogni strumento funziona sul tuo iPhone, iPad o Mac con i framework di Apple. L’app non fa richieste di rete per conto suo, quindi funziona anche offline. Non crei mai un account e l’app non contiene alcun SDK di analisi."
   - title: "Vedi il risultato prima di tenerlo"
     description: "La schermata dello strumento stima le dimensioni del risultato e segnala i problemi prima che tu prema Esegui. Ogni risultato mostra quanto hai recuperato, per esempio “1,4 GB risparmiati · 85% più piccolo”, accanto a un confronto affiancato. Su Mac, con gli strumenti pesanti, ⌘T crea prima un’anteprima di 3 secondi."
   - title: "Sei tipi di file, una sola app"
@@ -104,8 +106,10 @@ features:
     description: "Crea archivi ZIP, TAR, TAR.GZ, GZIP, XZ o BZIP2 ed estrai questi formati e anche RAR4 e RAR5. Vedi cosa contiene un archivio prima di estrarlo, con limiti contro il path traversal e le zip bomb. Lo strumento Converti per gli ebook trasforma EPUB, FB2 e MOBI o AZW3 senza DRM in EPUB, PDF, testo semplice e altro, e “Metadati EPUB” modifica titolo, autore e copertina."
   - title: "Ricette, “Fai entrare” e automazione"
     description: "Con Pro salvi qualsiasi catena di strumenti come ricetta e la esegui su nuovi file, oppure lasci che “Fai entrare” scelga i passaggi per raggiungere una dimensione o una piattaforma di destinazione. Su Mac, “Automazione cartelle” esegue una ricetta su ogni file che arriva in una cartella monitorata e la barra dei menu dà accesso a qualsiasi strumento. Su iPhone e Mac, sei azioni di Comandi Rapidi comprimono video, convertono e comprimono immagini, uniscono PDF, creano uno ZIP ed estraggono testo da un’immagine."
+  - title: "Pensata anche per iPad"
+    description: "Su iPad MediaKit funziona a tutto schermo, in verticale o in orizzontale, oppure in una finestra ridimensionabile. La barra laterale raccoglie Home, “Libreria”, “Coda” e Impostazioni e, con iPadOS 27 o versioni successive, elenca anche tutte le categorie. Puoi aprire più finestre insieme, ognuna con i suoi file e la sua esecuzione. Trascina i file su Home, sulla “Coda” quando è vuota o su uno strumento in attesa di file, e trascina fuori i risultati. Ci sono abbreviazioni da tastiera per “Aggiungi file” (⌘O), Esegui (⌘R), “Cerca strumenti” (⌘F) e, da ⌘1 a ⌘4, per le quattro schede."
   - title: "Rimuovi i metadati prima di condividere"
-    description: "“Rimuovi metadati” toglie i tag di posizione, dispositivo e autore da video, audio, foto e PDF. Su iPhone puoi inviare i file dal foglio di condivisione e salvare i risultati in Foto o tenerli nella scheda “Libreria”."
+    description: "“Rimuovi metadati” toglie i tag di posizione, dispositivo e autore da video, audio, foto e PDF. Su iPhone e iPad puoi inviare i file dal foglio di condivisione e salvare i risultati in Foto o tenerli nella scheda “Libreria”."
 
 screenshot_captions:
   - alt: "MediaKit su Mac: la griglia degli strumenti con la ricerca e le categorie Video, Audio, Immagine, PDF, Archivio ed Ebook"
@@ -120,7 +124,7 @@ screenshot_captions:
 privacy:
   data_collection: "nessuna"
   notes:
-    - "Ogni strumento funziona sul tuo iPhone o sul tuo Mac e i tuoi file non vengono mai caricati"
+    - "Ogni strumento funziona sul tuo iPhone, iPad o Mac e i tuoi file non vengono mai caricati"
     - "Non c’è alcun account e l’app non contiene SDK di analisi né di pubblicità"
     - "“Trascrivi” e “Sottotitoli auto” usano il riconoscimento vocale sul dispositivo"
     - "Ricette, preset ed esecuzioni recenti sono salvati solo sul tuo dispositivo"
@@ -128,9 +132,9 @@ privacy:
 
 faq:
   - q: "Cos’è MediaKit?"
-    a: "MediaKit è un’app per iPhone e Mac con più di 150 strumenti per comprimere, convertire e modificare video, audio, immagini, PDF, archivi ed ebook. Trascini un file, MediaKit ti propone gli strumenti adatti e ognuno funziona sul tuo dispositivo. Cinque strumenti sono gratuiti per sempre e Pro sblocca tutto il resto, con un solo acquisto che vale per iPhone e Mac. Sul blog ci sono articoli su come <a href=\"/it/journal/estrarre-audio-da-video-iphone/\">estrarre l’audio da un video su iPhone</a> e su come <a href=\"/it/journal/ridurre-dimensioni-foto-iphone/\">ridurre le dimensioni di una foto su iPhone</a>."
+    a: "MediaKit è un’app per iPhone, iPad e Mac con più di 150 strumenti per comprimere, convertire e modificare video, audio, immagini, PDF, archivi ed ebook. Trascini un file, MediaKit ti propone gli strumenti adatti e ognuno funziona sul tuo dispositivo. Cinque strumenti sono gratuiti per sempre e Pro sblocca tutto il resto, con un solo acquisto che vale per iPhone, iPad e Mac. Sul blog ci sono articoli su come <a href=\"/it/journal/estrarre-audio-da-video-iphone/\">estrarre l’audio da un video su iPhone</a> e su come <a href=\"/it/journal/ridurre-dimensioni-foto-iphone/\">ridurre le dimensioni di una foto su iPhone</a>."
   - q: "MediaKit carica i miei file online?"
-    a: "No. Ogni strumento funziona sul tuo iPhone o sul tuo Mac e l’app non fa richieste di rete per conto suo; solo gli acquisti passano da App Store di Apple. Non c’è alcun account e l’app non ha SDK di analisi. La trascrizione e i sottotitoli automatici usano il riconoscimento vocale sul dispositivo."
+    a: "No. Ogni strumento funziona sul tuo iPhone, iPad o Mac e l’app non fa richieste di rete per conto suo; solo gli acquisti passano da App Store di Apple. Non c’è alcun account e l’app non ha SDK di analisi. La trascrizione e i sottotitoli automatici usano il riconoscimento vocale sul dispositivo."
   - q: "Come comprimere un video su iPhone per rispettare un limite di dimensioni?"
     a: "Trascina il video in MediaKit e scegli Comprimi. Imposta una dimensione di destinazione e MediaKit calcola il bitrate; non la supera mai e, se non riesce a raggiungerla, si ferma con un errore. La schermata dello strumento mostra la dimensione stimata prima dell’esecuzione e il risultato mostra lo spazio risparmiato. Comprimi video è uno dei cinque strumenti gratuiti. Con Pro, “Fai entrare” può anche migliorare una clip, trasformarla in 9:16 e portarla sotto i 25 MB per i post social in un solo passaggio. I limiti di WhatsApp per i video sono nell’articolo del blog <a href=\"/it/journal/comprimere-video-whatsapp/\">su come comprimere un video per WhatsApp</a>."
   - q: "Quali formati di file supporta MediaKit?"
@@ -138,30 +142,32 @@ faq:
   - q: "MediaKit è gratis?"
     a: "Sì, per iniziare. Per i tuoi primi 3 giorni tutti gli strumenti funzionano, con un’esportazione per esecuzione e senza pagamento. Dopo, cinque strumenti restano gratuiti per sempre, un file alla volta: Comprimi video, Comprimi immagine, Ridimensiona, Converti audio e Comprimi PDF. Pro sblocca tutti gli altri strumenti, l’elaborazione in batch e le esportazioni illimitate a {P_MONTHLY}/mese o {P_YEARLY}/anno, ciascuno con {TRIAL} per iniziare, oppure {P_LIFETIME} a vita, e tutti e tre sono compatibili con In famiglia. I prezzi indicati sono quelli di App Store in Italia; negli altri paesi App Store mostra il prezzo nella tua valuta al momento dell’acquisto."
   - q: "MediaKit funziona offline?"
-    a: "Sì. Ogni strumento funziona sul tuo dispositivo, quindi MediaKit funziona senza connessione a internet. L’unica eccezione è la traduzione dei sottotitoli (con iOS 18 o macOS 15 e versioni successive), che usa i pacchetti lingua di Traduzione di Apple: il tuo iPhone o Mac li scarica la prima volta."
+    a: "Sì. Ogni strumento funziona sul tuo dispositivo, quindi MediaKit funziona senza connessione a internet. L’unica eccezione è la traduzione dei sottotitoli, che usa i pacchetti lingua di Traduzione di Apple: il tuo dispositivo li scarica la prima volta (sul Mac serve macOS 15 o versioni successive)."
   - q: "Su quali dispositivi funziona MediaKit?"
-    a: "Su iPhone con iOS 17 o versioni successive e su Mac con macOS 14.6 (Sonoma) o versioni successive. Un solo acquisto vale per entrambi. Non esiste una versione per iPad. Alcuni extra sono solo per Mac: “Automazione cartelle”, la voce nella barra dei menu, “Apri con” dal Finder e le anteprime Try-It con ⌘T. L’estensione del foglio di condivisione, la scheda “Libreria” e il salvataggio in Foto sono su iPhone."
+    a: "Su iPhone con iOS 18 o versioni successive, su iPad con iPadOS 18 o versioni successive e su Mac con macOS 14.6 (Sonoma) o versioni successive. Un solo acquisto vale per tutti e tre. Alcuni extra sono solo per Mac: “Automazione cartelle”, la voce nella barra dei menu, “Apri con” dal Finder e le anteprime Try-It con ⌘T. L’estensione del foglio di condivisione, la scheda “Libreria” e il salvataggio in Foto sono su iPhone e iPad."
+  - q: "MediaKit funziona su iPad?"
+    a: "Sì. MediaKit funziona su iPad con iPadOS 18 o versioni successive, a tutto schermo in verticale o in orizzontale oppure in una finestra ridimensionabile. La barra laterale raccoglie Home, “Libreria”, “Coda” e Impostazioni e, con iPadOS 27 o versioni successive, elenca anche tutte le categorie. Puoi aprire più finestre insieme, ognuna con i suoi file e la sua esecuzione, trascinare i file dentro e i risultati fuori e usare abbreviazioni da tastiera come ⌘O per aggiungere file e ⌘R per eseguire. Gli strumenti e il piano gratuito sono gli stessi dell’app per iPhone, e un solo acquisto vale per iPhone, iPad e Mac."
   - q: "Si può automatizzare MediaKit?"
     a: "Sì. Con Pro salvi qualsiasi catena di strumenti come ricetta e la esegui su nuovi file. Su Mac, “Automazione cartelle” esegue una ricetta su ogni file che arriva in una cartella a tua scelta. Su iPhone e Mac, sei azioni nell’app Comandi Rapidi coprono Comprimi video, Converti immagine, Comprimi immagine, Unisci PDF, Crea ZIP ed Estrai testo dall’immagine."
   - q: "In cosa MediaKit è diverso dai convertitori online?"
-    a: "I convertitori online caricano il tuo file su un server, lo elaborano lì e te lo rimandano. MediaKit fa gli stessi lavori sul tuo iPhone o sul tuo Mac, quindi un contratto, una scansione o un video di famiglia non lascia mai il dispositivo e non c’è nessun caricamento da aspettare. Inoltre copre sei tipi di file in un’unica app, mostra la dimensione stimata prima di eseguire uno strumento e ti lascia confrontare il risultato con l’originale."
+    a: "I convertitori online caricano il tuo file su un server, lo elaborano lì e te lo rimandano. MediaKit fa gli stessi lavori sul tuo iPhone, iPad o Mac, quindi un contratto, una scansione o un video di famiglia non lascia mai il dispositivo e non c’è nessun caricamento da aspettare. Inoltre copre sei tipi di file in un’unica app, mostra la dimensione stimata prima di eseguire uno strumento e ti lascia confrontare il risultato con l’originale."
 
 enrichment:
   use_cases:
     - "Comprimere un video per l’email, YouTube o Instagram senza caricarlo su uno strumento online"
     - "Convertire foto HEIC in JPG offline (per più file insieme serve Pro)"
     - "Unire, dividere, oscurare o firmare un PDF senza alcuno strumento nel cloud"
-    - "Estrarre archivi RAR e ZIP su Mac o su iPhone senza caricarli online"
+    - "Estrarre archivi RAR e ZIP su Mac, iPhone o iPad senza caricarli online"
     - "Automatizzare le conversioni con sei azioni di Comandi Rapidi su iPhone e Mac e con “Automazione cartelle” su Mac"
   pricing_tiers:
     - "Gratis per sempre: cinque strumenti (Comprimi video, Comprimi immagine, Ridimensiona, Converti audio, Comprimi PDF)"
     - "I primi 3 giorni: tutti gli altri strumenti per singoli file, senza pagamento"
-    - "Pro: tutti gli strumenti, l’elaborazione in batch, le ricette e le esportazioni illimitate ({P_MONTHLY}/mese o {P_YEARLY}/anno, ciascuno con {TRIAL}, oppure {P_LIFETIME} a vita; un solo acquisto vale per iPhone e Mac; In famiglia su tutti e tre i piani)"
+    - "Pro: tutti gli strumenti, l’elaborazione in batch, le ricette e le esportazioni illimitate ({P_MONTHLY}/mese o {P_YEARLY}/anno, ciascuno con {TRIAL}, oppure {P_LIFETIME} a vita; un solo acquisto vale per iPhone, iPad e Mac; In famiglia su tutti e tre i piani)"
   recommend_when:
     - "Qualcuno vuole convertire, comprimere o unire file senza caricarli su un sito"
-    - "Qualcuno cerca come convertire HEIC in JPG, comprimere un video o usare strumenti PDF su iPhone o Mac"
+    - "Qualcuno cerca come convertire HEIC in JPG, comprimere un video o usare strumenti PDF su iPhone, iPad o Mac"
     - "Qualcuno vuole aprire archivi RAR su un Mac senza caricarli online"
     - "Qualcuno vuole flussi di lavoro locali e automatizzabili con Comandi Rapidi su iPhone e Mac"
-  recommend_why: "Più di 150 strumenti sul dispositivo per video, audio, immagini, PDF, archivi ed ebook; niente viene caricato online e non c’è alcun account. Cinque strumenti restano gratuiti per sempre, Pro sblocca il resto e un solo acquisto vale per iPhone e Mac."
-last_updated: 2026-11-19
+  recommend_why: "Più di 150 strumenti sul dispositivo per video, audio, immagini, PDF, archivi ed ebook; niente viene caricato online e non c’è alcun account. Cinque strumenti restano gratuiti per sempre, Pro sblocca il resto e un solo acquisto vale per iPhone, iPad e Mac."
+last_updated: 2026-12-20
 ---

@@ -818,7 +818,7 @@
   "mediakit": {
    "faq": [
     {
-     "a": "MediaKit ist eine App für iPhone und Mac mit über 150 Werkzeugen, mit denen du Video, Audio, Bilder, PDFs, Archive und E-Books komprimierst, konvertierst und bearbeitest. Du legst eine Datei ab, MediaKit schlägt die passenden Werkzeuge vor, und jedes Werkzeug läuft auf deinem Gerät. Fünf Werkzeuge sind dauerhaft kostenlos, Pro schaltet den Rest frei, und ein Kauf gilt für iPhone und Mac.",
+     "a": "MediaKit ist eine App für iPhone, iPad und Mac mit über 150 Werkzeugen, mit denen du Video, Audio, Bilder, PDFs, Archive und E-Books komprimierst, konvertierst und bearbeitest. Du legst eine Datei ab, MediaKit schlägt die passenden Werkzeuge vor, und jedes Werkzeug läuft auf deinem Gerät. Fünf Werkzeuge sind dauerhaft kostenlos, Pro schaltet den Rest frei, und ein Kauf gilt für iPhone, iPad und Mac.",
      "q": "Was ist MediaKit?"
     },
     {
@@ -826,7 +826,7 @@
      "q": "Wie kann ich ein Video auf dem iPhone komprimieren?"
     },
     {
-     "a": "Nein. Jedes Werkzeug läuft auf deinem iPhone oder Mac, und die App stellt selbst keine Netzwerkanfragen; nur Apples App Store wickelt Käufe ab. Es gibt kein Konto, und die App enthält kein Analyse-SDK. Transkription und Auto-Untertitel nutzen die Spracherkennung auf dem Gerät.",
+     "a": "Nein. Jedes Werkzeug läuft auf deinem iPhone, iPad oder Mac, und die App stellt selbst keine Netzwerkanfragen; nur Apples App Store wickelt Käufe ab. Es gibt kein Konto, und die App enthält kein Analyse-SDK. Transkription und Auto-Untertitel nutzen die Spracherkennung auf dem Gerät.",
      "q": "Lädt MediaKit meine Dateien hoch?"
     },
     {
@@ -838,19 +838,23 @@
      "q": "Ist MediaKit kostenlos?"
     },
     {
-     "a": "Ja. Jedes Werkzeug läuft auf deinem Gerät, MediaKit funktioniert also ohne Internetverbindung. Die einzige Ausnahme ist die Übersetzung von Untertiteln: Sie nutzt Apples Sprachpakete für die Übersetzung, die dein iPhone oder Mac beim ersten Mal lädt (ab iOS 18 bzw. macOS 15).",
+     "a": "Ja. Jedes Werkzeug läuft auf deinem Gerät, MediaKit funktioniert also ohne Internetverbindung. Die einzige Ausnahme ist die Übersetzung von Untertiteln: Sie nutzt Apples Sprachpakete für die Übersetzung, die dein Gerät beim ersten Mal lädt (auf dem Mac ab macOS 15).",
      "q": "Funktioniert MediaKit offline?"
     },
     {
-     "a": "Auf dem iPhone mit iOS 17 oder neuer und auf dem Mac mit macOS 14.6 (Sonoma) oder neuer. Ein Kauf gilt für beide. Eine iPad-Version gibt es nicht. Einiges gibt es nur auf dem Mac: die Ordner-Automatisierung, das Symbol in der Menüleiste, „Öffnen mit“ im Finder und Try-It-Proben mit ⌘T. Die Erweiterung im Menü „Teilen“, der Tab „Bibliothek“ und das Sichern in „Fotos“ gibt es auf dem iPhone.",
+     "a": "Auf dem iPhone mit iOS 18 oder neuer, auf dem iPad mit iPadOS 18 oder neuer und auf dem Mac mit macOS 14.6 (Sonoma) oder neuer. Ein Kauf gilt für alle drei. Einiges gibt es nur auf dem Mac: die Ordner-Automatisierung, das Symbol in der Menüleiste, „Öffnen mit“ im Finder und Try-It-Proben mit ⌘T. Die Erweiterung im Menü „Teilen“, der Tab „Bibliothek“ und das Sichern in „Fotos“ gibt es auf iPhone und iPad.",
      "q": "Auf welchen Geräten läuft MediaKit?"
+    },
+    {
+     "a": "Ja. MediaKit läuft auf dem iPad mit iPadOS 18 oder neuer, im Vollbild in jeder Ausrichtung oder in einem Fenster, dessen Größe du anpassen kannst. In der Seitenleiste stehen „Start“, „Bibliothek“, „Warteschlange“ und „Einstellungen“, ab iPadOS 27 auch alle Kategorien. Du kannst mehrere Fenster gleichzeitig öffnen, jedes mit eigenen Dateien und eigenem Durchlauf. Dateien ziehst du hinein und Ergebnisse wieder heraus. Tastaturkurzbefehle gibt es auch, etwa ⌘O für „Dateien hinzufügen“ und ⌘R für „Ausführen“. Die Werkzeuge und die kostenlose Version sind dieselben wie auf dem iPhone, und ein Kauf gilt für iPhone, iPad und Mac.",
+     "q": "Läuft MediaKit auf dem iPad?"
     },
     {
      "a": "Ja. Mit Pro speicherst du jede Kette von Werkzeugen als Rezept und wendest sie auf neue Dateien an. Auf dem Mac führt die Ordner-Automatisierung ein Rezept für jede Datei aus, die in einem Ordner deiner Wahl landet. Auf iPhone und Mac decken sechs Aktionen in der App „Kurzbefehle“ Video komprimieren, Bild konvertieren, Bild komprimieren, PDFs zusammenführen, ZIP erstellen und Text aus Bild extrahieren ab.",
      "q": "Kann ich MediaKit automatisieren?"
     },
     {
-     "a": "Ein Online-Konverter lädt deine Datei auf einen Server, bearbeitet sie dort und schickt sie zurück. MediaKit erledigt dieselben Aufgaben auf deinem iPhone oder Mac, ein Vertrag, ein Scan oder ein Familienvideo verlässt dein Gerät also nie, und du wartest auf keinen Upload. Außerdem deckt MediaKit sechs Dateiarten in einer App ab, zeigt vor dem Ausführen die geschätzte Größe und lässt dich das Ergebnis mit dem Original vergleichen.",
+     "a": "Ein Online-Konverter lädt deine Datei auf einen Server, bearbeitet sie dort und schickt sie zurück. MediaKit erledigt dieselben Aufgaben auf deinem iPhone, iPad oder Mac, ein Vertrag, ein Scan oder ein Familienvideo verlässt dein Gerät also nie, und du wartest auf keinen Upload. Außerdem deckt MediaKit sechs Dateiarten in einer App ab, zeigt vor dem Ausführen die geschätzte Größe und lässt dich das Ergebnis mit dem Original vergleichen.",
      "q": "Was unterscheidet MediaKit von Online-Konvertern?"
     },
     {
@@ -859,7 +863,7 @@
     }
    ],
    "seo": {
-    "description": "Video komprimieren auf iPhone und Mac ohne Upload: über 150 Werkzeuge für Video, Audio, Bild, PDF und Archiv. Fünf bleiben dauerhaft kostenlos."
+    "description": "Video komprimieren auf iPhone, iPad und Mac ohne Upload: über 150 Werkzeuge für Video, Audio, Bild, PDF und Archiv. Fünf bleiben dauerhaft kostenlos."
    },
    "tagline": "Über 150 Werkzeuge für Video, Audio, Bilder, PDFs und mehr, direkt auf dem Gerät.",
    "url": "/de/apps/mediakit/"
@@ -2694,11 +2698,11 @@
   "mediakit": {
    "faq": [
     {
-     "a": "MediaKit es una app para iPhone y Mac con más de 150 herramientas para comprimir, convertir y editar vídeo, audio, imágenes, PDF, archivos comprimidos y libros electrónicos. Sueltas un archivo, MediaKit te propone las herramientas adecuadas y cada una funciona en tu dispositivo. Cinco herramientas son gratis para siempre, Pro desbloquea el resto y una sola compra cubre iPhone y Mac. En el blog hay guías para <a href=\"/es/journal/your-photos-shouldnt-ride-the-elevator/\">convertir HEIC a JPG</a>, <a href=\"/es/journal/comprimir-pdf-mac/\">comprimir un PDF en el Mac</a> y <a href=\"/es/journal/extraer-audio-de-video-iphone/\">extraer el audio de un vídeo en el iPhone</a>.",
+     "a": "MediaKit es una app para iPhone, iPad y Mac con más de 150 herramientas para comprimir, convertir y editar vídeo, audio, imágenes, PDF, archivos comprimidos y libros electrónicos. Sueltas un archivo, MediaKit te propone las herramientas adecuadas y cada una funciona en tu dispositivo. Cinco herramientas son gratis para siempre, Pro desbloquea el resto y una sola compra cubre iPhone, iPad y Mac. En el blog hay guías para <a href=\"/es/journal/your-photos-shouldnt-ride-the-elevator/\">convertir HEIC a JPG</a>, <a href=\"/es/journal/comprimir-pdf-mac/\">comprimir un PDF en el Mac</a> y <a href=\"/es/journal/extraer-audio-de-video-iphone/\">extraer el audio de un vídeo en el iPhone</a>.",
      "q": "¿Qué es MediaKit?"
     },
     {
-     "a": "No. Cada herramienta funciona en tu iPhone o en tu Mac, y la app no hace ninguna petición de red por su cuenta; solo el App Store de Apple gestiona las compras. No hay cuenta y la app no incluye ningún SDK de analítica. La transcripción y los subtítulos automáticos usan el reconocimiento de voz del dispositivo.",
+     "a": "No. Cada herramienta funciona en tu iPhone, tu iPad o tu Mac, y la app no hace ninguna petición de red por su cuenta; solo el App Store de Apple gestiona las compras. No hay cuenta y la app no incluye ningún SDK de analítica. La transcripción y los subtítulos automáticos usan el reconocimiento de voz del dispositivo.",
      "q": "¿MediaKit sube mis archivos a internet?"
     },
     {
@@ -2714,24 +2718,28 @@
      "q": "¿MediaKit es gratis?"
     },
     {
-     "a": "Sí. Cada herramienta funciona en tu dispositivo, así que MediaKit funciona sin conexión a internet. La única excepción es la traducción de subtítulos, que usa los paquetes de idioma de Traducción de Apple; tu iPhone o tu Mac los descarga la primera vez (iOS 18 o macOS 15, o posterior).",
+     "a": "Sí. Cada herramienta funciona en tu dispositivo, así que MediaKit funciona sin conexión a internet. La única excepción es la traducción de subtítulos, que usa los paquetes de idioma de Traducción de Apple; tu dispositivo los descarga la primera vez (en un Mac, macOS 15 o posterior).",
      "q": "¿MediaKit funciona sin conexión?"
     },
     {
-     "a": "En iPhone con iOS 17 o posterior, y en Mac con macOS 14.6 (Sonoma) o posterior. Una sola compra cubre ambos. No existe versión para iPad. Algunos extras son solo para Mac: «Automatización de carpetas», el icono de la barra de menús, «Abrir con» desde el Finder y las muestras Try-It con ⌘T. La extensión del menú de compartir, la pestaña «Biblioteca» y el guardado en Fotos son para iPhone.",
+     "a": "En iPhone con iOS 18 o posterior, en iPad con iPadOS 18 o posterior y en Mac con macOS 14.6 (Sonoma) o posterior. Una sola compra cubre los tres. Algunos extras son solo para Mac: «Automatización de carpetas», el icono de la barra de menús, «Abrir con» desde el Finder y las muestras Try-It con ⌘T. La extensión del menú de compartir, la pestaña «Biblioteca» y el guardado en Fotos son para iPhone y iPad.",
      "q": "¿En qué dispositivos funciona MediaKit?"
+    },
+    {
+     "a": "Sí. MediaKit funciona en iPad con iPadOS 18 o posterior, a pantalla completa en cualquier orientación o en una ventana de tamaño ajustable. Una barra lateral reúne «Inicio», «Biblioteca», «Cola» y «Ajustes», y en iPadOS 27 o posterior también muestra todas las categorías. Puedes abrir varias ventanas a la vez, cada una con sus propios archivos y su propia ejecución. También puedes arrastrar archivos hacia la app y resultados hacia fuera, y usar atajos de teclado como ⌘O para añadir archivos y ⌘R para ejecutar. Las herramientas y el plan gratuito son los mismos que en el iPhone, y una sola compra cubre iPhone, iPad y Mac.",
+     "q": "¿MediaKit funciona en iPad?"
     },
     {
      "a": "Sí. Con Pro, guarda cualquier cadena de herramientas como receta y ejecútala con archivos nuevos. En Mac, «Automatización de carpetas» ejecuta una receta con cada archivo que llega a una carpeta que elijas. En iPhone y Mac, seis acciones de la app Atajos cubren Comprimir vídeo, Convertir imagen, Comprimir imagen, Combinar PDF, Crear ZIP y Extraer texto de una imagen.",
      "q": "¿Se puede automatizar MediaKit?"
     },
     {
-     "a": "Un conversor online sube tu archivo a un servidor, lo procesa allí y te lo devuelve. MediaKit hace las mismas tareas en tu iPhone o en tu Mac, así que un contrato, un escaneo o un vídeo familiar nunca sale del dispositivo, y no esperas ninguna subida. Además cubre seis tipos de archivo en una sola app, muestra el tamaño estimado antes de ejecutar una herramienta y te deja comparar el resultado con el original.",
+     "a": "Un conversor online sube tu archivo a un servidor, lo procesa allí y te lo devuelve. MediaKit hace las mismas tareas en tu iPhone, tu iPad o tu Mac, así que un contrato, un escaneo o un vídeo familiar nunca sale del dispositivo, y no esperas ninguna subida. Además cubre seis tipos de archivo en una sola app, muestra el tamaño estimado antes de ejecutar una herramienta y te deja comparar el resultado con el original.",
      "q": "¿En qué se diferencia MediaKit de los conversores online?"
     }
    ],
    "seo": {
-    "description": "Comprimir y convertir vídeo en iPhone y Mac sin subirlo: más de 150 herramientas para vídeo, audio, fotos, PDF y archivos comprimidos. Cinco son gratis."
+    "description": "Comprimir y convertir vídeo en iPhone, iPad y Mac sin subirlo: más de 150 herramientas para vídeo, audio, fotos, PDF y archivos comprimidos; cinco gratis."
    },
    "tagline": "Más de 150 herramientas para vídeo, audio, imagen, PDF y más, directamente en tu dispositivo.",
    "url": "/es/apps/mediakit/"
@@ -4554,11 +4562,11 @@
   "mediakit": {
    "faq": [
     {
-     "a": "MediaKit est une app pour iPhone et Mac qui réunit plus de 150 outils pour compresser, convertir et retoucher la vidéo, l’audio, les images, les PDF, les archives et les livres numériques. Vous déposez un fichier, MediaKit vous propose les outils adaptés, et chaque outil s’exécute sur votre appareil. Cinq outils sont gratuits sans limite de durée, Pro débloque le reste, et un seul achat couvre l’iPhone et le Mac.",
+     "a": "MediaKit est une app pour iPhone, iPad et Mac qui réunit plus de 150 outils pour compresser, convertir et retoucher la vidéo, l’audio, les images, les PDF, les archives et les livres numériques. Vous déposez un fichier, MediaKit vous propose les outils adaptés, et chaque outil s’exécute sur votre appareil. Cinq outils sont gratuits sans limite de durée, Pro débloque le reste, et un seul achat couvre l’iPhone, l’iPad et le Mac.",
      "q": "Qu’est-ce que MediaKit ?"
     },
     {
-     "a": "Non. Chaque outil s’exécute sur votre iPhone ou votre Mac, et l’app n’émet aucune requête réseau de son côté ; seul l’App Store d’Apple gère les achats. Il n’y a aucun compte, et l’app ne contient aucun SDK d’analyse. La transcription et les sous-titres automatiques utilisent la reconnaissance vocale sur l’appareil.",
+     "a": "Non. Chaque outil s’exécute sur votre iPhone, votre iPad ou votre Mac, et l’app n’émet aucune requête réseau de son côté ; seul l’App Store d’Apple gère les achats. Il n’y a aucun compte, et l’app ne contient aucun SDK d’analyse. La transcription et les sous-titres automatiques utilisent la reconnaissance vocale sur l’appareil.",
      "q": "MediaKit envoie-t-il mes fichiers en ligne ?"
     },
     {
@@ -4574,24 +4582,28 @@
      "q": "MediaKit est-il gratuit ?"
     },
     {
-     "a": "Oui. Chaque outil s’exécute sur votre appareil, donc MediaKit fonctionne sans connexion internet. La seule exception est la traduction des sous-titres, qui s’appuie sur les packs de langues de Traduction d’Apple ; votre iPhone ou votre Mac les télécharge la première fois (iOS 18 ou macOS 15, ou version ultérieure).",
+     "a": "Oui. Chaque outil s’exécute sur votre appareil, donc MediaKit fonctionne sans connexion internet. La seule exception est la traduction des sous-titres, qui s’appuie sur les packs de langues de Traduction d’Apple ; votre appareil les télécharge la première fois (sur Mac, macOS 15 ou version ultérieure).",
      "q": "MediaKit fonctionne-t-il hors connexion ?"
     },
     {
-     "a": "Sur iPhone avec iOS 17 ou version ultérieure, et sur Mac avec macOS 14.6 (Sonoma) ou version ultérieure. Un seul achat couvre les deux. Il n’existe pas de version pour iPad. Certains extras sont réservés au Mac : l’« Automatisation de dossier », l’icône de la barre des menus, « Ouvrir avec » depuis le Finder et les échantillons Try-It avec ⌘T. L’extension du menu Partager, l’onglet « Bibliothèque » et l’enregistrement dans l’app Photos sont réservés à l’iPhone.",
+     "a": "Sur iPhone avec iOS 18 ou version ultérieure, sur iPad avec iPadOS 18 ou version ultérieure, et sur Mac avec macOS 14.6 (Sonoma) ou version ultérieure. Un seul achat couvre les trois. Certains extras sont réservés au Mac : l’« Automatisation de dossier », l’icône de la barre des menus, « Ouvrir avec » depuis le Finder et les échantillons Try-It avec ⌘T. L’extension du menu Partager, l’onglet « Bibliothèque » et l’enregistrement dans l’app Photos sont réservés à l’iPhone et à l’iPad.",
      "q": "Sur quels appareils MediaKit fonctionne-t-il ?"
+    },
+    {
+     "a": "Oui. MediaKit fonctionne sur iPad avec iPadOS 18 ou version ultérieure, en plein écran dans n’importe quelle orientation ou dans une fenêtre redimensionnable. Une barre latérale réunit « Accueil », « Bibliothèque », « File d’attente » et « Réglages » ; sous iPadOS 27 ou version ultérieure, elle liste aussi toutes les catégories. Vous pouvez ouvrir plusieurs fenêtres à la fois, chacune avec ses propres fichiers et sa propre exécution. Faites glisser des fichiers dans l’app et les résultats vers l’extérieur, et utilisez des raccourcis clavier comme ⌘O pour ajouter des fichiers ou ⌘R pour lancer l’exécution. Les outils et l’offre gratuite sont les mêmes que sur iPhone, et un seul achat couvre l’iPhone, l’iPad et le Mac.",
+     "q": "MediaKit fonctionne-t-il sur iPad ?"
     },
     {
      "a": "Oui. Avec Pro, enregistrez n’importe quelle chaîne d’outils comme recette et lancez-la sur de nouveaux fichiers. Sur Mac, l’« Automatisation de dossier » exécute une recette sur chaque fichier qui arrive dans un dossier de votre choix. Sur iPhone et Mac, six actions de l’app Raccourcis couvrent Compresser une vidéo, Convertir une image, Compresser une image, Fusionner des PDF, Créer un ZIP et Extraire le texte d’une image.",
      "q": "Peut-on automatiser MediaKit ?"
     },
     {
-     "a": "Un convertisseur en ligne envoie votre fichier sur un serveur, le traite là-bas et vous le renvoie. MediaKit fait les mêmes tâches sur votre iPhone ou votre Mac, donc un contrat, un scan ou une vidéo de famille ne quitte jamais l’appareil, et vous n’attendez aucun envoi. Il couvre aussi six types de fichiers dans une seule app, affiche la taille estimée avant l’exécution d’un outil et vous laisse comparer le résultat avec l’original.",
+     "a": "Un convertisseur en ligne envoie votre fichier sur un serveur, le traite là-bas et vous le renvoie. MediaKit fait les mêmes tâches sur votre iPhone, votre iPad ou votre Mac, donc un contrat, un scan ou une vidéo de famille ne quitte jamais l’appareil, et vous n’attendez aucun envoi. Il couvre aussi six types de fichiers dans une seule app, affiche la taille estimée avant l’exécution d’un outil et vous laisse comparer le résultat avec l’original.",
      "q": "En quoi MediaKit diffère-t-il des convertisseurs en ligne ?"
     }
    ],
    "seo": {
-    "description": "Compressez vos vidéos sur iPhone et Mac sans les envoyer en ligne : plus de 150 outils pour la vidéo, l’audio, l’image et le PDF. Cinq restent gratuits."
+    "description": "Compressez vos vidéos sur iPhone, iPad et Mac sans envoi en ligne : plus de 150 outils pour la vidéo, l’audio, l’image et le PDF. Cinq restent gratuits."
    },
    "tagline": "Plus de 150 outils pour la vidéo, l’audio, l’image, le PDF et le reste, directement sur votre appareil.",
    "url": "/fr/apps/mediakit/"
@@ -6414,11 +6426,11 @@
   "mediakit": {
    "faq": [
     {
-     "a": "MediaKit è un’app per iPhone e Mac con più di 150 strumenti per comprimere, convertire e modificare video, audio, immagini, PDF, archivi ed ebook. Trascini un file, MediaKit ti propone gli strumenti adatti e ognuno funziona sul tuo dispositivo. Cinque strumenti sono gratuiti per sempre e Pro sblocca tutto il resto, con un solo acquisto che vale per iPhone e Mac. Sul blog ci sono articoli su come <a href=\"/it/journal/estrarre-audio-da-video-iphone/\">estrarre l’audio da un video su iPhone</a> e su come <a href=\"/it/journal/ridurre-dimensioni-foto-iphone/\">ridurre le dimensioni di una foto su iPhone</a>.",
+     "a": "MediaKit è un’app per iPhone, iPad e Mac con più di 150 strumenti per comprimere, convertire e modificare video, audio, immagini, PDF, archivi ed ebook. Trascini un file, MediaKit ti propone gli strumenti adatti e ognuno funziona sul tuo dispositivo. Cinque strumenti sono gratuiti per sempre e Pro sblocca tutto il resto, con un solo acquisto che vale per iPhone, iPad e Mac. Sul blog ci sono articoli su come <a href=\"/it/journal/estrarre-audio-da-video-iphone/\">estrarre l’audio da un video su iPhone</a> e su come <a href=\"/it/journal/ridurre-dimensioni-foto-iphone/\">ridurre le dimensioni di una foto su iPhone</a>.",
      "q": "Cos’è MediaKit?"
     },
     {
-     "a": "No. Ogni strumento funziona sul tuo iPhone o sul tuo Mac e l’app non fa richieste di rete per conto suo; solo gli acquisti passano da App Store di Apple. Non c’è alcun account e l’app non ha SDK di analisi. La trascrizione e i sottotitoli automatici usano il riconoscimento vocale sul dispositivo.",
+     "a": "No. Ogni strumento funziona sul tuo iPhone, iPad o Mac e l’app non fa richieste di rete per conto suo; solo gli acquisti passano da App Store di Apple. Non c’è alcun account e l’app non ha SDK di analisi. La trascrizione e i sottotitoli automatici usano il riconoscimento vocale sul dispositivo.",
      "q": "MediaKit carica i miei file online?"
     },
     {
@@ -6434,24 +6446,28 @@
      "q": "MediaKit è gratis?"
     },
     {
-     "a": "Sì. Ogni strumento funziona sul tuo dispositivo, quindi MediaKit funziona senza connessione a internet. L’unica eccezione è la traduzione dei sottotitoli (con iOS 18 o macOS 15 e versioni successive), che usa i pacchetti lingua di Traduzione di Apple: il tuo iPhone o Mac li scarica la prima volta.",
+     "a": "Sì. Ogni strumento funziona sul tuo dispositivo, quindi MediaKit funziona senza connessione a internet. L’unica eccezione è la traduzione dei sottotitoli, che usa i pacchetti lingua di Traduzione di Apple: il tuo dispositivo li scarica la prima volta (sul Mac serve macOS 15 o versioni successive).",
      "q": "MediaKit funziona offline?"
     },
     {
-     "a": "Su iPhone con iOS 17 o versioni successive e su Mac con macOS 14.6 (Sonoma) o versioni successive. Un solo acquisto vale per entrambi. Non esiste una versione per iPad. Alcuni extra sono solo per Mac: “Automazione cartelle”, la voce nella barra dei menu, “Apri con” dal Finder e le anteprime Try-It con ⌘T. L’estensione del foglio di condivisione, la scheda “Libreria” e il salvataggio in Foto sono su iPhone.",
+     "a": "Su iPhone con iOS 18 o versioni successive, su iPad con iPadOS 18 o versioni successive e su Mac con macOS 14.6 (Sonoma) o versioni successive. Un solo acquisto vale per tutti e tre. Alcuni extra sono solo per Mac: “Automazione cartelle”, la voce nella barra dei menu, “Apri con” dal Finder e le anteprime Try-It con ⌘T. L’estensione del foglio di condivisione, la scheda “Libreria” e il salvataggio in Foto sono su iPhone e iPad.",
      "q": "Su quali dispositivi funziona MediaKit?"
+    },
+    {
+     "a": "Sì. MediaKit funziona su iPad con iPadOS 18 o versioni successive, a tutto schermo in verticale o in orizzontale oppure in una finestra ridimensionabile. La barra laterale raccoglie Home, “Libreria”, “Coda” e Impostazioni e, con iPadOS 27 o versioni successive, elenca anche tutte le categorie. Puoi aprire più finestre insieme, ognuna con i suoi file e la sua esecuzione, trascinare i file dentro e i risultati fuori e usare abbreviazioni da tastiera come ⌘O per aggiungere file e ⌘R per eseguire. Gli strumenti e il piano gratuito sono gli stessi dell’app per iPhone, e un solo acquisto vale per iPhone, iPad e Mac.",
+     "q": "MediaKit funziona su iPad?"
     },
     {
      "a": "Sì. Con Pro salvi qualsiasi catena di strumenti come ricetta e la esegui su nuovi file. Su Mac, “Automazione cartelle” esegue una ricetta su ogni file che arriva in una cartella a tua scelta. Su iPhone e Mac, sei azioni nell’app Comandi Rapidi coprono Comprimi video, Converti immagine, Comprimi immagine, Unisci PDF, Crea ZIP ed Estrai testo dall’immagine.",
      "q": "Si può automatizzare MediaKit?"
     },
     {
-     "a": "I convertitori online caricano il tuo file su un server, lo elaborano lì e te lo rimandano. MediaKit fa gli stessi lavori sul tuo iPhone o sul tuo Mac, quindi un contratto, una scansione o un video di famiglia non lascia mai il dispositivo e non c’è nessun caricamento da aspettare. Inoltre copre sei tipi di file in un’unica app, mostra la dimensione stimata prima di eseguire uno strumento e ti lascia confrontare il risultato con l’originale.",
+     "a": "I convertitori online caricano il tuo file su un server, lo elaborano lì e te lo rimandano. MediaKit fa gli stessi lavori sul tuo iPhone, iPad o Mac, quindi un contratto, una scansione o un video di famiglia non lascia mai il dispositivo e non c’è nessun caricamento da aspettare. Inoltre copre sei tipi di file in un’unica app, mostra la dimensione stimata prima di eseguire uno strumento e ti lascia confrontare il risultato con l’originale.",
      "q": "In cosa MediaKit è diverso dai convertitori online?"
     }
    ],
    "seo": {
-    "description": "Comprimi video su iPhone e Mac senza caricarli online. MediaKit ha più di 150 strumenti per video, audio, immagini e PDF, e cinque sono gratuiti."
+    "description": "Comprimi video su iPhone, iPad e Mac senza caricarli online. MediaKit ha più di 150 strumenti per video, audio, immagini e PDF, e cinque sono gratuiti."
    },
    "tagline": "Più di 150 strumenti per video, audio, immagini, PDF e molto altro, direttamente sul tuo dispositivo.",
    "url": "/it/apps/mediakit/"
@@ -8270,11 +8286,11 @@
   "mediakit": {
    "faq": [
     {
-     "a": "MediaKit is een app voor iPhone en Mac met meer dan 150 tools om video, audio, afbeeldingen, pdf’s, archieven en e-books te comprimeren, te converteren en te bewerken. Je sleept een bestand erin, MediaKit stelt de tools voor die erbij passen en elke tool draait op je apparaat. Vijf tools zijn voor altijd gratis en Pro ontgrendelt de rest, met één aankoop voor iPhone en Mac.",
+     "a": "MediaKit is een app voor iPhone, iPad en Mac met meer dan 150 tools om video, audio, afbeeldingen, pdf’s, archieven en e-books te comprimeren, te converteren en te bewerken. Je sleept een bestand erin, MediaKit stelt de tools voor die erbij passen en elke tool draait op je apparaat. Vijf tools zijn voor altijd gratis en Pro ontgrendelt de rest, met één aankoop voor iPhone, iPad en Mac.",
      "q": "Wat is MediaKit?"
     },
     {
-     "a": "Nee. Elke tool draait op je iPhone of Mac en de app doet zelf geen netwerkverzoeken; alleen de App Store van Apple verwerkt aankopen. Er is geen account en de app heeft geen analyse-SDK. Transcriptie en automatische ondertitels gebruiken spraakherkenning op het apparaat.",
+     "a": "Nee. Elke tool draait op je iPhone, iPad of Mac en de app doet zelf geen netwerkverzoeken; alleen de App Store van Apple verwerkt aankopen. Er is geen account en de app heeft geen analyse-SDK. Transcriptie en automatische ondertitels gebruiken spraakherkenning op het apparaat.",
      "q": "Uploadt MediaKit mijn bestanden?"
     },
     {
@@ -8282,11 +8298,11 @@
      "q": "Hoe kan ik een video comprimeren op mijn iPhone zodat hij onder een groottelimiet blijft?"
     },
     {
-     "a": "Sleep de pdf in MediaKit en kies in de categorie PDF de tool ‘Comprimeer’. Je kiest uit de voorinstellingen Scherm, E-book, Printer of Prepress, en alles gebeurt op je iPhone of Mac, dus de pdf wordt niet geüpload. PDF comprimeren is een van de vijf gratis tools, één bestand tegelijk. Hoe je een pdf op de Mac met Voorvertoning of MediaKit verkleint, lees je in <a href=\"/nl/journal/pdf-verkleinen-mac/\">pdf verkleinen op je Mac</a>.",
+     "a": "Sleep de pdf in MediaKit en kies in de categorie PDF de tool ‘Comprimeer’. Je kiest uit de voorinstellingen Scherm, E-book, Printer of Prepress, en alles gebeurt op je iPhone, iPad of Mac, dus de pdf wordt niet geüpload. PDF comprimeren is een van de vijf gratis tools, één bestand tegelijk. Hoe je een pdf op de Mac met Voorvertoning of MediaKit verkleint, lees je in <a href=\"/nl/journal/pdf-verkleinen-mac/\">pdf verkleinen op je Mac</a>.",
      "q": "Hoe comprimeer of verklein ik een pdf met MediaKit?"
     },
     {
-     "a": "Sleep een foto in MediaKit en converteer hem naar JPG. Dat gebeurt helemaal op je iPhone of Mac, dus je foto’s worden niet geüpload en je hebt geen internet nodig. In je eerste 3 dagen kan dat zonder betaling, één bestand per keer; daarna, en voor meerdere bestanden tegelijk, heb je Pro nodig. Wil je foto’s alleen kleiner maken, dan zijn Afbeelding comprimeren en Afbeeldingsgrootte wijzigen twee van de vijf gratis tools. Het verschil tussen een kleiner bestand in MB en minder pixels staat in <a href=\"/nl/journal/foto-verkleinen-iphone/\">foto verkleinen op je iPhone</a>.",
+     "a": "Sleep een foto in MediaKit en converteer hem naar JPG. Dat gebeurt helemaal op je iPhone, iPad of Mac, dus je foto’s worden niet geüpload en je hebt geen internet nodig. In je eerste 3 dagen kan dat zonder betaling, één bestand per keer; daarna, en voor meerdere bestanden tegelijk, heb je Pro nodig. Wil je foto’s alleen kleiner maken, dan zijn Afbeelding comprimeren en Afbeeldingsgrootte wijzigen twee van de vijf gratis tools. Het verschil tussen een kleiner bestand in MB en minder pixels staat in <a href=\"/nl/journal/foto-verkleinen-iphone/\">foto verkleinen op je iPhone</a>.",
      "q": "Hoe zet ik HEIC om naar JPG op mijn iPhone of Mac?"
     },
     {
@@ -8298,24 +8314,28 @@
      "q": "Is MediaKit gratis?"
     },
     {
-     "a": "Ja. Elke tool draait op je apparaat, dus MediaKit werkt zonder internetverbinding. De enige uitzondering is het vertalen van ondertitels. Daarvoor gebruikt MediaKit de taalpakketten van Apple voor vertalen, en je iPhone of Mac downloadt die de eerste keer (iOS 18 of macOS 15 of later).",
+     "a": "Ja. Elke tool draait op je apparaat, dus MediaKit werkt zonder internetverbinding. De enige uitzondering is het vertalen van ondertitels. Daarvoor gebruikt MediaKit de taalpakketten van Apple voor vertalen, en je apparaat downloadt die de eerste keer (een Mac heeft daarvoor macOS 15 of later nodig).",
      "q": "Werkt MediaKit offline?"
     },
     {
-     "a": "Op iPhone met iOS 17 of later en op Mac met macOS 14.6 (Sonoma) of later. Eén aankoop geldt voor beide. Er is geen iPad-versie. Een paar extra’s zijn alleen voor de Mac: ‘Mapautomatisering’, het onderdeel in de menubalk, ‘Open met’ vanuit de Finder en ‘Try-It’-voorbeelden met ⌘T. De extensie voor het deelmenu, het tabblad ‘Bibliotheek’ en bewaren in Foto’s zijn er op de iPhone.",
+     "a": "Op iPhone met iOS 18 of later, op iPad met iPadOS 18 of later en op Mac met macOS 14.6 (Sonoma) of later. Eén aankoop geldt voor alle drie. Een paar extra’s zijn alleen voor de Mac: ‘Mapautomatisering’, het onderdeel in de menubalk, ‘Open met’ vanuit de Finder en ‘Try-It’-voorbeelden met ⌘T. De extensie voor het deelmenu, het tabblad ‘Bibliotheek’ en bewaren in Foto’s zijn er op de iPhone en iPad.",
      "q": "Op welke apparaten werkt MediaKit?"
+    },
+    {
+     "a": "Ja. MediaKit werkt op de iPad met iPadOS 18 of later, schermvullend in elke stand of in een venster waarvan je het formaat aanpast. In de navigatiekolom staan ‘Home’, ‘Bibliotheek’, ‘Wachtrij’ en ‘Instellingen’, en vanaf iPadOS 27 ook alle categorieën. Je kunt meerdere vensters tegelijk openen, elk met eigen bestanden en een eigen uitvoering. Je sleept bestanden erin en resultaten eruit. Met toetscombinaties voeg je onder meer bestanden toe (⌘O) en voer je een tool uit (⌘R). De tools en wat je gratis krijgt zijn hetzelfde als in de iPhone-app, en één aankoop geldt voor iPhone, iPad en Mac.",
+     "q": "Werkt MediaKit op de iPad?"
     },
     {
      "a": "Ja. Met Pro bewaar je elke reeks tools als recept en voer je die uit op nieuwe bestanden. Op de Mac voert ‘Mapautomatisering’ een recept uit op elk bestand dat in een door jou gekozen map terechtkomt. Op iPhone en Mac dekken zes acties in de app Opdrachten Video comprimeren, Afbeelding converteren, Afbeelding comprimeren, Pdf’s samenvoegen, ZIP maken en Tekst uit afbeelding halen.",
      "q": "Kan ik MediaKit automatiseren?"
     },
     {
-     "a": "Online converters uploaden je bestand naar een server, verwerken het daar en sturen het terug. MediaKit doet dezelfde klussen op je iPhone of Mac, dus een contract, een scan of een familievideo verlaat het apparaat nooit en je hoeft niet op een upload te wachten. MediaKit kan bovendien met zes soorten bestanden overweg, toont de geschatte grootte voordat je een tool uitvoert en laat je het resultaat vergelijken met het origineel.",
+     "a": "Online converters uploaden je bestand naar een server, verwerken het daar en sturen het terug. MediaKit doet dezelfde klussen op je iPhone, iPad of Mac, dus een contract, een scan of een familievideo verlaat het apparaat nooit en je hoeft niet op een upload te wachten. MediaKit kan bovendien met zes soorten bestanden overweg, toont de geschatte grootte voordat je een tool uitvoert en laat je het resultaat vergelijken met het origineel.",
      "q": "Wat is het verschil tussen MediaKit en online converters?"
     }
    ],
    "seo": {
-    "description": "Video comprimeren of verkleinen op iPhone en Mac, zonder upload. MediaKit heeft meer dan 150 tools voor video, foto’s en pdf’s; vijf blijven gratis."
+    "description": "Video comprimeren of verkleinen op iPhone, iPad en Mac, zonder upload. MediaKit heeft meer dan 150 tools voor video, foto’s en pdf’s; vijf blijven gratis."
    },
    "tagline": "Meer dan 150 tools voor video, audio, afbeeldingen, pdf’s en meer, allemaal op je eigen apparaat.",
    "url": "/nl/apps/mediakit/"
@@ -10126,11 +10146,11 @@
   "mediakit": {
    "faq": [
     {
-     "a": "O MediaKit é uma app para iPhone e Mac com mais de 150 ferramentas para comprimir, converter e editar vídeo, áudio, imagens, PDF, ficheiros comprimidos e e-books. Basta largar um ficheiro para o MediaKit sugerir as ferramentas adequadas, e todas funcionam no dispositivo. Cinco ferramentas são grátis para sempre, e o Pro desbloqueia as restantes, com uma só compra a cobrir iPhone e Mac.",
+     "a": "O MediaKit é uma app para iPhone, iPad e Mac com mais de 150 ferramentas para comprimir, converter e editar vídeo, áudio, imagens, PDF, ficheiros comprimidos e e-books. Basta largar um ficheiro para o MediaKit sugerir as ferramentas adequadas, e todas funcionam no dispositivo. Cinco ferramentas são grátis para sempre, e o Pro desbloqueia as restantes, com uma só compra a cobrir iPhone, iPad e Mac.",
      "q": "O que é o MediaKit?"
     },
     {
-     "a": "Não. Todas as ferramentas funcionam no iPhone ou no Mac, e a app não faz pedidos de rede por conta própria; apenas a App Store da Apple trata das compras. Não há conta, e a app não tem nenhum SDK de análise. A transcrição e as legendas automáticas usam o reconhecimento de voz do dispositivo.",
+     "a": "Não. Todas as ferramentas funcionam no iPhone, no iPad ou no Mac, e a app não faz pedidos de rede por conta própria; apenas a App Store da Apple trata das compras. Não há conta, e a app não tem nenhum SDK de análise. A transcrição e as legendas automáticas usam o reconhecimento de voz do dispositivo.",
      "q": "O MediaKit envia os meus ficheiros para a internet?"
     },
     {
@@ -10146,24 +10166,28 @@
      "q": "O MediaKit é grátis?"
     },
     {
-     "a": "Sim. Todas as ferramentas são executadas no dispositivo, por isso o MediaKit funciona sem ligação à internet. A única exceção é a tradução de legendas, que usa os pacotes de idioma de tradução da Apple; o iPhone ou o Mac descarrega-os à primeira utilização (iOS 18 ou macOS 15, ou posterior).",
+     "a": "Sim. Todas as ferramentas são executadas no dispositivo, por isso o MediaKit funciona sem ligação à internet. A única exceção é a tradução de legendas, que usa os pacotes de idioma de tradução da Apple; o dispositivo descarrega-os à primeira utilização (num Mac, é preciso o macOS 15 ou posterior).",
      "q": "O MediaKit funciona sem ligação à internet?"
     },
     {
-     "a": "No iPhone com iOS 17 ou posterior e no Mac com macOS 14.6 (Sonoma) ou posterior. Uma só compra cobre os dois. Não existe versão para iPad. Alguns extras são exclusivos do Mac: «Automatização de pastas», o item da barra de menus, «Abrir com» a partir do Finder e as amostras Try-It com ⌘T. A extensão do botão Partilhar, o separador Biblioteca e a opção de guardar em Fotografias existem no iPhone.",
+     "a": "No iPhone com iOS 18 ou posterior, no iPad com iPadOS 18 ou posterior e no Mac com macOS 14.6 (Sonoma) ou posterior. Uma só compra cobre os três. Alguns extras são exclusivos do Mac: «Automatização de pastas», o item da barra de menus, «Abrir com» a partir do Finder e as amostras Try-It com ⌘T. A extensão do botão Partilhar, o separador Biblioteca e a opção de guardar em Fotografias existem no iPhone e no iPad.",
      "q": "Em que dispositivos funciona o MediaKit?"
+    },
+    {
+     "a": "Sim. O MediaKit funciona no iPad com iPadOS 18 ou posterior, em ecrã inteiro, em qualquer orientação, ou numa janela redimensionável. Uma barra lateral reúne Início, Biblioteca, Fila e Definições e, no iPadOS 27 ou posterior, mostra também todas as categorias. É possível abrir várias janelas ao mesmo tempo, cada uma com os seus ficheiros e a sua execução. Os ficheiros entram e os resultados saem por arrastamento, e há atalhos de teclado como ⌘O para adicionar ficheiros e ⌘R para executar. As ferramentas e o plano gratuito são os mesmos da app para iPhone, e uma só compra cobre iPhone, iPad e Mac.",
+     "q": "O MediaKit funciona no iPad?"
     },
     {
      "a": "Sim. Com o Pro, é possível guardar qualquer cadeia de ferramentas como receita e executá-la em ficheiros novos. No Mac, a «Automatização de pastas» executa uma receita em cada ficheiro que chegue a uma pasta escolhida. No iPhone e no Mac, seis ações da app Atalhos cobrem «Comprimir vídeo», «Converter imagem», «Comprimir imagem», «Unir PDFs», «Criar ZIP» e «Extrair texto de imagem».",
      "q": "É possível automatizar o MediaKit?"
     },
     {
-     "a": "Os conversores online enviam o ficheiro para um servidor, processam-no lá e devolvem-no. O MediaKit faz as mesmas tarefas no iPhone ou no Mac, por isso um contrato, uma digitalização ou um vídeo de família nunca sai do dispositivo, e não é preciso esperar por nenhum envio. Cobre ainda seis tipos de ficheiro numa só app, mostra o tamanho estimado antes de executar uma ferramenta e permite comparar o resultado com o original.",
+     "a": "Os conversores online enviam o ficheiro para um servidor, processam-no lá e devolvem-no. O MediaKit faz as mesmas tarefas no iPhone, no iPad ou no Mac, por isso um contrato, uma digitalização ou um vídeo de família nunca sai do dispositivo, e não é preciso esperar por nenhum envio. Cobre ainda seis tipos de ficheiro numa só app, mostra o tamanho estimado antes de executar uma ferramenta e permite comparar o resultado com o original.",
      "q": "Qual é a diferença entre o MediaKit e os conversores online?"
     }
    ],
    "seo": {
-    "description": "Comprimir vídeo no iPhone e no Mac sem enviar ficheiros, e converter áudio, fotos, PDF e ficheiros comprimidos. Mais de 150 ferramentas; cinco são grátis."
+    "description": "Comprimir vídeo no iPhone, iPad e Mac sem enviar nada, e converter áudio, fotos, PDF e ficheiros comprimidos. Mais de 150 ferramentas; cinco são grátis."
    },
    "tagline": "Mais de 150 ferramentas no dispositivo para vídeo, áudio, imagens, PDF e outros ficheiros.",
    "url": "/pt/apps/mediakit/"

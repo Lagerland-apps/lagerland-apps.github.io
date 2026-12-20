@@ -3,7 +3,7 @@ layout: journal
 slug: pdf-verkleinen-mac
 permalink: /nl/journal/pdf-verkleinen-mac/
 local_only: true
-last_updated: 2026-11-19
+last_updated: 2026-12-20
 date: 2026-11-19
 title: "Pdf verkleinen op de Mac met Voorvertoning of MediaKit"
 seo:
@@ -17,7 +17,7 @@ seo:
     - "pdf verkleinen voor mail"
     - "pdf verkleinen zonder kwaliteitsverlies mac"
     - "pdf kleiner maken macbook"
-lede: "Op de Mac maak je een pdf kleiner met Voorvertoning, volgens de stappen in de gebruikershandleiding van Apple, of met MediaKit, dat voorinstellingen heeft en ook op de iPhone werkt. Daarna lees je wat er bij een online dienst met je bestand gebeurt en welke bijlagelimieten Gmail, Outlook en iCloud Mail noemen."
+lede: "Op de Mac maak je een pdf kleiner met Voorvertoning, volgens de stappen in de gebruikershandleiding van Apple, of met MediaKit, dat voorinstellingen heeft en ook op de iPhone en iPad werkt. Daarna lees je wat er bij een online dienst met je bestand gebeurt en welke bijlagelimieten Gmail, Outlook en iCloud Mail noemen."
 quick_answer: "Op de Mac open je de pdf in Voorvertoning, kies je ‘Archief’ > ‘Exporteer’, selecteer je ‘Maak bestand kleiner’ in het pop-upmenu ‘Quartz-filter’ en klik je op ‘Bewaar’. Zo beschrijft Apple het, met de kanttekening dat de kwaliteit van een gecomprimeerde pdf lager kan zijn dan die van het origineel. Wil je de kwaliteit zelf kiezen, gebruik dan MediaKit: de tool ‘Comprimeer’ in de categorie PDF heeft de voorinstellingen Scherm, E-book, Printer en Prepress of een aangepaste kwaliteit, en toont vooraf de geschatte grootte. Alles gebeurt op je Mac, zonder upload. ‘Comprimeer’ in de categorie PDF is een van de vijf tools van MediaKit die gratis blijven, één bestand tegelijk."
 excerpt: "Pdf verkleinen op de Mac: de stappen van Apple in Voorvertoning (‘Archief’ > ‘Exporteer’, ‘Quartz-filter’), de voorinstellingen van MediaKit, wat een online dienst met je bestand doet en de bijlagelimieten van Gmail, Outlook en iCloud Mail."
 faq:
@@ -28,7 +28,7 @@ faq:
   - q: "Wat doe je als je pdf te groot is voor de mail?"
     a: "Maak de pdf kleiner dan de limiet van je mailprovider. Volgens de hulppagina’s neemt een persoonlijk Gmail-account 25 MB aan bijlagen, noemt Microsoft voor Outlook 20 MB bij internetaccounts zoals Outlook.com en noemt Apple 20 MB voor iCloud Mail. Past het bestand daar nog niet onder, dan verstuurt Mail Drop van Apple bijlagen tot 5 GB via iCloud, en ontvangers hebben 30 dagen om ze te downloaden."
   - q: "Hoe verklein je een pdf op de iPhone?"
-    a: "Met MediaKit. Open de pdf via het deelmenu in MediaKit, kies in de categorie PDF de tool ‘Comprimeer’ en een voorinstelling, en voer de tool uit. Ook op de iPhone is ‘Comprimeer’ in de categorie PDF een van de vijf gratis tools, één bestand tegelijk. MediaKit heeft geen versie voor de iPad."
+    a: "Met MediaKit. Open de pdf via het deelmenu in MediaKit, kies in de categorie PDF de tool ‘Comprimeer’ en een voorinstelling, en voer de tool uit. Ook op de iPhone is ‘Comprimeer’ in de categorie PDF een van de vijf gratis tools, één bestand tegelijk. Op de iPad gaat het op dezelfde manier."
   - q: "Wat gebeurt er met je pdf bij een online compressor?"
     a: "Je uploadt de pdf naar de dienst. Met Voorvertoning of MediaKit blijft de pdf op je eigen Mac."
 mentioned_apps:
@@ -59,7 +59,7 @@ De tweede manier: kies ook hier ‘Archief’ > ‘Exporteer’, schakel een of 
 
 ## Een pdf verkleinen met MediaKit op je Mac
 
-[MediaKit](/nl/apps/mediakit/) is een app voor de Mac (macOS 14.6 of later) en de iPhone (iOS 17 of later). De tool voor pdf’s heet ‘Comprimeer’ en staat in de categorie PDF. Je kiest een voorinstelling of een aangepaste kwaliteit. De voorinstellingen heten in de app:
+[MediaKit](/nl/apps/mediakit/) is een app voor de Mac (macOS 14.6 of later), de iPhone (iOS 18 of later) en de iPad (iPadOS 18 of later). De tool voor pdf’s heet ‘Comprimeer’ en staat in de categorie PDF. Je kiest een voorinstelling of een aangepaste kwaliteit. De voorinstellingen heten in de app:
 
 - ‘Scherm (72 DPI)’
 - ‘E-book (150 DPI)’
@@ -82,9 +82,9 @@ Met die vergelijking beoordeel je de kwaliteit voordat je de pdf verstuurt.
 
 ‘Comprimeer’ in de categorie PDF hoort bij de vijf tools van MediaKit die voor altijd gratis blijven, één bestand tegelijk. De andere vier zijn Video comprimeren, Afbeelding comprimeren, Afbeeldingsgrootte wijzigen en Audio converteren. In de eerste 3 dagen na installatie kun je ook alle andere tools gebruiken, met één export per keer. Daarna heb je voor die tools Pro nodig, en voor batchverwerking (meerdere bestanden in één keer) heb je altijd Pro nodig. De prijzen staan op [de pagina van MediaKit](/nl/apps/mediakit/). MediaKit is een app van Lagerland Apps, de maker van deze site.
 
-## Pdf verkleinen op de iPhone
+## Pdf verkleinen op de iPhone en iPad
 
-Op de iPhone heeft MediaKit dezelfde tool ‘Comprimeer’ in de categorie PDF. Je opent het bestand via het deelmenu in MediaKit, kiest de voorinstelling en voert de tool uit. Er is geen versie voor de iPad.
+Op de iPhone en iPad heeft MediaKit dezelfde tool ‘Comprimeer’ in de categorie PDF. Je opent het bestand via het deelmenu in MediaKit, kiest de voorinstelling en voert de tool uit.
 
 ## Waarom geen online pdf-compressor?
 
@@ -96,12 +96,12 @@ Een contract of een scan blijft met MediaKit op je eigen apparaat. Geen enkele t
 
 | | Voorvertoning | MediaKit |
 |---|---|---|
-| Waar | Mac | Mac en iPhone, niet iPad |
+| Waar | Mac | Mac, iPhone en iPad |
 | Compressie instellen | ‘Quartz-filter’ (‘Maak bestand kleiner’) of drie aankruisvakken | Voorinstellingen Scherm, E-book, Printer en Prepress, of een aangepaste kwaliteit |
 | Grootte | Je ziet het verschil aan het bewaarde bestand | Geschatte grootte vooraf, bespaarde ruimte achteraf |
 | Kwaliteit controleren | Zelf het nieuwe bestand met het origineel vergelijken | Origineel en resultaat naast elkaar in de app |
 
-Voorvertoning is genoeg als het filter van Apple een resultaat geeft waar je tevreden mee bent. MediaKit past beter als je het kwaliteitsniveau zelf wilt kiezen, de verwachte grootte vooraf wilt zien of op de iPhone werkt. MediaKit bewerkt de tekst in een pdf niet. Wil je annoteren of uitgebreid bewerken, lees dan in de [vergelijking met PDF Expert](/nl/alternatives/pdf-expert/) waar de twee verschillen.
+Voorvertoning is genoeg als het filter van Apple een resultaat geeft waar je tevreden mee bent. MediaKit past beter als je het kwaliteitsniveau zelf wilt kiezen, de verwachte grootte vooraf wilt zien of op de iPhone of iPad werkt. MediaKit bewerkt de tekst in een pdf niet. Wil je annoteren of uitgebreid bewerken, lees dan in de [vergelijking met PDF Expert](/nl/alternatives/pdf-expert/) waar de twee verschillen.
 
 ## Pdf verkleinen voor mail
 

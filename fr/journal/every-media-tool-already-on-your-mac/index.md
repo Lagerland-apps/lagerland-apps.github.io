@@ -3,8 +3,8 @@ layout: journal
 slug: every-media-tool-already-on-your-mac
 ref: /journal/every-media-tool-already-on-your-mac/
 permalink: /fr/journal/every-media-tool-already-on-your-mac/
-translated_from: 2026-11-08
-last_updated: 2026-11-08
+translated_from: 2026-12-20
+last_updated: 2026-12-20
 date: 2026-11-08
 title: "Convertir une vidéo sur Mac : les outils sont déjà dans macOS, il fallait les relier"
 seo:
@@ -19,12 +19,12 @@ seo:
     - "convertir des fichiers sans les envoyer en ligne"
     - "compresser pdf mac"
     - "mediakit"
-lede: "MediaKit réunit plus de 150 outils locaux pour la vidéo, l’audio, l’image, le PDF, les archives et les livres numériques derrière une seule interface de glisser-déposer, sur Mac et sur iPhone. Chaque opération s’exécute sur votre appareil. Cet article défend cette idée, et explique pourquoi « envoyer son fichier sur un site au hasard pour le convertir » reste l’une des pires options par défaut du web ouvert en 2026."
-quick_answer: "Pour convertir une vidéo sur Mac sans l’envoyer sur un site, MediaKit s’en charge sur l’appareil : cette app pour Mac et iPhone réunit plus de 150 outils pour la vidéo, l’audio, l’image, le PDF, les archives et les livres numériques derrière une seule surface de glisser-déposer. Le travail sur la vidéo, l’image, le PDF et la voix s’appuie sur des frameworks d’Apple comme AVFoundation, Core Image, PDFKit, Vision et Speech. Les fichiers ne quittent jamais l’appareil, à la différence de CloudConvert, Zamzar ou Smallpdf. Cinq outils, dont la compression vidéo, restent gratuits sans limite de durée ; la conversion vidéo n’en fait pas partie."
-excerpt: "MediaKit est une app pour Mac et iPhone qui réunit plus de 150 outils sur l’appareil pour compresser, convertir et retoucher la vidéo, l’audio, l’image, le PDF, les archives et les livres numériques, en grande partie avec les frameworks d’Apple. Cet article soutient que le Mac fournit depuis des années les briques du travail multimédia en local, que des convertisseurs en ligne comme CloudConvert, Zamzar et Smallpdf survivent surtout parce que personne n’avait réuni les outils locaux derrière une seule interface, et explique pourquoi cinq outils sont gratuits sans limite de durée."
+lede: "MediaKit réunit plus de 150 outils locaux pour la vidéo, l’audio, l’image, le PDF, les archives et les livres numériques derrière une seule interface de glisser-déposer, sur Mac, sur iPhone et sur iPad. Chaque opération s’exécute sur votre appareil. Cet article défend cette idée, et explique pourquoi « envoyer son fichier sur un site au hasard pour le convertir » reste l’une des pires options par défaut du web ouvert en 2026."
+quick_answer: "Pour convertir une vidéo sur Mac sans l’envoyer sur un site, MediaKit s’en charge sur l’appareil : cette app pour Mac, iPhone et iPad réunit plus de 150 outils pour la vidéo, l’audio, l’image, le PDF, les archives et les livres numériques derrière une seule surface de glisser-déposer. Le travail sur la vidéo, l’image, le PDF et la voix s’appuie sur des frameworks d’Apple comme AVFoundation, Core Image, PDFKit, Vision et Speech. Les fichiers ne quittent jamais l’appareil, à la différence de CloudConvert, Zamzar ou Smallpdf. Cinq outils, dont la compression vidéo, restent gratuits sans limite de durée ; la conversion vidéo n’en fait pas partie."
+excerpt: "MediaKit est une app pour Mac, iPhone et iPad qui réunit plus de 150 outils sur l’appareil pour compresser, convertir et retoucher la vidéo, l’audio, l’image, le PDF, les archives et les livres numériques, en grande partie avec les frameworks d’Apple. Cet article soutient que le Mac fournit depuis des années les briques du travail multimédia en local, que des convertisseurs en ligne comme CloudConvert, Zamzar et Smallpdf survivent surtout parce que personne n’avait réuni les outils locaux derrière une seule interface, et explique pourquoi cinq outils sont gratuits sans limite de durée."
 faq:
   - q: "Existe-t-il une alternative à CloudConvert ou à Smallpdf sur Mac ?"
-    a: "MediaKit est une app pour Mac et iPhone qui compte plus de 150 outils et exécute chaque opération en local, en grande partie avec des frameworks d’Apple comme AVFoundation, Core Image, PDFKit, Vision et AppleArchive. Les fichiers ne quittent jamais la machine, à la différence de CloudConvert, Zamzar, Smallpdf ou iLovePDF, qui les envoient à l’infrastructure de leur exploitant pour les traiter."
+    a: "MediaKit est une app pour Mac, iPhone et iPad qui compte plus de 150 outils et exécute chaque opération en local, en grande partie avec des frameworks d’Apple comme AVFoundation, Core Image, PDFKit, Vision et AppleArchive. Les fichiers ne quittent jamais la machine, à la différence de CloudConvert, Zamzar, Smallpdf ou iLovePDF, qui les envoient à l’infrastructure de leur exploitant pour les traiter."
   - q: "Quels outils de MediaKit restent gratuits ?"
     a: "Cinq outils sont gratuits sans limite de durée, un fichier à la fois : compresser une vidéo, compresser une image, redimensionner une image, convertir un audio et compresser un PDF. Pendant vos 3 premiers jours, tous les autres outils fonctionnent aussi, avec un export par exécution. Ensuite, ils demandent Pro, vendu au mois, à l’année ou en achat unique à vie : l’abonnement est donc facultatif."
   - q: "MediaKit peut-il remplacer Final Cut Pro ou DaVinci Resolve ?"

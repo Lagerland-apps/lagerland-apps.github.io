@@ -3,7 +3,7 @@ layout: journal
 slug: abrir-ficheiro-rar
 permalink: /pt/journal/abrir-ficheiro-rar/
 local_only: true
-last_updated: 2026-11-19
+last_updated: 2026-12-20
 date: 2026-11-19
 title: "Abrir ficheiro RAR no Mac e no iPhone: as opções, grátis ou não"
 seo:
@@ -17,7 +17,7 @@ seo:
     - "abrir rar iphone"
     - "abrir ficheiro rar online"
 lede: "As páginas de suporte da Apple consultadas descrevem só os ficheiros ZIP. Para abrir um RAR no Mac ou no iPhone, é preciso uma app que indique esse formato. Este artigo percorre a oferta da RARLAB para macOS, duas apps para Mac, os sites que extraem online e o MediaKit, com o que cada caminho exige."
-quick_answer: "Para abrir um ficheiro RAR no Mac ou no iPhone, é preciso uma app que indique esse formato: as páginas de suporte da Apple consultadas descrevem só os ficheiros ZIP. No Mac, o site do The Unarchiver diz que a app é grátis e lê RAR, e o Keka também inclui o formato. Para macOS, a RARLAB lista apenas o RAR for macOS, em linha de comandos e em versão de avaliação. O MediaKit extrai RAR4 e RAR5 no Mac e no iPhone, no próprio dispositivo: a ferramenta Extrair funciona grátis nos 3 primeiros dias, com uma exportação por execução, e depois exige o Pro. Um site de extração online tem de receber o ficheiro nos seus servidores."
+quick_answer: "Para abrir um ficheiro RAR no Mac ou no iPhone, é preciso uma app que indique esse formato: as páginas de suporte da Apple consultadas descrevem só os ficheiros ZIP. No Mac, o site do The Unarchiver diz que a app é grátis e lê RAR, e o Keka também inclui o formato. Para macOS, a RARLAB lista apenas o RAR for macOS, em linha de comandos e em versão de avaliação. O MediaKit extrai RAR4 e RAR5 no Mac, no iPhone e no iPad, no próprio dispositivo: a ferramenta Extrair funciona grátis nos 3 primeiros dias, com uma exportação por execução, e depois exige o Pro. Um site de extração online tem de receber o ficheiro nos seus servidores."
 excerpt: "Como abrir um ficheiro RAR no Mac e no iPhone: o que as páginas da Apple descrevem, o que a RARLAB lista para macOS, duas apps para Mac, a extração online e a ferramenta Extrair do MediaKit, que trabalha no dispositivo."
 faq:
   - q: "Como abrir um ficheiro RAR no Mac?"
@@ -25,9 +25,9 @@ faq:
   - q: "Existe WinRAR para Mac?"
     a: "Na página de transferências da RARLAB, o WinRAR de 64 bits tem interface gráfica. Para macOS, a página lista apenas o RAR for macOS, só em linha de comandos e em versão de avaliação. Numa página de extras, a RARLAB lista também um UnRAR grátis em linha de comandos para Mac OS X de 64 bits, entre os ficheiros contribuídos por utilizadores, para os quais não dá suporte."
   - q: "Como abrir um ficheiro RAR no iPhone?"
-    a: "A página da Apple sobre ficheiros ZIP descreve a app Ficheiros: tocar no ficheiro ZIP cria uma pasta com o conteúdo. A página não menciona o RAR. O MediaKit extrai RAR4 e RAR5 no iPhone (iOS 17 ou posterior): partilhe o ficheiro com o MediaKit a partir de outra app, escolha a ferramenta Extrair e toque em Executar."
+    a: "A página da Apple sobre ficheiros ZIP descreve a app Ficheiros: tocar no ficheiro ZIP cria uma pasta com o conteúdo. A página não menciona o RAR. O MediaKit extrai RAR4 e RAR5 no iPhone (iOS 18 ou posterior): partilhe o ficheiro com o MediaKit a partir de outra app, escolha a ferramenta Extrair e toque em Executar."
   - q: "É possível abrir um ficheiro RAR no iPad?"
-    a: "Não com o MediaKit, que não tem versão para iPad. A página da Apple sobre ficheiros ZIP descreve também a app Ficheiros no iPad, mas não menciona o RAR. Para um RAR no iPad, é preciso outra app."
+    a: "Sim, com o MediaKit, que extrai RAR4 e RAR5 no iPad com iPadOS 18 ou posterior. A página da Apple sobre ficheiros ZIP descreve também a app Ficheiros no iPad, mas não menciona o RAR. No MediaKit, os passos são os do iPhone: partilhe o ficheiro com o MediaKit a partir de outra app, escolha a ferramenta Extrair e toque em Executar."
   - q: "Há uma forma grátis de abrir um RAR no Mac?"
     a: "Sim. O site do The Unarchiver afirma que a app é grátis, sem compras integradas, e que lê RAR. O Keka inclui o RAR entre os formatos que extrai e pode ser transferido no site, com um convite para dar uma gorjeta, ou comprado na App Store. No MediaKit, a ferramenta Extrair só funciona grátis nos 3 primeiros dias, com uma exportação por execução, e depois exige o Pro."
   - q: "O MediaKit abre RAR protegidos por palavra-passe?"
@@ -70,11 +70,11 @@ Um site de extração online recebe o ficheiro nos seus servidores, trata-o lá 
 
 ## Extrair um RAR com o MediaKit
 
-O MediaKit é uma app para iPhone (iOS 17 ou posterior) e Mac (macOS 14.6 ou posterior) cujas ferramentas trabalham no dispositivo, por isso o arquivo não é enviado para lado nenhum. Na categoria Arquivo, a ferramenta Extrair lê arquivos ZIP, TAR, TAR.GZ, GZIP, XZ e BZIP2, e ainda RAR4 e RAR5, estes apenas para extração. Mostra o conteúdo antes de extrair, com limites contra path traversal e zip bombs.
+O MediaKit é uma app para iPhone (iOS 18 ou posterior), iPad (iPadOS 18 ou posterior) e Mac (macOS 14.6 ou posterior) cujas ferramentas trabalham no dispositivo, por isso o arquivo não é enviado para lado nenhum. Na categoria Arquivo, a ferramenta Extrair lê arquivos ZIP, TAR, TAR.GZ, GZIP, XZ e BZIP2, e ainda RAR4 e RAR5, estes apenas para extração. Mostra o conteúdo antes de extrair, com limites contra path traversal e zip bombs.
 
 Os passos:
 
-1. Abra o ficheiro RAR no MediaKit. No Mac, largue-o no MediaKit ou, no Finder, use «Abrir com» e escolha o MediaKit. No iPhone, partilhe-o com o MediaKit a partir de outra app, através do botão Partilhar.
+1. Abra o ficheiro RAR no MediaKit. No Mac, largue-o no MediaKit ou, no Finder, use «Abrir com» e escolha o MediaKit. No iPhone e no iPad, partilhe-o com o MediaKit a partir de outra app, através do botão Partilhar.
 2. Escolha a ferramenta Extrair.
 3. Veja o conteúdo, que o MediaKit mostra antes de extrair.
 4. Toque ou clique em Executar.
@@ -83,13 +83,12 @@ O que o MediaKit não faz:
 
 - Não cria ficheiros RAR: o RAR existe apenas para extração. Para criar um arquivo, oferece ZIP, TAR, TAR.GZ, GZIP, XZ ou BZIP2.
 - Não abre RAR encriptados. Para um arquivo protegido por palavra-passe, é preciso uma app cujo site indique esse caso, como o The Unarchiver.
-- Não tem versão para iPad.
 
 A [comparação com o iZip](/pt/alternatives/izip/) trata de uma app para iOS que também extrai RAR. O artigo sobre [extrair áudio de vídeo](/pt/journal/extrair-audio-de-video/) e o artigo sobre [converter MKV para MP4](/pt/journal/converter-mkv-para-mp4/) mostram outras ferramentas do MediaKit.
 
 ### O que é grátis
 
-A ferramenta Extrair não está entre as cinco que continuam grátis sem limite de tempo. Funciona grátis nos 3 primeiros dias depois da instalação, com uma exportação por execução, e depois exige o Pro: {P_MONTHLY@mediakit}/mês, {P_YEARLY@mediakit}/ano ou {P_LIFETIME@mediakit} num único pagamento (preços da App Store de Portugal). Uma só compra cobre o iPhone e o Mac. Para um único arquivo no Mac, o The Unarchiver, grátis segundo o seu site, pode chegar.
+A ferramenta Extrair não está entre as cinco que continuam grátis sem limite de tempo. Funciona grátis nos 3 primeiros dias depois da instalação, com uma exportação por execução, e depois exige o Pro: {P_MONTHLY@mediakit}/mês, {P_YEARLY@mediakit}/ano ou {P_LIFETIME@mediakit} num único pagamento (preços da App Store de Portugal). Uma só compra cobre o iPhone, o iPad e o Mac. Para um único arquivo no Mac, o The Unarchiver, grátis segundo o seu site, pode chegar.
 
 ## Que opção escolher
 
@@ -98,5 +97,5 @@ A ferramenta Extrair não está entre as cinco que continuam grátis sem limite 
 | Um RAR de vez em quando no Mac, com interface gráfica | The Unarchiver ou Keka |
 | Linha de comandos | RAR for macOS, da RARLAB (versão de avaliação) |
 | Um RAR encriptado | Uma app cujo site indique a encriptação, como o The Unarchiver |
-| Um RAR no iPhone, sem o enviar para a internet | MediaKit, ferramenta Extrair |
+| Um RAR no iPhone ou no iPad, sem o enviar para a internet | MediaKit, ferramenta Extrair |
 | Um arquivo com documentos pessoais | Uma app que trabalhe no dispositivo, em vez de um site |

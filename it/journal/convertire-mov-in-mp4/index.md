@@ -3,7 +3,7 @@ layout: journal
 slug: convertire-mov-in-mp4
 permalink: /it/journal/convertire-mov-in-mp4/
 local_only: true
-last_updated: 2026-11-19
+last_updated: 2026-12-20
 date: 2026-11-19
 title: "Come convertire un MOV in MP4 su Mac e iPhone, con o senza ricodifica"
 seo:
@@ -29,7 +29,7 @@ faq:
   - q: "Come convertire MOV in MP4 con VLC?"
     a: "Nella documentazione di VLC 3.0 la procedura è questa: Media, Convert/Save, Add, scegli il file, indica il file di destinazione, scegli un profilo di conversione dall’elenco Profile e fai clic su Start. Per sapere che codec contiene il file, la documentazione suggerisce di riprodurlo in VLC e aprire Tools, Codec Information."
   - q: "Come convertire MOV in MP4 su iPhone?"
-    a: "MediaKit apre i video su iPhone (iOS 17 o successivo): invia il file all’app dal foglio di condivisione con “Invia a MediaKit” oppure sceglilo da Foto, poi apri lo strumento Converti e scegli mp4 alla voce Contenitore. Per un remux scegli “Mantieni l’originale (remux)” alla voce Codec. MediaKit lavora sul dispositivo, quindi il video non viene caricato su un sito."
+    a: "MediaKit apre i video su iPhone (iOS 18 o successivo): invia il file all’app dal foglio di condivisione con “Invia a MediaKit” oppure sceglilo da Foto, poi apri lo strumento Converti e scegli mp4 alla voce Contenitore. Per un remux scegli “Mantieni l’originale (remux)” alla voce Codec. MediaKit lavora sul dispositivo, quindi il video non viene caricato su un sito."
 mentioned_apps:
   - mediakit
 read_time: "6 min di lettura"
@@ -73,13 +73,13 @@ Un convertitore online riceve il tuo file sui suoi server, lo converte e te lo r
 
 ## Convertire MOV in MP4 con MediaKit
 
-MediaKit è un’app per iPhone e Mac che lavora sul dispositivo: il file non viene mandato da nessuna parte. Lo strumento Converti porta un video in MP4, MOV o M4V, con H.264, HEVC o ProRes come codec. ProRes viene scritto in .mov, quindi per ricodificare in MP4 restano H.264 e HEVC. Gli altri strumenti video compaiono nell’articolo sugli [strumenti multimediali che il Mac ha già](/journal/every-media-tool-already-on-your-mac/){: hreflang="en"} (in inglese).
+MediaKit è un’app per iPhone, iPad e Mac che lavora sul dispositivo: il file non viene mandato da nessuna parte. Lo strumento Converti porta un video in MP4, MOV o M4V, con H.264, HEVC o ProRes come codec. ProRes viene scritto in .mov, quindi per ricodificare in MP4 restano H.264 e HEVC. Gli altri strumenti video compaiono nell’articolo sugli [strumenti multimediali che il Mac ha già](/journal/every-media-tool-already-on-your-mac/){: hreflang="en"} (in inglese).
 
 Su Mac (macOS 14.6 o successivo), nel Finder fai clic con il tasto destro sul file MOV, scegli “Apri con” e poi MediaKit.
 
-Su iPhone (iOS 17 o successivo) invia il file a MediaKit dal foglio di condivisione, con “Invia a MediaKit”. Puoi anche scegliere il video da Foto e salvare il risultato in Foto.
+Su iPhone (iOS 18 o successivo) e su iPad (iPadOS 18 o successivo) invia il file a MediaKit dal foglio di condivisione, con “Invia a MediaKit”. Puoi anche scegliere il video da Foto e salvare il risultato in Foto.
 
-In entrambi i casi:
+In tutti i casi:
 
 1. Scegli lo strumento Converti.
 2. Alla voce Contenitore scegli mp4.
@@ -100,6 +100,6 @@ Decidi prima tra remux e ricodifica. Se vuoi tenere l’immagine così com’è,
 |---|---|
 | Un file, senza spendere, sul computer | VLC |
 | Un video riservato o molto lungo, senza caricarlo | VLC o MediaKit |
-| Un remux senza ricodificare, su Mac o iPhone | MediaKit, Converti con “Mantieni l’originale (remux)” |
+| Un remux senza ricodificare, su Mac, iPhone o iPad | MediaKit, Converti con “Mantieni l’originale (remux)” |
 | Alleggerire un file troppo pesante | MediaKit, Comprimi video |
 | Esportare in MP4 da QuickTime Player | Non è possibile: esporta solo .mov |

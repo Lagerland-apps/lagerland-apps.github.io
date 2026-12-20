@@ -3,7 +3,7 @@ layout: journal
 slug: mkv-naar-mp4
 permalink: /nl/journal/mkv-naar-mp4/
 local_only: true
-last_updated: 2026-11-19
+last_updated: 2026-12-20
 date: 2026-11-19
 title: "MKV naar MP4: remuxen zonder kwaliteitsverlies, met VLC, online of MediaKit"
 seo:
@@ -16,9 +16,9 @@ seo:
     - "mkv naar mp4 omzetten"
     - "mkv converteren naar mp4 gratis"
     - "mkv mp4 converter"
-lede: "Een MKV-bestand is een container met video, geluid en ondertitels, dus een MKV naar MP4 omzetten kan neerkomen op een andere verpakking, zonder dat het beeld wordt aangeraakt. Dit artikel legt het verschil tussen remuxen en hercoderen uit, laat zien wat VLC kan, wat een online converter betekent voor een groot bestand en hoe MediaKit een MKV op de Mac en de iPhone opent, met de geluidsformaten die meegaan en die wegvallen."
-quick_answer: "Om een MKV zonder kwaliteitsverlies naar MP4 om te zetten heb je een remux nodig: video en geluid gaan zonder hercodering in een MP4-container, en dat kan alleen met codecs die in MP4 passen. VLC is gratis en kan converteren (menu Media, Convert/Save). Een online converter vraagt je het hele bestand te uploaden. MediaKit remuxt een MKV op je apparaat, op de Mac en de iPhone: H.264, HEVC, AAC en AC-3 gaan ongewijzigd mee, maar DTS-, E-AC-3- en MP3-geluid vervalt, met een melding. ‘Converteer’ is de eerste 3 dagen gratis en daarna alleen met Pro; ‘Video comprimeren’ blijft gratis en maakt van een MKV een MP4 door te hercoderen."
-excerpt: "MKV naar MP4 omzetten: wat een container is, remuxen of hercoderen, VLC en online converters voor een groot bestand, en hoe MediaKit een MKV op de Mac en de iPhone opent en converteert."
+lede: "Een MKV-bestand is een container met video, geluid en ondertitels, dus een MKV naar MP4 omzetten kan neerkomen op een andere verpakking, zonder dat het beeld wordt aangeraakt. Dit artikel legt het verschil tussen remuxen en hercoderen uit, laat zien wat VLC kan, wat een online converter betekent voor een groot bestand en hoe MediaKit een MKV op de Mac, de iPhone en de iPad opent, met de geluidsformaten die meegaan en die wegvallen."
+quick_answer: "Om een MKV zonder kwaliteitsverlies naar MP4 om te zetten heb je een remux nodig: video en geluid gaan zonder hercodering in een MP4-container, en dat kan alleen met codecs die in MP4 passen. VLC is gratis en kan converteren (menu Media, Convert/Save). Een online converter vraagt je het hele bestand te uploaden. MediaKit remuxt een MKV op je apparaat, op de Mac, de iPhone en de iPad: H.264, HEVC, AAC en AC-3 gaan ongewijzigd mee, maar DTS-, E-AC-3- en MP3-geluid vervalt, met een melding. ‘Converteer’ is de eerste 3 dagen gratis en daarna alleen met Pro; ‘Video comprimeren’ blijft gratis en maakt van een MKV een MP4 door te hercoderen."
+excerpt: "MKV naar MP4 omzetten: wat een container is, remuxen of hercoderen, VLC en online converters voor een groot bestand, en hoe MediaKit een MKV op de Mac, de iPhone en de iPad opent en converteert."
 faq:
   - q: "Hoe zet je een MKV gratis om naar MP4?"
     a: "VLC is gratis en kan converteren: de VideoLAN-wiki beschrijft een wizard die je opent via het menu Media, opdracht Convert/Save. In MediaKit blijft de tool ‘Video comprimeren’ ook na de eerste 3 dagen gratis, één bestand tegelijk, en die maakt van een MKV een MP4. Omdat de tool hercodeert, is het geen conversie zonder kwaliteitsverlies. De tool ‘Converteer’, die remuxt, is de eerste 3 dagen gratis en daarna alleen beschikbaar met Pro."
@@ -29,7 +29,7 @@ faq:
   - q: "Welke online converter kun je gebruiken voor een groot MKV-bestand?"
     a: "Elke online converter ontvangt het bestand op zijn servers voordat hij het omzet, dus een groot MKV-bestand moet je helemaal uploaden. Een conversie op je eigen apparaat, met VLC of MediaKit, voorkomt die upload."
   - q: "Hoe zet je een MKV om naar MP4 op de iPhone?"
-    a: "MediaKit opent MKV-bestanden op de iPhone (iOS 17 of later) en heeft de tool ‘Converteer’, die MP4, MOV of M4V maakt. Kies voor een remux de optie ‘Origineel behouden (remux)’: MediaKit kopieert dan de H.264- of HEVC-video en het AAC- of AC-3-geluid zonder hercodering. DTS-, E-AC-3- of MP3-geluid vervalt, met een melding."
+    a: "MediaKit opent MKV-bestanden op de iPhone (iOS 18 of later) en heeft de tool ‘Converteer’, die MP4, MOV of M4V maakt. Kies voor een remux de optie ‘Origineel behouden (remux)’: MediaKit kopieert dan de H.264- of HEVC-video en het AAC- of AC-3-geluid zonder hercodering. DTS-, E-AC-3- of MP3-geluid vervalt, met een melding."
   - q: "Hoe zet je een MKV om naar MP4 op de Mac?"
     a: "Klik in de Finder met de rechtermuisknop op het MKV-bestand, kies ‘Open met’ en daarna MediaKit, dat in die lijst voor MKV-bestanden staat. Kies vervolgens ‘Converteer’, het formaat MP4 en ‘Origineel behouden (remux)’. MediaKit vereist macOS 14.6 of later."
 mentioned_apps:
@@ -69,13 +69,13 @@ Een online converter ontvangt je bestand op zijn servers, zet het om en stuurt h
 
 ## MKV naar MP4 met MediaKit
 
-MediaKit is een app voor iPhone en Mac die op je apparaat werkt, dus het bestand gaat nergens naartoe. MediaKit is van Lagerland Apps, dat ook deze site maakt. De app opent MKV-bestanden rechtstreeks, omdat de app ze zelf uitpakt, en heeft nog meer videotools. Die staan in het artikel over [de mediatools van MediaKit op de Mac](/journal/every-media-tool-already-on-your-mac/){: hreflang="en"} (in het Engels).
+MediaKit is een app voor iPhone, iPad en Mac die op je apparaat werkt, dus het bestand gaat nergens naartoe. MediaKit is van Lagerland Apps, dat ook deze site maakt. De app opent MKV-bestanden rechtstreeks, omdat de app ze zelf uitpakt, en heeft nog meer videotools. Die staan in het artikel over [de mediatools van MediaKit op de Mac](/journal/every-media-tool-already-on-your-mac/){: hreflang="en"} (in het Engels).
 
 Op de Mac (macOS 14.6 of later) klik je in de Finder met de rechtermuisknop op het MKV-bestand, kies je ‘Open met’ en daarna MediaKit, dat in die lijst voor MKV-bestanden staat. Je kunt het bestand ook op het MediaKit-icoon in het Dock slepen.
 
-Op de iPhone (iOS 17 of later) open je MediaKit en kies je het bestand in de Bestanden-app.
+Op de iPhone (iOS 18 of later) en de iPad (iPadOS 18 of later) open je MediaKit en kies je het bestand in de Bestanden-app.
 
-Daarna doe je op beide apparaten hetzelfde:
+Daarna doe je op elk apparaat hetzelfde:
 
 1. Kies de tool ‘Converteer’.
 2. Kies MP4 als uitvoerformaat (MOV en M4V kunnen ook).
@@ -94,11 +94,11 @@ De tool ‘Video comprimeren’ accepteert ook een MKV. Bronnen in MP4, MOV en M
 
 De eerste keuze is die tussen remuxen en hercoderen. Wil je het beeld houden zoals het is, kies dan een optie die de sporen kopieert en controleer of er geen geluidsspoor wegvalt. Wil je een lichter bestand, dan hercodeer je en accepteer je wat verlies.
 
-VLC en MediaKit sluiten elkaar niet uit. VLC is een gratis speler die een MKV al afspeelt zoals hij is, wat genoeg kan zijn als je de video alleen op een computer wilt bekijken. MediaKit past als het bestand een MP4, MOV of M4V moet worden op een iPhone of Mac, bijvoorbeeld om het in apps van Apple te openen.
+VLC en MediaKit sluiten elkaar niet uit. VLC is een gratis speler die een MKV al afspeelt zoals hij is, wat genoeg kan zijn als je de video alleen op een computer wilt bekijken. MediaKit past als het bestand een MP4, MOV of M4V moet worden op een iPhone, iPad of Mac, bijvoorbeeld om het in apps van Apple te openen.
 
 | Wat je nodig hebt | Keuze |
 |---|---|
 | Eén bestand, gratis, op de computer | VLC |
 | Een gevoelig of heel groot MKV-bestand, zonder upload | VLC of MediaKit |
-| Een remux zonder hercodering, op de Mac of de iPhone | MediaKit, ‘Converteer’, ‘Origineel behouden (remux)’ |
+| Een remux zonder hercodering, op de Mac, de iPhone of de iPad | MediaKit, ‘Converteer’, ‘Origineel behouden (remux)’ |
 | Een te zwaar bestand kleiner maken | MediaKit, ‘Video comprimeren’ |

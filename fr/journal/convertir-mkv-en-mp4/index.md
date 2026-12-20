@@ -3,7 +3,7 @@ layout: journal
 slug: convertir-mkv-en-mp4
 permalink: /fr/journal/convertir-mkv-en-mp4/
 local_only: true
-last_updated: 2026-11-08
+last_updated: 2026-12-20
 date: 2026-11-08
 title: "Convertir un MKV en MP4 : remux sans perte, VLC, en ligne ou MediaKit"
 seo:
@@ -17,9 +17,9 @@ seo:
     - "mkv vers mp4 sans perte"
     - "convertir mkv en mp4 gratuitement"
     - "convertir mkv en mp4 gros fichier"
-lede: "Un fichier MKV est un conteneur, pas un codec : le convertir en MP4 peut se limiter à changer l’emballage sans toucher à l’image. Cet article explique la différence entre remux et réencodage, ce que l’on peut faire avec VLC, ce qu’implique un convertisseur en ligne pour un gros fichier, et comment MediaKit ouvre un MKV sur Mac et sur iPhone, avec les formats de son qui passent et ceux qui sont supprimés."
-quick_answer: "Pour convertir un MKV en MP4 sans perte, il faut un remux : la vidéo et le son sont recopiés dans un conteneur MP4 sans être réencodés, ce qui suppose des codecs compatibles. VLC, gratuit, sait convertir (menu Media, Convert/Save), alors qu’un convertisseur en ligne oblige à envoyer tout le fichier. MediaKit remuxe un MKV sur l’appareil, sur Mac et sur iPhone : H.264, HEVC, AAC et AC-3 passent tels quels, mais le son DTS, E-AC-3 et MP3 est supprimé, avec un avertissement. L’outil « Convertir » est gratuit pendant les 3 premiers jours puis réservé à Pro, tandis que « Compresser une vidéo » reste gratuit et produit un MP4 en réencodant."
-excerpt: "Convertir un MKV en MP4 : ce qu’est un conteneur, remux ou réencodage, VLC et les convertisseurs en ligne pour un gros fichier, et la façon dont MediaKit ouvre et convertit un MKV sur Mac et sur iPhone."
+lede: "Un fichier MKV est un conteneur, pas un codec : le convertir en MP4 peut se limiter à changer l’emballage sans toucher à l’image. Cet article explique la différence entre remux et réencodage, ce que l’on peut faire avec VLC, ce qu’implique un convertisseur en ligne pour un gros fichier, et comment MediaKit ouvre un MKV sur Mac, sur iPhone et sur iPad, avec les formats de son qui passent et ceux qui sont supprimés."
+quick_answer: "Pour convertir un MKV en MP4 sans perte, il faut un remux : la vidéo et le son sont recopiés dans un conteneur MP4 sans être réencodés, ce qui suppose des codecs compatibles. VLC, gratuit, sait convertir (menu Media, Convert/Save), alors qu’un convertisseur en ligne oblige à envoyer tout le fichier. MediaKit remuxe un MKV sur l’appareil, sur Mac, sur iPhone et sur iPad : H.264, HEVC, AAC et AC-3 passent tels quels, mais le son DTS, E-AC-3 et MP3 est supprimé, avec un avertissement. L’outil « Convertir » est gratuit pendant les 3 premiers jours puis réservé à Pro, tandis que « Compresser une vidéo » reste gratuit et produit un MP4 en réencodant."
+excerpt: "Convertir un MKV en MP4 : ce qu’est un conteneur, remux ou réencodage, VLC et les convertisseurs en ligne pour un gros fichier, et la façon dont MediaKit ouvre et convertit un MKV sur Mac, sur iPhone et sur iPad."
 faq:
   - q: "Comment convertir un MKV en MP4 gratuitement ?"
     a: "VLC est gratuit et sait convertir : le wiki de VideoLAN décrit un assistant accessible par le menu Media, commande Convert/Save. Dans MediaKit, l’outil « Compresser une vidéo » reste gratuit après les 3 premiers jours, un fichier à la fois, et transforme un MKV en MP4 ; il réencode, donc il ne s’agit pas d’une conversion sans perte. L’outil « Convertir », qui sait remuxer, est gratuit pendant les 3 premiers jours, puis réservé à Pro."
@@ -30,7 +30,7 @@ faq:
   - q: "Quel convertisseur en ligne pour un gros fichier MKV ?"
     a: "Un convertisseur en ligne exige d’envoyer le fichier sur ses serveurs avant toute conversion, ce qui oblige à envoyer un gros MKV en entier. Pour un gros fichier, une conversion sur l’appareil évite cet envoi : VLC ou MediaKit conviennent."
   - q: "Comment convertir un MKV en MP4 sur iPhone ?"
-    a: "MediaKit ouvre les fichiers MKV sur iPhone (iOS 17 ou version ultérieure) et propose l’outil « Convertir » vers MP4, MOV ou M4V. Pour un remux, choisissez l’option « Conserver l’original (remux) » : MediaKit recopie alors tels quels, sans réencodage, la vidéo H.264 ou HEVC et le son AAC ou AC-3. Le son DTS, E-AC-3 ou MP3 est supprimé, avec un avertissement."
+    a: "MediaKit ouvre les fichiers MKV sur iPhone (iOS 18 ou version ultérieure) et propose l’outil « Convertir » vers MP4, MOV ou M4V. Pour un remux, choisissez l’option « Conserver l’original (remux) » : MediaKit recopie alors tels quels, sans réencodage, la vidéo H.264 ou HEVC et le son AAC ou AC-3. Le son DTS, E-AC-3 ou MP3 est supprimé, avec un avertissement."
   - q: "Comment convertir un MKV en MP4 sur Mac ?"
     a: "Dans le Finder, faites un clic droit sur le MKV, choisissez « Ouvrir avec », puis MediaKit, qui figure dans cette liste pour les MKV. Choisissez ensuite « Convertir », le format MP4 et « Conserver l’original (remux) ». MediaKit demande macOS 14.6 ou version ultérieure."
 mentioned_apps:
@@ -70,11 +70,11 @@ Un convertisseur en ligne reçoit votre fichier sur ses serveurs avant de le con
 
 ## Convertir un MKV en MP4 avec MediaKit
 
-MediaKit est une app pour iPhone et pour Mac qui travaille sur l’appareil : le fichier n’est envoyé nulle part. Elle ouvre les fichiers MKV directement, en les décompressant elle-même, et réunit d’autres outils vidéo, présentés dans l’article [Convertir une vidéo sur Mac](/fr/journal/every-media-tool-already-on-your-mac/).
+MediaKit est une app pour iPhone, pour iPad et pour Mac qui travaille sur l’appareil : le fichier n’est envoyé nulle part. Elle ouvre les fichiers MKV directement, en les décompressant elle-même, et réunit d’autres outils vidéo, présentés dans l’article [Convertir une vidéo sur Mac](/fr/journal/every-media-tool-already-on-your-mac/).
 
 Sur Mac (macOS 14.6 ou version ultérieure), dans le Finder, faites un clic droit sur le MKV, choisissez « Ouvrir avec », puis MediaKit, qui est listé pour les MKV. Vous pouvez aussi déposer le fichier sur l’icône du Dock.
 
-Sur iPhone (iOS 17 ou version ultérieure), ouvrez MediaKit et importez le fichier depuis l’app Fichiers.
+Sur iPhone (iOS 18 ou version ultérieure) ou sur iPad (iPadOS 18 ou version ultérieure), ouvrez MediaKit et importez le fichier depuis l’app Fichiers.
 
 Dans les deux cas :
 
@@ -97,11 +97,11 @@ S’il ne vous faut que le son d’une vidéo, notre article [extraire le son d�
 
 Choisissez d’abord entre remux et réencodage. Si vous voulez garder l’image telle quelle, cherchez une option qui recopie les flux et vérifiez qu’elle ne supprime aucune piste de son. Si vous voulez un fichier plus léger, un réencodage est normal, et il faut alors accepter une perte.
 
-VLC et MediaKit ne s’excluent pas. VLC reste un lecteur gratuit qui lit déjà le MKV tel quel, ce qui peut suffire si le but est seulement de le regarder sur un ordinateur. MediaKit sert quand le fichier doit finir en MP4, MOV ou M4V sur un iPhone ou un Mac, par exemple pour l’ouvrir dans les apps d’Apple.
+VLC et MediaKit ne s’excluent pas. VLC reste un lecteur gratuit qui lit déjà le MKV tel quel, ce qui peut suffire si le but est seulement de le regarder sur un ordinateur. MediaKit sert quand le fichier doit finir en MP4, MOV ou M4V sur un iPhone, un iPad ou un Mac, par exemple pour l’ouvrir dans les apps d’Apple.
 
 | Besoin | Piste |
 |---|---|
 | Un fichier, sans dépense, sur ordinateur | VLC |
 | Un MKV sensible ou très gros, sans l’envoyer | VLC ou MediaKit |
-| Un remux sans réencodage, sur Mac ou iPhone | MediaKit, « Convertir », « Conserver l’original (remux) » |
+| Un remux sans réencodage, sur Mac, iPhone ou iPad | MediaKit, « Convertir », « Conserver l’original (remux) » |
 | Alléger un fichier trop lourd | MediaKit, « Compresser une vidéo » |

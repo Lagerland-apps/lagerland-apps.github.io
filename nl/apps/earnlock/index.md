@@ -3,7 +3,7 @@ layout: app
 slug: earnlock
 ref: /apps/earnlock/
 permalink: /nl/apps/earnlock/
-translated_from: 2026-11-08
+translated_from: 2026-12-20
 og_tagline: "Verdien je apps met stappen."
 tagline: "Vergrendel afleidende apps tot je ze verdient met stappen."
 quick_answer: "EarnLock is een app om apps te blokkeren op je iPhone: de apps waar je tijd aan kwijtraakt blijven op slot tot je die dag genoeg hebt bewogen, en de Gezondheid-app houdt de score bij. Op de helft van je doel gaat een deel van die apps ongeveer een uur open, één keer per dag; haal je het hele doel, dan blijven ze allemaal open tot middernacht. Eén app of categorie vergrendelen met een stappendoel is voor altijd gratis, alle widgets inbegrepen. Premium ({P_MONTHLY}/maand of {P_YEARLY}/jaar, elk met een {TRIAL} om te beginnen, of {P_LIFETIME} eenmalig) voegt onbeperkt apps, actieve minuten en calorieën, de Apple Watch-app en slimme schema’s toe. Je hebt geen account nodig en je gegevens blijven op je iPhone."

@@ -3,7 +3,7 @@ layout: journal
 slug: reduire-taille-photo-iphone
 permalink: /fr/journal/reduire-taille-photo-iphone/
 local_only: true
-last_updated: 2026-11-08
+last_updated: 2026-12-20
 date: 2026-11-08
 title: "Réduire la taille d’une photo sur iPhone : poids en Mo, dimensions et format"
 seo:
@@ -80,14 +80,14 @@ Un compresseur en ligne reçoit la photo elle-même. Notre article [Convertir un
 
 ## Réduire une photo avec MediaKit
 
-[MediaKit](/fr/apps/mediakit/) est une app pour iPhone et Mac. Deux de ses outils pour l’image servent ici :
+[MediaKit](/fr/apps/mediakit/) est une app pour iPhone, iPad et Mac. Deux de ses outils pour l’image servent ici :
 
 - « Compresser » compresse une photo selon une qualité ou une taille de fichier cible.
 - « Redimensionner » fixe une largeur et une hauteur exactes en pixels, ou un pourcentage de 10 à 400 %. Il n’y a pas d’unités d’impression (cm, pouces) : seulement des pixels ou un pourcentage.
 
 Ces deux outils font partie des cinq outils qui restent gratuits sans limite de durée, avec compresser une vidéo, convertir un audio et compresser un PDF. Ils traitent un fichier à la fois : le traitement par lots demande Pro, y compris pendant les 3 premiers jours, où chaque outil fonctionne avec un export par exécution.
 
-Sur iPhone, vous choisissez la photo depuis Photos, ou vous l’envoyez depuis le menu Partager, puis vous lancez l’outil. Avant l’exécution, l’écran de l’outil affiche une estimation de la taille du résultat. Ensuite, le résultat indique l’espace gagné et le pourcentage de réduction, à côté d’une comparaison avec l’original. Vous enregistrez le résultat dans Photos ou vous le gardez dans l’onglet « Bibliothèque ».
+Sur iPhone et sur iPad, vous choisissez la photo depuis Photos, ou vous l’envoyez depuis le menu Partager, puis vous lancez l’outil. Avant l’exécution, l’écran de l’outil affiche une estimation de la taille du résultat. Ensuite, le résultat indique l’espace gagné et le pourcentage de réduction, à côté d’une comparaison avec l’original. Vous enregistrez le résultat dans Photos ou vous le gardez dans l’onglet « Bibliothèque ».
 
 À savoir :
 

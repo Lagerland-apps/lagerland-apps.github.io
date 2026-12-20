@@ -119,13 +119,17 @@ the customer price in that storefront's own currency (tax-inclusive where Apple 
    any localization (early exit on the first hit). Apple requires iPad screenshots for iPad-capable apps. An
    app that supports iPad but has no iPad screenshots uploaded would show as iPhone-only; if a row looks
    wrong, check the screenshots in App Store Connect first. "iPhone app running on Mac" is not detected.
+   When a newer iOS version is still in review and the live one lacks iPad (or Watch), the newer version is
+   checked too: iPad or Watch found only there is recorded as `pending` (`platform_detail.ipad.pending_version`,
+   `platform_detail.watchos.pending_version`), so MASTER.md shows ⏳ until that version goes live.
 3b. **Apple Watch**: also no API field. `platforms.watchos` is set (same state as iPhone) when either signal
    fires on the iOS version (live one if any): (a) its build, `GET /v1/appStoreVersions/{id}/build` then
    `GET /v1/builds/{id}?include=buildBundles`, has an embedded watch app (an entitlement path matching
    `.app/Watch/<name>.app`), or (b) its localizations carry `APP_WATCH_*` screenshot sets. Both signals are stored
    in `platform_detail.watchos` (`in_build`, `watch_screenshots`, `checked_version`) so a disagreement is visible.
    Only iOS versions are checked; Mac-only apps get no watch flag. A watch app that is not in the uploaded build
-   and has no watch screenshots (like EarnLock today) is reported as no watch support.
+   and has no watch screenshots is reported as no watch support. (EarnLock was the example until its 1.9.3 build
+   and Watch screenshots made both signals fire; the master lists its Watch app since the 2026-12-18 sync.)
 3c. **App's own price**: `GET /v1/apps/{id}/appPriceSchedule`, then `/v1/appPriceSchedules/{id}/manualPrices` and
    `/automaticPrices` with the territory filter (price point `customerPrice`, same current-price rule as IAPs).
    Stored as `app_price: {free, prices[CODE]}`; `free` is true when the USA price is 0. Paid-upfront apps (Mockly,
@@ -166,7 +170,8 @@ The same file has a second, rarer section, `platforms`, keyed by app slug: a pla
 while the API still reports it `pending` (`{"clippet": {"macos": {"live": true, "note": "…"}}}`). It only lifts
 `pending` to `live`, records the note as `platform_detail.<platform>.owner_override`, and the script prints a line
 whenever it applies one. Once App Store Connect reports the platform live, the script says the entry can go:
-delete it then. Currently: Clippet macOS (owner, 2026-12-03).
+delete it then. Currently: MediaKit iPad (owner, 2026-12-20; iPad ships in 1.9.2, waiting for review that day).
+Clippet macOS (owner, 2026-12-03) was removed once App Store Connect reported it live.
 This file is the only hand-written data; everything else is fetched.
 
 ## Reading the output

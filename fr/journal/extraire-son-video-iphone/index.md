@@ -3,7 +3,7 @@ layout: journal
 slug: extraire-son-video-iphone
 permalink: /fr/journal/extraire-son-video-iphone/
 local_only: true
-last_updated: 2026-11-08
+last_updated: 2026-12-20
 date: 2026-11-08
 title: "Extraire le son d’une vidéo sur iPhone : Photos, iMovie ou MediaKit, sans envoi en ligne"
 seo:
@@ -18,7 +18,7 @@ seo:
     - "extraire le son d’une vidéo en ligne"
     - "mediakit"
 lede: "Pour récupérer la bande sonore d’une vidéo, l’iPhone n’a pas de bouton évident, et les pages d’assistance d’Apple consultées ne décrivent pas l’export du son seul. Cet article dit ce qu’Apple documente pour Photos et iMovie, puis détaille la méthode avec MediaKit, qui travaille sur l’appareil, avec ses limites : un outil payant après l’essai, un autre gratuit, et aucune sortie en MP3."
-quick_answer: "Pour extraire le son d’une vidéo sur iPhone, il faut une app qui sépare la piste audio. Les pages d’assistance Apple consultées ne décrivent pas l’export du son seul : Photos permet de modifier le son d’une vidéo, et iMovie peut n’ajouter que l’audio d’un plan à un projet de film. MediaKit, une app pour iPhone et Mac, a un outil « Extraire » dans sa catégorie Audio, qui s’exécute sur l’appareil sans envoyer la vidéo. Cet outil fonctionne pendant les 3 premiers jours, puis demande Pro. « Convertir », l’un des cinq outils gratuits, accepte aussi une vidéo et en écrit le son en M4A (AAC), WAV, AIFF, ALAC ou CAF, pas en MP3."
+quick_answer: "Pour extraire le son d’une vidéo sur iPhone, il faut une app qui sépare la piste audio. Les pages d’assistance Apple consultées ne décrivent pas l’export du son seul : Photos permet de modifier le son d’une vidéo, et iMovie peut n’ajouter que l’audio d’un plan à un projet de film. MediaKit, une app pour iPhone, iPad et Mac, a un outil « Extraire » dans sa catégorie Audio, qui s’exécute sur l’appareil sans envoyer la vidéo. Cet outil fonctionne pendant les 3 premiers jours, puis demande Pro. « Convertir », l’un des cinq outils gratuits, accepte aussi une vidéo et en écrit le son en M4A (AAC), WAV, AIFF, ALAC ou CAF, pas en MP3."
 excerpt: "Comment extraire le son d’une vidéo sur iPhone : ce qu’Apple documente pour Photos et iMovie, l’outil « Extraire » de MediaKit, le chemin gratuit par « Convertir », les formats de sortie (pas de MP3), l’outil « Silencieux » pour retirer le son, et pourquoi un extracteur en ligne envoie la vidéo sur un serveur."
 faq:
   - q: "Comment extraire le son d’une vidéo sur iPhone ?"
@@ -49,14 +49,14 @@ Si l’objectif est un fichier de son que vous pouvez envoyer, ranger ou rouvrir
 
 ## Extraire le son avec MediaKit
 
-MediaKit réunit plus de 150 outils pour la vidéo, l’audio, l’image, le PDF, les archives et les livres numériques, sur iPhone et sur Mac. Chaque outil s’exécute sur l’appareil, et la vidéo n’est envoyée nulle part. Dans la catégorie Audio, l’outil « Extraire » récupère le son d’une vidéo.
+MediaKit réunit plus de 150 outils pour la vidéo, l’audio, l’image, le PDF, les archives et les livres numériques, sur iPhone, sur iPad et sur Mac. Chaque outil s’exécute sur l’appareil, et la vidéo n’est envoyée nulle part. Dans la catégorie Audio, l’outil « Extraire » récupère le son d’une vidéo.
 
 Les étapes, dans l’ordre :
 
-1. Ajoutez la vidéo. Sur iPhone, choisissez-la dans Photos ou Fichiers, ou envoyez-la depuis le menu Partager d’une autre app.
+1. Ajoutez la vidéo. Sur iPhone ou sur iPad, choisissez-la dans Photos ou Fichiers, ou envoyez-la depuis le menu Partager d’une autre app.
 2. Choisissez l’outil « Extraire » dans la catégorie Audio et réglez ses options.
 3. Lancez l’exécution. Avant, l’écran de l’outil estime la taille du résultat.
-4. Enregistrez ou partagez le fichier audio. Sur iPhone, il reste aussi dans l’onglet « Bibliothèque ».
+4. Enregistrez ou partagez le fichier audio. Sur iPhone et sur iPad, il reste aussi dans l’onglet « Bibliothèque ».
 
 Dans l’app, la description de l’outil est « Extraire la piste audio d’une vidéo ».
 
@@ -94,7 +94,7 @@ Avec MediaKit, rien n’est envoyé : l’app n’émet aucune requête résea
 - **Pas de format WebM.** Les fichiers MKV s’ouvrent directement, mais leur son DTS, E-AC-3 ou MP3 est supprimé, avec un avertissement : gardez l’original si cette piste compte. Notre article [Convertir un MKV en MP4](/fr/journal/convertir-mkv-en-mp4/) détaille ce cas.
 - **Pas d’éditeur avec timeline.** MediaKit est un ensemble d’outils à usage unique.
 
-Pour l’offre : « Convertir » reste gratuit, un fichier à la fois. Les autres outils, dont « Extraire » et « Silencieux », fonctionnent pendant les 3 premiers jours, avec un export par exécution et sans paiement, puis demandent Pro : {P_MONTHLY@mediakit}/mois, {P_YEARLY@mediakit}/an ou {P_LIFETIME@mediakit} en une fois, d’après les prix de l’App Store français. Un seul achat couvre l’iPhone et le Mac. Compresser une vidéo, qui reste gratuit, sert si le fichier à partager est trop lourd : notre article [Compresser une vidéo pour l’envoyer par mail](/fr/journal/compress-a-video-for-email/) donne les limites de taille des messageries.
+Pour l’offre : « Convertir » reste gratuit, un fichier à la fois. Les autres outils, dont « Extraire » et « Silencieux », fonctionnent pendant les 3 premiers jours, avec un export par exécution et sans paiement, puis demandent Pro : {P_MONTHLY@mediakit}/mois, {P_YEARLY@mediakit}/an ou {P_LIFETIME@mediakit} en une fois, d’après les prix de l’App Store français. Un seul achat couvre l’iPhone, l’iPad et le Mac. Compresser une vidéo, qui reste gratuit, sert si le fichier à partager est trop lourd : notre article [Compresser une vidéo pour l’envoyer par mail](/fr/journal/compress-a-video-for-email/) donne les limites de taille des messageries.
 
 ## Quel geste choisir ?
 

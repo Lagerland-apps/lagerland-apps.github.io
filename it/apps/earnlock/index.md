@@ -3,7 +3,7 @@ layout: app
 slug: earnlock
 ref: /apps/earnlock/
 permalink: /it/apps/earnlock/
-translated_from: 2026-11-08
+translated_from: 2026-12-20
 og_tagline: "Guadagnati le app camminando."
 tagline: "Blocca le app che ti distraggono finché non te le guadagni con i passi."
 quick_answer: "EarnLock è un’app per iPhone per bloccare le app in cui perdi tempo finché quel giorno non hai fatto abbastanza movimento, con Salute che tiene il conto. A metà dell’obiettivo se ne apre una parte per circa un’ora, una volta al giorno; all’obiettivo pieno restano tutte aperte fino a mezzanotte. Bloccare un’app o una categoria con un obiettivo di passi è gratis per sempre, widget compresi, e Premium ({P_MONTHLY}/mese o {P_YEARLY}/anno, entrambi con {TRIAL}, oppure {P_LIFETIME} una sola volta) aggiunge app illimitate, minuti di attività e calorie attive, l’app per Apple Watch e le pianificazioni intelligenti. Non serve un account e i tuoi dati restano sul tuo iPhone."

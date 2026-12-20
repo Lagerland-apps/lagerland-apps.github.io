@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-18T07:24:15.431Z",
+    "generated_at": "2026-12-20T18:25:23.478Z",
     "source": "App Store Connect API",
     "live_app_count": 25,
     "territories": [
@@ -3661,6 +3661,7 @@
       "live": true,
       "platforms": [
         "iOS",
+        "iPadOS",
         "macOS"
       ],
       "app_price": {
@@ -3968,7 +3969,233 @@
           }
         }
       },
-      "other_iaps": []
+      "other_iaps": [
+        {
+          "type": "consumable",
+          "label": "Tip: Coffee Break",
+          "family_sharing": false,
+          "prices": {
+            "USA": {
+              "amount": "1.99",
+              "currency": "USD"
+            },
+            "DEU": {
+              "amount": "1.99",
+              "currency": "EUR"
+            },
+            "FRA": {
+              "amount": "1.99",
+              "currency": "EUR"
+            },
+            "ITA": {
+              "amount": "1.99",
+              "currency": "EUR"
+            },
+            "ESP": {
+              "amount": "1.99",
+              "currency": "EUR"
+            },
+            "PRT": {
+              "amount": "1.99",
+              "currency": "EUR"
+            },
+            "CHN": {
+              "amount": "15.0",
+              "currency": "CNY"
+            },
+            "JPN": {
+              "amount": "300",
+              "currency": "JPY"
+            },
+            "KOR": {
+              "amount": "3300",
+              "currency": "KRW"
+            },
+            "IDN": {
+              "amount": "39000",
+              "currency": "IDR"
+            },
+            "MEX": {
+              "amount": "39.0",
+              "currency": "MXN"
+            },
+            "BRA": {
+              "amount": "12.9",
+              "currency": "BRL"
+            },
+            "POL": {
+              "amount": "9.99",
+              "currency": "PLN"
+            },
+            "TUR": {
+              "amount": "119.99",
+              "currency": "TRY"
+            },
+            "NLD": {
+              "amount": "1.99",
+              "currency": "EUR"
+            },
+            "RUS": {
+              "amount": "199.0",
+              "currency": "RUB"
+            },
+            "SAU": {
+              "amount": "9.99",
+              "currency": "SAR"
+            }
+          }
+        },
+        {
+          "type": "consumable",
+          "label": "Tip: Pizza Night",
+          "family_sharing": false,
+          "prices": {
+            "USA": {
+              "amount": "4.99",
+              "currency": "USD"
+            },
+            "DEU": {
+              "amount": "5.99",
+              "currency": "EUR"
+            },
+            "FRA": {
+              "amount": "5.99",
+              "currency": "EUR"
+            },
+            "ITA": {
+              "amount": "5.99",
+              "currency": "EUR"
+            },
+            "ESP": {
+              "amount": "5.99",
+              "currency": "EUR"
+            },
+            "PRT": {
+              "amount": "5.99",
+              "currency": "EUR"
+            },
+            "CHN": {
+              "amount": "38.0",
+              "currency": "CNY"
+            },
+            "JPN": {
+              "amount": "800",
+              "currency": "JPY"
+            },
+            "KOR": {
+              "amount": "7700",
+              "currency": "KRW"
+            },
+            "IDN": {
+              "amount": "99000",
+              "currency": "IDR"
+            },
+            "MEX": {
+              "amount": "99.0",
+              "currency": "MXN"
+            },
+            "BRA": {
+              "amount": "29.9",
+              "currency": "BRL"
+            },
+            "POL": {
+              "amount": "24.99",
+              "currency": "PLN"
+            },
+            "TUR": {
+              "amount": "299.99",
+              "currency": "TRY"
+            },
+            "NLD": {
+              "amount": "5.99",
+              "currency": "EUR"
+            },
+            "RUS": {
+              "amount": "449.0",
+              "currency": "RUB"
+            },
+            "SAU": {
+              "amount": "19.99",
+              "currency": "SAR"
+            }
+          }
+        },
+        {
+          "type": "consumable",
+          "label": "Tip: Rocket Fuel",
+          "family_sharing": false,
+          "prices": {
+            "USA": {
+              "amount": "9.99",
+              "currency": "USD"
+            },
+            "DEU": {
+              "amount": "9.99",
+              "currency": "EUR"
+            },
+            "FRA": {
+              "amount": "9.99",
+              "currency": "EUR"
+            },
+            "ITA": {
+              "amount": "9.99",
+              "currency": "EUR"
+            },
+            "ESP": {
+              "amount": "9.99",
+              "currency": "EUR"
+            },
+            "PRT": {
+              "amount": "9.99",
+              "currency": "EUR"
+            },
+            "CHN": {
+              "amount": "68.0",
+              "currency": "CNY"
+            },
+            "JPN": {
+              "amount": "1500",
+              "currency": "JPY"
+            },
+            "KOR": {
+              "amount": "17000",
+              "currency": "KRW"
+            },
+            "IDN": {
+              "amount": "199000",
+              "currency": "IDR"
+            },
+            "MEX": {
+              "amount": "199.0",
+              "currency": "MXN"
+            },
+            "BRA": {
+              "amount": "59.9",
+              "currency": "BRL"
+            },
+            "POL": {
+              "amount": "49.99",
+              "currency": "PLN"
+            },
+            "TUR": {
+              "amount": "599.99",
+              "currency": "TRY"
+            },
+            "NLD": {
+              "amount": "9.99",
+              "currency": "EUR"
+            },
+            "RUS": {
+              "amount": "899.0",
+              "currency": "RUB"
+            },
+            "SAU": {
+              "amount": "39.99",
+              "currency": "SAR"
+            }
+          }
+        }
+      ]
     },
     "millrace": {
       "live": true,

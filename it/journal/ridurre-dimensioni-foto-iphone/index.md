@@ -3,7 +3,7 @@ layout: journal
 slug: ridurre-dimensioni-foto-iphone
 permalink: /it/journal/ridurre-dimensioni-foto-iphone/
 local_only: true
-last_updated: 2026-11-19
+last_updated: 2026-12-20
 date: 2026-11-19
 title: "Come ridurre le dimensioni di una foto su iPhone, in MB o in pixel"
 seo:
@@ -84,14 +84,14 @@ Un compressore online riceve la foto stessa. L’articolo [Le tue foto non dovre
 
 ## Ridurre una foto con MediaKit
 
-[MediaKit](/it/apps/mediakit/) è un’app per iPhone e Mac. Due dei suoi strumenti per le immagini servono qui:
+[MediaKit](/it/apps/mediakit/) è un’app per iPhone, iPad e Mac. Due dei suoi strumenti per le immagini servono qui:
 
 - Comprimi immagine comprime una foto in base alla qualità o a una dimensione di file di destinazione.
 - Ridimensiona riduce larghezza e altezza dell’immagine.
 
 I due strumenti fanno parte dei cinque che restano gratuiti senza limiti di tempo, insieme a Comprimi video, Converti audio e Comprimi PDF. Lavorano su un file alla volta. Per elaborare più file insieme serve Pro, anche nei primi 3 giorni, quando tutti gli strumenti sono disponibili ma con un’esportazione per esecuzione.
 
-Su iPhone scegli la foto da Foto, oppure la invii a MediaKit dal foglio di condivisione, poi avvii lo strumento. Prima di premere Esegui, la schermata dello strumento mostra una stima delle dimensioni del risultato. Dopo, il risultato indica lo spazio risparmiato e la percentuale di riduzione, accanto a un confronto affiancato con l’originale. Il risultato si salva in Foto con “Salva in Foto” oppure resta nella scheda Libreria.
+Su iPhone e iPad scegli la foto da Foto, oppure la invii a MediaKit dal foglio di condivisione, poi avvii lo strumento. Prima di premere Esegui, la schermata dello strumento mostra una stima delle dimensioni del risultato. Dopo, il risultato indica lo spazio risparmiato e la percentuale di riduzione, accanto a un confronto affiancato con l’originale. Il risultato si salva in Foto con “Salva in Foto” oppure resta nella scheda Libreria.
 
 Da sapere:
 

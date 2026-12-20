@@ -3,7 +3,7 @@ layout: journal
 slug: descomprimir-rar-mac
 permalink: /es/journal/descomprimir-rar-mac/
 local_only: true
-last_updated: 2026-11-19
+last_updated: 2026-12-20
 date: 2026-11-19
 title: "Descomprimir RAR en Mac y iPhone: opciones gratis y de pago"
 seo:
@@ -18,7 +18,7 @@ seo:
     - "winrar mac"
     - "the unarchiver mac"
 lede: "Te han enviado un archivo .rar y quieres ver lo que lleva dentro. Las páginas de soporte de Apple solo hablan del ZIP, así que la vía práctica es una app que lea RAR. Estas son las opciones para Mac y iPhone, con lo que pide y lo que cuesta cada una."
-quick_answer: "Para descomprimir un RAR en Mac, usa una app que lea ese formato, porque las páginas de soporte de Apple que hemos consultado solo describen el ZIP. The Unarchiver se presenta en su web como gratuita y con soporte de RAR, y Keka incluye el RAR entre los formatos que extrae. La web de WinRAR (RARLAB) solo ofrece para macOS RAR for macOS, de línea de comandos y en versión de prueba. MediaKit extrae RAR4 y RAR5 en Mac y iPhone sin subir el archivo. Su herramienta «Extraer» funciona sin pagar durante los 3 primeros días, con una exportación por ejecución, y después requiere Pro. Un sitio de extracción en línea, en cambio, recibe el archivo en sus servidores."
+quick_answer: "Para descomprimir un RAR en Mac, usa una app que lea ese formato, porque las páginas de soporte de Apple que hemos consultado solo describen el ZIP. The Unarchiver se presenta en su web como gratuita y con soporte de RAR, y Keka incluye el RAR entre los formatos que extrae. La web de WinRAR (RARLAB) solo ofrece para macOS RAR for macOS, de línea de comandos y en versión de prueba. MediaKit extrae RAR4 y RAR5 en Mac, iPhone y iPad sin subir el archivo. Su herramienta «Extraer» funciona sin pagar durante los 3 primeros días, con una exportación por ejecución, y después requiere Pro. Un sitio de extracción en línea, en cambio, recibe el archivo en sus servidores."
 excerpt: "Descomprimir RAR en Mac y iPhone: lo que documenta Apple, lo que ofrece RARLAB para macOS, The Unarchiver y Keka, la extracción en línea y cómo abre MediaKit un RAR sin subirlo."
 faq:
   - q: "¿Cómo descomprimir un RAR en Mac?"
@@ -26,9 +26,9 @@ faq:
   - q: "¿Hay WinRAR para Mac?"
     a: "No con interfaz gráfica. En la página de descargas de RARLAB, lo único para macOS es RAR for macOS (ARM64), solo de línea de comandos y en versión de prueba, así que se usa desde la Terminal. WinRAR, con interfaz gráfica, figura en la misma lista, pero ninguna versión con interfaz gráfica es para macOS."
   - q: "¿Cómo abrir un archivo RAR en iPhone?"
-    a: "La página de Apple sobre la app Archivos explica cómo abrir un ZIP con un toque y no menciona el RAR. MediaKit extrae RAR4 y RAR5 en iPhone con iOS 17 o posterior: abre la app y elige el archivo desde Archivos, o envíaselo desde el menú de compartir, y usa la herramienta «Extraer»."
+    a: "La página de Apple sobre la app Archivos explica cómo abrir un ZIP con un toque y no menciona el RAR. MediaKit extrae RAR4 y RAR5 en iPhone con iOS 18 o posterior: abre la app y elige el archivo desde Archivos, o envíaselo desde el menú de compartir, y usa la herramienta «Extraer»."
   - q: "¿Se puede abrir un RAR en iPad?"
-    a: "Con MediaKit, no: la app no tiene versión para iPad. Las instrucciones de Apple para la app Archivos del iPad tratan el ZIP y no mencionan el RAR, así que en el iPad hace falta otra app que anuncie ese formato."
+    a: "Sí, con MediaKit, que funciona en iPad con iPadOS 18 o posterior. Abre la app y elige el archivo desde Archivos, o envíaselo desde el menú de compartir, y usa la herramienta «Extraer», igual que en el iPhone. Las instrucciones de Apple para la app Archivos del iPad tratan el ZIP y no mencionan el RAR."
   - q: "¿Hay alguna forma gratuita de descomprimir un RAR en Mac?"
     a: "Sí. The Unarchiver dice en su web que es gratuita, sin compras dentro de la app, y que lee RAR. Keka incluye el RAR entre los formatos que extrae; se descarga desde su web, que propone donar o comprarla en el App Store. RAR for macOS, de RARLAB, se ofrece en versión de prueba y solo funciona en línea de comandos. En MediaKit, «Extraer» funciona sin pagar durante los 3 primeros días, con una exportación por ejecución, y después requiere Pro."
   - q: "¿MediaKit abre RAR con contraseña?"
@@ -71,25 +71,24 @@ El recorrido de un archivo por un convertidor en línea, paso a paso, está en e
 
 ## Descomprimir un RAR con MediaKit
 
-MediaKit es una app para iPhone y Mac cuyas herramientas funcionan en el dispositivo, sin subir el archivo a ningún sitio. Su herramienta «Extraer» abre archivos ZIP, TAR, TAR.GZ, GZIP, XZ y BZIP2, y también extrae RAR4 y RAR5. Antes de extraer te enseña el contenido, y pone límites contra el path traversal y las bombas zip.
+MediaKit es una app para iPhone, iPad y Mac cuyas herramientas funcionan en el dispositivo, sin subir el archivo a ningún sitio. Su herramienta «Extraer» abre archivos ZIP, TAR, TAR.GZ, GZIP, XZ y BZIP2, y también extrae RAR4 y RAR5. Antes de extraer te enseña el contenido, y pone límites contra el path traversal y las bombas zip.
 
 **En el Mac** (macOS 14.6 o posterior): en el Finder, haz clic en el RAR con la tecla Control pulsada, selecciona «Abrir con» y elige MediaKit. También puedes soltar el archivo sobre el icono de MediaKit en el Dock.
 
-**En el iPhone** (iOS 17 o posterior): abre MediaKit y elige el archivo desde la app Archivos, o envíaselo desde el menú de compartir.
+**En el iPhone o el iPad** (iOS 18 o iPadOS 18, o posterior): abre MediaKit y elige el archivo desde la app Archivos, o envíaselo desde el menú de compartir.
 
 Después, en los dos:
 
 1. Elige la herramienta «Extraer».
 2. Revisa el contenido que muestra.
-3. Haz clic en Ejecutar en el Mac, o tócalo en el iPhone.
+3. Haz clic en Ejecutar en el Mac, o tócalo en el iPhone o el iPad.
 
 Lo que MediaKit no hace:
 
 - No crea archivos RAR, solo los extrae. Para crear archivos comprimidos ofrece ZIP, TAR, TAR.GZ, GZIP, XZ y BZIP2.
 - Rechaza los RAR cifrados. Si tu archivo tiene contraseña, usa una app cuya web anuncie ese caso, como The Unarchiver.
-- No tiene versión para iPad.
 
-Para el iPhone y el iPad, nuestra [comparativa con iZip](/es/alternatives/izip/) trata otra app de archivos comprimidos, que también funciona en iPad. Y si quieres ver qué más hace MediaKit, el artículo [por qué el Mac ya traía todas las herramientas multimedia](/journal/every-media-tool-already-on-your-mac/){: hreflang="en"} (en inglés) recorre sus herramientas.
+Para el iPhone y el iPad, nuestra [comparativa con iZip](/es/alternatives/izip/) trata otra app de archivos comprimidos. Y si quieres ver qué más hace MediaKit, el artículo [por qué el Mac ya traía todas las herramientas multimedia](/journal/every-media-tool-already-on-your-mac/){: hreflang="en"} (en inglés) recorre sus herramientas.
 
 ### Qué es gratis en MediaKit
 
@@ -102,7 +101,7 @@ Para el iPhone y el iPad, nuestra [comparativa con iZip](/es/alternatives/izip/)
 | Un RAR de vez en cuando en el Mac, con interfaz | The Unarchiver o Keka |
 | Te manejas en la Terminal | RAR for macOS, de RARLAB |
 | Un RAR cifrado | Una app cuya web anuncie el cifrado, como The Unarchiver |
-| Un RAR en el iPhone, sin subirlo | MediaKit, herramienta «Extraer» |
+| Un RAR en el iPhone o el iPad, sin subirlo | MediaKit, herramienta «Extraer» |
 | Un archivo delicado, sin enviarlo a ningún sitio | Una app local antes que un sitio en línea |
 
-Para un uso ocasional en el Mac, The Unarchiver o Keka. MediaKit encaja si también abres RAR en el iPhone o si vas a usar sus otras herramientas.
+Para un uso ocasional en el Mac, The Unarchiver o Keka. MediaKit encaja si también abres RAR en el iPhone o el iPad, o si vas a usar sus otras herramientas.

@@ -3,7 +3,7 @@ layout: journal
 slug: mkv-in-mp4-umwandeln
 local_only: true
 permalink: /de/journal/mkv-in-mp4-umwandeln/
-last_updated: 2026-11-08
+last_updated: 2026-12-20
 date: 2026-11-08
 title: "MKV in MP4 umwandeln: verlustfrei per Remux, mit VLC, HandBrake oder MediaKit"
 seo:
@@ -17,9 +17,9 @@ seo:
     - "mkv in mp4 umwandeln handbrake"
     - "mkv auf iphone abspielen"
     - "mkv in mp4 ohne qualitätsverlust"
-lede: "Eine MKV-Datei ist ein Container, also eine Hülle für Video, Ton und Untertitel. Wer sie in MP4 umwandelt, muss deshalb oft nur die Verpackung wechseln und kann Bild und Ton unangetastet lassen. Dieser Beitrag erklärt den Unterschied zwischen Remux und Neucodierung, zeigt die kostenlosen Wege mit VLC, HandBrake und ffmpeg, ordnet Online-Konverter ein und beschreibt, wie MediaKit eine MKV-Datei auf Mac und iPhone umwandelt."
-quick_answer: "Um MKV in MP4 umzuwandeln, ohne Qualität zu verlieren, brauchst du einen Remux: Video und Ton werden unverändert in einen MP4-Container kopiert, was nur klappt, wenn die Codecs zu MP4 passen. Kostenlos geht das zum Beispiel mit ffmpeg (Option -c copy); VLC und HandBrake wandeln über Menüs um; HandBrake codiert das Video dabei laut seiner Dokumentation immer neu. Ein Online-Konverter verlangt, dass du die ganze Datei hochlädst. MediaKit macht den Remux auf dem Gerät, am Mac und am iPhone: H.264, HEVC, AAC und AC-3 werden übernommen, DTS-, E-AC-3- und MP3-Ton fällt weg, mit Hinweis. „Konvertieren“ ist nach der Testphase Pro; „Video komprimieren“ bleibt kostenlos, codiert aber neu."
-excerpt: "MKV in MP4 umwandeln: was ein Container ist, Remux oder Neucodierung, die kostenlosen Wege mit VLC, HandBrake und ffmpeg, Online-Konverter bei großen Dateien und wie MediaKit MKV auf Mac und iPhone verarbeitet."
+lede: "Eine MKV-Datei ist ein Container, also eine Hülle für Video, Ton und Untertitel. Wer sie in MP4 umwandelt, muss deshalb oft nur die Verpackung wechseln und kann Bild und Ton unangetastet lassen. Dieser Beitrag erklärt den Unterschied zwischen Remux und Neucodierung, zeigt die kostenlosen Wege mit VLC, HandBrake und ffmpeg, ordnet Online-Konverter ein und beschreibt, wie MediaKit eine MKV-Datei auf Mac, iPhone und iPad umwandelt."
+quick_answer: "Um MKV in MP4 umzuwandeln, ohne Qualität zu verlieren, brauchst du einen Remux: Video und Ton werden unverändert in einen MP4-Container kopiert, was nur klappt, wenn die Codecs zu MP4 passen. Kostenlos geht das zum Beispiel mit ffmpeg (Option -c copy); VLC und HandBrake wandeln über Menüs um; HandBrake codiert das Video dabei laut seiner Dokumentation immer neu. Ein Online-Konverter verlangt, dass du die ganze Datei hochlädst. MediaKit macht den Remux auf dem Gerät, am Mac, am iPhone und am iPad: H.264, HEVC, AAC und AC-3 werden übernommen, DTS-, E-AC-3- und MP3-Ton fällt weg, mit Hinweis. „Konvertieren“ ist nach der Testphase Pro; „Video komprimieren“ bleibt kostenlos, codiert aber neu."
+excerpt: "MKV in MP4 umwandeln: was ein Container ist, Remux oder Neucodierung, die kostenlosen Wege mit VLC, HandBrake und ffmpeg, Online-Konverter bei großen Dateien und wie MediaKit MKV auf Mac, iPhone und iPad verarbeitet."
 faq:
   - q: "Wie kann ich MKV kostenlos in MP4 umwandeln?"
     a: "Mit ffmpeg, VLC oder HandBrake, alle drei sind kostenlos. ffmpeg kopiert die Streams auf Wunsch unverändert (-c copy), laut seiner Dokumentation ohne Decodieren und ohne Qualitätsverlust. VLC und HandBrake arbeiten mit Menüs und Voreinstellungen. In MediaKit bleibt „Video komprimieren“ dauerhaft kostenlos und macht aus einer MKV-Datei eine MP4-Datei, codiert dabei aber neu, ist also kein verlustfreier Remux. Der Remux-Weg über „Konvertieren“ gehört nach der kostenlosen Testphase zu Pro."
@@ -84,13 +84,13 @@ Ein Online-Konverter lädt deine Datei auf seine Server, wandelt sie dort um und
 
 ## MKV in MP4 umwandeln mit MediaKit
 
-MediaKit ist eine App für iPhone und Mac, die auf dem Gerät arbeitet: Die Datei wird nirgends hochgeladen. MKV-Dateien öffnen sich direkt, MediaKit entpackt sie selbst.
+MediaKit ist eine App für iPhone, iPad und Mac, die auf dem Gerät arbeitet: Die Datei wird nirgends hochgeladen. MKV-Dateien öffnen sich direkt, MediaKit entpackt sie selbst.
 
 **Am Mac** (macOS 14.6 oder neuer) klickst du im Finder mit der rechten Maustaste auf die MKV-Datei, wählst „Öffnen mit“ und dann MediaKit. Die App steht für MKV in dieser Liste. Du kannst die Datei auch auf das Dock-Symbol ziehen.
 
-**Am iPhone** (iOS 17 oder neuer) wählst du das Video in MediaKit aus der App „Dateien“ oder aus Fotos aus oder schickst es aus einer anderen App über das Menü „Teilen“.
+**Am iPhone und iPad** (iOS 18 bzw. iPadOS 18 oder neuer) wählst du das Video in MediaKit aus der App „Dateien“ oder aus Fotos aus oder schickst es aus einer anderen App über das Menü „Teilen“. Auf dem iPad kannst du die Datei auch in den Tab „Start“ ziehen.
 
-Dann geht es auf beiden Geräten gleich weiter:
+Dann geht es auf allen Geräten gleich weiter:
 
 1. Wähle das Werkzeug „Konvertieren“.
 2. Wähle als Ausgabeformat MP4 (MOV und M4V gibt es auch).
@@ -114,7 +114,7 @@ Entscheide zuerst: Remux oder Neucodierung? Willst du das Bild unverändert lass
 | Verlustfreier Remux am Computer, kostenlos | ffmpeg mit `-c copy` |
 | Eine Datei umwandeln und neu codieren, kostenlos | VLC oder HandBrake |
 | Große oder private MKV-Datei, ohne Upload | ffmpeg, VLC, HandBrake oder MediaKit |
-| Remux am Mac oder iPhone ohne Terminal | MediaKit: „Konvertieren“ mit „Original behalten (Remux)“ (Pro) |
+| Remux am Mac, iPhone oder iPad ohne Terminal | MediaKit: „Konvertieren“ mit „Original behalten (Remux)“ (Pro) |
 | Datei verkleinern | „Video komprimieren“ in MediaKit (kostenlos) oder HandBrake |
 
 Weitere Videowerkzeuge von MediaKit stehen auf der [App-Seite](/de/apps/mediakit/). Wenn du Videos am iPhone vor allem verkleinern willst, vergleicht die Seite [Compress Videos & Resize Video](/de/alternatives/compress-videos-resize-video/) die Möglichkeiten.

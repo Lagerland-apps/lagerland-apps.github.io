@@ -3,13 +3,13 @@ layout: journal
 slug: compress-a-video-for-email
 ref: /journal/compress-a-video-for-email/
 permalink: /de/journal/compress-a-video-for-email/
-translated_from: 2026-11-08
-last_updated: 2026-11-19
+translated_from: 2026-12-20
+last_updated: 2026-12-20
 date: 2026-10-29
 title: "Video für E-Mail komprimieren: die Größenlimits und die Rechnung mit der Bitrate"
 seo:
   title: "Video für E-Mail komprimieren: Limits und Bitrate"
-  description: "Gmail nimmt 25 MB, Outlook, iCloud Mail, GMX und WEB.DE 20 MB. Wie viel Luft du lassen solltest, welche Bitrate passt und wie es auf iPhone und Mac geht."
+  description: "Gmail nimmt 25 MB, Outlook, iCloud Mail, GMX und WEB.DE 20 MB. Wie viel Luft du brauchst, welche Bitrate passt und wie es auf iPhone, iPad und Mac geht."
   keywords:
     - "video komprimieren für email"
     - "video per mail verschicken zu groß"
@@ -19,9 +19,9 @@ seo:
     - "bitrate für dateigröße berechnen"
     - "mail drop größe"
     - "mediakit"
-lede: "Jeder E-Mail-Anbieter begrenzt, was er transportiert, und ein Video stößt schnell an diese Grenze. Hier stehen die Limits, die Gmail, Outlook, iCloud Mail, GMX und WEB.DE angeben, warum ein Limit von 25 MB keine Datei mit 25 MB durchlässt, wie du aus einer Zielgröße die Bitrate berechnest und wie MediaKit diese Rechnung auf iPhone und Mac übernimmt, ohne den Clip hochzuladen."
+lede: "Jeder E-Mail-Anbieter begrenzt, was er transportiert, und ein Video stößt schnell an diese Grenze. Hier stehen die Limits, die Gmail, Outlook, iCloud Mail, GMX und WEB.DE angeben, warum ein Limit von 25 MB keine Datei mit 25 MB durchlässt, wie du aus einer Zielgröße die Bitrate berechnest und wie MediaKit diese Rechnung auf iPhone, iPad und Mac übernimmt, ohne den Clip hochzuladen."
 quick_answer: "Um ein Video per E-Mail zu verschicken, machst du die Datei kleiner als das Limit deines Anbieters, mit etwas Luft. Privates Gmail nimmt 25 MB Anhänge an, die Outlook-App 20 MB pro Nachricht bei Internetkonten wie Outlook.com, iCloud Mail 20 MB, GMX FreeMail und WEB.DE FreeMail ebenfalls 20 MB und Exchange-Konten im Beruf standardmäßig 10 MB. Anhänge werden als Base64 kodiert verschickt, was laut Microsoft etwa 33 % aufschlägt. Plane deshalb mit etwa drei Vierteln des Limits: rund 18 MB bei Gmail und 15 MB bei 20 MB Limit. Für die Bitrate multiplizierst du die Zielgröße in Megabyte mit 8000 und teilst durch die Länge des Clips in Sekunden; das ist die Gesamtbitrate in kbit/s. Zieh die Audiobitrate ab (128 kbit/s sind üblich), der Rest bleibt fürs Bild. Senk die Auflösung, bis sie zu diesem Budget passt, bleib bei H.264, damit der Clip überall läuft, und schick einen Link, wenn das Budget zu knapp wird: Mail Drop überträgt bis zu 5 GB."
-excerpt: "Eine Übersicht für Videos per E-Mail: die Anhangslimits von Gmail, Outlook, Exchange, iCloud Mail, GMX, WEB.DE und Mail Drop, warum du wegen der Base64-Kodierung mit drei Vierteln des Limits planen solltest, eine Bitrate-Tabelle für Clips von 30 Sekunden bis fünf Minuten und wie der Modus „Zielgröße“ von MediaKit dieselbe Rechnung auf iPhone und Mac erledigt."
+excerpt: "Eine Übersicht für Videos per E-Mail: die Anhangslimits von Gmail, Outlook, Exchange, iCloud Mail, GMX, WEB.DE und Mail Drop, warum du wegen der Base64-Kodierung mit drei Vierteln des Limits planen solltest, eine Bitrate-Tabelle für Clips von 30 Sekunden bis fünf Minuten und wie der Modus „Zielgröße“ von MediaKit dieselbe Rechnung auf iPhone, iPad und Mac erledigt."
 faq:
   - q: "Wie groß darf ein Video bei Gmail höchstens sein?"
     a: "Mit einem privaten Gmail-Konto kannst du bis zu 25 MB Anhänge in einer Nachricht senden, alle zusammengezählt; für Konten von Arbeit oder Schule gelten die Limits, die ihr Google-Workspace-Administrator festlegt. Über dem Limit entfernt Gmail den Anhang und fügt stattdessen einen Google-Drive-Link ein. Weil Anhänge unterwegs Base64-kodiert sind, plane mit einem Video von etwa 18 MB, wenn es als echter Anhang ankommen soll."
@@ -34,13 +34,13 @@ faq:
   - q: "Was tun, wenn das Video zu lang ist, um es klein genug zu bekommen?"
     a: "Schick einen Link. Mail Drop in Apple Mail und iCloud Mail verschickt Dateien bis 5 GB als Download-Link, der nach 30 Tagen abläuft, und Mail bietet es an, wenn eine Nachricht für deinen Anbieter zu groß ist. Gmail ersetzt einen zu großen Anhang von selbst durch einen Google-Drive-Link. Ein Clip von fünf Minuten, auf 15 MB gepresst, lässt dem Bild etwa 270 kbit/s, ein Viertel dessen, was YouTube schon für 360p-Uploads empfiehlt."
   - q: "Kann MediaKit ein Video auf eine bestimmte Dateigröße komprimieren?"
-    a: "Ja. „Video komprimieren“ hat den Modus „Zielgröße“, der eine Zahl in KB, MB oder GB annimmt. MediaKit teilt die Zielgröße durch die Länge des Clips, zieht die gewählte Audiobitrate ab, hält 3 % zurück, kodiert, misst dann die geschriebene Datei und kodiert mit korrigierter Bitrate noch einmal, falls das Ziel verfehlt wurde. Kommt die App trotzdem nicht darunter, bricht sie mit einer Fehlermeldung ab, statt dir eine zu große Datei zu geben. Das läuft auf dem Gerät, auf iPhone und Mac, und „Video komprimieren“ ist eines der fünf Werkzeuge, die nach den ersten drei Tagen dauerhaft kostenlos bleiben."
+    a: "Ja. „Video komprimieren“ hat den Modus „Zielgröße“, der eine Zahl in KB, MB oder GB annimmt. MediaKit teilt die Zielgröße durch die Länge des Clips, zieht die gewählte Audiobitrate ab, hält 3 % zurück, kodiert, misst dann die geschriebene Datei und kodiert mit korrigierter Bitrate noch einmal, falls das Ziel verfehlt wurde. Kommt die App trotzdem nicht darunter, bricht sie mit einer Fehlermeldung ab, statt dir eine zu große Datei zu geben. Das läuft auf dem Gerät, auf iPhone, iPad und Mac, und „Video komprimieren“ ist eines der fünf Werkzeuge, die nach den ersten drei Tagen dauerhaft kostenlos bleiben."
 mentioned_apps:
   - mediakit
 read_time: "8 Min. Lesezeit"
 ---
 
-Mit den 8 Mbit/s, die YouTube für 1080p-Uploads empfiehlt, ist eine Minute Video 60 MB groß. Das ist mehr als doppelt so viel, wie Gmail anhängt. Einen Clip in eine E-Mail zu bekommen, ist eine kleine Rechenaufgabe: ein Ziel unter dem Limit deines Anbieters wählen, die passende Bitrate ausrechnen und mit dieser Bitrate neu kodieren. Hier stehen die Zahlen für jeden Schritt, danach siehst du, wie [MediaKit](/de/apps/mediakit/) das auf iPhone und Mac erledigt, ohne den Clip vorher irgendwohin zu schicken.
+Mit den 8 Mbit/s, die YouTube für 1080p-Uploads empfiehlt, ist eine Minute Video 60 MB groß. Das ist mehr als doppelt so viel, wie Gmail anhängt. Einen Clip in eine E-Mail zu bekommen, ist eine kleine Rechenaufgabe: ein Ziel unter dem Limit deines Anbieters wählen, die passende Bitrate ausrechnen und mit dieser Bitrate neu kodieren. Hier stehen die Zahlen für jeden Schritt, danach siehst du, wie [MediaKit](/de/apps/mediakit/) das auf iPhone, iPad und Mac erledigt, ohne den Clip vorher irgendwohin zu schicken.
 
 ## Wie groß darf ein Video per E-Mail sein?
 
@@ -116,9 +116,9 @@ Mit einem Link bekommt der Empfänger das Original in voller Qualität, und eine
 
 ## So geht es in MediaKit
 
-[MediaKit](/de/apps/mediakit/) erledigt die Rechnung oben auf dem Gerät, auf dem iPhone und auf dem Mac, und lädt den Clip nie hoch. „Video komprimieren“ ist eines der fünf Werkzeuge, die nach den ersten drei Tagen dauerhaft kostenlos bleiben, jeweils für eine Datei. Liegt dein Clip als MKV-Datei vor, steht in [MKV in MP4 umwandeln](/de/journal/mkv-in-mp4-umwandeln/), wie du daraus eine MP4-Datei machst.
+[MediaKit](/de/apps/mediakit/) erledigt die Rechnung oben auf dem Gerät, auf iPhone, iPad und Mac, und lädt den Clip nie hoch. „Video komprimieren“ ist eines der fünf Werkzeuge, die nach den ersten drei Tagen dauerhaft kostenlos bleiben, jeweils für eine Datei. Liegt dein Clip als MKV-Datei vor, steht in [MKV in MP4 umwandeln](/de/journal/mkv-in-mp4-umwandeln/), wie du daraus eine MP4-Datei machst.
 
-1. **Öffne den Clip.** Auf dem Mac ziehst du ihn ins Fenster. Auf dem iPhone fügst du ihn aus der App „Fotos“ oder der App „Dateien“ hinzu oder schickst ihn über das Menü „Teilen“ einer anderen App.
+1. **Öffne den Clip.** Auf dem Mac ziehst du ihn ins Fenster. Auf dem iPhone oder iPad fügst du ihn aus der App „Fotos“ oder der App „Dateien“ hinzu oder schickst ihn über das Menü „Teilen“ einer anderen App.
 2. **Wähl das Werkzeug „Komprimieren“ für Video** und stell **Modus** auf **Zielgröße**.
 3. **Gib das Ziel ein**, das dir die Drei-Viertel-Tabelle nennt, zum Beispiel 18, mit der Einheit MB. MediaKit rechnet ein Megabyte als 1.000.000 Bytes.
 4. **Öffne „Erweitert“.** Stell **Max. Auflösung** nach der Bitrate-Tabelle ein, lass **Codec** für E-Mail auf H.264 und wähl unter **Audio-Bitrate** die Option **64 kbps (Sprache)**, wenn im Clip vor allem gesprochen wird.

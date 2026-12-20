@@ -3,13 +3,13 @@ layout: journal
 slug: compress-a-video-for-email
 ref: /journal/compress-a-video-for-email/
 permalink: /nl/journal/compress-a-video-for-email/
-translated_from: 2026-11-08
-last_updated: 2026-11-20
+translated_from: 2026-12-20
+last_updated: 2026-12-20
 date: 2026-11-19
 title: "Video verkleinen voor mail: de limieten en de bitrate berekenen"
 seo:
   title: "Video verkleinen voor mail: limieten en bitrate berekenen"
-  description: "Video verkleinen voor mail: Gmail neemt 25 MB, Outlook en iCloud Mail 20 MB. Waarom je eronder mikt, welke bitrate past en hoe het op iPhone of Mac gaat."
+  description: "Video verkleinen voor mail: Gmail neemt 25 MB, Outlook en iCloud Mail 20 MB. Welke bitrate onder de limiet past en hoe het op iPhone, iPad of Mac gaat."
   keywords:
     - "video verkleinen voor mail"
     - "video verkleinen voor mail gratis"
@@ -19,9 +19,9 @@ seo:
     - "te grote video versturen"
     - "video comprimeren voor mail"
     - "grote video bestanden versturen"
-lede: "Elke mailprovider stelt een grens aan wat hij doorstuurt, en een video zit daar snel aan. Dit artikel noemt de limieten die Gmail, Outlook en iCloud Mail publiceren, legt uit waarom een limiet van 25 MB geen bestand van 25 MB toelaat, laat de som zien die van een doelgrootte een bitrate maakt en beschrijft hoe MediaKit die berekening op iPhone of Mac uitvoert zonder de video te uploaden."
+lede: "Elke mailprovider stelt een grens aan wat hij doorstuurt, en een video zit daar snel aan. Dit artikel noemt de limieten die Gmail, Outlook en iCloud Mail publiceren, legt uit waarom een limiet van 25 MB geen bestand van 25 MB toelaat, laat de som zien die van een doelgrootte een bitrate maakt en beschrijft hoe MediaKit die berekening op iPhone, iPad of Mac uitvoert zonder de video te uploaden."
 quick_answer: "Om een video te mailen moet het bestand kleiner zijn dan de limiet van je provider, met ruimte over. Een persoonlijke Gmail-account neemt 25 MB aan bijlagen, de Outlook-app 20 MB per bericht bij internetaccounts zoals Outlook.com, iCloud Mail 20 MB en zakelijke Exchange-accounts standaard 10 MB. Bijlagen reizen Base64-gecodeerd, wat volgens Microsoft zo’n 33% toevoegt. Mik dus op ongeveer driekwart van de limiet: rond 18 MB voor Gmail en 15 MB voor Outlook of iCloud Mail. Voor de bitrate vermenigvuldig je de doelgrootte in megabyte met 8000 en deel je door de lengte van de video in seconden. Dat is het totaal in kbps. Trek daar de audiobitrate af (128 kbps is gebruikelijk) en wat overblijft is het budget voor het beeld. Verlaag de resolutie tot dat budget past, houd H.264 aan zodat de video overal speelt en stuur een link als het budget te klein wordt: Mail Drop verstuurt tot 5 GB."
-excerpt: "Een naslagwerk voor het mailen van video: de bijlagelimieten van Gmail, Outlook, Exchange, iCloud Mail en Mail Drop, waarom Base64-codering betekent dat je op driekwart van de limiet mikt, een bitratetabel voor video’s van 30 seconden tot 5 minuten en hoe de modus ‘Doelgrootte’ van MediaKit dezelfde berekening uitvoert op iPhone en Mac."
+excerpt: "Een naslagwerk voor het mailen van video: de bijlagelimieten van Gmail, Outlook, Exchange, iCloud Mail en Mail Drop, waarom Base64-codering betekent dat je op driekwart van de limiet mikt, een bitratetabel voor video’s van 30 seconden tot 5 minuten en hoe de modus ‘Doelgrootte’ van MediaKit dezelfde berekening uitvoert op iPhone, iPad en Mac."
 faq:
   - q: "Hoe groot mag een video zijn die je met Gmail mailt?"
     a: "Een persoonlijke Gmail-account kan in één bericht tot 25 MB aan bijlagen versturen, alle bijlagen bij elkaar opgeteld. Voor zakelijke en schoolaccounts gelden de limieten die de beheerder van Google Workspace instelt. Boven de limiet haalt Gmail de bijlage weg en voegt hij die toe als link naar Google Drive. Omdat bijlagen onderweg Base64-gecodeerd zijn, mik je op een video van ongeveer 18 MB als die echt als bijlage moet aankomen."
@@ -34,13 +34,13 @@ faq:
   - q: "Wat als mijn video te lang is om klein genoeg te maken?"
     a: "Stuur een link. Mail Drop in Mail en iCloud Mail verstuurt bestanden tot 5 GB als downloadlink die na 30 dagen verloopt, en Mail biedt het aan als een bericht te groot is voor je provider. Gmail vervangt een te grote bijlage uit zichzelf door een link naar Google Drive. Een video van vijf minuten die je in 15 MB perst, laat ongeveer 270 kbps over voor het beeld, een kwart van wat YouTube zelfs voor uploads in 360p aanbeveelt."
   - q: "Kan MediaKit een video verkleinen tot een bepaalde bestandsgrootte?"
-    a: "Ja. ‘Video comprimeren’ heeft een modus ‘Doelgrootte’ waarvoor je een getal invult in KB, MB of GB. MediaKit deelt de doelgrootte door de lengte van de video, haalt de audiobitrate eraf die je koos, houdt 3% in reserve, codeert, meet het bestand dat daaruit komt en codeert opnieuw met een gecorrigeerde bitrate als het doel gemist is. Lukt het dan nog niet om onder de doelgrootte te blijven, dan stopt de app met een foutmelding in plaats van je een te groot bestand te geven. MediaKit werkt op het apparaat, op iPhone en Mac, en ‘Video comprimeren’ is een van de vijf tools die na de eerste 3 dagen voorgoed gratis blijven."
+    a: "Ja. ‘Video comprimeren’ heeft een modus ‘Doelgrootte’ waarvoor je een getal invult in KB, MB of GB. MediaKit deelt de doelgrootte door de lengte van de video, haalt de audiobitrate eraf die je koos, houdt 3% in reserve, codeert, meet het bestand dat daaruit komt en codeert opnieuw met een gecorrigeerde bitrate als het doel gemist is. Lukt het dan nog niet om onder de doelgrootte te blijven, dan stopt de app met een foutmelding in plaats van je een te groot bestand te geven. MediaKit werkt op het apparaat, op iPhone, iPad en Mac, en ‘Video comprimeren’ is een van de vijf tools die na de eerste 3 dagen voorgoed gratis blijven."
 mentioned_apps:
   - mediakit
 read_time: "7 min lezen"
 ---
 
-Bij de 8 Mbps die YouTube voor uploads in 1080p aanbeveelt, is één minuut video 60 MB. Dat is ruim twee keer zoveel als Gmail als bijlage toelaat. Een video in een mail krijgen is een kleine som: kies een doelgrootte onder de limiet van je provider, reken de bitrate uit die daarbij past en codeer de video opnieuw met die bitrate. Dit artikel geeft de getallen voor elke stap en laat daarna zien hoe [MediaKit](/nl/apps/mediakit/) dit op iPhone en Mac doet, zonder de video eerst ergens naartoe te sturen.
+Bij de 8 Mbps die YouTube voor uploads in 1080p aanbeveelt, is één minuut video 60 MB. Dat is ruim twee keer zoveel als Gmail als bijlage toelaat. Een video in een mail krijgen is een kleine som: kies een doelgrootte onder de limiet van je provider, reken de bitrate uit die daarbij past en codeer de video opnieuw met die bitrate. Dit artikel geeft de getallen voor elke stap en laat daarna zien hoe [MediaKit](/nl/apps/mediakit/) dit op iPhone, iPad en Mac doet, zonder de video eerst ergens naartoe te sturen.
 
 ## Hoe groot mag een video zijn die je mailt?
 
@@ -114,9 +114,9 @@ Met een link krijgt de ontvanger het origineel in volle kwaliteit, en blijft er 
 
 ## Zo doe je het in MediaKit
 
-[MediaKit](/nl/apps/mediakit/) doet de berekening hierboven op het apparaat, op iPhone en op Mac, en uploadt de video nooit. ‘Video comprimeren’ is een van de vijf tools die na de eerste 3 dagen voorgoed gratis blijven, voor één bestand tegelijk.
+[MediaKit](/nl/apps/mediakit/) doet de berekening hierboven op het apparaat, op iPhone, iPad en Mac, en uploadt de video nooit. ‘Video comprimeren’ is een van de vijf tools die na de eerste 3 dagen voorgoed gratis blijven, voor één bestand tegelijk.
 
-1. **Open de video.** Sleep hem op de Mac naar het venster. Voeg hem op de iPhone toe vanuit Foto’s of Bestanden, of stuur hem vanuit het deelmenu van een andere app.
+1. **Open de video.** Sleep hem op de Mac naar het venster. Voeg hem op de iPhone of iPad toe vanuit Foto’s of Bestanden, of stuur hem vanuit het deelmenu van een andere app.
 2. **Kies de tool ‘Video comprimeren’** en zet ‘Modus’ op ‘Doelgrootte’.
 3. **Vul de doelgrootte in** uit de tabel met driekwart van de limiet, bijvoorbeeld 18, met de eenheid op MB. MediaKit rekent een megabyte als 1.000.000 bytes.
 4. **Open ‘Geavanceerd’.** Stel ‘Max. resolutie’ in aan de hand van de bitratetabel, laat ‘Codec’ voor mail op H.264 staan en kies bij ‘Audiobitrate’ de optie ‘64 kbps (spraak)’ als de video vooral uit spraak bestaat.

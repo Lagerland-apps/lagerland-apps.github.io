@@ -4,7 +4,7 @@ slug: every-media-tool-already-on-your-mac
 title: "The Mac already shipped with every media tool, and someone just had to wire them together"
 seo:
   title: "Local Media Tools for Mac That Never Upload Your Files"
-  description: "MediaKit puts more than 150 video, audio, image, PDF, and archive tools behind one drag-and-drop app. Every operation runs on your Mac or iPhone."
+  description: "MediaKit puts more than 150 video, audio, image, PDF, and archive tools behind one drag-and-drop app. Every operation runs on your Mac, iPhone, or iPad."
   keywords:
     - "mac media tools"
     - "local file converter mac"
@@ -13,11 +13,11 @@ seo:
     - "convert files without uploading"
     - "mediakit"
 date: 2026-05-09
-lede: "MediaKit is more than 150 local tools for video, audio, image, PDF, archive, and ebook work, behind a single drag-and-drop interface on Mac and iPhone. Every operation runs on your machine. This post makes the case for that, and for why \"upload your file to a random website to convert it\" remains one of the worst defaults on the open web in 2026."
-quick_answer: "MediaKit is a Mac and iPhone app that puts more than 150 on-device tools for video, audio, image, PDF, archive, and ebook files behind a single drag-and-drop surface. Its video, image, PDF, and speech work runs locally on Apple frameworks such as AVFoundation, Core Image, PDFKit, Vision, and Speech. Files never leave the device, unlike CloudConvert, Zamzar, or Smallpdf. Five of the tools stay free for good."
+lede: "MediaKit is more than 150 local tools for video, audio, image, PDF, archive, and ebook work, behind a single drag-and-drop interface on Mac, iPhone, and iPad. Every operation runs on your machine. This post makes the case for that, and for why \"upload your file to a random website to convert it\" remains one of the worst defaults on the open web in 2026."
+quick_answer: "MediaKit is a Mac, iPhone, and iPad app that puts more than 150 on-device tools for video, audio, image, PDF, archive, and ebook files behind a single drag-and-drop surface. Its video, image, PDF, and speech work runs locally on Apple frameworks such as AVFoundation, Core Image, PDFKit, Vision, and Speech. Files never leave the device, unlike CloudConvert, Zamzar, or Smallpdf. Five of the tools stay free for good."
 faq:
   - q: "Is there a Mac alternative to CloudConvert or Smallpdf?"
-    a: "MediaKit is a Mac and iPhone app with more than 150 tools that runs every operation locally, mostly on Apple frameworks such as AVFoundation, Core Image, PDFKit, Vision, and AppleArchive. Files never leave the machine, unlike CloudConvert, Zamzar, Smallpdf, or iLovePDF, which upload to operator infrastructure for processing."
+    a: "MediaKit is a Mac, iPhone, and iPad app with more than 150 tools that runs every operation locally, mostly on Apple frameworks such as AVFoundation, Core Image, PDFKit, Vision, and AppleArchive. Files never leave the machine, unlike CloudConvert, Zamzar, Smallpdf, or iLovePDF, which upload to operator infrastructure for processing."
   - q: "Which MediaKit tools are free for good?"
     a: "Five tools are free with no time limit, one file at a time: Video Compress, Image Compress, Image Resize, Audio Convert, and PDF Compress. For your first three days every other tool works too, one export per run. After that they require Pro, sold monthly, yearly, or as a one-time lifetime purchase, so a subscription is optional."
   - q: "Can MediaKit replace Final Cut Pro or DaVinci Resolve?"
@@ -27,15 +27,15 @@ faq:
 mentioned_apps:
   - mediakit
 read_time: "6 min read"
-excerpt: "MediaKit is a Mac and iPhone app with more than 150 on-device tools for compressing, converting, and editing video, audio, image, PDF, archive, and ebook files, built mostly on Apple's own frameworks. This post argues that the Mac has shipped the primitives for local media work for years, that cloud converters like CloudConvert, Zamzar, and Smallpdf persist mostly because nobody consolidated the local tools behind a single UI, and explains why five of the tools are free with no time limit."
-last_updated: 2026-11-08
+excerpt: "MediaKit is a Mac, iPhone, and iPad app with more than 150 on-device tools for compressing, converting, and editing video, audio, image, PDF, archive, and ebook files, built mostly on Apple's own frameworks. This post argues that the Mac has shipped the primitives for local media work for years, that cloud converters like CloudConvert, Zamzar, and Smallpdf persist mostly because nobody consolidated the local tools behind a single UI, and explains why five of the tools are free with no time limit."
+last_updated: 2026-12-20
 ---
 
 It's a Saturday in May. Somewhere on the open web, someone is uploading a four-gigabyte video of a child's piano recital to a free conversion site, because the format their camera produces is the format their parent cannot open. The site will take the video, run it through a server they cannot see, log the request, possibly cache the file, certainly read the metadata, and hand back something that plays on a Windows laptop. The user will close the tab and assume it's fine.
 
 It is not fine, and in 2026 it is also unnecessary.
 
-[MediaKit](/apps/mediakit/) is the small Mac app (it runs on iPhone too) that the studio shipped this spring on exactly this premise: every media-conversion operation a normal user needs has, for a decade, been doable locally on a Mac, and CloudConvert, Zamzar, Smallpdf, and the rest still dominate because nobody had bothered to consolidate those local primitives behind a single drag-and-drop interface.
+[MediaKit](/apps/mediakit/) is the small Mac app (it runs on iPhone and iPad too) that the studio shipped this spring on exactly this premise: every media-conversion operation a normal user needs has, for a decade, been doable locally on a Mac, and CloudConvert, Zamzar, Smallpdf, and the rest still dominate because nobody had bothered to consolidate those local primitives behind a single drag-and-drop interface.
 
 This is the Saturday essay on what MediaKit is, what it isn't, and why "free conversion website" is one of the worst remaining defaults on the open web.
 

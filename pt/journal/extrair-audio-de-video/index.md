@@ -3,7 +3,7 @@ layout: journal
 slug: extrair-audio-de-video
 permalink: /pt/journal/extrair-audio-de-video/
 local_only: true
-last_updated: 2026-11-19
+last_updated: 2026-12-20
 date: 2026-11-19
 title: "Extrair áudio de vídeo no iPhone e no Mac sem enviar o vídeo para a internet"
 seo:
@@ -35,7 +35,7 @@ mentioned_apps:
 read_time: "4 min de leitura"
 ---
 
-Extrair o áudio de um vídeo é separar a faixa de som do ficheiro de vídeo e guardá-la num ficheiro de áudio. Este artigo começa pelo que a Apple documenta para Fotografias e iMovie e passa depois ao [MediaKit](/pt/apps/mediakit/), uma app da Lagerland Apps para iPhone e Mac que trabalha no dispositivo.
+Extrair o áudio de um vídeo é separar a faixa de som do ficheiro de vídeo e guardá-la num ficheiro de áudio. Este artigo começa pelo que a Apple documenta para Fotografias e iMovie e passa depois ao [MediaKit](/pt/apps/mediakit/), uma app da Lagerland Apps para iPhone, iPad e Mac que trabalha no dispositivo.
 
 ## O que a Apple documenta para o som de um vídeo
 
@@ -46,14 +46,14 @@ As páginas de suporte da Apple tratam o som de um vídeo em duas apps para iPho
 
 ## Extrair o áudio com o MediaKit
 
-O MediaKit reúne mais de 150 ferramentas para vídeo, áudio, imagem, PDF, ficheiros comprimidos e e-books, no iPhone (iOS 17 ou posterior) e no Mac (macOS 14.6 ou posterior). Não existe versão para iPad. Todas as ferramentas funcionam no dispositivo e o vídeo não é enviado para lado nenhum. Na categoria Áudio, a ferramenta Extrair extrai o áudio de um vídeo.
+O MediaKit reúne mais de 150 ferramentas para vídeo, áudio, imagem, PDF, ficheiros comprimidos e e-books, no iPhone (iOS 18 ou posterior), no iPad (iPadOS 18 ou posterior) e no Mac (macOS 14.6 ou posterior). Todas as ferramentas funcionam no dispositivo e o vídeo não é enviado para lado nenhum. Na categoria Áudio, a ferramenta Extrair extrai o áudio de um vídeo.
 
 Os passos, por ordem:
 
-1. Adicione o vídeo. No iPhone, escolha-o em Fotografias ou envie-o a partir do botão Partilhar de outra app. No Mac, largue o ficheiro no MediaKit.
+1. Adicione o vídeo. No iPhone e no iPad, escolha-o em Fotografias ou envie-o a partir do botão Partilhar de outra app. No Mac, largue o ficheiro no MediaKit.
 2. Escolha a ferramenta Extrair, na categoria Áudio. Antes de executar, o ecrã da ferramenta mostra o tamanho estimado do resultado.
 3. Toque ou clique em Executar.
-4. Guarde ou partilhe o ficheiro de áudio. No iPhone, o resultado também pode ficar no separador Biblioteca.
+4. Guarde ou partilhe o ficheiro de áudio. No iPhone e no iPad, o resultado também pode ficar no separador Biblioteca.
 
 ## O que é grátis
 
@@ -84,7 +84,7 @@ O MediaKit não faz pedidos de rede por conta própria e funciona sem ligação 
 
 O MediaKit não escreve MP3 nem abre ficheiros WebM. Também não é um editor com cronograma: é um conjunto de ferramentas de uma só tarefa.
 
-Cinco ferramentas, entre elas Converter, continuam grátis, um ficheiro de cada vez. As restantes, incluindo Extrair, funcionam grátis nos 3 primeiros dias, com uma exportação por execução, e depois exigem o Pro: {P_MONTHLY@mediakit}/mês, {P_YEARLY@mediakit}/ano ou {P_LIFETIME@mediakit} num único pagamento (preços da App Store de Portugal). Uma só compra cobre o iPhone e o Mac.
+Cinco ferramentas, entre elas Converter, continuam grátis, um ficheiro de cada vez. As restantes, incluindo Extrair, funcionam grátis nos 3 primeiros dias, com uma exportação por execução, e depois exigem o Pro: {P_MONTHLY@mediakit}/mês, {P_YEARLY@mediakit}/ano ou {P_LIFETIME@mediakit} num único pagamento (preços da App Store de Portugal). Uma só compra cobre o iPhone, o iPad e o Mac.
 
 ## Que ferramenta escolher
 

@@ -3,7 +3,7 @@ layout: journal
 slug: unire-pdf-iphone
 permalink: /it/journal/unire-pdf-iphone/
 local_only: true
-last_updated: 2026-11-19
+last_updated: 2026-12-20
 date: 2026-11-19
 title: "Come unire due o più PDF su iPhone con Anteprima o con MediaKit"
 seo:
@@ -17,7 +17,7 @@ seo:
     - "unire pdf da iphone"
     - "unire foto in pdf iphone"
 lede: "Un contratto in un PDF e gli allegati in altri tre: prima di inviarli o di caricarli in un modulo, spesso conviene averli in un solo file. Qui trovi i passaggi di Anteprima come li descrive il manuale di Apple, quelli dello strumento Unisci di MediaKit, come inserire una foto in un PDF e cosa si può fare senza pagare."
-quick_answer: "Su iPhone puoi unire due PDF con Anteprima: apri un PDF, mostra le miniature, tieni premuta una miniatura e tocca “Inserisci da file”, la voce che il manuale di Apple indica per inserire un PDF o un’immagine. In alternativa MediaKit, un’app di Lagerland Apps per iPhone e Mac, ha lo strumento Unisci nella categoria PDF: aggiungi almeno due file, mettili in ordine e tocca Esegui. Tutto avviene sul dispositivo, senza caricare nulla. Unisci non è tra i cinque strumenti gratuiti di MediaKit: puoi usarlo senza pagare nei primi 3 giorni dopo l’installazione, poi serve Pro."
+quick_answer: "Su iPhone puoi unire due PDF con Anteprima: apri un PDF, mostra le miniature, tieni premuta una miniatura e tocca “Inserisci da file”, la voce che il manuale di Apple indica per inserire un PDF o un’immagine. In alternativa MediaKit, un’app di Lagerland Apps per iPhone, iPad e Mac, ha lo strumento Unisci nella categoria PDF: aggiungi almeno due file, mettili in ordine e tocca Esegui. Tutto avviene sul dispositivo, senza caricare nulla. Unisci non è tra i cinque strumenti gratuiti di MediaKit: puoi usarlo senza pagare nei primi 3 giorni dopo l’installazione, poi serve Pro."
 excerpt: "Unire PDF su iPhone: i passaggi di Apple con Anteprima, lo strumento Unisci di MediaKit, una foto in un PDF, cosa si paga e cosa succede ai file quando li unisci su un sito."
 faq:
   - q: "Come unire due PDF su iPhone?"
@@ -55,9 +55,9 @@ Per cambiare l’ordine, tieni premuta una miniatura finché compaiono le opzion
 
 ## Come unire due o più PDF su iPhone con MediaKit
 
-MediaKit funziona su iPhone con iOS 17 o successivo e su Mac con macOS 14.6 o successivo; non esiste una versione per iPad. Ogni strumento lavora sul dispositivo: i file non vengono caricati e non serve un account. Lo strumento per unire i PDF si chiama Unisci e sta nella categoria PDF.
+MediaKit funziona su iPhone con iOS 18 o successivo, su iPad con iPadOS 18 o successivo e su Mac con macOS 14.6 o successivo. Ogni strumento lavora sul dispositivo: i file non vengono caricati e non serve un account. Lo strumento per unire i PDF si chiama Unisci e sta nella categoria PDF.
 
-Su iPhone:
+Su iPhone e iPad:
 
 1. Apri Unisci nella categoria PDF. Puoi anche inviare i file a MediaKit dal foglio di condivisione, con “Invia a MediaKit”, e poi scegliere Unisci.
 2. Aggiungi almeno due PDF. Finché ne manca uno, l’app mostra “Aggiungi 2 o più file da unire”.
@@ -68,7 +68,7 @@ Se usi l’app Comandi Rapidi, tra le sei azioni di MediaKit c’è Unisci PDF, 
 
 ### Cosa è gratuito
 
-Unisci non è tra i cinque strumenti di MediaKit gratuiti senza limiti di tempo, che sono Comprimi video, Comprimi immagine, Ridimensiona, Converti audio e Comprimi PDF. Nei primi 3 giorni dopo l’installazione tutti gli altri strumenti funzionano senza pagare, con un’esportazione per esecuzione. Poi serve Pro: {P_MONTHLY@mediakit}/mese, {P_YEARLY@mediakit}/anno o {P_LIFETIME@mediakit} a vita, e un solo acquisto vale per iPhone e Mac. I prezzi indicati sono quelli di App Store in Italia; negli altri paesi App Store mostra il prezzo nella tua valuta al momento dell’acquisto.
+Unisci non è tra i cinque strumenti di MediaKit gratuiti senza limiti di tempo, che sono Comprimi video, Comprimi immagine, Ridimensiona, Converti audio e Comprimi PDF. Nei primi 3 giorni dopo l’installazione tutti gli altri strumenti funzionano senza pagare, con un’esportazione per esecuzione. Poi serve Pro: {P_MONTHLY@mediakit}/mese, {P_YEARLY@mediakit}/anno o {P_LIFETIME@mediakit} a vita, e un solo acquisto vale per iPhone, iPad e Mac. I prezzi indicati sono quelli di App Store in Italia; negli altri paesi App Store mostra il prezzo nella tua valuta al momento dell’acquisto.
 
 ## Unire PDF sul Mac con Anteprima
 
@@ -90,7 +90,7 @@ Se unisci un contratto, una busta paga o una scansione, con MediaKit il file res
 
 | | Anteprima | MediaKit |
 |---|---|---|
-| Dove | Mac e iPhone, secondo i manuali di Apple | iPhone e Mac, non iPad |
+| Dove | Mac e iPhone, secondo i manuali di Apple | iPhone, iPad e Mac |
 | Come si uniscono | Su iPhone con “Inserisci da file”, sul Mac trascinando le miniature | Con lo strumento Unisci, nella categoria PDF |
 | Come scegli l’ordine | Trascinando le miniature | Nell’elenco “Ordine di unione” |
 

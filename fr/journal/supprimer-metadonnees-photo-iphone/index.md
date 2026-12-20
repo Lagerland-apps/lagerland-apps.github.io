@@ -3,7 +3,7 @@ layout: journal
 slug: supprimer-metadonnees-photo-iphone
 permalink: /fr/journal/supprimer-metadonnees-photo-iphone/
 local_only: true
-last_updated: 2026-11-08
+last_updated: 2026-12-20
 date: 2026-11-08
 title: "Supprimer les métadonnées d’une photo sur iPhone : lieu, date, appareil et EXIF"
 seo:
@@ -91,7 +91,7 @@ Un site de suppression de métadonnées reçoit la photo, donc le fichier même 
 
 ## Ce que MediaKit ajoute
 
-[MediaKit](/fr/apps/mediakit/) est une app pour iPhone et Mac. Parmi ses outils pour l’image figure « Supprimer les métadonnées ». D’après la fiche de l’app, il retire les informations de lieu, d’appareil et d’auteur des photos (et des vidéos, des fichiers audio et des PDF) avant un partage. Tout fonctionne sur l’appareil : rien n’est envoyé en ligne, et il n’y a ni compte ni outil de suivi.
+[MediaKit](/fr/apps/mediakit/) est une app pour iPhone, iPad et Mac. Parmi ses outils pour l’image figure « Supprimer les métadonnées ». D’après la fiche de l’app, il retire les informations de lieu, d’appareil et d’auteur des photos (et des vidéos, des fichiers audio et des PDF) avant un partage. Tout fonctionne sur l’appareil : rien n’est envoyé en ligne, et il n’y a ni compte ni outil de suivi.
 
 Sur iPhone, envoyez la photo depuis le menu Partager, lancez l’outil, puis enregistrez le résultat dans l’app Photos ou gardez-le dans l’onglet « Bibliothèque ». Vous pouvez ensuite ouvrir le résultat dans Photos et regarder ses informations, comme plus haut.
 

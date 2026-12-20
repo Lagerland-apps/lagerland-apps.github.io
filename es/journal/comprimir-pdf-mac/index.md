@@ -3,7 +3,7 @@ layout: journal
 slug: comprimir-pdf-mac
 permalink: /es/journal/comprimir-pdf-mac/
 local_only: true
-last_updated: 2026-11-19
+last_updated: 2026-12-20
 date: 2026-11-19
 title: "Comprimir PDF en Mac: con Vista Previa y con MediaKit"
 seo:
@@ -18,9 +18,9 @@ seo:
     - "reducir peso pdf mac"
     - "filtro quartz mac"
     - "comprimir pdf macbook"
-lede: "Un PDF demasiado pesado no cabe en un correo ni en un formulario con límite de tamaño. En el Mac puedes reducirlo con Vista Previa, siguiendo la guía de Apple, o con MediaKit, que ofrece ajustes con nombre y también funciona en iPhone. Al final, una tabla compara las dos vías."
-quick_answer: "Para comprimir un PDF en Mac, ábrelo en Vista Previa, selecciona Archivo > Exportar, elige «Reducción del tamaño de archivo» en el menú desplegable «Filtro Quartz» y haz clic en Guardar. Es el procedimiento que describe Apple, que avisa de que el PDF comprimido puede tener menos calidad que el original. MediaKit, una app de Lagerland Apps para Mac e iPhone, comprime PDF con los ajustes Pantalla, eBook, Impresora o Preimpresión, estima el tamaño antes de ejecutar y trabaja en el dispositivo. Comprimir PDF es una de sus cinco herramientas gratis para siempre, con un archivo cada vez."
-excerpt: "Comprimir PDF en Mac: el camino de Apple en Vista Previa (Archivo > Exportar, «Filtro Quartz»), los ajustes de MediaKit en Mac y iPhone, qué dice Apple de la calidad y qué implica un compresor online."
+lede: "Un PDF demasiado pesado no cabe en un correo ni en un formulario con límite de tamaño. En el Mac puedes reducirlo con Vista Previa, siguiendo la guía de Apple, o con MediaKit, que ofrece ajustes con nombre y también funciona en iPhone y iPad. Al final, una tabla compara las dos vías."
+quick_answer: "Para comprimir un PDF en Mac, ábrelo en Vista Previa, selecciona Archivo > Exportar, elige «Reducción del tamaño de archivo» en el menú desplegable «Filtro Quartz» y haz clic en Guardar. Es el procedimiento que describe Apple, que avisa de que el PDF comprimido puede tener menos calidad que el original. MediaKit, una app de Lagerland Apps para Mac, iPhone y iPad, comprime PDF con los ajustes Pantalla, eBook, Impresora o Preimpresión, estima el tamaño antes de ejecutar y trabaja en el dispositivo. Comprimir PDF es una de sus cinco herramientas gratis para siempre, con un archivo cada vez."
+excerpt: "Comprimir PDF en Mac: el camino de Apple en Vista Previa (Archivo > Exportar, «Filtro Quartz»), los ajustes de MediaKit en Mac, iPhone y iPad, qué dice Apple de la calidad y qué implica un compresor online."
 faq:
   - q: "¿Cómo comprimir un PDF en Mac gratis?"
     a: "Con Vista Previa, la guía de Apple da estos pasos: abre el PDF, selecciona Archivo > Exportar, elige «Reducción del tamaño de archivo» en el menú «Filtro Quartz» y haz clic en Guardar. En MediaKit, comprimir PDF es una de las cinco herramientas que siguen siendo gratis sin límite de tiempo, con un archivo cada vez."
@@ -33,7 +33,7 @@ faq:
   - q: "¿Cómo reducir un PDF para enviarlo por correo?"
     a: "Comprímelo hasta que quede por debajo del límite de adjuntos de tu servicio de correo, con margen. En MediaKit, el ajuste Pantalla (72 DPI) lleva una nota que lo describe como «bien para correo, ilegible a tamaño de impresión». Si ni así cabe, envía un enlace en lugar del adjunto. Los límites de Gmail, Outlook e iCloud Mail, y Mail Drop, están en el artículo sobre comprimir un vídeo para enviarlo por correo."
   - q: "¿Se puede reducir el tamaño de un PDF desde el iPhone?"
-    a: "La guía de Apple citada en este artículo describe Vista Previa en el Mac. En el iPhone (iOS 17 o posterior), MediaKit ofrece la misma herramienta «Comprimir» en la categoría PDF, y comprimir PDF sigue siendo gratis."
+    a: "La guía de Apple citada en este artículo describe Vista Previa en el Mac. En el iPhone (iOS 18 o posterior) y en el iPad (iPadOS 18 o posterior), MediaKit ofrece la misma herramienta «Comprimir» en la categoría PDF, y comprimir PDF sigue siendo gratis."
   - q: "¿Es seguro comprimir un PDF con un compresor online?"
     a: "Depende de cada servicio. Un compresor online recibe el archivo en sus servidores, y cuánto tiempo lo conserva lo fija su propia política. Con un contrato, una nómina o un escaneo, una herramienta que trabaja en el dispositivo te ahorra la duda."
 mentioned_apps:
@@ -62,7 +62,7 @@ La misma página describe otra vía: en Archivo > Exportar, marca una o varias d
 
 ## ¿Cómo comprimir un PDF en Mac con MediaKit?
 
-[MediaKit](/es/apps/mediakit/) funciona en Mac con macOS 14.6 o posterior y en iPhone con iOS 17 o posterior. En su categoría PDF, la herramienta «Comprimir» ofrece cuatro ajustes con nombre o una calidad personalizada:
+[MediaKit](/es/apps/mediakit/) funciona en Mac con macOS 14.6 o posterior, en iPhone con iOS 18 o posterior y en iPad con iPadOS 18 o posterior. En su categoría PDF, la herramienta «Comprimir» ofrece cuatro ajustes con nombre o una calidad personalizada:
 
 - «Pantalla (72 DPI)»
 - «eBook (150 DPI)»
@@ -81,7 +81,7 @@ La app trabaja en tu Mac, sin cuenta, y no sube el archivo a ningún sitio.
 
 ### Qué es gratis
 
-Comprimir PDF es una de las cinco herramientas de MediaKit que siguen siendo gratis sin límite de tiempo, junto con comprimir vídeo, comprimir imagen, cambiar el tamaño de una imagen y convertir audio. Se usan con un archivo cada vez. Durante los 3 primeros días tras instalar la app, las demás herramientas también funcionan sin pagar, con una exportación por ejecución. Después requieren Pro, igual que el procesamiento por lotes. Pro cuesta {P_MONTHLY@mediakit}/mes, {P_YEARLY@mediakit}/año o {P_LIFETIME@mediakit} de por vida (precios del App Store de España), y una sola compra cubre iPhone y Mac.
+Comprimir PDF es una de las cinco herramientas de MediaKit que siguen siendo gratis sin límite de tiempo, junto con comprimir vídeo, comprimir imagen, cambiar el tamaño de una imagen y convertir audio. Se usan con un archivo cada vez. Durante los 3 primeros días tras instalar la app, las demás herramientas también funcionan sin pagar, con una exportación por ejecución. Después requieren Pro, igual que el procesamiento por lotes. Pro cuesta {P_MONTHLY@mediakit}/mes, {P_YEARLY@mediakit}/año o {P_LIFETIME@mediakit} de por vida (precios del App Store de España), y una sola compra cubre iPhone, iPad y Mac.
 
 ## ¿Se pierde calidad al comprimir un PDF?
 
@@ -89,9 +89,9 @@ La nota de la guía de Apple tiene dos partes: el PDF comprimido puede salir con
 
 MediaKit te deja comprobarlo antes y después de comprimir: estima el tamaño del resultado antes de ejecutar y, al terminar, muestra el espacio ahorrado, con un formato como «Ahorro de 1,4 GB · 85 % más pequeño», junto con la comparación lado a lado. Algunos ajustes llevan una nota en la propia app. Con el ajuste Pantalla, la nota dice «bien para correo, ilegible a tamaño de impresión». Con un ajuste de calidad de impresión, avisa de un «ahorro mínimo respecto al original». Y si el ajuste elegido aumentaría el archivo, la app lo avisa y sugiere probar Pantalla o eBook.
 
-## ¿Y desde el iPhone?
+## ¿Y desde el iPhone o el iPad?
 
-La guía de Apple citada arriba describe Vista Previa en el Mac. En el iPhone, MediaKit ofrece la misma herramienta «Comprimir» en la categoría PDF, y puedes enviarle un PDF desde el menú de compartir. La app no existe para iPad.
+La guía de Apple citada arriba describe Vista Previa en el Mac. En el iPhone y en el iPad, MediaKit ofrece la misma herramienta «Comprimir» en la categoría PDF, y puedes enviarle un PDF desde el menú de compartir.
 
 ## ¿Y un compresor online?
 
@@ -103,13 +103,13 @@ Con un contrato, una nómina o un escaneo, conviene saber adónde va el archivo.
 
 | | Vista Previa | MediaKit |
 |---|---|---|
-| Dónde | Mac (la guía de Apple citada) | Mac e iPhone, no iPad |
+| Dónde | Mac (la guía de Apple citada) | Mac, iPhone y iPad |
 | Cómo se ajusta la compresión | «Filtro Quartz» («Reducción del tamaño de archivo») o tres casillas | Ajustes Pantalla, eBook, Impresora y Preimpresión, o calidad personalizada |
 | Antes de ejecutar | La guía de Apple no menciona ninguna estimación de tamaño | Tamaño estimado del resultado |
 | Después | El archivo guardado | Espacio ahorrado y comparación lado a lado |
 | Varios archivos a la vez | La guía de Apple no lo menciona | Con Pro |
 
-Vista Previa basta si el filtro de Apple te da un resultado que te sirve. MediaKit conviene más si quieres elegir el nivel, ver el tamaño esperado antes de ejecutar o comprimir desde el iPhone. Para anotar o editar un PDF a fondo, MediaKit no es la herramienta: ese caso está en la [comparativa con PDF Expert](/es/alternatives/pdf-expert/).
+Vista Previa basta si el filtro de Apple te da un resultado que te sirve. MediaKit conviene más si quieres elegir el nivel, ver el tamaño esperado antes de ejecutar o comprimir desde el iPhone o el iPad. Para anotar o editar un PDF a fondo, MediaKit no es la herramienta: ese caso está en la [comparativa con PDF Expert](/es/alternatives/pdf-expert/).
 
 ## Si comprimir no basta
 

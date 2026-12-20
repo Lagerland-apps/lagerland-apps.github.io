@@ -3,7 +3,7 @@ layout: journal
 slug: foto-verkleinen-iphone
 permalink: /nl/journal/foto-verkleinen-iphone/
 local_only: true
-last_updated: 2026-11-19
+last_updated: 2026-12-20
 date: 2026-11-19
 title: "Foto verkleinen op je iPhone: bestandsgrootte in MB of afmetingen in pixels"
 seo:
@@ -84,14 +84,14 @@ Bij een online dienst upload je het bestand. Met een tool die op je iPhone draai
 
 ## Een foto verkleinen met MediaKit
 
-[MediaKit](/nl/apps/mediakit/) is een app voor iPhone en Mac van Lagerland Apps, de uitgever van deze site. Voor het verkleinen van foto’s zijn twee tools van belang:
+[MediaKit](/nl/apps/mediakit/) is een app voor iPhone, iPad en Mac van Lagerland Apps, de uitgever van deze site. Voor het verkleinen van foto’s zijn twee tools van belang:
 
 - Afbeelding comprimeren maakt het bestand lichter, met een ‘Kwaliteit’ of een ‘Doelgrootte’. Voordat je de tool uitvoert, toont het toolscherm een schatting van de grootte van het resultaat.
 - Afbeeldingsgrootte wijzigen stelt een exacte breedte en hoogte in pixels in, of een percentage van 10 tot 400%. Met ‘Beeldverhouding behouden’ blijft de foto in verhouding, en met ‘Niet vergroten indien kleiner’ wordt een foto die al kleiner is niet groter gemaakt. Centimeters of inches kun je niet instellen.
 
 Beide horen bij de vijf tools die voor altijd gratis blijven, samen met Video comprimeren, Audio converteren en PDF comprimeren. Ze verwerken één bestand tegelijk. Meerdere foto’s in één keer (batchverwerking) is een Pro-functie, ook in je eerste 3 dagen.
 
-Op de iPhone kies je een foto uit Foto’s of stuur je hem via het deelmenu naar MediaKit, en tik je op ‘Voer uit’. Daarna zie je hoeveel ruimte je hebt bespaard, met het origineel en het resultaat naast elkaar. Het resultaat bewaar je in Foto’s of in het tabblad ‘Bibliotheek’ van de app.
+Op de iPhone of iPad kies je een foto uit Foto’s of stuur je hem via het deelmenu naar MediaKit, en tik je op ‘Voer uit’. Daarna zie je hoeveel ruimte je hebt bespaard, met het origineel en het resultaat naast elkaar. Het resultaat bewaar je in Foto’s of in het tabblad ‘Bibliotheek’ van de app.
 
 Goed om te weten:
 

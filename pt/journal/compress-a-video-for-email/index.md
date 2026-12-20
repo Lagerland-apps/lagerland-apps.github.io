@@ -3,13 +3,13 @@ layout: journal
 slug: compress-a-video-for-email
 ref: /journal/compress-a-video-for-email/
 permalink: /pt/journal/compress-a-video-for-email/
-translated_from: 2026-11-08
-last_updated: 2026-11-19
+translated_from: 2026-12-20
+last_updated: 2026-12-20
 date: 2026-11-19
 title: "Enviar vídeo grande por e-mail: limites de tamanho e cálculo do débito"
 seo:
   title: "Enviar vídeo grande por e-mail: limites e cálculo do débito"
-  description: "Enviar vídeo grande por e-mail: o Gmail aceita 25 MB, o Outlook e o Mail do iCloud 20 MB. O alvo, o débito que cabe e como comprimir no iPhone ou no Mac."
+  description: "Enviar vídeo grande por e-mail: o Gmail aceita 25 MB, o Outlook e o Mail do iCloud 20 MB. O alvo, o débito que cabe e como o fazer no iPhone, iPad ou Mac."
   keywords:
     - "enviar vídeo grande por email"
     - "comprimir vídeo para email"
@@ -18,9 +18,9 @@ seo:
     - "tamanho máximo anexo gmail"
     - "limite anexo outlook"
     - "mail drop como funciona"
-lede: "Cada fornecedor de e-mail limita o que transporta, e um vídeo chega depressa a esse limite. Este artigo reúne os limites que o Gmail, o Outlook e o Mail do iCloud publicam, explica porque um limite de 25 MB não aceita um ficheiro de 25 MB, mostra a conta que transforma um tamanho alvo num débito e descreve como o MediaKit faz essa conta no iPhone ou no Mac sem enviar o vídeo para a internet."
+lede: "Cada fornecedor de e-mail limita o que transporta, e um vídeo chega depressa a esse limite. Este artigo reúne os limites que o Gmail, o Outlook e o Mail do iCloud publicam, explica porque um limite de 25 MB não aceita um ficheiro de 25 MB, mostra a conta que transforma um tamanho alvo num débito e descreve como o MediaKit faz essa conta no iPhone, no iPad ou no Mac sem enviar o vídeo para a internet."
 quick_answer: "Para enviar um vídeo grande por e-mail, o ficheiro tem de ficar abaixo do limite do fornecedor, com folga. Uma conta Gmail pessoal aceita 25 MB de anexos, a app Outlook 20 MB por mensagem nas contas de internet como o Outlook.com, o Mail do iCloud 20 MB e as contas profissionais Exchange 10 MB por predefinição. Os anexos viajam codificados em Base64, o que, segundo a Microsoft, acrescenta cerca de 33%, por isso o alvo é cerca de três quartos do limite: perto de 18 MB para o Gmail e de 15 MB para o Outlook ou o Mail do iCloud. Para chegar ao débito, multiplica-se o tamanho alvo em MB por 8000 e divide-se pela duração do vídeo em segundos: o resultado é o total em kbps. Retira-se o débito do áudio (128 kbps é um valor habitual) e o que sobra é o orçamento do vídeo. Depois baixa-se a resolução até esse orçamento chegar, mantém-se o H.264 para o vídeo se ver em qualquer lado e envia-se uma ligação quando o orçamento fica curto de mais: o Mail Drop transporta até 5 GB."
-excerpt: "Um guia para enviar vídeo por e-mail: os limites de anexos do Gmail, do Outlook, do Exchange, do Mail do iCloud e do Mail Drop, porque a codificação Base64 leva a visar três quartos do limite, uma tabela de débitos para vídeos de 30 segundos a 5 minutos e como o modo «Tamanho alvo» do MediaKit faz a mesma conta no iPhone e no Mac."
+excerpt: "Um guia para enviar vídeo por e-mail: os limites de anexos do Gmail, do Outlook, do Exchange, do Mail do iCloud e do Mail Drop, porque a codificação Base64 leva a visar três quartos do limite, uma tabela de débitos para vídeos de 30 segundos a 5 minutos e como o modo «Tamanho alvo» do MediaKit faz a mesma conta no iPhone, no iPad e no Mac."
 faq:
   - q: "Qual é o tamanho máximo de vídeo que se pode enviar por e-mail com o Gmail?"
     a: "Uma conta Gmail pessoal pode enviar até 25 MB de anexos numa mensagem, todos somados; nas contas profissionais e escolares, os limites são definidos pelo administrador do Google Workspace. Acima do limite, o Gmail retira o anexo e acrescenta-o como ligação do Google Drive. Como os anexos são codificados em Base64 durante o trajeto, o alvo é um vídeo de cerca de 18 MB quando tem de chegar como verdadeiro anexo."
@@ -33,13 +33,13 @@ faq:
   - q: "E se o vídeo for comprido de mais para ser comprimido até caber?"
     a: "Envia-se uma ligação. O Mail Drop, na app Mail e no Mail do iCloud, envia ficheiros até 5 GB como ligação de descarregamento que expira ao fim de 30 dias, e a app Mail propõe-no quando uma mensagem é demasiado grande para o fornecedor. O Gmail troca sozinho um anexo grande de mais por uma ligação do Google Drive. Um vídeo de cinco minutos comprimido para 15 MB deixa cerca de 270 kbps para o vídeo, um quarto do que o YouTube sugere até para carregamentos em 360p."
   - q: "O MediaKit consegue comprimir um vídeo para um tamanho de ficheiro concreto?"
-    a: "Sim. A ferramenta «Comprimir vídeo» tem um modo «Tamanho alvo»: indica-se o tamanho e o MediaKit calcula o débito. Nunca ultrapassa o alvo: se não o conseguir atingir, termina com um erro em vez de entregar um ficheiro grande de mais. Funciona no dispositivo, no iPhone e no Mac, e «Comprimir vídeo» é uma das cinco ferramentas que continuam grátis sem limite de tempo depois dos 3 primeiros dias."
+    a: "Sim. A ferramenta «Comprimir vídeo» tem um modo «Tamanho alvo»: indica-se o tamanho e o MediaKit calcula o débito. Nunca ultrapassa o alvo: se não o conseguir atingir, termina com um erro em vez de entregar um ficheiro grande de mais. Funciona no dispositivo, no iPhone, no iPad e no Mac, e «Comprimir vídeo» é uma das cinco ferramentas que continuam grátis sem limite de tempo depois dos 3 primeiros dias."
 mentioned_apps:
   - mediakit
 read_time: "7 min de leitura"
 ---
 
-A 8 Mbps, o débito que o YouTube recomenda para carregar vídeo em 1080p, um minuto de vídeo ocupa 60 MB. É mais do dobro do que o Gmail aceita em anexo. Pôr um vídeo num e-mail resume-se a uma conta pequena: escolher um tamanho alvo abaixo do limite do fornecedor, calcular o débito que lhe corresponde e recodificar o vídeo a esse débito. Este artigo dá os números de cada passo e mostra depois como o [MediaKit](/pt/apps/mediakit/) o faz no iPhone e no Mac, sem enviar o vídeo para lado nenhum.
+A 8 Mbps, o débito que o YouTube recomenda para carregar vídeo em 1080p, um minuto de vídeo ocupa 60 MB. É mais do dobro do que o Gmail aceita em anexo. Pôr um vídeo num e-mail resume-se a uma conta pequena: escolher um tamanho alvo abaixo do limite do fornecedor, calcular o débito que lhe corresponde e recodificar o vídeo a esse débito. Este artigo dá os números de cada passo e mostra depois como o [MediaKit](/pt/apps/mediakit/) o faz no iPhone, no iPad e no Mac, sem enviar o vídeo para lado nenhum.
 
 ## Que tamanho de vídeo se pode enviar por e-mail?
 
@@ -113,9 +113,9 @@ Com uma ligação, o destinatário recebe o original em plena qualidade, e uma c
 
 ## Comprimir o vídeo no MediaKit
 
-O [MediaKit](/pt/apps/mediakit/) faz a conta acima no próprio dispositivo, no iPhone e no Mac, e nunca envia o vídeo para a internet. «Comprimir vídeo» é uma das cinco ferramentas que continuam grátis sem limite de tempo depois dos 3 primeiros dias, um ficheiro de cada vez.
+O [MediaKit](/pt/apps/mediakit/) faz a conta acima no próprio dispositivo, no iPhone, no iPad e no Mac, e nunca envia o vídeo para a internet. «Comprimir vídeo» é uma das cinco ferramentas que continuam grátis sem limite de tempo depois dos 3 primeiros dias, um ficheiro de cada vez.
 
-1. **Abra o vídeo.** No Mac, largue-o na janela do MediaKit. No iPhone, escolha-o em Fotografias ou envie-o a partir do botão Partilhar de outra app.
+1. **Abra o vídeo.** No Mac, largue-o na janela do MediaKit. No iPhone ou no iPad, escolha-o em Fotografias ou envie-o a partir do botão Partilhar de outra app.
 2. **Escolha a ferramenta «Comprimir vídeo»** e, em Modo, a opção «Tamanho alvo».
 3. **Escreva o tamanho alvo** da tabela dos três quartos, por exemplo 18 MB.
 4. **Toque ou clique em Executar** e confirme o tamanho do resultado antes de o anexar.

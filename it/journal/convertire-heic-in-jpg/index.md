@@ -3,7 +3,7 @@ layout: journal
 slug: convertire-heic-in-jpg
 permalink: /it/journal/convertire-heic-in-jpg/
 local_only: true
-last_updated: 2026-11-19
+last_updated: 2026-12-20
 date: 2026-11-19
 title: "Come convertire HEIC in JPG su iPhone e Mac, senza siti online"
 seo:
@@ -27,7 +27,7 @@ faq:
   - q: "Come convertire HEIC in JPG gratis?"
     a: "Le strade di Apple descritte qui non richiedono un’app in più: l’impostazione “Più compatibile” per le nuove foto e l’esportazione da Foto o da Anteprima sul Mac per quelle già nella libreria. In MediaKit, invece, Converti immagine non è tra i cinque strumenti gratuiti: funziona nei primi 3 giorni dopo l’installazione, con un’esportazione per esecuzione, poi richiede Pro."
   - q: "Come convertire HEIC in JPG senza caricare le foto online?"
-    a: "Usa uno strumento che lavora sul dispositivo: Foto o Anteprima sul Mac, oppure MediaKit su iPhone e Mac. Un convertitore online, invece, riceve la foto sui suoi server. MediaKit non carica nulla, ma Converti immagine richiede Pro dopo i primi 3 giorni."
+    a: "Usa uno strumento che lavora sul dispositivo: Foto o Anteprima sul Mac, oppure MediaKit su iPhone, iPad e Mac. Un convertitore online, invece, riceve la foto sui suoi server. MediaKit non carica nulla, ma Converti immagine richiede Pro dopo i primi 3 giorni."
   - q: "Perché una foto dell’iPhone non si apre su altri dispositivi?"
     a: "Apple scrive che JPEG è più ampiamente compatibile con altri sistemi operativi e dispositivi, e che “Più compatibile” salva le nuove foto in quel formato. Quando condividi con AirDrop, Messaggi o email, se il dispositivo che riceve non supporta i formati più recenti, il file potrebbe essere condiviso in automatico come JPEG."
   - q: "Lo strumento Converti immagine di MediaKit è gratuito?"
@@ -76,9 +76,9 @@ Un convertitore online riceve la foto: il file lascia il dispositivo, arriva sul
 
 ## Convertire con MediaKit
 
-[MediaKit](/it/apps/mediakit/) è un’app per iPhone e Mac con più di 150 strumenti, e ognuno lavora sul dispositivo. Converti immagine apre le foto HEIC e le converte in JPG, PNG, TIFF, GIF e WebP (dove il tuo sistema sa scrivere il WebP). Per una foto HEIC scegli jpg alla voce “Formato di uscita”.
+[MediaKit](/it/apps/mediakit/) è un’app per iPhone, iPad e Mac con più di 150 strumenti, e ognuno lavora sul dispositivo. Converti immagine apre le foto HEIC e le converte in JPG, PNG, TIFF, GIF e WebP (dove il tuo sistema sa scrivere il WebP). Per una foto HEIC scegli jpg alla voce “Formato di uscita”.
 
-Su iPhone scegli la foto da Foto, oppure inviala a MediaKit dal foglio di condivisione con “Invia a MediaKit”. Su Mac puoi aprirla con “Apri con” dal Finder. Prima che tu esegua lo strumento, la schermata dello strumento mostra una stima delle dimensioni del risultato; dopo, il risultato compare accanto all’originale per un confronto. Su iPhone il file convertito si salva in Foto oppure resta nella scheda Libreria.
+Su iPhone e iPad scegli la foto da Foto, oppure inviala a MediaKit dal foglio di condivisione con “Invia a MediaKit”. Su Mac puoi aprirla con “Apri con” dal Finder. Prima che tu esegua lo strumento, la schermata dello strumento mostra una stima delle dimensioni del risultato; dopo, il risultato compare accanto all’originale per un confronto. Su iPhone e iPad il file convertito si salva in Foto oppure resta nella scheda Libreria.
 
 Prima di scaricare l’app, tieni conto che Converti immagine non è tra i cinque strumenti gratuiti. Nei primi 3 giorni dopo l’installazione tutti gli strumenti funzionano, con un’esportazione per esecuzione e senza pagamento. Passati i 3 giorni, Converti immagine richiede Pro, anche per un solo file. Per convertire più file insieme serve Pro anche nei primi 3 giorni.
 

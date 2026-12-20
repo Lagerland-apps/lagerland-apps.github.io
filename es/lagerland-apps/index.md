@@ -2,7 +2,7 @@
 layout: default
 ref: /lagerland-apps/
 permalink: /es/lagerland-apps/
-translated_from: 2026-11-20
+translated_from: 2026-12-20
 title: "Sobre Lagerland Apps, desarrollador independiente"
 quick_answer: "Lagerland Apps es un estudio de una sola persona en Finlandia que crea apps para Apple. Un único desarrollador independiente diseña, programa, prueba y da soporte a sus {APP_COUNT} apps para iPhone, iPad, Apple Watch y Mac. Ninguna app incluye SDK de publicidad o de analítica, solicita el IDFA ni te pide crear una cuenta, y ninguna envía tus datos a un servidor del estudio. El estudio se financia con lo que pagan quienes compran las apps."
 seo:
@@ -27,7 +27,7 @@ faq:
     a: "Ninguna app incluye un SDK de analítica o de publicidad de terceros, ninguna exige una cuenta y ninguna envía tus datos a un servidor del estudio. Tus datos se quedan en tu dispositivo, y las apps que sincronizan usan tu propio iCloud. Las apps que necesitan internet para su función, como WanderWiki con Wikipedia o las herramientas para desarrolladores con App Store Connect, se conectan directamente a ese servicio."
   - q: "¿Para qué dispositivos desarrolla Lagerland Apps?"
     a: "Lagerland Apps desarrolla apps nativas para iPhone, iPad, Apple Watch y Mac con los frameworks propios de Apple, sin capas multiplataforma ni Electron. La página de cada app indica en qué dispositivos funciona."
-last_updated: 2026-11-20
+last_updated: 2026-12-20
 ---
 {%- include t.html -%}
 
@@ -120,7 +120,7 @@ last_updated: 2026-11-20
   <h2 class="h2">Plataformas</h2>
   <div class="grid grid-4 stagger">
     <div class="card"><div class="card-title">iPhone</div><div class="card-text">Casi todas las apps, desde la salud y la planificación hasta las facturas, la lectura y los juegos.</div></div>
-    <div class="card"><div class="card-title">iPad</div><div class="card-text">Los juegos de mesa, los dos juegos de lógica, Observa, Pawza, Taskful Day y WanderWiki.</div></div>
+    <div class="card"><div class="card-title">iPad</div><div class="card-text">Los juegos de mesa, los dos juegos de lógica, MediaKit, Observa, Pawza, Taskful Day y WanderWiki.</div></div>
     <div class="card"><div class="card-title">Apple Watch</div><div class="card-text">GymLogger X, Observa y Taskful Day, además de la app para el Apple Watch de EarnLock con Premium.</div></div>
     <div class="card"><div class="card-title">Mac</div><div class="card-text">AppMeta y Mockly para quienes publican en el App Store, MediaKit, Taskful Day y los tres juegos de mesa.</div></div>
   </div>

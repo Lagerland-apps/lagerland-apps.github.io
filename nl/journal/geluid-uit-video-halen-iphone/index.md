@@ -3,7 +3,7 @@ layout: journal
 slug: geluid-uit-video-halen-iphone
 permalink: /nl/journal/geluid-uit-video-halen-iphone/
 local_only: true
-last_updated: 2026-11-19
+last_updated: 2026-12-20
 date: 2026-11-19
 title: "Geluid uit video halen op je iPhone, gratis en zonder upload"
 seo:
@@ -17,7 +17,7 @@ seo:
     - "geluid uit een video halen"
     - "hoe geluid uit video halen iphone"
 lede: "Foto’s en iMovie bewerken het geluid van een video op je iPhone. Wil je het geluid als los bestand, dan haal je het met MediaKit op je eigen apparaat uit de video, ook gratis. Hier lees je welke tool je daarvoor kiest, in welke formaten het geluid eruit komt en hoe je een video dempt."
-quick_answer: "Op de iPhone haal je het geluid uit een video met MediaKit, een app voor iPhone en Mac die op je apparaat werkt, dus zonder upload. De tool ‘Extraheren’ in de categorie Audio haalt de audiotrack uit een video. Die tool gebruik je de eerste 3 dagen na installatie zonder betaling, met één export per keer, en daarna met Pro. Gratis kan het met ‘Converteer’ in dezelfde categorie, een van de vijf tools die gratis blijven: die tool leest ook een video en schrijft het geluid als M4A (AAC), WAV, AIFF, ALAC of CAF, één bestand tegelijk. MP3 schrijft MediaKit niet. Apple beschrijft daarnaast ‘Audiomix’ in Foto’s, om het geluid van een video met ruimtelijke audio aan te passen, en ‘Alleen audio’ in iMovie, om het geluid van een videofragment aan een filmproject toe te voegen."
+quick_answer: "Op de iPhone haal je het geluid uit een video met MediaKit, een app voor iPhone, iPad en Mac die op je apparaat werkt, dus zonder upload. De tool ‘Extraheren’ in de categorie Audio haalt de audiotrack uit een video. Die tool gebruik je de eerste 3 dagen na installatie zonder betaling, met één export per keer, en daarna met Pro. Gratis kan het met ‘Converteer’ in dezelfde categorie, een van de vijf tools die gratis blijven: die tool leest ook een video en schrijft het geluid als M4A (AAC), WAV, AIFF, ALAC of CAF, één bestand tegelijk. MP3 schrijft MediaKit niet. Apple beschrijft daarnaast ‘Audiomix’ in Foto’s, om het geluid van een video met ruimtelijke audio aan te passen, en ‘Alleen audio’ in iMovie, om het geluid van een videofragment aan een filmproject toe te voegen."
 excerpt: "Het geluid uit een video halen op de iPhone met ‘Extraheren’ of gratis met ‘Converteer’ in MediaKit, de formaten waarin het geluid eruit komt, ‘Dempen’ voor een video zonder geluid en wat Foto’s en iMovie met het geluid van een video doen."
 faq:
   - q: "Hoe haal je het geluid uit een video op de iPhone?"
@@ -48,14 +48,14 @@ Een audiobestand dat je kunt versturen, bewaren of in een andere app kunt openen
 
 ## Geluid uit een video halen met MediaKit
 
-MediaKit heeft meer dan 150 tools voor video, audio, afbeeldingen, pdf’s, archieven en e-books, op iPhone en Mac. Elke tool draait op je apparaat en de app doet zelf geen netwerkverzoeken. In de categorie Audio staat ‘Extraheren’, met in de app de omschrijving ‘De audiotrack uit een video halen’.
+MediaKit heeft meer dan 150 tools voor video, audio, afbeeldingen, pdf’s, archieven en e-books, op iPhone, iPad en Mac. Elke tool draait op je apparaat en de app doet zelf geen netwerkverzoeken. In de categorie Audio staat ‘Extraheren’, met in de app de omschrijving ‘De audiotrack uit een video halen’.
 
 Zo ga je te werk:
 
 1. Kies de video in Foto’s of Bestanden, of stuur de video vanuit het deelmenu van een andere app naar MediaKit.
 2. Kies in de categorie Audio de tool ‘Extraheren’ en stel de opties in, zoals het formaat.
 3. Bekijk de geschatte grootte van het resultaat op het toolscherm en tik op ‘Voer uit’.
-4. Bewaar of deel het audiobestand. Op de iPhone staat het ook in het tabblad ‘Bibliotheek’.
+4. Bewaar of deel het audiobestand. Op de iPhone en iPad staat het ook in het tabblad ‘Bibliotheek’.
 
 ## Gratis: ‘Converteer’
 
@@ -87,7 +87,7 @@ MediaKit doet zelf geen netwerkverzoeken, dus de video blijft op je iPhone en de
 - **Geen WebM.** MKV-bestanden gaan direct open, maar DTS-, E-AC-3- en MP3-audio in een MKV wordt weggelaten, met een melding. Houd het origineel als dat geluidsspoor belangrijk is. Hoe MKV naar MP4 gaat, lees je in [MKV naar MP4: remuxen zonder kwaliteitsverlies](/nl/journal/mkv-naar-mp4/).
 - **Geen videobewerker met tijdlijn.** MediaKit is een verzameling tools met elk één taak.
 
-‘Converteer’ en de andere vier gratis tools werken zonder tijdslimiet, één bestand tegelijk. De andere tools, ook ‘Extraheren’ en ‘Dempen’, werken de eerste 3 dagen zonder betaling, met één export per keer. Daarna heb je Pro nodig: {P_MONTHLY@mediakit} per maand, {P_YEARLY@mediakit} per jaar of {P_LIFETIME@mediakit} eenmalig, volgens de prijzen van de Nederlandse App Store. Eén aankoop geldt voor iPhone en Mac. Is de video zelf te groot om te delen, dan helpt Video comprimeren, ook een van de gratis tools. De limieten van mailproviders staan in [Video verkleinen voor mail](/nl/journal/compress-a-video-for-email/).
+‘Converteer’ en de andere vier gratis tools werken zonder tijdslimiet, één bestand tegelijk. De andere tools, ook ‘Extraheren’ en ‘Dempen’, werken de eerste 3 dagen zonder betaling, met één export per keer. Daarna heb je Pro nodig: {P_MONTHLY@mediakit} per maand, {P_YEARLY@mediakit} per jaar of {P_LIFETIME@mediakit} eenmalig, volgens de prijzen van de Nederlandse App Store. Eén aankoop geldt voor iPhone, iPad en Mac. Is de video zelf te groot om te delen, dan helpt Video comprimeren, ook een van de gratis tools. De limieten van mailproviders staan in [Video verkleinen voor mail](/nl/journal/compress-a-video-for-email/).
 
 ## Welke route past bij je?
 

@@ -3,7 +3,7 @@ layout: journal
 slug: comprimere-video-whatsapp
 permalink: /it/journal/comprimere-video-whatsapp/
 local_only: true
-last_updated: 2026-11-19
+last_updated: 2026-12-20
 date: 2026-11-19
 title: "Come comprimere un video per WhatsApp e quali limiti rispettare"
 seo:
@@ -34,7 +34,7 @@ faq:
   - q: "Come inviare un video in HD su WhatsApp?"
     a: "Nella chat tocca il pulsante della qualità e scegli Qualità HD; se allegi un video già esistente, secondo WhatsApp non devi selezionare la qualità. Per impostarla come predefinita vai in Impostazioni > Spazio e dati > Qualità di caricamento dei file multimediali e scegli Qualità HD. La connessione internet influisce comunque sulla qualità, anche in HD."
   - q: "È sicuro comprimere un video con un sito online?"
-    a: "Un sito di compressione online riceve il video sui suoi server prima di elaborarlo. MediaKit lavora sull’iPhone o sul Mac e non invia il file da nessuna parte: l’app non ha un account né un SDK di analisi."
+    a: "Un sito di compressione online riceve il video sui suoi server prima di elaborarlo. MediaKit lavora sull’iPhone, sull’iPad o sul Mac e non invia il file da nessuna parte: l’app non ha un account né un SDK di analisi."
 mentioned_apps:
   - mediakit
 read_time: "6 min di lettura"
@@ -87,7 +87,7 @@ In MediaKit non serve fare il conto: in modalità “Dimensione target” lo str
 
 ## Comprimere il video con MediaKit
 
-MediaKit riunisce più di 150 strumenti per video, audio, immagini, PDF, archivi ed ebook, su iPhone e Mac. Ogni strumento funziona sul dispositivo e il video non viene caricato da nessuna parte. Richiede iOS 17 o successivo su iPhone e macOS 14.6 o successivo sul Mac.
+MediaKit riunisce più di 150 strumenti per video, audio, immagini, PDF, archivi ed ebook, su iPhone, iPad e Mac. Ogni strumento funziona sul dispositivo e il video non viene caricato da nessuna parte. Richiede iOS 18 o successivo su iPhone, iPadOS 18 o successivo su iPad e macOS 14.6 o successivo sul Mac.
 
 I passaggi, su iPhone:
 
@@ -103,7 +103,7 @@ In modalità “Dimensione target”, MediaKit divide il valore per la durata de
 
 Nei primi 3 giorni dopo l’installazione tutti gli strumenti funzionano senza pagamento, con un’esportazione per esecuzione. Dopo, cinque strumenti restano gratuiti per sempre, un file alla volta: Comprimi video, Comprimi immagine, Ridimensiona, Converti audio e Comprimi PDF. Comprimere un video per WhatsApp rientra quindi nella parte gratuita.
 
-Se hai molti video da ridurre insieme, l’elaborazione in blocco è in Pro: {P_MONTHLY@mediakit}/mese, {P_YEARLY@mediakit}/anno o {P_LIFETIME@mediakit} a vita. I prezzi indicati sono quelli di App Store in Italia, e un solo acquisto vale per iPhone e Mac.
+Se hai molti video da ridurre insieme, l’elaborazione in blocco è in Pro: {P_MONTHLY@mediakit}/mese, {P_YEARLY@mediakit}/anno o {P_LIFETIME@mediakit} a vita. I prezzi indicati sono quelli di App Store in Italia, e un solo acquisto vale per iPhone, iPad e Mac.
 
 ## Perché evitare i siti di compressione online
 

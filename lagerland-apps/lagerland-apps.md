@@ -27,7 +27,7 @@ faq:
     a: "No app contains a third-party analytics or advertising SDK, none requires an account, and none sends your data to a server run by the studio. Your data stays on your device, and the apps that sync use your own iCloud. Apps that need the internet for their job, such as WanderWiki for Wikipedia or the developer tools for App Store Connect, connect to that service directly."
   - q: "What platforms does Lagerland Apps build for?"
     a: "Lagerland Apps builds native apps for iPhone, iPad, Apple Watch, and Mac with Apple's own frameworks, without cross-platform wrappers or Electron. Each app page lists the devices that app runs on."
-last_updated: 2026-11-20
+last_updated: 2026-12-20
 ---
 
 <script type="application/ld+json">
@@ -109,7 +109,7 @@ last_updated: 2026-11-20
   <h2 class="h2">Platforms</h2>
   <div class="grid grid-4 stagger">
     <div class="card"><div class="card-title">iPhone</div><div class="card-text">Almost every app, from health and planning to bills, reading, and games.</div></div>
-    <div class="card"><div class="card-title">iPad</div><div class="card-text">The board games, both logic puzzles, Observa, Pawza, Taskful Day, and WanderWiki.</div></div>
+    <div class="card"><div class="card-title">iPad</div><div class="card-text">The board games, both logic puzzles, MediaKit, Observa, Pawza, Taskful Day, and WanderWiki.</div></div>
     <div class="card"><div class="card-title">Apple Watch</div><div class="card-text">GymLogger X, Observa, and Taskful Day, plus EarnLock's Watch app with Premium.</div></div>
     <div class="card"><div class="card-title">Mac</div><div class="card-text">AppMeta and Mockly for App Store developers, MediaKit, Taskful Day, and the three board games.</div></div>
   </div>

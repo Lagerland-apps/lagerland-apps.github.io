@@ -3,13 +3,13 @@ layout: journal
 slug: compress-a-video-for-email
 ref: /journal/compress-a-video-for-email/
 permalink: /fr/journal/compress-a-video-for-email/
-translated_from: 2026-11-08
-last_updated: 2026-11-08
+translated_from: 2026-12-20
+last_updated: 2026-12-20
 date: 2026-11-08
 title: "Comment compresser une vidéo pour l’envoyer par mail : limites de taille et calcul du débit"
 seo:
   title: "Compresser une vidéo pour l’envoyer par mail : taille, débit"
-  description: "Compresser une vidéo pour l’envoyer par mail : Gmail accepte 25 Mo, Outlook et iCloud Mail 20 Mo. La marge à garder, le débit à viser, sur iPhone ou Mac."
+  description: "Compresser une vidéo pour l’envoyer par mail : Gmail accepte 25 Mo, Outlook et iCloud Mail 20 Mo. La marge et le débit à viser, sur iPhone, iPad ou Mac."
   keywords:
     - "compresser une vidéo pour l’envoyer par mail"
     - "vidéo trop lourde pour envoyer par mail"
@@ -19,9 +19,9 @@ seo:
     - "limite pièce jointe outlook"
     - "débit vidéo pour une taille de fichier"
     - "mail drop taille maximale"
-lede: "Chaque messagerie plafonne la taille des pièces jointes, et une vidéo atteint vite ce plafond. Cet article donne les limites que publient Gmail, Outlook et iCloud Mail, explique pourquoi une limite de 25 Mo n’accepte pas un fichier de 25 Mo, détaille le calcul qui transforme une taille cible en débit, puis montre comment MediaKit fait ce calcul sur iPhone ou sur Mac sans envoyer la vidéo en ligne."
+lede: "Chaque messagerie plafonne la taille des pièces jointes, et une vidéo atteint vite ce plafond. Cet article donne les limites que publient Gmail, Outlook et iCloud Mail, explique pourquoi une limite de 25 Mo n’accepte pas un fichier de 25 Mo, détaille le calcul qui transforme une taille cible en débit, puis montre comment MediaKit fait ce calcul sur iPhone, sur iPad ou sur Mac sans envoyer la vidéo en ligne."
 quick_answer: "Pour envoyer une vidéo par mail, compressez-la sous la limite de votre messagerie, avec de la marge. Un compte Gmail personnel accepte 25 Mo de pièces jointes, l’app Outlook 20 Mo par message pour les comptes internet comme Outlook.com, iCloud Mail 20 Mo, et les comptes professionnels Exchange 10 Mo par défaut. Les pièces jointes voyagent encodées en Base64, ce qui ajoute environ 33 % d’après Microsoft : visez donc les trois quarts de la limite, soit environ 18 Mo pour Gmail et 15 Mo pour Outlook ou iCloud Mail. Pour trouver le débit, multipliez la cible en mégaoctets par 8000, puis divisez par la durée de la vidéo en secondes : vous obtenez le débit total en kbit/s. Retranchez le débit audio (128 kbit/s est une valeur courante) : ce qui reste est le budget vidéo. Baissez la résolution jusqu’à ce que ce budget lui convienne, gardez le H.264 pour que la vidéo se lise partout, et envoyez un lien plutôt qu’un fichier quand le budget devient trop mince : Mail Drop transmet jusqu’à 5 Go."
-excerpt: "Un guide pour envoyer une vidéo par mail : les limites de pièces jointes de Gmail, Outlook, Exchange, iCloud Mail et Mail Drop, pourquoi l’encodage Base64 impose de viser les trois quarts de la limite, un tableau de débits pour des vidéos de 30 secondes à 5 minutes, et la façon dont le mode « Taille cible » de MediaKit refait le même calcul sur iPhone et Mac."
+excerpt: "Un guide pour envoyer une vidéo par mail : les limites de pièces jointes de Gmail, Outlook, Exchange, iCloud Mail et Mail Drop, pourquoi l’encodage Base64 impose de viser les trois quarts de la limite, un tableau de débits pour des vidéos de 30 secondes à 5 minutes, et la façon dont le mode « Taille cible » de MediaKit refait le même calcul sur iPhone, iPad et Mac."
 faq:
   - q: "Quelle est la taille maximale d’une pièce jointe Gmail pour une vidéo ?"
     a: "Un compte Gmail personnel peut envoyer jusqu’à 25 Mo de pièces jointes dans un même message, toutes additionnées ; les comptes professionnels et scolaires suivent les limites que fixe leur administrateur Google Workspace. Au-delà, Gmail retire la pièce jointe et la remplace par un lien Google Drive. Comme les pièces jointes sont encodées en Base64 pendant le trajet, visez une vidéo d’environ 18 Mo si elle doit arriver en pièce jointe et non sous forme de lien."
@@ -34,13 +34,13 @@ faq:
   - q: "Comment envoyer une grosse vidéo par mail quand la compression ne suffit pas ?"
     a: "Envoyez un lien. Mail Drop, dans l’app Mail et iCloud Mail, envoie des fichiers jusqu’à 5 Go sous forme de lien de téléchargement qui expire au bout de 30 jours, et Mail le propose quand un message est trop volumineux pour votre fournisseur. Gmail remplace de lui-même une pièce jointe trop lourde par un lien Google Drive. Une vidéo de 5 minutes compressée à 15 Mo laisse environ 270 kbit/s pour l’image, soit le quart de ce que YouTube conseille pour la mise en ligne, même en 360p."
   - q: "MediaKit peut-il compresser une vidéo à une taille précise ?"
-    a: "Oui. L’outil « Compresser une vidéo » a un mode « Taille cible » qui accepte un nombre en Ko, en Mo ou en Go. MediaKit divise la cible par la durée de la vidéo, retranche le débit audio que vous avez choisi, garde 3 % de marge, encode, puis mesure le fichier écrit et réencode avec un débit corrigé s’il a manqué la cible. S’il n’arrive toujours pas à passer sous la cible, il s’arrête avec une erreur plutôt que de vous remettre un fichier trop gros. Il s’exécute sur l’appareil, sur iPhone et sur Mac, et « Compresser une vidéo » fait partie des cinq outils qui restent gratuits sans limite de durée après les 3 premiers jours."
+    a: "Oui. L’outil « Compresser une vidéo » a un mode « Taille cible » qui accepte un nombre en Ko, en Mo ou en Go. MediaKit divise la cible par la durée de la vidéo, retranche le débit audio que vous avez choisi, garde 3 % de marge, encode, puis mesure le fichier écrit et réencode avec un débit corrigé s’il a manqué la cible. S’il n’arrive toujours pas à passer sous la cible, il s’arrête avec une erreur plutôt que de vous remettre un fichier trop gros. Il s’exécute sur l’appareil, sur iPhone, sur iPad et sur Mac, et « Compresser une vidéo » fait partie des cinq outils qui restent gratuits sans limite de durée après les 3 premiers jours."
 mentioned_apps:
   - mediakit
 read_time: "8 min de lecture"
 ---
 
-À 8 Mbit/s, le débit que YouTube recommande pour mettre en ligne une vidéo en 1080p, une minute de vidéo pèse 60 Mo. C’est plus du double de ce que Gmail accepte en pièce jointe. Pour envoyer une vidéo par mail, il suffit de faire un petit calcul : choisir une cible sous la limite de votre messagerie, trouver le débit qui y correspond, puis réencoder la vidéo à ce débit. Cet article donne les chiffres de chaque étape, puis montre comment [MediaKit](/fr/apps/mediakit/) s’en charge sur iPhone et sur Mac sans envoyer la vidéo ailleurs au préalable.
+À 8 Mbit/s, le débit que YouTube recommande pour mettre en ligne une vidéo en 1080p, une minute de vidéo pèse 60 Mo. C’est plus du double de ce que Gmail accepte en pièce jointe. Pour envoyer une vidéo par mail, il suffit de faire un petit calcul : choisir une cible sous la limite de votre messagerie, trouver le débit qui y correspond, puis réencoder la vidéo à ce débit. Cet article donne les chiffres de chaque étape, puis montre comment [MediaKit](/fr/apps/mediakit/) s’en charge sur iPhone, sur iPad et sur Mac sans envoyer la vidéo ailleurs au préalable.
 
 ## Quelle taille de vidéo peut-on envoyer par mail ?
 

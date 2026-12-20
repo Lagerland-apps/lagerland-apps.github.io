@@ -3,7 +3,7 @@ layout: app
 slug: earnlock
 ref: /apps/earnlock/
 permalink: /pt/apps/earnlock/
-translated_from: 2026-11-08
+translated_from: 2026-12-20
 og_tagline: "As apps ganham-se a caminhar."
 tagline: "Bloquear as apps que distraem até as ganhar com passos."
 quick_answer: "O EarnLock é uma app para bloquear apps no iPhone: mantém bloqueadas as apps em que se perde tempo até haver movimento suficiente nesse dia, com a app Saúde da Apple a fazer a contagem. A meio do objetivo, algumas abrem durante cerca de uma hora, uma vez por dia; com o objetivo completo, todas ficam abertas até à meia-noite. Bloquear uma app ou uma categoria com um objetivo de passos é grátis para sempre, com todos os widgets incluídos. O Premium ({P_MONTHLY}/mês ou {P_YEARLY}/ano, cada um com {TRIAL}, ou {P_LIFETIME} uma só vez) acrescenta apps ilimitadas, minutos ativos e calorias ativas, a app para Apple Watch e os horários inteligentes. Não há conta e os dados ficam no iPhone."

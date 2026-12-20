@@ -219,6 +219,18 @@ async function platforms(appId) {
       const watch = sig.watch || build === true;
       out.watchos = watch ? out[k] : null;
       detail.watchos = { in_build: build, watch_screenshots: sig.watch, checked_version: latest.versionString };
+      // A newer version still in review can add iPad or Watch before it goes live: record that as "pending"
+      // (only when the live version lacks it), so an owner override can lift it and MASTER.md shows ⏳.
+      const newer = live && vs[0].id !== live.id ? vs[0] : null;
+      if (newer && (!out.ipad || !out.watchos)) {
+        const nsig = await screenshotSignals(newer.id);
+        const nbuild = out.watchos ? null : await buildHasWatchApp(newer.id);
+        if (!out.ipad && nsig.ipad) { out.ipad = "pending"; detail.ipad = { pending_version: newer.versionString, pending_state: newer.appStoreState }; }
+        if (!out.watchos && (nsig.watch || nbuild === true)) {
+          out.watchos = "pending";
+          detail.watchos = { ...detail.watchos, pending_version: newer.versionString, pending_in_build: nbuild, pending_watch_screenshots: nsig.watch };
+        }
+      }
     }
   }
   return { platforms: out, detail };
