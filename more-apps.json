@@ -1,0 +1,45 @@
+---
+layout: none
+permalink: /more-apps.json
+sitemap: false
+---
+{%- comment -%}
+  The app list behind the "More apps" row in Settings in every Lagerland app.
+  The apps download this file only when that screen opens; nothing about the
+  user is sent. It rebuilds itself on every build: live app pages (_apps/*.md)
+  for name, tagline and App Store link, _data/catalog.json for platforms,
+  _data/i18n_apps.json for the tagline in each live language, and the 256 px
+  icons in assets/icons/sm/. Apps are sorted by name. A new app appears here
+  as soon as its page has status: live. No campaign or tracking parameters.
+{%- endcomment -%}
+{%- assign _ma_apps = site.apps | where: "status", "live" | sort: "name" -%}
+{
+  "version": 1,
+  "developer_url": "https://apps.apple.com/developer/id1855943133",
+  "apps": [
+    {%- for app in _ma_apps %}
+    {
+      "slug": {{ app.slug | jsonify }},
+      "name": {{ app.name | jsonify }},
+      "app_store_id": {{ app.app_store_url | split: "/id" | last | split: "?" | first | jsonify }},
+      "app_store_url": {{ app.app_store_url | jsonify }},
+      "platforms": {{ site.data.catalog.apps[app.slug].platforms | jsonify }},
+      "icon": "{{ site.url }}/assets/icons/sm/{{ app.slug }}.webp",
+      "tagline": {
+        "en": {{ app.tagline | jsonify }}
+        {%- for _lp in site.data.locales -%}
+          {%- assign _ma_code = _lp[0] -%}
+          {%- if _lp[1].live and _ma_code != "en" -%}
+            {%- assign _ma_words = site.data.i18n_apps[_ma_code] -%}
+            {%- assign _ma_tx = _ma_words[app.slug] -%}
+            {%- assign _ma_t = _ma_tx.tagline -%}
+            {%- if _ma_t %},
+        {{ _ma_code | jsonify }}: {{ _ma_t | jsonify }}
+            {%- endif -%}
+          {%- endif -%}
+        {%- endfor %}
+      }
+    }{% unless forloop.last %},{% endunless %}
+    {%- endfor %}
+  ]
+}
