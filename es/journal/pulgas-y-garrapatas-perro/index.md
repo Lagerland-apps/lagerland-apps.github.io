@@ -3,7 +3,7 @@ layout: journal
 slug: pulgas-y-garrapatas-perro
 permalink: /es/journal/pulgas-y-garrapatas-perro/
 local_only: true
-last_updated: 2026-11-19
+last_updated: 2026-12-23
 date: 2026-11-19
 title: "Pulgas y garrapatas en el perro: cómo eliminarlas, cómo prevenirlas y cómo quitar una garrapata"
 seo:
@@ -154,6 +154,6 @@ Como cada producto tiene su propia duración, hay que saber cuándo fue la últi
 
 Lagerland Apps ha creado [Pawza](/es/apps/pawza/), una cartilla veterinaria digital para iPhone y iPad. En Pawza puedes añadir un tratamiento con su dosis y un recordatorio recurrente, y tocar «Administrada» en la notificación para registrar cada toma. Si activas «Controlar existencias», Pawza cuenta las dosis que quedan y añade un recordatorio para reponer. Los recordatorios, los medicamentos y el registro de cuidados forman parte de la versión gratuita, que cubre una mascota.
 
-Pawza no incluye un calendario de pulgas y garrapatas ni elige el producto: introduces la pauta que te dé tu veterinario. Un recordatorio puede ser único o repetirse cada día, semana, mes o año, así que una aplicación mensual encaja con la repetición mensual, y cualquier otro intervalo se apunta con un recordatorio único para cada fecha. Pawza Pro cuesta {P_MONTHLY@pawza}/mes, {P_YEARLY@pawza}/año o {P_LIFETIME@pawza} de por vida. No hay cuenta de Pawza: los registros se quedan en tu dispositivo, con sincronización opcional a través de tu propio iCloud.
+Pawza no incluye un calendario de pulgas y garrapatas ni elige el producto: introduces la pauta que te dé tu veterinario. Un recordatorio puede ser único o repetirse cada día, semana, mes o año, así que una aplicación mensual encaja con la repetición mensual, y cualquier otro intervalo se apunta con un recordatorio único para cada fecha. Pawza Pro cuesta {P_MONTHLY@pawza}/mes, {P_YEARLY@pawza}/año o {P_LIFETIME@pawza} de por vida. No hay cuenta de Pawza: los registros se quedan en tu dispositivo y, cuando has iniciado sesión en iCloud, se sincronizan a través de tu propio iCloud.
 
 Esto es información general, no un consejo veterinario. Tu veterinario decide la pauta de tu perro.

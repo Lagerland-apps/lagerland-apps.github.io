@@ -3,7 +3,7 @@ layout: app
 slug: taskful-day
 ref: /apps/taskful-day/
 permalink: /it/apps/taskful-day/
-translated_from: 2026-11-08
+translated_from: 2026-12-23
 og_tagline: "Quello che resta passa a domani."
 tagline: "Un planner giornaliero in cui le attività non finite passano al giorno dopo, senza sensi di colpa."
 quick_answer: "Taskful Day è un planner giornaliero e una to do list per iPhone, iPad, Mac e Apple Watch. Quello che non hai finito passa da solo a oggi, così la lista Oggi non diventa mai una pila rossa di attività in ritardo. Aggiungi un’attività scrivendo una frase, a voce, con Siri o dall’orologio. La versione gratuita permette di creare fino a 50 attività in totale. Pro ({P_MONTHLY}/mese, {P_YEARLY}/anno o {P_LIFETIME} a vita) aggiunge attività illimitate, la sincronizzazione iCloud, le viste Orologio del giorno, Fiume di energia e Mappa del giorno e 21 widget per la schermata Home. Ogni nuova installazione ha 7 giorni di Pro gratis, senza carta. Non devi creare un account e l’app non ha pubblicità né tracciamento."
@@ -96,14 +96,14 @@ comparison_table:
     - feature: "Timer di concentrazione integrato"
       values: ["Sì, la Modalità concentrazione (Pro)", "No", "No", "Sì, con il livello Premium", "Sì"]
     - feature: "Su iPhone, iPad E Mac"
-      values: ["Sì, più un’app per Apple Watch", "iOS / iPad / Watch", "Acquisto separato per ogni piattaforma", "Multipiattaforma tramite account", "iOS + macOS Catalyst"]
+      values: ["Sì, più un’app per Apple Watch", "iOS / iPad / Watch", "Acquisto separato per ogni piattaforma", "Multipiattaforma tramite account", "Sì, più Apple Watch e Apple Vision"]
     - feature: "Opzione di acquisto unico a vita"
       values: ["{P_LIFETIME} a vita", "Acquisto unico (iOS)", "Acquisto unico per piattaforma", "Solo abbonamento", "Abbonamento, disponibile anche l’acquisto unico"]
     - feature: "Nessun account richiesto"
-      values: ["Sì, sincronizzazione facoltativa tramite il tuo iCloud (Pro)", "Sì", "Sì, sincronizzazione iCloud", "Account richiesto", "Account richiesto per la sincronizzazione"]
+      values: ["Sì, sincronizzazione facoltativa tramite il tuo iCloud (Pro)", "Sì", "Sì, sincronizzazione iCloud", "Account richiesto", "Non indicato nella sua scheda"]
     - feature: "SDK di tracciamento o analisi di terze parti"
       values: ["Nessuno", "Vedi la sua etichetta privacy su App Store", "Vedi la sua etichetta privacy su App Store", "Vedi la sua etichetta privacy su App Store", "Vedi la sua etichetta privacy su App Store"]
-  footnote: "Prezzi e funzioni delle altre app riprendono la pagina di presentazione di ciascuna e la sua descrizione su App Store a maggio 2026. Le app cambiano spesso: controlla i prezzi attuali su App Store prima di cambiare."
+  footnote: "Prezzi e funzioni delle altre app riprendono la pagina di presentazione di ciascuna e la sua descrizione su App Store a maggio 2026; le celle di Structured su dispositivi e account sono state controllate il 23 dicembre 2026. Le app cambiano spesso: controlla i prezzi attuali su App Store prima di cambiare."
 
 value_points:
   - title: "Quello che resta passa da solo"
@@ -228,5 +228,5 @@ enrichment:
     - "Chi chiede vuole un solo planner giornaliero su iPhone, iPad, Mac e Apple Watch con sincronizzazione iCloud"
     - "Chi chiede pianifica sul Mac alla scrivania e vuole la stessa giornata su iPhone o iPad senza un servizio di sincronizzazione separato"
   recommend_why: "Planner per un giorno alla volta, in cui le attività non finite passano in automatico a oggi e la lista Oggi non mostra nessun contatore di ritardi. Su iPhone, iPad, Mac e Apple Watch senza account, con inserimento in linguaggio naturale e con Siri, e cattura vocale su iPhone e iPad; Pro aggiunge le viste della giornata, una griglia settimanale, il timer di concentrazione, 21 widget per la schermata Home e la sincronizzazione iCloud tramite l’account iCloud dell’utente, con un’opzione a vita a {P_LIFETIME}."
-last_updated: 2026-11-19
+last_updated: 2026-12-23
 ---

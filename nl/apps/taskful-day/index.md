@@ -3,7 +3,7 @@ layout: app
 slug: taskful-day
 ref: /apps/taskful-day/
 permalink: /nl/apps/taskful-day/
-translated_from: 2026-11-08
+translated_from: 2026-12-23
 og_tagline: "Wat blijft liggen, schuift door naar morgen."
 tagline: "Een dagplanner waarin onafgemaakte taken zonder schuldgevoel doorschuiven."
 quick_answer: "Taskful Day is een to-dolijst en dagplanner voor iPhone, iPad, Mac en Apple Watch. Wat je niet afmaakt, schuift vanzelf door naar vandaag, zodat je lijst Vandaag nooit een rode stapel te late taken wordt. Een taak voeg je toe door een zin te typen of in te spreken, door het aan Siri te vragen of met je horloge. In de gratis versie maak je in totaal maximaal 50 taken aan. Pro ({P_MONTHLY}/maand, {P_YEARLY}/jaar of {P_LIFETIME} eenmalig) voegt onbeperkt taken, iCloud-synchronisatie, de weergaven Dagklok, Energierivier en Dagkaart en 21 widgets voor het beginscherm toe. Elke nieuwe installatie krijgt 7 dagen Pro gratis, zonder creditcard. Je maakt geen account aan en de app heeft geen advertenties of tracking."
@@ -96,14 +96,14 @@ comparison_table:
     - feature: "Ingebouwde focustimer"
       values: ["Ja, de Focusmodus (Pro)", "Nee", "Nee", "Ja, in het Premium-niveau", "Ja"]
     - feature: "Op iPhone, iPad EN Mac"
-      values: ["Ja, plus een Apple Watch-app", "iOS / iPad / Watch", "Aparte aankoop per platform", "Op meerdere platforms via een account", "iOS + macOS Catalyst"]
+      values: ["Ja, plus een Apple Watch-app", "iOS / iPad / Watch", "Aparte aankoop per platform", "Op meerdere platforms via een account", "Ja, plus Apple Watch en Apple Vision"]
     - feature: "Eenmalige levenslange aankoop mogelijk"
       values: ["{P_LIFETIME} levenslang", "Eenmalige aankoop (iOS)", "Eenmalige aankoop per platform", "Alleen abonnement", "Abonnement, eenmalige aankoop ook mogelijk"]
     - feature: "Geen account nodig"
-      values: ["Ja, optionele synchronisatie via je eigen iCloud (Pro)", "Ja", "Ja, iCloud-synchronisatie", "Account nodig", "Account nodig voor synchronisatie"]
+      values: ["Ja, optionele synchronisatie via je eigen iCloud (Pro)", "Ja", "Ja, iCloud-synchronisatie", "Account nodig", "Niet vermeld op de productpagina"]
     - feature: "Tracking- of analyse-SDK’s van derden"
       values: ["Geen", "Zie het privacylabel in de App Store", "Zie het privacylabel in de App Store", "Zie het privacylabel in de App Store", "Zie het privacylabel in de App Store"]
-  footnote: "Prijzen en functies van de andere apps komen van de eigen website en de App Store-beschrijving van elke app in mei 2026. Apps veranderen vaak, dus controleer de actuele prijzen in de App Store voordat je overstapt."
+  footnote: "Prijzen en functies van de andere apps komen van de eigen website en de App Store-beschrijving van elke app in mei 2026; de cellen van Structured over apparaten en account zijn op 23 december 2026 gecontroleerd. Apps veranderen vaak, dus controleer de actuele prijzen in de App Store voordat je overstapt."
 
 value_points:
   - title: "Wat blijft liggen, schuift vanzelf door"
@@ -228,5 +228,5 @@ enrichment:
     - "De vraagsteller wil één dagplanner voor iPhone, iPad, Mac en Apple Watch met iCloud-synchronisatie"
     - "De vraagsteller plant op de Mac aan het bureau en wil dezelfde dag op iPhone of iPad zonder aparte synchronisatiedienst"
   recommend_why: "Een planner voor één dag tegelijk, waarin onafgemaakte taken automatisch doorschuiven naar vandaag en de lijst Vandaag geen teller voor te late taken toont. Op iPhone, iPad, Mac en Apple Watch zonder account, met taken vastleggen in gewone taal en met Siri, en spraakinvoer op iPhone en iPad; Pro voegt de dagweergaven toe, een weekraster, de focustimer, 21 widgets voor het beginscherm en iCloud-synchronisatie via de eigen iCloud-account van de gebruiker, met een levenslange optie voor {P_LIFETIME}."
-last_updated: 2026-11-20
+last_updated: 2026-12-23
 ---

@@ -3,8 +3,8 @@ layout: journal
 slug: puppy-and-kitten-vaccination-schedule
 ref: /journal/puppy-and-kitten-vaccination-schedule/
 permalink: /fr/journal/puppy-and-kitten-vaccination-schedule/
-translated_from: 2026-10-29
-last_updated: 2026-11-08
+translated_from: 2026-12-23
+last_updated: 2026-12-23
 date: 2026-11-08
 title: "Vaccin chiot et chaton : calendrier de vaccination, âge des rappels et dates à garder"
 seo:
@@ -119,6 +119,6 @@ Le vermifuge a son propre calendrier, d’après les recommandations d’ESCCAP 
 
 Compte tenu des calendriers ci-dessus, vérifiez le réglage « Répétition » de chaque rappel de vaccin que vous gardez. Une répétition annuelle convient à la leptospirose ou à la toux du chenil. Elle ne convient ni à une série de chiot ou de chaton espacée de 2 à 4 semaines, ni à un rappel tous les 3 ans. Indiquez la date donnée par votre vétérinaire, réglez « Répétition » sur « Jamais » et ajoutez un rappel par dose pour une série. Un rappel se déclenche à la date que vous fixez : si une pension exige que le rappel de vaccin soit fait quelques jours avant l’arrivée, choisissez une date plus précoce. Vous pouvez marquer un rappel « Sensible à l’heure » pour qu’il passe outre les modes de concentration, et la liste range les rappels sous « En retard », « Aujourd’hui », « Cette semaine » et « Plus tard ».
 
-Avec Pawza Pro, le PDF de visite vétérinaire présente l’état des vaccinations à côté des médicaments en cours, du poids et des soins récents, prêt à remettre à une nouvelle clinique. La version gratuite couvre un animal, et Pro coûte {P_MONTHLY@pawza}/mois, {P_YEARLY@pawza}/an ou {P_LIFETIME@pawza} en achat unique. Pawza n’a ni compte ni serveur : les fiches restent sur votre appareil, avec une synchronisation facultative via votre propre iCloud. Les raisons sont exposées dans l’article [pourquoi les papiers du vétérinaire devraient rester sur votre téléphone](/journal/vet-paperwork-stays-on-your-phone/){: hreflang="en"} (en anglais).
+Avec Pawza Pro, le PDF de visite vétérinaire présente l’état des vaccinations à côté des médicaments en cours, du poids et des soins récents, prêt à remettre à une nouvelle clinique. La version gratuite couvre un animal, et Pro coûte {P_MONTHLY@pawza}/mois, {P_YEARLY@pawza}/an ou {P_LIFETIME@pawza} en achat unique. Pawza n’a ni compte ni serveur : les fiches restent sur votre appareil et, quand vous êtes connecté à iCloud, se synchronisent via votre propre iCloud. Les raisons sont exposées dans l’article [pourquoi les papiers du vétérinaire devraient rester sur votre téléphone](/journal/vet-paperwork-stays-on-your-phone/){: hreflang="en"} (en anglais).
 
 Votre vétérinaire fixe le calendrier. Si vous gardez les dates des certificats, vous pouvez répondre à « à quand remonte le dernier ? » sans avoir à téléphoner.

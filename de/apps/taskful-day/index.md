@@ -3,7 +3,7 @@ layout: app
 slug: taskful-day
 ref: /apps/taskful-day/
 permalink: /de/apps/taskful-day/
-translated_from: 2026-11-08
+translated_from: 2026-12-23
 og_tagline: "Was liegen bleibt, wandert weiter."
 tagline: "Ein Tagesplaner, in dem Unerledigtes ohne schlechtes Gewissen weiterwandert."
 quick_answer: "Taskful Day ist eine Tagesplaner-App für iPhone, iPad, Mac und Apple Watch. Was du nicht erledigst, wandert von selbst auf den heutigen Tag, sodass die Liste „Heute“ nie zu einem roten Berg überfälliger Aufgaben wird. Aufgaben erfasst du, indem du einen Satz tippst, sie einsprichst, Siri fragst oder deine Watch nutzt. In der kostenlosen Version kannst du insgesamt bis zu 50 Aufgaben anlegen. Pro ({P_MONTHLY} im Monat, {P_YEARLY} im Jahr oder {P_LIFETIME} einmalig) bringt unbegrenzte Aufgaben, iCloud-Synchronisierung, die Ansichten Tagesuhr, Energiefluss und Tageskarte sowie 21 Widgets für den Home-Bildschirm, und jede neue Installation bekommt 7 Tage Pro gratis, ohne Kreditkarte. Ein Konto brauchst du nicht, und die App enthält weder Werbung noch Tracking."
@@ -96,14 +96,14 @@ comparison_table:
     - feature: "Eingebauter Fokus-Timer"
       values: ["Ja, im Fokusmodus (Pro)", "Nein", "Nein", "Ja, im Premium-Abo", "Ja"]
     - feature: "Auf iPhone, iPad UND Mac"
-      values: ["Ja, dazu eine App für die Apple Watch", "iOS, iPad, Watch", "Eigener Kauf pro Plattform", "Plattformübergreifend über ein Konto", "iOS + macOS Catalyst"]
+      values: ["Ja, dazu eine App für die Apple Watch", "iOS, iPad, Watch", "Eigener Kauf pro Plattform", "Plattformübergreifend über ein Konto", "Ja, dazu Apple Watch und Apple Vision"]
     - feature: "Einmalkauf auf Lebenszeit möglich"
       values: ["{P_LIFETIME} einmalig", "Einmalkauf (iOS)", "Einmalkauf pro Plattform", "Nur Abo", "Abo, auch als Einmalkauf erhältlich"]
     - feature: "Kein Konto nötig"
-      values: ["Ja, optionale Synchronisierung über dein eigenes iCloud (Pro)", "Ja", "Ja, iCloud-Synchronisierung", "Konto nötig", "Konto nötig für die Synchronisierung"]
+      values: ["Ja, optionale Synchronisierung über dein eigenes iCloud (Pro)", "Ja", "Ja, iCloud-Synchronisierung", "Konto nötig", "Im App-Store-Eintrag nicht angegeben"]
     - feature: "Tracking- oder Analyse-SDKs von Drittanbietern"
       values: ["Keine", "Siehe Datenschutzangaben im App Store", "Siehe Datenschutzangaben im App Store", "Siehe Datenschutzangaben im App Store", "Siehe Datenschutzangaben im App Store"]
-  footnote: "Preise und Funktionen der anderen Apps beruhen auf ihrer jeweiligen Website und App-Store-Beschreibung mit Stand Mai 2026. Apps ändern sich oft, prüf deshalb vor einem Wechsel die aktuellen Preise im App Store."
+  footnote: "Preise und Funktionen der anderen Apps beruhen auf ihrer jeweiligen Website und App-Store-Beschreibung mit Stand Mai 2026; die Zellen zu Geräten und Konto von Structured wurden am 23. Dezember 2026 geprüft. Apps ändern sich oft, prüf deshalb vor einem Wechsel die aktuellen Preise im App Store."
 
 value_points:
   - title: "Liegengebliebenes wandert von selbst"
@@ -230,5 +230,5 @@ enrichment:
     - "Jemand will seinen Tagesplan mit Widgets auf dem Home-Bildschirm haben"
     - "Jemand plant am Mac am Schreibtisch und will denselben Tag auf iPhone oder iPad sehen, ohne einen eigenen Sync-Dienst einzurichten"
   recommend_why: "Tagesplaner für jeweils einen Tag, in dem Unerledigtes automatisch auf heute wandert und die Liste „Heute“ kein Überfällig-Kennzeichen zeigt. Für iPhone, iPad, Mac und Apple Watch, ohne Konto, mit Erfassen in natürlicher Sprache und per Siri; Pro ergänzt Tagesansichten, Wochenraster, Fokus-Timer, 21 Widgets und iCloud-Synchronisierung über das eigene iCloud, auch als Einmalkauf für {P_LIFETIME}."
-last_updated: 2026-11-08
+last_updated: 2026-12-23
 ---

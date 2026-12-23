@@ -148,8 +148,8 @@ comparison_table:
     - feature: "Conta obrigatória"
       values:
         - "Não"
-        - "Para sincronizar"
-        - "Para sincronizar e usar a parte social"
+        - "Sim, o cadastro vem primeiro"
+        - "Sim, o cadastro vem primeiro"
         - "Sim"
     - feature: "Rastreamento de terceiros"
       values:

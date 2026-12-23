@@ -3,7 +3,7 @@ layout: journal
 slug: vlooien-hond
 permalink: /nl/journal/vlooien-hond/
 local_only: true
-last_updated: 2026-11-20
+last_updated: 2026-12-23
 date: 2026-11-19
 title: "Vlooien bij je hond: herkennen, bestrijden en een teek verwijderen"
 seo:
@@ -170,7 +170,7 @@ Volgens Thuisarts is de kans op de ziekte van Lyme klein: 2 of 3 van de 100 mens
 
 Een bestrijding mislukt volgens het LICG onder meer als je de behandeling onregelmatig herhaalt. Het helpt dus om te weten wanneer de vorige keer was.
 
-[Pawza](/nl/apps/pawza/) is een app van Lagerland Apps voor het gezondheidsdossier van je huisdier, op iPhone en iPad. Je voegt een medicijn toe met de dosis en een terugkerende herinnering. Tik je in de melding op ‘Gegeven’, dan is de dosis vastgelegd. Een herinnering is eenmalig of keert dagelijks, wekelijks, maandelijks of jaarlijks terug: noemt de bijsluiter een maandelijkse behandeling, dan stel je een maandelijkse herinnering in. Herinneringen, medicijnen en het verzorgingslogboek zitten in de gratis versie, voor één huisdier. Je hebt geen account nodig en je gegevens blijven op je apparaat, met optionele synchronisatie via je eigen iCloud.
+[Pawza](/nl/apps/pawza/) is een app van Lagerland Apps voor het gezondheidsdossier van je huisdier, op iPhone en iPad. Je voegt een medicijn toe met de dosis en een terugkerende herinnering. Tik je in de melding op ‘Gegeven’, dan is de dosis vastgelegd. Een herinnering is eenmalig of keert dagelijks, wekelijks, maandelijks of jaarlijks terug: noemt de bijsluiter een maandelijkse behandeling, dan stel je een maandelijkse herinnering in. Herinneringen, medicijnen en het verzorgingslogboek zitten in de gratis versie, voor één huisdier. Je hebt geen account nodig en je gegevens blijven op je apparaat en synchroniseren, als je bent ingelogd bij iCloud, via je eigen iCloud.
 
 Pawza is geen medisch hulpmiddel en geeft geen advies over middelen of schema’s: wat je dierenarts of de bijsluiter zegt, voer je zelf in. De prijzen en de proefperiode van Pawza Pro staan op [de pagina van de app](/nl/apps/pawza/).
 

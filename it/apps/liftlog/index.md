@@ -149,8 +149,8 @@ comparison_table:
     - feature: "Account obbligatorio"
       values:
         - "No"
-        - "Per la sincronizzazione"
-        - "Per la sincronizzazione e il social"
+        - "Sì, prima ti registri"
+        - "Sì, prima ti registri"
         - "Sì"
     - feature: "Tracciamento di terze parti"
       values:

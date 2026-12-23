@@ -15,7 +15,7 @@ seo:
     - readiness score app
     - private sleep app iPhone
     - Apple Health sleep insights
-last_updated: 2026-11-08
+last_updated: 2026-12-23
 ---
 
 {%- assign app = site.apps | where: "slug", "observa" | first -%}
@@ -48,7 +48,7 @@ last_updated: 2026-11-08
   "@type": "FAQPage",
   "mainEntity": [
     { "@type": "Question", "name": "What is the best alternative to AutoSleep?", "acceptedAnswer": { "@type": "Answer", "text": "If you want to keep AutoSleep's tracking and add an explanation of what your nights mean for today, use Observa next to it. Observa reads the sleep in Apple Health, including what AutoSleep saves there, together with HRV, resting heart rate, and training load. It gives you a daily Readiness score, a Sleep Score, and sleep debt against your own goal, and \"Why this score?\" names the signals behind your Readiness. It works best as a companion to AutoSleep, not a replacement." } },
-    { "@type": "Question", "name": "Does Observa track sleep directly?", "acceptedAnswer": { "@type": "Answer", "text": "No. Observa reads sleep from Apple Health, whichever device or app saved it there, such as your Apple Watch or AutoSleep. It then scores the night from duration, efficiency, consistency, and overnight recovery signals, shows your Deep, REM, Core, and Awake time, and tracks sleep debt against the sleep goal you set." } },
+    { "@type": "Question", "name": "Does Observa track sleep directly?", "acceptedAnswer": { "@type": "Answer", "text": "No. Observa reads sleep from Apple Health, whichever device or app saved it there, such as your Apple Watch or AutoSleep. It then scores the night from how long you slept, how efficiently, how often you woke, and your sleep stages. It also shows your Deep, REM, Core, and Awake time and tracks sleep debt against the sleep goal you set." } },
     { "@type": "Question", "name": "Is Observa private?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Observa has no account and no analytics SDKs, and the app makes no network calls of its own. Your health data is processed and stored on your device and never uploaded. Only purchases and the links you open use the internet." } },
     { "@type": "Question", "name": "Can I use Observa and AutoSleep together?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. AutoSleep tracks your sleep and saves it to Apple Health. Observa reads it there alongside HRV, resting heart rate, workouts, and activity, so the two apps never need to talk to each other. You get AutoSleep's tracking and Observa's Readiness score, training call, and patterns." } }
   ]

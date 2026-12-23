@@ -3,8 +3,8 @@ layout: journal
 slug: puppy-and-kitten-vaccination-schedule
 ref: /journal/puppy-and-kitten-vaccination-schedule/
 permalink: /pt/journal/puppy-and-kitten-vaccination-schedule/
-translated_from: 2026-10-29
-last_updated: 2026-11-19
+translated_from: 2026-12-23
+last_updated: 2026-12-23
 date: 2026-11-19
 title: "Vacinas do cachorro e do gatinho: calendário, reforços e datas a guardar"
 seo:
@@ -119,6 +119,6 @@ O [Pawza](/pt/apps/pawza/) é uma app de boletim sanitário para animais de comp
 
 Tendo em conta os calendários acima, verifique a definição Repetição de cada lembrete de vacina. A repetição anual serve para a leptospirose ou a tosse do canil. Não serve para a série de um cachorro ou de um gatinho com 2 a 4 semanas de intervalo, nem para um reforço de 3 em 3 anos. Indique a data que o veterinário deu, escolha Nunca em Repetição e acrescente um lembrete por dose numa série. Um lembrete dispara na data definida, por isso, se um hotel para animais quiser os reforços dados alguns dias antes da chegada, defina uma data anterior. Um lembrete pode ser marcado como Urgente para passar por cima do modo de concentração, e a lista arruma tudo em «Em atraso», Hoje, «Esta semana» e «Mais tarde».
 
-Com o Pawza Pro, o PDF da consulta veterinária mostra o estado das vacinas ao lado dos medicamentos atuais, do peso e dos cuidados recentes, pronto para entregar a uma clínica nova. O plano grátis cobre um animal, e o Pro custa {P_MONTHLY@pawza}/mês, {P_YEARLY@pawza}/ano ou {P_LIFETIME@pawza} num único pagamento. Não há conta do Pawza nem servidor do Pawza: os registos ficam no dispositivo, com sincronização opcional pelo iCloud de cada pessoa. As razões estão no artigo [porque é que os papéis do veterinário devem ficar no telemóvel](/journal/vet-paperwork-stays-on-your-phone/){: hreflang="en"} (em inglês).
+Com o Pawza Pro, o PDF da consulta veterinária mostra o estado das vacinas ao lado dos medicamentos atuais, do peso e dos cuidados recentes, pronto para entregar a uma clínica nova. O plano grátis cobre um animal, e o Pro custa {P_MONTHLY@pawza}/mês, {P_YEARLY@pawza}/ano ou {P_LIFETIME@pawza} num único pagamento. Não há conta do Pawza nem servidor do Pawza: os registos ficam no dispositivo e, com a sessão iniciada no iCloud, sincronizam-se pelo iCloud de cada pessoa. As razões estão no artigo [porque é que os papéis do veterinário devem ficar no telemóvel](/journal/vet-paperwork-stays-on-your-phone/){: hreflang="en"} (em inglês).
 
 O veterinário define o calendário. Quem guarda as datas dos certificados consegue responder a «quando foi a última?» sem telefonar.

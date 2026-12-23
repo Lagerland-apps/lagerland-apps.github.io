@@ -2,7 +2,7 @@
 layout: default
 ref: /alternatives/hevy/
 permalink: /it/alternatives/hevy/
-translated_from: 2026-10-29
+translated_from: 2026-12-23
 title: "Alternativa a Hevy"
 quick_answer: "Hevy è gratis per iniziare, con un account, un feed social e Hevy Pro da pagare al mese, all’anno o a vita. LiftLog è un’alternativa a Hevy per iPhone se ti alleni per conto tuo e vuoi pagare una volta sola: non ha account né feed. Compila ogni serie partendo dall’ultima sessione, fa partire il timer di riposo quando spunti una serie e segnala un record personale nel momento in cui lo batti. Include 1500 esercizi con demo animate e 40 programmi pronti che possono suggerirti il peso successivo. È gratis per 7 giorni senza carta, poi un acquisto unico da {P_IAP:Minimum@liftlog} a {P_IAP:Patron@liftlog}, senza abbonamento. Se vuoi registrare le serie con Apple Watch o allenarti con gli amici, Hevy è la scelta migliore."
 seo:
@@ -14,7 +14,7 @@ seo:
     - hevy app recensioni
     - hevy premium gratis
     - app palestra senza abbonamento
-last_updated: 2026-11-19
+last_updated: 2026-12-23
 ---
 {%- include t.html -%}
 {%- assign app = site.apps | where: "slug", "liftlog" | first -%}
@@ -47,7 +47,7 @@ last_updated: 2026-11-19
   "@type": "FAQPage",
   "inLanguage": "it",
   "mainEntity": [
-    { "@type": "Question", "name": "Come funziona l’app Hevy e come si paga Hevy Pro?", "acceptedAnswer": { "@type": "Answer", "text": "Hevy è un diario di allenamento con i pesi, gratis per iniziare. Serve un account per sincronizzare e per la parte social: amici, feed e allenamenti condivisi. Hevy Pro sblocca le funzioni avanzate e si paga al mese, all’anno o con un acquisto a vita: su App Store in Italia costa 3,49 € o 4,49 € al mese, 26,49 € all’anno oppure 89,99 € a vita." } },
+    { "@type": "Question", "name": "Come funziona l’app Hevy e come si paga Hevy Pro?", "acceptedAnswer": { "@type": "Answer", "text": "Hevy è un diario di allenamento con i pesi, gratis per iniziare. Ti chiede di registrarti: la sincronizzazione e la parte social (amici, feed e allenamenti condivisi) passano da quell’account. Hevy Pro sblocca le funzioni avanzate e si paga al mese, all’anno o con un acquisto a vita: su App Store in Italia costa 3,49 € o 4,49 € al mese, 26,49 € all’anno oppure 89,99 € a vita." } },
     { "@type": "Question", "name": "Qual è la migliore alternativa a Hevy per iPhone?", "acceptedAnswer": { "@type": "Answer", "text": "LiftLog fa per te se ti piace come Hevy registra le serie, ma non vuoi né l’account né il feed social. Compila ogni serie partendo dall’ultima sessione, fa partire il timer di riposo quando spunti una serie e mostra un badge di record nel momento in cui una serie batte lo storico del tuo 1RM stimato. Include 1500 esercizi con demo animate, 40 programmi pronti che possono suggerirti il peso successivo, 10 widget e 6 azioni di Siri. È gratis per 7 giorni senza carta, poi un acquisto unico da {P_IAP:Minimum@liftlog} a {P_IAP:Patron@liftlog}." } },
     { "@type": "Question", "name": "LiftLog è un acquisto unico?", "acceptedAnswer": { "@type": "Answer", "text": "Sì. LiftLog è gratis per 7 giorni, senza carta. Poi lo compri una volta sola al livello che scegli: {P_IAP:Minimum@liftlog} (Equo), {P_IAP:Suggested@liftlog} (Buono), {P_IAP:Supporter@liftlog} (Generoso) o {P_IAP:Patron@liftlog} (Mecenate). Tutti i livelli sbloccano la stessa app, niente si rinnova e In famiglia è attivo. Se non acquisti, cronologia, grafici ed esportazioni restano leggibili." } },
     { "@type": "Question", "name": "Che differenza c’è tra LiftLog e GymLogger X?", "acceptedAnswer": { "@type": "Answer", "text": "Sono due app di Lagerland Apps per l’allenamento di forza. LiftLog funziona solo su iPhone ed è un acquisto unico dopo 7 giorni di prova, con 40 programmi pronti, suggerimenti intelligenti sui pesi e 10 widget. GymLogger X è un’app a parte, con la sua app per Apple Watch. Scegli GymLogger X se vuoi registrare le serie dal polso." } },
@@ -94,7 +94,7 @@ last_updated: 2026-11-19
     </div>
     <div class="card">
       <div class="card-title">Privacy e account</div>
-      <div class="card-text"><strong>LiftLog:</strong> Niente account, strumenti di analisi d’uso o pubblicità. Gli allenamenti restano sul tuo iPhone e ogni funzione va anche offline. <a href="{% include l.html url="/transparency/#liftlog" %}"{% if l_en %} hreflang="en"{% endif %}>Leggi il privacy manifest{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>.<br><br><strong>Hevy:</strong> Serve un account per la sincronizzazione e per la parte social.</div>
+      <div class="card-text"><strong>LiftLog:</strong> Niente account, strumenti di analisi d’uso o pubblicità. Gli allenamenti restano sul tuo iPhone e ogni funzione va anche offline. <a href="{% include l.html url="/transparency/#liftlog" %}"{% if l_en %} hreflang="en"{% endif %}>Leggi il privacy manifest{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>.<br><br><strong>Hevy:</strong> Ti chiede di registrarti; la sincronizzazione e il feed social passano da quell’account.</div>
     </div>
     <div class="card">
       <div class="card-title">Dispositivi</div>
@@ -140,7 +140,7 @@ last_updated: 2026-11-19
 <section id="faq" class="section reveal">
   <div class="section-center"><p class="overline">Domande</p><h2 class="h2">Domande frequenti</h2></div>
   <div class="faq">
-    <details class="faq-item" open><summary>Come funziona l’app Hevy e come si paga Hevy Pro?</summary><div class="faq-a">Hevy è un diario di allenamento con i pesi, gratis per iniziare. Serve un account per sincronizzare e per la parte social: amici, feed e allenamenti condivisi. Hevy Pro sblocca le funzioni avanzate e si paga al mese, all’anno o con un acquisto a vita: su App Store in Italia costa 3,49 € o 4,49 € al mese, 26,49 € all’anno oppure 89,99 € a vita.</div></details>
+    <details class="faq-item" open><summary>Come funziona l’app Hevy e come si paga Hevy Pro?</summary><div class="faq-a">Hevy è un diario di allenamento con i pesi, gratis per iniziare. Ti chiede di registrarti: la sincronizzazione e la parte social (amici, feed e allenamenti condivisi) passano da quell’account. Hevy Pro sblocca le funzioni avanzate e si paga al mese, all’anno o con un acquisto a vita: su App Store in Italia costa 3,49 € o 4,49 € al mese, 26,49 € all’anno oppure 89,99 € a vita.</div></details>
     <details class="faq-item"><summary>Qual è la migliore alternativa a Hevy per iPhone?</summary><div class="faq-a">LiftLog fa per te se ti piace come Hevy registra le serie, ma non vuoi né l’account né il feed social. Compila ogni serie partendo dall’ultima sessione, fa partire il timer di riposo quando spunti una serie e mostra un badge di record nel momento in cui una serie batte lo storico del tuo 1RM stimato. Include 1500 esercizi con demo animate, 40 programmi pronti che possono suggerirti il peso successivo, 10 widget e 6 azioni di Siri. È gratis per 7 giorni senza carta, poi un acquisto unico da {P_IAP:Minimum@liftlog} a {P_IAP:Patron@liftlog}.</div></details>
     <details class="faq-item"><summary>LiftLog è un acquisto unico?</summary><div class="faq-a">Sì. LiftLog è gratis per 7 giorni, senza carta. Poi lo compri una volta sola al livello che scegli: {P_IAP:Minimum@liftlog} (Equo), {P_IAP:Suggested@liftlog} (Buono), {P_IAP:Supporter@liftlog} (Generoso) o {P_IAP:Patron@liftlog} (Mecenate). Tutti i livelli sbloccano la stessa app, niente si rinnova e In famiglia è attivo. Se non acquisti, cronologia, grafici ed esportazioni restano leggibili.</div></details>
     <details class="faq-item"><summary>Che differenza c’è tra LiftLog e GymLogger X?</summary><div class="faq-a">Sono due app di Lagerland Apps per l’allenamento di forza. LiftLog funziona solo su iPhone ed è un acquisto unico dopo 7 giorni di prova, con 40 programmi pronti, suggerimenti intelligenti sui pesi e 10 widget. GymLogger X è un’app a parte, con la sua app per Apple Watch. Scegli <a href="{% include l.html url="/apps/gymlogger-x/" %}"{% if l_en %} hreflang="en"{% endif %}>GymLogger X{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a> se vuoi registrare le serie dal polso.</div></details>

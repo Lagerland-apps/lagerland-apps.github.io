@@ -147,8 +147,8 @@ comparison_table:
     - feature: "Account verplicht"
       values:
         - "Nee"
-        - "Voor synchronisatie"
-        - "Voor synchronisatie en sociale functies"
+        - "Ja, je meldt je eerst aan"
+        - "Ja, je meldt je eerst aan"
         - "Ja"
     - feature: "Tracking door derden"
       values:

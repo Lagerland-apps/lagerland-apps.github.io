@@ -3,8 +3,8 @@ layout: journal
 slug: puppy-and-kitten-vaccination-schedule
 ref: /journal/puppy-and-kitten-vaccination-schedule/
 permalink: /nl/journal/puppy-and-kitten-vaccination-schedule/
-translated_from: 2026-10-29
-last_updated: 2026-11-19
+translated_from: 2026-12-23
+last_updated: 2026-12-23
 date: 2026-11-19
 title: "Vaccinaties voor je puppy en kitten: schema, boosters en de datums die je bewaart"
 seo:
@@ -127,6 +127,6 @@ Bewaar de bewijzen zelf, niet alleen aantekeningen ervan, zeker bij hondsdolheid
 
 Kijk met de schema’s hierboven in gedachten bij elke vaccinatieherinnering naar de instelling ‘Herhaling’. Jaarlijks klopt voor leptospirose of kennelhoest, maar niet voor een puppy- of kittenserie met 2 tot 4 weken ertussen en niet voor een booster voor 3 jaar. Stel de datum in die je dierenarts je gaf, zet ‘Herhaling’ op ‘Nooit’ en maak bij een serie één herinnering per dosis. Een herinnering gaat af op de datum die je instelt. Wil een pension dat boosters een paar dagen voor aankomst zijn gegeven, kies dan een eerdere datum. Je kunt een herinnering als ‘Tijdgevoelig’ markeren, zodat die ook doorkomt als een focus aanstaat, en de lijst sorteert alles onder ‘Te laat’, ‘Vandaag’, ‘Deze week’ en ‘Later’.
 
-Met Pawza Pro toont de PDF dierenartsbezoek de vaccinatiestatus naast de huidige medicijnen, het gewicht en de recente zorg, klaar om aan een nieuwe praktijk te geven. De gratis versie is voor één huisdier; Pro kost {P_MONTHLY@pawza}/maand, {P_YEARLY@pawza}/jaar of eenmalig {P_LIFETIME@pawza}. Er is geen Pawza-account en geen Pawza-server: je gegevens blijven op je apparaat, met optionele synchronisatie via je eigen iCloud. Waarom dat zo is, lees je in [waarom de papieren van de dierenarts op je telefoon horen te blijven](/journal/vet-paperwork-stays-on-your-phone/){: hreflang="en"} (in het Engels).
+Met Pawza Pro toont de PDF dierenartsbezoek de vaccinatiestatus naast de huidige medicijnen, het gewicht en de recente zorg, klaar om aan een nieuwe praktijk te geven. De gratis versie is voor één huisdier; Pro kost {P_MONTHLY@pawza}/maand, {P_YEARLY@pawza}/jaar of eenmalig {P_LIFETIME@pawza}. Er is geen Pawza-account en geen Pawza-server: je gegevens blijven op je apparaat en synchroniseren, als je bent ingelogd bij iCloud, via je eigen iCloud. Waarom dat zo is, lees je in [waarom de papieren van de dierenarts op je telefoon horen te blijven](/journal/vet-paperwork-stays-on-your-phone/){: hreflang="en"} (in het Engels).
 
 Je dierenarts bepaalt het schema. Bewaar je de datums van de bewijzen, dan beantwoord je de vraag “wanneer was de laatste?” zonder te bellen.

@@ -3,7 +3,7 @@ layout: journal
 slug: pasaporte-para-perros
 permalink: /es/journal/pasaporte-para-perros/
 local_only: true
-last_updated: 2026-11-19
+last_updated: 2026-12-23
 date: 2026-11-19
 title: "Pasaporte para perros: cuándo es obligatorio, quién lo expide, requisitos para viajar y qué hacer si se pierde"
 seo:
@@ -135,7 +135,7 @@ Una foto en el móvil no sustituye al pasaporte: las normas citadas piden el pas
 
 Lagerland Apps ha creado [Pawza](/es/apps/pawza/), una cartilla veterinaria digital para iPhone y iPad. Pawza escanea un certificado de vacunación y lo lee en tu dispositivo con Apple Vision; tú compruebas los datos antes de guardar. Cada vacuna guarda la fecha en que se puso, la fecha del próximo vencimiento y el número de lote, y cada registro admite hasta 10 fotos o PDF, así que caben también las fotos de las páginas del pasaporte. Los recordatorios pueden ser únicos o repetirse, y uno marcado como Urgente supera los modos de concentración. Puedes poner uno para la fecha de «válida hasta» de la vacuna antirrábica y acordarte del refuerzo a tiempo. La Tarjeta de emergencia reúne los datos del microchip.
 
-La versión gratuita cubre una mascota e incluye 10 escaneos de documentos. Pawza Pro cuesta {P_MONTHLY@pawza}/mes, {P_YEARLY@pawza}/año o {P_LIFETIME@pawza} de por vida. No hay cuenta de Pawza: los registros se quedan en tu dispositivo, con sincronización opcional a través de tu propio iCloud.
+La versión gratuita cubre una mascota e incluye 10 escaneos de documentos. Pawza Pro cuesta {P_MONTHLY@pawza}/mes, {P_YEARLY@pawza}/año o {P_LIFETIME@pawza} de por vida. No hay cuenta de Pawza: los registros se quedan en tu dispositivo y, cuando has iniciado sesión en iCloud, se sincronizan a través de tu propio iCloud.
 
 ## Qué recordar
 

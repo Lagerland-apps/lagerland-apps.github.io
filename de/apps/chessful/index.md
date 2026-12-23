@@ -3,7 +3,7 @@ layout: app
 slug: chessful
 ref: /apps/chessful/
 permalink: /de/apps/chessful/
-translated_from: 2026-11-13
+translated_from: 2026-12-23
 tagline: "Schach, das dir deine Fehler erklärt und dich dann daran trainieren lässt."
 quick_answer: "Chessful ist eine Schach-App zum Lernen und Analysieren für iPhone, iPad und Mac: Stockfish prüft jeden Zug deiner Partien direkt auf dem Gerät, jeder Fehler wird in klaren Worten passend zu deinem Niveau erklärt, und aus deinen Fehlern entstehen die Aufgaben für dein tägliches Training. Die App passt für Einsteiger wie für Fortgeschrittene, mit 156 kostenlosen Lektionen, 15.000 Aufgaben in 53 Themen, 96 Endspielen, 40 Gegnern von 400 bis 2400 Elo und PGN-Import für deine Partien von Chess.com oder Lichess. Kostenlos gibt es tägliche Limits (2 Analysen, 3 Aufgaben und 2 Coach-Hinweise pro Tag); Pro kostet {P_MONTHLY}/Monat, {P_YEARLY}/Jahr oder {P_LIFETIME} einmalig, und beide Abos kannst du zuerst {TRIAL}. Ein Konto brauchst du nicht, und die App hat weder Werbung noch Analyse-Tools oder Tracking."
 
@@ -182,7 +182,7 @@ comparison_table:
   competitors: ["Chessful", "Chess.com", "Lichess", "Magnus Trainer", "Chessis"]
   rows:
     - feature: "Analyse funktioniert offline"
-      values: ["Ja, Stockfish läuft auf dem Gerät", "Nein, Analyse in der Cloud", "Überwiegend Cloud", "Nein, Cloud", "Ja, Stockfish auf dem Gerät"]
+      values: ["Ja, Stockfish läuft auf dem Gerät", "Ja, laut App-Store-Eintrag", "Auf dem Gerät oder auf dem Server", "Nein, Cloud", "Ja, Stockfish auf dem Gerät"]
     - feature: "Konto nötig"
       values: ["Kein Konto", "Ja", "Optional, aber erwartet", "Eigene Anmeldung", "Kein Konto"]
     - feature: "Tägliches Analyse-Limit"
@@ -200,8 +200,8 @@ comparison_table:
     - feature: "Datenschutz: kein Tracking, keine Drittanbieter-SDKs"
       values: ["Keine Werbung, keine Analyse-Tools, kein Tracking, keine Drittanbieter-SDKs", "Übliche Analyse- und Werbe-SDKs", "Keine Werbung, wenig Analyse", "Tracking von Standort, Kontaktdaten, Kennungen und Nutzung (App-Store-Angaben)", "Wenig, keine Werbung in Pro"]
     - feature: "Plattformen"
-      values: ["iPhone + iPad + Mac (Universal Purchase)", "Web + iPhone + iPad + Mac + Android", "Web + iPhone + iPad + Android", "iPhone (auch Mac mit Apple Silicon + Vision Pro)", "Android; nicht mehr im US-App-Store"]
-  footnote: "Die Angaben zu den anderen Apps stammen von ihrer öffentlichen Website und ihrem App-Store-Eintrag, Stand 13. Mai 2026; die Zellen zu Konto, Datenschutz und Plattformen von Magnus Trainer und zu den Plattformen von Chessis wurden am 8. November 2026 erneut geprüft. Preise und Funktionen ändern sich oft, prüf sie also vor einem Wechsel."
+      values: ["iPhone + iPad + Mac (Universal Purchase)", "Web + iPhone + iPad + Mac + Android", "Web + iPhone + iPad + Mac + Android", "iPhone (auch Mac mit Apple Silicon + Vision Pro)", "Android; nicht mehr im US-App-Store"]
+  footnote: "Die Angaben zu den anderen Apps stammen von ihrer öffentlichen Website und ihrem App-Store-Eintrag, Stand 13. Mai 2026; die Zellen zu Konto, Datenschutz und Plattformen von Magnus Trainer und zu den Plattformen von Chessis wurden am 8. November 2026 erneut geprüft, die Zellen zur Offline-Analyse von Chess.com und Lichess sowie zu den Plattformen von Lichess am 23. Dezember 2026. Preise und Funktionen ändern sich oft, prüf sie also vor einem Wechsel."
 
 screenshot_captions:
   - alt: "Spielbericht in Chessful auf dem iPhone mit Genauigkeit und Schlüsselmomenten"
@@ -278,7 +278,7 @@ enrichment:
   pricing_tiers:
     - "Kostenlos: alle 156 Lektionen und Fehlererklärungen, pro Tag 2 Analysen, 3 Aufgaben und 2 Coach-Hinweise, die ersten 10 Gegner"
     - "Pro: unbegrenzte Analysen, Aufgaben und Hinweise, alle 40 Gegner, alle 96 Endspiele, komplettes Eröffnungsrepertoire, Wochenvergleich und Schwächentrends"
-last_updated: 2026-11-13
+last_updated: 2026-12-23
 ---
 {%- include t.html -%}
 Chessful ist eine [Schach-App zum Lernen und Analysieren für iPhone, iPad und Mac](#features), gemacht für alle, die immer wieder auf dieselbe Art verlieren und nicht sehen, warum. Nach jeder Partie prüft Stockfish jeden Zug direkt auf deinem Gerät. Jeder Fehler bekommt eine Karte mit deinem Zug, dem besseren Zug, einer kurzen Erklärung für dein Niveau und der Variante, die deinen Zug bestraft. Aus diesen Fehlern werden dann die Aufgaben für [dein tägliches Training](#how-it-works), und die Wiederholung holt die verpassten zurück, bis du sie löst.

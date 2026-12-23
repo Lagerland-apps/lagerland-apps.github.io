@@ -3,7 +3,7 @@ layout: app
 slug: chessful
 ref: /apps/chessful/
 permalink: /pt/apps/chessful/
-translated_from: 2026-11-13
+translated_from: 2026-12-23
 tagline: "Xadrez que explica os erros e faz deles o treino."
 og_tagline: "Xadrez que explica os erros."
 quick_answer: "O Chessful é uma app de xadrez para treinar e analisar partidas no iPhone, iPad e Mac: o Stockfish verifica cada lance no dispositivo, cada erro é explicado em linguagem simples, ao nível de cada um, e os erros passam a ser os puzzles do treino diário. Serve tanto quem está a começar como quem já está a melhorar, com 156 lições grátis, 15 000 puzzles em 53 temas, 96 finais, 40 adversários de 400 a 2400 Elo e importação de PGN das partidas do Chess.com ou do Lichess. É grátis, com limites diários (2 análises, 3 puzzles e 2 dicas do treinador por dia); o Pro custa {P_MONTHLY}/mês ou {P_YEARLY}/ano, com {TRIAL} em ambos, ou {P_LIFETIME} uma só vez. Não é preciso conta, e a app não tem anúncios, análise de utilização nem seguimento."
@@ -181,7 +181,7 @@ comparison_table:
   competitors: ["Chessful", "Chess.com", "Lichess", "Magnus Trainer", "Chessis"]
   rows:
     - feature: "A análise funciona sem ligação à internet"
-      values: ["Sim, o Stockfish corre no dispositivo", "Não, análise na nuvem", "Sobretudo na nuvem", "Não, na nuvem", "Sim, Stockfish no dispositivo"]
+      values: ["Sim, o Stockfish corre no dispositivo", "Sim, segundo a ficha na App Store", "No dispositivo ou no servidor", "Não, na nuvem", "Sim, Stockfish no dispositivo"]
     - feature: "Conta obrigatória"
       values: ["Sem conta", "Obrigatória", "Opcional, mas é esperada", "Início de sessão com conta própria", "Sem conta"]
     - feature: "Limite diário de análises"
@@ -199,8 +199,8 @@ comparison_table:
     - feature: "Privacidade: sem seguimento nem SDKs de terceiros"
       values: ["Sem anúncios, análise de utilização, seguimento nem SDKs de terceiros", "SDKs habituais de análise de utilização e publicidade", "Sem anúncios, análise de utilização mínima", "Seguimento de localização, dados de contacto, identificadores e utilização (ficha da App Store)", "Mínima, sem anúncios no Pro"]
     - feature: "Plataformas"
-      values: ["iPhone + iPad + Mac (uma só compra)", "Web + iPhone + iPad + Mac + Android", "Web + iPhone + iPad + Android", "iPhone (também Mac com processador da Apple + Vision Pro)", "Android; já não está na App Store dos EUA"]
-  footnote: "Posicionamento da concorrência resumido a partir da página pública e da ficha da App Store de cada app a 13 de maio de 2026; as células de conta, privacidade e plataformas do Magnus Trainer e a de plataformas do Chessis foram verificadas de novo a 8 de novembro de 2026. Os preços e as funcionalidades mudam muitas vezes: convém confirmar antes de mudar de app."
+      values: ["iPhone + iPad + Mac (uma só compra)", "Web + iPhone + iPad + Mac + Android", "Web + iPhone + iPad + Mac + Android", "iPhone (também Mac com processador da Apple + Vision Pro)", "Android; já não está na App Store dos EUA"]
+  footnote: "Posicionamento da concorrência resumido a partir da página pública e da ficha da App Store de cada app a 13 de maio de 2026; as células de conta, privacidade e plataformas do Magnus Trainer e a de plataformas do Chessis foram verificadas de novo a 8 de novembro de 2026, e as células de análise offline do Chess.com e do Lichess e a de plataformas do Lichess a 23 de dezembro de 2026. Os preços e as funcionalidades mudam muitas vezes: convém confirmar antes de mudar de app."
 
 screenshot_captions:
   - alt: "Revisão de uma partida do Chessful no iPhone, com a precisão e os momentos-chave"
@@ -278,7 +278,7 @@ enrichment:
   pricing_tiers:
     - "Grátis: as 156 lições e as explicações dos erros, 2 análises, 3 puzzles e 2 dicas do treinador por dia, os 10 primeiros adversários, importação de PGN"
     - "Pro: análises, puzzles e dicas sem limite, os 40 adversários, os 96 finais, repertório de aberturas completo com exercícios, comparação semanal e tendências de fraquezas ({P_MONTHLY}/mês ou {P_YEARLY}/ano, com {TRIAL} em ambos, ou {P_LIFETIME} vitalício)"
-last_updated: 2026-11-19
+last_updated: 2026-12-23
 ---
 {%- include t.html -%}
 O Chessful é uma [app de xadrez para treinar e analisar partidas no iPhone, iPad e Mac](#features), pensada para quem perde sempre da mesma maneira sem perceber porquê. Quando uma partida termina, o Stockfish verifica cada lance no dispositivo. Cada erro recebe um cartão: o que foi jogado, o melhor lance, uma explicação curta ao nível de cada um e a linha que pune o lance jogado. Esses erros passam a ser os puzzles do [treino diário](#how-it-works), e a revisão espaçada traz de volta os que falham até serem resolvidos.

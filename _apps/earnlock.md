@@ -265,7 +265,7 @@ faq:
   - q: "How is EarnLock different from Opal, one sec, ScreenZen, or Forest?"
     a: "Those apps put a pause, a timer, or a tap between you and the app. EarnLock puts a daily activity goal there, measured by Apple Health: halfway there, some of your apps open for about an hour, once a day, and the full goal opens them all until midnight. It also starts with a Shadow Week that blocks nothing and counts how often you would have been blocked, so your first real lock fits your habit. It needs no account, locking one app is free for good, and Premium is available monthly, yearly, or as a one-time {P_LIFETIME} purchase."
   - q: "Which apps can EarnLock block?"
-    a: "Any app or whole category you can choose in Apple's Screen Time picker. The free tier locks one app or one category, and Premium has no limit. The picker gives EarnLock opaque tokens, so the app never sees the names of what you chose."
+    a: "Any app or whole category you can choose in Apple's Screen Time picker. Websites you pick there are locked too, and open when you reach 100% of your goal. The free tier locks one app, one category, or one website, and Premium has no limit. The picker gives EarnLock opaque tokens, so the app never sees the names of what you chose."
   - q: "How does the activity goal work?"
     a: "You pick a unit and a daily goal: steps on the free tier, or active minutes or active calories with Premium. Presets are Light, Standard, and Challenge (4,000, 8,000, or 12,000 steps), or you can set your own number or choose Adaptive. EarnLock reads your progress from Apple Health on your iPhone. At 50%, a share of the apps you picked one by one opens for a window sized to your progress, about an hour at halfway, once a day; whole categories wait for 100%. At 100% everything stays open until midnight. Below 50% everything stays locked, and the day resets at midnight."
   - q: "Does EarnLock work on Apple Watch?"
@@ -308,7 +308,7 @@ ratings:
   count: 0
   last_synced: "2026-05-22"
   display_label: "New release"
-last_updated: 2026-12-03
+last_updated: 2026-12-23
 ---
 EarnLock is an iPhone app that keeps the apps you lose time to locked until you reach a daily activity goal. Apple Health keeps score: steps on the free tier, or active minutes or active calories with Premium. Reach half your goal and some of your locked apps open for about an hour, once a day. Reach all of it and they all stay open until midnight, when everything locks again and the day starts over.
 

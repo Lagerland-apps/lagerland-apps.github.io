@@ -3,7 +3,7 @@ layout: app
 slug: chessful
 ref: /apps/chessful/
 permalink: /nl/apps/chessful/
-translated_from: 2026-11-13
+translated_from: 2026-12-23
 tagline: "Schaken met uitleg bij je fouten, en training op precies die fouten."
 og_tagline: "Schaken met uitleg bij je fouten."
 quick_answer: "Chessful is een schaakapp om te trainen en je partijen te analyseren, voor iPhone, iPad en Mac: Stockfish controleert elke zet op je apparaat, elke fout krijgt uitleg in gewone taal op jouw niveau, en je fouten worden de puzzels van je dagelijkse training. De app past bij beginners en bij spelers die beter willen worden, met 156 gratis lessen, 15.000 puzzels in 53 thema’s, 96 eindspelen, 40 tegenstanders van 400 tot 2400 Elo en PGN-import van je partijen van Chess.com of Lichess. Chessful is gratis met dagelijkse limieten (2 analyses, 3 puzzels en 2 coachhints per dag); Pro kost {P_MONTHLY}/maand of {P_YEARLY}/jaar, allebei met een {TRIAL}, of {P_LIFETIME} eenmalig. Je hebt geen account nodig en de app bevat geen advertenties, analytics of tracking."
@@ -183,7 +183,7 @@ comparison_table:
   competitors: ["Chessful", "Chess.com", "Lichess", "Magnus Trainer", "Chessis"]
   rows:
     - feature: "Analyse werkt offline"
-      values: ["Ja, Stockfish draait op het apparaat", "Nee, analyse in de cloud", "Meestal in de cloud", "Nee, cloud", "Ja, Stockfish op het apparaat"]
+      values: ["Ja, Stockfish draait op het apparaat", "Ja, volgens de productpagina in de App Store", "Op het apparaat of op de server", "Nee, cloud", "Ja, Stockfish op het apparaat"]
     - feature: "Account vereist"
       values: ["Geen account", "Vereist", "Optioneel, maar verwacht", "Inloggen met een eigen account", "Geen account"]
     - feature: "Dagelijkse analyselimiet"
@@ -201,8 +201,8 @@ comparison_table:
     - feature: "Privacy: geen tracking, geen SDK’s van derden"
       values: ["Geen advertenties, analytics, tracking of SDK’s van derden", "Gangbare analytics- en advertentie-SDK’s", "Geen advertenties, minimale analytics", "Tracking van locatie, contactgegevens, identificatiegegevens en gebruik (App Store-label)", "Minimaal, geen advertenties met Pro"]
     - feature: "Platforms"
-      values: ["iPhone + iPad + Mac (universele aankoop)", "Web + iPhone + iPad + Mac + Android", "Web + iPhone + iPad + Android", "iPhone (draait ook op Mac met Apple-chip en Vision Pro)", "Android; niet meer in de Amerikaanse App Store"]
-  footnote: "Positionering van de concurrenten samengevat uit de openbare site en de App Store-pagina van elke app op 13 mei 2026; de cellen van Magnus Trainer over account, privacy en platforms en de platformcel van Chessis zijn op 8 november 2026 opnieuw gecontroleerd. Prijzen en functies veranderen vaak, dus controleer ze voordat je overstapt."
+      values: ["iPhone + iPad + Mac (universele aankoop)", "Web + iPhone + iPad + Mac + Android", "Web + iPhone + iPad + Mac + Android", "iPhone (draait ook op Mac met Apple-chip en Vision Pro)", "Android; niet meer in de Amerikaanse App Store"]
+  footnote: "Positionering van de concurrenten samengevat uit de openbare site en de App Store-pagina van elke app op 13 mei 2026; de cellen van Magnus Trainer over account, privacy en platforms en de platformcel van Chessis zijn op 8 november 2026 opnieuw gecontroleerd, en de cellen van Chess.com en Lichess over offline analyse en de platformcel van Lichess op 23 december 2026. Prijzen en functies veranderen vaak, dus controleer ze voordat je overstapt."
 
 screenshot_captions:
   - alt: "Partijanalyse in Chessful op een iPhone met een nauwkeurigheidsscore en sleutelmomenten"
@@ -280,7 +280,7 @@ enrichment:
   pricing_tiers:
     - "Gratis: de 156 lessen en de uitleg bij fouten, 2 analyses, 3 puzzels en 2 coachhints per dag, de eerste 10 tegenstanders, PGN-import"
     - "Pro: onbeperkt analyseren, puzzels en coachhints, alle 40 tegenstanders, alle 96 eindspelen, volledig openingsrepertoire met oefeningen, wekelijkse vergelijking en zwaktetrends ({P_MONTHLY}/maand of {P_YEARLY}/jaar, allebei met een {TRIAL}, of {P_LIFETIME} levenslang)"
-last_updated: 2026-11-20
+last_updated: 2026-12-23
 ---
 {%- include t.html -%}
 Chessful is een [schaakapp om te trainen en je partijen te analyseren, voor iPhone, iPad en Mac](#features), gemaakt voor spelers die steeds op dezelfde manier verliezen zonder te weten waarom. Als een partij afgelopen is, controleert Stockfish elke zet op je apparaat. Elke fout krijgt een kaart: wat je speelde, wat de beste zet was, een korte uitleg die bij je niveau past en de variant die jouw zet afstraft. Die fouten worden daarna de puzzels van [je dagelijkse training](#how-it-works), en gespreide herhaling brengt de fouten terug die je mist, tot je ze oplost.

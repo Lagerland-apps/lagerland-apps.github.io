@@ -3,8 +3,8 @@ layout: journal
 slug: puppy-and-kitten-vaccination-schedule
 ref: /journal/puppy-and-kitten-vaccination-schedule/
 permalink: /es/journal/puppy-and-kitten-vaccination-schedule/
-translated_from: 2026-10-29
-last_updated: 2026-11-19
+translated_from: 2026-12-23
+last_updated: 2026-12-23
 date: 2026-11-19
 title: "Vacunas del cachorro y del gatito: calendario por semanas, refuerzos y fechas que guardar"
 seo:
@@ -132,6 +132,6 @@ Guarda los propios certificados, no solo notas sobre ellos, sobre todo el de la 
 
 Con los calendarios de arriba, revisa el ajuste de repetición de cada recordatorio de vacuna que guardes. Anual es lo correcto para la leptospirosis o la tos de las perreras. No lo es para la serie de un cachorro o un gatito con 2 a 4 semanas de separación ni para un refuerzo cada 3 años. Pon la fecha que te dio tu veterinario, deja Repetición en Nunca y añade un recordatorio por dosis si es una serie. Un recordatorio salta en la fecha que fijes, así que si una residencia canina quiere los refuerzos puestos unos días antes de la llegada, fíjalo antes. Puedes marcar un recordatorio como Urgente para que supere los modos de concentración, y la lista ordena todo en Atrasado, Hoy, «Esta semana» y «Más tarde».
 
-Con Pawza Pro, el «PDF de visita al veterinario» muestra el estado de las vacunas junto a los medicamentos actuales, el peso y los cuidados recientes, listo para entregar en una clínica nueva. La versión gratuita cubre una mascota, y Pro cuesta {P_MONTHLY@pawza}/mes, {P_YEARLY@pawza}/año o {P_LIFETIME@pawza} de por vida. No hay cuenta de Pawza ni servidor de Pawza: los registros se quedan en tu dispositivo, con sincronización opcional a través de tu propio iCloud. Los motivos están en el artículo [por qué los papeles del veterinario deben quedarse en tu móvil](/journal/vet-paperwork-stays-on-your-phone/){: hreflang="en"} (en inglés).
+Con Pawza Pro, el «PDF de visita al veterinario» muestra el estado de las vacunas junto a los medicamentos actuales, el peso y los cuidados recientes, listo para entregar en una clínica nueva. La versión gratuita cubre una mascota, y Pro cuesta {P_MONTHLY@pawza}/mes, {P_YEARLY@pawza}/año o {P_LIFETIME@pawza} de por vida. No hay cuenta de Pawza ni servidor de Pawza: los registros se quedan en tu dispositivo y, cuando has iniciado sesión en iCloud, se sincronizan a través de tu propio iCloud. Los motivos están en el artículo [por qué los papeles del veterinario deben quedarse en tu móvil](/journal/vet-paperwork-stays-on-your-phone/){: hreflang="en"} (en inglés).
 
 Tu veterinario fija el calendario. Si guardas las fechas de los certificados, podrás responder a «¿cuándo fue la última?» sin una llamada.

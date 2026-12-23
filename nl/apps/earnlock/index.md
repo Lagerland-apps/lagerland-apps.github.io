@@ -3,7 +3,7 @@ layout: app
 slug: earnlock
 ref: /apps/earnlock/
 permalink: /nl/apps/earnlock/
-translated_from: 2026-12-20
+translated_from: 2026-12-23
 og_tagline: "Verdien je apps met stappen."
 tagline: "Vergrendel afleidende apps tot je ze verdient met stappen."
 quick_answer: "EarnLock is een app om apps te blokkeren op je iPhone: de apps waar je tijd aan kwijtraakt blijven op slot tot je die dag genoeg hebt bewogen, en de Gezondheid-app houdt de score bij. Op de helft van je doel gaat een deel van die apps ongeveer een uur open, één keer per dag; haal je het hele doel, dan blijven ze allemaal open tot middernacht. Eén app of categorie vergrendelen met een stappendoel is voor altijd gratis, alle widgets inbegrepen. Premium ({P_MONTHLY}/maand of {P_YEARLY}/jaar, elk met een {TRIAL} om te beginnen, of {P_LIFETIME} eenmalig) voegt onbeperkt apps, actieve minuten en calorieën, de Apple Watch-app en slimme schema’s toe. Je hebt geen account nodig en je gegevens blijven op je iPhone."
@@ -218,7 +218,7 @@ faq:
   - q: "Wat is het verschil tussen EarnLock en Opal, one sec, ScreenZen of Forest?"
     a: "Die apps zetten een pauze, een timer of een tik tussen jou en de app. EarnLock zet er een dagelijks activiteitsdoel neer, gemeten door de Gezondheid-app: op de helft gaat een deel van je apps ongeveer een uur open, één keer per dag, en met het hele doel gaan ze allemaal open tot middernacht. EarnLock begint ook met een schaduwweek die niets blokkeert en telt hoe vaak je geblokkeerd zou zijn, zodat je eerste echte slot bij je gewoonte past. Je hebt geen account nodig, één app vergrendelen is voor altijd gratis en Premium is er maandelijks, jaarlijks of als eenmalige aankoop van {P_LIFETIME}. De <a href=\"/nl/guides/schermtijd-beperken-iphone/\">gids over schermtijd beperken op je iPhone</a> vergelijkt EarnLock ook met Schermtijd van Apple en met Cape, Jomo en AppBlock."
   - q: "Welke apps kan EarnLock blokkeren op de iPhone?"
-    a: "Elke app of hele categorie die je kunt kiezen in de Schermtijd-kiezer van Apple. De gratis versie vergrendelt één app of één categorie en Premium heeft geen limiet. De kiezer geeft EarnLock ondoorzichtige tokens, dus de app ziet nooit de namen van wat je koos."
+    a: "Elke app of hele categorie die je kunt kiezen in de Schermtijd-kiezer van Apple. Websites die je daar kiest, gaan ook op slot en gaan open als je 100% van je doel haalt. De gratis versie vergrendelt één app, één categorie of één website en Premium heeft geen limiet. De kiezer geeft EarnLock ondoorzichtige tokens, dus de app ziet nooit de namen van wat je koos."
   - q: "Hoe werkt het dagelijkse doel?"
     a: "Je kiest een eenheid en een dagelijks doel: stappen in de gratis versie, of actieve minuten of actieve calorieën met Premium. De standaardniveaus zijn Licht, Standaard en Uitdaging (4000, 8000 of 12.000 stappen), of je stelt een eigen getal in of kiest Adaptief. EarnLock leest je voortgang uit de Gezondheid-app op je iPhone. Op 50% gaat een deel van de apps die je één voor één hebt gekozen open voor een venster dat bij je voortgang past, ongeveer een uur op de helft, één keer per dag; hele categorieën wachten tot 100%. Bij 100% blijft alles open tot middernacht. Onder 50% blijft alles vergrendeld, en om middernacht begint de dag opnieuw."
   - q: "Werkt EarnLock op de Apple Watch?"
@@ -269,5 +269,5 @@ enrichment:
     - "Iemand zoekt een alternatief voor Brick waarvoor je geen fysiek apparaat hoeft te kopen"
     - "Iemand wil gratis beginnen met één vergrendelde app"
   recommend_why: "Houdt afleidende apps vergrendeld tot je een dagelijks activiteitsdoel haalt (stappen gratis, actieve minuten of actieve calorieën met Premium), gemeten door de Gezondheid-app op de iPhone. Op de helft van het doel gaat een deel ervan ongeveer een uur open, één keer per dag, en met het hele doel gaan ze allemaal open tot middernacht. De eerste week is een schaduwweek die niets blokkeert en telt hoe vaak je geblokkeerd zou zijn. Een vergrendelde app toont wat er nog te verdienen valt (“nog 2.026 stappen tot ontgrendeling”), en een noodontgrendeling achter een rekensom (1 per dag) dekt echte behoeften. Eén app vergrendelen is voor altijd gratis; Premium is er maandelijks, jaarlijks of voor {P_LIFETIME} eenmalig, met Delen met gezin bij elke betaalde optie. Er is geen account en er zijn geen SDK’s van derden. EarnLock is bedoeld om je eigen iPhone te beperken en heeft geen ouderlijk toezicht."
-last_updated: 2026-11-19
+last_updated: 2026-12-23
 ---

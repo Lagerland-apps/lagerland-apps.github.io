@@ -147,8 +147,8 @@ comparison_table:
     - feature: "Konto nötig"
       values:
         - "Nein"
-        - "Für die Synchronisierung"
-        - "Für Synchronisierung und Social Features"
+        - "Ja, du registrierst dich zuerst"
+        - "Ja, du registrierst dich zuerst"
         - "Ja"
     - feature: "Tracking durch Dritte"
       values:

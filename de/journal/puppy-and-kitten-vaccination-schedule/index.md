@@ -3,8 +3,8 @@ layout: journal
 slug: puppy-and-kitten-vaccination-schedule
 ref: /journal/puppy-and-kitten-vaccination-schedule/
 permalink: /de/journal/puppy-and-kitten-vaccination-schedule/
-translated_from: 2026-10-29
-last_updated: 2026-11-08
+translated_from: 2026-12-23
+last_updated: 2026-12-23
 date: 2026-10-29
 title: "Impfplan für Welpen und Kitten: Was wann fällig ist und welche Daten du aufheben solltest"
 seo:
@@ -121,6 +121,6 @@ Heb die Nachweise selbst auf, nicht nur Notizen dazu, vor allem bei Tollwut. Tie
 
 Prüf bei jeder Impferinnerung die Einstellung unter „Wiederholung“. „Jährlich“ passt zu Leptospirose oder Zwingerhusten. Für eine Grundimmunisierung mit Abständen von wenigen Wochen und für eine Auffrischung im 3-Jahres-Abstand passt es nicht. Stell das Datum ein, das dir die Praxis genannt hat, setz „Wiederholung“ auf „Nie“ und leg für eine Serie pro Impfung eine eigene Erinnerung an. Eine Erinnerung kommt an dem Tag, den du einstellst; will eine Tierpension die Impfung einige Tage vor der Ankunft sehen, stell sie also früher. Du kannst eine Erinnerung als „Zeitkritisch“ markieren, damit sie auch bei aktivem Fokus durchkommt, und die Liste sortiert alles in „Überfällig“, „Heute“, „Diese Woche“ und „Später“.
 
-Mit Pawza Pro zeigt das Tierarztbesuch-PDF den Impfstatus neben aktuellen Medikamenten, Gewicht und den letzten Behandlungen, fertig zum Übergeben an eine neue Praxis. Die kostenlose Version deckt ein Tier ab, und Pro kostet {P_MONTHLY@pawza} im Monat, {P_YEARLY@pawza} im Jahr oder einmalig {P_LIFETIME@pawza}. Es gibt kein Pawza-Konto und keinen Pawza-Server: Die Einträge bleiben auf deinem Gerät, mit optionaler Synchronisierung über dein eigenes iCloud-Konto. Die Gründe stehen in [warum Tierarztunterlagen auf deinem Handy bleiben sollten](/journal/vet-paperwork-stays-on-your-phone/){: hreflang="en"} (auf Englisch).
+Mit Pawza Pro zeigt das Tierarztbesuch-PDF den Impfstatus neben aktuellen Medikamenten, Gewicht und den letzten Behandlungen, fertig zum Übergeben an eine neue Praxis. Die kostenlose Version deckt ein Tier ab, und Pro kostet {P_MONTHLY@pawza} im Monat, {P_YEARLY@pawza} im Jahr oder einmalig {P_LIFETIME@pawza}. Es gibt kein Pawza-Konto und keinen Pawza-Server: Die Einträge bleiben auf deinem Gerät und werden, wenn du bei iCloud angemeldet bist, über deine eigene private iCloud synchronisiert. Die Gründe stehen in [warum Tierarztunterlagen auf deinem Handy bleiben sollten](/journal/vet-paperwork-stays-on-your-phone/){: hreflang="en"} (auf Englisch).
 
 Den Impfplan legt deine Tierarztpraxis fest. Wenn du die Daten von den Nachweisen aufhebst, beantwortest du „Wann war die letzte?“ ohne Anruf.

@@ -148,8 +148,8 @@ comparison_table:
     - feature: "Cuenta obligatoria"
       values:
         - "No"
-        - "Para sincronizar"
-        - "Para sincronizar y para lo social"
+        - "Sí, hay que registrarse primero"
+        - "Sí, hay que registrarse primero"
         - "Sí"
     - feature: "Rastreo de terceros"
       values:

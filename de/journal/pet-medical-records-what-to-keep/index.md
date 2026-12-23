@@ -3,8 +3,8 @@ layout: journal
 slug: pet-medical-records-what-to-keep
 ref: /journal/pet-medical-records-what-to-keep/
 permalink: /de/journal/pet-medical-records-what-to-keep/
-translated_from: 2026-11-08
-last_updated: 2026-11-08
+translated_from: 2026-12-23
+last_updated: 2026-12-23
 date: 2026-10-29
 title: "Impfpass, Heimtierausweis und Tierarztunterlagen: was in die Gesundheitsakte deines Tieres gehört"
 seo:
@@ -116,7 +116,7 @@ Drittens muss sie die Frage direkt beantworten. „Nächste Fälligkeit“ nütz
 
 Viertens muss sie das Original behalten. Eine strukturierte Akte, die ihr Quelldokument verloren hat, kann keinen Streit mit einer Pension oder einer Versicherung klären. Behalte beides: die ausgelesenen Felder und den Scan, aus dem sie stammen.
 
-[Pawza](/de/apps/pawza/) ist unser Versuch einer Akte, die alle vier erfüllt. Du fotografierst ein Tierarztdokument, und Apple Vision liest den Text auf deinem Gerät. Mit Pawza Pro ab iOS 26 auf einem Gerät, das Apple Intelligence unterstützt, macht ein Modell auf dem Gerät daraus Felder (Besuchsdatum, Tierarzt und Praxis, Impfungen, Medikamente, Diagnosen, Gewicht, nächste Fälligkeit), die du prüfst und korrigierst, bevor etwas gespeichert wird. Jeder Eintrag nimmt bis zu 10 Fotos oder PDFs auf, das Original liegt also neben den Feldern. Pawza zeigt das Gewicht als Verlauf und kann dich an dem Tag erinnern, an dem eine Impfung fällig ist. Die kostenlose Notfallkarte zeigt Allergien, aktuelle Medikamente, Versicherung und Mikrochip-Daten auf einem Bildschirm, mit einer Anruftaste für deine Praxis, die Tierklinik und einen Ersatzkontakt, und sie funktioniert offline. Mit Pro fasst das Tierarztbesuch-PDF Medikamente, Futter, Impfungen, Gewicht, Symptome und die letzte Pflege in einem Dokument zusammen. Es gibt kein Pawza-Konto und keinen Pawza-Server; die Einträge bleiben auf dem Gerät, mit optionaler Synchronisierung über dein eigenes iCloud-Konto. Unsere [Transparenzseite](/de/transparency/) listet für jede App, was sie angibt, Feld für Feld.
+[Pawza](/de/apps/pawza/) ist unser Versuch einer Akte, die alle vier erfüllt. Du fotografierst ein Tierarztdokument, und Apple Vision liest den Text auf deinem Gerät. Mit Pawza Pro ab iOS 26 auf einem Gerät, das Apple Intelligence unterstützt, macht ein Modell auf dem Gerät daraus Felder (Besuchsdatum, Tierarzt und Praxis, Impfungen, Medikamente, Diagnosen, Gewicht, nächste Fälligkeit), die du prüfst und korrigierst, bevor etwas gespeichert wird. Jeder Eintrag nimmt bis zu 10 Fotos oder PDFs auf, das Original liegt also neben den Feldern. Pawza zeigt das Gewicht als Verlauf und kann dich an dem Tag erinnern, an dem eine Impfung fällig ist. Die kostenlose Notfallkarte zeigt Allergien, aktuelle Medikamente, Versicherung und Mikrochip-Daten auf einem Bildschirm, mit einer Anruftaste für deine Praxis, die Tierklinik und einen Ersatzkontakt, und sie funktioniert offline. Mit Pro fasst das Tierarztbesuch-PDF Medikamente, Futter, Impfungen, Gewicht, Symptome und die letzte Pflege in einem Dokument zusammen. Es gibt kein Pawza-Konto und keinen Pawza-Server; die Einträge bleiben auf dem Gerät und werden, wenn du bei iCloud angemeldet bist, über deine eigene private iCloud synchronisiert. Unsere [Transparenzseite](/de/transparency/) listet für jede App, was sie angibt, Feld für Feld.
 
 Pawza hat Grenzen. Die App gibt es nur für iPhone und iPad. Das automatische Ausfüllen mit Apple Intelligence braucht Pro und iOS 26 oder neuer auf einem geeigneten Gerät; überall sonst bekommst du die Texterkennung auf dem Gerät und füllst die Felder selbst aus. Auch das Tierarztbesuch-PDF gehört zu Pro. Kostenlos ist Pawza für ein Tier. Pro kostet {P_MONTHLY@pawza} im Monat, {P_YEARLY@pawza} im Jahr oder einmalig {P_LIFETIME@pawza}. Beide Abos kannst du zuerst {TRIAL@pawza}, und jedes Pro-Angebot unterstützt die Familienfreigabe.
 

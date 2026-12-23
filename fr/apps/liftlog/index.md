@@ -149,8 +149,8 @@ comparison_table:
     - feature: "Compte obligatoire"
       values:
         - "Non"
-        - "Pour la synchronisation"
-        - "Pour la synchronisation et le social"
+        - "Oui, inscription d’abord"
+        - "Oui, inscription d’abord"
         - "Oui"
     - feature: "Suivi par des tiers"
       values:

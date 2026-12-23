@@ -36,7 +36,7 @@ faq:
 mentioned_apps:
   - pawza
 read_time: "7 min read"
-last_updated: 2026-10-29
+last_updated: 2026-12-23
 ---
 
 There are three sets of guidelines behind almost every small-animal vaccination schedule: the [AAHA canine guidelines](https://www.aaha.org/globalassets/02-guidelines/2022-aaha-canine-vaccination-guidelines/resources/2022-aaha-canine-vaccinations-guidelines.pdf) (2022, updated in 2024), the [AAHA/AAFP feline guidelines](https://www.aaha.org/globalassets/02-guidelines/feline-vaccination-guidlines/resource-center/2020-aahaa-afp-feline-vaccination-guidelines.pdf) (2020), both written for North America, and the [WSAVA guidelines](https://wsava.org/wp-content/uploads/2024/05/2024-Guidelines-for-the-Vaccination-of-Dogs-and-Cats.pdf) (2024), written for vets worldwide. They are guidance for vets, not a calendar to follow without one. Your vet adjusts for the animal, the products in stock and local disease, and rabies is set by law. The tables below are what the guidelines say.
@@ -111,6 +111,6 @@ Keep the certificates themselves, not just notes of them, especially for rabies.
 
 Given the schedules above, check the repeat setting on every vaccine reminder you keep. Yearly is right for leptospirosis or kennel cough. It is wrong for a puppy or kitten series 2 to 4 weeks apart and for a 3-year booster. Set the date your vet gave you and Repeats to Never, and add one reminder per dose for a series. A reminder fires on the date you set, so if a kennel wants boosters given some days before arrival, set it earlier. You can mark a reminder Time-sensitive so it breaks through Focus, and the list sorts everything into Overdue, Today, This week, and Later.
 
-With Pawza Pro, the Vet Visit PDF shows vaccination status next to current medications, weight, and recent care, ready to hand to a new clinic. The free version covers one pet, and Pro is {P_MONTHLY@pawza}/month, {P_YEARLY@pawza}/year, or {P_LIFETIME@pawza} once. There is no Pawza account and no Pawza server: records stay on your device, with optional sync through your own iCloud. The reasons are in [why vet paperwork should stay on your phone](/journal/vet-paperwork-stays-on-your-phone/).
+With Pawza Pro, the Vet Visit PDF shows vaccination status next to current medications, weight, and recent care, ready to hand to a new clinic. The free version covers one pet, and Pro is {P_MONTHLY@pawza}/month, {P_YEARLY@pawza}/year, or {P_LIFETIME@pawza} once. There is no Pawza account and no Pawza server: records stay on your device and, when you're signed in to iCloud, sync through your own iCloud. The reasons are in [why vet paperwork should stay on your phone](/journal/vet-paperwork-stays-on-your-phone/).
 
 Your vet sets the schedule. If you keep the dates from the certificates, you can answer "when was the last one?" without a phone call.

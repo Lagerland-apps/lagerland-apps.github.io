@@ -3,7 +3,7 @@ layout: app
 slug: earnlock
 ref: /apps/earnlock/
 permalink: /pt-br/apps/earnlock/
-translated_from: 2026-12-03
+translated_from: 2026-12-23
 og_tagline: "Ande para conquistar seus apps."
 tagline: "Bloqueie os apps que distraem até conquistá-los com passos."
 quick_answer: "O EarnLock é um app para bloquear o Instagram e outros apps que você escolher no iPhone. Eles continuam bloqueados até você se mexer o bastante no dia, e o app Saúde da Apple faz a contagem: na metade da meta, alguns abrem por cerca de uma hora, uma vez por dia; com a meta completa, todos ficam abertos até a meia-noite. Bloquear um app ou uma categoria com meta de passos é grátis para sempre, com todos os widgets. O Premium ({P_MONTHLY}/mês ou {P_YEARLY}/ano, cada um com {TRIAL}, ou {P_LIFETIME} uma única vez) acrescenta apps ilimitados, minutos ativos e calorias ativas, o app para Apple Watch e as programações inteligentes. Não há conta, e seus dados ficam no iPhone."
@@ -215,7 +215,7 @@ faq:
   - q: "Qual é a diferença entre o EarnLock e o Opal, o one sec, o ScreenZen ou o Forest?"
     a: "Esses apps colocam uma pausa, um cronômetro ou um toque entre você e o app. O EarnLock coloca ali uma meta diária de atividade, medida pelo app Saúde da Apple: na metade do caminho, alguns dos seus apps abrem por cerca de uma hora, uma vez por dia, e a meta completa abre todos até a meia-noite. Ele também começa com uma semana sombra, que não bloqueia nada e conta quantas vezes você teria perdido o acesso, para o primeiro bloqueio de verdade combinar com o seu hábito. Não precisa de conta, bloquear um app é grátis para sempre e o Premium pode ser mensal, anual ou uma compra única de {P_LIFETIME}. O guia sobre <a href=\"/pt-br/guides/limitar-tempo-de-uso-iphone/\">como limitar o tempo de uso no iPhone</a> mostra o que o próprio iPhone já faz e compara esses apps um a um."
   - q: "Quais apps o EarnLock consegue bloquear no iPhone?"
-    a: "Qualquer app ou categoria inteira que você possa escolher no seletor do Tempo de Uso da Apple. O plano grátis bloqueia um app ou uma categoria, e o Premium não tem limite. O seletor entrega ao EarnLock identificadores opacos, então o app nunca vê os nomes do que você escolheu."
+    a: "Qualquer app ou categoria inteira que você possa escolher no seletor do Tempo de Uso da Apple. Os sites que você escolher ali também são bloqueados e abrem quando você chega a 100% da meta. O plano grátis bloqueia um app, uma categoria ou um site, e o Premium não tem limite. O seletor entrega ao EarnLock identificadores opacos, então o app nunca vê os nomes do que você escolheu."
   - q: "Como funciona a meta diária para diminuir o tempo de tela?"
     a: "Você escolhe a unidade e a meta do dia: passos no plano grátis, ou minutos ativos ou calorias ativas com o Premium. As opções prontas são Leve, Padrão e Desafio (4.000, 8.000 ou 12.000 passos), ou você define um número seu ou escolhe Adaptativo. O EarnLock lê o progresso no app Saúde, no seu iPhone. Aos 50%, uma parte dos apps que você escolheu um a um abre por uma janela proporcional ao progresso, cerca de uma hora na metade, uma vez por dia; categorias inteiras esperam os 100%. Aos 100%, tudo fica aberto até a meia-noite. Abaixo de 50%, tudo continua bloqueado, e o dia zera à meia-noite."
   - q: "O EarnLock funciona no Apple Watch?"

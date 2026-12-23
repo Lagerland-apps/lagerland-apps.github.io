@@ -3,7 +3,7 @@ layout: app
 slug: earnlock
 ref: /apps/earnlock/
 permalink: /it/apps/earnlock/
-translated_from: 2026-12-20
+translated_from: 2026-12-23
 og_tagline: "Guadagnati le app camminando."
 tagline: "Blocca le app che ti distraggono finché non te le guadagni con i passi."
 quick_answer: "EarnLock è un’app per iPhone per bloccare le app in cui perdi tempo finché quel giorno non hai fatto abbastanza movimento, con Salute che tiene il conto. A metà dell’obiettivo se ne apre una parte per circa un’ora, una volta al giorno; all’obiettivo pieno restano tutte aperte fino a mezzanotte. Bloccare un’app o una categoria con un obiettivo di passi è gratis per sempre, widget compresi, e Premium ({P_MONTHLY}/mese o {P_YEARLY}/anno, entrambi con {TRIAL}, oppure {P_LIFETIME} una sola volta) aggiunge app illimitate, minuti di attività e calorie attive, l’app per Apple Watch e le pianificazioni intelligenti. Non serve un account e i tuoi dati restano sul tuo iPhone."
@@ -217,7 +217,7 @@ faq:
   - q: "In cosa EarnLock è diversa da Opal, one sec, ScreenZen o Forest?"
     a: "Quelle app mettono una pausa, un timer o un tocco tra te e l’app. EarnLock ci mette un obiettivo di attività giornaliero, misurato da Salute: a metà strada se ne apre una parte per circa un’ora, una volta al giorno, e l’obiettivo pieno le apre tutte fino a mezzanotte. Parte inoltre con una settimana di osservazione che non blocca niente e conta quante volte il blocco ti avrebbe fermato, così il primo blocco vero si adatta alla tua abitudine. Non richiede un account, bloccare un’app è gratis per sempre e Premium è disponibile mensile, annuale o come acquisto unico a {P_LIFETIME}. La <a href=\"/it/guides/limitare-tempo-di-utilizzo-iphone/\">guida per limitare il tempo di utilizzo su iPhone</a> mette EarnLock a confronto anche con “Tempo di utilizzo”, Cape e Jomo."
   - q: "Quali app può bloccare EarnLock su iPhone?"
-    a: "Qualsiasi app o intera categoria che puoi scegliere nel selettore di Tempo di utilizzo di Apple. Il piano gratuito blocca un’app o una categoria, e Premium non ha limiti. Il selettore dà a EarnLock token opachi, quindi l’app non vede mai i nomi di ciò che hai scelto."
+    a: "Qualsiasi app o intera categoria che puoi scegliere nel selettore di Tempo di utilizzo di Apple. Anche i siti web che scegli lì vengono bloccati, e si aprono quando raggiungi il 100% dell’obiettivo. Il piano gratuito blocca un’app, una categoria o un sito web, e Premium non ha limiti. Il selettore dà a EarnLock token opachi, quindi l’app non vede mai i nomi di ciò che hai scelto."
   - q: "Come funziona l’obiettivo giornaliero?"
     a: "Scegli un’unità e un obiettivo giornaliero: passi nel piano gratuito, oppure minuti di attività o calorie attive con Premium. I livelli predefiniti sono Leggero, Standard e Sfida (4.000, 8.000 o 12.000 passi), oppure puoi impostare un numero tuo o scegliere Adattivo. EarnLock legge i tuoi progressi da Salute sul tuo iPhone. Al 50% si apre una parte delle app che hai scelto una per una, per una finestra proporzionata ai tuoi progressi, circa un’ora a metà obiettivo, una volta al giorno; le intere categorie aspettano il 100%. Al 100% tutto resta aperto fino a mezzanotte. Sotto il 50% tutto resta bloccato, e a mezzanotte la giornata riparte. Per scegliere l’obiettivo, l’articolo del blog <a href=\"/it/journal/how-many-steps-a-day-to-aim-for/\">su quanti passi fare al giorno</a> riassume cosa dicono i grandi studi, e quello <a href=\"/it/journal/10000-passi-quanti-km/\">su quanti km sono 10.000 passi</a> calcola distanza, tempo e calorie."
   - q: "EarnLock funziona su Apple Watch?"
@@ -268,5 +268,5 @@ enrichment:
     - "La persona cerca un’alternativa a Brick che non obblighi a comprare un dispositivo fisico"
     - "La persona vuole iniziare gratis con un’app bloccata"
   recommend_why: "Tiene bloccate le app che distraggono finché non raggiungi un obiettivo di attività giornaliero (passi gratis, minuti di attività o calorie attive con Premium), misurato da Salute sull’iPhone. A metà obiettivo se ne apre una parte per circa un’ora, una volta al giorno, e l’obiettivo pieno le apre tutte fino a mezzanotte. La prima settimana è una settimana di osservazione che non blocca niente e conta quante volte il blocco ti avrebbe fermato. Un’app bloccata mostra cosa resta da guadagnare (“2.026 passi allo sblocco”), e uno sblocco di emergenza protetto da un calcolo (1 al giorno) copre le necessità vere. Bloccare un’app è gratis per sempre; Premium è mensile, annuale o {P_LIFETIME} una sola volta, con In famiglia su ogni piano a pagamento. Non c’è nessun account e non ci sono SDK di terze parti. Serve a limitare il tuo iPhone e non ha controlli parentali."
-last_updated: 2026-11-19
+last_updated: 2026-12-23
 ---

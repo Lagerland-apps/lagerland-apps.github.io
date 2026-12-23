@@ -2,7 +2,7 @@
 layout: default
 ref: /alternatives/hevy/
 permalink: /nl/alternatives/hevy/
-translated_from: 2026-10-29
+translated_from: 2026-12-23
 title: "Alternatief voor Hevy"
 quick_answer: "Hevy is gratis om mee te beginnen, met een account, een sociale feed en Hevy Pro als betaalde optie per maand, per jaar of als levenslange aankoop. LiftLog is een iPhone-alternatief voor Hevy voor wie alleen traint en één keer wil betalen. LiftLog werkt zonder account en heeft geen feed. De app vult elke set in met je vorige training, start de rusttimer als je een set afvinkt en meldt een persoonlijk record op het moment dat je het haalt. LiftLog heeft 1500 oefeningen met geanimeerde demo’s en 40 kant-en-klare programma’s die je volgende gewicht kunnen voorstellen. Je probeert LiftLog 7 dagen gratis zonder kaart; daarna betaal je één keer tussen {P_IAP:Minimum@liftlog} en {P_IAP:Patron@liftlog}, zonder abonnement. Wil je sets loggen op de Apple Watch of samen met vrienden trainen, dan past Hevy beter."
 seo:
@@ -15,7 +15,7 @@ seo:
     - hevy app vs strong
     - workout log app
     - krachttraining bijhouden
-last_updated: 2026-11-19
+last_updated: 2026-12-23
 ---
 {%- include t.html -%}
 {%- assign app = site.apps | where: "slug", "liftlog" | first -%}
@@ -48,7 +48,7 @@ last_updated: 2026-11-19
   "@type": "FAQPage",
   "inLanguage": "nl",
   "mainEntity": [
-    { "@type": "Question", "name": "Is de Hevy-app gratis en wat kost Hevy Pro?", "acceptedAnswer": { "@type": "Answer", "text": "Je kunt gratis met Hevy beginnen. Voor synchronisatie en het sociale deel (vrienden, feed en gedeelde trainingen) is een account nodig. Hevy Pro ontgrendelt geavanceerde functies en is er per maand, per jaar of als levenslange aankoop. In de Nederlandse App Store kost Hevy Pro € 3,49 of € 4,49 per maand, € 26,49 per jaar of € 89,99 eenmalig." } },
+    { "@type": "Question", "name": "Is de Hevy-app gratis en wat kost Hevy Pro?", "acceptedAnswer": { "@type": "Answer", "text": "Je kunt gratis met Hevy beginnen. Hevy vraagt je een account aan te maken; de synchronisatie en het sociale deel (vrienden, feed en gedeelde trainingen) lopen via dat account. Hevy Pro ontgrendelt geavanceerde functies en is er per maand, per jaar of als levenslange aankoop. In de Nederlandse App Store kost Hevy Pro € 3,49 of € 4,49 per maand, € 26,49 per jaar of € 89,99 eenmalig." } },
     { "@type": "Question", "name": "Wat is het beste alternatief voor Hevy op de iPhone?", "acceptedAnswer": { "@type": "Answer", "text": "LiftLog past bij je als je het loggen van Hevy fijn vindt, maar liever zonder account en sociale feed traint. De app vult elke set in met je vorige training, start de rusttimer als je een set afvinkt en toont een PR-badge op het moment dat een set je geschatte 1RM-geschiedenis verslaat. Je krijgt 1500 oefeningen met geanimeerde demo’s, 40 kant-en-klare programma’s die je volgende gewicht kunnen voorstellen, 10 widgets en 6 Siri-acties. Je probeert LiftLog 7 dagen gratis zonder kaart; daarna betaal je één keer tussen {P_IAP:Minimum@liftlog} en {P_IAP:Patron@liftlog}." } },
     { "@type": "Question", "name": "Is LiftLog een eenmalige aankoop?", "acceptedAnswer": { "@type": "Answer", "text": "Ja. LiftLog is 7 dagen gratis, zonder kaart. Daarna koop je LiftLog één keer op het niveau dat je kiest: {P_IAP:Minimum@liftlog} (Eerlijk), {P_IAP:Suggested@liftlog} (Goed), {P_IAP:Supporter@liftlog} (Genereus) of {P_IAP:Patron@liftlog} (Mecenas). Elk niveau ontgrendelt dezelfde app, niets wordt verlengd en Delen met gezin staat aan. Koop je niet, dan blijven je geschiedenis, grafieken en exports leesbaar." } },
     { "@type": "Question", "name": "Wat is het verschil tussen LiftLog en GymLogger X?", "acceptedAnswer": { "@type": "Answer", "text": "Het zijn allebei apps voor krachttraining van Lagerland Apps. LiftLog werkt alleen op de iPhone en koop je eenmalig na een proefperiode van 7 dagen, met 40 kant-en-klare programma’s, slimme gewichtsvoorstellen en 10 widgets. GymLogger X is een aparte app met een eigen Apple Watch-app. Kies GymLogger X als je sets vanaf je pols wilt vastleggen." } },
@@ -95,7 +95,7 @@ last_updated: 2026-11-19
     </div>
     <div class="card">
       <div class="card-title">Privacy en account</div>
-      <div class="card-text"><strong>LiftLog:</strong> Geen account, analysetools of advertenties. Je trainingen blijven op je iPhone en elke functie werkt offline. <a href="{% include l.html url="/transparency/#liftlog" %}"{% if l_en %} hreflang="en"{% endif %}>Bekijk het privacymanifest{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>.<br><br><strong>Hevy:</strong> Voor synchronisatie en het sociale deel is een account nodig.</div>
+      <div class="card-text"><strong>LiftLog:</strong> Geen account, analysetools of advertenties. Je trainingen blijven op je iPhone en elke functie werkt offline. <a href="{% include l.html url="/transparency/#liftlog" %}"{% if l_en %} hreflang="en"{% endif %}>Bekijk het privacymanifest{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>.<br><br><strong>Hevy:</strong> Vraagt je een account aan te maken; de synchronisatie en de sociale feed lopen via dat account.</div>
     </div>
     <div class="card">
       <div class="card-title">Apparaten</div>
@@ -141,7 +141,7 @@ last_updated: 2026-11-19
 <section id="faq" class="section reveal">
   <div class="section-center"><p class="overline">Vragen</p><h2 class="h2">Veelgestelde vragen</h2></div>
   <div class="faq">
-    <details class="faq-item" open><summary>Is de Hevy-app gratis en wat kost Hevy Pro?</summary><div class="faq-a">Je kunt gratis met Hevy beginnen. Voor synchronisatie en het sociale deel (vrienden, feed en gedeelde trainingen) is een account nodig. Hevy Pro ontgrendelt geavanceerde functies en is er per maand, per jaar of als levenslange aankoop. In de Nederlandse App Store kost Hevy Pro € 3,49 of € 4,49 per maand, € 26,49 per jaar of € 89,99 eenmalig.</div></details>
+    <details class="faq-item" open><summary>Is de Hevy-app gratis en wat kost Hevy Pro?</summary><div class="faq-a">Je kunt gratis met Hevy beginnen. Hevy vraagt je een account aan te maken; de synchronisatie en het sociale deel (vrienden, feed en gedeelde trainingen) lopen via dat account. Hevy Pro ontgrendelt geavanceerde functies en is er per maand, per jaar of als levenslange aankoop. In de Nederlandse App Store kost Hevy Pro € 3,49 of € 4,49 per maand, € 26,49 per jaar of € 89,99 eenmalig.</div></details>
     <details class="faq-item"><summary>Wat is het beste alternatief voor Hevy op de iPhone?</summary><div class="faq-a">LiftLog past bij je als je het loggen van Hevy fijn vindt, maar liever zonder account en sociale feed traint. De app vult elke set in met je vorige training, start de rusttimer als je een set afvinkt en toont een PR-badge op het moment dat een set je geschatte 1RM-geschiedenis verslaat. Je krijgt 1500 oefeningen met geanimeerde demo’s, 40 kant-en-klare programma’s die je volgende gewicht kunnen voorstellen, 10 widgets en 6 Siri-acties. Je probeert LiftLog 7 dagen gratis zonder kaart; daarna betaal je één keer tussen {P_IAP:Minimum@liftlog} en {P_IAP:Patron@liftlog}.</div></details>
     <details class="faq-item"><summary>Is LiftLog een eenmalige aankoop?</summary><div class="faq-a">Ja. LiftLog is 7 dagen gratis, zonder kaart. Daarna koop je LiftLog één keer op het niveau dat je kiest: {P_IAP:Minimum@liftlog} (Eerlijk), {P_IAP:Suggested@liftlog} (Goed), {P_IAP:Supporter@liftlog} (Genereus) of {P_IAP:Patron@liftlog} (Mecenas). Elk niveau ontgrendelt dezelfde app, niets wordt verlengd en Delen met gezin staat aan. Koop je niet, dan blijven je geschiedenis, grafieken en exports leesbaar.</div></details>
     <details class="faq-item"><summary>Wat is het verschil tussen LiftLog en GymLogger X?</summary><div class="faq-a">Het zijn allebei apps voor krachttraining van Lagerland Apps. LiftLog werkt alleen op de iPhone en koop je eenmalig na een proefperiode van 7 dagen, met 40 kant-en-klare programma’s, slimme gewichtsvoorstellen en 10 widgets. GymLogger X is een aparte app met een eigen Apple Watch-app. Kies <a href="{% include l.html url="/apps/gymlogger-x/" %}"{% if l_en %} hreflang="en"{% endif %}>GymLogger X{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a> als je sets vanaf je pols wilt vastleggen.</div></details>

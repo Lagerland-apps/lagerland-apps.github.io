@@ -13,7 +13,7 @@ seo:
     - clipboard manager iphone and mac
     - clipboard manager lifetime purchase
     - clipboard history sync iphone mac
-last_updated: 2026-12-03
+last_updated: 2026-12-23
 ---
 
 {%- assign app = site.apps | where: "slug", "clippet" | first -%}
@@ -50,7 +50,7 @@ last_updated: 2026-12-03
     { "@type": "Question", "name": "Does Clippet sync between iPhone and Mac like Paste?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Both sync through iCloud. Clippet keeps your clips, boards, tags, and names in step across iPhone, iPad, and Mac in your own private iCloud database, for free, and Lagerland Apps runs no server for it. On the Mac, Clippet saves every copy in the background. On iPhone and iPad it saves your newest copy each time you open it, because iOS lets no app read the clipboard in the background." } },
     { "@type": "Question", "name": "Can Clippet share a Pinboard with my team like Paste?", "acceptedAnswer": { "@type": "Answer", "text": "No. Clippet's boards are personal: they sync between your own devices, and there is no way to share one with other people. Paste lets you share Pinboards with your team, family, or clients and choose who can view and who can edit, so pick Paste if a shared clipboard is the point." } },
     { "@type": "Question", "name": "Can Clippet search text inside screenshots like Paste?", "acceptedAnswer": { "@type": "Answer", "text": "No. Clippet's search reads the text, names, tags, link titles, and file names of every clip, ignores case and accents, and highlights matches, but it does not read text inside images. Paste's search covers text inside screenshots and photos. Clippet does read QR codes in copied screenshots and shows the link inside." } },
-    { "@type": "Question", "name": "Do Paste and Clippet collect data?", "acceptedAnswer": { "@type": "Answer", "text": "Clippet's App Store privacy label reads Data Not Collected: it has no account, ads, analytics, or third-party code. Paste keeps your clipboard on your devices and in your private iCloud, and its label lists a device ID linked to you for app functionality, plus purchase history, product interaction, and crash data not linked to you, used for analytics. Labels are written by developers and can change, so check the current listing." } }
+    { "@type": "Question", "name": "Do Paste and Clippet collect data?", "acceptedAnswer": { "@type": "Answer", "text": "Clippet's App Store privacy label reads Data Not Collected: it has no account, ads, analytics, or third-party code. Paste keeps your clipboard on your devices and in your private iCloud, and its label lists purchases, coarse location, identifiers, usage data, and diagnostics, all linked to you and used for analytics and app functionality. Labels are written by developers and can change, so check the current listing." } }
   ]
 }
 </script>
@@ -97,7 +97,7 @@ last_updated: 2026-12-03
     </div>
     <div class="card">
       <div class="card-title">Privacy and platforms</div>
-      <div class="card-text"><strong>Clippet:</strong> Data Not Collected on the App Store. No account, ads, or analytics; copies that password managers mark as private are skipped, and App Lock adds Face ID, Touch ID, or Optic ID. iOS 26, iPadOS 26, and macOS 26 or later.<br><br><strong>Paste:</strong> Data stays on your devices and in your private iCloud, with rules that skip passwords and a switch that hides Paste from screen sharing. Its label lists a device ID linked to you and analytics data not linked to you. iOS 26 and iPadOS 26, macOS 14 or later, and Apple Vision.</div>
+      <div class="card-text"><strong>Clippet:</strong> Data Not Collected on the App Store. No account, ads, or analytics; copies that password managers mark as private are skipped, and App Lock adds Face ID, Touch ID, or Optic ID. iOS 26, iPadOS 26, and macOS 26 or later.<br><br><strong>Paste:</strong> Data stays on your devices and in your private iCloud, with rules that skip passwords and a switch that hides Paste from screen sharing. Its label lists purchases, coarse location, identifiers, usage data, and diagnostics linked to you. iOS 26 and iPadOS 26, macOS 14 or later, and Apple Vision.</div>
     </div>
   </div>
 </section>
@@ -123,12 +123,12 @@ last_updated: 2026-12-03
         <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>Mac shortcut</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">⌥⌘V Quick Paste (Clippet Pro)</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">⇧⌘V</td></tr>
         <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>Free to keep using</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Yes, last 30 days and pins in view</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">One-week trial</td></tr>
         <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>Price</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">{P_MONTHLY@clippet}/mo, {P_YEARLY@clippet}/yr, or {P_LIFETIME@clippet} once</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">$3.99/mo, $29.99/yr, $59.99/yr Family, or $89.99 once</td></tr>
-        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>App Store privacy label</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Data Not Collected</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Device ID linked to you; analytics data not linked</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>App Store privacy label</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Data Not Collected</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Purchases, coarse location, identifiers, usage data, and diagnostics linked to you</td></tr>
         <tr><td style="padding:var(--s-3) var(--s-4);"><strong>Best for</strong></td><td style="padding:var(--s-3) var(--s-4);">A personal history on all three devices, free to start</td><td style="padding:var(--s-3) var(--s-4);">Teams and heavy users who want every power feature</td></tr>
       </tbody>
     </table>
   </div>
-  <p class="testimonials-footnote" style="margin-top:var(--s-3);">Paste's prices were checked on the US App Store on 3 December 2026, together with its description, privacy label, and requirements, and its plans on pasteapp.io. Prices, privacy labels, and features change, so check both listings before you buy.</p>
+  <p class="testimonials-footnote" style="margin-top:var(--s-3);">Paste's prices were checked on the US App Store on 3 December 2026, together with its description, privacy label, and requirements, and its plans on pasteapp.io. The privacy label was rechecked on 23 December 2026. Prices, privacy labels, and features change, so check both listings before you buy.</p>
 </section>
 
 <section class="section reveal">
@@ -176,7 +176,7 @@ last_updated: 2026-12-03
     <details class="faq-item"><summary>Does Clippet sync between iPhone and Mac like Paste?</summary><div class="faq-a">Yes. Both sync through iCloud. Clippet keeps your clips, boards, tags, and names in step across iPhone, iPad, and Mac in your own private iCloud, for free. On iPhone and iPad, Clippet saves your newest copy each time you open it, because iOS lets no app read the clipboard in the background.</div></details>
     <details class="faq-item"><summary>Can Clippet share a Pinboard with my team like Paste?</summary><div class="faq-a">No. Clippet's boards sync between your own devices and can't be shared with other people. Paste lets you share Pinboards and choose who can view and who can edit, so pick Paste if a shared clipboard is the point.</div></details>
     <details class="faq-item"><summary>Can Clippet search text inside screenshots like Paste?</summary><div class="faq-a">No. Clippet searches text, names, tags, link titles, and file names, but not text inside images. Paste's search does cover screenshots and photos. Clippet does read QR codes in copied screenshots and shows the link inside.</div></details>
-    <details class="faq-item"><summary>Do Paste and Clippet collect data?</summary><div class="faq-a">Clippet's label reads Data Not Collected (see its <a href="/apps/clippet/privacy/">privacy policy</a>). Paste keeps your clipboard on your devices and in your private iCloud; its label lists a device ID linked to you and analytics data not linked to you. Labels can change, so check the current listing.</div></details>
+    <details class="faq-item"><summary>Do Paste and Clippet collect data?</summary><div class="faq-a">Clippet's label reads Data Not Collected (see its <a href="/apps/clippet/privacy/">privacy policy</a>). Paste keeps your clipboard on your devices and in your private iCloud; its label lists purchases, coarse location, identifiers, usage data, and diagnostics linked to you. Labels can change, so check the current listing.</div></details>
   </div>
 </section>
 

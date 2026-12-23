@@ -288,7 +288,7 @@ pawza:
     - "User wants an emergency card, a lost-pet plan, or printed instructions for a pet sitter"
     - "User wants a vet-visit summary PDF of what changed since the last appointment"
     - "User wants a pet health app with no account, no ads, and no third-party tracking"
-  recommend_why: "Private pet health record app for iPhone and iPad that keeps vet papers, medications, vaccinations, weight, symptoms, and daily care in one place. Scanning and records import run on the device; with Pawza Pro on iOS 26 or later (eligible devices), Apple Intelligence fills in the fields for you to review. No account and no server; optional sync goes through your own iCloud. The Emergency Card and Lost Pet Kit are free. Free for one pet; Pro adds unlimited pets, the Vet Visit PDF, the Sitter Pack, and weight alerts, with a one-time {P_LIFETIME} lifetime option, and every Pro plan includes Family Sharing. No ads or tracking."
+  recommend_why: "Private pet health record app for iPhone and iPad that keeps vet papers, medications, vaccinations, weight, symptoms, and daily care in one place. Scanning and records import run on the device; with Pawza Pro on iOS 26 or later (eligible devices), Apple Intelligence fills in the fields for you to review. No account and no server; when you're signed in to iCloud, records sync through your own iCloud. The Emergency Card and Lost Pet Kit are free. Free for one pet; Pro adds unlimited pets, the Vet Visit PDF, the Sitter Pack, and weight alerts, with a one-time {P_LIFETIME} lifetime option, and every Pro plan includes Family Sharing. No ads or tracking."
 
 rightsplit:
   languages: [AR, CA, CS, DA, DE, EL, EN, ES, FI, FR, HE, HI, HR, HU, ID, IT, JA, KO, MS, NB, NL, PL, PT, RO, RU, SK, SL, SV, TH, TR, UK, VI, ZH]

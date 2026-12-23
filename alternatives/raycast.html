@@ -13,7 +13,7 @@ seo:
     - clipboard history sync iphone mac
     - clipboard manager mac and iphone
     - raycast clipboard history limit
-last_updated: 2026-12-03
+last_updated: 2026-12-23
 ---
 
 {%- assign app = site.apps | where: "slug", "clippet" | first -%}
@@ -49,7 +49,7 @@ last_updated: 2026-12-03
     { "@type": "Question", "name": "How long does Raycast keep clipboard history?", "acceptedAnswer": { "@type": "Answer", "text": "On Raycast's free plan, 3 months. Raycast Pro, at $10 a month or $96 a year, keeps it without limit. Clippet's Keep History setting clears clips you haven't used in 24 hours, 7 days, or 30 days, or keeps them forever, and pinned clips and clips on a board always stay. The free version shows your pinned clips and the last 30 days and keeps older clips saved; Clippet Pro, at {P_MONTHLY@clippet}/month, {P_YEARLY@clippet}/year, or {P_LIFETIME@clippet} once, shows your whole history." } },
     { "@type": "Question", "name": "Is Clippet a Raycast replacement?", "acceptedAnswer": { "@type": "Answer", "text": "No. Raycast is a whole Mac launcher with notes, snippets, quicklinks, AI chat, window management, and an extension store, and clipboard history is one part of it. Clippet does the clipboard alone, on iPhone, iPad, and Mac: eight kinds of clip with previews, iCloud sync, Smart Actions, and, with Clippet Pro, Quick Paste on ⌥⌘V. Many people could run both and use Clippet for the history." } },
     { "@type": "Question", "name": "Does Raycast's clipboard history skip passwords?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Raycast says passwords copied from password managers and other transient data are ignored by default, and that saved items are encrypted on your local disk. Clippet also skips copies that password managers mark as private, flags copied card numbers with an offer to delete them, and adds App Lock with Face ID, Touch ID, or Optic ID. Clippet does not encrypt your clips itself; your iCloud data is protected by Apple." } },
-    { "@type": "Question", "name": "Do I need an account for Raycast or Clippet?", "acceptedAnswer": { "@type": "Answer", "text": "Clippet needs no account; sync runs through the Apple Account you already use. Raycast for iOS needs a free Raycast account, according to its App Store listing, and syncing Raycast across devices needs Raycast Pro." } }
+    { "@type": "Question", "name": "Do I need an account for Raycast or Clippet?", "acceptedAnswer": { "@type": "Answer", "text": "Clippet needs no account; sync runs through the Apple Account you already use. Raycast syncs through a Raycast account, and raycast.com lists syncing across devices as part of Raycast Pro." } }
   ]
 }
 </script>
@@ -96,7 +96,7 @@ last_updated: 2026-12-03
     </div>
     <div class="card">
       <div class="card-title">Privacy and accounts</div>
-      <div class="card-text"><strong>Clippet:</strong> Data Not Collected, with no account to create. Copies that password managers mark as private are skipped, and App Lock adds Face ID, Touch ID, or Optic ID.<br><br><strong>Raycast:</strong> Clipboard items are encrypted locally, and passwords from password managers are ignored by default. The Mac app is downloaded from raycast.com, so it has no App Store privacy label; the iOS app needs a free Raycast account and lists usage and crash data not linked to you.</div>
+      <div class="card-text"><strong>Clippet:</strong> Data Not Collected, with no account to create. Copies that password managers mark as private are skipped, and App Lock adds Face ID, Touch ID, or Optic ID.<br><br><strong>Raycast:</strong> Clipboard items are encrypted locally, and passwords from password managers are ignored by default. The Mac app is downloaded from raycast.com, so it has no App Store privacy label; the iOS app syncs through a Raycast account and lists usage and crash data not linked to you.</div>
     </div>
   </div>
 </section>
@@ -120,14 +120,14 @@ last_updated: 2026-12-03
         <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>Actions on addresses, dates, and codes</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Smart Actions</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Not listed</td></tr>
         <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>Launcher, AI, window management</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">No</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Yes</td></tr>
         <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>Encrypted by the app</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">No; App Lock hides the app</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Yes, on the local disk</td></tr>
-        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>Account</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">None</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Needed for the iOS app and sync</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>Account</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">None</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Needed for sync</td></tr>
         <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>Price</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Free; Clippet Pro {P_MONTHLY@clippet}/mo, {P_YEARLY@clippet}/yr, or {P_LIFETIME@clippet} once</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Free; Pro $10/mo or $96/yr</td></tr>
         <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>Platforms</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">iPhone, iPad, Mac</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Mac and Windows; an iOS app with no clipboard history listed</td></tr>
         <tr><td style="padding:var(--s-3) var(--s-4);"><strong>Best for</strong></td><td style="padding:var(--s-3) var(--s-4);">One history across iPhone, iPad, and Mac</td><td style="padding:var(--s-3) var(--s-4);">Mac users who already run Raycast for everything</td></tr>
       </tbody>
     </table>
   </div>
-  <p class="testimonials-footnote" style="margin-top:var(--s-3);">Raycast's plans and Clipboard History details were checked on raycast.com on 3 December 2026, and Raycast for iOS on the US App Store the same day. Prices, privacy labels, and features change, so check before you choose.</p>
+  <p class="testimonials-footnote" style="margin-top:var(--s-3);">Raycast's plans and Clipboard History details were checked on raycast.com on 3 December 2026, and Raycast for iOS on the US App Store the same day. What Raycast Pro syncs was rechecked on raycast.com on 23 December 2026. Prices, privacy labels, and features change, so check before you choose.</p>
 </section>
 
 <section class="section reveal">
@@ -174,7 +174,7 @@ last_updated: 2026-12-03
     <details class="faq-item"><summary>How long does Raycast keep clipboard history?</summary><div class="faq-a">3 months on the free plan, without limit on Raycast Pro ($10 a month or $96 a year). Clippet's Keep History clears unused clips after 24 hours, 7 days, or 30 days, or keeps them forever; the free version shows pins and the last 30 days, and Clippet Pro shows your whole history.</div></details>
     <details class="faq-item"><summary>Is Clippet a Raycast replacement?</summary><div class="faq-a">No. Raycast is a whole Mac launcher, and clipboard history is one part of it. Clippet does the clipboard alone, on iPhone, iPad, and Mac, so many people could run both and use Clippet for the history.</div></details>
     <details class="faq-item"><summary>Does Raycast's clipboard history skip passwords?</summary><div class="faq-a">Yes, by default, and it encrypts saved items on your disk. Clippet also skips copies that password managers mark as private and adds App Lock, but it doesn't encrypt clips itself.</div></details>
-    <details class="faq-item"><summary>Do I need an account for Raycast or Clippet?</summary><div class="faq-a">Clippet needs none (see its <a href="/apps/clippet/privacy/">privacy policy</a>). Raycast for iOS needs a free Raycast account, and syncing Raycast across devices needs Pro.</div></details>
+    <details class="faq-item"><summary>Do I need an account for Raycast or Clippet?</summary><div class="faq-a">Clippet needs none (see its <a href="/apps/clippet/privacy/">privacy policy</a>). Raycast syncs through a Raycast account, and syncing across devices is part of Raycast Pro.</div></details>
   </div>
 </section>
 

@@ -228,7 +228,7 @@ comparison_table:
   competitors: ["Chessful", "Chess.com", "Lichess", "Magnus Trainer", "Chessis"]
   rows:
     - feature: "Analysis works offline"
-      values: ["Yes, Stockfish runs on-device", "No, cloud analysis", "Mostly cloud", "No, cloud", "Yes, Stockfish on-device"]
+      values: ["Yes, Stockfish runs on-device", "Yes, according to its App Store listing", "On the device or on its server", "No, cloud", "Yes, Stockfish on-device"]
     - feature: "Account required"
       values: ["No account", "Required", "Optional but expected", "Own account sign-in", "No account"]
     - feature: "Daily analysis quota"
@@ -246,8 +246,8 @@ comparison_table:
     - feature: "Privacy: no tracking, no third-party SDKs"
       values: ["No ads, analytics, tracking, or third-party SDKs", "Standard analytics + ads SDKs", "No ads, minimal analytics", "Tracking for location, contact info, identifiers, and usage (App Store label)", "Minimal, no ads on Pro"]
     - feature: "Platforms"
-      values: ["iPhone + iPad + Mac (Universal Purchase)", "Web + iPhone + iPad + Mac + Android", "Web + iPhone + iPad + Android", "iPhone (also Apple-silicon Mac + Vision Pro)", "Android; off the US App Store"]
-  footnote: "Competitor positioning summarised from each app's public landing page and App Store listing on 2026-05-13; the Magnus Trainer account, privacy, and platform cells and the Chessis platform cell were rechecked on 2026-11-08. Pricing and features change often, so check before switching."
+      values: ["iPhone + iPad + Mac (Universal Purchase)", "Web + iPhone + iPad + Mac + Android", "Web + iPhone + iPad + Mac + Android", "iPhone (also Apple-silicon Mac + Vision Pro)", "Android; off the US App Store"]
+  footnote: "Competitor positioning summarised from each app's public landing page and App Store listing on 2026-05-13; the Magnus Trainer account, privacy, and platform cells and the Chessis platform cell were rechecked on 2026-11-08, and the Chess.com and Lichess offline-analysis cells and the Lichess platform cell on 2026-12-23. Pricing and features change often, so check before switching."
 
 screenshots:
   - src: "/assets/screenshots/chessful/1.webp"
@@ -335,7 +335,7 @@ related_journal:
 show_body: true
 about_heading: "What Chessful does: chess analysis, training, and lessons"
 related_apps: ["shogiful", "xiangqiful"]
-last_updated: 2026-11-13
+last_updated: 2026-12-23
 ---
 Chessful is a [chess training and analysis app for iPhone, iPad, and Mac](#features) for players who keep losing the same way and can't see why. When a game ends, Stockfish checks every move on your device. Each mistake gets a card with what you played, what was best, a short explanation worded for your level, and the line that punishes your move. Those mistakes then become the puzzles in [your daily training](#how-it-works), and spaced review brings back the ones you miss until you solve them.
 

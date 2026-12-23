@@ -2,7 +2,7 @@
 layout: default
 ref: /alternatives/raycast/
 permalink: /es/alternatives/raycast/
-translated_from: 2026-12-03
+translated_from: 2026-12-23
 title: "Alternativa al historial del portapapeles de Raycast"
 quick_answer: "Clippet es una alternativa al historial del portapapeles de Raycast (Clipboard History) si quieres tus copias también en el iPhone y el iPad. Raycast guarda su historial del portapapeles en el Mac donde copiaste: su página de la función dice que lo copiado nunca sale de tu ordenador, y Raycast para iOS no incluye historial del portapapeles entre sus funciones. Clippet es una app de portapapeles para iPhone, iPad y Mac que guarda textos, enlaces, imágenes, vídeos, PDF, audio, archivos y código, cada uno con su vista previa, los sincroniza con tu propio iCloud sin crear ninguna cuenta y detecta en lo que copias números de teléfono, direcciones, fechas, números de paquete y de vuelo y códigos de un solo uso. Clippet es gratis y muestra tus elementos fijados y los últimos 30 días; Clippet Pro cuesta {P_MONTHLY@clippet}/mes, {P_YEARLY@clippet}/año o {P_LIFETIME@clippet} de por vida. Raycast es un lanzador gratuito para Mac con notas, fragmentos, enlaces rápidos, chat con IA, gestión de ventanas y una tienda de extensiones; su plan gratuito conserva 3 meses de historial del portapapeles y Raycast Pro, de pago, lo conserva sin límite. Si ya vives en Raycast en el Mac, puede que su historial integrado te baste."
 seo:
@@ -15,7 +15,7 @@ seo:
     - alternativa a raycast portapapeles
     - raycast clipboard history límite
     - historial del portapapeles sincronizado iphone mac
-last_updated: 2026-12-03
+last_updated: 2026-12-23
 ---
 {%- include t.html -%}
 {%- assign app = site.apps | where: "slug", "clippet" | first -%}
@@ -52,7 +52,7 @@ last_updated: 2026-12-03
     { "@type": "Question", "name": "¿Cuánto tiempo guarda Raycast el historial del portapapeles?", "acceptedAnswer": { "@type": "Answer", "text": "En el plan gratuito de Raycast, 3 meses. Raycast Pro, de pago, lo conserva sin límite. En Clippet, el ajuste «Conservar historial» borra los elementos que no has usado en 24 horas, 7 días o 30 días, o los guarda para siempre, y los elementos fijados y los de un tablero se quedan siempre. La versión gratuita muestra tus elementos fijados y los últimos 30 días y conserva los más antiguos; Clippet Pro, por {P_MONTHLY@clippet}/mes, {P_YEARLY@clippet}/año o {P_LIFETIME@clippet} de por vida, muestra todo el historial." } },
     { "@type": "Question", "name": "¿Clippet sustituye a Raycast?", "acceptedAnswer": { "@type": "Answer", "text": "No. Raycast es un lanzador completo para Mac, con notas, fragmentos, enlaces rápidos, chat con IA, gestión de ventanas y una tienda de extensiones, y el historial del portapapeles es solo una parte. Clippet se ocupa únicamente del portapapeles, en iPhone, iPad y Mac: ocho tipos de elemento con vista previa, sincronización con iCloud, acciones inteligentes y, con Clippet Pro, el «Pegado rápido» con ⌥⌘V. Mucha gente podría usar las dos y dejar el historial a Clippet." } },
     { "@type": "Question", "name": "¿El historial del portapapeles de Raycast ignora las contraseñas?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. Raycast dice que, de forma predeterminada, ignora las contraseñas copiadas desde gestores de contraseñas y otros datos temporales, y que los elementos guardados se cifran en tu disco local. Clippet también omite las copias que los gestores de contraseñas marcan como privadas, señala los números de tarjeta copiados y te propone borrarlos, y añade el bloqueo de la app con Face ID, Touch ID u Optic ID. Clippet no cifra por sí misma tus elementos; tus datos de iCloud los protege Apple." } },
-    { "@type": "Question", "name": "¿Necesito una cuenta para Raycast o para Clippet?", "acceptedAnswer": { "@type": "Answer", "text": "Clippet no pide cuenta: la sincronización funciona con la cuenta de Apple que ya usas. Según su ficha del App Store, Raycast para iOS necesita una cuenta gratuita de Raycast, y sincronizar Raycast entre dispositivos requiere Raycast Pro." } }
+    { "@type": "Question", "name": "¿Necesito una cuenta para Raycast o para Clippet?", "acceptedAnswer": { "@type": "Answer", "text": "Clippet no pide cuenta: la sincronización funciona con la cuenta de Apple que ya usas. Raycast sincroniza con una cuenta de Raycast, y raycast.com incluye la sincronización entre dispositivos en Raycast Pro." } }
   ]
 }
 </script>
@@ -99,7 +99,7 @@ last_updated: 2026-12-03
     </div>
     <div class="card">
       <div class="card-title">Privacidad y cuentas</div>
-      <div class="card-text"><strong>Clippet:</strong> «No se recopilan datos», y no hay cuenta que crear. Las copias que los gestores de contraseñas marcan como privadas no se guardan, y el bloqueo de la app añade Face ID, Touch ID u Optic ID.<br><br><strong>Raycast:</strong> los elementos del portapapeles se cifran en local y las contraseñas de los gestores de contraseñas se ignoran de forma predeterminada. La app de Mac se descarga de raycast.com, así que no tiene sección «Privacidad de la app» en el App Store; la app para iOS pide una cuenta gratuita de Raycast, está solo en inglés e incluye en «Datos no vinculados contigo» datos de uso y de diagnóstico.</div>
+      <div class="card-text"><strong>Clippet:</strong> «No se recopilan datos», y no hay cuenta que crear. Las copias que los gestores de contraseñas marcan como privadas no se guardan, y el bloqueo de la app añade Face ID, Touch ID u Optic ID.<br><br><strong>Raycast:</strong> los elementos del portapapeles se cifran en local y las contraseñas de los gestores de contraseñas se ignoran de forma predeterminada. La app de Mac se descarga de raycast.com, así que no tiene sección «Privacidad de la app» en el App Store; la app para iOS sincroniza con una cuenta de Raycast, está solo en inglés e incluye en «Datos no vinculados contigo» datos de uso y de diagnóstico.</div>
     </div>
   </div>
 </section>
@@ -123,14 +123,14 @@ last_updated: 2026-12-03
         <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>Acciones sobre direcciones, fechas y códigos</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Acciones inteligentes</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">No se indican</td></tr>
         <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>Lanzador, IA y gestión de ventanas</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">No</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Sí</td></tr>
         <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>Cifrado por la propia app</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">No; el bloqueo de la app oculta la app</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Sí, en el disco local</td></tr>
-        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>Cuenta</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Ninguna</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Necesaria para la app de iOS y para sincronizar</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>Cuenta</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Ninguna</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Necesaria para sincronizar</td></tr>
         <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>Precio</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Gratis; Clippet Pro {P_MONTHLY@clippet}/mes, {P_YEARLY@clippet}/año o {P_LIFETIME@clippet} de por vida</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Gratis; Pro de pago, mensual o anual</td></tr>
         <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>Plataformas</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">iPhone, iPad y Mac</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Mac y Windows; una app para iOS sin historial del portapapeles entre sus funciones</td></tr>
         <tr><td style="padding:var(--s-3) var(--s-4);"><strong>Para quién encaja mejor</strong></td><td style="padding:var(--s-3) var(--s-4);">Un solo historial en iPhone, iPad y Mac</td><td style="padding:var(--s-3) var(--s-4);">Quien ya usa Raycast para todo en el Mac</td></tr>
       </tbody>
     </table>
   </div>
-  <p class="testimonials-footnote" style="margin-top:var(--s-3);">Los planes de Raycast y los detalles de Clipboard History son lo que recogió la versión en inglés de esta página en raycast.com el 3 de diciembre de 2026. Raycast para iOS se consultó en su ficha (App Store de España, consultado el 3 de diciembre de 2026). Precios, privacidad y funciones cambian, así que compruébalos antes de elegir.</p>
+  <p class="testimonials-footnote" style="margin-top:var(--s-3);">Los planes de Raycast y los detalles de Clipboard History son lo que recogió la versión en inglés de esta página en raycast.com el 3 de diciembre de 2026. Raycast para iOS se consultó en su ficha (App Store de España, consultado el 3 de diciembre de 2026). Lo que sincroniza Raycast Pro se volvió a comprobar en raycast.com el 23 de diciembre de 2026. Precios, privacidad y funciones cambian, así que compruébalos antes de elegir.</p>
 </section>
 
 <section class="section reveal">
@@ -177,7 +177,7 @@ last_updated: 2026-12-03
     <details class="faq-item"><summary>¿Cuánto tiempo guarda Raycast el historial del portapapeles?</summary><div class="faq-a">3 meses en el plan gratuito y sin límite con Raycast Pro, que es de pago. En Clippet, «Conservar historial» borra los elementos sin usar al cabo de 24 horas, 7 días o 30 días, o los guarda para siempre; la versión gratuita muestra los elementos fijados y los últimos 30 días, y Clippet Pro muestra todo el historial.</div></details>
     <details class="faq-item"><summary>¿Clippet sustituye a Raycast?</summary><div class="faq-a">No. Raycast es un lanzador completo para Mac, y el historial del portapapeles es solo una parte. Clippet se ocupa únicamente del portapapeles, en iPhone, iPad y Mac, así que mucha gente podría usar las dos y dejar el historial a Clippet.</div></details>
     <details class="faq-item"><summary>¿El historial del portapapeles de Raycast ignora las contraseñas?</summary><div class="faq-a">Sí, de forma predeterminada, y cifra en tu disco los elementos guardados. Clippet también omite las copias que los gestores de contraseñas marcan como privadas y añade el bloqueo de la app, pero no cifra por sí misma los elementos.</div></details>
-    <details class="faq-item"><summary>¿Necesito una cuenta para Raycast o para Clippet?</summary><div class="faq-a">Clippet no pide ninguna (consulta su <a href="{% include l.html url="/apps/clippet/privacy/" %}"{% if l_en %} hreflang="en"{% endif %}>política de privacidad{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>). Raycast para iOS necesita una cuenta gratuita de Raycast, y sincronizar Raycast entre dispositivos requiere Pro.</div></details>
+    <details class="faq-item"><summary>¿Necesito una cuenta para Raycast o para Clippet?</summary><div class="faq-a">Clippet no pide ninguna (consulta su <a href="{% include l.html url="/apps/clippet/privacy/" %}"{% if l_en %} hreflang="en"{% endif %}>política de privacidad{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>). Raycast sincroniza con una cuenta de Raycast, y la sincronización entre dispositivos forma parte de Raycast Pro.</div></details>
   </div>
 </section>
 

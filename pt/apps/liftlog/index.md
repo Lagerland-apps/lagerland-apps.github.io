@@ -147,8 +147,8 @@ comparison_table:
     - feature: "Conta obrigatória"
       values:
         - "Não"
-        - "Para sincronizar"
-        - "Para sincronizar e para a parte social"
+        - "Sim, é preciso registar-se primeiro"
+        - "Sim, é preciso registar-se primeiro"
         - "Sim"
     - feature: "Seguimento por terceiros"
       values:

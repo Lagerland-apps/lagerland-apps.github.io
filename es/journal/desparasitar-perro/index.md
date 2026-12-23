@@ -3,7 +3,7 @@ layout: journal
 slug: desparasitar-perro
 permalink: /es/journal/desparasitar-perro/
 local_only: true
-last_updated: 2026-11-19
+last_updated: 2026-12-23
 date: 2026-11-19
 title: "Desparasitar a un perro: cada cuánto, de cachorro y de adulto, por dentro y por fuera"
 seo:
@@ -126,6 +126,6 @@ Cualquiera de estas pautas exige saber cuándo fue el último tratamiento. Nuest
 
 Lagerland Apps ha creado [Pawza](/es/apps/pawza/), una cartilla veterinaria digital para iPhone y iPad. En Pawza puedes añadir un tratamiento con su dosis y un recordatorio recurrente, y tocar «Administrada» en la notificación para registrar cada toma. El historial de tomas queda guardado, y si activas «Controlar existencias», Pawza cuenta las dosis que quedan y añade un recordatorio para reponer. Los recordatorios, los medicamentos y el registro de cuidados forman parte de la versión gratuita, que cubre una mascota.
 
-Pawza no incluye un calendario de desparasitación y no elige el producto: introduces la pauta que te dé tu veterinario. La repetición de un recordatorio puede ser cada día, semana, mes o año, o única. Una pauta cada 14 días, cada 4 semanas o cada 6 semanas no tiene repetición propia, así que conviene poner un recordatorio único por cada fecha. Pawza Pro cuesta {P_MONTHLY@pawza}/mes, {P_YEARLY@pawza}/año o {P_LIFETIME@pawza} de por vida. No hay cuenta de Pawza: los registros se quedan en tu dispositivo, con sincronización opcional a través de tu propio iCloud.
+Pawza no incluye un calendario de desparasitación y no elige el producto: introduces la pauta que te dé tu veterinario. La repetición de un recordatorio puede ser cada día, semana, mes o año, o única. Una pauta cada 14 días, cada 4 semanas o cada 6 semanas no tiene repetición propia, así que conviene poner un recordatorio único por cada fecha. Pawza Pro cuesta {P_MONTHLY@pawza}/mes, {P_YEARLY@pawza}/año o {P_LIFETIME@pawza} de por vida. No hay cuenta de Pawza: los registros se quedan en tu dispositivo y, cuando has iniciado sesión en iCloud, se sincronizan a través de tu propio iCloud.
 
 Esto es información general, no un consejo veterinario. Tu veterinario decide la pauta de tu perro.

@@ -3,7 +3,7 @@ layout: journal
 slug: leishmaniosis-perro
 permalink: /es/journal/leishmaniosis-perro/
 local_only: true
-last_updated: 2026-11-19
+last_updated: 2026-12-23
 date: 2026-11-19
 title: "Leishmaniosis en perros: síntomas, contagio, vacuna y tratamiento"
 seo:
@@ -139,6 +139,6 @@ Con esta enfermedad conviene tener a mano varias fechas: cuándo empezó la prot
 
 Lagerland Apps ha creado [Pawza](/es/apps/pawza/), una cartilla veterinaria digital para iPhone y iPad. En Pawza puedes guardar las vacunas con la fecha en que se pusieron, la fecha del próximo vencimiento y el número de lote, escanear el certificado del veterinario (el texto se lee en tu dispositivo) y crear recordatorios únicos o que se repitan cada día, semana, mes o año. Si tu veterinario te indica una vacuna anual, un recordatorio con repetición anual te ayuda a no perder la fecha. Una revisión cada 3 o 4 meses no tiene repetición propia, así que conviene un recordatorio único para cada fecha. Los recordatorios, las vacunas, los medicamentos y el registro de cuidados forman parte de la versión gratuita, que cubre una mascota.
 
-Pawza Pro cuesta {P_MONTHLY@pawza}/mes, {P_YEARLY@pawza}/año o {P_LIFETIME@pawza} de por vida. Su PDF de visita al veterinario reúne el estado de las vacunas y la medicación actual para llevarlo a la consulta. Pawza no incluye un calendario de leishmaniosis ni elige el producto: introduces la pauta que te dé tu veterinario. No hay cuenta de Pawza: los registros se quedan en tu dispositivo, con sincronización opcional a través de tu propio iCloud.
+Pawza Pro cuesta {P_MONTHLY@pawza}/mes, {P_YEARLY@pawza}/año o {P_LIFETIME@pawza} de por vida. Su PDF de visita al veterinario reúne el estado de las vacunas y la medicación actual para llevarlo a la consulta. Pawza no incluye un calendario de leishmaniosis ni elige el producto: introduces la pauta que te dé tu veterinario. No hay cuenta de Pawza: los registros se quedan en tu dispositivo y, cuando has iniciado sesión en iCloud, se sincronizan a través de tu propio iCloud.
 
 Esto es información general, no un consejo veterinario. Tu veterinario decide qué necesita tu perro.

@@ -3,7 +3,7 @@ layout: journal
 slug: vacina-raiva-gato
 permalink: /pt/journal/vacina-raiva-gato/
 local_only: true
-last_updated: 2026-11-19
+last_updated: 2026-12-23
 date: 2026-11-19
 title: "Vacina da raiva no gato em Portugal: é obrigatória, a que idade e por quanto tempo"
 seo:
@@ -117,7 +117,7 @@ O [Pawza](/pt/apps/pawza/) é a app de boletim sanitário da Lagerland Apps para
 - **Lembrete do reforço.** Se o certificado indicar a data do próximo vencimento, o Pawza pode transformá-la num lembrete.
 - **Cartão de emergência.** Reúne alergias, medicação atual, seguro e dados do microchip, com um botão de chamada para o veterinário, mesmo sem ligação.
 
-O plano grátis cobre um animal. Os registos ficam no dispositivo, sem conta, e a sincronização opcional passa pelo iCloud de cada pessoa. Para as outras datas a guardar de cada animal, há o artigo sobre [o que deve ficar no registo médico de um animal](/journal/pet-medical-records-what-to-keep/){: hreflang="en"} (em inglês). Os tratamentos antiparasitários estão nos artigos sobre [desparasitar gato e cão](/pt/journal/desparasitar-gato-e-cao/) e [pulgas e carraças](/pt/journal/pulgas-e-carracas/).
+O plano grátis cobre um animal. Os registos ficam no dispositivo, sem conta, e, com a sessão iniciada no iCloud, sincronizam-se pelo iCloud de cada pessoa. Para as outras datas a guardar de cada animal, há o artigo sobre [o que deve ficar no registo médico de um animal](/journal/pet-medical-records-what-to-keep/){: hreflang="en"} (em inglês). Os tratamentos antiparasitários estão nos artigos sobre [desparasitar gato e cão](/pt/journal/desparasitar-gato-e-cao/) e [pulgas e carraças](/pt/journal/pulgas-e-carracas/).
 
 ## A reter
 

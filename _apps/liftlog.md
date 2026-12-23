@@ -164,8 +164,8 @@ comparison_table:
     - feature: "Account required"
       values:
         - "No"
-        - "For sync"
-        - "For sync + social"
+        - "Yes, you sign up first"
+        - "Yes, you sign up first"
         - "Yes"
     - feature: "Third-party tracking"
       values:
