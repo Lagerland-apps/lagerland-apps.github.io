@@ -265,7 +265,7 @@ support_tip_subscriptions: "有料プランのサブスクリプションに登�
 support_tip_refunds: "App Storeで購入したものの返金は、Appleが<a href=\"https://reportaproblem.apple.com/\" rel=\"noopener\">reportaproblem.apple.com</a>で受け付けています。"
 support_tip_no_account: "{name}には登録手続きもLagerlandのアカウントもないので、パスワードの再設定やアカウントの復旧は必要ありません。"
 # Keywords (lowercase, comma-separated, in the language) that mark an FAQ question as a support question
-support_words: "同期,icloud,エクスポート,書き出,インポート,取り込,読み込,バックアップ,削除,データ,解約,キャンセル,返金,復元,価格,料金,いくらです,いくらかか,無料,有料,サブスク,買い切り,購入,ファミリー共有,アカウント,会員登録,ユーザー登録,登録が必要,登録は必要,ログイン,サインイン,オフライン,インターネット,ネット接続,プライバシー,トラッキング,安全,権限,apiキー,引き継,機種,デバイス,新しいiphone,パソコン,watch,ipad,mac,バージョン,動作環境,言語,日本語"
+support_words: "同期,icloud,エクスポート,書き出,インポート,取り込,バックアップ,削除,データ,解約,キャンセル,返金,復元,価格,料金,いくらです,いくらかか,無料,有料,サブスク,買い切り,購入,ファミリー共有,アカウント,会員登録,ユーザー登録,登録が必要,登録は必要,ログイン,サインイン,オフライン,インターネット,ネット接続,トラッキング,安全,権限,apiキー,引き継,機種,デバイス,新しいiphone,パソコン,watch,ipad,mac,バージョン,動作環境,どの言語,日本語,トライアル,終了する,前に通知,リマインダーはどの,リマインダーはいつ,アップロード,バックグラウンド,急ぎ,左手,画面をロック,通貨"
 support_common: "{name}のよくある質問"
 support_more_label: "ほかの回答："
 support_more: "{name}の質問をすべて見る"
@@ -283,7 +283,7 @@ privacy_last_updated: "最終更新日"
 privacy_reference_note: "このページは翻訳です。英語版のプライバシーポリシーと内容が異なる場合は、英語版が優先されます。"
 privacy_overview: "概要"
 privacy_h_data_collection: "データの収集"
-privacy_no_personal_data: "{name}は個人データを収集しません。"
+privacy_no_personal_data: "{name}は個人情報を収集しません。"
 privacy_h_storage: "データの保存と処理"
 privacy_h_icloud: "iCloud同期"
 privacy_h_third_parties: "第三者のサービス"
@@ -358,7 +358,7 @@ lf:
   journal_intro: "各項目は記事の「要点」の部分で、それだけで記事の中心となる問いに答えるように書いています。出典つきの本文とよくある質問はURLから読めます。"
   h_comparisons: "# 比較ページ"
   comparisons_intro: "Lagerlandのアプリと定番アプリを正直に比較しています。定番アプリのほうが向いている場合は、そうはっきり書いているページもいくつかあります。"
-  end: "カタログはここまでです。このファイルは自動生成です。サイト（https://lagerland.app）を公開するたびに現在のアプリのソースファイルから作り直すので、内容は公開中のサイトと常に一致します。"
+  end: "カタログはここまでです。このファイルは自動生成です。サイトを公開するたびに現在のアプリのソースファイルから作り直すので、内容は公開中のサイト (https://lagerland.app) と常に一致します。"
 
 # ---- llms.txt app catalogue group headings (_includes/llms-catalog.txt) ----
 llms_groups:
