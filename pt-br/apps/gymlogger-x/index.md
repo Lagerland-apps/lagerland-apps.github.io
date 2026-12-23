@@ -209,7 +209,7 @@ faq:
     a: "Sim. O app, os widgets e o app para Apple Watch estão em português do Brasil."
 
 related_journal:
-  anchor: "PPL, superior/inferior ou 5/3/1: como escolher um programa que você vai terminar de verdade"
+  anchor: "Treino upper/lower, PPL ou 5/3/1: como escolher um programa que você ainda vai seguir daqui a doze semanas"
 
 enrichment:
   use_cases:

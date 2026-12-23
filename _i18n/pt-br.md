@@ -13,6 +13,7 @@ Brazil is its own market: these pages are written from the ENGLISH pages, never 
 | Tier 1 pages | written (Sonnet, one writer per page) and reviewed 2026-12-23, no native review yet: home, apps hub, 26 app pages (Goful unlisted), 26 support pages, 26 privacy policies + Clippet terms, about, support hub, transparency (+ `_data/i18n_transparency/pt-br.yml`), llms.txt, llms-full.txt, 26 OG cards. Home, app pages, about and support hub had a blind back-translation check |
 | Tier 2 pages | written (Sonnet, one writer per page) and reviewed 2026-12-23, no native review yet: 6 guides, 3 local-only guides (limitar-tempo-de-uso-iphone, como-colocar-contagem-regressiva-no-iphone, app-escala-de-trabalho), 4 audience pages, both hubs, 13 llms.txt lines. for/indie-ios-developers English-only by choice. Tier 2 complete |
 | Tier 3 pages | written (Sonnet, two to four pages per writer) and reviewed 2026-12-23, no native review yet: hub and 81 comparisons in batches 1 to 4 (16, 17, 19, 29), incl. 8 Brazil-only: alternativa-ao-sleep-cycle, alternativa-ao-supershift, alternativa-ao-appblock, alternativa-ao-todoist, alternativa-ao-structured, alternativa-ao-mobills, alternativa-ao-organizze, alternativa-ao-ilovepdf. Tier 3 complete; left out for lack of demand: see the research file |
+| Tier 4 pages | written (Sonnet, two to five posts per writer) and reviewed by separate agents 2026-12-23, no native review yet: journal hub and 13 posts in batch 1 (13), 8 of them Brazil-only. More batches follow |
 | Live | yes, `live: true` since 2026-12-23 (Tier 1; 81 indexable URLs; 96 with Tier 2, 178 with Tier 3) |
 | Native review | none (NATIVE REVIEWER: none). Every page is logged as "no native review yet" |
 | Build time | 269 s of CPU with the setup in place (1,614 audited pages, 2026-12-23); 786 s on the clock because the Mac was overloaded by other jobs; Tier 3: 265 s in Jekyll on the Mac with a second build running (1,795 audited pages) |
@@ -288,6 +289,28 @@ strings, and a script built the pages (`~/Downloads/githubcode/tools-translation
 | alternatives/app-store-connect-app | AppMeta Pulse | `app store connect app` | `app store connect para que serve`, `app store connect download iphone`, `app store connect widget` |
 | alternatives/revenuecat | AppMeta Pulse | `revenuecat como funciona` | `revenuecat o que é`, `revenuecat é pago`, `revenuecat para que serve` |
 
+## Tier 4 keywords (2026-12-23)
+
+Research: `~/Downloads/githubcode/pt-br-tier4-research-2026-12-23.md`. `*` = Brazil-only post. Queries that moved to a post: `cronograma de limpeza da casa` (from the
+Whileback page), `open finance é seguro` (bill guide), `jogos de estratégia offline` (offline games page), `área de transferência mac` (Paste comparison),
+`converter heic para jpg` (XnConvert comparison).
+
+| Post | App | Primary query | Secondary queries |
+|---|---|---|---|
+| journal/how-many-steps-a-day-to-aim-for | EarnLock | `quantos passos por dia` | `quantos passos por dia é o ideal`, `quantos passos por dia a oms recomenda`, `quantos passos por dia para não ser sedentário` |
+| journal/how-long-to-rest-between-sets | LiftLog | `quanto tempo descansar entre séries` | `quanto tempo descansar entre séries para hipertrofia`, `descanso entre séries para hipertrofia`, `tempo de descanso entre séries na academia` |
+| journal/choosing-a-strength-program-you-will-finish | LiftLog | `treino upper lower` | `treino upper lower 4 dias`, `treino ppl`, `treino push pull legs` |
+| journal/when-to-deload | GymLogger X | `semana de deload` | `como fazer uma semana de deload`, `semana de deload academia`, `semana de deload musculação` |
+| journal/how-to-estimate-your-one-rep-max | GymLogger X | `como calcular 1rm` | `como calcular 1rm na musculação`, `como calcular a repetição máxima 1rm`, `calculadora 1rm supino` |
+| journal/progressao-de-carga* | LiftLog | `progressão de carga` | `progressão de carga academia`, `progressão de carga na musculação`, `progressão de carga como fazer` |
+| journal/quantas-series-por-musculo-por-semana* | GymLogger X | `quantas séries por músculo por semana` | `quantas series por musculo por semana para hipertrofia`, `quantas series cada musculo por semana`, `quantas series semanais por musculo low volume` |
+| journal/quantas-repeticoes-para-hipertrofia* | GymLogger X | `quantas repetições para hipertrofia` | `quantas repetições fazer`, `quantas repetições é ideal para hipertrofia`, `quantas repetições fazer para ganhar massa muscular` |
+| journal/divisao-de-treino-abc* | LiftLog | `divisão de treino` | `melhor divisão de treino para 4 dias`, `melhor divisão de treino para 3 dias`, `melhor divisão de treino para hipertrofia` |
+| journal/quantas-vezes-treinar-por-semana* | GymLogger X | `quantas vezes treinar por semana` | `quantas vezes treinar por semana para ganhar massa muscular`, `quantas vezes treinar por semana para hipertrofia`, `quantas vezes treinar por semana para emagrecer` |
+| journal/aquecimento-antes-do-treino* | GymLogger X | `aquecimento antes do treino` | `aquecimento antes do treino de musculação`, `aquecimento antes do treino de pernas`, `aquecimento antes do treino de costas` |
+| journal/dor-muscular-depois-do-treino* | LiftLog | `dor muscular depois do treino` | `dor muscular depois do treino o que fazer`, `dor muscular tardia`, `dor muscular tardia quanto tempo dura` |
+| journal/treinar-ate-a-falha* | GymLogger X | `treinar até a falha` | `treinar até a falha é bom`, `treinar até a falha hipertrofia`, `treinar até a falha faz mal` |
+
 ## Screenshots
 
 pt-BR sets are already in the repo for 23 apps. MediaKit, Mockly and OneHander show the English set.
@@ -329,8 +352,7 @@ for "the literature allows").
 From the board-game and transparency reviews: «localizações» for localizations («versões de idioma»); «partidas ao
 vivo» for in-app games; «você recebe o que jogou»; «executa a linha»; «É isto que acontece»; «não declara
 rastreamento» for "declares no tracking" («declara que não há»); «Nenhuma própria»; «si mesmo» (gendered); «ficar por
-conta de / por conta da Apple» (reads as "Apple pays": «a Apple cuida de»); chess moves in the app's letters (K, Q, R,
-B, N).
+conta de / por conta da Apple» (reads as "Apple pays": «a Apple cuida de»); chess moves with the Portuguese letters R, D, T, B, C (the app itself shows piece symbols).
 From the utility app reviews: «à vista» near prices (cash payment); «lado a lado» for "per side" («lado por lado»);
 «Quem…» items under a heading that ends in «se…» («Você…»); «contatar» a site; «começando com {TRIAL}»; «mede a
 chave».

@@ -1,0 +1,141 @@
+---
+layout: default
+ref: /journal/
+permalink: /pt-br/journal/
+translated_from: 2026-10-26
+title: "Blog"
+quick_answer: "O blog da Lagerland Apps, um estúdio de uma pessoa só, responde a perguntas do dia a dia com as fontes de cada resposta e diz onde um dos nossos apps ajuda e onde não ajuda. Em português, os temas são treino de força e passos por dia. Os artigos sobre saúde de pessoas ou de animais e sobre leis citam órgãos oficiais e estudos, e não substituem um médico, um veterinário ou um advogado."
+seo:
+  title: "Blog: treino, sono e saúde, com as fontes"
+  description: "Artigos com fontes que respondem a perguntas do dia a dia: treino de força, passos por dia, sono, saúde e o que muda no trabalho em turnos."
+  keywords:
+    - quantos passos por dia
+    - divisão de treino
+    - blog lagerland apps
+    - quanto tempo descansar entre séries
+    - semana de deload
+    - como calcular 1rm
+    - treinar até a falha
+last_updated: 2026-12-23
+---
+{%- include t.html -%}
+{%- assign posts = site.pages | where: "lang", "pt-br" | where: "layout", "journal" | sort: "title" -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Blog",
+  "@id": "{{ site.url }}/pt-br/journal/#blog",
+  "url": "{{ site.url }}/pt-br/journal/",
+  "name": "Blog da Lagerland Apps",
+  "description": {{ page.seo.description | jsonify }},
+  "inLanguage": "pt-BR",
+  "publisher": { "@id": "{{ site.url }}/#organization" },
+  "isPartOf": { "@id": "{{ site.url }}/pt-br/#website" },
+  "blogPost": [
+    {%- for post in posts -%}
+    {%- assign _img = '/assets/og/default.png' -%}
+    {%- if post.mentioned_apps and post.mentioned_apps.size > 0 -%}{%- assign _img = '/assets/og/pt-br/' | append: post.mentioned_apps[0] | append: '.png' -%}{%- endif %}
+    {
+      "@type": "BlogPosting",
+      "url": "{{ site.url }}{{ post.url }}",
+      "headline": {{ post.title | jsonify }},
+      "inLanguage": "pt-BR",
+      "datePublished": "{{ post.date | date: '%Y-%m-%d' }}",
+      "dateModified": "{{ post.last_updated | default: post.date | date: '%Y-%m-%d' }}",
+      "image": "{{ site.url }}{{ _img }}",
+      "author": { "@id": "{{ site.url }}/#organization" }
+    }{%- unless forloop.last -%},{%- endunless -%}
+    {%- endfor %}
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "Artigos do blog em português",
+  "numberOfItems": {{ posts.size }},
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "url": "{{ site.url }}/pt-br/journal/how-many-steps-a-day-to-aim-for/", "name": "Quantos passos por dia são ideais? O que mostram os grandes estudos e como escolher a sua meta" },
+    { "@type": "ListItem", "position": 2, "url": "{{ site.url }}/pt-br/journal/how-long-to-rest-between-sets/", "name": "Quanto tempo descansar entre séries: o que dizem os estudos, exercício por exercício" },
+    { "@type": "ListItem", "position": 3, "url": "{{ site.url }}/pt-br/journal/choosing-a-strength-program-you-will-finish/", "name": "Treino upper/lower, PPL ou 5/3/1: como escolher um programa que você ainda vai seguir daqui a doze semanas" },
+    { "@type": "ListItem", "position": 4, "url": "{{ site.url }}/pt-br/journal/when-to-deload/", "name": "Semana de deload: quando fazer, os sinais, os esquemas mais comuns e o que a ciência mostra" },
+    { "@type": "ListItem", "position": 5, "url": "{{ site.url }}/pt-br/journal/how-to-estimate-your-one-rep-max/", "name": "Como calcular 1RM: Epley, Brzycki e outras cinco fórmulas, com exemplos" },
+    { "@type": "ListItem", "position": 6, "url": "{{ site.url }}/pt-br/journal/progressao-de-carga/", "name": "Progressão de carga: o que é, como fazer e um exemplo semana a semana" },
+    { "@type": "ListItem", "position": 7, "url": "{{ site.url }}/pt-br/journal/quantas-series-por-musculo-por-semana/", "name": "Quantas séries por músculo por semana para ganhar massa?" },
+    { "@type": "ListItem", "position": 8, "url": "{{ site.url }}/pt-br/journal/quantas-repeticoes-para-hipertrofia/", "name": "Quantas repetições para hipertrofia: de 8 a 12 é mesmo o ideal?" },
+    { "@type": "ListItem", "position": 9, "url": "{{ site.url }}/pt-br/journal/divisao-de-treino-abc/", "name": "Divisão de treino: ABC, ABCD, ABCDE ou full body? Qual escolher para 3, 4, 5 ou 6 dias" },
+    { "@type": "ListItem", "position": 10, "url": "{{ site.url }}/pt-br/journal/quantas-vezes-treinar-por-semana/", "name": "Quantas vezes treinar por semana para ganhar massa, emagrecer ou começar?" },
+    { "@type": "ListItem", "position": 11, "url": "{{ site.url }}/pt-br/journal/aquecimento-antes-do-treino/", "name": "Aquecimento antes do treino: como fazer na musculação, com exemplo de séries em kg" },
+    { "@type": "ListItem", "position": 12, "url": "{{ site.url }}/pt-br/journal/dor-muscular-depois-do-treino/", "name": "Dor muscular depois do treino: quanto tempo dura, o que fazer e quando se preocupar" },
+    { "@type": "ListItem", "position": 13, "url": "{{ site.url }}/pt-br/journal/treinar-ate-a-falha/", "name": "Treinar até a falha é necessário para hipertrofia? Quando vale a pena e quando parar antes" }
+  ]
+}
+</script>
+
+<section class="hero hero--home">
+  <div class="hero-left reveal">
+    <h1 class="h1">Perguntas do dia a dia,<br><span class="gradient-text">respondidas com as fontes.</span></h1>
+    <p class="lead">Cada artigo responde a uma pergunta concreta, mostra de onde vem cada número e diz onde um dos nossos apps ajuda e onde não ajuda.</p>
+  </div>
+</section>
+
+{% include quick-answer.html %}
+
+<section class="section reveal" id="tema-1">
+  <h2 class="h2">Treino de força e passos</h2>
+  <div class="grid grid-2 stagger">
+    <a class="card card-app" href="/pt-br/journal/how-many-steps-a-day-to-aim-for/">
+      <div class="card-title">Quantos passos por dia são ideais? O que mostram os grandes estudos e como escolher a sua meta</div>
+      <div class="card-text">O que quatro grandes estudos mostram sobre passos diários e saúde, de onde vieram os 10.000 passos e como escolher uma meta que você consiga manter.</div>
+    </a>
+    <a class="card card-app" href="/pt-br/journal/how-long-to-rest-between-sets/">
+      <div class="card-title">Quanto tempo descansar entre séries: o que dizem os estudos, exercício por exercício</div>
+      <div class="card-text">Tabela de descanso por exercício e objetivo, o resumo dos estudos de 2009 a 2026, por que descansar mais ajuda e como encurtar o treino sem perder muito.</div>
+    </a>
+    <a class="card card-app" href="/pt-br/journal/choosing-a-strength-program-you-will-finish/">
+      <div class="card-title">Treino upper/lower, PPL ou 5/3/1: como escolher um programa que você ainda vai seguir daqui a doze semanas</div>
+      <div class="card-text">Full body, upper/lower, PPL, progressão linear de iniciante e 5/3/1 lado a lado: dias por semana, duração, frequência por músculo e como cada um costuma falhar, mais os quatro modelos de progressão escritos como regras.</div>
+    </a>
+    <a class="card card-app" href="/pt-br/journal/when-to-deload/">
+      <div class="card-title">Semana de deload: quando fazer, os sinais, os esquemas mais comuns e o que a ciência mostra</div>
+      <div class="card-text">O que é o deload segundo o consenso de especialistas, os sinais de que chegou a hora, as formas de fazer, a frequência real entre atletas, o que os ensaios controlados acharam e como o GymLogger X planeja essas semanas.</div>
+    </a>
+    <a class="card card-app" href="/pt-br/journal/how-to-estimate-your-one-rep-max/">
+      <div class="card-title">Como calcular 1RM: Epley, Brzycki e outras cinco fórmulas, com exemplos</div>
+      <div class="card-text">As sete fórmulas de 1RM mais comuns lado a lado, uma tabela do que cada uma diz para a mesma série, de 3 a 20 repetições, a porcentagem do máximo para escolher cargas e quando vale testar uma repetição máxima.</div>
+    </a>
+    <a class="card card-app" href="/pt-br/journal/progressao-de-carga/">
+      <div class="card-title">Progressão de carga: o que é, como fazer e um exemplo semana a semana</div>
+      <div class="card-text">O que é a progressão de carga, como fazer a progressão dupla, um exemplo de oito semanas no supino, quanto aumentar e o que fazer quando o peso não sobe.</div>
+    </a>
+    <a class="card card-app" href="/pt-br/journal/quantas-series-por-musculo-por-semana/">
+      <div class="card-title">Quantas séries por músculo por semana para ganhar massa?</div>
+      <div class="card-text">Pelo menos 10 séries semanais por músculo para hipertrofia, com ganhos que diminuem à medida que o volume sobe.</div>
+    </a>
+    <a class="card card-app" href="/pt-br/journal/quantas-repeticoes-para-hipertrofia/">
+      <div class="card-title">Quantas repetições para hipertrofia: de 8 a 12 é mesmo o ideal?</div>
+      <div class="card-text">Cargas leves e pesadas fazem o músculo crescer de forma parecida; para força, o peso alto leva vantagem.</div>
+    </a>
+    <a class="card card-app" href="/pt-br/journal/divisao-de-treino-abc/">
+      <div class="card-title">Divisão de treino: ABC, ABCD, ABCDE ou full body? Qual escolher para 3, 4, 5 ou 6 dias</div>
+      <div class="card-text">Full body, AB, ABC, ABCD, ABCDE e PPL por dias disponíveis, com exemplos, a frequência por músculo e o que os estudos mostram.</div>
+    </a>
+    <a class="card card-app" href="/pt-br/journal/quantas-vezes-treinar-por-semana/">
+      <div class="card-title">Quantas vezes treinar por semana para ganhar massa, emagrecer ou começar?</div>
+      <div class="card-text">Dois dias de musculação por semana são o mínimo recomendado; para massa, o total de séries pesa mais que o número de idas à academia.</div>
+    </a>
+    <a class="card card-app" href="/pt-br/journal/aquecimento-antes-do-treino/">
+      <div class="card-title">Aquecimento antes do treino: como fazer na musculação, com exemplo de séries em kg</div>
+      <div class="card-text">Como aquecer antes da musculação, com um exemplo de séries em kg e o que os estudos dizem sobre desempenho, lesão e alongamento.</div>
+    </a>
+    <a class="card card-app" href="/pt-br/journal/dor-muscular-depois-do-treino/">
+      <div class="card-title">Dor muscular depois do treino: quanto tempo dura, o que fazer e quando se preocupar</div>
+      <div class="card-text">Quanto dura a dor muscular tardia, o que ajuda, se dá para treinar com ela e quais sinais exigem um médico.</div>
+    </a>
+    <a class="card card-app" href="/pt-br/journal/treinar-ate-a-falha/">
+      <div class="card-title">Treinar até a falha é necessário para hipertrofia? Quando vale a pena e quando parar antes</div>
+      <div class="card-text">O que dizem as meta-análises sobre treinar até a falha, o que é repetição em reserva e como decidir em cada série.</div>
+    </a>
+  </div>
+</section>
