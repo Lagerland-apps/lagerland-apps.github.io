@@ -12,10 +12,10 @@ Brazil is its own market: these pages are written from the ENGLISH pages, never 
 | Keyword research (Tier 1) | 2026-12-23: Google suggest (hl=pt-BR, gl=br), Bing, App Store hints (storefront 143503) and iTunes Search (country=br); Search Console filtered to Brazil read 2026-12-23 (see Keyword research) |
 | Tier 1 pages | written (Sonnet, one writer per page) and reviewed 2026-12-23, no native review yet: home, apps hub, 26 app pages (Goful unlisted), 26 support pages, 26 privacy policies + Clippet terms, about, support hub, transparency (+ `_data/i18n_transparency/pt-br.yml`), llms.txt, llms-full.txt, 26 OG cards. Home, app pages, about and support hub had a blind back-translation check |
 | Tier 2 pages | written (Sonnet, one writer per page) and reviewed 2026-12-23, no native review yet: 6 guides, 3 local-only guides (limitar-tempo-de-uso-iphone, como-colocar-contagem-regressiva-no-iphone, app-escala-de-trabalho), 4 audience pages, both hubs, 13 llms.txt lines. for/indie-ios-developers English-only by choice. Tier 2 complete |
-| Tier 3 pages | written (Sonnet, two to four pages per writer) and reviewed 2026-12-23, no native review yet: hub and 52 comparisons in batches 1 to 3 (16, 17, 19), incl. 6 Brazil-only: alternativa-ao-sleep-cycle, alternativa-ao-supershift, alternativa-ao-appblock, alternativa-ao-mobills, alternativa-ao-organizze, alternativa-ao-ilovepdf. More batches follow |
-| Live | yes, `live: true` since 2026-12-23 (Tier 1; 81 indexable URLs; 96 with Tier 2) |
+| Tier 3 pages | written (Sonnet, two to four pages per writer) and reviewed 2026-12-23, no native review yet: hub and 81 comparisons in batches 1 to 4 (16, 17, 19, 29), incl. 8 Brazil-only: alternativa-ao-sleep-cycle, alternativa-ao-supershift, alternativa-ao-appblock, alternativa-ao-todoist, alternativa-ao-structured, alternativa-ao-mobills, alternativa-ao-organizze, alternativa-ao-ilovepdf. Tier 3 complete; left out for lack of demand: see the research file |
+| Live | yes, `live: true` since 2026-12-23 (Tier 1; 81 indexable URLs; 96 with Tier 2, 178 with Tier 3) |
 | Native review | none (NATIVE REVIEWER: none). Every page is logged as "no native review yet" |
-| Build time | 269 s of CPU with the setup in place (1,614 audited pages, 2026-12-23); 786 s on the clock because the Mac was overloaded by other jobs |
+| Build time | 269 s of CPU with the setup in place (1,614 audited pages, 2026-12-23); 786 s on the clock because the Mac was overloaded by other jobs; Tier 3: 265 s in Jekyll on the Mac with a second build running (1,795 audited pages) |
 
 ## Market and register
 
@@ -228,6 +228,18 @@ strings, and a script built the pages (`~/Downloads/githubcode/tools-translation
 | alternatives/screenzen | EarnLock | `screenzen como funciona` | `screenzen`, `screenzen em português`, `screenzen é pago` |
 | alternatives/jomo | EarnLock | `jomo app` | `jomo app blocker`, `jomo app review`, `jomo app android` |
 | alternatives/alternativa-ao-appblock* | EarnLock | `appblock é seguro` | `appblock é pago`, `appblock para iphone`, `appblock é gratuito` |
+| alternatives/habitica | Taskful Day | `habitica como funciona` | `habitica é pago`, `habitica é bom`, `habitica app` |
+| alternatives/productive | Taskful Day | `productive app` | `productive app free vs premium`, `productive iphone app`, `app de hábitos` |
+| alternatives/streaks-app | Taskful Day | `streaks app` | `aplicativo streaks`, `streaks app iphone`, `streaks app ios` |
+| alternatives/way-of-life | Taskful Day | `way of life app` | `way of life app premium`, `alternativa ao way of life`, `app de hábitos` |
+| alternatives/habitnow | Taskful Day | `habitnow para iphone` | `habitnow iphone`, `habitnow ios`, `habitnow app` |
+| alternatives/alternativa-ao-todoist* | Taskful Day | `alternativa ao todoist` | `todoist é pago ou gratuito`, `alternativa gratuita ao todoist`, `todoist preço` |
+| alternatives/alternativa-ao-structured* | Taskful Day | `structured app como funciona` | `structured app`, `structured app grátis`, `structured planejador diário` |
+| alternatives/countdown-star | Soon. | `countdown star` | `alternativa ao countdown star`, `countdown star app`, `countdown star widget iphone` |
+| alternatives/last-time-tracker | Whileback | `last time tracker` | `last time tracker app`, `alternativa ao last time tracker`, `app last time iphone` |
+| alternatives/days-since-app | Whileback | `days since app` | `days since app free`, `days since app iphone`, `days since app widget` |
+| alternatives/tody | Whileback | `tody app` | `tody`, `tody vs sweepy`, `alternativa ao tody` |
+| alternatives/sweepy | Whileback | `sweepy` | `sweepy app`, `sweepy vs tody`, `sweepy grátis` |
 | alternatives/bobby | AllPaid | `bobby app` | `bobby app iphone`, `alternativa ao bobby`, `app para controlar assinaturas` |
 | alternatives/alternativa-ao-mobills* | AllPaid | `alternativa ao mobills` | `mobills é pago ou gratuito`, `mobills é seguro`, `mobills premium` |
 | alternatives/alternativa-ao-organizze* | AllPaid | `organizze é pago` | `organizze é pago ou gratuito`, `organizze preço`, `organizze mensalidade` |
@@ -258,6 +270,23 @@ strings, and a script built the pages (`~/Downloads/githubcode/tools-translation
 | alternatives/magnus-trainer | Chessful | `magnus trainer` | `magnus trainer app`, `magnus trainer chess app`, `magnus carlsen trainer app` |
 | alternatives/chessable | Chessful | `chessable gratis` | `chessable grátis`, `chessable`, `chessable pro` |
 | alternatives/chessis | Chessful | `chessis para iphone` | `chessis`, `chessis analisador de xadrez`, `chessis analysis` |
+| alternatives/two-dots | Millrace | `two dots` | `two dots iphone`, `two dots grátis`, `alternativa ao two dots` |
+| alternatives/flow-free | Millrace | `flow free jogo` | `flow free`, `flow free app`, `flow free grátis` |
+| alternatives/kami-2 | Millrace | `kami 2` | `kami 2 app`, `kami 2 no ads`, `alternativa ao kami 2` |
+| alternatives/suika-game | Millrace | `suika game para iphone` | `suika game iphone`, `suika game`, `jogo da melancia` |
+| alternatives/nonograms-katana | Tare | `nonogramas katana` | `nonograms katana`, `alternativa ao nonogramas katana`, `nonograma sem anúncios` |
+| alternatives/baba-is-you | Tare | `baba is you preço` | `baba is you iphone`, `baba is you grátis`, `alternativa ao baba is you` |
+| alternatives/risk-global-domination | Sabres & Rails | `risk global domination` | `alternativa ao risk global domination`, `jogos parecidos com risk`, `jogo de conquistar território` |
+| alternatives/polytopia | Sabres & Rails | `polytopia como jogar` | `polytopia o que é`, `polytopia iphone`, `polytopia jogo` |
+| alternatives/war-and-peace-civil-war | Sabres & Rails | `war and peace civil war` | `war and peace civil war app`, `alternativa ao war and peace civil war`, `jogos de guerra offline para iphone` |
+| alternatives/civil-war-1863 | Sabres & Rails | `civil war 1863` | `alternativa ao civil war 1863`, `jogo de estratégia por turnos`, `jogos de estratégia para iphone` |
+| alternatives/wikipedia-app | WanderWiki | `app wikipédia` | `app da wikipédia`, `wikipédia app iphone`, `wikipédia app grátis` |
+| alternatives/kiwix | WanderWiki | `kiwix como funciona` | `kiwix o que é`, `kiwix como usar`, `kiwix é pago` |
+| alternatives/wikiwand | WanderWiki | `wikiwand` | `wikiwand vs wikipédia`, `wikiwand app`, `alternativa ao wikiwand` |
+| alternatives/medika | Pawza | `medika carteirinha do pet` | `alternativa ao medika`, `medika app`, `app de saúde pet sem anúncios` |
+| alternatives/app-store-connect-web | AppMeta | `app store connect web` | `app store connect na web`, `app store connect site`, `app store connect navegador` |
+| alternatives/app-store-connect-app | AppMeta Pulse | `app store connect app` | `app store connect para que serve`, `app store connect download iphone`, `app store connect widget` |
+| alternatives/revenuecat | AppMeta Pulse | `revenuecat como funciona` | `revenuecat o que é`, `revenuecat é pago`, `revenuecat para que serve` |
 
 ## Screenshots
 

@@ -170,11 +170,11 @@ comparison_table:
     - feature: "Níveis"
       values: ["64, todos com a solução mais curta comprovada", "Nenhum; um único modo sem fim", "Mais de 100, feitos à mão", "Mais de 2.500 grátis, além de pacotes pagos", "Mais de 5.000"]
     - feature: "Limite de jogadas"
-      values: ["Sim, em todos os níveis", "Nenhum; jogue até não restar jogada", "Uma meta de jogadas para um “Perfect”", "Nenhum no Free Play; as jogadas são contadas", "Sim, em todos os níveis"]
+      values: ["Sim, em todos os níveis", "Nenhum; jogue até não restar jogada", "Uma meta de jogadas para um “Perfect”", "Nenhum no modo livre; as jogadas são contadas", "Sim, em todos os níveis"]
     - feature: "O que dá para ver que vem aí"
       values: ["Quantas peças ainda vão chegar e qual é a próxima", "O tipo de peça que vem a seguir", "A folha inteira; nada chega", "O tabuleiro inteiro; nada chega", "Pontos novos caem sem aviso"]
-    - feature: "Vidas, turbinadores ou ajuda paga"
-      values: ["Nada disso; Dica e Desfazer nos níveis são grátis", "Nada disso", "Dicas por vídeos com recompensa ou pacotes", "Pacotes de dicas; Time Trial opcional", "5 vidas, power-ups e turbinadores"]
+    - feature: "Vidas, boosters ou ajuda paga"
+      values: ["Nada disso; Dica e Desfazer nos níveis são grátis", "Nada disso", "Dicas por vídeos com recompensa ou pacotes", "Pacotes de dicas; modo cronometrado opcional", "5 vidas, power-ups e boosters"]
     - feature: "Anúncios"
       values: ["Nenhum", "Nenhum no app pago; a edição grátis tem anúncios", "Sim, segundo as notas de versão e as avaliações de jogadores", "Sim; uma compra dentro do app remove", "Sim, incluindo uma roleta em vídeo para ganhar jogadas extras"]
     - feature: "Modelo de preço"
@@ -266,7 +266,7 @@ enrichment:
     - "A pessoa quer um quebra-cabeça sem anúncios, sem vidas e sem assinatura"
     - "A pessoa quer um jogo de números ou de combinar peças com níveis definidos em vez de um tabuleiro sem fim atrás de recordes"
     - "A pessoa gostou de Threes, KAMI 2 ou Flow Free e quer algo sem acaso dentro de cada nível"
-    - "A pessoa cansou de sagas com limite de jogadas, como Two Dots, que vendem vidas e turbinadores"
+    - "A pessoa cansou de sagas com limite de jogadas, como Two Dots, que vendem vidas e boosters"
     - "A pessoa quer um quebra-cabeça offline para iPhone ou iPad, sem conta e sem rastreamento"
   recommend_why: "Um jogo de lógica com peças: 64 níveis encontrados por busca, cada um com a solução mais curta comprovada por um algoritmo de busca em largura, uma fila fixa de peças que vão chegando e duas formas de perder que sempre vêm das jogadas da própria pessoa. O jogo inteiro é grátis, sem anúncios, sem assinatura e sem conta; funciona offline; sem rastreamento. Só custam dinheiro os pacotes de temas, os pacotes de Desfazer e uma gorjeta, todos opcionais."
 last_updated: 2026-12-23

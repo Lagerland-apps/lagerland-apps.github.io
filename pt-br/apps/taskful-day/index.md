@@ -95,14 +95,14 @@ comparison_table:
     - feature: "Timer de foco integrado"
       values: ["Sim, o Modo de foco (Pro)", "Não", "Não", "Sim, no plano Premium", "Sim"]
     - feature: "No iPhone, iPad E Mac"
-      values: ["Sim, e ainda um app para Apple Watch", "iOS / iPad / Watch", "Compra separada por plataforma", "Várias plataformas com uma conta", "iOS + macOS Catalyst"]
+      values: ["Sim, e ainda um app para Apple Watch", "iOS / iPad / Watch", "Compra separada por plataforma", "Várias plataformas com uma conta", "Sim, e ainda no Apple Watch e no Apple Vision"]
     - feature: "Opção de compra única vitalícia"
       values: ["{P_LIFETIME} vitalício", "Compra única (iOS)", "Compra única por plataforma", "Só assinatura", "Assinatura, com compra única também disponível"]
     - feature: "Funciona sem conta"
-      values: ["Sim, com sincronização opcional pelo seu próprio iCloud (Pro)", "Sim", "Sim, sincronização pelo iCloud", "Exige conta", "Exige conta para sincronizar"]
+      values: ["Sim, com sincronização opcional pelo seu próprio iCloud (Pro)", "Sim", "Sim, sincronização pelo iCloud", "Exige conta", "Não informado na página do app"]
     - feature: "SDKs de rastreamento ou análise de terceiros"
       values: ["Nenhum", "Veja a Privacidade do App na App Store", "Veja a Privacidade do App na App Store", "Veja a Privacidade do App na App Store", "Veja a Privacidade do App na App Store"]
-  footnote: "Os preços e recursos dos outros apps refletem a página pública de cada um e a descrição na App Store em maio de 2026. Apps mudam com frequência: confira os preços atuais na App Store antes de trocar."
+  footnote: "Os preços e recursos dos outros apps refletem a página pública de cada um e a descrição na App Store em maio de 2026; as células do Structured sobre aparelhos e conta, a App Store do Brasil em 23 de dezembro de 2026. Apps mudam com frequência: confira os preços atuais na App Store antes de trocar."
 
 value_points:
   - title: "O que sobra segue sozinho"
@@ -185,7 +185,7 @@ faq:
   - q: "O Taskful Day funciona no Apple Watch?"
     a: "Sim. O app para Apple Watch mostra Agora, Hoje e Amanhã, permite concluir ou adiar tarefas com um deslize e captura tarefas novas por ditado ou escrita à mão na tela. Ele precisa do app do iPhone instalado. A triagem da Caixa de entrada, o seletor de espaço de trabalho e as complicações “Tarefas movidas” e “Sequência do diário” são do Pro; a complicação Hoje é grátis."
   - q: "Qual é a diferença entre o Taskful Day e outros apps de lista de tarefas?"
-    a: "A maioria dos apps de tarefas acumula uma lista de pendências cada vez maior e marca o que você deixou de fazer. O Taskful Day planeja um dia por vez, passa as tarefas não concluídas para hoje automaticamente e não mostra selo de atraso na lista de Hoje. Ele também mostra o dia como um relógio, uma linha do tempo ou um mapa e funciona no iPhone, iPad, Mac e Apple Watch sem conta."
+    a: "A maioria dos apps de tarefas acumula uma lista de pendências cada vez maior e marca o que você deixou de fazer. O Taskful Day planeja um dia por vez, passa as tarefas não concluídas para hoje automaticamente e não mostra selo de atraso na lista de Hoje. Ele também mostra o dia como um relógio, uma linha do tempo ou um mapa e funciona no iPhone, iPad, Mac e Apple Watch sem conta. Veja os comparativos com o <a href=\"/pt-br/alternatives/alternativa-ao-todoist/\">Todoist</a> e o <a href=\"/pt-br/alternatives/alternativa-ao-structured/\">Structured</a>."
   - q: "O Taskful Day tem timer de foco?"
     a: "Sim, com o Pro. O Modo de foco mostra uma tarefa com os itens da lista, e o Pro acrescenta um timer de 10, 25 ou 45 minutos, ou de qualquer duração entre 5 e 120. No iPhone, a contagem regressiva também aparece como Atividade ao Vivo na Tela Bloqueada e na Dynamic Island."
   - q: "O Taskful Day é grátis?"
