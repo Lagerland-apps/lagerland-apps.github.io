@@ -3,7 +3,7 @@ layout: app
 slug: liftlog
 ref: /apps/liftlog/
 permalink: /pt-br/apps/liftlog/
-translated_from: 2026-11-08
+translated_from: 2026-12-23
 tagline: "Diário de treino: você paga uma vez e ele é seu."
 og_tagline: "Diário de treino com pagamento único."
 quick_answer: "O LiftLog é um app de treino de academia para iPhone, com pagamento único: 7 dias grátis sem cartão e depois uma compra de {P_IAP:Minimum} a {P_IAP:Patron}, sem assinatura e com o Compartilhamento Familiar ativado. Ele preenche cada série com os dados da sua última sessão, inicia sozinho o cronômetro de descanso e avisa na hora quando você bate um recorde pessoal. Traz 1.500 exercícios com demonstrações animadas, 40 programas prontos que podem sugerir sua próxima carga e 10 widgets para a Tela de Início e a Tela Bloqueada. Seus treinos ficam no seu iPhone, sem conta e sem análise de uso."

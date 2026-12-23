@@ -136,8 +136,8 @@ apps:
   pawza:
     third_party_sdks_list:
       - "ZIPFoundation (gestión local de archivos comprimidos para la exportación; sin red)"
-    network_calls: "Ninguna propia. El escaneo de documentos y la extracción con IA se ejecutan en el dispositivo. La sincronización opcional con iCloud usa tu propia base de datos privada de CloudKit."
-    data_leaves_device: "Solo a tu iCloud, si la activas."
+    network_calls: "Ninguna propia. El escaneo de documentos y la extracción con IA se ejecutan en el dispositivo. Cuando tu dispositivo ha iniciado sesión en iCloud, tus registros también se sincronizan a través de tu propia base de datos privada de CloudKit."
+    data_leaves_device: "Solo a tu iCloud, cuando tu dispositivo ha iniciado sesión en iCloud."
     analytics: "Ninguna."
     collected_data:
       - "Salud y forma física (vacunas, medicamentos; finalidad: funcionalidad de la app; datos no vinculados contigo, no usados para rastrearte)"
@@ -151,7 +151,7 @@ apps:
       - "Cámara: escanear los documentos del veterinario"
       - "Fototeca: adjuntar fotos y documentos que ya tienes"
       - "Notificaciones locales: recordatorios de vacunas, medicación y revisiones"
-    notes: "Las fichas, las fotos, los documentos escaneados y las notas se quedan por defecto en el dispositivo. El escaneo de documentos (OCR de Vision) se ejecuta en el dispositivo para todo el mundo. La extracción con IA de Apple Intelligence requiere Pawza Pro e iOS 26 o posterior en un dispositivo compatible, y también se ejecuta en el dispositivo. Los documentos no se suben para procesarlos. La sincronización opcional con iCloud usa tu propia base de datos privada de CloudKit."
+    notes: "Las fichas, las fotos, los documentos escaneados y las notas se guardan en el dispositivo. El escaneo de documentos (OCR de Vision) se ejecuta en el dispositivo para todo el mundo. La extracción con IA de Apple Intelligence requiere Pawza Pro e iOS 26 o posterior en un dispositivo compatible, y también se ejecuta en el dispositivo. Los documentos no se suben para procesarlos. Cuando el dispositivo ha iniciado sesión en iCloud, los registros también se sincronizan a través de tu propia base de datos privada de CloudKit."
   rightsplit:
     network_calls: "Una sola: el archivo público diario de tipos de cambio del Banco Central Europeo (eurofxref-daily.xml), que se descarga como mucho una vez al día para convertir divisas. No se envía ningún dato de usuario. El escaneo de tickets y el reparto de gastos no hacen ninguna llamada de red; para compartir se usa Mensajes o WhatsApp."
     data_leaves_device: "Solo a través de la hoja de compartir de iOS, cuando tú lo eliges."
@@ -205,15 +205,15 @@ apps:
       - "UserDefaults (CA92.1)"
     notes: "PrivacyInfo.xcprivacy declara NSPrivacyTracking en false, sin dominios de rastreo y sin tipos de datos recopilados, y la sección «Privacidad de la app» del App Store indica «No se recopilan datos». La app no tiene ningún entitlement: ni Game Center, ni iCloud, ni CloudKit, ni llavero compartido, ni App Group. El progreso se queda en el dispositivo."
   taskful-day:
-    network_calls: "Ninguna. La sincronización opcional con iCloud usa tu propio iCloud."
-    data_leaves_device: "Solo a tu iCloud, si la activas."
+    network_calls: "Ninguna propia. La sincronización opcional con iCloud usa tu propio iCloud, y la captura por voz usa el servicio de voz de Apple solo cuando tu idioma no se admite en el dispositivo y tú lo permites."
+    data_leaves_device: "A tu iCloud, si activas la sincronización. Una grabación de voz va al servicio de voz de Apple solo si tu idioma no se admite en el dispositivo y tú lo permites."
     analytics: "Ninguna."
     required_reason_apis:
       - "UserDefaults (CA92.1)"
       - "Marca de tiempo de archivo (C617.1)"
     permissions:
-      - "Micrófono (solo cuando usas la captura por voz): la transcripción se ejecuta en el dispositivo con el framework Speech de Apple"
-    notes: "Universal Purchase en iPhone, iPad y Mac. La captura por voz se procesa en el dispositivo."
+      - "Micrófono (solo cuando usas la captura por voz): el reconocimiento de voz de Apple se ejecuta en el dispositivo cuando tu idioma lo permite; si no, la grabación va al servicio de voz de Apple solo si lo permites"
+    notes: "Universal Purchase en iPhone, iPad y Mac. La captura por voz se ejecuta en el dispositivo cuando tu idioma lo permite; si no, la grabación va a Apple solo si lo permites."
   wanderwiki:
     network_calls: "Solo las API públicas de Wikipedia (en.wikipedia.org y las demás ediciones de idioma, según lo que elijas), más el servidor de imágenes de Wikimedia (upload.wikimedia.org) para las imágenes de los artículos. Sin cuenta, sin clave de API y sin cabeceras que te identifiquen."
     data_leaves_device: "Las peticiones de artículos a Wikipedia, igual que cuando un navegador visita el sitio."

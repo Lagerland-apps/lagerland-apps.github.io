@@ -133,8 +133,8 @@ apps:
   pawza:
     third_party_sdks_list:
       - "ZIPFoundation (lokale Archivverarbeitung für den Export, kein Netzwerk)"
-    network_calls: "Keine eigenen. Dokumentenscan und KI-Auslesen laufen auf dem Gerät. Die optionale iCloud-Synchronisierung nutzt deine eigene private CloudKit-Datenbank."
-    data_leaves_device: "Nur in dein iCloud, wenn du es einschaltest."
+    network_calls: "Keine eigenen. Dokumentenscan und KI-Auslesen laufen auf dem Gerät. Ist dein Gerät bei iCloud angemeldet, werden deine Einträge auch über deine eigene private CloudKit-Datenbank synchronisiert."
+    data_leaves_device: "Nur in dein iCloud, wenn dein Gerät bei iCloud angemeldet ist."
     analytics: "Keine."
     collected_data:
       - "Gesundheit und Fitness (Impfungen, Medikamente; Zweck: App-Funktionalität; nicht mit dir verknüpft, nicht zum Tracking verwendet)"
@@ -148,7 +148,7 @@ apps:
       - "Kamera: Dokumente vom Tierarzt scannen"
       - "Fotomediathek: vorhandene Fotos und Dokumente anhängen"
       - "Lokale Mitteilungen: Erinnerungen an Impfungen, Medikamente und Kontrolltermine"
-    notes: "Akten, Fotos, gescannte Dokumente und Notizen bleiben standardmäßig auf dem Gerät. Der Dokumentenscan (Texterkennung mit Vision) läuft für alle auf dem Gerät. Das KI-Auslesen mit Apple Intelligence braucht Pawza Pro und iOS 26 oder neuer auf einem geeigneten Gerät und läuft ebenfalls auf dem Gerät. Dokumente werden zur Verarbeitung nicht hochgeladen. Die optionale iCloud-Synchronisierung nutzt deine eigene private CloudKit-Datenbank."
+    notes: "Akten, Fotos, gescannte Dokumente und Notizen werden auf dem Gerät gespeichert. Der Dokumentenscan (Texterkennung mit Vision) läuft für alle auf dem Gerät. Das KI-Auslesen mit Apple Intelligence braucht Pawza Pro und iOS 26 oder neuer auf einem geeigneten Gerät und läuft ebenfalls auf dem Gerät. Dokumente werden zur Verarbeitung nicht hochgeladen. Ist das Gerät bei iCloud angemeldet, werden die Einträge auch über deine eigene private CloudKit-Datenbank synchronisiert."
   rightsplit:
     network_calls: "Eine: die öffentliche Datei mit den täglichen Wechselkursen der Europäischen Zentralbank (eurofxref-daily.xml), höchstens einmal am Tag abgerufen, um Währungen umzurechnen. Nutzerdaten werden dabei nicht gesendet. Belege scannen und aufteilen kommt ohne Netzwerk aus; geteilt wird über Nachrichten oder WhatsApp."
     data_leaves_device: "Nur über das Menü „Teilen“ von iOS, wenn du es so willst."
@@ -202,15 +202,15 @@ apps:
       - "UserDefaults (CA92.1)"
     notes: "PrivacyInfo.xcprivacy setzt NSPrivacyTracking auf false, ohne Tracking-Domains und ohne erfasste Datentypen, und Apples Angabe im App Store lautet „Keine Daten erfasst“. Entitlements hat die App überhaupt keine: kein Game Center, kein iCloud, kein CloudKit, keine gemeinsame Nutzung des Schlüsselbunds und keine App Group. Der Fortschritt bleibt auf dem Gerät."
   taskful-day:
-    network_calls: "Keine. Die optionale iCloud-Synchronisierung nutzt dein eigenes iCloud."
-    data_leaves_device: "Nur in dein iCloud, wenn du es einschaltest."
+    network_calls: "Keine eigenen. Die optionale iCloud-Synchronisierung nutzt dein eigenes iCloud, und die Spracheingabe nutzt Apples Spracherkennungsdienst nur, wenn deine Sprache auf dem Gerät nicht unterstützt wird und du es erlaubst."
+    data_leaves_device: "In dein iCloud, wenn du die Synchronisierung einschaltest. Eine Sprachaufnahme geht nur dann an Apples Spracherkennungsdienst, wenn deine Sprache auf dem Gerät nicht unterstützt wird und du es erlaubst."
     analytics: "Keine."
     required_reason_apis:
       - "UserDefaults (CA92.1)"
       - "Dateizeitstempel (C617.1)"
     permissions:
-      - "Mikrofon (nur bei der Spracheingabe): Die Spracherkennung läuft über Apples Speech-Framework auf dem Gerät"
-    notes: "Universal Purchase für iPhone, iPad und Mac. Die Spracheingabe wird auf dem Gerät verarbeitet."
+      - "Mikrofon (nur bei der Spracheingabe): Apples Spracherkennung läuft auf dem Gerät, wenn deine Sprache das unterstützt; sonst geht die Aufnahme nur mit deiner Erlaubnis an Apples Spracherkennungsdienst"
+    notes: "Universal Purchase für iPhone, iPad und Mac. Die Spracheingabe läuft auf dem Gerät, wenn deine Sprache das unterstützt; sonst geht die Aufnahme nur mit deiner Erlaubnis an Apple."
   wanderwiki:
     network_calls: "Nur die öffentlichen APIs von Wikipedia (en.wikipedia.org und je nach deiner Auswahl andere Sprachversionen), dazu der Bildserver von Wikimedia (upload.wikimedia.org) für Bilder in Artikeln. Kein Konto, kein API-Schlüssel, keine Header, die dich identifizieren."
     data_leaves_device: "Artikelabrufe an Wikipedia, genau wie beim Besuch der Website im Browser."

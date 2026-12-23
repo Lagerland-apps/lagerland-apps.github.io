@@ -137,8 +137,8 @@ apps:
   pawza:
     third_party_sdks_list:
       - "ZIPFoundation (lokale verwerking van archieven voor het exporteren; geen netwerk)"
-    network_calls: "Geen eigen verbindingen. Het scannen van documenten en de AI-extractie draaien op je apparaat. Optionele iCloud-synchronisatie gebruikt je eigen privé-database in CloudKit."
-    data_leaves_device: "Alleen je iCloud, als je synchronisatie aanzet."
+    network_calls: "Geen eigen verbindingen. Het scannen van documenten en de AI-extractie draaien op je apparaat. Als je apparaat bij iCloud is ingelogd, synchroniseren je gegevens ook via je eigen privé-database in CloudKit."
+    data_leaves_device: "Alleen je iCloud, als je apparaat bij iCloud is ingelogd."
     analytics: "Geen."
     collected_data:
       - "Gezondheid en fitness (vaccinaties, medicijnen; doel: App-functionaliteit; niet aan jou gekoppeld, niet gebruikt om je te volgen)"
@@ -152,7 +152,7 @@ apps:
       - "Camera: documenten van de dierenarts scannen"
       - "Fotobibliotheek: bestaande foto’s en documenten toevoegen"
       - "Lokale meldingen: herinneringen voor vaccinaties, medicijnen en controles"
-    notes: "Dossiers, foto’s, gescande documenten en notities blijven standaard op je apparaat. Het scannen van documenten (Vision-OCR) draait voor iedereen op het apparaat. AI-extractie met Apple Intelligence vereist Pawza Pro en iOS 26 of nieuwer op een geschikt apparaat, en draait ook op het apparaat. Documenten worden niet geüpload om te worden verwerkt. Optionele iCloud-synchronisatie gebruikt je eigen privé-database in CloudKit."
+    notes: "Dossiers, foto’s, gescande documenten en notities worden op het apparaat bewaard. Het scannen van documenten (Vision-OCR) draait voor iedereen op het apparaat. AI-extractie met Apple Intelligence vereist Pawza Pro en iOS 26 of nieuwer op een geschikt apparaat, en draait ook op het apparaat. Documenten worden niet geüpload om te worden verwerkt. Als het apparaat bij iCloud is ingelogd, synchroniseren de gegevens ook via je eigen privé-database in CloudKit."
   rightsplit:
     network_calls: "Eén: het openbare dagelijkse bestand met wisselkoersen van de Europese Centrale Bank (eurofxref-daily.xml), hoogstens één keer per dag opgehaald voor de omrekening van valuta. Er worden geen gebruikersgegevens verstuurd. Het scannen van bonnetjes en het splitsen maken geen netwerkverbindingen; delen gaat via Berichten of WhatsApp."
     data_leaves_device: "Alleen via het deelmenu van iOS, als jij dat kiest."
@@ -206,15 +206,15 @@ apps:
       - "UserDefaults (CA92.1)"
     notes: "PrivacyInfo.xcprivacy zet NSPrivacyTracking op false, zonder trackingdomeinen en zonder verzamelde gegevenstypen, en het privacylabel in de App Store zegt ‘Er worden geen gegevens verzameld’. De app heeft helemaal geen entitlements: geen Game Center, iCloud, CloudKit, delen van de sleutelhanger of App Group. Je voortgang blijft op het apparaat."
   taskful-day:
-    network_calls: "Geen. Optionele iCloud-synchronisatie gebruikt je eigen iCloud."
-    data_leaves_device: "Alleen je iCloud, als je synchronisatie aanzet."
+    network_calls: "Geen eigen verbindingen. Optionele iCloud-synchronisatie gebruikt je eigen iCloud, en spraakinvoer gebruikt de spraakdienst van Apple alleen als je taal niet op het apparaat wordt ondersteund en je dat toestaat."
+    data_leaves_device: "Naar je iCloud, als je synchronisatie aanzet. Een spraakopname gaat alleen naar de spraakdienst van Apple als je taal niet op het apparaat wordt ondersteund en je dat toestaat."
     analytics: "Geen."
     required_reason_apis:
       - "UserDefaults (CA92.1)"
       - "Bestandstijdstempel (C617.1)"
     permissions:
-      - "Microfoon (alleen als je spraakinvoer gebruikt): spraak-naar-tekst draait op het apparaat via het Speech-framework van Apple"
-    notes: "Universele aankoop op iPhone, iPad en Mac. Spraakinvoer wordt op het apparaat verwerkt."
+      - "Microfoon (alleen als je spraakinvoer gebruikt): de spraakherkenning van Apple draait op het apparaat als je taal dat ondersteunt; anders gaat de opname alleen naar de spraakdienst van Apple als je dat toestaat"
+    notes: "Universele aankoop op iPhone, iPad en Mac. Spraakinvoer draait op het apparaat als je taal dat ondersteunt; anders gaat de opname alleen naar Apple als je dat toestaat."
   wanderwiki:
     network_calls: "Alleen de openbare API’s van Wikipedia (en.wikipedia.org en de andere taalversies, afhankelijk van je keuze), plus de afbeeldingenserver van Wikimedia (upload.wikimedia.org) voor de afbeeldingen bij artikelen. Geen account, geen API-sleutel, geen headers die je identificeren."
     data_leaves_device: "Aanvragen van artikelen bij Wikipedia, net als wanneer een browser de site bezoekt."

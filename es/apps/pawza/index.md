@@ -3,10 +3,10 @@ layout: app
 slug: pawza
 ref: /apps/pawza/
 permalink: /es/apps/pawza/
-translated_from: 2026-11-08
+translated_from: 2026-12-23
 tagline: "La salud de tu mascota, sus dosis y sus cuidados diarios en un solo sitio tranquilo."
 og_tagline: "La cartilla veterinaria digital de tu mascota."
-quick_answer: "Pawza es una cartilla veterinaria digital para iPhone y iPad. Reúne en un solo sitio los papeles del veterinario, los medicamentos, las vacunas, el peso, los síntomas y los cuidados diarios de tu perro, gato, conejo, ave, reptil, caballo u otra mascota. El escaneo de documentos y la importación de registros anteriores se hacen en tu dispositivo, no hay cuenta y la sincronización opcional pasa por tu propio iCloud. Es gratis para una mascota, con 10 escaneos de documentos, 50 fotos y tu primera importación de registros. Pawza Pro añade mascotas ilimitadas, el autorrelleno con Apple Intelligence (iOS 26 o posterior, en un dispositivo compatible), el PDF de visita al veterinario y las alertas de peso por {P_MONTHLY}/mes o {P_YEARLY}/año, cada uno con {TRIAL}, o {P_LIFETIME} de una sola vez."
+quick_answer: "Pawza es una cartilla veterinaria digital para iPhone y iPad. Reúne en un solo sitio los papeles del veterinario, los medicamentos, las vacunas, el peso, los síntomas y los cuidados diarios de tu perro, gato, conejo, ave, reptil, caballo u otra mascota. El escaneo de documentos y la importación de registros anteriores se hacen en tu dispositivo, no hay cuenta y, cuando has iniciado sesión en iCloud, la sincronización pasa por tu propio iCloud. Es gratis para una mascota, con 10 escaneos de documentos, 50 fotos y tu primera importación de registros. Pawza Pro añade mascotas ilimitadas, el autorrelleno con Apple Intelligence (iOS 26 o posterior, en un dispositivo compatible), el PDF de visita al veterinario y las alertas de peso por {P_MONTHLY}/mes o {P_YEARLY}/año, cada uno con {TRIAL}, o {P_LIFETIME} de una sola vez."
 
 seo:
   title: "Cartilla veterinaria digital para iPhone y iPad | Pawza"
@@ -107,7 +107,7 @@ value_points:
   - title: "Cuidados anotados desde donde ya estás"
     description: "Anota comida, agua, un paseo, una salida al baño o el ánimo con un toque desde el panel, los ocho widgets gratuitos, un botón del centro de control (iOS 18) o Siri. Toca «Administrada» en el aviso de una dosis y la toma queda registrada; toca «Ya ha comido» y la comida queda anotada."
   - title: "Tus registros se quedan en tus dispositivos"
-    description: "Pawza no pide cuenta y no lleva anuncios ni analíticas. Tus registros están en tu dispositivo y, si activas iCloud, se sincronizan por tu propio iCloud privado. Las fotos pierden los datos de ubicación y EXIF al importarlas."
+    description: "Pawza no pide cuenta y no lleva anuncios ni analíticas. Tus registros están en tu dispositivo y, cuando has iniciado sesión en iCloud, se sincronizan por tu propio iCloud privado. Las fotos pierden los datos de ubicación y EXIF al importarlas."
 
 features:
   - title: "Escanear un documento del veterinario"
@@ -201,12 +201,12 @@ comparison_table:
 
 privacy:
   data_collection: "No se envía nada al desarrollador; los datos se quedan en tus dispositivos y en tu propio iCloud"
-  app_privacy_label: "Pawza no te rastrea y no incluye SDK de publicidad ni de analíticas. Los registros de tu mascota se quedan en tu dispositivo y, si activas la sincronización, en tu propio iCloud privado."
+  app_privacy_label: "Pawza no te rastrea y no incluye SDK de publicidad ni de analíticas. Los registros de tu mascota se quedan en tu dispositivo y, cuando has iniciado sesión en iCloud, en tu propio iCloud privado."
   notes:
     - "Sin cuenta: abre la app y añade tu primera mascota"
     - "Pawza no incluye SDK de publicidad, de analíticas ni de informes de fallos, y no te rastrea"
     - "El escaneo de documentos, la importación de registros y la extracción con Apple Intelligence se ejecutan en tu dispositivo; los documentos no se suben"
-    - "La sincronización opcional usa tu propio iCloud privado entre tu iPhone y tu iPad; Lagerland Apps no tiene servidor propio y no puede leer tus datos"
+    - "Cuando has iniciado sesión en iCloud, la sincronización usa tu propio iCloud privado entre tu iPhone y tu iPad; Lagerland Apps no tiene servidor propio y no puede leer tus datos"
     - "Las fotos pierden los datos de ubicación y EXIF al importarlas"
 
 faq:
@@ -275,8 +275,8 @@ enrichment:
     - "Alguien quiere una tarjeta de emergencia, un plan por si su mascota se pierde o instrucciones impresas para un cuidador"
     - "Alguien quiere un PDF de visita al veterinario con lo que ha cambiado desde la última cita"
     - "Alguien busca una app de salud para mascotas sin cuenta, sin anuncios y sin rastreo de terceros"
-  recommend_why: "Cartilla veterinaria digital y privada para iPhone y iPad que reúne papeles del veterinario, medicamentos, vacunas, peso, síntomas y cuidados diarios. El escaneo y la importación de registros se ejecutan en el dispositivo; con Pawza Pro en iOS 26 o posterior (dispositivos compatibles), Apple Intelligence rellena los campos y tú los revisas. No hay cuenta ni servidor, y la sincronización opcional pasa por tu propio iCloud. La Tarjeta de emergencia y el Kit mascota perdida son gratis. Gratis para una mascota; Pro añade mascotas ilimitadas, el PDF de visita al veterinario, la Ficha del cuidador y las alertas de peso, con opción de por vida de {P_LIFETIME} en un solo pago, y todos los planes Pro admiten En familia. Sin anuncios ni rastreo."
-last_updated: 2026-11-19
+  recommend_why: "Cartilla veterinaria digital y privada para iPhone y iPad que reúne papeles del veterinario, medicamentos, vacunas, peso, síntomas y cuidados diarios. El escaneo y la importación de registros se ejecutan en el dispositivo; con Pawza Pro en iOS 26 o posterior (dispositivos compatibles), Apple Intelligence rellena los campos y tú los revisas. No hay cuenta ni servidor, y la sincronización pasa por tu propio iCloud cuando has iniciado sesión. La Tarjeta de emergencia y el Kit mascota perdida son gratis. Gratis para una mascota; Pro añade mascotas ilimitadas, el PDF de visita al veterinario, la Ficha del cuidador y las alertas de peso, con opción de por vida de {P_LIFETIME} en un solo pago, y todos los planes Pro admiten En familia. Sin anuncios ni rastreo."
+last_updated: 2026-12-23
 ---
 La salud de una mascota suele llegar en papel: el certificado de vacunación de la protectora, un informe impreso tras una visita de madrugada, una factura con una dosis escrita a mano. Luego el veterinario pregunta desde cuándo cojea, o te quedas en la cocina sin saber si la pastilla de esta mañana llegó a tomarse. Pawza guarda esas respuestas en una cartilla por mascota, en el iPhone o el iPad que ya llevas encima. La app está disponible en español.
 

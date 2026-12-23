@@ -237,31 +237,31 @@ features:
 
 screenshots:
   - src: "/assets/screenshots/liftlog/1.webp"
-    alt: "LiftLog paywall: free for 7 days, no card and no auto-renew"
-  - src: "/assets/screenshots/liftlog/2.webp"
-    alt: "LiftLog exercise detail for the barbell bench press with how-to steps"
-  - src: "/assets/screenshots/liftlog/3.webp"
-    alt: "LiftLog personal bests and rep PRs with an estimated 1RM chart"
-  - src: "/assets/screenshots/liftlog/4.webp"
     alt: "LiftLog active workout logging weight and reps for each set"
+  - src: "/assets/screenshots/liftlog/2.webp"
+    alt: "LiftLog paywall: free for 7 days, no card and no auto-renew"
+  - src: "/assets/screenshots/liftlog/3.webp"
+    alt: "LiftLog set entry with a numeric keypad for weight and reps"
+  - src: "/assets/screenshots/liftlog/4.webp"
+    alt: "LiftLog progress screen with monthly workouts, volume and an activity heatmap"
   - src: "/assets/screenshots/liftlog/5.webp"
-    alt: "LiftLog home screen with the next workout and recent sessions"
+    alt: "LiftLog programs list with the active program"
   - src: "/assets/screenshots/liftlog/6.webp"
-    alt: "LiftLog paywall with one-time pricing tiers"
+    alt: "LiftLog rest timer between sets"
   - src: "/assets/screenshots/liftlog/7.webp"
     alt: "LiftLog privacy screen: workouts stay on your phone with no account"
   - src: "/assets/screenshots/liftlog/8.webp"
-    alt: "LiftLog three-day push pull legs program detail"
+    alt: "LiftLog paywall with one-time pricing tiers"
   - src: "/assets/screenshots/liftlog/9.webp"
-    alt: "LiftLog progress screen with monthly workouts, volume and an activity heatmap"
+    alt: "LiftLog three-day push pull legs program detail"
   - src: "/assets/screenshots/liftlog/10.webp"
-    alt: "LiftLog programs list with the active program"
+    alt: "LiftLog exercise detail for the barbell bench press with how-to steps"
   - src: "/assets/screenshots/liftlog/11.webp"
-    alt: "LiftLog set entry with a numeric keypad for weight and reps"
+    alt: "LiftLog personal bests and rep PRs with an estimated 1RM chart"
   - src: "/assets/screenshots/liftlog/12.webp"
     alt: "LiftLog templates catalog with goal and frequency filters"
   - src: "/assets/screenshots/liftlog/13.webp"
-    alt: "LiftLog rest timer between sets"
+    alt: "LiftLog home screen with the Start Workout button and recent workouts"
 
 privacy:
   data_collection: "none"
@@ -326,7 +326,7 @@ ratings:
   value: "5.0"
   count: 2
   last_synced: "2026-10-29"
-last_updated: 2026-11-08
+last_updated: 2026-12-23
 ---
 LiftLog is a gym workout tracker for iPhone that you pay for once. The first 7 days are free with no card on file. After that you buy the app once at one of four tiers, from {P_IAP:Minimum} (Fair) to {P_IAP:Patron} (Patron). Every tier unlocks the same app, nothing renews, and Family Sharing is on. If you never buy, your history, charts, and exports stay open to you.
 

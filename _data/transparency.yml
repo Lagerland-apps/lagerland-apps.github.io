@@ -263,8 +263,8 @@ apps:
     third_party_sdks: 1
     third_party_sdks_list: ["ZIPFoundation (local archive handling for export; no network)"]
     account_required: false
-    network_calls: "None of its own. Document scanning and AI extraction run on-device. Optional iCloud sync uses your own CloudKit private database."
-    data_leaves_device: "Your iCloud only, if enabled."
+    network_calls: "None of its own. Document scanning and AI extraction run on-device. When your device is signed in to iCloud, your records also sync through your own CloudKit private database."
+    data_leaves_device: "Your iCloud only, when your device is signed in to iCloud."
     analytics: "None."
     collected_data:
       - "Health & Fitness (vaccinations, medications; purpose: app functionality, not linked, not used for tracking)"
@@ -278,7 +278,7 @@ apps:
       - "Camera: scan vet documents"
       - "Photo Library: attach existing photos and documents"
       - "Local notifications: vaccination, medication, and checkup reminders"
-    notes: "Records, photos, scanned documents, and notes stay on-device by default. Document scanning (Vision OCR) runs on-device for everyone. AI extraction with Apple Intelligence needs Pawza Pro and iOS 26 or later on an eligible device, and also runs on-device. Documents are not uploaded for processing. Optional iCloud sync uses your own private CloudKit database."
+    notes: "Records, photos, scanned documents, and notes are stored on the device. Document scanning (Vision OCR) runs on-device for everyone. AI extraction with Apple Intelligence needs Pawza Pro and iOS 26 or later on an eligible device, and also runs on-device. Documents are not uploaded for processing. When the device is signed in to iCloud, records also sync through your own private CloudKit database."
 
   - slug: rightsplit
     manifest_source: submission
@@ -407,16 +407,16 @@ apps:
     third_party_sdks: 0
     third_party_sdks_list: []
     account_required: false
-    network_calls: "None. Optional iCloud sync uses your own iCloud."
-    data_leaves_device: "Your iCloud only, if enabled."
+    network_calls: "None of its own. Optional iCloud sync uses your own iCloud, and voice capture uses Apple's speech service only when your language isn't supported on the device and you allow it."
+    data_leaves_device: "To your iCloud, if you turn on sync. A voice recording goes to Apple's speech service only if your language isn't supported on the device and you allow it."
     analytics: "None."
     collected_data: []
     required_reason_apis:
       - "UserDefaults (CA92.1)"
       - "File timestamp (C617.1)"
     permissions:
-      - "Microphone (only when you use voice capture): speech-to-text runs on-device via Apple's SpeechFramework"
-    notes: "Universal Purchase across iPhone, iPad, and Mac. Voice capture is processed on-device."
+      - "Microphone (only when you use voice capture): Apple's speech recognition runs on the device when your language supports it; otherwise the recording goes to Apple's speech service only if you allow it"
+    notes: "Universal Purchase across iPhone, iPad, and Mac. Voice capture runs on the device when your language supports it; otherwise the recording goes to Apple only if you allow it."
 
   - slug: wanderwiki
     manifest_source: source

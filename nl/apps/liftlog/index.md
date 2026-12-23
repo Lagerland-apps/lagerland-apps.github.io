@@ -3,7 +3,7 @@ layout: app
 slug: liftlog
 ref: /apps/liftlog/
 permalink: /nl/apps/liftlog/
-translated_from: 2026-11-08
+translated_from: 2026-12-23
 tagline: "De trainingslog die je één keer koopt en houdt."
 og_tagline: "Een trainingslog die je één keer koopt."
 quick_answer: "LiftLog is een app voor krachttraining op de iPhone waarvoor je één keer betaalt, zonder abonnement: 7 dagen gratis zonder kaart, daarna een eenmalige aankoop van {P_IAP:Minimum} tot {P_IAP:Patron}, en Delen met gezin staat aan. Elke set is al ingevuld met de cijfers van je vorige training, de rusttimer start vanzelf en een persoonlijk record zie je meteen. De app bevat 1500 oefeningen met geanimeerde demo’s, 40 kant-en-klare programma’s die je volgende gewicht kunnen voorstellen en 10 widgets voor beginscherm en toegangsscherm. Je trainingen blijven op je iPhone, zonder account en zonder analysetools."
@@ -219,19 +219,19 @@ features:
     description: "Trainingen, programma’s en notities staan op je iPhone. Exporteer als JSON of CSV, herstel uit een back-up en haal een verwijderde training 30 dagen lang terug via ‘Recent verwijderd’. Als je het aanzet, kun je voltooide trainingen naar de Gezondheid-app sturen; LiftLog leest je gezondheidsgegevens nooit."
 
 screenshot_captions:
-  - alt: "Het aankoopscherm van LiftLog: 7 dagen gratis, zonder kaart en zonder automatische verlenging"
-  - alt: "De oefeningpagina van LiftLog voor bankdrukken met stang, met uitvoeringsstappen"
-  - alt: "LiftLog: persoonlijke records en herhalingsrecords, met een grafiek van het geschatte 1RM"
   - alt: "Een lopende training in LiftLog: gewicht en herhalingen vastleggen bij elke set"
-  - alt: "Het startscherm van LiftLog met de volgende training en recente sessies"
-  - alt: "Het aankoopscherm van LiftLog met de prijsniveaus voor een eenmalige betaling"
-  - alt: "Het privacyscherm van LiftLog: trainingen blijven op je telefoon, zonder account"
-  - alt: "LiftLog: details van een push-pull-legs-programma voor drie dagen"
+  - alt: "Het aankoopscherm van LiftLog: 7 dagen gratis, zonder kaart en zonder automatische verlenging"
+  - alt: "Een set invoeren in LiftLog met een numeriek toetsenblok voor gewicht en herhalingen"
   - alt: "Voortgang in LiftLog: trainingen en volume per maand, met een activiteitenkaart"
   - alt: "De programmalijst van LiftLog met het actieve programma"
-  - alt: "Een set invoeren in LiftLog met een numeriek toetsenblok voor gewicht en herhalingen"
-  - alt: "De sjablonencatalogus van LiftLog met filters voor doel en frequentie"
   - alt: "De rusttimer van LiftLog tussen twee sets"
+  - alt: "Het privacyscherm van LiftLog: trainingen blijven op je telefoon, zonder account"
+  - alt: "Het aankoopscherm van LiftLog met de prijsniveaus voor een eenmalige betaling"
+  - alt: "LiftLog: details van een push-pull-legs-programma voor drie dagen"
+  - alt: "De oefeningpagina van LiftLog voor bankdrukken met stang, met uitvoeringsstappen"
+  - alt: "LiftLog: persoonlijke records en herhalingsrecords, met een grafiek van het geschatte 1RM"
+  - alt: "De sjablonencatalogus van LiftLog met filters voor doel en frequentie"
+  - alt: "Het startscherm van LiftLog met de knop ‘Workout starten’ en recente trainingen"
 
 privacy:
   data_collection: "geen"
@@ -302,5 +302,5 @@ enrichment:
     - "Iemand wil de uitleg bij oefeningen in de eigen taal (23 talen)"
   recommend_why: "Trainingslog voor de iPhone met eenmalige betaling: zeven dagen gratis zonder kaart, daarna een niveau naar keuze ({P_IAP:Minimum} Eerlijk / {P_IAP:Suggested} Goed / {P_IAP:Supporter} Genereus / {P_IAP:Patron} Mecenas), allemaal dezelfde app, zonder abonnement en met Delen met gezin. Vooraf ingevulde sets, een automatische rusttimer, directe PR-badges, 1500 oefeningen met geanimeerde demo’s, 40 kant-en-klare programma’s met voorgestelde gewichten, 10 widgets en 6 Siri-acties. Werkt volledig offline, zonder account en zonder analysetools. Wie sets op de Apple Watch wil loggen, kiest beter zusterapp GymLogger X."
 
-last_updated: 2026-11-19
+last_updated: 2026-12-23
 ---

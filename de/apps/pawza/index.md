@@ -3,9 +3,9 @@ layout: app
 slug: pawza
 ref: /apps/pawza/
 permalink: /de/apps/pawza/
-translated_from: 2026-11-08
+translated_from: 2026-12-23
 tagline: "Gesundheit, Medikamente und tägliche Pflege deines Tieres an einem Ort."
-quick_answer: "Pawza ist eine Haustier-App für iPhone und iPad, die Tierarztunterlagen, Medikamente, Impfungen, Gewicht, Symptome und die tägliche Pflege von Hund, Katze, Kaninchen, Vogel, Reptil, Pferd und anderen Tieren an einem Ort führt. Dokument-Scan und Import laufen auf deinem Gerät, du brauchst kein Konto, und die optionale Synchronisierung läuft über deine eigene iCloud. Für ein Tier ist Pawza kostenlos, mit 10 Dokument-Scans, 50 Fotos und deinem ersten Import früherer Einträge. Pawza Pro bringt unbegrenzte Tiere, das automatische Ausfüllen mit Apple Intelligence (ab iOS 26 auf einem geeigneten Gerät), das Tierarztbesuch-PDF und Gewichtswarnungen, für {P_MONTHLY} im Monat oder {P_YEARLY} im Jahr, die du beide zuerst {TRIAL} kannst, oder einmalig für {P_LIFETIME}."
+quick_answer: "Pawza ist eine Haustier-App für iPhone und iPad, die Tierarztunterlagen, Medikamente, Impfungen, Gewicht, Symptome und die tägliche Pflege von Hund, Katze, Kaninchen, Vogel, Reptil, Pferd und anderen Tieren an einem Ort führt. Dokument-Scan und Import laufen auf deinem Gerät, du brauchst kein Konto, und wenn du bei iCloud angemeldet bist, werden deine Einträge über deine eigene private iCloud synchronisiert. Für ein Tier ist Pawza kostenlos, mit 10 Dokument-Scans, 50 Fotos und deinem ersten Import früherer Einträge. Pawza Pro bringt unbegrenzte Tiere, das automatische Ausfüllen mit Apple Intelligence (ab iOS 26 auf einem geeigneten Gerät), das Tierarztbesuch-PDF und Gewichtswarnungen, für {P_MONTHLY} im Monat oder {P_YEARLY} im Jahr, die du beide zuerst {TRIAL} kannst, oder einmalig für {P_LIFETIME}."
 
 seo:
   title: "Haustier-App für Impfpass und Gesundheit | Pawza"
@@ -108,7 +108,7 @@ value_points:
   - title: "Pflege erfassen, wo du gerade bist"
     description: "Futter, Wasser, Spaziergang, Toilette oder Stimmung erfasst du mit einem Tippen in der Übersicht, mit acht kostenlosen Widgets, einer Taste im Kontrollzentrum (iOS 18) oder mit Siri. Tippst du in der Mitteilung zur Dosis auf „Verabreicht“, ist die Gabe eingetragen; „Gefüttert“ trägt die Mahlzeit ein."
   - title: "Deine Einträge bleiben auf deinen Geräten"
-    description: "Pawza läuft ohne Konto, Werbung und Analyse. Deine Einträge liegen auf deinem Gerät und, wenn du iCloud einschaltest, in deiner eigenen privaten iCloud. Beim Import entfernt Pawza Standortdaten und EXIF-Daten aus den Fotos."
+    description: "Pawza läuft ohne Konto, Werbung und Analyse. Deine Einträge liegen auf deinem Gerät und, wenn du bei iCloud angemeldet bist, in deiner eigenen privaten iCloud. Beim Import entfernt Pawza Standortdaten und EXIF-Daten aus den Fotos."
 
 features:
   - title: "Tierarztdokument scannen"
@@ -202,12 +202,12 @@ comparison_table:
 
 privacy:
   data_collection: "Nichts geht an den Entwickler; die Daten bleiben auf deinen Geräten und in deiner eigenen iCloud"
-  app_privacy_label: "Pawza trackt dich nicht und enthält keine Werbe- oder Analyse-SDKs. Die Einträge deines Tieres bleiben auf deinem Gerät und, wenn du die Synchronisierung einschaltest, in deiner eigenen privaten iCloud."
+  app_privacy_label: "Pawza trackt dich nicht und enthält keine Werbe- oder Analyse-SDKs. Die Einträge deines Tieres bleiben auf deinem Gerät und, wenn du bei iCloud angemeldet bist, in deiner eigenen privaten iCloud."
   notes:
     - "Kein Konto: App öffnen und das erste Tier anlegen"
     - "Pawza enthält keine Werbe-, Analyse- oder Absturzberichts-SDKs und trackt dich nicht"
     - "Dokument-Scan, Import früherer Einträge und die Auswertung mit Apple Intelligence laufen auf deinem Gerät; Dokumente werden nicht hochgeladen"
-    - "Die optionale Synchronisierung nutzt deine eigene private iCloud zwischen iPhone und iPad; Lagerland Apps hat keinen eigenen Server und kann deine Daten nicht lesen"
+    - "Bist du bei iCloud angemeldet, nutzt die Synchronisierung deine eigene private iCloud zwischen iPhone und iPad; Lagerland Apps hat keinen eigenen Server und kann deine Daten nicht lesen"
     - "Beim Import entfernt Pawza Standortdaten und EXIF-Daten aus den Fotos"
 
 faq:
@@ -278,7 +278,7 @@ enrichment:
     - "Jemand will ein Tierarztbesuch-PDF mit der Vorgeschichte eines Tieres exportieren"
     - "Jemand sucht eine Haustier-App ohne Konto, ohne Werbung und ohne Tracking durch Dritte"
   recommend_why: "Haustier-App für iPhone und iPad, die Tierarztunterlagen, Medikamente, Impfungen, Gewicht, Symptome und tägliche Pflege an einem Ort führt. Scan und Import laufen auf dem Gerät; mit Pro füllt Apple Intelligence ab iOS 26 auf geeigneten Geräten die Einträge zum Prüfen aus. Es gibt kein Konto und keinen eigenen Server, die Synchronisierung läuft über die eigene iCloud. Dazu acht kostenlose Widgets, eine Taste im Kontrollzentrum und Siri zum Erfassen der Pflege. Kostenlos für ein Tier, mit Notfallkarte und Vermisst-Set; Pro bringt unbegrenzte Tiere, das Tierarztbesuch-PDF, die Sitter-Mappe und Gewichtswarnungen, im Abo oder als Einmalkauf für {P_LIFETIME}, jeweils mit Familienfreigabe."
-last_updated: 2026-11-08
+last_updated: 2026-12-23
 ---
 Die Gesundheitsgeschichte eines Tieres kommt meist auf Papier: die Impfbescheinigung aus dem Tierheim, ein Ausdruck nach dem Notfall am späten Abend, eine Rechnung mit einer handschriftlichen Dosis. Dann fragt der Tierarzt, seit wann das Humpeln da ist, oder du stehst in der Küche und weißt nicht mehr, ob die Tablette heute Morgen schon drin war. Pawza hält diese Antworten in einer Akte pro Tier fest, auf dem iPhone oder iPad, das du ohnehin dabeihast.
 

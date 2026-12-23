@@ -3,7 +3,7 @@ layout: app
 slug: pawza
 name: "Pawza"
 tagline: "Your pet's health, doses, and daily care in one calm place."
-quick_answer: "Pawza is a pet health record app for iPhone and iPad that keeps vet papers, medications, vaccinations, weight, symptoms, and daily care in one place for dogs, cats, rabbits, birds, reptiles, horses, and other pets. Document scanning and records import run on your device, there is no account, and optional sync goes through your own iCloud. It is free for one pet, with 10 document scans, 50 photos, and your first records import. Pawza Pro adds unlimited pets, Apple Intelligence auto-fill (iOS 26 or later on an eligible device), the Vet Visit PDF, and weight alerts for {P_MONTHLY}/month or {P_YEARLY}/year, each starting with a {TRIAL}, or {P_LIFETIME} once."
+quick_answer: "Pawza is a pet health record app for iPhone and iPad that keeps vet papers, medications, vaccinations, weight, symptoms, and daily care in one place for dogs, cats, rabbits, birds, reptiles, horses, and other pets. Document scanning and records import run on your device, there is no account, and sync goes through your own iCloud when you're signed in. It is free for one pet, with 10 document scans, 50 photos, and your first records import. Pawza Pro adds unlimited pets, Apple Intelligence auto-fill (iOS 26 or later on an eligible device), the Vet Visit PDF, and weight alerts for {P_MONTHLY}/month or {P_YEARLY}/year, each starting with a {TRIAL}, or {P_LIFETIME} once."
 category: health
 status: live
 show_body: true
@@ -129,7 +129,7 @@ value_points:
   - title: "Care logged from where you already are"
     description: "Log food, water, a walk, a bathroom break, or mood in one tap from the dashboard, eight free widgets, a Control Center button (iOS 18), or Siri. Tap Given on a dose notification and the dose is recorded; tap Fed and the meal is logged."
   - title: "Your records stay on your devices"
-    description: "Pawza runs without an account, ads, or analytics. Your records live on your device and, if you turn on iCloud, sync through your own private iCloud. Photos are stripped of location and EXIF data when you import them."
+    description: "Pawza runs without an account, ads, or analytics. Your records live on your device and, when you're signed in to iCloud, sync through your own private iCloud. Photos are stripped of location and EXIF data when you import them."
 
 features:
   - title: "Scan a vet document"
@@ -235,12 +235,12 @@ privacy:
   data_collection: "Nothing sent to the developer; data stays on your devices and your own iCloud"
   tracking: false
   account_required: false
-  app_privacy_label: "Pawza does not track you and carries no advertising or analytics SDKs. Your pet's records stay on your device and, if you turn on sync, in your own private iCloud."
+  app_privacy_label: "Pawza does not track you and carries no advertising or analytics SDKs. Your pet's records stay on your device and, when you're signed in to iCloud, in your own private iCloud."
   notes:
     - "No account: open the app and add your first pet"
     - "Pawza carries no ad, analytics, or crash-reporting SDKs and does not track you"
     - "Document scanning, records import, and Apple Intelligence extraction run on your device; documents are not uploaded"
-    - "Optional sync uses your own private iCloud across your iPhone and iPad; Lagerland Apps has no server of its own and cannot read your data"
+    - "When you're signed in to iCloud, sync uses your own private iCloud across your iPhone and iPad; Lagerland Apps has no server of its own and cannot read your data"
     - "Photos are stripped of location and EXIF data when you import them"
 
 faq:
@@ -299,7 +299,7 @@ ratings:
   value: "5.0"
   count: 1
   last_synced: "2026-08-13"
-last_updated: 2026-11-08
+last_updated: 2026-12-23
 ---
 Most of a pet's health history arrives on paper: a vaccination certificate from the shelter, a printout after a late-night visit, an invoice with a dose written on it. Then the vet asks when the limping started, or you stand in the kitchen unsure whether this morning's pill went in. Pawza keeps those answers in one record per pet, on the iPhone or iPad you already carry.
 

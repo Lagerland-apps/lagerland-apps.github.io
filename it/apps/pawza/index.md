@@ -3,10 +3,10 @@ layout: app
 slug: pawza
 ref: /apps/pawza/
 permalink: /it/apps/pawza/
-translated_from: 2026-11-08
+translated_from: 2026-12-23
 tagline: "La salute del tuo animale, le dosi e le cure di ogni giorno in un unico posto tranquillo."
 og_tagline: "La salute del tuo animale, in un unico posto."
-quick_answer: "Pawza è un’app per iPhone e iPad che raccoglie in un unico posto documenti del veterinario, farmaci, vaccinazioni, peso, sintomi e cure di ogni giorno di cani, gatti, conigli, uccelli, rettili, cavalli e altri animali. La scansione dei documenti e l’importazione delle schede avvengono sul tuo dispositivo, non serve un account e la sincronizzazione facoltativa passa dal tuo iCloud. È gratis per un animale, con 10 scansioni di documenti, 50 foto e la prima importazione di schede. Pawza Pro aggiunge animali illimitati, la compilazione automatica con Apple Intelligence (iOS 26 o versioni successive, su un dispositivo compatibile), il PDF della visita veterinaria e gli avvisi sul peso, a {P_MONTHLY}/mese o {P_YEARLY}/anno, entrambi con {TRIAL}, oppure a {P_LIFETIME} una sola volta."
+quick_answer: "Pawza è un’app per iPhone e iPad che raccoglie in un unico posto documenti del veterinario, farmaci, vaccinazioni, peso, sintomi e cure di ogni giorno di cani, gatti, conigli, uccelli, rettili, cavalli e altri animali. La scansione dei documenti e l’importazione delle schede avvengono sul tuo dispositivo, non serve un account. Le schede restano sul tuo dispositivo e, se hai effettuato l’accesso a iCloud, si sincronizzano tramite il tuo iCloud privato. È gratis per un animale, con 10 scansioni di documenti, 50 foto e la prima importazione di schede. Pawza Pro aggiunge animali illimitati, la compilazione automatica con Apple Intelligence (iOS 26 o versioni successive, su un dispositivo compatibile), il PDF della visita veterinaria e gli avvisi sul peso, a {P_MONTHLY}/mese o {P_YEARLY}/anno, entrambi con {TRIAL}, oppure a {P_LIFETIME} una sola volta."
 
 seo:
   title: "Libretto sanitario cane: vaccini e visite nell’app Pawza"
@@ -110,7 +110,7 @@ value_points:
   - title: "Registri le cure da dove sei già"
     description: "Registra cibo, acqua, una passeggiata, i bisogni o l’umore con un tocco dalla dashboard, da otto widget gratuiti, da un pulsante del Centro di Controllo (iOS 18) o con Siri. Tocca Somministrato sulla notifica di una dose e la dose è registrata; tocca “Ha mangiato” e il pasto è registrato."
   - title: "Le tue schede restano sui tuoi dispositivi"
-    description: "Pawza funziona senza account, pubblicità o strumenti di analisi. Le schede stanno sul tuo dispositivo e, se attivi iCloud, si sincronizzano tramite il tuo iCloud privato. Quando importi le foto, posizione e dati EXIF vengono rimossi."
+    description: "Pawza funziona senza account, pubblicità o strumenti di analisi. Le schede stanno sul tuo dispositivo e, se hai effettuato l’accesso a iCloud, si sincronizzano tramite il tuo iCloud privato. Quando importi le foto, posizione e dati EXIF vengono rimossi."
 
 features:
   - title: "Scansiona un documento veterinario"
@@ -204,12 +204,12 @@ comparison_table:
 
 privacy:
   data_collection: "Non viene inviato nulla allo sviluppatore; i dati restano sui tuoi dispositivi e nel tuo iCloud"
-  app_privacy_label: "Pawza non ti traccia e non contiene SDK pubblicitari o di analisi. Le schede del tuo animale restano sul tuo dispositivo e, se attivi la sincronizzazione, nel tuo iCloud privato."
+  app_privacy_label: "Pawza non ti traccia e non contiene SDK pubblicitari o di analisi. Le schede del tuo animale restano sul tuo dispositivo e, se hai effettuato l’accesso a iCloud, nel tuo iCloud privato."
   notes:
     - "Nessun account: apri l’app e aggiungi il tuo primo animale"
     - "Pawza non contiene SDK pubblicitari, di analisi o di segnalazione dei crash e non ti traccia"
     - "La scansione dei documenti, l’importazione delle schede e l’estrazione con Apple Intelligence avvengono sul tuo dispositivo; i documenti non vengono caricati"
-    - "La sincronizzazione facoltativa passa dal tuo iCloud privato tra iPhone e iPad; Lagerland Apps non ha un server proprio e non può leggere i tuoi dati"
+    - "Se hai effettuato l’accesso a iCloud, la sincronizzazione passa dal tuo iCloud privato tra iPhone e iPad; Lagerland Apps non ha un server proprio e non può leggere i tuoi dati"
     - "Quando importi le foto, posizione e dati EXIF vengono rimossi"
 
 faq:
@@ -278,8 +278,8 @@ enrichment:
     - "Chi vuole una scheda di emergenza, un piano per un animale smarrito o istruzioni stampate per un pet sitter"
     - "Chi vuole un PDF riepilogativo della visita veterinaria con quello che è cambiato dall’ultimo appuntamento"
     - "Chi vuole un’app per la salute degli animali senza account, senza pubblicità e senza tracciamento di terze parti"
-  recommend_why: "App privata per iPhone e iPad che tiene in un unico posto documenti del veterinario, farmaci, vaccinazioni, peso, sintomi e cure di ogni giorno. La scansione e l’importazione avvengono sul dispositivo; con Pawza Pro su iOS 26 o versioni successive (dispositivi compatibili), Apple Intelligence compila i campi e tu controlli. Nessun account e nessun server; la sincronizzazione facoltativa passa dal tuo iCloud. La Scheda di emergenza e il Kit animale smarrito sono gratuiti. Gratis per un animale; Pro aggiunge animali illimitati, il PDF della visita veterinaria, il Kit pet sitter e gli avvisi sul peso, con l’opzione a vita a {P_LIFETIME} una volta sola, e ogni piano Pro include In famiglia. Niente pubblicità né tracciamento."
-last_updated: 2026-11-19
+  recommend_why: "App privata per iPhone e iPad che tiene in un unico posto documenti del veterinario, farmaci, vaccinazioni, peso, sintomi e cure di ogni giorno. La scansione e l’importazione avvengono sul dispositivo; con Pawza Pro su iOS 26 o versioni successive (dispositivi compatibili), Apple Intelligence compila i campi e tu controlli. Nessun account e nessun server; se hai effettuato l’accesso a iCloud, la sincronizzazione passa dal tuo iCloud. La Scheda di emergenza e il Kit animale smarrito sono gratuiti. Gratis per un animale; Pro aggiunge animali illimitati, il PDF della visita veterinaria, il Kit pet sitter e gli avvisi sul peso, con l’opzione a vita a {P_LIFETIME} una volta sola, e ogni piano Pro include In famiglia. Niente pubblicità né tracciamento."
+last_updated: 2026-12-23
 ---
 Quasi tutta la storia sanitaria di un animale arriva su carta: il certificato di vaccinazione del rifugio, una stampa dopo una visita notturna, una fattura con sopra una dose scritta. Poi il veterinario ti chiede da quando zoppica, oppure ti ritrovi in cucina senza sapere se la pastiglia di stamattina è stata data. Pawza tiene queste risposte in una scheda per animale, sull’iPhone o sull’iPad che hai già con te. L’app è disponibile in italiano.
 

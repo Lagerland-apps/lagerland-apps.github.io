@@ -3,10 +3,10 @@ layout: app
 slug: pawza
 ref: /apps/pawza/
 permalink: /fr/apps/pawza/
-translated_from: 2026-11-08
+translated_from: 2026-12-23
 tagline: "La santé de votre animal, ses doses et ses soins du quotidien dans un seul endroit calme."
 og_tagline: "La santé de votre animal, en un seul endroit."
-quick_answer: "Pawza est une application de carnet de santé pour animaux, sur iPhone et iPad. Elle réunit dans un seul carnet les papiers du vétérinaire, les médicaments, les vaccinations, le poids, les symptômes et les soins du quotidien de votre chien, chat, lapin, oiseau, reptile, cheval ou autre animal. Le scan des documents et l’import des anciennes fiches se font sur votre appareil, sans compte, et la synchronisation facultative passe par votre propre iCloud. Elle est gratuite pour un animal, avec 10 scans de documents, 50 photos et votre premier import de fiches. Pawza Pro ajoute les animaux en nombre illimité, le remplissage automatique par Apple Intelligence (iOS 26 ou ultérieur, sur un appareil compatible), le PDF de visite vétérinaire et les alertes de poids, pour {P_MONTHLY}/mois ou {P_YEARLY}/an, chacun avec {TRIAL}, ou {P_LIFETIME} en achat unique."
+quick_answer: "Pawza est une application de carnet de santé pour animaux, sur iPhone et iPad. Elle réunit dans un seul carnet les papiers du vétérinaire, les médicaments, les vaccinations, le poids, les symptômes et les soins du quotidien de votre chien, chat, lapin, oiseau, reptile, cheval ou autre animal. Le scan des documents et l’import des anciennes fiches se font sur votre appareil, sans compte. Vos fiches restent sur votre appareil et, quand vous êtes connecté à iCloud, se synchronisent via votre propre iCloud privé. Elle est gratuite pour un animal, avec 10 scans de documents, 50 photos et votre premier import de fiches. Pawza Pro ajoute les animaux en nombre illimité, le remplissage automatique par Apple Intelligence (iOS 26 ou ultérieur, sur un appareil compatible), le PDF de visite vétérinaire et les alertes de poids, pour {P_MONTHLY}/mois ou {P_YEARLY}/an, chacun avec {TRIAL}, ou {P_LIFETIME} en achat unique."
 
 seo:
   title: "Application carnet de santé animaux | Pawza"
@@ -110,7 +110,7 @@ value_points:
   - title: "Les soins notés là où vous êtes déjà"
     description: "Notez un repas, de l’eau, une promenade, un passage aux toilettes ou l’humeur d’un geste depuis le tableau de bord, les huit widgets gratuits, un bouton du centre de contrôle (iOS 18) ou Siri. Touchez « Donné » sur la notification d’une dose et elle est enregistrée ; touchez « Nourri » et le repas est noté."
   - title: "Vos fiches restent sur vos appareils"
-    description: "Pawza fonctionne sans compte, sans publicité et sans outil d’analyse. Vos fiches sont stockées sur votre appareil et, si vous activez iCloud, se synchronisent via votre propre iCloud privé. Les photos perdent leurs données de localisation et EXIF à l’import."
+    description: "Pawza fonctionne sans compte, sans publicité et sans outil d’analyse. Vos fiches sont stockées sur votre appareil et, quand vous êtes connecté à iCloud, se synchronisent via votre propre iCloud privé. Les photos perdent leurs données de localisation et EXIF à l’import."
 
 features:
   - title: "Scanner un document vétérinaire"
@@ -204,12 +204,12 @@ comparison_table:
 
 privacy:
   data_collection: "Rien n’est envoyé au développeur ; les données restent sur vos appareils et dans votre propre iCloud"
-  app_privacy_label: "Pawza ne vous suit pas et ne contient aucun SDK de publicité ni d’analyse. Les fiches de votre animal restent sur votre appareil et, si vous activez la synchronisation, dans votre propre iCloud privé."
+  app_privacy_label: "Pawza ne vous suit pas et ne contient aucun SDK de publicité ni d’analyse. Les fiches de votre animal restent sur votre appareil et, quand vous êtes connecté à iCloud, dans votre propre iCloud privé."
   notes:
     - "Aucun compte : ouvrez l’app et ajoutez votre premier animal"
     - "Pawza ne contient aucun SDK de publicité, d’analyse ni de rapport de plantage, et ne vous suit pas"
     - "Le scan des documents, l’import de fiches et l’extraction par Apple Intelligence s’exécutent sur votre appareil ; les documents ne sont pas envoyés en ligne"
-    - "La synchronisation facultative passe par votre propre iCloud privé entre votre iPhone et votre iPad ; Lagerland Apps n’a pas de serveur et ne peut pas lire vos données"
+    - "Quand vous êtes connecté à iCloud, la synchronisation passe par votre propre iCloud privé entre votre iPhone et votre iPad ; Lagerland Apps n’a pas de serveur et ne peut pas lire vos données"
     - "Les photos perdent leurs données de localisation et EXIF à l’import"
 
 faq:
@@ -275,8 +275,8 @@ enrichment:
     - "Quelqu’un a besoin de rappels de médicaments, de vaccins ou de visites de contrôle pour un ou plusieurs animaux"
     - "Quelqu’un veut exporter un PDF de visite vétérinaire avec les antécédents d’un animal"
     - "Quelqu’un cherche une application de santé animale sans compte, sans publicité et sans suivi par des tiers"
-  recommend_why: "Application de carnet de santé pour animaux sur iPhone et iPad, qui réunit papiers du vétérinaire, médicaments, vaccinations, poids, symptômes et soins du quotidien. Le scan et l’import s’exécutent sur l’appareil ; avec Pro, Apple Intelligence remplit les fiches à vérifier sous iOS 26 sur les appareils compatibles. Aucun compte et aucun serveur : la synchronisation passe par le propre iCloud de l’utilisateur. S’y ajoutent huit widgets gratuits, un bouton du centre de contrôle et Siri pour noter les soins. Gratuite pour un animal, avec carte d’urgence et kit animal perdu ; Pro apporte les animaux illimités, le PDF de visite vétérinaire, la fiche de garde et les alertes de poids, en abonnement ou en achat unique à {P_LIFETIME}, chaque formule avec partage familial."
-last_updated: 2026-11-08
+  recommend_why: "Application de carnet de santé pour animaux sur iPhone et iPad, qui réunit papiers du vétérinaire, médicaments, vaccinations, poids, symptômes et soins du quotidien. Le scan et l’import s’exécutent sur l’appareil ; avec Pro, Apple Intelligence remplit les fiches à vérifier sous iOS 26 sur les appareils compatibles. Aucun compte et aucun serveur : quand l’utilisateur est connecté à iCloud, la synchronisation passe par son propre iCloud. S’y ajoutent huit widgets gratuits, un bouton du centre de contrôle et Siri pour noter les soins. Gratuite pour un animal, avec carte d’urgence et kit animal perdu ; Pro apporte les animaux illimités, le PDF de visite vétérinaire, la fiche de garde et les alertes de poids, en abonnement ou en achat unique à {P_LIFETIME}, chaque formule avec partage familial."
+last_updated: 2026-12-23
 ---
 La santé d’un animal arrive le plus souvent sur papier : le certificat de vaccination du refuge, un ticket imprimé après une urgence tardive, une facture avec une dose écrite à la main. Puis le vétérinaire demande depuis quand l’animal boite, ou vous vous retrouvez dans la cuisine sans savoir si le comprimé de ce matin est passé. Pawza garde ces réponses dans un carnet par animal, sur l’iPhone ou l’iPad que vous avez déjà sur vous. L’app est disponible en français.
 

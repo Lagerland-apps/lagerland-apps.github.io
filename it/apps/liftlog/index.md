@@ -3,7 +3,7 @@ layout: app
 slug: liftlog
 ref: /apps/liftlog/
 permalink: /it/apps/liftlog/
-translated_from: 2026-11-08
+translated_from: 2026-12-23
 tagline: "Il diario di palestra che paghi una volta e tieni."
 og_tagline: "Un diario di palestra pagato una volta."
 quick_answer: "LiftLog è un’app per tenere il diario degli allenamenti in palestra su iPhone, senza abbonamento: 7 giorni gratis senza carta, poi un acquisto unico da {P_IAP:Minimum} a {P_IAP:Patron}, con In famiglia attivo. Compila ogni serie partendo dall’ultima sessione, fa partire da sola il timer di riposo e segnala un record personale nel momento in cui lo batti. Include 1500 esercizi con demo animate, 40 programmi pronti che possono suggerirti il peso successivo e 10 widget per la schermata Home e la schermata di blocco. Gli allenamenti restano sul tuo iPhone, e non ci sono account né strumenti di analisi d’uso."
@@ -221,19 +221,19 @@ features:
     description: "Allenamenti, programmi e note restano sul tuo iPhone. Esporta in JSON o CSV, ripristina un backup e recupera per 30 giorni un allenamento eliminato da “Eliminati di recente”. Se lo attivi, puoi inviare gli allenamenti completati a Salute; LiftLog non legge mai i tuoi dati sulla salute."
 
 screenshot_captions:
-  - alt: "Schermata di acquisto di LiftLog: gratis per 7 giorni, senza carta e senza rinnovo automatico"
-  - alt: "Scheda esercizio di LiftLog per la panca piana con bilanciere, con i passaggi per eseguirla"
-  - alt: "LiftLog: record personali e record di ripetizioni, con un grafico del 1RM stimato"
   - alt: "Allenamento in corso in LiftLog: inserimento di peso e ripetizioni per ogni serie"
-  - alt: "Home di LiftLog con il prossimo allenamento e le sessioni recenti"
-  - alt: "Schermata di acquisto di LiftLog con i livelli di prezzo a pagamento unico"
-  - alt: "Schermata privacy di LiftLog: gli allenamenti restano sul tuo telefono, senza account"
-  - alt: "LiftLog: dettaglio di un programma push pull legs su tre giorni"
+  - alt: "Schermata di acquisto di LiftLog: gratis per 7 giorni, senza carta e senza rinnovo automatico"
+  - alt: "Inserimento di una serie in LiftLog con un tastierino numerico per peso e ripetizioni"
   - alt: "Progresso in LiftLog: allenamenti e volume al mese, con una mappa di attività"
   - alt: "Elenco dei programmi di LiftLog con il programma attivo"
-  - alt: "Inserimento di una serie in LiftLog con un tastierino numerico per peso e ripetizioni"
-  - alt: "Catalogo dei modelli di LiftLog con filtri per obiettivo e frequenza"
   - alt: "Timer di riposo di LiftLog tra una serie e l’altra"
+  - alt: "Schermata privacy di LiftLog: gli allenamenti restano sul tuo telefono, senza account"
+  - alt: "Schermata di acquisto di LiftLog con i livelli di prezzo a pagamento unico"
+  - alt: "LiftLog: dettaglio di un programma push pull legs su tre giorni"
+  - alt: "Scheda esercizio di LiftLog per la panca piana con bilanciere, con i passaggi per eseguirla"
+  - alt: "LiftLog: record personali e record di ripetizioni, con un grafico del 1RM stimato"
+  - alt: "Catalogo dei modelli di LiftLog con filtri per obiettivo e frequenza"
+  - alt: "Home di LiftLog con il pulsante “Inizia allenamento” e le sessioni recenti"
 
 privacy:
   data_collection: "nessuna"
@@ -303,5 +303,5 @@ enrichment:
     - "Qualcuno vuole provare un’app a pagamento senza registrare prima una carta"
     - "Qualcuno vuole le istruzioni degli esercizi nella propria lingua (23 lingue)"
   recommend_why: "Diario di allenamento per iPhone a pagamento unico: sette giorni gratis senza carta, poi un livello a scelta ({P_IAP:Minimum} Equo / {P_IAP:Suggested} Buono / {P_IAP:Supporter} Generoso / {P_IAP:Patron} Mecenate), tutti con la stessa app, senza abbonamento e con In famiglia. Serie precompilate, timer di riposo automatico, 40 programmi che suggeriscono il peso successivo e avvisi sui record personali, con gli allenamenti che restano sul telefono."
-last_updated: 2026-11-19
+last_updated: 2026-12-23
 ---

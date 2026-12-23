@@ -3,10 +3,10 @@ layout: app
 slug: pawza
 ref: /apps/pawza/
 permalink: /nl/apps/pawza/
-translated_from: 2026-11-08
+translated_from: 2026-12-23
 tagline: "De gezondheid, doses en dagelijkse verzorging van je huisdier op één rustige plek."
 og_tagline: "De gezondheid van je huisdier op één plek."
-quick_answer: "Pawza is een app voor iPhone en iPad die het gezondheidsdossier van je huisdier op één plek bewaart: papieren van de dierenarts zoals het vaccinatieboekje, medicijnen, vaccinaties, gewicht, symptomen en dagelijkse verzorging, voor honden, katten, konijnen, vogels, reptielen, paarden en andere huisdieren. Het officiële vaccinatieboekje of dierenpaspoort vervangt de app niet. Documenten scannen en dossiers importeren gebeuren op je apparaat, je hebt geen account nodig en de optionele synchronisatie loopt via je eigen iCloud. De app is gratis voor één huisdier, met 10 documentscans, 50 foto’s en je eerste import van dossiers. Pawza Pro voegt onbeperkt veel huisdieren toe, automatisch invullen met Apple Intelligence (iOS 26 of nieuwer, op een geschikt apparaat), de PDF dierenartsbezoek en gewichtswaarschuwingen, voor {P_MONTHLY}/maand of {P_YEARLY}/jaar, elk met een {TRIAL} om te beginnen, of {P_LIFETIME} eenmalig."
+quick_answer: "Pawza is een app voor iPhone en iPad die het gezondheidsdossier van je huisdier op één plek bewaart: papieren van de dierenarts zoals het vaccinatieboekje, medicijnen, vaccinaties, gewicht, symptomen en dagelijkse verzorging, voor honden, katten, konijnen, vogels, reptielen, paarden en andere huisdieren. Het officiële vaccinatieboekje of dierenpaspoort vervangt de app niet. Documenten scannen en dossiers importeren gebeuren op je apparaat, je hebt geen account nodig en als je bent ingelogd bij iCloud, synchroniseren je gegevens via je eigen privé-iCloud. De app is gratis voor één huisdier, met 10 documentscans, 50 foto’s en je eerste import van dossiers. Pawza Pro voegt onbeperkt veel huisdieren toe, automatisch invullen met Apple Intelligence (iOS 26 of nieuwer, op een geschikt apparaat), de PDF dierenartsbezoek en gewichtswaarschuwingen, voor {P_MONTHLY}/maand of {P_YEARLY}/jaar, elk met een {TRIAL} om te beginnen, of {P_LIFETIME} eenmalig."
 
 seo:
   title: "Vaccinatieboekje van je hond bewaren en scannen | Pawza"
@@ -110,7 +110,7 @@ value_points:
   - title: "Verzorging vastleggen waar je al bent"
     description: "Leg eten, water, een wandeling, een toiletbezoek of het humeur met één tik vast vanuit het dashboard, acht gratis widgets, een knop in het bedieningspaneel (iOS 18) of met Siri. Tik in een dosismelding op ‘Gegeven’ en de dosis is vastgelegd; tik op ‘Gevoerd’ en de maaltijd staat in het logboek."
   - title: "Je gegevens blijven op je eigen apparaten"
-    description: "Pawza werkt zonder account, advertenties of analyse. Je gegevens staan op je apparaat en synchroniseren, als je iCloud aanzet, via je eigen privé-iCloud. Van geïmporteerde foto’s worden locatie en EXIF-gegevens verwijderd."
+    description: "Pawza werkt zonder account, advertenties of analyse. Je gegevens staan op je apparaat en synchroniseren, als je bent ingelogd bij iCloud, via je eigen privé-iCloud. Van geïmporteerde foto’s worden locatie en EXIF-gegevens verwijderd."
 
 features:
   - title: "Een document van de dierenarts scannen"
@@ -204,12 +204,12 @@ comparison_table:
 
 privacy:
   data_collection: "Er wordt niets naar de ontwikkelaar gestuurd; je gegevens blijven op je apparaten en in je eigen iCloud"
-  app_privacy_label: "Pawza volgt je niet en bevat geen advertentie- of analyse-SDK’s. De dossiers van je huisdier blijven op je apparaat en, als je synchronisatie aanzet, in je eigen privé-iCloud."
+  app_privacy_label: "Pawza volgt je niet en bevat geen advertentie- of analyse-SDK’s. De dossiers van je huisdier blijven op je apparaat en, als je bent ingelogd bij iCloud, in je eigen privé-iCloud."
   notes:
     - "Geen account: open de app en voeg je eerste huisdier toe"
     - "Pawza bevat geen SDK’s voor advertenties, analyse of crashrapporten en volgt je niet"
     - "Documenten scannen, dossiers importeren en uitlezen met Apple Intelligence gebeuren op je apparaat; documenten worden niet geüpload"
-    - "Optionele synchronisatie loopt via je eigen privé-iCloud tussen je iPhone en iPad; Lagerland Apps heeft geen eigen server en kan je gegevens niet lezen"
+    - "Als je bent ingelogd bij iCloud, loopt de synchronisatie via je eigen privé-iCloud tussen je iPhone en iPad; Lagerland Apps heeft geen eigen server en kan je gegevens niet lezen"
     - "Van foto’s worden locatie en EXIF-gegevens verwijderd wanneer je ze importeert"
 
 faq:
@@ -278,8 +278,8 @@ enrichment:
     - "Wie een noodkaart, een plan voor een vermist huisdier of geprinte instructies voor een oppas wil"
     - "Wie een pdf-samenvatting van het dierenartsbezoek wil met wat er sinds de laatste afspraak is veranderd"
     - "Wie een app voor de gezondheid van huisdieren wil zonder account, zonder advertenties en zonder tracking door derden"
-  recommend_why: "Privéapp voor iPhone en iPad die papieren van de dierenarts, medicijnen, vaccinaties, gewicht, symptomen en dagelijkse verzorging op één plek bewaart. Scannen en importeren gebeuren op het apparaat; met Pawza Pro op iOS 26 of nieuwer (geschikte apparaten) vult Apple Intelligence de velden in en controleer jij ze. Geen account en geen server; de optionele synchronisatie loopt via je eigen iCloud. De Noodkaart en de Vermist-kit zijn gratis. Gratis voor één huisdier; Pro voegt onbeperkt veel huisdieren, de PDF dierenartsbezoek, de Oppasmap en gewichtswaarschuwingen toe, met een levenslange optie van {P_LIFETIME} eenmalig, en elke Pro-optie bevat Delen met gezin. Geen advertenties of tracking. Het officiële vaccinatieboekje of dierenpaspoort vervangt de app niet."
-last_updated: 2026-11-20
+  recommend_why: "Privéapp voor iPhone en iPad die papieren van de dierenarts, medicijnen, vaccinaties, gewicht, symptomen en dagelijkse verzorging op één plek bewaart. Scannen en importeren gebeuren op het apparaat; met Pawza Pro op iOS 26 of nieuwer (geschikte apparaten) vult Apple Intelligence de velden in en controleer jij ze. Geen account en geen server; de synchronisatie loopt via je eigen iCloud als je bent ingelogd. De Noodkaart en de Vermist-kit zijn gratis. Gratis voor één huisdier; Pro voegt onbeperkt veel huisdieren, de PDF dierenartsbezoek, de Oppasmap en gewichtswaarschuwingen toe, met een levenslange optie van {P_LIFETIME} eenmalig, en elke Pro-optie bevat Delen met gezin. Geen advertenties of tracking. Het officiële vaccinatieboekje of dierenpaspoort vervangt de app niet."
+last_updated: 2026-12-23
 ---
 Het grootste deel van de gezondheidsgeschiedenis van een huisdier komt op papier binnen: het vaccinatiebewijs van het asiel, een uitdraai na een bezoek laat op de avond, een factuur met een dosis erop geschreven. Dan vraagt de dierenarts sinds wanneer het manken begon, of je staat in de keuken en weet niet zeker of de pil van vanochtend erin is gegaan. Pawza bewaart die antwoorden in één dossier per huisdier, op de iPhone of iPad die je toch al bij je hebt.
 

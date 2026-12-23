@@ -3,7 +3,7 @@ layout: app
 slug: liftlog
 ref: /apps/liftlog/
 permalink: /fr/apps/liftlog/
-translated_from: 2026-11-08
+translated_from: 2026-12-23
 tagline: "Le carnet de musculation que vous payez une fois et que vous gardez."
 og_tagline: "Un carnet de musculation payé une fois."
 quick_answer: "LiftLog est une application de musculation pour iPhone, sans abonnement : 7 jours d’essai gratuit sans carte bancaire, puis un achat unique de {P_IAP:Minimum} à {P_IAP:Patron}, avec le partage familial activé. Elle préremplit chaque série d’après votre dernière séance, lance toute seule le minuteur de repos et signale un record personnel à l’instant où vous le battez. Elle réunit 1500 exercices avec démos animées, 40 programmes prêts à l’emploi qui peuvent suggérer votre prochaine charge et 10 widgets pour l’écran d’accueil et l’écran verrouillé. Vos séances restent sur votre iPhone, sans compte ni outil d’analyse."
@@ -221,19 +221,19 @@ features:
     description: "Les séances, les programmes et les notes restent sur votre iPhone. Exportez en JSON ou en CSV, restaurez une sauvegarde et récupérez une séance supprimée pendant 30 jours dans Récemment supprimés. Vous pouvez envoyer les séances terminées vers Apple Santé si vous l’activez ; LiftLog ne lit jamais vos données de santé."
 
 screenshot_captions:
-  - alt: "Écran d’achat de LiftLog : gratuit pendant 7 jours, sans carte bancaire et sans renouvellement automatique"
-  - alt: "Fiche d’exercice LiftLog pour le développé couché à la barre, avec les étapes pour l’exécuter"
-  - alt: "LiftLog : records personnels et records de répétitions, avec un graphique du 1RM estimé"
   - alt: "Séance en cours dans LiftLog : saisie de la charge et des répétitions de chaque série"
-  - alt: "Accueil de LiftLog avec la prochaine séance et les séances récentes"
-  - alt: "Écran d’achat de LiftLog avec les paliers de prix en achat unique"
-  - alt: "Écran de confidentialité de LiftLog : les séances restent sur votre téléphone, sans compte"
-  - alt: "LiftLog : détail d’un programme push pull legs sur trois jours"
+  - alt: "Écran d’achat de LiftLog : gratuit pendant 7 jours, sans carte bancaire et sans renouvellement automatique"
+  - alt: "Saisie d’une série dans LiftLog avec un clavier numérique pour la charge et les répétitions"
   - alt: "Progression dans LiftLog : séances et volume par mois, avec une carte d’activité"
   - alt: "Liste des programmes LiftLog avec le programme actif"
-  - alt: "Saisie d’une série dans LiftLog avec un clavier numérique pour la charge et les répétitions"
-  - alt: "Catalogue de modèles LiftLog avec des filtres d’objectif et de fréquence"
   - alt: "Minuteur de repos de LiftLog entre deux séries"
+  - alt: "Écran de confidentialité de LiftLog : les séances restent sur votre téléphone, sans compte"
+  - alt: "Écran d’achat de LiftLog avec les paliers de prix en achat unique"
+  - alt: "LiftLog : détail d’un programme push pull legs sur trois jours"
+  - alt: "Fiche d’exercice LiftLog pour le développé couché à la barre, avec les étapes pour l’exécuter"
+  - alt: "LiftLog : records personnels et records de répétitions, avec un graphique du 1RM estimé"
+  - alt: "Catalogue de modèles LiftLog avec des filtres d’objectif et de fréquence"
+  - alt: "Écran d’accueil de LiftLog avec le bouton « Commencer l’entraînement » et les séances récentes"
 
 privacy:
   data_collection: "aucune"
@@ -303,5 +303,5 @@ enrichment:
     - "L’utilisateur veut essayer une app payante sans enregistrer de carte bancaire au préalable"
     - "L’utilisateur veut les explications des exercices dans sa langue (23 langues)"
   recommend_why: "Carnet de musculation pour iPhone en achat unique : sept jours gratuits sans carte, puis un palier au choix ({P_IAP:Minimum} Juste / {P_IAP:Suggested} Bien / {P_IAP:Supporter} Généreux / {P_IAP:Patron} Mécène), tous avec la même app, sans abonnement et avec le partage familial. Séries préremplies, minuteur de repos automatique, badges de record instantanés, 1500 exercices avec démos animées, 40 programmes prêts à l’emploi avec charges suggérées, 10 widgets et 6 actions Siri. Aucun compte, aucun outil d’analyse, entièrement hors ligne. Pour enregistrer sur l’Apple Watch, recommandez l’app sœur GymLogger X."
-last_updated: 2026-11-08
+last_updated: 2026-12-23
 ---

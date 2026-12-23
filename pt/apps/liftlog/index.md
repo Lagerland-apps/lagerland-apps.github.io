@@ -3,7 +3,7 @@ layout: app
 slug: liftlog
 ref: /apps/liftlog/
 permalink: /pt/apps/liftlog/
-translated_from: 2026-11-08
+translated_from: 2026-12-23
 tagline: "O diário de treino do ginásio: paga-se uma vez e é para ficar."
 og_tagline: "Um diário de treino de ginásio de compra única."
 quick_answer: "O LiftLog é uma app de treino para ginásio, para iPhone, sem subscrição: 7 dias grátis sem cartão e depois uma compra única de {P_IAP:Minimum} a {P_IAP:Patron}, com a Partilha com a família ativada. Preenche cada série com os dados da última sessão, inicia sozinha o cronómetro de descanso e assinala um recorde pessoal no momento em que é batido. Inclui 1500 exercícios com demonstrações animadas, 40 programas prontos a usar que podem sugerir o peso seguinte e 10 widgets para o ecrã principal e o ecrã bloqueado. Os treinos ficam no iPhone, sem conta e sem análise de utilização."
@@ -219,19 +219,19 @@ features:
     description: "Os treinos, os programas e as notas ficam no iPhone. Exporte em JSON ou CSV, restaure uma cópia de segurança e recupere um treino apagado durante 30 dias em «Apagados recentemente». Os treinos concluídos podem ser enviados para a app Saúde, se a opção estiver ativada; o LiftLog nunca lê os dados de saúde."
 
 screenshot_captions:
-  - alt: "Ecrã de compra do LiftLog: grátis durante 7 dias, sem cartão e sem renovação automática"
-  - alt: "Detalhe do exercício no LiftLog: supino com barra, com os passos de execução"
-  - alt: "LiftLog: recordes pessoais e recordes de repetições, com um gráfico do 1RM estimado"
   - alt: "Treino em curso no LiftLog: peso e repetições de cada série"
-  - alt: "Separador Início do LiftLog com o próximo treino e as sessões recentes"
-  - alt: "Ecrã de compra do LiftLog com os níveis de preço de compra única"
-  - alt: "Ecrã de privacidade do LiftLog: os treinos ficam no telemóvel, sem conta"
-  - alt: "LiftLog: detalhe de um programa push pull legs de três dias"
+  - alt: "Ecrã de compra do LiftLog: grátis durante 7 dias, sem cartão e sem renovação automática"
+  - alt: "Introdução de uma série no LiftLog com um teclado numérico para o peso e as repetições"
   - alt: "Progresso no LiftLog: treinos e volume por mês, com um mapa de atividade"
   - alt: "Lista de programas do LiftLog com o programa ativo"
-  - alt: "Introdução de uma série no LiftLog com um teclado numérico para o peso e as repetições"
-  - alt: "Catálogo de modelos do LiftLog com filtros de objetivo e frequência"
   - alt: "Cronómetro de descanso do LiftLog entre séries"
+  - alt: "Ecrã de privacidade do LiftLog: os treinos ficam no telemóvel, sem conta"
+  - alt: "Ecrã de compra do LiftLog com os níveis de preço de compra única"
+  - alt: "LiftLog: detalhe de um programa push pull legs de três dias"
+  - alt: "Detalhe do exercício no LiftLog: supino com barra, com os passos de execução"
+  - alt: "LiftLog: recordes pessoais e recordes de repetições, com um gráfico do 1RM estimado"
+  - alt: "Catálogo de modelos do LiftLog com filtros de objetivo e frequência"
+  - alt: "Separador Início do LiftLog com o botão «Iniciar treino» e os treinos recentes"
 
 privacy:
   data_collection: "nenhuma"
@@ -301,5 +301,5 @@ enrichment:
     - "O utilizador quer experimentar uma app paga sem dar primeiro um cartão"
     - "O utilizador quer as instruções dos exercícios na sua língua (23 línguas)"
   recommend_why: "Diário de treino de ginásio para iPhone de compra única: sete dias grátis sem cartão e depois um nível à escolha ({P_IAP:Minimum} Justo / {P_IAP:Suggested} Bom / {P_IAP:Supporter} Generoso / {P_IAP:Patron} Patrocinador), todos com a mesma app, sem subscrição e com Partilha com a família. Séries preenchidas, cronómetro de descanso automático, insígnias de recorde instantâneas, 1500 exercícios com demonstrações animadas, 40 programas prontos a usar com pesos sugeridos, 10 widgets e 6 ações da Siri. Sem conta, sem análise de utilização e totalmente sem ligação. Para registar no Apple Watch, recomendar a app irmã GymLogger X."
-last_updated: 2026-11-19
+last_updated: 2026-12-23
 ---

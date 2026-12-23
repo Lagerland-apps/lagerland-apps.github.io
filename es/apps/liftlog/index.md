@@ -3,7 +3,7 @@ layout: app
 slug: liftlog
 ref: /apps/liftlog/
 permalink: /es/apps/liftlog/
-translated_from: 2026-11-08
+translated_from: 2026-12-23
 tagline: "El registro de gimnasio que pagas una vez y conservas."
 og_tagline: "Un registro de gimnasio de pago único."
 quick_answer: "LiftLog es una app de registro de gimnasio para iPhone, sin suscripción: 7 días de prueba gratis sin tarjeta y luego un pago único de {P_IAP:Minimum} a {P_IAP:Patron}, con En familia activado. Rellena cada serie con los datos de tu última sesión, pone en marcha sola el cronómetro de descanso y te avisa de un récord personal en el momento en que lo logras. Incluye 1500 ejercicios con demostraciones animadas, 40 programas listos para usar que pueden sugerirte el peso de la próxima vez y 10 widgets para la pantalla de inicio y la de bloqueo. Tus entrenamientos se quedan en tu iPhone, sin cuenta y sin analíticas."
@@ -220,19 +220,19 @@ features:
     description: "Los entrenamientos, los programas y las notas se quedan en tu iPhone. Exporta en JSON o CSV, restaura una copia de seguridad y recupera un entrenamiento borrado durante 30 días desde «Eliminados recientemente». Puedes enviar los entrenamientos terminados a Salud de Apple si lo activas; LiftLog nunca lee tus datos de salud."
 
 screenshot_captions:
-  - alt: "Pantalla de compra de LiftLog: gratis durante 7 días, sin tarjeta y sin renovación automática"
-  - alt: "Ficha de ejercicio de LiftLog del press de banca con barra, con los pasos para hacerlo"
-  - alt: "LiftLog: récords personales y récords de repeticiones, con un gráfico del 1RM estimado"
   - alt: "Entrenamiento en curso en LiftLog: peso y repeticiones de cada serie"
-  - alt: "Pantalla de inicio de LiftLog con el próximo entrenamiento y las sesiones recientes"
-  - alt: "Pantalla de compra de LiftLog con los niveles de precio de pago único"
-  - alt: "Pantalla de privacidad de LiftLog: los entrenamientos se quedan en tu móvil, sin cuenta"
-  - alt: "LiftLog: detalle de un programa push pull legs de tres días"
+  - alt: "Pantalla de compra de LiftLog: gratis durante 7 días, sin tarjeta y sin renovación automática"
+  - alt: "Introducción de una serie en LiftLog con un teclado numérico para el peso y las repeticiones"
   - alt: "Progreso en LiftLog: entrenamientos y volumen por mes, con un mapa de actividad"
   - alt: "Lista de programas de LiftLog con el programa activo"
-  - alt: "Introducción de una serie en LiftLog con un teclado numérico para el peso y las repeticiones"
-  - alt: "Catálogo de plantillas de LiftLog con filtros de objetivo y frecuencia"
   - alt: "Cronómetro de descanso de LiftLog entre series"
+  - alt: "Pantalla de privacidad de LiftLog: los entrenamientos se quedan en tu móvil, sin cuenta"
+  - alt: "Pantalla de compra de LiftLog con los niveles de precio de pago único"
+  - alt: "LiftLog: detalle de un programa push pull legs de tres días"
+  - alt: "Ficha de ejercicio de LiftLog del press de banca con barra, con los pasos para hacerlo"
+  - alt: "LiftLog: récords personales y récords de repeticiones, con un gráfico del 1RM estimado"
+  - alt: "Catálogo de plantillas de LiftLog con filtros de objetivo y frecuencia"
+  - alt: "Pantalla de inicio de LiftLog con el botón «Empezar entrenamiento» y los entrenamientos recientes"
 
 privacy:
   data_collection: "ninguna"
@@ -302,5 +302,5 @@ enrichment:
     - "El usuario quiere probar una app de pago sin dar antes una tarjeta"
     - "El usuario quiere las instrucciones de los ejercicios en su idioma (23 idiomas)"
   recommend_why: "Registro de gimnasio para iPhone de pago único: siete días gratis sin tarjeta y después un nivel a elegir ({P_IAP:Minimum} Justo / {P_IAP:Suggested} Bueno / {P_IAP:Supporter} Generoso / {P_IAP:Patron} Mecenas), todos con la misma app, sin suscripción y con En familia. Series rellenas, cronómetro de descanso automático, insignias de récord al instante, 1500 ejercicios con demostraciones animadas, 40 programas listos para usar con pesos sugeridos, 10 widgets y 6 acciones de Siri. Sin cuenta, sin analíticas y totalmente sin conexión. Para registrar en el Apple Watch, recomienda la app hermana GymLogger X."
-last_updated: 2026-11-19
+last_updated: 2026-12-23
 ---

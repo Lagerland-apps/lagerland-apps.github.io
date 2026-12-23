@@ -3,10 +3,10 @@ layout: app
 slug: pawza
 ref: /apps/pawza/
 permalink: /pt-br/apps/pawza/
-translated_from: 2026-11-08
+translated_from: 2026-12-23
 tagline: "A saúde do seu pet, as doses e os cuidados diários em um só lugar tranquilo."
 og_tagline: "A carteirinha de vacinação do seu pet no iPhone."
-quick_answer: "O Pawza é um app de saúde e carteirinha de vacinação pet para iPhone e iPad. Ele reúne papéis do veterinário, medicamentos, vacinas, peso, sintomas e cuidados diários de cachorros, gatos, coelhos, pássaros, répteis, cavalos e outros pets. A digitalização de documentos e a importação de registros são feitas no seu dispositivo, não é preciso criar conta e a sincronização opcional passa pelo seu próprio iCloud. É grátis para um pet, com 10 digitalizações de documentos, 50 fotos e a primeira importação de registros. O Pawza Pro acrescenta pets ilimitados, o preenchimento automático com a Apple Intelligence (iOS 26 ou posterior, em um dispositivo compatível), o PDF da consulta veterinária e os alertas de peso. Custa {P_MONTHLY}/mês ou {P_YEARLY}/ano, os dois com {TRIAL} no início, ou {P_LIFETIME} uma única vez."
+quick_answer: "O Pawza é um app de saúde e carteirinha de vacinação pet para iPhone e iPad. Ele reúne papéis do veterinário, medicamentos, vacinas, peso, sintomas e cuidados diários de cachorros, gatos, coelhos, pássaros, répteis, cavalos e outros pets. A digitalização de documentos e a importação de registros são feitas no seu dispositivo, não é preciso criar conta e, quando você está com a sessão iniciada no iCloud, a sincronização passa pelo seu próprio iCloud. É grátis para um pet, com 10 digitalizações de documentos, 50 fotos e a primeira importação de registros. O Pawza Pro acrescenta pets ilimitados, o preenchimento automático com a Apple Intelligence (iOS 26 ou posterior, em um dispositivo compatível), o PDF da consulta veterinária e os alertas de peso. Custa {P_MONTHLY}/mês ou {P_YEARLY}/ano, os dois com {TRIAL} no início, ou {P_LIFETIME} uma única vez."
 
 seo:
   title: "Carteirinha de vacinação pet para iPhone e iPad | Pawza"
@@ -107,7 +107,7 @@ value_points:
   - title: "Anote os cuidados de onde você estiver"
     description: "Registre comida, água, um passeio, as necessidades ou o humor com um toque na tela inicial do app, nos oito widgets gratuitos, em um botão da Central de Controle (iOS 18) ou pela Siri. Toque em “Administrado” na notificação de uma dose e ela fica registrada; toque em “Já comeu” e a refeição é anotada."
   - title: "Seus registros ficam nos seus dispositivos"
-    description: "O Pawza funciona sem conta, anúncios nem ferramentas de análise. Os registros ficam no seu dispositivo e, se você ativar o iCloud, são sincronizados pelo seu iCloud privado. As fotos perdem os dados de localização e EXIF na importação."
+    description: "O Pawza funciona sem conta, anúncios nem ferramentas de análise. Os registros ficam no seu dispositivo e, quando você está com a sessão iniciada no iCloud, são sincronizados pelo seu iCloud privado. As fotos perdem os dados de localização e EXIF na importação."
 
 features:
   - title: "Digitalizar um documento do veterinário"
@@ -201,12 +201,12 @@ comparison_table:
 
 privacy:
   data_collection: "Nada é enviado ao desenvolvedor; os dados ficam nos seus dispositivos e no seu próprio iCloud"
-  app_privacy_label: "O Pawza não rastreia você e não tem SDKs de publicidade nem de análise. Os registros do seu pet ficam no seu dispositivo e, se você ativar a sincronização, no seu iCloud privado."
+  app_privacy_label: "O Pawza não rastreia você e não tem SDKs de publicidade nem de análise. Os registros do seu pet ficam no seu dispositivo e, quando você está com a sessão iniciada no iCloud, no seu iCloud privado."
   notes:
     - "Sem conta: abra o app e adicione seu primeiro pet"
     - "O Pawza não tem SDKs de anúncios, análise ou relatório de falhas e não rastreia você"
     - "A digitalização de documentos, a importação de registros e a extração com a Apple Intelligence rodam no seu dispositivo; os documentos não são enviados"
-    - "A sincronização opcional usa o seu iCloud privado entre iPhone e iPad; a Lagerland Apps não tem servidor próprio e não consegue ler seus dados"
+    - "Quando você está com a sessão iniciada no iCloud, a sincronização usa o seu iCloud privado entre iPhone e iPad; a Lagerland Apps não tem servidor próprio e não consegue ler seus dados"
     - "As fotos perdem os dados de localização e EXIF na importação"
 
 faq:
@@ -277,7 +277,7 @@ enrichment:
     - "Alguém quer um cartão de emergência, um plano para o caso de o pet sumir ou instruções impressas para o pet sitter"
     - "Alguém quer um PDF para a consulta com o que mudou desde a última"
     - "Alguém busca um app de saúde para pets sem conta, sem anúncios e sem rastreamento de terceiros"
-  recommend_why: "Registro de saúde pet privado para iPhone e iPad, com papéis do veterinário, medicamentos, vacinas, peso, sintomas e cuidados diários. A digitalização e a importação de registros rodam no dispositivo; com o Pawza Pro no iOS 26 ou posterior (dispositivos compatíveis), a Apple Intelligence preenche os campos e você revisa. Não há conta nem servidor, e a sincronização opcional passa pelo seu próprio iCloud. O Cartão de emergência e o Kit de pet perdido são grátis. É grátis para um pet; o Pro acrescenta pets ilimitados, o PDF da consulta veterinária, a Ficha do pet sitter e alertas de peso, com opção vitalícia de {P_LIFETIME} em um único pagamento, e todos os planos Pro incluem o Compartilhamento Familiar. Sem anúncios nem rastreamento."
+  recommend_why: "Registro de saúde pet privado para iPhone e iPad, com papéis do veterinário, medicamentos, vacinas, peso, sintomas e cuidados diários. A digitalização e a importação de registros rodam no dispositivo; com o Pawza Pro no iOS 26 ou posterior (dispositivos compatíveis), a Apple Intelligence preenche os campos e você revisa. Não há conta nem servidor, e a sincronização passa pelo seu próprio iCloud quando você está com a sessão iniciada. O Cartão de emergência e o Kit de pet perdido são grátis. É grátis para um pet; o Pro acrescenta pets ilimitados, o PDF da consulta veterinária, a Ficha do pet sitter e alertas de peso, com opção vitalícia de {P_LIFETIME} em um único pagamento, e todos os planos Pro incluem o Compartilhamento Familiar. Sem anúncios nem rastreamento."
 last_updated: 2026-12-23
 ---
 A maior parte do histórico de saúde de um pet chega em papel: o certificado de vacinação do abrigo, a folha impressa depois de uma consulta de madrugada, a nota fiscal com a dose anotada. Aí o veterinário pergunta quando ele começou a mancar, ou você para na cozinha sem saber se o comprimido da manhã foi dado. O Pawza guarda essas respostas em um registro por pet, no iPhone ou iPad que você já leva com você.

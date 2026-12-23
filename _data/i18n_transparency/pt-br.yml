@@ -216,7 +216,7 @@ apps:
       - "UserDefaults (CA92.1)"
     notes: "O PrivacyInfo.xcprivacy declara NSPrivacyTracking como false e não lista domínios de rastreamento nem tipos de dados coletados. Na App Store, a Privacidade do App mostra “Dados não coletados”. O app não tem nenhum entitlement: não usa Game Center, iCloud, CloudKit, compartilhamento de Chaves nem App Group. O progresso fica no dispositivo."
   taskful-day:
-    network_calls: "Nenhuma. A sincronização opcional pelo iCloud usa o seu próprio iCloud."
+    network_calls: "Nenhuma feita pelo próprio app. A sincronização opcional pelo iCloud usa o seu próprio iCloud, e a captura por voz usa o serviço de fala da Apple somente quando o seu idioma não é compatível no dispositivo e você permite."
     data_leaves_device: "Para o seu iCloud, se você ativar a sincronização. Uma gravação de voz só vai para o serviço de fala da Apple se o seu idioma não for reconhecido no dispositivo e você permitir."
     analytics: "Nenhuma."
     required_reason_apis:

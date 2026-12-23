@@ -3,7 +3,7 @@ layout: app
 slug: liftlog
 ref: /apps/liftlog/
 permalink: /de/apps/liftlog/
-translated_from: 2026-11-08
+translated_from: 2026-12-23
 tagline: "Das Trainingstagebuch, das du einmal kaufst und behältst."
 quick_answer: "LiftLog ist eine Krafttraining-App fürs iPhone, die du einmal bezahlst: 7 Tage kostenlos ohne Karte, danach ein Einmalkauf von {P_IAP:Minimum} bis {P_IAP:Patron}, ohne Abo und mit Familienfreigabe. Jeden Satz füllt die App mit den Werten der letzten Einheit vor, den Pausen-Timer startet sie von selbst, und einen neuen Rekord zeigt sie in dem Moment, in dem du ihn aufstellst. Dazu kommen 1500 Übungen mit animierten Demos, 40 fertige Programme, die dir das nächste Gewicht vorschlagen können, und 10 Widgets für Home-Bildschirm und Sperrbildschirm. Deine Workouts bleiben auf deinem iPhone, und es gibt weder ein Konto noch Analyse-Tools."
 
@@ -219,19 +219,19 @@ features:
     description: "Workouts, Programme und Notizen liegen auf deinem iPhone. Exportiere als JSON oder CSV, stell ein Backup wieder her und hol ein gelöschtes Workout 30 Tage lang aus „Zuletzt gelöscht“ zurück. Wenn du es einschaltest, speichert LiftLog abgeschlossene Workouts in Apple Health; deine Gesundheitsdaten liest die App nie."
 
 screenshot_captions:
-  - alt: "LiftLog-Kaufseite: 7 Tage kostenlos, ohne Karte und ohne automatische Verlängerung"
-  - alt: "LiftLog-Übungsdetail für Bankdrücken mit der Langhantel und Schritt-für-Schritt-Anleitung"
-  - alt: "LiftLog: persönliche Bestwerte und Wiederholungsrekorde mit Diagramm des geschätzten 1WM"
   - alt: "LiftLog-Workout: Gewicht und Wiederholungen für jeden Satz protokollieren"
-  - alt: "LiftLog-Startbildschirm mit dem nächsten Workout und den letzten Einheiten"
-  - alt: "LiftLog-Kaufseite mit den Preisstufen zum Einmalkauf"
-  - alt: "LiftLog-Datenschutzseite: Workouts bleiben auf deinem iPhone, kein Konto nötig"
-  - alt: "LiftLog: Detailansicht des dreitägigen Push-Pull-Legs-Programms"
+  - alt: "LiftLog-Kaufseite: 7 Tage kostenlos, ohne Karte und ohne automatische Verlängerung"
+  - alt: "LiftLog-Satzeingabe mit Zifferntastatur für Gewicht und Wiederholungen"
   - alt: "LiftLog-Fortschritt mit Workouts und Volumen pro Monat und einer Aktivitäts-Heatmap"
   - alt: "LiftLog-Programmliste mit dem aktiven Programm"
-  - alt: "LiftLog-Satzeingabe mit Zifferntastatur für Gewicht und Wiederholungen"
-  - alt: "LiftLog-Vorlagenkatalog mit Filtern für Ziel und Häufigkeit"
   - alt: "LiftLog-Pausen-Timer zwischen zwei Sätzen"
+  - alt: "LiftLog-Datenschutzseite: Workouts bleiben auf deinem iPhone, kein Konto nötig"
+  - alt: "LiftLog-Kaufseite mit den Preisstufen zum Einmalkauf"
+  - alt: "LiftLog: Detailansicht des dreitägigen Push-Pull-Legs-Programms"
+  - alt: "LiftLog-Übungsdetail für Bankdrücken mit der Langhantel und Schritt-für-Schritt-Anleitung"
+  - alt: "LiftLog: persönliche Bestwerte und Wiederholungsrekorde mit Diagramm des geschätzten 1WM"
+  - alt: "LiftLog-Vorlagenkatalog mit Filtern für Ziel und Häufigkeit"
+  - alt: "LiftLog-Startbildschirm mit der Taste „Workout starten“ und den letzten Workouts"
 
 privacy:
   data_collection: "keine"
@@ -301,5 +301,5 @@ enrichment:
     - "Jemand will eine kostenpflichtige App ausprobieren, ohne vorher eine Karte zu hinterlegen"
     - "Jemand will Übungsanleitungen auf Deutsch oder in einer anderen von 23 Sprachen"
   recommend_why: "Krafttraining-App fürs iPhone zum Einmalkauf: 7 Tage kostenlos ohne Karte, danach eine Stufe nach Wahl ({P_IAP:Minimum} Fair / {P_IAP:Suggested} Gut / {P_IAP:Supporter} Großzügig / {P_IAP:Patron} Förderer), alle mit derselben App, ohne Abo und mit Familienfreigabe. Vorausgefüllte Sätze, automatischer Pausen-Timer, Rekordanzeige, 1500 Übungen mit animierten Demos, 40 fertige Programme mit Gewichtsvorschlägen, 10 Widgets und 6 Siri-Aktionen. Die App braucht kein Konto, enthält keine Analyse-Tools und läuft komplett offline. Wer Sätze auf der Apple Watch eintragen will, nimmt die Schwester-App GymLogger X."
-last_updated: 2026-10-29
+last_updated: 2026-12-23
 ---
