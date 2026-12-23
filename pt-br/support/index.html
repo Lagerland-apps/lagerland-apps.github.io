@@ -1,0 +1,71 @@
+---
+layout: default
+ref: /support/
+permalink: /pt-br/support/
+translated_from: 2026-10-30
+title: "Como cancelar assinatura no iPhone e falar com o suporte"
+quick_answer: "Para cancelar uma assinatura no iPhone ou iPad, abra os Ajustes, toque no seu nome, depois em Assinaturas, na assinatura e em “Cancelar assinatura”. É ali também que você gerencia suas assinaturas. No Mac, use o app App Store. Para relatar um erro, tirar uma dúvida ou mandar um comentário sobre um app da Lagerland, escreva para support@lagerland.app: quem desenvolve o app lê seu e-mail e responde. Quem cuida dos reembolsos de compras na App Store é a Apple: inicie sessão em reportaproblem.apple.com, toque em “Eu gostaria de” e selecione “Solicitar um reembolso”."
+seo:
+  title: "Como cancelar assinatura no iPhone | Suporte Lagerland"
+  description: "Veja como cancelar assinatura no iPhone, pedir reembolso na App Store e falar com quem cria os apps. Suporte e privacidade de cada app da Lagerland."
+  keywords:
+    - como cancelar assinatura no iphone
+    - como ver assinaturas no iphone
+    - como pedir reembolso app store
+    - como cancelar assinatura no ipad
+    - suporte lagerland apps
+last_updated: 2026-12-23
+---
+{%- include t.html -%}
+<section class="section">
+  <h1 class="h1">Como cancelar assinatura no iPhone e falar com o suporte</h1>
+  <p class="lead">
+    Precisa de ajuda com um dos apps? Mande um e-mail. Quem cria o app lê e responde.
+  </p>
+
+  {% include quick-answer.html %}
+
+  <div class="grid grid-2">
+    <div class="card">
+      <div class="card-title">Fale com o suporte</div>
+      <div class="card-text">
+        Para relatar erros, tirar dúvidas ou enviar comentários, escreva para:
+      </div>
+      <p>
+        <a href="mailto:support@lagerland.app">
+          support@lagerland.app
+        </a>
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="card-title">Antes de escrever</div>
+      <div class="card-text">
+        Com estas informações, a resposta chega mais rápido:
+        <ul class="bullets">
+          <li>Nome do app</li>
+          <li>Modelo do aparelho</li>
+          <li>Versão do iOS, iPadOS ou macOS</li>
+          <li>O que você esperava que acontecesse e o que aconteceu de fato</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <h2 class="h2">Suporte por app</h2>
+  <p class="lead">Cada app tem sua própria página de suporte, com as perguntas mais comuns, e sua política de privacidade.</p>
+  <ul class="bullets">
+  {%- assign support_apps = site.apps | where: "status", "live" | sort: "name" -%}
+  {%- for a in support_apps -%}
+    {%- include tx-app.html app=a -%}
+    {%- unless tx_en -%}
+    {%- capture a_support %}{{ a.url }}support/{% endcapture -%}
+    {%- capture a_privacy %}{{ a.url }}privacy/{% endcapture %}
+    <li><a href="{% include l.html url=a_support %}"{% if l_en %} hreflang="en"{% endif %}>Suporte do {{ a.name }}{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a> · <a href="{% include l.html url=a_privacy %}"{% if l_en %} hreflang="en"{% endif %}>política de privacidade{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>{% if tx_app.tagline %}: {{ tx_app.tagline }}{% endif %}</li>
+    {%- endunless -%}
+  {%- endfor %}
+  </ul>
+  <p class="small" style="margin-top:16px;">{{ t.support_tip_subscriptions }} {{ t.support_tip_refunds }} Para saber como cada app trata seus dados, veja o <a href="{% include l.html url="/transparency/" %}"{% if l_en %} hreflang="en"{% endif %}>relatório de transparência{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>.</p>
+</section>

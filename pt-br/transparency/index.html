@@ -1,0 +1,270 @@
+---
+layout: default
+ref: /transparency/
+permalink: /pt-br/transparency/
+translated_from: 2026-12-23
+title: "Como saber se um app é seguro: o que os nossos declaram"
+quick_answer: "Para saber se um app é seguro para seus dados, comece pela seção “Privacidade do App” na página dele na App Store, que traz o que o desenvolvedor declara. Nenhum app da Lagerland Apps rastreia você: todo manifesto de privacidade que o estúdio publica define NSPrivacyTracking como false e não lista domínios de rastreamento, nenhum app contém SDK de publicidade e nenhum pede o identificador de publicidade (IDFA). Esta página mostra, app por app, o que cada um declara e o que o código dele faz: rastreamento, SDKs de terceiros, contas, chamadas de rede, dados que saem do dispositivo e Required Reason APIs, conforme a data de verificação indicada."
+seo:
+  title: "Como saber se um app é seguro: o que os nossos declaram"
+  description: "Como saber se um app é seguro para seus dados: veja rastreamento, SDKs de terceiros, chamadas de rede e Required Reason APIs de cada app da Lagerland."
+  keywords:
+    - como saber se um app é seguro
+    - relatório de privacidade dos apps iphone
+    - rastreamento de apps iphone
+    - o que é rastreamento de apps
+    - quais dados os apps coletam
+    - o que é sdk
+last_updated: 2026-12-23
+---
+
+{%- include t.html -%}
+{%- comment %} Facts from _data/transparency.yml, Portuguese (Brazil) words from _data/i18n_transparency/pt-br.yml.
+  Only apps that have a Brazilian page are listed (writer brief); anchors are the app slugs, as on /transparency/. {% endcomment -%}
+{%- assign tw_all = site.data.i18n_transparency["pt-br"].apps -%}
+{%- assign rows_all = site.data.transparency.apps | sort: "slug" -%}
+{%- assign rows = '' | split: '' -%}
+{%- for row in rows_all -%}
+  {%- assign app = site.apps | where: "slug", row.slug | first -%}
+  {%- if app -%}
+    {%- include tx-app.html app=app -%}
+    {%- unless tx_en -%}{%- assign rows = rows | push: row -%}{%- endunless -%}
+  {%- endif -%}
+{%- endfor -%}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "@id": "{{ site.url }}/pt-br/transparency/#webpage",
+  "url": "{{ site.url }}/pt-br/transparency/",
+  "name": {{ page.seo.title | jsonify }},
+  "description": {{ page.seo.description | jsonify }},
+  "isPartOf": { "@id": "{{ site.url }}/pt-br/#website" },
+  "about": { "@id": "{{ site.url }}/#organization" },
+  "inLanguage": "pt-BR",
+  "datePublished": "2026-05-13",
+  "dateModified": {{ site.data.transparency.last_audit | jsonify }},
+  "breadcrumb": {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Lagerland Apps", "item": "{{ site.url }}/pt-br/" },
+      { "@type": "ListItem", "position": 2, "name": "Transparência", "item": "{{ site.url }}/pt-br/transparency/" }
+    ]
+  },
+  "mainEntity": {
+    "@type": "ItemList",
+    "name": "Dados do manifesto de privacidade de cada app",
+    "numberOfItems": {{ rows.size }},
+    "itemListElement": [
+      {%- for row in rows -%}
+        {%- assign app = site.apps | where: "slug", row.slug | first -%}
+        {%- include tx-app.html app=app -%}
+        {
+          "@type": "ListItem",
+          "position": {{ forloop.index }},
+          "url": "{{ site.url }}{{ tx_app.url }}",
+          "name": {{ app.name | jsonify }}
+        }{%- unless forloop.last -%},{%- endunless -%}
+      {%- endfor -%}
+    ]
+  }
+}
+</script>
+
+<section class="hero">
+  <div class="hero-left reveal">
+    <p class="overline">Comprovantes</p>
+    <h1 class="h1">Como saber se um app é seguro:<br>o que os nossos declaram.</h1>
+    <p class="lead">
+      Nenhum app da Lagerland rastreia você. Todo manifesto de privacidade (privacy manifest) que o estúdio publica declara <strong>NSPrivacyTracking = false</strong> e nenhum domínio de rastreamento, e nenhum app contém SDK de publicidade. Abaixo, app por app, veja o que cada um declara e o que o código dele faz: SDKs, contas, chamadas de rede e os dados que saem do seu dispositivo.
+    </p>
+    <p class="hero-updated">Última verificação: <time datetime="{{ site.data.transparency.last_audit }}">{% include date.html date=site.data.transparency.last_audit %}</time>.</p>
+  </div>
+</section>
+
+{% include quick-answer.html %}
+
+<!-- ============================
+     PRIVACY MANIFEST EXPLAINER
+     ============================ -->
+<section class="section reveal">
+  <div class="about-strip about-strip--split">
+    <p class="overline">O que você está vendo</p>
+    <h2 class="h2">Manifestos de privacidade e Required Reason APIs</h2>
+    <div class="about-strip__body">
+    <p class="lead">
+      Desde o iOS 17, a Apple pede que os apps, e os SDKs dentro deles, incluam um <strong>manifesto de privacidade</strong> (<code>PrivacyInfo.xcprivacy</code>): um arquivo legível por máquina que informa quais dados são coletados, se eles são usados para rastreamento e quais Required Reason APIs o app chama. A seção “Privacidade do App” de uma página da App Store é um conjunto separado de respostas que o desenvolvedor dá à Apple no App Store Connect.
+    </p>
+    <p class="small">
+      <strong>NSPrivacyTracking</strong> é a chave mais importante: <code>false</code> declara que o app não rastreia você na definição da Apple, ou seja, não vincula seus dados aos de outras empresas para publicidade ou medição de publicidade, nem os compartilha com corretores de dados. <strong>NSPrivacyTrackingDomains</strong> lista todos os domínios que o app pode acessar para rastreamento; em todos os apps da Lagerland essa lista está vazia. <strong>Required Reason APIs</strong> são categorias de APIs do sistema (UserDefaults, data e hora de arquivos, espaço em disco, tempo desde a inicialização do sistema) que podem ser usadas indevidamente para identificar o dispositivo (fingerprinting), por isso a Apple pede que os apps informem por que as usam. A declaração de cada app da Lagerland vem a seguir.
+    </p>
+    <p class="small">
+      Leia mais no site da Apple <span class="en-marker">{{ t.english_marker }}</span>: <a href="https://developer.apple.com/documentation/bundleresources/privacy_manifest_files" rel="noopener" target="_blank" hreflang="en">Privacy Manifest files</a> · <a href="https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_use_of_required_reason_api" rel="noopener" target="_blank" hreflang="en">Required Reason APIs</a> · <a href="https://developer.apple.com/app-store/app-privacy-details/" rel="noopener" target="_blank" hreflang="en">App Privacy Details</a>.
+    </p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================
+     PER-APP TRANSPARENCY ROWS
+     ============================ -->
+<section class="section--lg">
+  <div class="section-center">
+    <p class="overline">Declarações por app</p>
+    <h2 class="h2">Os {{ rows.size }} apps</h2>
+    <p class="lead">Cada cartão mostra o que um app declara. Nos apps marcados como <em>verificado no código-fonte</em>, o manifesto de privacidade está no repositório do código-fonte. Os apps marcados como <em>declarado na App Store</em> incluem o manifesto na versão publicada na App Store, então compare o cartão deles com a seção “Privacidade do App” na página da App Store. Os apps marcados como <em>manifesto pendente</em> ainda não incluem um manifesto de privacidade, por isso o cartão descreve o que o código faz.</p>
+  </div>
+
+  <nav class="transparency-index" aria-label="Apps nesta página">
+    <ul>
+    {%- for row in rows -%}
+      {%- assign app = site.apps | where: "slug", row.slug | first -%}
+      <li><a href="#{{ row.slug }}">{{ app.name | default: row.slug }}</a></li>
+    {%- endfor -%}
+    </ul>
+  </nav>
+  <div class="transparency-grid">
+  {%- for row in rows -%}
+    {%- assign app = site.apps | where: "slug", row.slug | first -%}
+    {%- include tx-app.html app=app -%}
+    {%- assign tw = tw_all[row.slug] -%}
+    {%- capture app_href %}{% include l.html url=app.url %}{% endcapture -%}
+    {%- assign app_en = l_en -%}
+    {%- include series.html app=app -%}
+    <article class="transparency-card series-{{ series_key }}" id="{{ row.slug }}">
+      <header class="transparency-card-head">
+        <span class="mini-stamp" aria-hidden="true"><span class="mini-stamp__paper"><span class="mini-stamp__field">
+          <img src="/assets/icons/sm/{{ row.slug }}.webp" alt="" width="56" height="56" loading="lazy" decoding="async">
+        </span></span></span>
+        <div>
+          <h3 class="transparency-card-name">
+            <a href="{{ app_href }}"{% if app_en %} hreflang="en"{% endif %}>{{ app.name | default: row.slug }}{% if app_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+          </h3>
+          <p class="transparency-card-tagline">{{ tx_app.tagline }}</p>
+        </div>
+        <span class="transparency-source {% if row.manifest_source == 'source' %}is-source{% elsif row.manifest_source == 'pending' %}is-pending{% else %}is-submission{% endif %}">
+          {% if row.manifest_source == 'source' %}Verificado no código-fonte{% elsif row.manifest_source == 'pending' %}Manifesto pendente{% else %}Declarado na App Store{% endif %}
+        </span>
+      </header>
+
+      <dl class="transparency-dl">
+        <div>
+          <dt>NSPrivacyTracking</dt>
+          <dd><code>{{ row.tracking_declared }}</code></dd>
+        </div>
+        <div>
+          <dt>Domínios de rastreamento</dt>
+          <dd>{{ row.tracking_domains }}</dd>
+        </div>
+        <div>
+          <dt>SDKs de terceiros</dt>
+          <dd>
+            {%- if row.third_party_sdks == 0 -%}
+              0
+            {%- else -%}
+              {{ row.third_party_sdks }}:
+              {%- for sdk in row.third_party_sdks_list -%}
+                {%- if sdk.name %} <a href="{{ sdk.url }}" rel="noopener" target="_blank" hreflang="en">{{ sdk.name }}</a> <span class="en-marker">{{ t.english_marker }}</span>{% else %} {{ tw.third_party_sdks_list[forloop.index0] }}{% endif %}{% unless forloop.last %},{% endunless %}
+              {%- endfor %}
+            {%- endif -%}
+          </dd>
+        </div>
+        <div>
+          <dt>Exige conta</dt>
+          <dd>{% if row.account_required == false %}{{ t.word_no }}{% else %}{{ tw.account_required }}{% endif %}</dd>
+        </div>
+        <div>
+          <dt>Chamadas de rede</dt>
+          <dd>{{ tw.network_calls }}</dd>
+        </div>
+        <div>
+          <dt>Dados que saem do dispositivo</dt>
+          <dd>{{ tw.data_leaves_device }}</dd>
+        </div>
+        <div>
+          <dt>Análise de uso</dt>
+          <dd>{{ tw.analytics }}</dd>
+        </div>
+        {%- if row.collected_data and row.collected_data.size > 0 -%}
+          <div>
+            <dt>Dados declarados (NSPrivacyCollectedDataTypes)</dt>
+            <dd>
+              <ul class="transparency-list">
+                {%- for c in tw.collected_data -%}<li>{{ c }}</li>{%- endfor -%}
+              </ul>
+            </dd>
+          </div>
+        {%- endif -%}
+        {%- if row.required_reason_apis and row.required_reason_apis.size > 0 -%}
+          <div>
+            <dt>Required Reason APIs</dt>
+            <dd>
+              <ul class="transparency-list">
+                {%- for r in tw.required_reason_apis -%}<li>{{ r }}</li>{%- endfor -%}
+              </ul>
+            </dd>
+          </div>
+        {%- endif -%}
+        {%- if row.permissions and row.permissions.size > 0 -%}
+          <div>
+            <dt>Permissões solicitadas</dt>
+            <dd>
+              <ul class="transparency-list">
+                {%- for p in tw.permissions -%}<li>{{ p }}</li>{%- endfor -%}
+              </ul>
+            </dd>
+          </div>
+        {%- endif -%}
+        {%- if row.notes -%}
+          <div>
+            <dt>Observações</dt>
+            <dd>{{ tw.notes }}</dd>
+          </div>
+        {%- endif -%}
+      </dl>
+
+      <footer class="transparency-card-foot">
+        <a class="transparency-app-link" href="{{ app_href }}"{% if app_en %} hreflang="en"{% endif %}>Ver o {{ app.name }} →{% if app_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+        {%- if app.app_store_url -%}
+          <a class="transparency-app-link" href="{{ app.app_store_url }}#?platform=iphone" rel="noopener" target="_blank">Privacidade do App na App Store →</a>
+        {%- endif -%}
+      </footer>
+    </article>
+  {%- endfor -%}
+  </div>
+</section>
+
+<!-- ============================
+     EXPLAIN THE ABSENCES
+     ============================ -->
+<section class="section reveal">
+  <div class="about-strip about-strip--split">
+    <p class="overline">O que não está na lista</p>
+    <h2 class="h2">O que nenhum app da Lagerland faz</h2>
+    <ul class="transparency-refuses">
+      <li><strong>Nenhum SDK de publicidade.</strong> Nada de Meta, Google Mobile Ads, AppLovin, Unity Ads, IronSource, AdMob ou MoPub, nem qualquer outro que carregue anúncios ou cruze dados de usuários.</li>
+      <li><strong>Nenhuma ferramenta de análise de terceiros.</strong> Nada de Firebase, Mixpanel, Amplitude, Segment, Heap ou PostHog SaaS, nem telemetria do Sentry que identifique usuários.</li>
+      <li><strong>Nenhum serviço de atribuição (MMP).</strong> Nada de Adjust, AppsFlyer, Branch, Singular, Kochava ou Tenjin.</li>
+      <li><strong>Nenhum pedido de IDFA.</strong> Nenhum dos apps chama <code>ATTrackingManager.requestTrackingAuthorization</code> nem inclui a chave <code>NSUserTrackingUsageDescription</code>, necessária para o aviso de rastreamento, então nenhum app da Lagerland pode pedir para rastrear você em apps e sites de outras empresas.</li>
+      <li><strong>Nenhum sistema de contas.</strong> Quando um app sincroniza, ele usa o seu próprio iCloud. Quando um app usa o App Store Connect (AppMeta, AppMeta Pulse e o envio do Mockly), ele usa a <em>sua</em> chave de API e a envia apenas à Apple; o AppMeta e o AppMeta Pulse salvam essa chave nas Chaves (Keychain).</li>
+      <li><strong>Nenhum servidor do estúdio.</strong> Nenhum app envia seus dados a um servidor mantido pela Lagerland Apps. Os apps que precisam da internet para fazer o trabalho deles se conectam direto ao serviço em questão, como o WanderWiki à Wikipédia.</li>
+      <li><strong>Compras só pela Apple.</strong> Testes grátis e assinaturas usam a tela de compra da Apple, que mostra o preço e a renovação antes de você confirmar, e você cancela nos Ajustes, como qualquer outra assinatura da App Store.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============================
+     CTA
+     ============================ -->
+<section class="cta-section reveal">
+  <p class="overline">Confira por conta própria</p>
+  <h2 class="h2">Abra a App Store e toque em “Privacidade do App”.</h2>
+  <p class="lead">
+    Compare qualquer cartão acima com a seção “Privacidade do App” na página do app na App Store. Se encontrar alguma diferença, escreva para <a href="mailto:support@lagerland.app">support@lagerland.app</a> para corrigirmos a página ou o app.
+  </p>
+  <div class="actions">
+    <a class="btn btn-primary" href="{% include l.html url="/apps/" %}"{% if l_en %} hreflang="en"{% endif %}>Ver todos os apps{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+    <a class="btn btn-secondary" href="https://developer.apple.com/app-store/app-privacy-details/" rel="noopener" target="_blank" hreflang="en">Como funciona a Privacidade do App → <span class="en-marker">{{ t.english_marker }}</span></a>
+  </div>
+</section>

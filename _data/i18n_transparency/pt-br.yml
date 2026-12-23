@@ -1,0 +1,255 @@
+# Palavras em português (Brasil) para _data/transparency.yml (os fatos ficam lá: números, booleanos, nomes de SDK, datas).
+# Chave = slug do app, com os mesmos nomes de campo do arquivo em inglês. As páginas de /pt-br/ leem as palavras daqui
+# (início /pt-br/: analytics; /pt-br/transparency/: cada campo de texto abaixo).
+# account_required só quando o valor em inglês é uma frase (false mostra t.word_no).
+# third_party_sdks_list só quando a lista em inglês contém frases (pawza); os objetos name/url ficam no arquivo mestre.
+# As listas (collected_data, required_reason_apis, permissions) seguem a ordem e o tamanho do arquivo mestre.
+# Rótulos da Privacidade do App na App Store do Brasil: _i18n/pt-br-apple-terms.md.
+# Nomes de SDK e de API e os códigos de motivo (CA92.1 ...) ficam como estão.
+apps:
+  aftershift:
+    network_calls: "Nenhuma. O app usa só HealthKit e EventKit (frameworks locais) e não tem sincronização na nuvem."
+    data_leaves_device: "Nada, a menos que você decida exportar um relatório."
+    analytics: "Nenhuma."
+    collected_data:
+      - "Saúde e fitness (finalidade: funcionalidade do app; dados não vinculados a você, não usados para rastrear você)"
+    required_reason_apis:
+      - "UserDefaults (CA92.1: ler e gravar as preferências do próprio app)"
+    permissions:
+      - "Calendário (somente leitura): detectar os turnos de trabalho"
+      - "HealthKit (leitura do sono): calcular a recuperação entre os turnos"
+    notes: "Os dados do Calendário e da Saúde nunca saem do dispositivo."
+  allpaid:
+    network_calls: "Nenhuma no controle básico de contas. A sincronização opcional pelo iCloud usa o seu próprio iCloud."
+    data_leaves_device: "Só para o seu iCloud, se você ativar a sincronização."
+    analytics: "Nenhuma."
+    required_reason_apis:
+      - "UserDefaults (CA92.1)"
+    permissions:
+      - "Notificações locais: lembretes das datas de vencimento"
+      - "Face ID / Touch ID: Bloqueio do app (opcional)"
+    notes: "Os dados de contas, assinaturas e vencimentos ficam no dispositivo por padrão. A Sincronização do iCloud é um recurso Pro que só funciona se você ativar, e usa o seu próprio iCloud privado. Ainda não há um arquivo PrivacyInfo.xcprivacy no app. Sem conta, sem anúncios e sem rastreamento."
+  appmeta:
+    account_required: "Nenhuma conta do AppMeta. Você usa uma chave de API de equipe do App Store Connect (Issuer ID, Key ID, .p8) da sua própria conta de desenvolvedor. A chave fica salva nas Chaves (Keychain) do macOS, só naquele Mac, e nunca é enviada à Lagerland."
+    network_calls: "A API do App Store Connect (api.appstoreconnect.apple.com) e os links de download de relatórios que ela retorna; os endereços públicos da App Store da Apple (apps.apple.com, itunes.apple.com, search.itunes.apple.com, amp-api-edge.apps.apple.com) para ícones de apps, preços dos concorrentes e a pesquisa de palavras-chave, que só roda se você ativar; o Apple Ads (api.ads.apple.com, appleid.apple.com), só se você conectar esse serviço; as taxas de câmbio do BCE (data-api.ecb.europa.eu) para os gráficos de vendas; o provedor de IA que você escolher, se houver. Nenhum servidor da Lagerland."
+    data_leaves_device: "Os dados das páginas dos seus apps vão apenas para a API do App Store Connect da Apple, com a sua própria chave. As palavras-chave e os IDs de apps que você pesquisa vão para os endereços públicos da App Store da Apple, e o texto que você pede a um provedor de IA na nuvem para traduzir ou analisar vai para esse provedor. Nada vai para a Lagerland."
+    analytics: "Nenhuma."
+    required_reason_apis:
+      - "UserDefaults (CA92.1)"
+    permissions:
+      - "Notificações: alertas opcionais de novas avaliações e diagnósticos"
+    notes: "Cliente nativo do App Store Connect para Mac. As edições são feitas localmente e depois enviadas pela API da Apple."
+  appmeta-pulse:
+    account_required: "Nenhuma conta da Lagerland. Você usa a sua própria chave de API do App Store Connect."
+    network_calls: "A API do App Store Connect da Apple (e os links de download de relatórios de análise que ela retorna), o iTunes Lookup da Apple e os ícones de apps que ele indica, a App Store para as compras, o framework Translation da Apple quando você traduz uma avaliação, a API pública de câmbio do Banco Central Europeu e, com a sincronização pelo iCloud ativada, o iCloud (CloudKit) e o serviço de push da Apple."
+    data_leaves_device: "Para o App Store Connect, com a sua própria chave (inclusive as respostas a avaliações que você envia), e os IDs dos seus apps para o iTunes Lookup da Apple. Com a sincronização pelo iCloud ativada, seu histórico, as avaliações e os ajustes (nunca a chave .p8) também vão para o seu próprio banco de dados privado no iCloud. Nada chega à Lagerland, a menos que você nos mande um e-mail."
+    analytics: "Nenhuma."
+    required_reason_apis:
+      - "UserDefaults (CA92.1, 1C8F.1)"
+      - "Data e hora de arquivos (C617.1)"
+      - "Espaço em disco (E174.1)"
+    notes: "O app e o widget incluem manifestos de privacidade. Não há controles de builds, preços ou metadados: o app só grava algo no App Store Connect para publicar as respostas a avaliações que você envia e para pedir relatórios de análise."
+  chessful:
+    network_calls: "Nenhuma. O motor Stockfish 18 roda localmente, no dispositivo."
+    data_leaves_device: "Nenhum."
+    analytics: "Nenhuma."
+    required_reason_apis:
+      - "UserDefaults (CA92.1)"
+    notes: "A análise das partidas é feita pelo motor incluído no app, sem usar um serviço na nuvem."
+  clippet:
+    network_calls: "O seu próprio banco de dados privado do iCloud, para a sincronização (ativada por padrão; você pode desativar). Quando você salva um link, o app acessa essa página para buscar a prévia, o que você pode desativar nos Ajustes. Mapas, uma busca na web, uma transportadora ou o Google Tradutor só abrem quando você toca na ação correspondente. O Clippet não tem servidor próprio."
+    data_leaves_device: "Só para o seu iCloud, enquanto a Sincronização do iCloud estiver ativada."
+    analytics: "Nenhuma."
+    required_reason_apis:
+      - "UserDefaults (CA92.1, 1C8F.1)"
+      - "Tempo desde a inicialização do sistema (35F9.1)"
+      - "Espaço em disco (E174.1)"
+      - "Data e hora de arquivos (C617.1, 3B52.1)"
+    notes: "O PrivacyInfo.xcprivacy, no app e em cada extensão, declara NSPrivacyTracking como false e não lista domínios de rastreamento nem tipos de dados coletados. Na App Store, a Privacidade do App mostra “Dados não coletados”. O teclado do Clippet não faz solicitações de rede e nunca lê o campo de texto em que você digita. Itens que contêm um número de cartão ficam fora dos backups, e as cópias deles expiram depois de dois minutos."
+  earnlock:
+    network_calls: "Nenhuma. Não existe servidor do EarnLock; HealthKit e Family Controls são frameworks locais."
+    data_leaves_device: "Nenhum."
+    analytics: "Nenhuma."
+    permissions:
+      - "HealthKit (leitura de passos, energia ativa e minutos de exercício): medir o progresso até a meta de desbloqueio"
+      - "Family Controls / Tempo de Uso (modo .individual): bloquear os apps que distraem até a meta ser cumprida"
+      - "Notificações locais: alertas de progresso e de desbloqueio"
+    notes: "Sem conta, sem análise de uso e sem conexões de rede próprias. O acesso ao HealthKit é somente leitura, e esses dados nunca saem do dispositivo; o Family Controls entrega ao EarnLock identificadores opacos, então o app não consegue ver quais apps você bloqueou. Ele serve para você limitar o seu próprio uso, nunca como controle parental, e não tem conta nem servidor."
+  gymlogger-x:
+    network_calls: "Os dados de treino são sincronizados pelo seu próprio iCloud (banco de dados privado do CloudKit) quando há uma conta do iCloud conectada no dispositivo. O app não tem servidor próprio e não se conecta a nenhum servidor do estúdio."
+    data_leaves_device: "Os treinos: para o seu próprio iCloud e, se você permitir, também para o app Saúde. Nada vai para a Lagerland."
+    analytics: "Nenhuma. Sem SDK de análise, e nada é enviado."
+    collected_data:
+      - "Saúde e fitness (finalidade: funcionalidade do app; dados não vinculados a você, não usados para rastrear você)"
+    required_reason_apis:
+      - "UserDefaults (CA92.1, 1C8F.1)"
+      - "Data e hora de arquivos (C617.1)"
+      - "Tempo desde a inicialização do sistema (35F9.1)"
+    permissions:
+      - "Conexão com o Apple Watch: registrar séries no pulso enquanto o iPhone conduz a sessão"
+      - "HealthKit: salvar treinos; ler frequência cardíaca e energia ativa"
+    notes: "O app já vem com 1.500 exercícios e 44 programas. O ID de instalação, os registros de compra, o login de treinador e o sistema de indicações foram removidos, então o app não envia mais nada a um servidor do estúdio. O manifesto de privacidade declara que não há rastreamento e informa o único tipo de dado acima."
+  liftlog:
+    network_calls: "Nenhuma para registrar os treinos. O StoreKit se conecta à Apple para a compra única; não há sincronização na nuvem."
+    data_leaves_device: "Só o que você envia: treinos e energia ativa para o app Saúde, se você ativar a exportação, e os arquivos de backup ou CSV que você compartilhar."
+    analytics: "Nenhuma."
+    required_reason_apis:
+      - "UserDefaults (CA92.1)"
+      - "Data e hora de arquivos (DDA9.1)"
+      - "Espaço em disco (E174.1)"
+      - "Tempo desde a inicialização do sistema (35F9.1)"
+    permissions:
+      - "Retorno tátil: confirmar o registro de uma série"
+      - "HealthKit (somente gravação de treinos e energia ativa): exportação opcional para o app Saúde"
+      - "Notificações locais: fim do descanso e lembretes de treino (opcionais)"
+    notes: "Todas as Required Reason APIs são categorias padrão de funcionalidade do app, sem nenhum uso para fingerprinting."
+  mediakit:
+    network_calls: "Nenhuma. A conversão de arquivos é feita 100% no dispositivo."
+    data_leaves_device: "Nenhum. Os arquivos nunca saem do seu Mac."
+    analytics: "Nenhuma."
+    permissions:
+      - "Arquivo selecionado pelo usuário: só quando você arrasta um arquivo para o app"
+    notes: "152 ferramentas nativas para vídeo, áudio, imagem, PDF e arquivos compactados, todas com processamento local."
+  millrace:
+    network_calls: "Nenhuma. O app não tem código de rede: os níveis, o solucionador, o tabuleiro 3D e todos os temas rodam no dispositivo. A Apple cuida do Game Center, que é opcional, e das compras dentro do app."
+    data_leaves_device: "Nenhum."
+    analytics: "Nenhuma."
+    required_reason_apis:
+      - "UserDefaults (CA92.1)"
+    notes: "O PrivacyInfo.xcprivacy declara NSPrivacyTracking como false e não lista domínios de rastreamento nem tipos de dados coletados, e o app não inclui SDKs de publicidade ou de análise. O único entitlement é o Game Center; não há iCloud, CloudKit, Chaves nem App Group. O progresso fica no dispositivo."
+  observa:
+    network_calls: "Nenhuma feita pelo próprio app. Toda a análise roda no dispositivo; só as compras, processadas pela Apple, e os links que você abre usam a internet."
+    data_leaves_device: "Nenhum."
+    analytics: "Nenhuma."
+    collected_data:
+      - "Saúde (finalidade: funcionalidade do app; dados não vinculados a você, não usados para rastrear você)"
+    required_reason_apis:
+      - "UserDefaults (CA92.1)"
+    permissions:
+      - "HealthKit (leitura de sono, VFC (SDNN), ECG e atividade): gerar as análises"
+      - "HealthKit (gravação de dados): salvar a água que você registra e os treinos que você grava no Apple Watch"
+    notes: "Detecção de padrões no dispositivo. Os dados do app Saúde nunca saem do seu dispositivo."
+  onehander:
+    network_calls: "Só as páginas e buscas que você abre, carregadas pelo WebKit como em qualquer navegador. As buscas vão para o buscador que você escolher (DuckDuckGo por padrão). O app não tem servidor próprio nem código de rede próprio."
+    data_leaves_device: "Só o que qualquer navegador envia aos sites que você visita."
+    analytics: "Nenhuma."
+    required_reason_apis:
+      - "UserDefaults (CA92.1)"
+    notes: "O PrivacyInfo.xcprivacy declara NSPrivacyTracking como false e não lista domínios de rastreamento nem tipos de dados coletados. Na App Store, a Privacidade do App mostra “Dados não coletados”. O histórico de navegação não é salvo. O script que encontra vídeos em uma página vem dentro do app e nunca é baixado nem atualizado a partir de um servidor."
+  pawza:
+    third_party_sdks_list:
+      - "ZIPFoundation (manipulação local de arquivos compactados para a exportação; sem rede)"
+    network_calls: "Nenhuma feita pelo próprio app. A digitalização de documentos e a extração por IA rodam no dispositivo. Quando o aparelho está conectado ao iCloud, os registros também são sincronizados pelo seu próprio banco de dados privado do CloudKit."
+    data_leaves_device: "Só para o seu iCloud, quando o aparelho está conectado a ele."
+    analytics: "Nenhuma."
+    collected_data:
+      - "Saúde e fitness (vacinas, medicamentos; finalidade: funcionalidade do app; dados não vinculados a você, não usados para rastrear você)"
+      - "Fotos ou vídeos (finalidade: funcionalidade do app; dados não vinculados a você, não usados para rastrear você)"
+      - "Outros conteúdos do usuário (notas, documentos digitalizados; finalidade: funcionalidade do app; dados não vinculados a você, não usados para rastrear você)"
+      - "Histórico de compras (finalidade: funcionalidade do app; dados não vinculados a você, não usados para rastrear você)"
+    required_reason_apis:
+      - "UserDefaults (CA92.1: ler e gravar as preferências do próprio app)"
+      - "Data e hora de arquivos (C617.1: acessar a data e a hora dos arquivos dentro do contêiner do app)"
+    permissions:
+      - "Câmera: digitalizar documentos do veterinário"
+      - "Fototeca: anexar fotos e documentos que você já tem"
+      - "Notificações locais: lembretes de vacinas, medicamentos e consultas de rotina"
+    notes: "Registros, fotos, documentos digitalizados e notas ficam no dispositivo por padrão. A digitalização de documentos (OCR do Vision) roda no dispositivo para todos os usuários. A extração por IA com a Apple Intelligence exige o Pawza Pro e o iOS 26 ou posterior em um dispositivo compatível, e também roda no dispositivo. Os documentos não são enviados para processamento. Quando o aparelho está conectado ao iCloud, os registros também são sincronizados pelo seu próprio banco de dados privado do CloudKit."
+  rightsplit:
+    network_calls: "Uma só: o arquivo público diário de taxas de câmbio do Banco Central Europeu (eurofxref-daily.xml), baixado no máximo uma vez por dia para converter moedas. Nenhum dado de usuário é enviado. O escaneamento de recibos e a divisão não fazem chamadas de rede; o compartilhamento usa o Mensagens ou o WhatsApp."
+    data_leaves_device: "Só pela folha de compartilhamento do iOS, quando você escolhe."
+    analytics: "Nenhuma."
+    required_reason_apis:
+      - "UserDefaults (CA92.1, 1C8F.1)"
+      - "Data e hora de arquivos (C617.1)"
+    permissions:
+      - "Câmera (ao escanear um recibo)"
+      - "Notificações (lembretes de pagamentos e de contas recorrentes)"
+      - "Seletor de contatos (quando você adiciona pessoas do app Contatos)"
+    notes: "O OCR dos recibos usa o framework Vision no dispositivo. Nenhuma imagem sai do dispositivo."
+  mockly:
+    account_required: "Nenhuma conta da Lagerland. Você usa a sua própria chave de API do App Store Connect, e só se enviar capturas de tela."
+    network_calls: "A API do App Store Connect da Apple (só quando você faz um envio). O provedor de IA que você escolher (OpenAI, Anthropic ou Google), só quando você pede uma tradução. As compras passam pela Apple. Nenhum servidor da Lagerland."
+    data_leaves_device: "Só o que você envia: as capturas renderizadas vão para a Apple quando você faz o envio; o texto a traduzir, os idiomas de destino e a sua chave de IA vão para o provedor escolhido quando você traduz. As chaves ficam salvas nas Chaves (Keychain) do macOS."
+    analytics: "Nenhuma."
+    permissions:
+      - "Arquivo selecionado pelo usuário: abrir e salvar capturas de tela"
+    notes: "A renderização é feita no seu Mac. A tradução e o envio só acontecem quando você pede. O app se chamava ScreenFlow Studio."
+  sabres-and-rails:
+    network_calls: "Nenhuma. O app não tem código de rede; o mapa, as batalhas e a música estão no dispositivo. A Apple cuida das compras dentro do app."
+    data_leaves_device: "Nenhum."
+    analytics: "Nenhuma."
+    required_reason_apis:
+      - "UserDefaults (CA92.1)"
+      - "Tempo desde a inicialização do sistema (35F9.1)"
+    notes: "O PrivacyInfo.xcprivacy declara NSPrivacyTracking como false e não lista domínios de rastreamento nem tipos de dados coletados. Na App Store, a Privacidade do App mostra “Dados não coletados”. A guerra em andamento é salva em um único arquivo no dispositivo. Feedback, ajuda e política de privacidade abrem no Mail ou no Safari, e só quando você toca neles."
+  shogiful:
+    network_calls: "Nenhuma para terceiros. O motor YaneuraOu roda localmente; o arquivo da rede neural dele é baixado uma única vez dos servidores da App Store da Apple (On-Demand Resources)."
+    data_leaves_device: "Nenhum. A sincronização opcional pelo iCloud usa o seu próprio iCloud."
+    analytics: "Nenhuma."
+    required_reason_apis:
+      - "UserDefaults (CA92.1)"
+    notes: "A análise das partidas é feita pelo motor YaneuraOu incluído no app, sem usar um serviço na nuvem."
+  xiangqiful:
+    network_calls: "Nenhuma feita pelo próprio app, que não tem código de rede; o motor Pikafish e sua rede neural de 53 MB vêm incluídos e rodam no dispositivo. A Apple cuida do Game Center e da Sincronização do iCloud, ambos opcionais, e das compras dentro do app."
+    data_leaves_device: "Só para o seu iCloud, se você ativar a Sincronização do iCloud (Premium)."
+    analytics: "Nenhuma."
+    required_reason_apis:
+      - "UserDefaults (CA92.1)"
+      - "Data e hora de arquivos (C617.1)"
+      - "Tempo desde a inicialização do sistema (35F9.1)"
+      - "Espaço em disco (E174.1)"
+    notes: "O PrivacyInfo.xcprivacy declara NSPrivacyTracking como false e não lista tipos de dados coletados. Na App Store, a Privacidade do App mostra “Dados não coletados”. Partidas, análises e progresso de treino são salvos no dispositivo com SwiftData, e no banco de dados privado do CloudKit do próprio jogador só enquanto a Sincronização do iCloud está ativada. O Pikafish (GPL-3), compilado dentro do app, é o único código externo."
+  soon:
+    network_calls: "Apple WeatherKit (só se uma contagem regressiva tiver a previsão do tempo ativada). Apple MapKit para os seletores de local."
+    data_leaves_device: "Só a localização aproximada do destino escolhido em uma contagem regressiva, para o WeatherKit da Apple."
+    analytics: "Nenhuma."
+    permissions:
+      - "Calendário (somente leitura): transformar eventos em contagens regressivas"
+      - "Localização (durante o uso do app): previsão do tempo para a contagem selecionada"
+    notes: "A previsão do tempo e os mapas são serviços da Apple; nada passa por servidores da Lagerland."
+  tare:
+    network_calls: "Nenhuma. O app não tem código de rede; as 200 fases, as dicas e todas as imagens estão no dispositivo. A Apple cuida das compras dentro do app."
+    data_leaves_device: "Nenhum."
+    analytics: "Nenhuma."
+    required_reason_apis:
+      - "UserDefaults (CA92.1)"
+    notes: "O PrivacyInfo.xcprivacy declara NSPrivacyTracking como false e não lista domínios de rastreamento nem tipos de dados coletados. Na App Store, a Privacidade do App mostra “Dados não coletados”. O app não tem nenhum entitlement: não usa Game Center, iCloud, CloudKit, compartilhamento de Chaves nem App Group. O progresso fica no dispositivo."
+  taskful-day:
+    network_calls: "Nenhuma. A sincronização opcional pelo iCloud usa o seu próprio iCloud."
+    data_leaves_device: "Para o seu iCloud, se você ativar a sincronização. Uma gravação de voz só vai para o serviço de fala da Apple se o seu idioma não for reconhecido no dispositivo e você permitir."
+    analytics: "Nenhuma."
+    required_reason_apis:
+      - "UserDefaults (CA92.1)"
+      - "Data e hora de arquivos (C617.1)"
+    permissions:
+      - "Microfone (só quando você usa a captura por voz): o reconhecimento de fala da Apple roda no dispositivo quando o seu idioma é compatível; caso contrário, a gravação vai para o serviço de fala da Apple somente se você permitir"
+    notes: "Universal Purchase: uma só compra vale no iPhone, no iPad e no Mac. A captura por voz roda no dispositivo quando o seu idioma é compatível; caso contrário, a gravação vai para a Apple somente se você permitir."
+  wanderwiki:
+    network_calls: "Só as APIs públicas da Wikipédia (en.wikipedia.org e outras edições de idioma, conforme a sua escolha), além do servidor de imagens da Wikimedia (upload.wikimedia.org) para as imagens dos artigos. Sem conta, sem chave de API e sem cabeçalhos que identifiquem você."
+    data_leaves_device: "As solicitações de artigos à Wikipédia, iguais às de um navegador que visita o site."
+    analytics: "Nenhuma."
+    required_reason_apis:
+      - "UserDefaults (CA92.1)"
+      - "Data e hora de arquivos (C617.1)"
+    permissions:
+      - "Notificações (pedidas na primeira vez que você salva um artigo): um lembrete local por dia; dá para mudar o horário ou desativar em Configurações"
+    notes: "Cliente da Wikipédia. Os artigos são buscados na API pública da Wikipédia, como em uma visita ao site."
+  whileback:
+    network_calls: "Nenhuma feita pelo próprio app. O arquivo de backup vai para o seu próprio iCloud Drive e, com o Whileback Pro, a sincronização opcional pelo iCloud usa o seu próprio iCloud privado. A Apple cuida das compras."
+    data_leaves_device: "Só para o seu iCloud: o arquivo de backup no iCloud Drive e os seus eventos enquanto a sincronização pelo iCloud está ativada."
+    analytics: "Nenhuma."
+    required_reason_apis:
+      - "UserDefaults (CA92.1, 1C8F.1)"
+    permissions:
+      - "Notificações (pedidas quando você ativa o primeiro lembrete): um lembrete silencioso no dia previsto de um evento"
+    notes: "O PrivacyInfo.xcprivacy, no app e na extensão de widget, declara NSPrivacyTracking como false e não lista domínios de rastreamento nem tipos de dados coletados. Na App Store, a Privacidade do App mostra “Dados não coletados”. Não há conta nem servidor da Lagerland."
+  doesitfit:
+    network_calls: "Nenhuma. O app não tem código de rede. A Apple cuida das compras."
+    data_leaves_device: "Nada. Um e-mail de feedback só sai se você o enviar pelo Mail, e o rascunho mostra tudo o que vai nele."
+    analytics: "Nenhuma."
+    required_reason_apis:
+      - "UserDefaults (CA92.1)"
+    permissions:
+      - "Câmera (opcional; digitar as medidas sempre funciona): medir com RA ou com um cartão, fotos de espaços e objetos e a prévia no cômodo. As imagens são processadas no dispositivo, e as fotos nunca são adicionadas à sua fototeca"
+    notes: "O PrivacyInfo.xcprivacy declara NSPrivacyTracking como false e não lista domínios de rastreamento nem tipos de dados coletados. Na App Store, a Privacidade do App mostra “Dados não coletados”. Não há conta nem servidor da Lagerland."
