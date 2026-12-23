@@ -86,6 +86,7 @@
     "de": "/de/alternatives/brave-browser/",
     "en": "/alternatives/brave-browser/",
     "es": "/es/alternatives/brave-browser/",
+    "es-mx": "/es-mx/alternatives/brave-browser/",
     "fr": "/fr/alternatives/brave-browser/",
     "it": "/it/alternatives/brave-browser/",
     "nl": "/nl/alternatives/brave-browser/",
@@ -146,6 +147,7 @@
     "de": "/de/alternatives/cloudconvert/",
     "en": "/alternatives/cloudconvert/",
     "es": "/es/alternatives/cloudconvert/",
+    "es-mx": "/es-mx/alternatives/cloudconvert/",
     "fr": "/fr/alternatives/cloudconvert/",
     "it": "/it/alternatives/cloudconvert/",
     "nl": "/nl/alternatives/cloudconvert/",
@@ -155,6 +157,7 @@
   "/alternatives/compress-videos-resize-video/": {
     "de": "/de/alternatives/compress-videos-resize-video/",
     "en": "/alternatives/compress-videos-resize-video/",
+    "es-mx": "/es-mx/alternatives/compress-videos-resize-video/",
     "nl": "/nl/alternatives/compress-videos-resize-video/",
     "pt-br": "/pt-br/alternatives/compress-videos-resize-video/"
   },
@@ -162,6 +165,7 @@
     "de": "/de/alternatives/convertio/",
     "en": "/alternatives/convertio/",
     "es": "/es/alternatives/convertio/",
+    "es-mx": "/es-mx/alternatives/convertio/",
     "it": "/it/alternatives/convertio/",
     "pt": "/pt/alternatives/convertio/",
     "pt-br": "/pt-br/alternatives/convertio/"
@@ -187,6 +191,7 @@
     "de": "/de/alternatives/documents-by-readdle/",
     "en": "/alternatives/documents-by-readdle/",
     "es": "/es/alternatives/documents-by-readdle/",
+    "es-mx": "/es-mx/alternatives/documents-by-readdle/",
     "fr": "/fr/alternatives/documents-by-readdle/",
     "it": "/it/alternatives/documents-by-readdle/",
     "nl": "/nl/alternatives/documents-by-readdle/",
@@ -253,6 +258,7 @@
     "de": "/de/alternatives/handbrake/",
     "en": "/alternatives/handbrake/",
     "es": "/es/alternatives/handbrake/",
+    "es-mx": "/es-mx/alternatives/handbrake/",
     "it": "/it/alternatives/handbrake/",
     "nl": "/nl/alternatives/handbrake/",
     "pt": "/pt/alternatives/handbrake/",
@@ -269,6 +275,10 @@
     "pt": "/pt/alternatives/hevy/",
     "pt-br": "/pt-br/alternatives/hevy/"
   },
+  "/alternatives/hitpaw-video-converter/": {
+    "en": "/alternatives/hitpaw-video-converter/",
+    "es-mx": "/es-mx/alternatives/hitpaw-video-converter/"
+  },
   "/alternatives/hrv4training/": {
     "de": "/de/alternatives/hrv4training/",
     "en": "/alternatives/hrv4training/",
@@ -281,6 +291,7 @@
   "/alternatives/image-size/": {
     "de": "/de/alternatives/image-size/",
     "en": "/alternatives/image-size/",
+    "es-mx": "/es-mx/alternatives/image-size/",
     "nl": "/nl/alternatives/image-size/",
     "pt": "/pt/alternatives/image-size/",
     "pt-br": "/pt-br/alternatives/image-size/"
@@ -288,6 +299,7 @@
   "/alternatives/izip/": {
     "en": "/alternatives/izip/",
     "es": "/es/alternatives/izip/",
+    "es-mx": "/es-mx/alternatives/izip/",
     "nl": "/nl/alternatives/izip/",
     "pt": "/pt/alternatives/izip/",
     "pt-br": "/pt-br/alternatives/izip/"
@@ -359,6 +371,7 @@
     "de": "/de/alternatives/maccy/",
     "en": "/alternatives/maccy/",
     "es": "/es/alternatives/maccy/",
+    "es-mx": "/es-mx/alternatives/maccy/",
     "fr": "/fr/alternatives/maccy/",
     "it": "/it/alternatives/maccy/",
     "nl": "/nl/alternatives/maccy/",
@@ -423,6 +436,7 @@
     "de": "/de/alternatives/paste-app/",
     "en": "/alternatives/paste-app/",
     "es": "/es/alternatives/paste-app/",
+    "es-mx": "/es-mx/alternatives/paste-app/",
     "fr": "/fr/alternatives/paste-app/",
     "it": "/it/alternatives/paste-app/",
     "nl": "/nl/alternatives/paste-app/",
@@ -433,6 +447,7 @@
     "de": "/de/alternatives/pastebot/",
     "en": "/alternatives/pastebot/",
     "es": "/es/alternatives/pastebot/",
+    "es-mx": "/es-mx/alternatives/pastebot/",
     "fr": "/fr/alternatives/pastebot/",
     "it": "/it/alternatives/pastebot/",
     "nl": "/nl/alternatives/pastebot/",
@@ -443,6 +458,7 @@
     "de": "/de/alternatives/pdf-expert/",
     "en": "/alternatives/pdf-expert/",
     "es": "/es/alternatives/pdf-expert/",
+    "es-mx": "/es-mx/alternatives/pdf-expert/",
     "fr": "/fr/alternatives/pdf-expert/",
     "it": "/it/alternatives/pdf-expert/",
     "nl": "/nl/alternatives/pdf-expert/",
@@ -470,6 +486,7 @@
     "de": "/de/alternatives/raycast/",
     "en": "/alternatives/raycast/",
     "es": "/es/alternatives/raycast/",
+    "es-mx": "/es-mx/alternatives/raycast/",
     "fr": "/fr/alternatives/raycast/",
     "it": "/it/alternatives/raycast/",
     "nl": "/nl/alternatives/raycast/",
@@ -504,6 +521,7 @@
     "de": "/de/alternatives/safari-video/",
     "en": "/alternatives/safari-video/",
     "es": "/es/alternatives/safari-video/",
+    "es-mx": "/es-mx/alternatives/safari-video/",
     "fr": "/fr/alternatives/safari-video/",
     "it": "/it/alternatives/safari-video/",
     "nl": "/nl/alternatives/safari-video/",
@@ -623,6 +641,7 @@
     "de": "/de/alternatives/video-lite/",
     "en": "/alternatives/video-lite/",
     "es": "/es/alternatives/video-lite/",
+    "es-mx": "/es-mx/alternatives/video-lite/",
     "fr": "/fr/alternatives/video-lite/",
     "it": "/it/alternatives/video-lite/",
     "nl": "/nl/alternatives/video-lite/",
@@ -685,12 +704,14 @@
   "/alternatives/wondershare-uniconverter/": {
     "en": "/alternatives/wondershare-uniconverter/",
     "es": "/es/alternatives/wondershare-uniconverter/",
+    "es-mx": "/es-mx/alternatives/wondershare-uniconverter/",
     "it": "/it/alternatives/wondershare-uniconverter/",
     "pt": "/pt/alternatives/wondershare-uniconverter/",
     "pt-br": "/pt-br/alternatives/wondershare-uniconverter/"
   },
   "/alternatives/xnconvert/": {
     "en": "/alternatives/xnconvert/",
+    "es-mx": "/es-mx/alternatives/xnconvert/",
     "it": "/it/alternatives/xnconvert/",
     "pt-br": "/pt-br/alternatives/xnconvert/"
   },
@@ -698,6 +719,7 @@
     "de": "/de/alternatives/yubepip/",
     "en": "/alternatives/yubepip/",
     "es": "/es/alternatives/yubepip/",
+    "es-mx": "/es-mx/alternatives/yubepip/",
     "fr": "/fr/alternatives/yubepip/",
     "it": "/it/alternatives/yubepip/",
     "nl": "/nl/alternatives/yubepip/",

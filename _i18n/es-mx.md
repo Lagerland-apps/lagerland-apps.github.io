@@ -12,7 +12,7 @@ Mexico is its own market: these pages are written from the ENGLISH pages, never 
 | Keyword research (Tier 1) | 2026-12-23: Google suggest and "People also ask" (Mexico), Bing, App Store hints (storefront 143468), iTunes Search (country=mx). Search Console filtered to Mexico read 2026-12-23, second pass (see Keyword research) |
 | Tier 1 pages | written (Sonnet, one writer per app page) and reviewed 2026-12-23, no native review yet: home, apps hub, 26 app pages (Goful unlisted), 26 support pages, 26 privacy policies + Clippet terms, about, support hub, transparency (+ `_data/i18n_transparency/es-mx.yml`), llms.txt, llms-full.txt, 26 OG cards. Home, hub, app pages, about and support hub had a blind back-translation check |
 | Tier 2 pages | written (Sonnet, one writer per page) and reviewed 2026-12-23, no native review yet: 6 guides, 3 local-only guides (limitar-tiempo-de-pantalla-iphone, como-poner-cuenta-regresiva-en-iphone, app-calendario-de-turnos), 4 audience pages, both hubs, 13 llms.txt lines. for/indie-ios-developers English-only by choice. Tier 2 complete |
-| Tier 3 pages | written (Sonnet, three to five pages per writer) and reviewed 2026-12-23, no native review yet: hub and 45 comparisons in batches 1 to 2 (24, 21), incl. 13 Mexico-only: alternativa-a-monefy, alternativa-a-mobills, alternativa-a-spendee, alternativa-a-wallet-budgetbakers, alternativa-a-splid, alternativa-a-duolingo-ajedrez, alternativa-a-freeletics, alternativa-a-sleep-cycle, alternativa-a-shuteye, alternativa-a-stresswatch, alternativa-a-supershift, alternativa-a-shifter, alternativa-a-appblock. More batches follow |
+| Tier 3 pages | written (Sonnet, three to five pages per writer) and reviewed 2026-12-23, no native review yet: hub and 67 comparisons in batches 1 to 3 (24, 21, 22), incl. 16 Mexico-only: alternativa-a-monefy, alternativa-a-mobills, alternativa-a-spendee, alternativa-a-wallet-budgetbakers, alternativa-a-splid, alternativa-a-duolingo-ajedrez, alternativa-a-freeletics, alternativa-a-sleep-cycle, alternativa-a-shuteye, alternativa-a-stresswatch, alternativa-a-supershift, alternativa-a-shifter, alternativa-a-appblock, alternativa-a-ilovepdf, alternativa-a-smallpdf, alternativa-a-aloha-browser. More batches follow |
 | Tier 4 | not started: the blog links to English |
 | Live | yes, `live: true` since 2026-12-23 (Tier 1; 81 indexable URLs, 96 with Tier 2, Goful's 3 pages unlisted) |
 | Native review | none (NATIVE REVIEWER: none). Every page is logged as "no native review yet" |
@@ -271,6 +271,28 @@ pages (`~/Downloads/githubcode/tools-translation/es-mx/tier3/`).
 | alternatives/jomo | EarnLock | `jomo app` | `jomo app iphone`, `jomo app blocker`, `jomo app cost` |
 | alternatives/brick | EarnLock | `brick app cómo funciona` | `brick app qué es`, `brick app`, `brick app iphone` |
 | alternatives/alternativa-a-appblock* | EarnLock | `appblock es gratis` | `appblock es seguro`, `appblock para iphone`, `appblock precio` |
+| alternatives/pdf-expert | MediaKit | `alternativa a pdf expert` | `pdf expert es gratis`, `pdf expert precio`, `pdf expert gratis mac` |
+| alternatives/documents-by-readdle | MediaKit | `documents by readdle` | `documents by readdle gratis`, `documents by readdle iphone`, `documents by readdle app` |
+| alternatives/izip | MediaKit | `izip iphone` | `izip gratis`, `qué es izip`, `alternativa a izip` |
+| alternatives/image-size | MediaKit | `image size app` | `image size app iphone`, `image size app gratis`, `alternativa a image size` |
+| alternatives/compress-videos-resize-video | MediaKit | `mejor app para comprimir videos gratis` | `app comprimir videos iphone`, `comprimir videos app gratis`, `app para comprimir videos iphone gratis` |
+| alternatives/cloudconvert | MediaKit | `cloudconvert es seguro` | `cloudconvert es gratis`, `cloudconvert cómo funciona`, `cloudconvert o convertio` |
+| alternatives/convertio | MediaKit | `convertio es seguro` | `convertio es gratis`, `convertio alternativa`, `para qué sirve convertio` |
+| alternatives/handbrake | MediaKit | `alternativa a handbrake` | `handbrake alternativas`, `handbrake para qué sirve`, `handbrake comprimir video` |
+| alternatives/wondershare-uniconverter | MediaKit | `uniconverter es gratis` | `wondershare uniconverter`, `uniconverter precio`, `uniconverter gratis` |
+| alternatives/xnconvert | MediaKit | `xnconvert para qué sirve` | `xnconvert qué es`, `xnconvert mac`, `xnconvert iphone` |
+| alternatives/hitpaw-video-converter | MediaKit | `hitpaw video converter qué es` | `hitpaw video converter para qué sirve`, `hitpaw video converter`, `hitpaw video converter gratis` |
+| alternatives/alternativa-a-ilovepdf* | MediaKit | `alternativa a ilovepdf` | `ilovepdf es seguro`, `ilovepdf es gratis`, `ilovepdf es confiable` |
+| alternatives/alternativa-a-smallpdf* | MediaKit | `smallpdf es gratis` | `smallpdf es seguro`, `alternativa a smallpdf`, `como funciona smallpdf` |
+| alternatives/paste-app | Clippet | `paste app mac` | `paste app iphone`, `paste app`, `paste app ios` |
+| alternatives/maccy | Clippet | `maccy qué es` | `maccy mac`, `maccy gratis`, `descargar maccy gratis` |
+| alternatives/raycast | Clippet | `raycast qué es` | `raycast para qué sirve`, `raycast es gratis`, `raycast en español` |
+| alternatives/pastebot | Clippet | `pastebot` | `pastebot iphone`, `pastebot mac`, `pastebot alternative` |
+| alternatives/safari-video | OneHander | `video safari iphone` | `ver videos en safari iphone`, `pantalla completa safari iphone`, `controles de video safari iphone` |
+| alternatives/brave-browser | OneHander | `brave navegador es seguro` | `brave navegador es gratis`, `brave navegador cómo funciona`, `brave navegador es confiable` |
+| alternatives/video-lite | OneHander | `video lite para qué sirve` | `video lite es seguro`, `video lite cómo funciona`, `video lite iphone` |
+| alternatives/yubepip | OneHander | `yubepip` | `yubepip app`, `yubepip iphone`, `yubepip ios` |
+| alternatives/alternativa-a-aloha-browser* | OneHander | `aloha browser es seguro` | `aloha browser qué es`, `aloha browser para qué sirve`, `aloha browser gratis` |
 
 ## Screenshots
 
