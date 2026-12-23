@@ -21,7 +21,7 @@
   {%- assign tk_out = tk_out | replace: "{APP_COUNT_OTHER}", tk_other | replace: "{APP_COUNT}", tk_count -%}
 {%- endif -%}
 {%- if include.global_only != true -%}
-  {%- assign tk_platforms = f_platforms | join: ", " -%}
+  {%- assign tk_platforms = f_platforms | join: f_ls -%}
   {%- assign tk_names = "P_MONTHLY|P_YEARLY|P_WEEKLY|P_LIFETIME|P_APP|P_IAP_MIN|P_IAP_MAX|TRIAL|PLATFORMS|SAVE_YEARLY|YEARLY_MONTHS|LIFETIME_MONTHS|LIFETIME_YEARS|P_MONTHLY_ANNUAL|P_ZERO" | split: "|" -%}
   {%- assign tk_vals = "" | split: "" | push: f_monthly | push: f_yearly | push: f_weekly | push: f_lifetime | push: f_app_price | push: f_iap_min | push: f_iap_max | push: f_trial | push: tk_platforms | push: f_save_yearly | push: f_yearly_months | push: f_lifetime_months | push: f_lifetime_years | push: f_monthly_annual | push: f_zero -%}
   {%- for tk_name in tk_names -%}

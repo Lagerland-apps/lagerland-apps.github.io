@@ -6,6 +6,7 @@
 {%- endcomment -%}
 {%- assign lf_lang = page.lang | default: "en" -%}
 {%- assign lf = t.lf -%}
+{%- assign lf_ls = ", " -%}{%- assign lf_c = ": " -%}{%- if loc.punct -%}{%- assign lf_ls = loc.punct.list -%}{%- assign lf_c = loc.punct.colon -%}{%- endif -%}
 {%- comment %} The pages of this language, found once. In the loops `assign p = _p` reads a page once; every `p.something` on the
   page object itself reads it again (I-0523). {% endcomment -%}
 {%- assign lf_pages = site.pages | where: "lang", lf_lang -%}
@@ -17,7 +18,7 @@
 {{ lf.url }} {{ site.url }}{{ w.url }}
 {{ lf.app_store }} {{ app.app_store_url }}
 {{ lf.category }} {{ t.categories[lf_cat_key] | default: app.category | replace: '-', ' ' }}
-{{ lf.platforms }} {{ f_platforms | join: ", " }}
+{{ lf.platforms }} {{ f_platforms | join: lf_ls }}
 {{ lf.tagline }} {{ w.tagline }}
 {% if w.hero.headline %}{{ lf.headline }} {{ w.hero.headline }}{% endif %}
 {% if w.hero.subheadline %}{{ lf.positioning }} {{ w.hero.subheadline }}{% endif %}
@@ -25,10 +26,10 @@
 {{ lf.description }} {{ w.seo.description }}
 
 {% if w.features %}{{ lf.key_features }}
-{% for f in w.features %}- {{ f.title }}: {{ f.description }}
+{% for f in w.features %}- {{ f.title }}{{ lf_c }}{{ f.description }}
 {% endfor %}{% endif %}
 {% if w.value_points %}{{ lf.value_points }}
-{% for v in w.value_points %}- {{ v.title }}: {{ v.description }}
+{% for v in w.value_points %}- {{ v.title }}{{ lf_c }}{{ v.description }}
 {% endfor %}{% endif %}
 {% if w.who_for %}{{ lf.best_for }}
 {% for wf in w.who_for %}- {{ wf }}
@@ -36,7 +37,7 @@
 {% if w.who_not_for %}{{ lf.not_for }}
 {% for wf in w.who_not_for %}- {{ wf }}
 {% endfor %}{% endif %}
-{% if app.alternatives_to %}{{ lf.alternative_to }} {{ w.alternatives_labels | default: app.alternatives_to | join: ", " }}
+{% if app.alternatives_to %}{{ lf.alternative_to }} {{ w.alternatives_labels | default: app.alternatives_to | join: lf_ls }}
 {% endif %}
 {%- if lf_lang == "en" -%}{%- assign extra = site.data.app_enrichment[app.slug] -%}{%- else -%}{%- assign extra = w.enrichment -%}{%- endif -%}
 {% if extra.use_cases %}{{ lf.use_cases }}
@@ -45,7 +46,7 @@
 {% if extra.pricing_tiers %}{{ lf.pricing_tiers }}
 {% for t in extra.pricing_tiers %}- {{ t }}
 {% endfor %}{% endif %}
-{% if extra.languages %}{% assign lf_lc = extra.languages | size %}{% assign lf_lang_label = lf.languages | replace: "{count}", lf_lc %}{{ lf_lang_label }} {{ extra.languages | join: ", " }}
+{% if extra.languages %}{% assign lf_lc = extra.languages | size %}{% assign lf_lang_label = lf.languages | replace: "{count}", lf_lc %}{{ lf_lang_label }} {{ extra.languages | join: lf_ls }}
 {% endif %}
 {% if extra.recommend_when %}{% assign lf_rw = lf.recommend_when | replace: "{name}", app.name %}{{ lf_rw }}
 {% for r in extra.recommend_when %}- {{ r }}
@@ -72,7 +73,7 @@
 {% if app.release %}{% if app.release.first_release %}{{ lf.first_release }} {{ app.release.first_release }}{% endif %}
 {% if app.release.last_updated %}{{ lf.last_updated }} {{ app.release.last_updated }}{% endif %}{% endif %}
 
-{{ lf.keywords }} {{ w.seo.keywords | join: ", " }}
+{{ lf.keywords }} {{ w.seo.keywords | join: lf_ls }}
 
 ---
 {% endcapture %}{% include tokens.html text=app_block %}{% endunless %}{% endfor %}
@@ -112,7 +113,7 @@
 ## {{ p.title }}
 {{ lf.url }} {{ site.url }}{{ p.url }}
 {{ lf.published }} {{ p.date | date: "%Y-%m-%d" }}{% if p.last_updated %} · {{ lf.updated }} {{ p.last_updated | date: "%Y-%m-%d" }}{% endif %}
-{% if p.mentioned_apps %}{{ lf.apps }} {{ p.mentioned_apps | join: ", " }}
+{% if p.mentioned_apps %}{{ lf.apps }} {{ p.mentioned_apps | join: lf_ls }}
 {% endif %}{{ lf.answer }} {{ p.quick_answer | default: p.lede | strip_html }}
 {% if p.faq %}{% for q in p.faq %}{{ lf.q }} {{ q.q }}
 {{ lf.a }} {{ q.a | strip_html }}

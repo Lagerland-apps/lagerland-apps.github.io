@@ -126,7 +126,7 @@ layout: default
     </details>
     {%- endfor %}
   </div>
-  <p class="small" style="margin-top:16px;">{{ t.support_more_label }} <a href="{{ app_tx.url }}#faq">{{ sp_more }}</a>.</p>
+  <p class="small" style="margin-top:16px;">{{ t.support_more_label }} <a href="{{ app_tx.url }}#faq">{{ sp_more }}</a>{% unless loc.punct %}.{% endunless %}</p>
 </section>
 {%- endif %}
 

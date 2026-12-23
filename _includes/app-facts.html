@@ -27,6 +27,9 @@
 {%- capture f_key_new -%}{{ include.app.slug }}|{{ f_terr }}|{{ f_tx.price_override }}|{{ f_tx.price_lead }}|{{ f_tx.price_tier }}{%- endcapture -%}
 {%- if f_key_new != f_key -%}
 {%- assign f_key = f_key_new -%}
+{%- comment %} Joining marks: ", " and " " unless the language's locales.yml block has punct (Japanese: "、" and nothing). {%- endcomment -%}
+{%- assign f_ls = ", " -%}{%- assign f_ws = " " -%}
+{%- if site.data.locales[f_lang].punct -%}{%- assign f_ls = site.data.locales[f_lang].punct.list -%}{%- assign f_ws = site.data.locales[f_lang].punct.word -%}{%- endif -%}
 {%- assign f_cat = site.data.catalog.apps[include.app.slug] -%}
 {%- assign f_count = site.data.catalog.meta.live_app_count -%}
 
@@ -37,9 +40,9 @@
 {%- assign f_platforms_and = "" -%}
 {%- for f_pl in f_platforms -%}
   {%- if forloop.first -%}{%- assign f_platforms_and = f_pl -%}
-  {%- elsif forloop.last and forloop.length == 2 -%}{%- assign f_platforms_and = f_platforms_and | append: " " | append: f_str.and | append: " " | append: f_pl -%}
-  {%- elsif forloop.last -%}{%- assign f_platforms_and = f_platforms_and | append: f_str.serial_comma | append: " " | append: f_str.and | append: " " | append: f_pl -%}
-  {%- else -%}{%- assign f_platforms_and = f_platforms_and | append: ", " | append: f_pl -%}
+  {%- elsif forloop.last and forloop.length == 2 -%}{%- assign f_platforms_and = f_platforms_and | append: f_ws | append: f_str.and | append: f_ws | append: f_pl -%}
+  {%- elsif forloop.last -%}{%- assign f_platforms_and = f_platforms_and | append: f_str.serial_comma | append: f_ws | append: f_str.and | append: f_ws | append: f_pl -%}
+  {%- else -%}{%- assign f_platforms_and = f_platforms_and | append: f_ls | append: f_pl -%}
   {%- endif -%}
 {%- endfor -%}
 
@@ -150,17 +153,17 @@
 {%- elsif f_cat == nil -%}
   {%- assign f_price_value = "" -%}
 {%- elsif f_app_free == false -%}
-  {%- capture f_price_value -%}{{ f_app_price }}, {{ f_str.one_time_purchase }}{%- endcapture -%}
+  {%- capture f_price_value -%}{{ f_app_price }}{{ f_ls }}{{ f_str.one_time_purchase }}{%- endcapture -%}
 {%- elsif f_has_plans -%}
   {%- assign f_pieces = "" | split: "" -%}
   {%- if f_monthly != "" -%}{%- capture f_piece -%}{{ f_monthly }}{{ f_str.per_month }}{%- endcapture -%}{%- assign f_pieces = f_pieces | push: f_piece -%}{%- endif -%}
   {%- if f_yearly != "" -%}{%- capture f_piece -%}{{ f_yearly }}{{ f_str.per_year }}{%- endcapture -%}{%- assign f_pieces = f_pieces | push: f_piece -%}{%- endif -%}
-  {%- if f_lifetime != "" -%}{%- capture f_piece -%}{{ f_lifetime }} {{ f_str.lifetime }}{%- endcapture -%}{%- assign f_pieces = f_pieces | push: f_piece -%}{%- endif -%}
+  {%- if f_lifetime != "" -%}{%- capture f_piece -%}{{ f_lifetime }}{{ f_ws }}{{ f_str.lifetime }}{%- endcapture -%}{%- assign f_pieces = f_pieces | push: f_piece -%}{%- endif -%}
   {%- if f_pieces.size == 1 -%}{%- assign f_list = f_pieces[0] -%}
-  {%- elsif f_pieces.size == 2 -%}{%- capture f_list -%}{{ f_pieces[0] }} {{ f_str.or }} {{ f_pieces[1] }}{%- endcapture -%}
-  {%- else -%}{%- capture f_list -%}{{ f_pieces[0] }}, {{ f_pieces[1] }}{{ f_str.serial_comma }} {{ f_str.or }} {{ f_pieces[2] }}{%- endcapture -%}
+  {%- elsif f_pieces.size == 2 -%}{%- capture f_list -%}{{ f_pieces[0] }}{{ f_ws }}{{ f_str.or }}{{ f_ws }}{{ f_pieces[1] }}{%- endcapture -%}
+  {%- else -%}{%- capture f_list -%}{{ f_pieces[0] }}{{ f_ls }}{{ f_pieces[1] }}{{ f_str.serial_comma }}{{ f_ws }}{{ f_str.or }}{{ f_ws }}{{ f_pieces[2] }}{%- endcapture -%}
   {%- endif -%}
-  {%- capture f_price_value -%}{{ f_tx.price_lead | default: f_str.free }}, {{ f_tx.price_tier | default: f_str.default_tier }} {{ f_str.from }} {{ f_list }}{%- endcapture -%}
+  {%- capture f_price_value -%}{{ f_tx.price_lead | default: f_str.free }}{{ f_ls }}{{ f_tx.price_tier | default: f_str.default_tier }}{{ f_ws }}{{ f_str.from }}{{ f_ws }}{{ f_list }}{%- endcapture -%}
 {%- else -%}
   {%- assign f_price_value = "" -%}
 {%- endif -%}

@@ -14,7 +14,7 @@
 {%- assign first_day = include.app.release.first_release -%}
 <section class="hero hero--leaflet series-{{ series_key }}">
   <div class="leaflet-stamp reveal-scale">
-    {%- if first_day -%}{%- assign fd = first_day | date: "%d.%m.%y" -%}{%- endif -%}
+    {%- if first_day -%}{%- assign fd_f = site.data.locales[page.lang].stamp_date | default: "%d.%m.%y" -%}{%- assign fd = first_day | date: fd_f -%}{%- endif -%}
     {% include stamp.html app=include.app tx=h_tx tag="div" eager=true postmark=first_day postmark_date=fd postmark_label=h_t.postmark_first_day %}
     {%- if first_day -%}
     {%- capture h_fd -%}{% include date.html date=first_day fmt="dmy" %}{%- endcapture -%}

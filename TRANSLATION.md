@@ -245,6 +245,11 @@ self canonical), stay out of every sitemap, get no hreflang, and do not appear i
 language row, ai-index.json or the 404 page. The go-live commit sets it to true.
 ```
 
+Three optional keys exist for languages that don't use Latin punctuation (added 2026-12-24 with Japanese; without them the
+output is unchanged): `punct: { list, word, stop, colon }` (the marks templates put between words, "、" "" "。" "：" in Japanese),
+`stamp_date` (date format on stamps and postmarks, `%y.%m.%d` in Japanese) and `badge: name_first` (Apple's badge with the large
+"App Store" line on top). zh needs `punct` too; check `stamp_date` for zh and ko.
+
 Currency formats must match what the App Store shows in that storefront. Open one of the apps in that storefront
 on the web, copy the format, and note the date you checked in the language sheet. Starting points to verify:
 

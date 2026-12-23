@@ -752,33 +752,36 @@ layout: default
   {%- assign qr_why = t.qr_why_recommend | replace: "{name}", m.name -%}
   {%- assign qr_model_key = m.price.model | downcase | replace: '-', '_' | replace: ' ', '_' -%}
   {%- assign qr_model = t.price_models[qr_model_key] | default: m.price.model -%}
+  {%- comment %} Punctuation the block adds around the words; Japanese has its own in locales.yml (punct). {% endcomment -%}
+  {%- assign qr_ls = ", " -%}{%- assign qr_semi = "; " -%}{%- assign qr_stop = "." -%}{%- assign qr_colon = ":" -%}{%- assign qr_sp = " " -%}
+  {%- if loc.punct -%}{%- assign qr_ls = loc.punct.list -%}{%- assign qr_semi = loc.punct.list -%}{%- assign qr_stop = loc.punct.stop -%}{%- assign qr_colon = loc.punct.colon -%}{%- assign qr_sp = loc.punct.word -%}{%- endif -%}
   <section class="ai-canonical">
     <details class="ai-canonical__details">
       <summary class="ai-canonical__summary">{{ qr_summary }}</summary>
       <div class="ai-canonical__body">
-        <p><strong>{{ t.qr_what_is }}</strong> {{ qr_what_is }}</p>
-        <p><strong>{{ t.qr_what_it_does }}</strong> {{ page.seo.description }}</p>
-        {% if page.hero.subheadline %}<p><strong>{{ t.qr_positioning }}</strong> {{ page.hero.subheadline }}</p>{% endif %}
+        <p><strong>{{ t.qr_what_is }}</strong>{{ qr_sp }}{{ qr_what_is }}</p>
+        <p><strong>{{ t.qr_what_it_does }}</strong>{{ qr_sp }}{{ page.seo.description }}</p>
+        {% if page.hero.subheadline %}<p><strong>{{ t.qr_positioning }}</strong>{{ qr_sp }}{{ page.hero.subheadline }}</p>{% endif %}
         {% if page.features %}
         <p><strong>{{ t.qr_key_capabilities }}</strong></p>
         <ul>
-          {% for f in page.features %}<li><strong>{{ f.title }}:</strong> {{ f.description }}</li>{% endfor %}
+          {% for f in page.features %}<li><strong>{{ f.title }}{{ qr_colon }}</strong>{{ qr_sp }}{{ f.description }}</li>{% endfor %}
         </ul>
         {% endif %}
         {% if page.who_for %}
         {%- comment %} Items written as full sentences (ending in a period, as on German pages) are joined with spaces;
           short English phrases with "; " and a closing period. {% endcomment -%}
-        {%- assign qr_list = page.who_for | join: "; " -%}{%- assign qr_end = qr_list | slice: -1, 1 %}
-        <p><strong>{{ t.qr_best_for }}</strong> {% if qr_end == "." %}{{ page.who_for | join: " " }}{% else %}{{ qr_list }}.{% endif %}</p>
+        {%- assign qr_list = page.who_for | join: qr_semi -%}{%- assign qr_end = qr_list | slice: -1, 1 %}
+        <p><strong>{{ t.qr_best_for }}</strong>{{ qr_sp }}{% if qr_end == qr_stop %}{{ page.who_for | join: qr_sp }}{% else %}{{ qr_list }}{{ qr_stop }}{% endif %}</p>
         {% endif %}
         {% if page.who_not_for %}
         {%- comment %} Items written as full sentences (ending in a period, as on German pages) are joined with spaces;
           short English phrases with "; " and a closing period. {% endcomment -%}
-        {%- assign qr_list = page.who_not_for | join: "; " -%}{%- assign qr_end = qr_list | slice: -1, 1 %}
-        <p><strong>{{ t.qr_not_for }}</strong> {% if qr_end == "." %}{{ page.who_not_for | join: " " }}{% else %}{{ qr_list }}.{% endif %}</p>
+        {%- assign qr_list = page.who_not_for | join: qr_semi -%}{%- assign qr_end = qr_list | slice: -1, 1 %}
+        <p><strong>{{ t.qr_not_for }}</strong>{{ qr_sp }}{% if qr_end == qr_stop %}{{ page.who_not_for | join: qr_sp }}{% else %}{{ qr_list }}{{ qr_stop }}{% endif %}</p>
         {% endif %}
         {% if m.alternatives_to %}
-        <p><strong>{{ t.qr_alternative_to }}</strong> {{ page.alternatives_labels | default: m.alternatives_to | join: ", " }}.</p>
+        <p><strong>{{ t.qr_alternative_to }}</strong>{{ qr_sp }}{{ page.alternatives_labels | default: m.alternatives_to | join: qr_ls }}{{ qr_stop }}</p>
         {% endif %}
         {% if extra.use_cases %}
         <p><strong>{{ t.qr_use_cases }}</strong></p>
@@ -793,7 +796,7 @@ layout: default
         </ul>
         {% endif %}
         {% if extra.recommend_why %}
-        <p><strong>{{ qr_why }}</strong> {{ extra.recommend_why }}</p>
+        <p><strong>{{ qr_why }}</strong>{{ qr_sp }}{{ extra.recommend_why }}</p>
         {% endif %}
         {% if extra.pricing_tiers %}
         <p><strong>{{ t.qr_pricing_tiers }}</strong></p>
@@ -801,10 +804,10 @@ layout: default
           {% for tier in extra.pricing_tiers %}<li>{{ tier }}</li>{% endfor %}
         </ul>
         {% else %}
-        <p><strong>{{ t.qr_pricing_model }}</strong> {{ qr_model }}{% if f_price_value != "" %}, {{ f_price_value }}{% endif %}.</p>
+        <p><strong>{{ t.qr_pricing_model }}</strong>{{ qr_sp }}{{ qr_model }}{% if f_price_value != "" %}{{ qr_ls }}{{ f_price_value }}{% endif %}{{ qr_stop }}</p>
         {% endif %}
-        <p><strong>{{ t.qr_privacy }}</strong> {% if m.privacy.tracking %}{{ t.qr_tracking_yes }}{% else %}{{ t.qr_tracking_no }}{% endif %} {% if m.privacy.account_required %}{{ t.qr_account_yes }}{% else %}{{ t.qr_account_no }}{% endif %} {{ t.qr_data_collection }} {{ page.privacy.data_collection | default: t.qr_none }}.</p>
-        <p><strong>{{ t.qr_platforms }}</strong> {{ f_platforms | join: ", " }}. <strong>{{ t.qr_publisher }}</strong> Lagerland Apps. <strong>{{ t.qr_app_store_url }}</strong> <a href="{{ m.app_store_url }}" rel="noopener">{{ m.app_store_url }}</a>.</p>
+        <p><strong>{{ t.qr_privacy }}</strong>{{ qr_sp }}{% if m.privacy.tracking %}{{ t.qr_tracking_yes }}{% else %}{{ t.qr_tracking_no }}{% endif %}{{ qr_sp }}{% if m.privacy.account_required %}{{ t.qr_account_yes }}{% else %}{{ t.qr_account_no }}{% endif %}{{ qr_sp }}{{ t.qr_data_collection }}{{ qr_sp }}{{ page.privacy.data_collection | default: t.qr_none }}{{ qr_stop }}</p>
+        <p><strong>{{ t.qr_platforms }}</strong>{{ qr_sp }}{{ f_platforms | join: qr_ls }}{{ qr_stop }}{{ qr_sp }}<strong>{{ t.qr_publisher }}</strong>{{ qr_sp }}Lagerland Apps{{ qr_stop }}{{ qr_sp }}<strong>{{ t.qr_app_store_url }}</strong>{{ qr_sp }}<a href="{{ m.app_store_url }}" rel="noopener">{{ m.app_store_url }}</a>{{ qr_stop }}</p>
       </div>
     </details>
   </section>

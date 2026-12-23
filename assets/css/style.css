@@ -2235,7 +2235,13 @@ span.lang-switch__item { font-weight: 700; border-left-color: var(--ink); }
 :lang(ko) body { word-break: keep-all; }
 :is(:lang(ja), :lang(zh)) body { line-break: strict; }
 :is(:lang(ja), :lang(ko), :lang(zh)) :is(p, li, .lead, .faq-a) { line-height: 1.75; }
-:lang(ja) body { font-family: "Hiragino Sans", "Yu Gothic", "Noto Sans CJK JP", "Noto Sans JP", sans-serif; }
+:root:lang(ja) {
+  --font-sans: "Inter", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", "Noto Sans CJK JP", "Noto Sans JP", sans-serif;
+  --font-display: "Jost", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", "Noto Sans CJK JP", "Noto Sans JP", sans-serif;
+}
+/* Break headings and short labels between phrases, not inside a word (browsers without auto-phrase ignore it). */
+:lang(ja) :is(h1, h2, h3, .btn, .leaflet-caption, .stamp__name, .sticky-cta) { word-break: auto-phrase; }
+:lang(ja) :is(h1, h2, h3) { line-height: 1.3; }
 :lang(ko) body { font-family: "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans CJK KR", "Noto Sans KR", sans-serif; }
 :lang(zh) body { font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", "Noto Sans SC", sans-serif; }
 @media (max-width: 1024px) {

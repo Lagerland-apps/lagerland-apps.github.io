@@ -161,7 +161,7 @@ layout: default
     <h2 class="h3">{{ t.privacy_h_contact }}</h2>
     <p>
       {{ t.privacy_contact_text }}
-      <a href="mailto:{{ pv_email }}">{{ pv_email }}</a>.
+      <a href="mailto:{{ pv_email }}">{{ pv_email }}</a>{% unless loc.punct %}.{% endunless %}
     </p>
   </section>
 
