@@ -1,0 +1,485 @@
+---
+layout: default
+ref: /
+permalink: /pt-br/
+translated_from: 2026-11-20
+title: "Lagerland Apps: apps sem anúncios para iPhone e Mac"
+quick_answer: "A Lagerland Apps é um estúdio de apps Apple de uma só pessoa, na Finlândia, com {APP_COUNT} apps sem anúncios na App Store para iPhone, iPad, Apple Watch e Mac. Há apps de saúde e treino, planejamento do dia, contas a pagar, jogos de tabuleiro, quebra-cabeças de lógica e ferramentas para quem publica na App Store. Nenhum deles pede que você crie uma conta ou solicita o identificador de publicidade (IDFA), e nenhum envia seus dados a um servidor do estúdio. Quem paga é quem usa os apps, com upgrades opcionais ou compra única."
+seo:
+  title: "Apps sem anúncios para iPhone e Mac | Lagerland Apps"
+  description: "{APP_COUNT} apps sem anúncios para iPhone, iPad, Apple Watch e Mac, feitos por uma só pessoa na Finlândia. Nenhum rastreia você nem pede para criar conta."
+  keywords:
+    - apps sem anúncios
+    - aplicativos úteis para o dia a dia
+    - apps para apple watch
+    - apps para mac
+    - lagerland apps
+last_updated: 2026-12-23
+---
+{%- include t.html -%}
+
+{%- comment %} ===== Apps with a Brazilian Portuguese page, in master order (apps without one are left out) ===== {% endcomment -%}
+{%- assign live_apps = site.apps | where: "status", "live" -%}
+{%- assign br_apps = "" | split: "" -%}
+{%- for app in live_apps -%}
+  {%- include tx-app.html app=app -%}
+  {%- unless tx_en -%}{%- assign br_apps = br_apps | push: app -%}{%- endunless -%}
+{%- endfor -%}
+
+{%- comment %} Taskful Day's devices as the English page states them (pair + FAQ), matching the catalog. {% endcomment -%}
+{%- assign tf_devices = "iPhone, iPad, Mac e Apple Watch" -%}
+
+{%- comment %} ===== Structured data: ItemList of the apps with a Brazilian Portuguese page + FAQPage ===== {% endcomment -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "@id": "{{ site.url }}/pt-br/#webpage",
+  "url": "{{ site.url }}/pt-br/",
+  "name": {{ page.seo.title | jsonify }},
+  "description": {{ page.seo.description | jsonify }},
+  "isPartOf": { "@id": "{{ site.url }}/pt-br/#website" },
+  "about": { "@id": "{{ site.url }}/#organization" },
+  "inLanguage": "pt-BR",
+  "mainEntity": {
+    "@type": "ItemList",
+    "name": "Lagerland Apps: o catálogo completo",
+    "numberOfItems": {{ br_apps.size }},
+    "itemListElement": [
+    {%- for app in br_apps -%}
+      {%- include tx-app.html app=app -%}
+      {
+        "@type": "ListItem",
+        "position": {{ forloop.index }},
+        "url": "{{ site.url }}{{ tx_app.url }}",
+        "name": {{ app.name | jsonify }},
+        "description": {% capture list_desc %}{% if tx_app.seo and tx_app.seo.description %}{% include app-text.html app=app text=tx_app.seo.description %}{% endif %}{% endcapture %}{{ list_desc | default: tx_app.tagline | jsonify }}
+      }{%- unless forloop.last -%},{%- endunless -%}
+    {%- endfor -%}
+    ]
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "pt-BR",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [".faq-a", ".about-strip p"]
+  },
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Quem está por trás da Lagerland Apps?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A Lagerland Apps é um estúdio independente de apps Apple, de uma só pessoa, na Finlândia, que lança apps para iPhone, iPad, Apple Watch e Mac desde 2025. Um único desenvolvedor projeta, programa e dá suporte a cada app. Não há investidores, anunciantes nem corretores de dados envolvidos, e o estúdio segue a legislação da União Europeia, com o GDPR como padrão."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Os apps da Lagerland me rastreiam ou coletam dados pessoais?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não. Nenhum app pede o identificador de publicidade (IDFA) nem inclui um SDK de publicidade ou de análise, e nenhum envia seus dados a um servidor do estúdio. Seus dados ficam no seu aparelho, e os apps que sincronizam usam o seu próprio iCloud. Alguns apps usam a internet para cumprir sua função: o WanderWiki carrega artigos da Wikipédia, e as ferramentas para desenvolvedores conversam com o App Store Connect e, se você adicionar sua própria chave, com o provedor de IA que você escolher. Eles se conectam direto a esse serviço. A página de transparência lista o que cada app declara."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Os apps exigem conta ou login?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não. Nenhum app pede que você crie uma conta ou se cadastre com um e-mail. É só baixar e começar a usar. As ferramentas para desenvolvedores (AppMeta, AppMeta Pulse e a função de envio do Mockly) se conectam à sua própria conta do App Store Connect com uma chave de API que você cria na Apple."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Como vocês ganham dinheiro sem anúncios?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Quem paga é quem usa os apps. A maioria é grátis para baixar e tem um upgrade pago opcional, vendido como assinatura, compra única ou nas duas formas. O Mockly e o OneHander são os dois apps pagos já no download. Nenhum dinheiro vem de anunciantes."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Os apps funcionam no iPhone, no iPad e no Mac?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Quase todos os apps funcionam no iPhone, e o AppMeta e o Mockly são apps para Mac. AllPaid, AppMeta Pulse, Chessful, Shogiful, Xiangqiful, Taskful Day e MediaKit também funcionam no Mac. GymLogger X, Observa e Taskful Day têm app para Apple Watch, e o app do EarnLock para Apple Watch vem com o Premium. Muitos apps também funcionam no iPad. A página de cada app lista as plataformas."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quais são as melhores alternativas aos apps famosos cheios de rastreadores?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Comece pelo que você precisa fazer. O Taskful Day é um planner diário para {{ tf_devices }} que leva sozinho as tarefas não concluídas para o dia seguinte. O GymLogger X é um diário de treino de força com app para Apple Watch e opção vitalícia para o Pro. O Observa transforma seus dados do app Saúde da Apple em uma pontuação diária de prontidão, com toda a análise no seu aparelho. O AllPaid lembra você das contas e das renovações de contratos sem se conectar ao seu banco. A página de comparativos põe cada app ao lado dos que a maioria das pessoas conhece."
+      }
+    }
+  ]
+}
+</script>
+
+{%- comment %} ===== The sheet: every app with a Brazilian Portuguese page, in issue (first-release) order ===== {% endcomment -%}
+{%- assign st_keys = "" | split: "" -%}
+{%- for app in br_apps -%}
+  {%- capture st_k -%}{{ app.release.first_release | date: "%Y-%m-%d" }}|{{ app.slug }}{%- endcapture -%}
+  {%- assign st_keys = st_keys | push: st_k -%}
+{%- endfor -%}
+{%- assign st_keys = st_keys | sort -%}
+{%- assign sheet_apps = "" | split: "" -%}
+{%- assign series_trail = "" -%}
+{%- for k in st_keys -%}
+  {%- assign st_slug = k | split: "|" | last -%}
+  {%- assign st_app = br_apps | where: "slug", st_slug | first -%}
+  {%- assign sheet_apps = sheet_apps | push: st_app -%}
+  {%- include series.html app=st_app -%}
+  {%- assign series_trail = series_trail | append: "|" | append: series_key | append: "|" -%}
+{%- endfor -%}
+{%- assign series_trail = series_trail | append: "END" -%}
+{%- assign newest = sheet_apps | last -%}
+{%- assign series_keys = "health,plan,money,games,tools" | split: "," -%}
+
+<!-- ============================
+     THE ISSUE: sheet margin + the sheet of stamps
+     ============================ -->
+<section class="issue bleed" aria-labelledby="issue-title">
+  <div class="issue-selvedge">
+    <h1 id="issue-title">{{ site.data.catalog.meta.live_app_count }} apps sem anúncios para iPhone e Mac. Um só desenvolvedor. Nenhum app rastreia você.</h1>
+    <p class="issue-lede">Um estúdio independente de apps Apple, na Finlândia. A mesma pessoa projeta, programa, define o preço e responde por cada app desta folha de selos. Nenhum deles mostra anúncios, pede cadastro ou envia seus dados para nós.</p>
+    <ul class="series-tabs" aria-label="Mostrar uma série da folha">
+      <li><a class="series-tab is-pressed" href="#apps" data-series="all"><i style="background:var(--ink)"></i>Folha inteira<b>{{ sheet_apps.size }}</b></a></li>
+      {%- for key in series_keys -%}
+        {%- capture needle -%}|{{ key }}|{%- endcapture -%}
+        {%- assign n = series_trail | split: needle | size | minus: 1 -%}
+      {%- if n > 0 %}
+      <li><a class="series-tab series-{{ key }}" href="#series-{{ key }}" data-series="{{ key }}"><i></i>{{ t.series[key] }}<b>{{ n }}</b></a></li>
+      {%- endif -%}
+      {%- endfor -%}
+    </ul>
+    <div class="issue-imprint" aria-hidden="true"><span>Folha 2025-{{ site.time | date: "%Y" }}</span><span>Emitida na Finlândia</span></div>
+    <span class="issue-margin-note" aria-hidden="true">Lagerland Apps · sem SDK de anúncios · sem IDFA · sem contas</span>
+  </div>
+
+  <div class="issue-sheet-wrap">
+    <ul class="sheet" aria-label="Os {{ sheet_apps.size }} apps da folha, em ordem de lançamento">
+      {%- for app in sheet_apps -%}
+        {%- if app.slug == newest.slug -%}
+          {%- assign pm_date = app.release.first_release | date: "%d.%m.%y" -%}
+      <li>{% include stamp.html app=app index=forloop.index0 postmark=true postmark_date=pm_date eager=true %}</li>
+        {%- else -%}
+      <li>{% include stamp.html app=app index=forloop.index0 eager=true %}</li>
+        {%- endif -%}
+      {%- endfor -%}
+    </ul>
+
+    {%- if newest -%}
+    {%- include tx-app.html app=newest -%}
+    {%- assign newest_shot = newest.screenshots[0].src | default: newest.screenshots[0] -%}
+    {%- assign sheet_cta = t.sheet_bar_cta | replace: "{name}", newest.name %}
+    <div class="sheet-bar" aria-live="polite" data-cta="{{ t.sheet_bar_cta | escape }}" data-released="{{ t.sheet_bar_released | escape }}">
+      {%- if newest_shot %}<img class="sheet-bar__shot" src="{{ newest_shot }}" alt="" width="60" height="120" loading="lazy" decoding="async">{% endif %}
+      <img class="sheet-bar__icon" src="/assets/icons/sm/{{ newest.slug }}.webp" alt="" width="46" height="46" decoding="async">
+      <div class="sheet-bar__text">
+        <span class="sheet-bar__name">{{ newest.name }}</span>
+        <span class="sheet-bar__tag">{{ tx_app.tagline }}</span>
+        <span class="sheet-bar__note">O mais novo da folha · lançado em {% include date.html date=newest.release.first_release %}</span>
+      </div>
+      <a class="btn btn-primary" href="{{ newest.app_store_url }}" rel="noopener">{{ sheet_cta }}</a>
+    </div>
+    {%- endif -%}
+  </div>
+</section>
+
+{% include bf-band.html %}
+
+
+{% include quick-answer.html %}
+
+<!-- ============================
+     SHEET NOTES: who makes this, in plain words (entity block for humans + LLMs)
+     ============================ -->
+{%- comment %} Weighted-average App Store rating across live apps (same computation as the English page). {% endcomment -%}
+{%- assign sum_w10 = 0 -%}
+{%- assign total_reviews = 0 -%}
+{%- for app in live_apps -%}
+  {%- assign rc = app.ratings.count | default: 0 | plus: 0 -%}
+  {%- if rc > 0 and app.ratings.value -%}
+    {%- assign rv10 = app.ratings.value | times: 10 | round: 0 -%}
+    {%- assign weighted = rv10 | times: rc -%}
+    {%- assign sum_w10 = sum_w10 | plus: weighted -%}
+    {%- assign total_reviews = total_reviews | plus: rc -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- if total_reviews > 0 -%}
+  {%- assign avg10 = sum_w10 | divided_by: total_reviews -%}
+  {%- assign avg_int = avg10 | divided_by: 10 -%}
+  {%- assign avg_intx10 = avg_int | times: 10 -%}
+  {%- assign avg_dec = avg10 | minus: avg_intx10 -%}
+{%- endif -%}
+{%- assign avg_rating = avg10 | default: 0 | divided_by: 10.0 -%}
+
+<section id="about-strip" class="section section--notes reveal">
+  <div class="about-strip">
+    <div>
+      <h2 class="h2">Uma só pessoa faz todos os apps</h2>
+      <p>A Lagerland Apps é um desenvolvedor na Finlândia que faz <strong>{{ site.data.catalog.meta.live_app_count }} apps com privacidade em primeiro lugar</strong> para iPhone, iPad, Apple Watch e Mac. A mesma pessoa projeta, programa, testa e dá suporte a cada um deles. Por isso, quem lê seu e-mail sobre um erro é quem faz a correção.</p>
+      <p>Sem investidores nem receita de publicidade, um app daqui só dá dinheiro quando você decide que vale a pena pagar por ele. É por isso que nenhum app traz SDK de publicidade ou de análise, solicita o IDFA ou obriga você a criar uma conta. Seus dados ficam no seu aparelho ou no seu próprio iCloud. Os poucos apps que acessam a internet se conectam direto ao serviço de que precisam, como a Wikipédia no WanderWiki ou o App Store Connect nas ferramentas para desenvolvedores.</p>
+      <p>Há apps de saúde e treino, planejamento do dia, contas a pagar, jogos de tabuleiro, quebra-cabeças de lógica e ferramentas para quem publica na App Store. Cada um faz uma coisa só.</p>
+      <p><a href="{% include l.html url="/transparency/" %}"{% if l_en %} hreflang="en"{% endif %}>Veja o que cada app declara sobre seus dados{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a> · <a href="{% include l.html url="/lagerland-apps/" %}"{% if l_en %} hreflang="en"{% endif %}>Sobre o estúdio{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a></p>
+    </div>
+    <dl class="tech" aria-label="Dados do estúdio">
+      <dt>Apps na folha</dt><dd>{{ site.data.catalog.meta.live_app_count }}, todos disponíveis na App Store</dd>
+      <dt>Aparelhos</dt><dd>iPhone, iPad, Apple Watch, Mac</dd>
+      <dt>SDKs de publicidade</dt><dd>Nenhum, em nenhum app</dd>
+      <dt>Rastreamento (IDFA)</dt><dd>Nunca é solicitado</dd>
+      <dt>Contas</dt><dd>Não é preciso criar</dd>
+      <dt>Seus dados nos nossos servidores</dt><dd>Nenhum</dd>
+      {%- if total_reviews > 0 and avg_rating >= site.ratings_min_display %}
+      <dt>Nota na App Store</dt><dd>Média de {{ avg_int }},{{ avg_dec }} em {{ total_reviews }} avaliações</dd>
+      {%- endif %}
+      <dt>Feito na</dt><dd>Finlândia, UE · GDPR por padrão</dd>
+    </dl>
+  </div>
+</section>
+
+{%- comment %} Two real quotes from _data/testimonials.yml, shown as written (in English, lang="en"). {% endcomment -%}
+{%- assign q1 = site.data.testimonials.chessful | where: "author", "P." | first -%}
+{%- assign q2 = site.data.testimonials.observa | where: "author", "I.D." | first -%}
+{%- if q1 and q2 -%}
+<section class="section reveal" aria-labelledby="voices-title">
+  <h2 class="h2" id="voices-title">O que significa, na prática, ter uma só pessoa por trás</h2>
+  <div class="grid grid-2 stagger">
+    <figure class="card">
+      <blockquote class="card-text" lang="en">“{{ q1.quote }}”</blockquote>
+      <figcaption class="small">{{ q1.author }}, {{ q1.source }}, sobre o <a href="{% include l.html url="/apps/chessful/" %}">Chessful</a> (depoimento em inglês)</figcaption>
+    </figure>
+    <figure class="card">
+      <blockquote class="card-text" lang="en">“{{ q2.quote }}”</blockquote>
+      <figcaption class="small">{{ q2.author }}, {{ q2.source }}, sobre o <a href="{% include l.html url="/apps/observa/" %}">Observa</a> (depoimento em inglês)</figcaption>
+    </figure>
+  </div>
+</section>
+{%- endif -%}
+
+<!-- ============================
+     THE CATALOGUE: every series, with what each app does (SEO + intent)
+     ============================ -->
+<section id="apps" class="section--lg" aria-labelledby="apps-title">
+  <h2 class="h2 reveal" id="apps-title">Encontre o app de que você precisa</h2>
+  <p class="lead reveal">Cinco séries de um só desenvolvedor. Cada app faz uma coisa só, deixa seus dados com você e foi pensado para ser tranquilo de usar.</p>
+
+  {%- assign series_heads = "Saúde, sono e treino|Planejamento do dia e leitura|Dinheiro e contas|Jogos de tabuleiro e quebra-cabeças de lógica|Ferramentas para quem publica na App Store, arquivos e divisão de contas" | split: "|" -%}
+  {%- assign series_leads = "Sono e recuperação para quem trabalha em turnos, uma pontuação diária de prontidão com os dados do app Saúde da Apple, diários de treino de força e os registros de saúde do seu pet.|Um planner diário que leva as tarefas não concluídas para o dia seguinte, contagens regressivas para as datas que você espera, um bloqueador de apps que você desbloqueia se mexendo e a Wikipédia, um deslize por vez.|Lembretes de contas e contratos que nunca se conectam ao seu banco.|Xadrez, shogi e xiangqi com motores que rodam no próprio aparelho e analisam suas partidas, além de dois quebra-cabeças de lógica. Nenhum deles mostra anúncios.|Ferramentas para Mac e iPhone: páginas de apps no App Store Connect, vendas e avaliações, capturas de tela para a App Store e conversão de arquivos no próprio aparelho. Há também um app para dividir a conta, que lê o recibo e diz quanto cada pessoa deve." | split: "|" -%}
+  {%- for key in series_keys -%}
+  {%- capture needle -%}|{{ key }}|{%- endcapture -%}
+  {%- assign n = series_trail | split: needle | size | minus: 1 -%}
+  {%- if n > 0 %}
+  <div class="series-block series-{{ key }} reveal" id="series-{{ key }}">
+    <div class="series-block__head">
+      <span class="series-swatch" aria-hidden="true"></span>
+      <h3>{{ series_heads[forloop.index0] }}</h3>
+      <p>{{ series_leads[forloop.index0] }}</p>
+    </div>
+    <ul class="series-list">
+      {%- for app in sheet_apps -%}
+        {%- include series.html app=app -%}
+        {%- if series_key == key -%}
+          {%- include tx-app.html app=app -%}
+          {%- include app-facts.html app=app text=tx_app -%}
+          {%- if f_app_free == false and f_app_price != "" -%}{%- assign row_denom = t.price_one_time -%}
+          {%- elsif f_has_plans -%}{%- assign row_denom = t.denom_free_pro -%}
+          {%- else -%}{%- assign row_denom = t.price_free -%}{%- endif -%}
+          {%- assign row_plat = f_platforms | join: " · " | replace: "iPadOS", "iPad" | replace: "iOS", "iPhone" | replace: "macOS", "Mac" | replace: "watchOS", "Watch" -%}
+      <li><a class="series-row" href="{{ tx_app.url }}">
+        <span class="mini-stamp" aria-hidden="true"><span class="mini-stamp__paper"><span class="mini-stamp__field"><img src="/assets/icons/sm/{{ app.slug }}.webp" alt="" width="56" height="56" loading="lazy" decoding="async"></span></span></span>
+        <span><span class="series-row__name">{{ app.name }}</span>
+          <span class="series-row__desc">{% if tx_app.seo and tx_app.seo.description %}{% include app-text.html app=app text=tx_app.seo.description %}{% else %}{{ tx_app.tagline }}{% endif %}</span></span>
+        <span class="series-row__meta"><strong>{{ row_denom }}</strong>{{ row_plat }}</span>
+      </a></li>
+        {%- endif -%}
+      {%- endfor -%}
+    </ul>
+  </div>
+  {%- endif -%}
+  {%- endfor -%}
+</section>
+
+<!-- ============================
+     COMPARED-TO: surface /alternatives/ pages from the home page
+     (Brazilian Portuguese comparisons do not exist yet: the count is the English one and the links fall back to English)
+     ============================ -->
+<section class="section reveal" aria-labelledby="compare-title">
+  {%- assign comparison_count = site.pages | where: "lang", "en" | where_exp: "p", "p.url contains '/alternatives/'" | size | minus: 1 -%}
+  <h2 class="h2" id="compare-title">Comparativos com os apps que você já conhece</h2>
+  <p class="lead">{{ comparison_count }} comparativos lado a lado com os apps que mais gente está deixando, inclusive os casos em que o outro app é a melhor escolha. Quatro estão aqui; os outros ficam na página de comparativos.</p>
+  <div class="pairs stagger">
+    {%- assign pa = site.apps | where: "slug", "gymlogger-x" | first -%}{%- include series.html app=pa -%}
+    <a class="pair series-{{ series_key }}" href="{% include l.html url="/alternatives/strong-workout-app/" %}"{% if l_en %} hreflang="en"{% endif %}>
+      <span class="pair__stamps" aria-hidden="true">
+        <span class="mini-stamp"><span class="mini-stamp__paper"><span class="mini-stamp__field"><img src="/assets/icons/sm/gymlogger-x.webp" alt="" width="56" height="56" loading="lazy" decoding="async"></span></span></span>
+        <span class="pair__vs">{{ t.alt_vs }}</span>
+        <span class="blank-stamp"><span>Strong</span></span>
+      </span>
+      <span class="pair__text"><span class="pair__title">{{ pa.name }} <span class="pair-row__vs">{{ t.alt_vs }}</span> Strong</span>
+      <span class="card-text">Registro rápido de séries no iPhone e no Apple Watch, sem conta, e os Insights do Pro, que apontam platôs e fadiga a partir dos seus próprios registros, com opção vitalícia.</span>
+      <span class="pair__go">{{ t.alt_read }}{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</span></span>
+    </a>
+    {%- assign pa = site.apps | where: "slug", "taskful-day" | first -%}{%- include series.html app=pa -%}
+    <a class="pair series-{{ series_key }}" href="{% include l.html url="/alternatives/streaks-app/" %}"{% if l_en %} hreflang="en"{% endif %}>
+      <span class="pair__stamps" aria-hidden="true">
+        <span class="mini-stamp"><span class="mini-stamp__paper"><span class="mini-stamp__field"><img src="/assets/icons/sm/taskful-day.webp" alt="" width="56" height="56" loading="lazy" decoding="async"></span></span></span>
+        <span class="pair__vs">{{ t.alt_vs }}</span>
+        <span class="blank-stamp"><span>Streaks</span></span>
+      </span>
+      <span class="pair__text"><span class="pair__title">{{ pa.name }} <span class="pair-row__vs">{{ t.alt_vs }}</span> Streaks</span>
+      <span class="card-text">Um planner diário para {{ tf_devices }} em que as tarefas não concluídas vão sozinhas para o dia seguinte e a sequência é só mais uma estatística.</span>
+      <span class="pair__go">{{ t.alt_read }}{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</span></span>
+    </a>
+    {%- assign pa = site.apps | where: "slug", "observa" | first -%}{%- include series.html app=pa -%}
+    <a class="pair series-{{ series_key }}" href="{% include l.html url="/alternatives/autosleep/" %}"{% if l_en %} hreflang="en"{% endif %}>
+      <span class="pair__stamps" aria-hidden="true">
+        <span class="mini-stamp"><span class="mini-stamp__paper"><span class="mini-stamp__field"><img src="/assets/icons/sm/observa.webp" alt="" width="56" height="56" loading="lazy" decoding="async"></span></span></span>
+        <span class="pair__vs">{{ t.alt_vs }}</span>
+        <span class="blank-stamp"><span>AutoSleep</span></span>
+      </span>
+      <span class="pair__text"><span class="pair__title">{{ pa.name }} <span class="pair-row__vs">{{ t.alt_vs }}</span> AutoSleep</span>
+      <span class="card-text">O Observa interpreta os dados de sono, VFC (HRV) e recuperação que já estão no app Saúde da Apple. Não substitui um monitor de sono.</span>
+      <span class="pair__go">{{ t.alt_read }}{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</span></span>
+    </a>
+    {%- assign pa = site.apps | where: "slug", "appmeta" | first -%}{%- include series.html app=pa -%}
+    <a class="pair series-{{ series_key }}" href="{% include l.html url="/alternatives/app-store-connect-web/" %}"{% if l_en %} hreflang="en"{% endif %}>
+      <span class="pair__stamps" aria-hidden="true">
+        <span class="mini-stamp"><span class="mini-stamp__paper"><span class="mini-stamp__field"><img src="/assets/icons/sm/appmeta.webp" alt="" width="56" height="56" loading="lazy" decoding="async"></span></span></span>
+        <span class="pair__vs">{{ t.alt_vs }}</span>
+        <span class="blank-stamp"><span>App Store Connect (web)</span></span>
+      </span>
+      <span class="pair__text"><span class="pair__title">{{ pa.name }} <span class="pair-row__vs">{{ t.alt_vs }}</span> App Store Connect (web)</span>
+      <span class="card-text">Um app nativo de App Store Connect para Mac: todos os idiomas em uma só janela, comparação campo a campo antes do envio e sua chave de API guardada nas Chaves do Mac.</span>
+      <span class="pair__go">{{ t.alt_read }}{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</span></span>
+    </a>
+  </div>
+  <div class="actions">
+    <a class="btn btn-secondary" href="{% include l.html url="/alternatives/" %}"{% if l_en %} hreflang="en"{% endif %}>Ver os {{ comparison_count }} comparativos{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>
+
+<!-- ============================
+     JOURNAL PREVIEW: Brazilian Portuguese posts only (renders nothing until one exists)
+     ============================ -->
+{%- assign latest_posts = site.pages | where: "lang", "pt-br" | where: "layout", "journal" | sort: "date" | reverse | slice: 0, 2 -%}
+{%- if latest_posts.size > 0 -%}
+<section class="section reveal" aria-labelledby="journal-title">
+  <h2 class="h2" id="journal-title">Do blog</h2>
+  <p class="lead">Notas de versão, o porquê das decisões de design e guias práticos, escritos pelo desenvolvedor.</p>
+  <div class="covers stagger">
+    {%- for post in latest_posts -%}
+      {%- assign pm = post.date | date: "%d.%m.%y" -%}
+      <a class="cover" href="{{ post.url }}">
+        {% include postmark.html date=pm label="BLOG" %}
+        <time class="cover__date" datetime="{{ post.date | date: '%Y-%m-%d' }}">{% include date.html date=post.date %}</time>
+        <h3 class="cover__title">{{ post.title }}</h3>
+        {%- if post.lede -%}
+          <p class="card-text">{{ post.lede | strip_html | truncate: 180 }}</p>
+        {%- endif -%}
+        <span class="pair__go">Ler o artigo</span>
+      </a>
+    {%- endfor -%}
+  </div>
+  <div class="actions">
+    <a class="btn btn-secondary" href="{% include l.html url="/journal/" %}"{% if l_en %} hreflang="en"{% endif %}>Explorar o blog{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>
+{%- endif -%}
+
+<!-- ============================
+     TRANSPARENCY TABLE: the evidence for the claim
+     ============================ -->
+<section class="section reveal" aria-labelledby="transparency-title">
+  <h2 class="h2" id="transparency-title">Resumo da transparência</h2>
+  <p class="lead">O que “sem rastreamento” significa na prática em uma amostra dos apps, segundo o manifesto de privacidade (Privacy Manifest) e o código de cada um.</p>
+
+  {%- comment %} Rows come from _data/transparency.yml (facts) and, once it exists, _data/i18n_transparency/pt-br.yml (words),
+    the same data that drives /pt-br/transparency/. Until then the analytics cell is derived from the English value. {% endcomment -%}
+  {%- assign sample_slugs = "observa,taskful-day,gymlogger-x,allpaid,mediakit,appmeta" | split: "," -%}
+  <div class="transparency-table-wrap">
+    <table class="transparency-table">
+      <thead>
+        <tr>
+          <th scope="col">App</th>
+          <th scope="col">Domínios de rastreamento</th>
+          <th scope="col">SDKs de terceiros</th>
+          <th scope="col">Exige conta</th>
+          <th scope="col">Análise de uso</th>
+        </tr>
+      </thead>
+      <tbody>
+        {%- for s in sample_slugs -%}
+          {%- assign row = site.data.transparency.apps | where: "slug", s | first -%}
+          {%- assign app = site.apps | where: "slug", s | first -%}
+          {%- assign row_an = site.data.i18n_transparency["pt-br"].apps[s].analytics -%}
+          {%- if row and app -%}
+        <tr>
+          <th scope="row"><a href="{% include l.html url=app.url %}"{% if l_en %} hreflang="en"{% endif %}>{{ app.name }}{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a></th>
+          <td>{{ row.tracking_domains | default: 0 }}</td>
+          <td>{% if row.third_party_sdks == 0 %}Nenhum{% else %}{{ row.third_party_sdks }}: {{ row.third_party_sdks_list | map: "name" | join: ", " }}{% endif %}</td>
+          <td>{% if row.account_required == false %}{{ t.word_no }}{% else %}Sem conta da Lagerland; sua própria chave de API do App&nbsp;Store&nbsp;Connect{% endif %}</td>
+          <td>{% if row_an %}{{ row_an }}{% elsif row.analytics == "None." %}Nenhuma.{% else %}Nenhuma. Sem SDK de análise e sem envio de dados.{% endif %}</td>
+        </tr>
+          {%- endif -%}
+        {%- endfor -%}
+      </tbody>
+    </table>
+  </div>
+  <p class="small transparency-footnote">
+    Esta é uma amostra. Nenhum app do catálogo pede o IDFA nem inclui um SDK de publicidade. <a href="{% include l.html url="/transparency/" %}"{% if l_en %} hreflang="en"{% endif %}><strong>Veja os dados do manifesto de privacidade de todos os {{ site.data.catalog.meta.live_app_count }} apps →</strong>{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </p>
+</section>
+
+<!-- ============================
+     FAQ: homepage (questions match the FAQPage JSON-LD above)
+     ============================ -->
+<section id="faq" class="section reveal" aria-labelledby="faq-title">
+  <h2 class="h2" id="faq-title">{{ t.faq_heading }}</h2>
+  <div class="faq">
+    <details class="faq-item" open>
+      <summary>Quem está por trás da Lagerland Apps?</summary>
+      <div class="faq-a">A Lagerland Apps é um estúdio independente de apps Apple, de uma só pessoa, na Finlândia, que lança apps para iPhone, iPad, Apple Watch e Mac desde 2025. Um único desenvolvedor projeta, programa e dá suporte a cada app. Não há investidores, anunciantes nem corretores de dados envolvidos, e o estúdio segue a legislação da União Europeia, com o GDPR como padrão.</div>
+    </details>
+    <details class="faq-item">
+      <summary>Os apps da Lagerland me rastreiam ou coletam dados pessoais?</summary>
+      <div class="faq-a">Não. Nenhum app pede o identificador de publicidade (IDFA) nem inclui um SDK de publicidade ou de análise, e nenhum envia seus dados a um servidor do estúdio. Seus dados ficam no seu aparelho, e os apps que sincronizam usam o seu próprio iCloud. Alguns apps usam a internet para cumprir sua função: o WanderWiki carrega artigos da Wikipédia, e as ferramentas para desenvolvedores conversam com o App Store Connect e, se você adicionar sua própria chave, com o provedor de IA que você escolher. Eles se conectam direto a esse serviço. A <a href="{% include l.html url="/transparency/" %}"{% if l_en %} hreflang="en"{% endif %}>página de transparência{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a> lista o que cada app declara.</div>
+    </details>
+    <details class="faq-item">
+      <summary>Os apps exigem conta ou login?</summary>
+      <div class="faq-a">Não. Nenhum app pede que você crie uma conta ou se cadastre com um e-mail. É só baixar e começar a usar. As ferramentas para desenvolvedores (AppMeta, AppMeta Pulse e a função de envio do Mockly) se conectam à sua própria conta do App Store Connect com uma chave de API que você cria na Apple.</div>
+    </details>
+    <details class="faq-item">
+      <summary>Como vocês ganham dinheiro sem anúncios?</summary>
+      <div class="faq-a">Quem paga é quem usa os apps. A maioria é grátis para baixar e tem um upgrade pago opcional, vendido como assinatura, compra única ou nas duas formas. O Mockly e o OneHander são os dois apps pagos já no download. Nenhum dinheiro vem de anunciantes.</div>
+    </details>
+    <details class="faq-item">
+      <summary>Os apps funcionam no iPhone, no iPad e no Mac?</summary>
+      <div class="faq-a">Quase todos os apps funcionam no iPhone, e o AppMeta e o Mockly são apps para Mac. AllPaid, AppMeta Pulse, Chessful, Shogiful, Xiangqiful, Taskful Day e MediaKit também funcionam no Mac. GymLogger X, Observa e Taskful Day têm app para Apple Watch, e o app do EarnLock para Apple Watch vem com o Premium. Muitos apps também funcionam no iPad. A página de cada app lista as plataformas.</div>
+    </details>
+    <details class="faq-item">
+      <summary>Quais são as melhores alternativas aos apps famosos cheios de rastreadores?</summary>
+      <div class="faq-a">Comece pelo que você precisa fazer. O <a href="{% include l.html url="/apps/taskful-day/" %}"{% if l_en %} hreflang="en"{% endif %}>Taskful Day{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a> é um planner diário para {{ tf_devices }} que leva sozinho as tarefas não concluídas para o dia seguinte. O <a href="{% include l.html url="/apps/gymlogger-x/" %}"{% if l_en %} hreflang="en"{% endif %}>GymLogger X{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a> é um diário de treino de força com app para Apple Watch e opção vitalícia para o Pro. O <a href="{% include l.html url="/apps/observa/" %}"{% if l_en %} hreflang="en"{% endif %}>Observa{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a> transforma seus dados do app Saúde da Apple em uma pontuação diária de prontidão, com toda a análise no seu aparelho. O <a href="{% include l.html url="/apps/allpaid/" %}"{% if l_en %} hreflang="en"{% endif %}>AllPaid{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a> lembra você das contas e das renovações de contratos sem se conectar ao seu banco. A <a href="{% include l.html url="/alternatives/" %}"{% if l_en %} hreflang="en"{% endif %}>página de comparativos{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a> põe cada app ao lado dos que a maioria das pessoas conhece.</div>
+    </details>
+  </div>
+</section>
+
+<!-- ============================
+     CLOSE: the sheet's bottom margin
+     ============================ -->
+<section class="cta-section">
+  <h2 class="h2">Escolha um app da folha e deixe seus dados onde estão.</h2>
+  <p class="lead">A página de cada app mostra o que é grátis, quanto custa o upgrade e o que o app faz com seus dados, antes de você tocar em Obter.</p>
+  <div class="actions">
+    <a class="btn btn-primary" href="#issue-title">Voltar para a folha</a>
+    <a class="btn btn-secondary" href="mailto:support@lagerland.app">Escrever para o desenvolvedor</a>
+  </div>
+</section>

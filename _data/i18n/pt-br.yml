@@ -33,7 +33,7 @@ nav_support: "Suporte"
 header_imprint: "Folha 2025-{year} · Emitida na Finlândia"
 
 # ---- rodapé ----
-footer_tagline: "Um estúdio Apple independente de uma só pessoa, na Finlândia. Desde 2025, quem faz cada app também define o preço e responde por ele."
+footer_tagline: "Um estúdio independente de apps Apple, de uma só pessoa, na Finlândia. Desde 2025, quem faz cada app também define o preço e responde por ele."
 footer_no_tracking: "Sem rastreamento em nenhum app"
 footer_studio_heading: "O estúdio"
 footer_studio_text: "Apps para iOS e macOS com privacidade em primeiro lugar, de um desenvolvedor Apple independente. Nenhum deles mostra anúncios, rastreia você ou pede para criar uma conta."
@@ -264,7 +264,7 @@ support_tip_subscriptions: "Se você assinou um plano pago, pode gerenciar ou ca
 support_tip_refunds: "Quem cuida dos reembolsos de compras na App Store é a Apple, em <a href=\"https://reportaproblem.apple.com/\" rel=\"noopener\">reportaproblem.apple.com</a>."
 support_tip_no_account: "O {name} não tem cadastro nem conta Lagerland, então não há senha para redefinir nem conta para recuperar."
 # Palavras-chave (em minúsculas, separadas por vírgulas, no idioma) que marcam uma pergunta frequente como pergunta de suporte
-support_words: "sincroniz,icloud,quais aparelhos,entre aparelhos,outro aparelho,aparelho novo,dispositivo,iphone novo,novo iphone,trocar de iphone,export,importar,backup,apaga,exclui,delet,dados,cancel,reembols,restaur,preço,custa,grátis,gratuit,premium,assinatura,assinar,vitalíci,compra,comprei,pagamento único,pagar uma vez,compartilhamento familiar,conta apple,conta lagerland,criar conta,criar uma conta,exige conta,sem conta,minha conta,cadastro,login,senha,offline,internet,sem conexão,privacidade,privad,rastreamento,rastreia,watch,ipad,mac,versão do ios,idioma,português,requer,necessári,precisa de,preciso de,precisa ter,preciso ter,preciso para,compatív,compatibilidade,permiss"
+support_words: "sincroniz,icloud,quais aparelhos,entre aparelhos,outro aparelho,aparelho novo,iphone novo,novo iphone,trocar de iphone,exportar,backup,apagar,excluir,meus dados,coleta,cancel,reembols,restaur,preço,quanto custa,é grátis,grátis acab,gratuito,pro terminar,tem assinatura,por assinatura,minha assinatura,assinatura pro,vitalíci,comprad,comprei,comprar,minha compra,pagamento único,pagar uma vez,gorjeta,contribuiç,compartilhamento familiar,conta apple,conta lagerland,criar conta,criar uma conta,exige conta,sem conta,minha conta,cadastro,login,offline,internet,sem conexão,privacidade,privad,rastreamento,rastreia,é seguro,credencia,minhas chaves,permiss,watch,funciona no ipad,roda no,versão do ios,versão do macos,formatos de arquivo,qualquer site,em português,não lê inglês,requer,necessári,precisa de,preciso de,precisa ter,preciso ter,preciso para,compatív,compatib"
 support_common: "Dúvidas comuns sobre o {name}"
 support_more_label: "Mais respostas:"
 support_more: "todas as perguntas sobre o {name}"
@@ -277,9 +277,9 @@ support_link_transparency_desc: ": o rastreamento, os SDKs e as chamadas de rede
 support_link_app_store: "O {name} na App Store"
 
 # ---- páginas de política de privacidade ----
-privacy_covers: "Esta política de privacidade se aplica ao <strong>{name}</strong>."
+privacy_covers: "Esta Política de Privacidade se aplica ao <strong>{name}</strong>."
 privacy_last_updated: "Última atualização:"
-privacy_reference_note: "Esta é uma tradução. Se houver qualquer diferença em relação à política de privacidade em inglês, vale o texto em inglês."
+privacy_reference_note: "Esta é uma tradução. Se houver qualquer diferença em relação à Política de Privacidade em inglês, vale o texto em inglês."
 privacy_overview: "Visão geral"
 privacy_h_data_collection: "Coleta de dados"
 privacy_no_personal_data: "O {name} não coleta dados pessoais."
@@ -294,7 +294,7 @@ privacy_h_sensitive: "Dados de saúde e dados sensíveis"
 privacy_h_children: "Privacidade de crianças"
 privacy_h_changes: "Alterações nesta política"
 privacy_h_contact: "Contato"
-privacy_contact_text: "Se tiver dúvidas sobre esta política de privacidade, entre em contato pelo e-mail"
+privacy_contact_text: "Se tiver dúvidas sobre esta Política de Privacidade, entre em contato pelo e-mail"
 
 # ---- blog (a seção "journal") ----
 journal_updated: "Atualizado em"
