@@ -1,0 +1,127 @@
+---
+layout: privacy
+slug: earnlock
+ref: /apps/earnlock/privacy/
+permalink: /pt-br/apps/earnlock/privacy/
+translated_from: 2026-11-08
+last_updated: 2026-11-08
+title: "Política de privacidade"
+seo:
+  title: "Privacidade do EarnLock: sem rastreamento nem conta"
+  description: "Política de Privacidade do EarnLock: sem rastreamento de terceiros, anúncios ou conta. Seus dados ficam no seu dispositivo. O que ele trata e suas opções."
+  keywords:
+    - "earnlock política de privacidade"
+    - "earnlock privacidade"
+    - "earnlock dados pessoais"
+    - "app com foco em privacidade"
+    - "app sem rastreamento"
+
+overview: >
+  O EarnLock foi criado com uma única postura sobre privacidade: seus dados
+  ficam no seu dispositivo. Não existe servidor do EarnLock. Nada do que você
+  faz no app é transmitido a nós ou a terceiros. Esta página descreve quais
+  dados o app usa e por quê, para que você não precise confiar em promessas
+  vagas. Em uma frase: o EarnLock lê seus dados de atividade do app Saúde da
+  Apple e sua seleção de apps bloqueados somente no dispositivo, armazena tudo
+  somente no dispositivo e usa esses dados somente no dispositivo para decidir
+  se sua meta diária foi cumprida. Nunca vemos nada disso. Na App Store, a seção
+  “Privacidade do App” do EarnLock mostra “Dados não coletados”.
+
+data_collection: >
+  O EarnLock não coleta dados pessoais. Ele lê três categorias de informações no
+  dispositivo com a única finalidade de fazer funcionar o bloqueio por meta
+  diária. (1) Dados de atividade do HealthKit: sua contagem diária de passos, as
+  calorias ativas queimadas e os minutos de exercício, para avaliar o progresso
+  em relação à meta diária de atividade que desbloqueia os apps selecionados. O
+  acesso ao HealthKit é somente de leitura (nunca gravamos no app Saúde), a
+  leitura acontece apenas no seu dispositivo e o EarnLock nunca transmite esses
+  dados para fora dele. O próprio framework HealthKit da Apple não compartilha
+  esses dados conosco nem com terceiros. Você pode revogar o acesso do EarnLock
+  ao app Saúde a qualquer momento nos Ajustes do iOS &gt; “Privacidade e
+  Segurança” &gt; Saúde &gt; EarnLock. (2) Tokens do Tempo de Uso para o que
+  você escolhe bloquear. Quando você escolhe apps, categorias ou sites no
+  seletor do Tempo de Uso da Apple, o iOS entrega ao EarnLock um token opaco
+  para cada um, e não o nome, o identificador ou o ícone. Esses tokens são
+  armazenados somente no seu dispositivo, em um contêiner de App Group
+  compartilhado entre o app EarnLock e as extensões dele para iOS (Shield,
+  Shield Action, DeviceActivityMonitor, Atividade ao Vivo e a extensão de
+  widgets). Os tokens são opacos por decisão de design da Apple, por isso nem
+  mesmo o EarnLock consegue saber qual app você selecionou. A seleção nunca é
+  transmitida para fora do dispositivo, e você pode mudá-la ou limpá-la a
+  qualquer momento no EarnLock, em Ajustes &gt; Bloqueio &gt; “Apps bloqueados”.
+  (3) Transações do StoreKit. Quando você assina ou compra a opção Vitalício, a
+  Apple entrega ao EarnLock uma transação assinada que informa qual produto você
+  comprou e se ele está ativo. Ela não contém informações de pagamento, nome,
+  e-mail nem outros dados pessoais. Todo o processamento de pagamentos, o
+  tratamento de reembolsos e o gerenciamento de assinaturas são feitos pelo
+  StoreKit da Apple e pela App Store, não pelo EarnLock. O EarnLock mantém o
+  status Premium no dispositivo para que os widgets dele mostrem o estado
+  correto e o repassa ao app EarnLock para Apple Watch pelo WatchConnectivity da
+  Apple.
+
+data_storage: >
+  Todos os dados do EarnLock são armazenados localmente no seu dispositivo,
+  dentro do sandbox do app e de um contêiner de App Group compartilhado com as
+  extensões do EarnLock para iOS. Não há nenhum backend do EarnLock: nem
+  servidores, nem bancos de dados, nem pipeline de análise. O histórico de
+  sequências, os registros de reflexão, as estimativas de tempo de tela
+  economizado e sua seleção de apps bloqueados ficam em contêineres padrão da
+  Apple, que o backup do iOS inclui se você ativar o backup do iCloud. Se você
+  usar o app para Apple Watch, ele lê os dados do app Saúde no próprio relógio,
+  e o seu iPhone envia a ele somente seus ajustes e o status Premium,
+  diretamente pelo WatchConnectivity da Apple. Você pode exportar em um único
+  arquivo o que o EarnLock armazena, ou apagar tudo, em Ajustes &gt; “Dados e
+  privacidade”. Apagar o app EarnLock do seu dispositivo remove o contêiner
+  dele, o contêiner de App Group e tudo o que há dentro deles.
+
+third_parties: >
+  O EarnLock não usa serviços de terceiros para análise, publicidade ou
+  rastreamento. Ele não usa SDKs de terceiros de nenhum tipo: nada de Firebase,
+  Mixpanel, Amplitude, Segment, Sentry, Bugsnag, redes de anúncios ou redes de
+  atribuição. O EarnLock usa somente frameworks da própria Apple: SwiftUI,
+  SwiftData, HealthKit, FamilyControls, ManagedSettings, DeviceActivity,
+  ActivityKit, WidgetKit, WatchConnectivity e StoreKit 2. A Apple trata dados
+  limitados como parte dos serviços que você escolhe usar, como compras na App
+  Store, acesso ao HealthKit e conectividade com o Apple Watch. Nenhum desses
+  dados chega ao EarnLock como desenvolvedor.
+
+sensitive_data: >
+  O EarnLock lê dados de atividade do HealthKit (passos, calorias ativas
+  queimadas, minutos de exercício) para avaliar sua meta diária. Ele não lê seus
+  dados de uso do Tempo de Uso do iOS: a estimativa de tempo de tela economizado
+  é calculada a partir de uma contagem, feita no dispositivo, de quantas vezes a
+  tela de bloqueio impediu você de abrir um app bloqueado. Tudo isso fica somente
+  no dispositivo e nunca é transmitido para fora dele. O EarnLock não vende, não
+  compartilha nem usa esses dados para fins publicitários. Eles não são usados
+  fora dos recursos do próprio app de acompanhamento de metas e de análises.
+
+refund_requests:
+  intro: >
+    Se você pedir à Apple o reembolso de uma compra do EarnLock, a Apple poderá
+    nos pedir informações para ajudar na decisão. Ao fazer uma compra, você
+    concorda que podemos responder com as seguintes informações sobre essa
+    compra:
+  items:
+    - "se a compra foi entregue e desbloqueada no app"
+    - "se havia uma versão gratuita do app disponível antes de você fazer a compra"
+    - "se preferimos que a Apple aprove ou recuse o reembolso"
+  closing: >
+    Não enviamos seus dados de atividade, apps bloqueados, sequências nem
+    quaisquer outros dados pessoais, porque o EarnLock mantém esses dados no seu
+    dispositivo e nós não os temos. A Apple toma a decisão final sobre cada
+    reembolso.
+
+children: >
+  O EarnLock se destina a adultos que usam o app no próprio iPhone. Ele autoriza o
+  framework Family Controls da Apple somente para o seu próprio dispositivo, nunca
+  no modo que um pai ou uma mãe usa para gerenciar o dispositivo de uma criança
+  por meio do Compartilhamento Familiar. O EarnLock é um software de
+  autorrestrição, nunca de controle parental. Não coletamos conscientemente
+  nenhum dado de ninguém, de qualquer idade.
+
+changes: >
+  Se esta política mudar, a data de “Última atualização” no topo desta página
+  será alterada. Alterações relevantes serão indicadas nas notas de versão do
+  app na App Store.
+
+---

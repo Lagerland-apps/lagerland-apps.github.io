@@ -1,0 +1,285 @@
+---
+layout: privacy
+slug: appmeta-pulse
+ref: /apps/appmeta-pulse/privacy/
+permalink: /pt-br/apps/appmeta-pulse/privacy/
+translated_from: 2026-11-13
+last_updated: 2026-11-13
+title: "Política de privacidade"
+seo:
+  title: "Privacidade do AppMeta Pulse: sem rastreamento nem conta"
+  description: "Política de Privacidade do AppMeta Pulse: sem rastreamento, anúncios ou conta. Dados no seu dispositivo e, com a sincronização, no seu iCloud privado."
+  keywords:
+    - "appmeta pulse privacidade"
+    - "política de privacidade appmeta pulse"
+    - "appmeta pulse dados pessoais"
+    - "appmeta pulse sincronização do icloud"
+    - "app sem rastreamento"
+    - "app sem conta"
+
+overview: >
+  O AppMeta Pulse ajuda desenvolvedores a acompanhar o desempenho de seus apps na App Store,
+  usando dados do App Store Connect da Apple.
+  A privacidade é uma parte central do projeto do app: nós (a Lagerland Apps) não operamos nenhum servidor
+  para ele, não há conta para criar e o app não contém código de análise,
+  publicidade ou rastreamento.
+  Esta política explica o que o app trata, onde esses dados são mantidos,
+  quem pode vê-los e quais escolhas você tem.
+
+data_collection: >
+  Não coletamos dados do AppMeta Pulse: nada do que o app trata é enviado a nós.
+  Para funcionar, o app trata o seguinte no seu dispositivo e com os serviços da Apple
+  em seu nome. Suas credenciais da API do App Store Connect (Issuer ID, Key ID e
+  chave privada .p8), o nome da conta e o número do fornecedor (vendor number) que você digita.
+  Os dados que o App Store Connect retorna sobre seus apps: vendas, rendimentos, downloads,
+  reembolsos, relatórios de assinaturas e de eventos de assinatura, analytics da App Store, como
+  impressões e visualizações da página do produto, e o catálogo dos seus apps e das compras dentro do app.
+  As avaliações de clientes sobre seus apps, incluindo o apelido de cada autor, a nota,
+  o território, o título e o texto, e as suas respostas de desenvolvedor.
+  E as respostas a avaliações que você escreve, que são enviadas ao App Store Connect somente quando
+  você toca para enviá-las, editá-las ou apagá-las, e que a Apple então exibe publicamente junto
+  com a avaliação na página do seu app na App Store.
+  O app também cria solicitações de relatórios de analytics na sua conta do App Store Connect
+  para que a Apple prepare seus dados de analytics; além das respostas a avaliações, essa é a
+  única alteração que ele faz lá.
+  Ele não acessa sua localização, contatos, fotos ou dados de saúde e não usa
+  o identificador de publicidade.
+  As únicas informações que chegam diretamente a nós são as que você decide nos enviar por e-mail: sua
+  mensagem e seu endereço de e-mail, além da versão e do número do build do app, da versão do iOS e do tipo de
+  dispositivo que o e-mail de suporte preenche automaticamente, e que você pode ver e alterar antes de enviar.
+  Fora isso, vemos somente o que a Apple fornece a todos os desenvolvedores: relatórios agregados de
+  vendas e downloads da App Store e dados do App Analytics, referentes ao próprio AppMeta Pulse; relatórios de
+  falhas e estatísticas de uso de pessoas que ativam o compartilhamento de dados de análise com desenvolvedores de apps;
+  e, quando a Sincronização do iCloud está ativada, os registros de uso do CloudKit da Apple, que mostram o horário,
+  a plataforma, a versão do sistema operacional, um ID de usuário anônimo do CloudKit e o tipo de cada solicitação,
+  nunca os dados sincronizados. Não usamos nada disso para identificar você.
+
+data_storage: >
+  Suas credenciais são mantidas nas Chaves (Keychain) do iOS somente neste dispositivo: elas não são
+  sincronizadas com as Chaves do iCloud nem pela Sincronização do iCloud, e o app assina suas solicitações
+  ao App Store Connect no próprio dispositivo, de modo que sua chave privada nunca é enviada a lugar nenhum.
+  Todo o resto é guardado no armazenamento do próprio app no seu dispositivo, protegido pela
+  Proteção de Dados do iOS, e mantido como um arquivo de longo prazo para que você possa comparar anos,
+  porque o App Store Connect só disponibiliza aproximadamente os últimos 365 dias.
+  O app também mantém cópias exatas e compactadas dos relatórios, avaliações e listagens que
+  baixa do App Store Connect, para que seus números possam ser recalculados depois.
+  Os widgets da Tela de Início leem uma cópia dos seus números no mesmo dispositivo e não fazem
+  nenhuma solicitação de rede.
+  A tradução de avaliações, os rascunhos de resposta por IA e o resumo semanal de avaliações usam o
+  framework Translation da Apple e o modelo no dispositivo da Apple Intelligence; o app não
+  envia o texto das avaliações a nenhum servidor nosso.
+  Se você fizer backup do seu dispositivo com o backup do iCloud ou com um computador, os dados do app
+  no dispositivo são incluídos como os dados de outros apps, exceto os registros de controle da sincronização e
+  as cópias de relatórios já salvas pela Sincronização do iCloud.
+  Não operamos servidores que armazenem seus dados.
+
+icloud_sync:
+  - >
+    A Sincronização do iCloud é opcional e configurada separadamente em cada dispositivo. Ela é ativada quando você
+    escolhe: nos Ajustes do app (após uma confirmação), por uma oferta exibida uma única vez na
+    tela de resumo, com “Usar dados do iCloud” em um dispositivo sem chave de API, ou
+    ao salvar uma nova conta com a opção “Fazer backup e sincronizar com o iCloud” ativada. Essa
+    opção já vem ativada se você ainda não fez uma escolha neste dispositivo, então desative-a
+    antes de salvar se quiser que seus dados permaneçam neste dispositivo.
+    Quando a sincronização está ativada, o AppMeta Pulse mantém os dados dele no banco de dados privado do CloudKit
+    da sua própria conta do iCloud, e seus dispositivos com a sessão iniciada na mesma Conta Apple os trocam
+    por lá. Na primeira vez que você a ativa, o histórico que já está no dispositivo
+    também é enviado, não apenas os dados novos.
+  - >
+    O que é sincronizado: seu histórico de vendas, rendimentos, downloads, assinaturas e analytics de
+    cada app e dia, incluindo o detalhamento por país; o catálogo dos seus apps e das compras dentro
+    do app (nomes, bundle IDs, SKUs e links de ícones); as avaliações de clientes com o apelido,
+    a nota, o território, o título e o texto de cada autor, suas respostas de desenvolvedor
+    e quais avaliações você marcou como vistas; suas metas, apps acompanhados, marcos,
+    preferências de exibição e quaisquer modelos de resposta que você tenha editado; um registro de equipe com o
+    nome da conta e o número do fornecedor que você digitou, qual dispositivo buscou dados por último e a
+    quantidade de dados existente; e o arquivo de relatórios, ou seja, as cópias exatas das respostas do App Store
+    Connect descritas acima. Essas cópias incluem relatórios completos de vendas e assinaturas
+    (com detalhes como seu nome de desenvolvedor e os nomes e Apple IDs dos produtos),
+    arquivos de relatórios de analytics, dados de avaliações e listagens do catálogo.
+    As cópias de relatórios são enviadas somente enquanto o dispositivo está no Wi-Fi e está carregando ou com o
+    app aberto, a menos que você toque em “Enviar agora”; arquivos muito grandes, e arquivos de relatórios de analytics
+    além de 2 GB por equipe, permanecem no dispositivo. Um dispositivo só baixa as cópias feitas pelos
+    seus outros dispositivos se você ativar nele “Manter uma cópia neste dispositivo”.
+  - >
+    Para que seus dispositivos possam dividir o trabalho de buscar dados, cada um também salva um registro
+    de status: um ID aleatório que o app cria para o dispositivo, um rótulo genérico como
+    “iPhone” (não o nome do seu dispositivo), a plataforma e a versão do app, o ajuste de busca
+    de dados dele, se ele tem uma chave de API, mais um código curto de identificação (fingerprint) derivado do Key
+    ID, quando esteve ativo pela última vez, quando buscou cada tipo de dado pela última vez e se isso
+    deu certo, e os contadores de limite de requisições do App Store Connect. A sincronização também armazena registros
+    que coordenam tarefas longas entre dispositivos e os dados de controle que impedem dois
+    dispositivos de buscar o mesmo relatório duas vezes. Seus outros dispositivos mostram isso na
+    lista Dispositivos.
+  - >
+    O que nunca é sincronizado: sua chave privada .p8, o Issuer ID e o Key ID, e os tokens criados
+    a partir deles. No iCloud, o Issuer ID aparece somente como um hash unidirecional, que agrupa os
+    registros da sua equipe, o Key ID somente como um hash curto que permite aos dispositivos distinguir as chaves,
+    e os registros de relatórios contêm um hash curto do número do fornecedor. Já o nome da conta e
+    o número do fornecedor que você digitou são sincronizados, no registro de equipe descrito acima. Um dispositivo
+    sem chave pode mostrar seus dados do iCloud, mas não pode se conectar ao App Store
+    Connect até você adicionar uma chave nesse dispositivo.
+  - >
+    Quem pode ver os dados: você, nos seus dispositivos com a sessão iniciada na mesma Conta Apple, com o AppMeta
+    Pulse e a Sincronização do iCloud ativada. Nós (a Lagerland Apps) não podemos ver o conteúdo deles: a Apple não
+    mostra aos desenvolvedores de apps o conteúdo do seu banco de dados privado do iCloud. A Apple armazena
+    os dados e, a menos que você use a Proteção Avançada de Dados, guarda as chaves de criptografia
+    (veja Criptografia abaixo). Segundo os termos para desenvolvedores da Apple, ela os armazena em nosso nome e
+    não os acessará nem divulgará, a menos que você peça à Apple ou que a Apple acredite que a lei
+    o exige. O app não usa os bancos de dados públicos ou compartilhados do CloudKit e não pode
+    dar a mais ninguém acesso aos seus dados do iCloud; os arquivos que você exporta por conta própria vão para onde
+    você os enviar. O iCloud é fornecido pela Apple conforme os termos e a Política de Privacidade
+    da própria Apple, e os dados contam no seu armazenamento do iCloud.
+  - >
+    Criptografia: os dados são criptografados em trânsito e em repouso no iCloud, onde a Apple pode
+    usar data centers próprios ou de terceiros. O app armazena o conteúdo de cada registro em
+    campos criptografados do CloudKit; registros maiores e cópias de relatórios são armazenados como recursos (assets)
+    do CloudKit, que o CloudKit também criptografa. Com a proteção de dados padrão do iCloud, a Apple
+    mantém as chaves de criptografia nos data centers dela, portanto pode descriptografar seus dados em seu
+    nome, por exemplo, para ajudar você a recuperá-los. Se você ativar a Proteção Avançada de Dados
+    do iCloud, os campos criptografados e os recursos do CloudKit são criptografados de ponta a ponta, e somente
+    seus dispositivos confiáveis podem descriptografá-los.
+    Presumimos que algumas informações de que o CloudKit precisa para funcionar não são cobertas por essa criptografia,
+    mesmo com a Proteção Avançada de Dados: nomes de registros e de zonas, que no AppMeta Pulse
+    contêm IDs de apps da App Store, datas e meses de relatórios, tipos de solicitação de analytics,
+    IDs de modelos, nomes de tarefas, o ID aleatório do dispositivo, códigos de identificação (fingerprints) das cópias de relatórios e
+    o hash do seu Issuer ID; o marcador de tipo de registro em texto simples e a versão do formato; e
+    os metadados que a Apple mantém sob proteção padrão, como as datas de modificação.
+    Se você redefinir os dados criptografados do iCloud ou as suas Chaves do iCloud, a Apple não poderá mais
+    descriptografar esses dados e eles se perdem no iCloud; a cópia no seu dispositivo é mantida, e
+    ativar a Sincronização do iCloud novamente a envia.
+
+third_parties: >
+  O AppMeta Pulse não contém código de terceiros: nenhum SDK de análise, publicidade,
+  relatórios de falhas ou rastreamento, e ele não rastreia você.
+  Ele se conecta somente ao seguinte: a API do App Store Connect da Apple, com a sua própria chave, para ler seus
+  relatórios, catálogo, analytics e avaliações e para enviar as respostas a avaliações que você escolher,
+  além dos links com tempo limitado que o App Store Connect fornece para baixar arquivos de relatórios de
+  analytics, que não levam credenciais; o serviço iTunes Lookup da Apple, que
+  recebe os IDs da App Store dos seus apps para encontrar os ícones deles, e os endereços de imagem que ele
+  retorna; o serviço público de taxas de câmbio do Banco Central Europeu, que recebe
+  somente um mês e uma lista fixa de moedas; a App Store da Apple (StoreKit) para
+  assinaturas, compras, restaurações e pedidos de classificação; o framework Translation
+  da Apple quando você traduz uma avaliação, que baixa idiomas da Apple e pode
+  usar a rede para alguns pares de idiomas; e, quando a Sincronização do iCloud está ativada, o iCloud
+  (CloudKit) da Apple, incluindo notificações silenciosas pelo serviço push da Apple que avisam
+  o app de que há novos dados esperando.
+  Como qualquer solicitação pela internet, estas chegam aos serviços com o endereço IP do seu dispositivo.
+  Não compartilhamos seus dados com ninguém: cada serviço recebe somente o necessário para a solicitação
+  dele, como seu endereço IP, os IDs dos seus apps ou uma lista de moedas. A Apple, que
+  fornece o App Store Connect, o iCloud e os outros serviços da Apple citados acima, protege esses
+  dados pelo menos tão bem quanto esta política descreve.
+  A Apple também fornece a atualização de apps em segundo plano e o backup do iCloud e trata dados
+  conforme a própria Política de Privacidade (apple.com/legal/privacy).
+  Os links em que você toca, como as páginas para desenvolvedores da Apple, abrem no seu navegador ou na App Store.
+  Os e-mails de suporte saem do seu próprio app de e-mail para support@lagerland.app.
+  No Mac, os Assistentes de IA (Ajustes &gt; Assistentes de IA) ficam desativados até você ativá-los.
+  Enquanto estão ativados, o app mantém uma cópia somente leitura dos relatórios do App Store Connect que
+  baixou em uma pasta no Mac que somente o app e o próprio programa auxiliar dele podem abrir,
+  e os apps de IA que você conectar a esse auxiliar por MCP, como o Claude ou o Cursor, podem
+  lê-la. O auxiliar não tem acesso à rede e nunca vê sua chave de API nem seus ajustes,
+  e o próprio app não envia nada a esses apps de IA nem aos fornecedores deles. O que um app de IA
+  lê sai do seu Mac conforme os termos e a Política de Privacidade desse app. Desativar os Assistentes
+  de IA, ou o fim do seu acesso completo, apaga a cópia, que não é sincronizada
+  com o iCloud nem incluída em backups.
+  O app para Mac também adiciona os nomes dos apps que você acompanha ao índice do Spotlight
+  do próprio Mac, e o Handoff oferece o nome da tela que você tem aberta (no caso da página de um app,
+  o ID dele na App Store) aos seus outros dispositivos com a sessão iniciada na mesma Conta Apple. Nenhum
+  dos dois inclui seus números nem chega a nós.
+
+your_choices:
+  - >
+    Desativar a Sincronização do iCloud interrompe a sincronização naquele dispositivo e não apaga nada, nem no
+    dispositivo nem no iCloud. Sua concordância fica vinculada à conta do iCloud em que a sessão estava iniciada quando
+    você ativou a sincronização (o app memoriza o identificador interno dessa conta somente no
+    dispositivo); se depois o dispositivo mudar para outra Conta Apple, a sincronização se
+    desativa até você ativá-la novamente. Um dispositivo restaurado ou configurado a partir do backup
+    de outro dispositivo pergunta de novo antes de sincronizar.
+    Encerrar a sessão no AppMeta Pulse remove do dispositivo suas credenciais e os dados dessa conta,
+    mas nunca apaga nada do iCloud; com a sincronização ativada, as cópias de relatórios
+    que ainda não foram enviadas permanecem no dispositivo e são enviadas na próxima vez que você usar essa
+    conta nele. Encerrar a sessão não desativa a Sincronização do iCloud, portanto as preferências de exibição e
+    os modelos de resposta continuam sendo sincronizados até você desativá-la.
+  - >
+    “Apagar todo o histórico” (Ajustes &gt; “Gerenciamento de dados”): com a Sincronização do iCloud desativada, apaga
+    seu histórico e o arquivo de relatórios somente neste dispositivo; tudo o que já está no iCloud
+    é baixado novamente se você reativar a sincronização. Com a sincronização ativada, você escolhe “Apagar apenas
+    neste dispositivo”, que remove deste dispositivo o histórico já salvo no iCloud
+    (ele é baixado novamente, e as cópias de relatórios no dispositivo são mantidas), ou “Apagar
+    em todos os dispositivos”, que, depois que você digita APAGAR, remove do iCloud e de
+    todos os dispositivos que o sincronizam o histórico de vendas, assinaturas e analytics da equipe
+    com a sessão iniciada e o arquivo de relatórios dela. Outras equipes na mesma conta do iCloud não são afetadas.
+    “Apagar em todos os dispositivos” mantém avaliações, marcos, ajustes, modelos de resposta, o catálogo
+    de apps, os registros de status dos dispositivos e o registro de equipe. Os dispositivos que estavam com a
+    Sincronização do iCloud ativada apagam a cópia deles na próxima vez que se conectarem, mesmo que estivessem
+    off-line naquele momento. Um dispositivo que estava com a Sincronização do iCloud desativada naquele momento,
+    ou que entra na equipe pela primeira vez depois disso, pergunta se deve apagar a cópia dele ou colocá-la
+    de volta no iCloud.
+  - >
+    Para remover tudo o que o AppMeta Pulse mantém no seu iCloud, apague os dados do app do
+    seu armazenamento do iCloud nos Ajustes do iOS: toque no seu nome, depois em iCloud, depois em Armazenamento (ou
+    “Gerenciar Armazenamento da Conta”), escolha este app e toque em “Apagar Dados do iCloud”. Os dados
+    no seu dispositivo permanecem, e o app desativa a Sincronização do iCloud. Você pode revogar sua chave
+    de API no App Store Connect a qualquer momento.
+  - >
+    Como ver e exportar seus dados: tudo o que o app mantém é mostrado no app, e
+    você pode exportar um CSV das vendas de um período pela tela de resumo. Tudo o que você
+    exporta ou copia por conta própria, como esse CSV, uma imagem de marco ou o diagnóstico
+    de conexão, vai para onde você o enviar. Se precisar de ajuda para obter uma cópia dos seus
+    dados, envie um e-mail para nós.
+  - >
+    Retenção: os dados no seu dispositivo e no seu iCloud são mantidos até você apagá-los usando
+    as opções acima, porque manter o histórico por mais tempo do que o App Store Connect é
+    o objetivo do arquivo. A única exceção automática é o detalhamento por país
+    armazenado no dispositivo, que é reduzido depois de cerca de 15 meses, a menos que você ative
+    “Manter o histórico completo de territórios” (Ajustes &gt; “Gerenciamento de dados”). O iCloud mantém o
+    detalhamento por país, e as cópias de relatórios no arquivo, que incluem
+    linhas por país, são mantidas no dispositivo e no iCloud até você apagá-las.
+    Não temos acesso aos dados que o app armazena no seu dispositivo ou no seu iCloud. Os e-mails de
+    suporte são mantidos somente pelo tempo necessário para ajudar você.
+
+your_rights: >
+  A Lagerland Apps, um desenvolvedor individual sediado na Finlândia, é responsável pelos
+  dados pessoais aqui descritos que chegam a nós, que são principalmente e-mails de suporte, e,
+  nos casos em que os termos para desenvolvedores da Apple nos tornam responsáveis por eles, pelos dados que o app
+  armazena no seu iCloud. Usamos os e-mails de suporte somente para responder a você.
+  Você pode nos pedir acesso, correção ou exclusão dos seus dados, ou uma cópia deles;
+  pedir que restrinjamos o uso deles ou deixemos de usá-los; ou retirar seu consentimento a qualquer momento,
+  enviando um e-mail para support@lagerland.app. Respondemos em até um mês.
+  Você pode ver, exportar e apagar por conta própria os dados no seu iCloud conforme descrito
+  acima, e ajudaremos se você pedir.
+  Você também pode apresentar uma reclamação à autoridade de proteção de dados do lugar onde mora ou ao
+  Ombudsman de Proteção de Dados da Finlândia (tietosuoja.fi).
+  A Apple pode armazenar dados do iCloud em data centers fora do Espaço Econômico Europeu.
+
+sensitive_data: >
+  O AppMeta Pulse não trata dados de saúde, dados de localização nem outras categorias
+  sensíveis de dados pessoais.
+  As avaliações de clientes podem conter o apelido do autor e o que o autor decidiu
+  escrever; o app as mostra a você e as copia para o seu iCloud somente quando
+  a Sincronização do iCloud está ativada.
+  Os dados da App Store são usados somente para mostrar análises a você no app e nos widgets dele.
+  Não vendemos nem compartilhamos dados, e nada é usado para publicidade ou criação de perfis.
+
+refund_requests:
+  intro: >
+    Se você pedir à Apple o reembolso de uma compra do AppMeta Pulse, a Apple poderá nos pedir
+    informações para ajudar na decisão. Ao fazer uma compra, você concorda que podemos
+    responder com as seguintes informações sobre essa compra:
+  items:
+    - "se a compra foi entregue e desbloqueada no app"
+    - "se havia uma versão gratuita do app disponível antes de você fazer a compra"
+    - "se preferimos que a Apple aprove ou recuse o reembolso"
+  closing: >
+    Não enviamos sua chave de API, relatórios, avaliações nem quaisquer outros dados da sua conta, porque o AppMeta Pulse mantém esses dados no seu dispositivo (e no seu próprio iCloud, se você usar a sincronização pelo iCloud) e nós não os temos.
+    A Apple toma a decisão final sobre cada reembolso.
+
+children: >
+  O AppMeta Pulse não se destina a crianças menores de 13 anos,
+  e não coletamos conscientemente dados pessoais de crianças.
+
+changes: >
+  Podemos atualizar esta Política de Privacidade de tempos em tempos, por exemplo, quando uma nova
+  versão do app tratar os dados de forma diferente.
+  As alterações são publicadas nesta página, e a data de “Última atualização” no topo é alterada.
+---
