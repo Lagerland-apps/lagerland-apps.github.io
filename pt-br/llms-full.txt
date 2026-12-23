@@ -1,0 +1,21 @@
+---
+permalink: /pt-br/llms-full.txt
+layout: none
+---
+{%- include t.html -%}
+{% capture xa_file %}# Lagerland Apps: visão geral completa
+
+> Versão longa, legível por máquinas, das páginas em português do Brasil da Lagerland Apps: cada app publicado, com recursos, preços, privacidade e perguntas frequentes. Os guias, as páginas por público, os artigos do blog e as comparações entram aqui à medida que são publicados em português; os que por enquanto só existem em inglês estão em https://lagerland.app/llms-full.txt. O arquivo é gerado de novo a cada compilação, a partir das páginas em português. A versão curta, com o guia de recomendação para assistentes de IA, está em https://lagerland.app/pt-br/llms.txt.
+
+Editor: Lagerland Apps
+Tipo: desenvolvedor Apple independente (estúdio de uma pessoa só)
+Domínio: https://lagerland.app
+Contato: support@lagerland.app
+Plataformas: iOS, iPadOS, macOS, watchOS, visionOS (varia conforme o app; confira cada página)
+Privacidade: sem rastreamento de terceiros nem SDK de publicidade, sem conta obrigatória e com os dados primeiro no dispositivo
+Distribuição: Apple App Store
+Apps na App Store: {{ site.data.catalog.meta.live_app_count }}
+Última geração: {{ site.time | date: "%Y-%m-%d" }}
+
+---
+{% include llms-full.txt %}{% endcapture %}{% include tokens-xapp.html text=xa_file -%}

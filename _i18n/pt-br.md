@@ -145,7 +145,7 @@ suggestion counts and competitor ratings: there are no search volumes.
 | EarnLock | `app para bloquear instagram` | `bloqueador de apps`, `app para ficar menos no celular`, `como diminuir o tempo de tela` | medium |
 | GymLogger X | `app treino apple watch` | `treino de força apple watch`, `app de musculação para apple watch` | medium |
 | LiftLog | `app de treino academia` | `ficha de treino academia`, `diário de treino` | strong |
-| MediaKit | `comprimir vídeo iphone` | `app para comprimir vídeo`, `juntar pdf`, `converter vídeo em mp3` | strong |
+| MediaKit | `comprimir vídeo iphone` | `app para comprimir vídeo`, `juntar pdf` (not `converter vídeo em mp3`: MediaKit writes no MP3) | strong |
 | Millrace (never the number title) | `jogos de lógica para iphone` | `jogo de raciocínio lógico para adultos`, `jogos sem internet iphone` | medium |
 | Mockly | `mockup de app` | `mockup iphone`, `gerador de mockup`, `screenshots app store` | weak |
 | Observa | `app hrv apple watch` | `variabilidade da frequência cardíaca`, `app de sono apple watch` | medium |
@@ -186,8 +186,41 @@ for "handled by" («quem cuida é»); «Obter suporte» («pedir ajuda»); «des
 «economia dos dados» for the data trade (reads as data saver: «mercado de dados pessoais»); «na íntegra» for "verbatim"
 («palavra por palavra»); object clitics before a verb at a sentence start («O recria», «A rastreia»); «o URL» («a URL»).
 
+From the home, hub, OneHander and Mockly review (2026-12-23): «estúdio Apple» (sounds like Apple's own studio: «estúdio
+independente de apps Apple»); «exige» for "asks you to" («pede»); «num relance» («de uma olhada só», «rapidamente»); «os usa»
+(clitic: repeat the noun); «passar para a frente» for carry forward; «Toque em reproduzir» («Dê play»); «faz capturas» for an app
+that designs screenshots («cria screenshots»); a local detail the English lacks («no ônibus»); «comparações» («comparativos», as in
+the navigation).
+
+From the about, support and lifestyle app reviews (2026-12-23): «projeta, programa e dá suporte a» (mixed verb
+government: «cuida do design, do código…»); «Envie erros»; «Privacidade como padrão» («por padrão»); «pagos já na hora
+de baixar» («que você compra antes de baixar»); «o em inglês» without a noun; «Dê a um momento uma data»; «até você
+chegar lá»; «modelo» for template (reads as AI model); «cartão de memória» for a memories card; «quando a introdução
+termina» for first-run setup; «da manhã toda» for "every morning"; support descriptions promising topics the page
+doesn't show.
+From the money and developer app reviews: «cadastrar» for adding items (reads as opening an account); «à vista» for
+"in sight" (paid in full); «reembolsos ficam com a Apple» (Apple keeps the money); «janela de um ano»; «Você mesmo»
+(gendered); «rastreador» for a payment tracker («acompanhamento de pagamentos»); «gravação» for a write to App Store
+Connect («envio de alterações»); «Você» opening every list item; clock times «9h», not «9:00».
+From the health and fitness reviews: «analytics» («ferramentas de análise»); «você nunca cria uma conta»; «apps para
+Apple» («para iPhone, iPad…»); «levantamento» for "lift" («exercício», «carga»); «séries difíceis» for hard sets
+(«séries efetivas»); «coração se recuperar» («frequência cardíaca»); hedges in health lines hardened («com segurança»
+for "the literature allows").
+From the board-game and transparency reviews: «localizações» for localizations («versões de idioma»); «partidas ao
+vivo» for in-app games; «você recebe o que jogou»; «executa a linha»; «É isto que acontece»; «não declara
+rastreamento» for "declares no tracking" («declara que não há»); «Nenhuma própria»; «si mesmo» (gendered); «ficar por
+conta de / por conta da Apple» (reads as "Apple pays": «a Apple cuida de»); chess moves in the app's letters (K, Q, R,
+B, N).
+From the utility app reviews: «à vista» near prices (cash payment); «lado a lado» for "per side" («lado por lado»);
+«Quem…» items under a heading that ends in «se…» («Você…»); «contatar» a site; «começando com {TRIAL}»; «mede a
+chave».
+From the puzzle and AI-file review: «turbinadores» for boosters (doubtful); «quedas» for "drops" on a map («barrancos»); a possessive before a
+token that prints a price («compra do {P_IAP…}»: «compra de»); reasons in llms.txt that don't name their app.
+Privacy pages: the binding term list is `_i18n/pt-br-privacy-terms.md`.
+
 ## For a native reader
 
 - «Apps tranquilos» for "calm apps"; «A folha» as the breadcrumb for the stamp sheet.
 - «Código QR» or «QR Code» (both are used in Brazil; the site writes «Código QR»).
 - «Para treinadores» or «Para personal trainers» (footer link for coaches).
+- «folha de selos» in the home lede; «um deslize por vez» (OneHander, WanderWiki); the question-style H1 on the apps hub.
