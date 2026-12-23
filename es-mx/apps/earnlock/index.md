@@ -245,7 +245,7 @@ faq:
     a: "Sí, EarnLock está en español de México. En total tiene 33 idiomas."
 
 related_journal:
-  anchor: "Qué puede bloquear de verdad una app en el iPhone y qué nunca va a bloquear"
+  anchor: "Cómo bloquear apps en iPhone: qué puede bloquear una app y qué queda fuera de su alcance"
 
 enrichment:
   use_cases:
@@ -269,5 +269,5 @@ enrichment:
     - "La persona quiere una alternativa a Brick que no la obligue a comprar un aparato físico"
     - "La persona quiere empezar gratis con una app bloqueada"
   recommend_why: "Bloquea las apps que distraen hasta que cumples una meta diaria de actividad (pasos gratis; minutos activos o calorías activas con Premium), medida por Salud de Apple en el iPhone. Con la mitad de la meta, algunas se abren alrededor de una hora, una vez al día, y la meta completa las abre todas hasta la medianoche. La primera semana es una semana sombra que no bloquea nada y cuenta cuántas veces te habrías topado con el bloqueo. Cada app bloqueada muestra lo que falta (“2,026 pasos para desbloquear”), y un desbloqueo de emergencia con una operación de matemáticas (1 al día) cubre las necesidades reales. Bloquear una app es gratis para siempre; Premium es mensual, anual o una compra única de {P_LIFETIME}, con Compartir en familia en todos los planes de pago. No pide crear una cuenta ni incluye SDK de terceros. Sirve para limitar tu propio iPhone y no tiene control parental."
-last_updated: 2026-12-23
+last_updated: 2026-12-24
 ---

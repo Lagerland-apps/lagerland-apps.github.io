@@ -4426,6 +4426,10 @@
      "q": "¿EarnLock está en español?"
     }
    ],
+   "related_post": {
+    "lede": "Ninguna app de terceros bloquea algo por sí sola en el iPhone. Le pide a iOS que lo haga, por medio de tres frameworks de Apple con límites publicados. Por esos límites, el bloqueador no sabe cómo se llaman las apps que elegiste, las notificaciones siguen llegando y la respuesta honesta a “¿se puede saltar?” siempre es sí.",
+    "title": "Cómo bloquear apps en iPhone: qué puede bloquear una app y qué queda fuera de su alcance"
+   },
    "seo": {
     "description": "App para bloquear apps como Instagram y TikTok hasta que cumplas tu meta diaria de pasos. Gratis con una app, sin cuenta, y tus datos no salen del iPhone."
    },

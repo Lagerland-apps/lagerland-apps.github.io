@@ -13,7 +13,7 @@ Mexico is its own market: these pages are written from the ENGLISH pages, never 
 | Tier 1 pages | written (Sonnet, one writer per app page) and reviewed 2026-12-23, no native review yet: home, apps hub, 26 app pages (Goful unlisted), 26 support pages, 26 privacy policies + Clippet terms, about, support hub, transparency (+ `_data/i18n_transparency/es-mx.yml`), llms.txt, llms-full.txt, 26 OG cards. Home, hub, app pages, about and support hub had a blind back-translation check |
 | Tier 2 pages | written (Sonnet, one writer per page) and reviewed 2026-12-23, no native review yet: 6 guides, 3 local-only guides (limitar-tiempo-de-pantalla-iphone, como-poner-cuenta-regresiva-en-iphone, app-calendario-de-turnos), 4 audience pages, both hubs, 13 llms.txt lines. for/indie-ios-developers English-only by choice. Tier 2 complete |
 | Tier 3 pages | written (Sonnet, three to five pages per writer) and reviewed 2026-12-23, no native review yet: hub and 103 comparisons in batches 1 to 4 (24, 21, 22, 36), incl. 23 Mexico-only: alternativa-a-monefy, alternativa-a-mobills, alternativa-a-spendee, alternativa-a-wallet-budgetbakers, alternativa-a-splid, alternativa-a-duolingo-ajedrez, alternativa-a-freeletics, alternativa-a-sleep-cycle, alternativa-a-shuteye, alternativa-a-stresswatch, alternativa-a-supershift, alternativa-a-shifter, alternativa-a-appblock, alternativa-a-ilovepdf, alternativa-a-smallpdf, alternativa-a-aloha-browser, alternativa-a-todoist, alternativa-a-structured, alternativa-a-ticktick, alternativa-a-tiimo, alternativa-a-microsoft-to-do, alternativa-a-lumosity, alternativa-a-medidas-iphone. Tier 3 complete; left out for lack of demand or because the app is not sold in Mexico: see the research file |
-| Tier 4 pages | written (Sonnet, two to five posts per writer) and reviewed by separate agents on another model, 2026-12-23, no native review yet: journal hub and 63 posts in batches 1 to 3 (16, 21, 26), 53 of them Mexico-only. More batches follow |
+| Tier 4 pages | written (Sonnet, two to five posts per writer) and reviewed by separate agents on another model, 2026-12-23, no native review yet: journal hub and 82 posts in batches 1 to 4 (16, 21, 26, 19), 67 of them Mexico-only. More batches follow |
 | Live | yes, `live: true` since 2026-12-23 (Tier 1; 81 indexable URLs, 96 with Tier 2, Goful's 3 pages unlisted) |
 | Native review | none (NATIVE REVIEWER: none). Every page is logged as "no native review yet" |
 | Build time | 321 s for the full site with Tier 2 (1,991 audited pages, 2026-12-23); a look build without the other languages, the journal and the comparisons takes 15 s |
@@ -397,6 +397,25 @@ Queries that moved to a post: `frecuencia cardiaca en reposo` (from the Observa 
 | journal/medidas-de-tv-en-cm* | Does It Fit? | `medidas de tv en cm` | `medidas de las tv en cm`, `medidas de una tv de 50 pulgadas en cm`, `tv de 65 pulgadas medidas en cm` |
 | journal/medidas-de-puertas* | Does It Fit? | `medidas de puertas` | `medidas de puertas estándar`, `medidas de puertas de baño`, `medidas de puertas principales` |
 | journal/como-medir-con-el-iphone* | Does It Fit? | `cómo medir con el iphone` | `medir distancia con iphone`, `medir altura con iphone`, `tomar medidas con iphone` |
+| journal/find-every-recurring-charge | AllPaid | `cómo cancelar suscripciones` | `cómo cancelar suscripciones de mi tarjeta`, `cómo cancelar suscripciones de google play`, `cómo cancelar suscripciones de amazon` |
+| journal/how-to-organize-bills-each-month | AllPaid | `cómo organizar mis pagos` | `organizador de pagos mensuales`, `tabla para organizar pagos`, `cómo hacer un plan de pagos` |
+| journal/how-much-to-tip-in-the-us | RightSplit | `propina en estados unidos` | `cuánto dejar de propina en estados unidos`, `la propina en estados unidos es obligatoria`, `propina en restaurantes en estados unidos` |
+| journal/what-an-iphone-app-can-actually-block | EarnLock | `cómo bloquear apps en iphone` | `como bloquear apps en iphone`, `bloquear apps en iphone con contraseña`, `bloquear apps en iphone con face id` |
+| journal/resolutions-and-the-fitness-app-trap | Taskful Day | `propósitos de año nuevo` | `propósitos de año nuevo ejemplos`, `lista de propósitos de año nuevo`, `por qué no cumplimos los propósitos de año nuevo` |
+| journal/cargo-apple-com-bill* | AllPaid | `apple.com/bill` | `cargo apple.com/bill`, `apple.com bill que es ese cobro`, `apple com bill cargo no reconocido` |
+| journal/cancelar-domiciliacion* | AllPaid | `cancelar domiciliación` | `cancelar domiciliación bbva`, `cancelar domiciliación banamex`, `cómo cancelar una domiciliación` |
+| journal/fecha-de-corte-y-fecha-de-pago* | AllPaid | `fecha de corte y fecha de pago` | `qué es la fecha de corte`, `fecha límite de pago`, `pago para no generar intereses` |
+| journal/dias-inhabiles-bancarios-2027* | AllPaid | `días inhábiles bancarios 2027` | `días inhábiles bancarios 2027 méxico`, `días inhábiles cnbv 2027`, `cuándo no abren los bancos 2027` |
+| journal/cuando-es-quincena* | AllPaid | `cuándo es quincena` | `cuando es quincena este mes`, `cuando es quincena 30 o 31`, `calendario de quincenas 2027` |
+| journal/cada-cuanto-llega-el-recibo-de-luz* | AllPaid | `cada cuánto llega el recibo de luz` | `cada cuánto llega el recibo de luz cfe`, `qué meses llega el recibo de luz`, `cómo saber cuándo llega el recibo de luz` |
+| journal/cuanto-se-deja-de-propina-en-mexico* | RightSplit | `cuánto se deja de propina en méxico` | `cuánto se deja de propina`, `es obligatoria la propina en méxico`, `propina 10 o 15` |
+| journal/dividir-gastos-en-pareja* | RightSplit | `dividir gastos en pareja` | `cómo dividir los gastos en pareja`, `dividir gastos en pareja excel`, `cómo dividir gastos proporcionalmente` |
+| journal/nomofobia* | EarnLock | `nomofobia` | `nomofobia significado`, `nomofobia consecuencias`, `adicción al celular` |
+| journal/tiempo-de-pantalla-por-edad* | EarnLock | `tiempo de pantalla recomendado por edad` | `tiempo de pantalla niños`, `tiempo de pantallas en niños oms`, `tiempo de pantalla en bebés` |
+| journal/codigo-de-tiempo-en-pantalla* | EarnLock | `código de tiempo en pantalla` | `código de tiempo en pantalla iphone`, `olvidé el código de tiempo en pantalla`, `cuál es el código de tiempo en pantalla` |
+| journal/como-hacer-una-lista-de-pendientes* | Taskful Day | `cómo hacer una lista de pendientes` | `formato de lista de pendientes`, `cómo priorizar pendientes`, `lista de pendientes del trabajo` |
+| journal/matriz-de-eisenhower* | Taskful Day | `matriz de eisenhower` | `matriz de eisenhower plantilla`, `matriz de eisenhower ejemplos`, `qué es la matriz de eisenhower` |
+| journal/21-dias-para-crear-un-habito* | Taskful Day | `21 días para crear un hábito` | `en cuántos días se crea un hábito`, `en cuánto tiempo se crea un hábito`, `cómo crear un hábito` |
 
 ## Screenshots
 

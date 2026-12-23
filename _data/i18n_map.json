@@ -1889,6 +1889,7 @@
     "de": "/de/journal/find-every-recurring-charge/",
     "en": "/journal/find-every-recurring-charge/",
     "es": "/es/journal/find-every-recurring-charge/",
+    "es-mx": "/es-mx/journal/find-every-recurring-charge/",
     "fr": "/fr/journal/find-every-recurring-charge/",
     "it": "/it/journal/find-every-recurring-charge/",
     "nl": "/nl/journal/find-every-recurring-charge/",
@@ -1949,6 +1950,7 @@
     "de": "/de/journal/how-much-to-tip-in-the-us/",
     "en": "/journal/how-much-to-tip-in-the-us/",
     "es": "/es/journal/how-much-to-tip-in-the-us/",
+    "es-mx": "/es-mx/journal/how-much-to-tip-in-the-us/",
     "fr": "/fr/journal/how-much-to-tip-in-the-us/",
     "it": "/it/journal/how-much-to-tip-in-the-us/",
     "nl": "/nl/journal/how-much-to-tip-in-the-us/",
@@ -1992,6 +1994,7 @@
   "/journal/how-to-organize-bills-each-month/": {
     "de": "/de/journal/how-to-organize-bills-each-month/",
     "en": "/journal/how-to-organize-bills-each-month/",
+    "es-mx": "/es-mx/journal/how-to-organize-bills-each-month/",
     "nl": "/nl/journal/how-to-organize-bills-each-month/",
     "pt-br": "/pt-br/journal/how-to-organize-bills-each-month/"
   },
@@ -2086,7 +2089,8 @@
   },
   "/journal/resolutions-and-the-fitness-app-trap/": {
     "de": "/de/journal/resolutions-and-the-fitness-app-trap/",
-    "en": "/journal/resolutions-and-the-fitness-app-trap/"
+    "en": "/journal/resolutions-and-the-fitness-app-trap/",
+    "es-mx": "/es-mx/journal/resolutions-and-the-fitness-app-trap/"
   },
   "/journal/rotating-shift-schedules-explained/": {
     "de": "/de/journal/rotating-shift-schedules-explained/",
@@ -2128,6 +2132,7 @@
     "de": "/de/journal/what-an-iphone-app-can-actually-block/",
     "en": "/journal/what-an-iphone-app-can-actually-block/",
     "es": "/es/journal/what-an-iphone-app-can-actually-block/",
+    "es-mx": "/es-mx/journal/what-an-iphone-app-can-actually-block/",
     "fr": "/fr/journal/what-an-iphone-app-can-actually-block/",
     "pt-br": "/pt-br/journal/what-an-iphone-app-can-actually-block/"
   },

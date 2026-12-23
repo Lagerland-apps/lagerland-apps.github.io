@@ -209,7 +209,7 @@ related_journal:
   anchor: "Cada cuánto cambiar las sábanas, el filtro de aire y lo demás: tabla con fuentes"
 
 about_heading: "Qué es Whileback: un temporizador que cuenta a partir de la última vez"
-last_updated: 2026-12-24
+last_updated: 2026-12-23
 ---
 {%- include t.html -%}
 Whileback lleva la cuenta de las cosas que no tienen fecha en el calendario. Las plantas necesitan agua más o menos cada semana, las sábanas un cambio cada par de semanas, el perro su antipulgas una vez al mes y el auto su cambio de aceite dos veces al año. Nadie agenda nada de eso, así que casi siempre acabas adivinando. Whileback cambia esa adivinanza por una carátula.
