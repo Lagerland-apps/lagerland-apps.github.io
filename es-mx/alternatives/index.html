@@ -4,7 +4,7 @@ ref: /alternatives/
 permalink: /es-mx/alternatives/
 translated_from: 2026-12-23
 title: "Comparativas"
-quick_answer: "Las comparativas de Lagerland Apps ponen una de nuestras apps frente a una app conocida, muestran qué cambia entre las dos y dicen cuándo conviene la conocida. En español de México hay páginas sobre estos temas: entrenamiento de fuerza (Hevy, Ladder, Freeletics y Strong, entre otras); pagos, gastos y cuentas compartidas (Bobby, Monefy, Mobills y Spendee, entre otras); ajedrez (Chess.com, Lichess, Chessable y Magnus Trainer, entre otras). Los precios y las calificaciones de las otras apps vienen del App Store de México, con la fecha de consulta en cada página."
+quick_answer: "Las comparativas de Lagerland Apps ponen una de nuestras apps frente a una app conocida, muestran qué cambia entre las dos y dicen cuándo conviene la conocida. En español de México hay páginas sobre estos temas: salud, sueño y recuperación (WHOOP, Oura Ring, Bevel y AutoSleep, entre otras); entrenamiento de fuerza (Hevy, Ladder, Freeletics y Strong, entre otras); tiempo de pantalla y bloqueo de apps (Opal, Forest, one sec y ScreenZen, entre otras); pagos, gastos y cuentas compartidas (Bobby, Monefy, Mobills y Spendee, entre otras); ajedrez (Chess.com, Lichess, Chessable y Magnus Trainer, entre otras). Los precios y las calificaciones de las otras apps vienen del App Store de México, con la fecha de consulta en cada página."
 seo:
   title: "Alternativas a apps conocidas, comparadas una por una"
   description: "Alternativas a apps de salud, gym, gastos, PDF, ajedrez y productividad, con precios del App Store de México y lo que cada app hace mejor."
@@ -14,6 +14,7 @@ seo:
     - spendee o wallet
     - lichess es mejor que chess.com
     - monefy o money manager
+    - mejor alternativa a whoop
     - settle up o tricount
 last_updated: 2026-12-23
 ---
@@ -42,30 +43,51 @@ last_updated: 2026-12-23
     "name": "Comparativas en español de México",
     "numberOfItems": {{ mx_alt_count }},
     "itemListElement": [
-      { "@type": "ListItem", "position": 1, "url": "{{ site.url }}/es-mx/alternatives/hevy/", "name": "¿Hevy es gratis? Una alternativa de pago único" },
-      { "@type": "ListItem", "position": 2, "url": "{{ site.url }}/es-mx/alternatives/ladder/", "name": "Ladder app: precio y alternativa" },
-      { "@type": "ListItem", "position": 3, "url": "{{ site.url }}/es-mx/alternatives/alternativa-a-freeletics/", "name": "Alternativa a Freeletics" },
-      { "@type": "ListItem", "position": 4, "url": "{{ site.url }}/es-mx/alternatives/strong-workout-app/", "name": "Alternativa a Strong, la app de gym" },
-      { "@type": "ListItem", "position": 5, "url": "{{ site.url }}/es-mx/alternatives/fitbod/", "name": "¿Fitbod es gratis? Una alternativa para iPhone" },
-      { "@type": "ListItem", "position": 6, "url": "{{ site.url }}/es-mx/alternatives/jefit/", "name": "¿Jefit en español? Una alternativa para iPhone" },
-      { "@type": "ListItem", "position": 7, "url": "{{ site.url }}/es-mx/alternatives/stronglifts-5x5/", "name": "StrongLifts 5x5 en español y una alternativa" },
-      { "@type": "ListItem", "position": 8, "url": "{{ site.url }}/es-mx/alternatives/alpha-progression/", "name": "Alpha Progression: opiniones en el App Store y una alternativa" },
-      { "@type": "ListItem", "position": 9, "url": "{{ site.url }}/es-mx/alternatives/bobby/", "name": "Alternativa a la app Bobby" },
-      { "@type": "ListItem", "position": 10, "url": "{{ site.url }}/es-mx/alternatives/alternativa-a-monefy/", "name": "Alternativa a Monefy" },
-      { "@type": "ListItem", "position": 11, "url": "{{ site.url }}/es-mx/alternatives/alternativa-a-mobills/", "name": "Mobills: qué es y una alternativa" },
-      { "@type": "ListItem", "position": 12, "url": "{{ site.url }}/es-mx/alternatives/alternativa-a-spendee/", "name": "Alternativa a Spendee" },
-      { "@type": "ListItem", "position": 13, "url": "{{ site.url }}/es-mx/alternatives/alternativa-a-wallet-budgetbakers/", "name": "Alternativa a Wallet by BudgetBakers" },
-      { "@type": "ListItem", "position": 14, "url": "{{ site.url }}/es-mx/alternatives/splitwise/", "name": "Alternativa a Splitwise" },
-      { "@type": "ListItem", "position": 15, "url": "{{ site.url }}/es-mx/alternatives/tricount/", "name": "Tricount: cómo funciona y una alternativa" },
-      { "@type": "ListItem", "position": 16, "url": "{{ site.url }}/es-mx/alternatives/settle-up/", "name": "Settle Up en español: precio y alternativa" },
-      { "@type": "ListItem", "position": 17, "url": "{{ site.url }}/es-mx/alternatives/alternativa-a-splid/", "name": "La app Splid y una alternativa" },
-      { "@type": "ListItem", "position": 18, "url": "{{ site.url }}/es-mx/alternatives/chess-com/", "name": "Alternativa a Chess.com para analizar partidas" },
-      { "@type": "ListItem", "position": 19, "url": "{{ site.url }}/es-mx/alternatives/lichess/", "name": "¿Lichess es gratis? Alternativa para entrenar sin internet" },
-      { "@type": "ListItem", "position": 20, "url": "{{ site.url }}/es-mx/alternatives/chessable/", "name": "Alternativa a Chessable en español" },
-      { "@type": "ListItem", "position": 21, "url": "{{ site.url }}/es-mx/alternatives/magnus-trainer/", "name": "Alternativa a Magnus Trainer sin cuenta" },
-      { "@type": "ListItem", "position": 22, "url": "{{ site.url }}/es-mx/alternatives/chessis/", "name": "Alternativa a Chessis para iPhone" },
-      { "@type": "ListItem", "position": 23, "url": "{{ site.url }}/es-mx/alternatives/chessly/", "name": "¿Chessly es gratis? Precio y una alternativa" },
-      { "@type": "ListItem", "position": 24, "url": "{{ site.url }}/es-mx/alternatives/alternativa-a-duolingo-ajedrez/", "name": "Duolingo ajedrez: ¿es gratis? Y una alternativa" }
+      { "@type": "ListItem", "position": 1, "url": "{{ site.url }}/es-mx/alternatives/whoop/", "name": "Alternativa a Whoop" },
+      { "@type": "ListItem", "position": 2, "url": "{{ site.url }}/es-mx/alternatives/oura/", "name": "Alternativa a Oura Ring" },
+      { "@type": "ListItem", "position": 3, "url": "{{ site.url }}/es-mx/alternatives/bevel/", "name": "Qué es la app Bevel y una alternativa" },
+      { "@type": "ListItem", "position": 4, "url": "{{ site.url }}/es-mx/alternatives/autosleep/", "name": "AutoSleep en Apple Watch y una alternativa" },
+      { "@type": "ListItem", "position": 5, "url": "{{ site.url }}/es-mx/alternatives/welltory/", "name": "Alternativa a Welltory" },
+      { "@type": "ListItem", "position": 6, "url": "{{ site.url }}/es-mx/alternatives/gentler-streak/", "name": "Alternativa a Gentler Streak" },
+      { "@type": "ListItem", "position": 7, "url": "{{ site.url }}/es-mx/alternatives/athlytic/", "name": "Alternativa a Athlytic" },
+      { "@type": "ListItem", "position": 8, "url": "{{ site.url }}/es-mx/alternatives/hrv4training/", "name": "Alternativa a HRV4Training" },
+      { "@type": "ListItem", "position": 9, "url": "{{ site.url }}/es-mx/alternatives/alternativa-a-sleep-cycle/", "name": "Alternativa a Sleep Cycle" },
+      { "@type": "ListItem", "position": 10, "url": "{{ site.url }}/es-mx/alternatives/alternativa-a-shuteye/", "name": "Alternativa a ShutEye" },
+      { "@type": "ListItem", "position": 11, "url": "{{ site.url }}/es-mx/alternatives/alternativa-a-stresswatch/", "name": "Alternativa a StressWatch" },
+      { "@type": "ListItem", "position": 12, "url": "{{ site.url }}/es-mx/alternatives/rise-sleep-tracker/", "name": "Alternativa a RISE, la app de sueño" },
+      { "@type": "ListItem", "position": 13, "url": "{{ site.url }}/es-mx/alternatives/alternativa-a-supershift/", "name": "Alternativa a Supershift" },
+      { "@type": "ListItem", "position": 14, "url": "{{ site.url }}/es-mx/alternatives/alternativa-a-shifter/", "name": "Alternativa a Shifter" },
+      { "@type": "ListItem", "position": 15, "url": "{{ site.url }}/es-mx/alternatives/hevy/", "name": "¿Hevy es gratis? Una alternativa de pago único" },
+      { "@type": "ListItem", "position": 16, "url": "{{ site.url }}/es-mx/alternatives/ladder/", "name": "Ladder app: precio y alternativa" },
+      { "@type": "ListItem", "position": 17, "url": "{{ site.url }}/es-mx/alternatives/alternativa-a-freeletics/", "name": "Alternativa a Freeletics" },
+      { "@type": "ListItem", "position": 18, "url": "{{ site.url }}/es-mx/alternatives/strong-workout-app/", "name": "Alternativa a Strong, la app de gym" },
+      { "@type": "ListItem", "position": 19, "url": "{{ site.url }}/es-mx/alternatives/fitbod/", "name": "¿Fitbod es gratis? Una alternativa para iPhone" },
+      { "@type": "ListItem", "position": 20, "url": "{{ site.url }}/es-mx/alternatives/jefit/", "name": "¿Jefit en español? Una alternativa para iPhone" },
+      { "@type": "ListItem", "position": 21, "url": "{{ site.url }}/es-mx/alternatives/stronglifts-5x5/", "name": "StrongLifts 5x5 en español y una alternativa" },
+      { "@type": "ListItem", "position": 22, "url": "{{ site.url }}/es-mx/alternatives/alpha-progression/", "name": "Alpha Progression: opiniones en el App Store y una alternativa" },
+      { "@type": "ListItem", "position": 23, "url": "{{ site.url }}/es-mx/alternatives/opal/", "name": "¿Opal es gratis? Alternativa a Opal" },
+      { "@type": "ListItem", "position": 24, "url": "{{ site.url }}/es-mx/alternatives/forest/", "name": "Para qué sirve Forest y una alternativa" },
+      { "@type": "ListItem", "position": 25, "url": "{{ site.url }}/es-mx/alternatives/one-sec/", "name": "App one sec: qué es y una alternativa" },
+      { "@type": "ListItem", "position": 26, "url": "{{ site.url }}/es-mx/alternatives/screenzen/", "name": "¿ScreenZen es seguro? Alternativa a ScreenZen" },
+      { "@type": "ListItem", "position": 27, "url": "{{ site.url }}/es-mx/alternatives/jomo/", "name": "Alternativa a la app Jomo" },
+      { "@type": "ListItem", "position": 28, "url": "{{ site.url }}/es-mx/alternatives/brick/", "name": "Brick app: cómo funciona y una alternativa" },
+      { "@type": "ListItem", "position": 29, "url": "{{ site.url }}/es-mx/alternatives/alternativa-a-appblock/", "name": "¿AppBlock es gratis? Alternativa a AppBlock" },
+      { "@type": "ListItem", "position": 30, "url": "{{ site.url }}/es-mx/alternatives/bobby/", "name": "Alternativa a la app Bobby" },
+      { "@type": "ListItem", "position": 31, "url": "{{ site.url }}/es-mx/alternatives/alternativa-a-monefy/", "name": "Alternativa a Monefy" },
+      { "@type": "ListItem", "position": 32, "url": "{{ site.url }}/es-mx/alternatives/alternativa-a-mobills/", "name": "Mobills: qué es y una alternativa" },
+      { "@type": "ListItem", "position": 33, "url": "{{ site.url }}/es-mx/alternatives/alternativa-a-spendee/", "name": "Alternativa a Spendee" },
+      { "@type": "ListItem", "position": 34, "url": "{{ site.url }}/es-mx/alternatives/alternativa-a-wallet-budgetbakers/", "name": "Alternativa a Wallet by BudgetBakers" },
+      { "@type": "ListItem", "position": 35, "url": "{{ site.url }}/es-mx/alternatives/splitwise/", "name": "Alternativa a Splitwise" },
+      { "@type": "ListItem", "position": 36, "url": "{{ site.url }}/es-mx/alternatives/tricount/", "name": "Tricount: cómo funciona y una alternativa" },
+      { "@type": "ListItem", "position": 37, "url": "{{ site.url }}/es-mx/alternatives/settle-up/", "name": "Settle Up en español: precio y alternativa" },
+      { "@type": "ListItem", "position": 38, "url": "{{ site.url }}/es-mx/alternatives/alternativa-a-splid/", "name": "La app Splid y una alternativa" },
+      { "@type": "ListItem", "position": 39, "url": "{{ site.url }}/es-mx/alternatives/chess-com/", "name": "Alternativa a Chess.com para analizar partidas" },
+      { "@type": "ListItem", "position": 40, "url": "{{ site.url }}/es-mx/alternatives/lichess/", "name": "¿Lichess es gratis? Alternativa para entrenar sin internet" },
+      { "@type": "ListItem", "position": 41, "url": "{{ site.url }}/es-mx/alternatives/chessable/", "name": "Alternativa a Chessable en español" },
+      { "@type": "ListItem", "position": 42, "url": "{{ site.url }}/es-mx/alternatives/magnus-trainer/", "name": "Alternativa a Magnus Trainer sin cuenta" },
+      { "@type": "ListItem", "position": 43, "url": "{{ site.url }}/es-mx/alternatives/chessis/", "name": "Alternativa a Chessis para iPhone" },
+      { "@type": "ListItem", "position": 44, "url": "{{ site.url }}/es-mx/alternatives/chessly/", "name": "¿Chessly es gratis? Precio y una alternativa" },
+      { "@type": "ListItem", "position": 45, "url": "{{ site.url }}/es-mx/alternatives/alternativa-a-duolingo-ajedrez/", "name": "Duolingo ajedrez: ¿es gratis? Y una alternativa" }
     ]
   }
 }
@@ -85,6 +107,96 @@ last_updated: 2026-12-23
   <div class="section-center">
     <p class="overline">Por tema</p>
     <h2 class="h2">Todas las comparativas en español</h2>
+  </div>
+
+  <div class="section reveal">
+    <h3 class="h2" style="margin-bottom:var(--s-2);">Salud, sueño y recuperación</h3>
+    <div class="grid grid-2 stagger">
+      <a class="card card-compared" href="/es-mx/alternatives/whoop/">
+        <span class="pill">Salud</span>
+        <h3 class="card-compared-title">Alternativa a Whoop</h3>
+        <p class="card-text">Cada mañana, una puntuación de preparación con el Apple Watch que ya usas, sin comprar una banda. Whoop conviene más si quieres sensores dedicados de alta frecuencia.</p>
+        <span class="card-compared-cta">{{ t.alt_read }}</span>
+      </a>
+      <a class="card card-compared" href="/es-mx/alternatives/oura/">
+        <span class="pill">Salud</span>
+        <h3 class="card-compared-title">Alternativa a Oura Ring</h3>
+        <p class="card-text">Explica tu sueño y tu recuperación con los datos de la app Salud, sin que compres un anillo. Oura conviene más si quieres medir tu temperatura nocturna o dormir sin reloj.</p>
+        <span class="card-compared-cta">{{ t.alt_read }}</span>
+      </a>
+      <a class="card card-compared" href="/es-mx/alternatives/bevel/">
+        <span class="pill">Salud</span>
+        <h3 class="card-compared-title">Qué es la app Bevel y una alternativa</h3>
+        <p class="card-text">Explica tus datos de la app Salud sin cuenta ni coach en la nube, y tus datos de salud se quedan en tu dispositivo. Bevel conviene más si quieres integrar análisis de sangre y otros wearables.</p>
+        <span class="card-compared-cta">{{ t.alt_read }}</span>
+      </a>
+      <a class="card card-compared" href="/es-mx/alternatives/autosleep/">
+        <span class="pill">Salud</span>
+        <h3 class="card-compared-title">AutoSleep en Apple Watch y una alternativa</h3>
+        <p class="card-text">Interpreta los datos de sueño de la app Salud y no intenta reemplazar la app que registra tus noches. Si el sueño es lo único que te interesa, quizá te baste con AutoSleep.</p>
+        <span class="card-compared-cta">{{ t.alt_read }}</span>
+      </a>
+      <a class="card card-compared" href="/es-mx/alternatives/welltory/">
+        <span class="pill">Salud</span>
+        <h3 class="card-compared-title">Alternativa a Welltory</h3>
+        <p class="card-text">Lee la VFC que tu Apple Watch ya guarda, sin que te midas con la cámara, y no pide cuenta. Welltory sincroniza con sus servidores.</p>
+        <span class="card-compared-cta">{{ t.alt_read }}</span>
+      </a>
+      <a class="card card-compared" href="/es-mx/alternatives/gentler-streak/">
+        <span class="pill">Salud</span>
+        <h3 class="card-compared-title">Alternativa a Gentler Streak</h3>
+        <p class="card-text">Una puntuación diaria de preparación a partir del sueño, la VFC (SDNN), la frecuencia cardiaca en reposo y la carga, para leer junto a la guía diaria de Gentler Streak.</p>
+        <span class="card-compared-cta">{{ t.alt_read }}</span>
+      </a>
+      <a class="card card-compared" href="/es-mx/alternatives/athlytic/">
+        <span class="pill">Salud</span>
+        <h3 class="card-compared-title">Alternativa a Athlytic</h3>
+        <p class="card-text">La preparación y el estrés comparados con tu propia línea base y explicados en lenguaje sencillo, junto a la puntuación de recuperación de Athlytic.</p>
+        <span class="card-compared-cta">{{ t.alt_read }}</span>
+      </a>
+      <a class="card card-compared" href="/es-mx/alternatives/hrv4training/">
+        <span class="pill">Salud</span>
+        <h3 class="card-compared-title">Alternativa a HRV4Training</h3>
+        <p class="card-text">Interpreta los datos de la app Salud que ya registras, así que no tienes que medirte cada mañana.</p>
+        <span class="card-compared-cta">{{ t.alt_read }}</span>
+      </a>
+      <a class="card card-compared" href="/es-mx/alternatives/alternativa-a-sleep-cycle/">
+        <span class="pill">Salud</span>
+        <h3 class="card-compared-title">Alternativa a Sleep Cycle</h3>
+        <p class="card-text">Observa lee el sueño que tu Apple Watch guarda en la app Salud. Si quieres un despertador que siga tu noche con el sonido, Sleep Cycle es mejor opción.</p>
+        <span class="card-compared-cta">{{ t.alt_read }}</span>
+      </a>
+      <a class="card card-compared" href="/es-mx/alternatives/alternativa-a-shuteye/">
+        <span class="pill">Salud</span>
+        <h3 class="card-compared-title">Alternativa a ShutEye</h3>
+        <p class="card-text">Observa explica el sueño guardado en la app Salud sin reproducir ni grabar audio. Para sonidos, cuentos y ronquidos, quédate con ShutEye.</p>
+        <span class="card-compared-cta">{{ t.alt_read }}</span>
+      </a>
+      <a class="card card-compared" href="/es-mx/alternatives/alternativa-a-stresswatch/">
+        <span class="pill">Salud</span>
+        <h3 class="card-compared-title">Alternativa a StressWatch</h3>
+        <p class="card-text">Observa nombra los factores detrás de tu estrés y lo muestra junto a tu preparación y tu sueño. Si quieres que te avise cuando esté muy alto, elige StressWatch.</p>
+        <span class="card-compared-cta">{{ t.alt_read }}</span>
+      </a>
+      <a class="card card-compared" href="/es-mx/alternatives/rise-sleep-tracker/">
+        <span class="pill">Salud</span>
+        <h3 class="card-compared-title">Alternativa a RISE, la app de sueño</h3>
+        <p class="card-text">AfterShift mide la recuperación entre turnos y cuenta el sueño de día y las siestas. Las funciones de energía y la ventana de melatonina de RISE suponen un ritmo de sueño regular.</p>
+        <span class="card-compared-cta">{{ t.alt_read }}</span>
+      </a>
+      <a class="card card-compared" href="/es-mx/alternatives/alternativa-a-supershift/">
+        <span class="pill">Salud</span>
+        <h3 class="card-compared-title">Alternativa a Supershift</h3>
+        <p class="card-text">AfterShift mide tu sueño y tu recuperación entre turnos. Si buscas un calendario con alarmas, ingresos y cambios de turno, Supershift es la mejor opción.</p>
+        <span class="card-compared-cta">{{ t.alt_read }}</span>
+      </a>
+      <a class="card card-compared" href="/es-mx/alternatives/alternativa-a-shifter/">
+        <span class="pill">Salud</span>
+        <h3 class="card-compared-title">Alternativa a Shifter</h3>
+        <p class="card-text">Shifter lleva turnos, alarmas e ingresos en un calendario. AfterShift se ocupa del sueño: cuánto duermes entre un turno y otro, siestas incluidas.</p>
+        <span class="card-compared-cta">{{ t.alt_read }}</span>
+      </a>
+    </div>
   </div>
 
   <div class="section reveal">
@@ -136,6 +248,54 @@ last_updated: 2026-12-23
         <span class="pill">Fitness</span>
         <h3 class="card-compared-title">Alpha Progression: opiniones en el App Store y una alternativa</h3>
         <p class="card-text">GymLogger X anota series en el Apple Watch y ofrece Pro de por vida por {P_LIFETIME@gymlogger-x}. Alpha Progression te conviene si quieres anotar RIR por serie y recibir recomendaciones antes de cada una, aunque no tiene app para el reloj.</p>
+        <span class="card-compared-cta">{{ t.alt_read }}</span>
+      </a>
+    </div>
+  </div>
+
+  <div class="section reveal">
+    <h3 class="h2" style="margin-bottom:var(--s-2);">Tiempo de pantalla y bloqueo de apps</h3>
+    <div class="grid grid-2 stagger">
+      <a class="card card-compared" href="/es-mx/alternatives/opal/">
+        <span class="pill">Productividad</span>
+        <h3 class="card-compared-title">¿Opal es gratis? Alternativa a Opal</h3>
+        <p class="card-text">Bloquea las apps que te distraen hasta que cumples una meta diaria en pasos, o en minutos o calorías activas con Premium. Una app bloqueada muestra cuántos pasos faltan, Premium agrega una app para Apple Watch con complicaciones y la compra de por vida cuesta {P_LIFETIME@earnlock}. Si quieres sesiones de enfoque y bloqueo de sitios web, te conviene más Opal.</p>
+        <span class="card-compared-cta">{{ t.alt_read }}</span>
+      </a>
+      <a class="card card-compared" href="/es-mx/alternatives/forest/">
+        <span class="pill">Productividad</span>
+        <h3 class="card-compared-title">Para qué sirve Forest y una alternativa</h3>
+        <p class="card-text">Forest hace crecer un árbol virtual mientras te concentras y puede bloquear apps en una sesión o según un horario. EarnLock las mantiene bloqueadas hasta que Salud de Apple muestra que cumpliste una meta diaria de actividad, y con Premium el conteo se ve en tu Apple Watch. Forest te conviene más si te motiva el juego o quieres plantar árboles reales.</p>
+        <span class="card-compared-cta">{{ t.alt_read }}</span>
+      </a>
+      <a class="card card-compared" href="/es-mx/alternatives/one-sec/">
+        <span class="pill">Productividad</span>
+        <h3 class="card-compared-title">App one sec: qué es y una alternativa</h3>
+        <p class="card-text">one sec pone una pausa para respirar que te puedes saltar, con bloqueos estrictos opcionales; EarnLock mantiene las apps bloqueadas hasta que de verdad te muevas. Para lo urgente hay un desbloqueo de emergencia al día, después de una operación de matemáticas, y Premium agrega una app para Apple Watch.</p>
+        <span class="card-compared-cta">{{ t.alt_read }}</span>
+      </a>
+      <a class="card card-compared" href="/es-mx/alternatives/screenzen/">
+        <span class="pill">Productividad</span>
+        <h3 class="card-compared-title">¿ScreenZen es seguro? Alternativa a ScreenZen</h3>
+        <p class="card-text">ScreenZen es gratis, con una pausa que crece, pero que pasa con solo esperar, y bloqueos estrictos que se quitan cuando se acaba su tiempo. El bloqueo de EarnLock se quita cuando te mueves, y la app bloqueada muestra cuántos pasos faltan. Funciona distinto y no es la opción más barata.</p>
+        <span class="card-compared-cta">{{ t.alt_read }}</span>
+      </a>
+      <a class="card card-compared" href="/es-mx/alternatives/jomo/">
+        <span class="pill">Productividad</span>
+        <h3 class="card-compared-title">Alternativa a la app Jomo</h3>
+        <p class="card-text">Jomo bloquea con sesiones, modo estricto y tareas de desbloqueo en iPhone, iPad y Mac. EarnLock desbloquea con movimiento real, medido por Salud de Apple, y su compra de por vida cuesta {P_LIFETIME@earnlock}; la de Jomo Plus, de $1,699.00 a $1,999.00.</p>
+        <span class="card-compared-cta">{{ t.alt_read }}</span>
+      </a>
+      <a class="card card-compared" href="/es-mx/alternatives/brick/">
+        <span class="pill">Productividad</span>
+        <h3 class="card-compared-title">Brick app: cómo funciona y una alternativa</h3>
+        <p class="card-text">Brick es una etiqueta física NFC a la que acercas el celular para desbloquear: un buen ritual, pero un aparato más que llevar. EarnLock no necesita hardware: desbloqueas al moverte, con Premium ves el conteo en tu Apple Watch y la compra de por vida cuesta {P_LIFETIME@earnlock}.</p>
+        <span class="card-compared-cta">{{ t.alt_read }}</span>
+      </a>
+      <a class="card card-compared" href="/es-mx/alternatives/alternativa-a-appblock/">
+        <span class="pill">Productividad</span>
+        <h3 class="card-compared-title">¿AppBlock es gratis? Alternativa a AppBlock</h3>
+        <p class="card-text">AppBlock bloquea por horario, ubicación y límites de uso, y funciona en iPad. EarnLock abre tus apps cuando cumples tu meta diaria de actividad; elige AppBlock si quieres reglas por hora o lugar.</p>
         <span class="card-compared-cta">{{ t.alt_read }}</span>
       </a>
     </div>

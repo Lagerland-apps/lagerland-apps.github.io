@@ -12,7 +12,7 @@ Mexico is its own market: these pages are written from the ENGLISH pages, never 
 | Keyword research (Tier 1) | 2026-12-23: Google suggest and "People also ask" (Mexico), Bing, App Store hints (storefront 143468), iTunes Search (country=mx). Search Console filtered to Mexico read 2026-12-23, second pass (see Keyword research) |
 | Tier 1 pages | written (Sonnet, one writer per app page) and reviewed 2026-12-23, no native review yet: home, apps hub, 26 app pages (Goful unlisted), 26 support pages, 26 privacy policies + Clippet terms, about, support hub, transparency (+ `_data/i18n_transparency/es-mx.yml`), llms.txt, llms-full.txt, 26 OG cards. Home, hub, app pages, about and support hub had a blind back-translation check |
 | Tier 2 pages | written (Sonnet, one writer per page) and reviewed 2026-12-23, no native review yet: 6 guides, 3 local-only guides (limitar-tiempo-de-pantalla-iphone, como-poner-cuenta-regresiva-en-iphone, app-calendario-de-turnos), 4 audience pages, both hubs, 13 llms.txt lines. for/indie-ios-developers English-only by choice. Tier 2 complete |
-| Tier 3 pages | written (Sonnet, three to five pages per writer) and reviewed 2026-12-23, no native review yet: hub and 24 comparisons in batch 1 (24), incl. 7 Mexico-only: alternativa-a-monefy, alternativa-a-mobills, alternativa-a-spendee, alternativa-a-wallet-budgetbakers, alternativa-a-splid, alternativa-a-duolingo-ajedrez, alternativa-a-freeletics. More batches follow |
+| Tier 3 pages | written (Sonnet, three to five pages per writer) and reviewed 2026-12-23, no native review yet: hub and 45 comparisons in batches 1 to 2 (24, 21), incl. 13 Mexico-only: alternativa-a-monefy, alternativa-a-mobills, alternativa-a-spendee, alternativa-a-wallet-budgetbakers, alternativa-a-splid, alternativa-a-duolingo-ajedrez, alternativa-a-freeletics, alternativa-a-sleep-cycle, alternativa-a-shuteye, alternativa-a-stresswatch, alternativa-a-supershift, alternativa-a-shifter, alternativa-a-appblock. More batches follow |
 | Tier 4 | not started: the blog links to English |
 | Live | yes, `live: true` since 2026-12-23 (Tier 1; 81 indexable URLs, 96 with Tier 2, Goful's 3 pages unlisted) |
 | Native review | none (NATIVE REVIEWER: none). Every page is logged as "no native review yet" |
@@ -250,6 +250,27 @@ pages (`~/Downloads/githubcode/tools-translation/es-mx/tier3/`).
 | alternatives/jefit | GymLogger X | `jefit en español` | `jefit es gratis`, `jefit precio`, `jefit opiniones` |
 | alternatives/stronglifts-5x5 | GymLogger X | `stronglifts 5x5 español` | `stronglifts 5x5 que es`, `stronglifts 5x5`, `stronglifts 5x5 app` |
 | alternatives/alpha-progression | GymLogger X | `alpha progression opiniones` | `alpha progression gratis`, `alpha progression`, `alpha progression app` |
+| alternatives/whoop | Observa | `alternativa a whoop` | `mejor alternativa a whoop`, `alternativa a pulsera whoop`, `whoop sin suscripción` |
+| alternatives/oura | Observa | `alternativa a oura ring` | `oura ring alternativas`, `oura ring sin suscripción`, `oura ring o apple watch` |
+| alternatives/bevel | Observa | `bevel app qué es` | `bevel app es gratis`, `bevel app precio`, `bevel app iphone` |
+| alternatives/autosleep | Observa | `autosleep apple watch` | `autosleep app`, `autosleep iphone`, `auto sleep en español` |
+| alternatives/welltory | Observa | `welltory es gratis` | `welltory precio`, `welltory es de pago`, `welltory en español` |
+| alternatives/gentler-streak | Observa | `gentler streak app` | `qué es gentler streak`, `gentler streak gratis`, `gentler streak apple watch` |
+| alternatives/athlytic | Observa | `athlytic en español` | `athlytic precio`, `athlytic app`, `athlytic apple watch` |
+| alternatives/hrv4training | Observa | `hrv4training qué es` | `hrv4training cómo funciona`, `hrv4training precio`, `hrv4training apple watch` |
+| alternatives/alternativa-a-sleep-cycle* | Observa | `sleep cycle es gratis` | `sleep cycle cómo funciona`, `sleep cycle para qué sirve`, `sleep cycle qué es` |
+| alternatives/alternativa-a-shuteye* | Observa | `shuteye qué es` | `shuteye gratis`, `shuteye app opiniones`, `shuteye en español` |
+| alternatives/alternativa-a-stresswatch* | Observa | `stresswatch es gratis` | `qué es stresswatch`, `stresswatch precio`, `stresswatch opiniones` |
+| alternatives/rise-sleep-tracker | AfterShift | `rise app sueño` | `rise sleep tracker`, `alternativa a rise`, `rise deuda de sueño` |
+| alternatives/alternativa-a-supershift* | AfterShift | `supershift es gratis` | `supershift app`, `supershift pro`, `supershift qué es` |
+| alternatives/alternativa-a-shifter* | AfterShift | `shifter app` | `shifter app cómo funciona`, `shifter app gratis`, `shifter app qué es` |
+| alternatives/opal | EarnLock | `opal app es gratis` | `opal app precio`, `opal app para qué sirve`, `opal app cómo funciona` |
+| alternatives/forest | EarnLock | `forest app para qué sirve` | `forest app es gratis`, `forest app cómo funciona`, `forest app para estudiar` |
+| alternatives/one-sec | EarnLock | `one sec app` | `one sec app gratis`, `one sec app es segura`, `one sec app para qué sirve` |
+| alternatives/screenzen | EarnLock | `screenzen es seguro` | `screenzen es gratis`, `screenzen en español`, `screenzen opiniones` |
+| alternatives/jomo | EarnLock | `jomo app` | `jomo app iphone`, `jomo app blocker`, `jomo app cost` |
+| alternatives/brick | EarnLock | `brick app cómo funciona` | `brick app qué es`, `brick app`, `brick app iphone` |
+| alternatives/alternativa-a-appblock* | EarnLock | `appblock es gratis` | `appblock es seguro`, `appblock para iphone`, `appblock precio` |
 
 ## Screenshots
 
