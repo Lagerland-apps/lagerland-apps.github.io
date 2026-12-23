@@ -1,13 +1,13 @@
 # Reviewer brief: Portuguese (pt, Portugal) Tier 2, batch 1
 
-Never published. Repo root: `/Users/anttiaittamaa/Downloads/githubcode/lagerland-apps.github.io-main/`. You did not write
-the pages you review. Edit only the Portuguese files you were given. Scratch: `/private/tmp/claude-501/-Users-anttiaittamaa--claude-spares-spare-n8q8Hr/80c59503-7bb0-423d-955c-db00baf42c73/scratchpad/pt-t2/`.
+Never published. Repo root: `~/Downloads/githubcode/lagerland-apps.github.io-main/`. You did not write
+the pages you review. Edit only the Portuguese files you were given. Scratch: `<scratch>/pt-t2/`.
 
 ## Read
 
 `_i18n/pt-reviewer-brief.md` (the Tier 1 review procedure: follow its steps 1 to 6 on every page), `_i18n/pt-tier2-brief.md`
 (what the writers were told for Tier 2), `_i18n/pt.md`, `_i18n/pt-apple-terms.md`, the glossary sections of the apps named,
-and `/Users/anttiaittamaa/Downloads/githubcode/pt-tier2-research-2026-11-19.md` (queries and Portuguese store data).
+and `~/Downloads/githubcode/pt-tier2-research-2026-11-19.md` (queries and Portuguese store data).
 
 ## Tier 2 additions to the procedure
 
@@ -19,11 +19,11 @@ and `/Users/anttiaittamaa/Downloads/githubcode/pt-tier2-research-2026-11-19.md` 
    language facts for our apps from the glossary (never for Mockly); I-0349/I-0351/I-0352 handling described in the
    Tier 2 brief.
 3. **Competitor data**: every rating, price and store title must match the research file or a file saved in
-   `/private/tmp/claude-501/-Users-anttiaittamaa--claude-spares-spare-n8q8Hr/80c59503-7bb0-423d-955c-db00baf42c73/scratchpad/pt-t2/sources/competitors/` (open them). A number with no source: remove it. Prices with U+00A0 before €; «(App Store
+   `<scratch>/pt-t2/sources/competitors/` (open them). A number with no source: remove it. Prices with U+00A0 before €; «(App Store
    de Portugal, consultado a 19 de novembro de 2026)» once per page. Competitor arithmetic only where the English page
    does the same calculation (check the inputs and the rounding).
 4. **Local-only page** (pt/guides/limitar-tempo-de-ecra-iphone.html): no English twin, so the fact diff is against the sources
-   in `/private/tmp/claude-501/-Users-anttiaittamaa--claude-spares-spare-n8q8Hr/80c59503-7bb0-423d-955c-db00baf42c73/scratchpad/pt-t2/sources/limitar-tempo-de-ecra-iphone/`, claim by claim. Re-fetch the two Apple Portugal pages live
+   in `<scratch>/pt-t2/sources/limitar-tempo-de-ecra-iphone/`, claim by claim. Re-fetch the two Apple Portugal pages live
    (https://support.apple.com/pt-pt/guide/iphone/iphbfa595995/ios and https://support.apple.com/pt-pt/guide/iphone/iphb0c7313c9/ios)
    with curl and check every Apple label and step against the raw text (earlier reviews found invented Apple paths and
    reversed meanings). Check each competitor sentence against its saved lookup JSON `description`. EarnLock claims against

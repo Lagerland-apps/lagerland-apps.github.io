@@ -1,7 +1,7 @@
 # Writer brief: Portuguese (pt, Portugal) Tier 1 pages
 
 For the agents who write and review the Portuguese (Portugal) pages. Never published (`_i18n` is excluded from the build).
-Repo root: `/Users/anttiaittamaa/Downloads/githubcode/lagerland-apps.github.io-main/`.
+Repo root: `~/Downloads/githubcode/lagerland-apps.github.io-main/`.
 
 ## Read first (only what you need)
 
@@ -98,7 +98,7 @@ hand-written page becomes `"inLanguage": "pt-PT"` (the layouts emit `pt-PT` from
 - run `jekyll build`, `scripts/i18n.py map` or `stamp-last-updated.py` (the main session does, once per batch);
 - touch any file other than the one(s) you were given;
 - edit English, Spanish or any other language's pages (report English-side errors in your reply instead).
-- write scratch files inside the repo (use `/private/tmp/claude-501/-Users-anttiaittamaa--claude-spares-spare-BLVZAo/7d3b6123-9b41-4cdf-94cb-b2404972e5e2/scratchpad/`).
+- write scratch files inside the repo (use `<scratch>/`).
 
 You MAY run `python3 scripts/i18n.py check 2>&1 | grep -A3 "<your path>"` to see source-side errors for your file.
 

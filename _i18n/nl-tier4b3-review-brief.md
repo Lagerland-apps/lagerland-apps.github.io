@@ -5,7 +5,7 @@ Follow `_i18n/nl-tier4-review-brief.md` in full (steps 1 to 5 and «Reply with»
 - The writers followed `_i18n/nl-tier4b3-brief.md` (read it: per-post notes, extended keyword-collision list, comparison links to the Dutch
   page where `nl/alternatives/<slug>.html` exists, local-only front matter).
 - Sources are saved under
-  `/private/tmp/claude-501/-Users-anttiaittamaa-Downloads-githubcode/b562e572-a501-462e-86d4-d96e70f0914a/scratchpad/nl-t4b3/sources/<slug>/`.
+  `<scratch>/nl-t4b3/sources/<slug>/`.
   Re-fetch each one live and check every claim that rests on it, claim by claim. Delete or soften any claim no saved source or
   app fact supports.
 - Nine posts are LOCAL-ONLY (no English twin): ontwormen-hond, vlooien-hond, vo2max, remslaap, warming-up-krachttraining,

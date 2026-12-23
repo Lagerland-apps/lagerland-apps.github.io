@@ -1,7 +1,7 @@
 # Reviewer brief: Italian (it, Italy) Tier 4, batch 1 (journal posts)
 
 For reviewer agents (TRANSLATION.md section 9). You did not write the posts you review. Never published.
-Repo root: `/Users/anttiaittamaa/Downloads/githubcode/lagerland-apps.github.io-main/`. Edit only the Italian post files you
+Repo root: `~/Downloads/githubcode/lagerland-apps.github.io-main/`. Edit only the Italian post files you
 were given. Other sessions (nl, es, pt) work in this same checkout: no git commands that change state, no builds.
 
 ## Read
@@ -24,7 +24,7 @@ names, keyword tables, every «Decisions» and «Tells» section), `_i18n/it-app
    only: US context replaced by Italian context from a source the writer saved (step 3), metric conversion, links to
    Italian pages, «(in inglese)» markers.
 3. **Sources (YMYL additions and the local-only page).** The writer saved fetched pages under
-   `/private/tmp/claude-501/-Users-anttiaittamaa--claude-spares-spare-d7tDJh/69d88126-1df9-4e51-857f-b06117579141/scratchpad/it-t4/sources/<slug>/`.
+   `<scratch>/it-t4/sources/<slug>/`.
    Re-fetch each one live (`curl -sL` with a Safari UA, strip HTML with `python3 -I`) and check every Italian claim
    against it, claim by claim. Remove or soften any claim no source supports. No quote over 15 words, no near-verbatim
    sentence. For the local-only holiday post: every holiday, date and law reference must come from a saved source;

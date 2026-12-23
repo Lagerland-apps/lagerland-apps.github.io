@@ -1,7 +1,7 @@
 # Writer brief: German (de, Germany) Tier 3, batch 4 (comparison pages), 2026-11-19
 
 Never published (`_i18n` is excluded from the build). Repo root:
-`/Users/anttiaittamaa/Downloads/githubcode/lagerland-apps.github.io-main/`.
+`~/Downloads/githubcode/lagerland-apps.github.io-main/`.
 
 German is live; 35 German comparisons already exist under `de/alternatives/`. They are reviewed and are your
 best model for German wording, structure and Liquid. You write ONE page.
@@ -20,11 +20,11 @@ best model for German wording, structure and Liquid. You write ONE page.
    tables, cards, how tokens and `l.html` links are written, the „Stand“ line on competitor prices). Where a
    French/Spanish/Portuguese page with your slug exists, look at it ONLY to see how that session replaced US
    competitor data with its own store's data. Never translate from it.
-7. `/Users/anttiaittamaa/Downloads/githubcode/de-tier3-store-2026-11-19.md`: the competitor in the GERMAN App Store,
+7. `~/Downloads/githubcode/de-tier3-store-2026-11-19.md`: the competitor in the GERMAN App Store,
    checked today (German store name, German ratings, languages, devices, IAP rows in euro, full German description).
 8. Your app's blueprint, claims register §10 only (never §8 non-claims or §9 hidden items). Paths are in
-   `/Users/anttiaittamaa/Downloads/githubcode/.agents/product-marketing.md` (section 2 table).
-9. `/Users/anttiaittamaa/Downloads/githubcode/ISSUES.md` items I-0380, I-0142, I-0157 (known English-side errors on
+   `~/Downloads/githubcode/.agents/product-marketing.md` (section 2 table).
+9. `~/Downloads/githubcode/ISSUES.md` items I-0380, I-0142, I-0157 (known English-side errors on
    the Jefit and StrongLifts pages: undated US prices and loose claims). Don't copy those errors into German.
 
 ## Pages in this batch
@@ -132,7 +132,7 @@ must not share a seo.title pattern: vary the angle after the colon.
 - FAQ: four to six questions people ask (kostenlos?, Splid oder Splitwise?, Splid oder Tricount?, Konto nötig?,
   German UI?), answered only from the store file and our facts.
 - Save any extra page you fetch into
-  `/private/tmp/claude-501/-Users-anttiaittamaa--claude-spares-spare-rdt3ut/a3aafb6b-92be-4766-b02a-e38d08a951a3/scratchpad/de-t3/sources/splid/`.
+  `<scratch>/de-t3/sources/splid/`.
 
 ## Lessons from earlier reviews (most common must-fix items)
 

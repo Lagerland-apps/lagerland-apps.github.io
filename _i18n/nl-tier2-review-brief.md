@@ -1,14 +1,14 @@
 # Reviewer brief: Dutch (nl, Netherlands) Tier 2, batch 1
 
-Never published. Repo root: `/Users/anttiaittamaa/Downloads/githubcode/lagerland-apps.github.io-main/`. You did not write
+Never published. Repo root: `~/Downloads/githubcode/lagerland-apps.github.io-main/`. You did not write
 the pages you review. Edit only the Dutch files you were given. Scratch (below `$S`):
-`/private/tmp/claude-501/-Users-anttiaittamaa--claude-spares-spare-MVirY8/10bb35b8-de8b-405d-996b-c7615d2e76fa/scratchpad/nl-t2/`.
+`<scratch>/nl-t2/`.
 
 ## Read
 
 `_i18n/nl-reviewer-brief.md` (the Tier 1 review procedure: follow its steps 1 to 7 on every page), `_i18n/nl-tier2-brief.md`
 (what the writers were told for Tier 2), `_i18n/nl.md`, `_i18n/nl-apple-terms.md`, the glossary sections of the apps named,
-`/Users/anttiaittamaa/Downloads/githubcode/nl-tier2-research-2026-11-19.md` (queries and Dutch store data), `$S/iap-nl.txt`
+`~/Downloads/githubcode/nl-tier2-research-2026-11-19.md` (queries and Dutch store data), `$S/iap-nl.txt`
 (Dutch in-app rows) and `$S/writer-notes.md` (points the writers raised).
 
 ## Tier 2 additions to the procedure

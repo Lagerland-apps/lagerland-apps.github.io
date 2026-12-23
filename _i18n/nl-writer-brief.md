@@ -1,7 +1,7 @@
 # Writer brief: Dutch (nl, Netherlands) Tier 1 pages
 
 For the agents who write the Dutch pages. Never published (`_i18n` is excluded from the build).
-Repo root: `/Users/anttiaittamaa/Downloads/githubcode/lagerland-apps.github.io-main/`.
+Repo root: `~/Downloads/githubcode/lagerland-apps.github.io-main/`.
 
 ## Read first (only what you need)
 
@@ -100,7 +100,7 @@ hand-written page becomes `"inLanguage": "nl"`. Unlisted Clippet pages keep the 
 - touch any file other than the one(s) you were given;
 - edit English, Italian or any other language's pages (report English-side errors in your reply instead);
 - `git add`, commit or run any git command that writes;
-- write scratch files inside the repo (use `/private/tmp/claude-501/-Users-anttiaittamaa--claude-spares-spare-sfRxDf/a0f20936-3297-4b44-a744-abd8a39f3d0e/scratchpad/`).
+- write scratch files inside the repo (use `<scratch>/`).
 
 You MAY run `python3 scripts/i18n.py check 2>&1 | grep -A3 "<your path>"` to see source-side errors for your file.
 

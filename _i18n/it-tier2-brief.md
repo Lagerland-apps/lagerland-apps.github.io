@@ -1,7 +1,7 @@
 # Writer brief: Italian (it, Italy) Tier 2, batch 1 (guides and audience pages)
 
 Never published (`_i18n` is excluded from the build). Repo root:
-`/Users/anttiaittamaa/Downloads/githubcode/lagerland-apps.github.io-main/`.
+`~/Downloads/githubcode/lagerland-apps.github.io-main/`.
 
 **Read `_i18n/it-writer-brief.md` first and follow all of it.** This file adds what is different for Tier 2.
 Where the two disagree, this file wins.
@@ -13,7 +13,7 @@ Where the two disagree, this file wins.
   JSON-LD skeleton, card and table markup, how links and tokens are written). Those writers replaced US-only context
   (US prices, US ratings) with their own market's data; you do the same with ITALY data. Never translate from French or
   Spanish.
-- `/Users/anttiaittamaa/Downloads/githubcode/it-tier2-research-2026-11-19.md`: your page's row (Italian primary and
+- `~/Downloads/githubcode/it-tier2-research-2026-11-19.md`: your page's row (Italian primary and
   secondary queries, demand) and the Italian App Store data at the bottom (which competitors are sold in Italy, their
   Italian store names, Italian rating counts, whether the listing is in Italian).
 - `_i18n/it.md` (sheet), `_i18n/it-apple-terms.md`, `_i18n/it-glossary.md` (the sections of the apps your page names).
@@ -104,7 +104,7 @@ from it-glossary.md.
 Both: front matter `local_only: true`, NO `ref`, NO `translated_from`, the permalink below, `last_updated: 2026-11-19`,
 full `seo`, `quick_answer`, faq in JSON-LD + visible, `datePublished` 2026-11-19. Short quotes only (under 15 words),
 paraphrase the rest. Save every page you fetch for facts into
-`/private/tmp/claude-501/-Users-anttiaittamaa--claude-spares-spare-Dg10Mu/74a2811e-d61b-4f13-9e3c-097376f519cd/scratchpad/it-t2/sources/<slug>/`
+`<scratch>/it-t2/sources/<slug>/`
 (one file per source, named by app or Apple page) so the reviewer can check claim by claim.
 
 ### `it/guides/limitare-tempo-di-utilizzo-iphone.html`, permalink `/it/guides/limitare-tempo-di-utilizzo-iphone/`
@@ -194,7 +194,7 @@ pages only with `curl -sL` (without `-L` you save an empty 301 stub). Every € 
 - Bill tracker: Rocket Money, Truebill (now Rocket Money), Monarch and Copilot are not sold in Italy. Rewrite the comparison
   around the bank-linked apps people in Italy use, Wallet by BudgetBakers, Spendee and Toshl Finanze, using ONLY what
   each one's own Italian App Store description says (saved in
-  `/private/tmp/claude-501/-Users-anttiaittamaa--claude-spares-spare-Dg10Mu/74a2811e-d61b-4f13-9e3c-097376f519cd/scratchpad/it-t2/sources/bill-tracker/<name>.json`,
+  `<scratch>/it-t2/sources/bill-tracker/<name>.json`,
   field `description`; re-fetch if you need more and save it there). Keep the English page's general points about bank
   aggregation only where they do not name a US company or a US rule; drop Plaid, US banks and US law. Structural models:
   `fr/guides/bill-tracker-without-bank-connection.html` (rewritten around Bankin' and Linxo) and

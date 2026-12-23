@@ -1,11 +1,11 @@
 # Writer brief: Dutch (nl, Netherlands) Tier 3, batch 1 (comparison pages)
 
 Never published (`_i18n` is excluded from the build). Repo root:
-`/Users/anttiaittamaa/Downloads/githubcode/lagerland-apps.github.io-main/`.
+`~/Downloads/githubcode/lagerland-apps.github.io-main/`.
 
 **Read `_i18n/nl-writer-brief.md` first and follow all of it.** This file adds what is different for Tier 3.
 Where the two disagree, this file wins. Scratch folder for notes and anything you fetch (never write scratch files in
-the repo): `/private/tmp/claude-501/-Users-anttiaittamaa--claude-spares-spare-UxGsub/f5e34407-a458-4d5c-863d-92d8a8cb7431/scratchpad/nl-t3/`
+the repo): `<scratch>/nl-t3/`
 (below: `$S`).
 
 ## Your inputs
@@ -17,10 +17,10 @@ the repo): `/private/tmp/claude-501/-Users-anttiaittamaa--claude-spares-spare-Ux
   competitor data was replaced with one store's data, how known English-side errors were handled). The Italian page is
   reviewed and already avoids the English-side errors listed in ISSUES.md for these pages; follow its choices where they
   concern facts. Never translate from Italian; watch for Italian structures leaking in.
-- `/Users/anttiaittamaa/Downloads/githubcode/nl-tier3-research-2026-11-19.md`: your page's row (Dutch primary query and
+- `~/Downloads/githubcode/nl-tier3-research-2026-11-19.md`: your page's row (Dutch primary query and
   the Dutch suggest phrasings that show demand). Your `seo.keywords` come only from that row, `_i18n/nl-keywords.md`
   or the research file's evidence column.
-- `/Users/anttiaittamaa/Downloads/githubcode/nl-tier3-store-2026-11-19.md`: the competitor in the DUTCH App Store,
+- `~/Downloads/githubcode/nl-tier3-store-2026-11-19.md`: the competitor in the DUTCH App Store,
   checked today (Dutch store name, Dutch ratings, languages, in-app rows in euro, full Dutch description; Oura's EU web
   price).
 - `_i18n/nl.md` (sheet: register je, typography, glossary, ALL of «Tells to cut»), `_i18n/nl-apple-terms.md`,
@@ -221,8 +221,8 @@ these notes to `$S/notes/<slug>.md` for the reviewer.
 ## Batch 2 (2026-11-19)
 
 Same rules as batch 1, with these differences. Research rows: «Batch 2» at the bottom of the research file. Store and web
-data: `/Users/anttiaittamaa/Downloads/githubcode/nl-tier3-store-batch2-2026-11-19.md`. Scratch folder for notes:
-`/private/tmp/claude-501/-Users-anttiaittamaa-Downloads-githubcode/f5e34407-a458-4d5c-863d-92d8a8cb7431/scratchpad/nl-t3b2/`
+data: `~/Downloads/githubcode/nl-tier3-store-batch2-2026-11-19.md`. Scratch folder for notes:
+`<scratch>/nl-t3b2/`
 (write your notes to `notes/<slug>.md` there). The batch 1 Dutch pages in `nl/alternatives/` are reviewed and live: read one
 or two for tone and the Netherlands-data patterns (rating sentence, check-date line, «Transparantie:» disclosure), and reuse
 their wording where it fits. Read the «From the Tier 3 reviews» tells in `_i18n/nl.md`: they come from batch 1.
@@ -302,8 +302,8 @@ iphone` (screen-time guide).
 ## Batch 3 (2026-11-19)
 
 Same rules as batches 1 and 2. Research rows: «Batch 3» in the research file. Store and web data:
-`/Users/anttiaittamaa/Downloads/githubcode/nl-tier3-store-batch3-2026-11-19.md`. Scratch for notes:
-`/private/tmp/claude-501/-Users-anttiaittamaa-Downloads-githubcode/f5e34407-a458-4d5c-863d-92d8a8cb7431/scratchpad/nl-t3b3/notes/<slug>.md`.
+`~/Downloads/githubcode/nl-tier3-store-batch3-2026-11-19.md`. Scratch for notes:
+`<scratch>/nl-t3b3/notes/<slug>.md`.
 Twenty reviewed Dutch comparisons are live in `nl/alternatives/`: read two or three for tone and patterns (forest and opal for
 EarnLock, pdf-expert and handbrake for MediaKit), and read every «From the Tier 3 reviews» tell in `_i18n/nl.md` (batches 1 and 2).
 
@@ -361,9 +361,9 @@ reused). Collisions to avoid as primary or in seo.title: `apps blokkeren iphone`
 ## Batch 4 (2026-11-19): the must-have comparisons left
 
 Same rules as batches 1 to 3. Research rows: «Batch 4» at the bottom of the research file. Store data:
-`/Users/anttiaittamaa/Downloads/githubcode/nl-tier3-store-batch4-2026-11-19.md` (Dutch name, ratings, languages, in-app rows,
+`~/Downloads/githubcode/nl-tier3-store-batch4-2026-11-19.md` (Dutch name, ratings, languages, in-app rows,
 full Dutch description). Scratch for notes:
-`/private/tmp/claude-501/-Users-anttiaittamaa--claude-spares-spare-9yVUda/ece2d429-efbb-49e4-9722-d366e374c50a/scratchpad/nl-t3b4/notes/<slug>.md`.
+`<scratch>/nl-t3b4/notes/<slug>.md`.
 Thirty reviewed Dutch comparisons are in `nl/alternatives/`: read two or three for tone and the Netherlands-data patterns
 (observa: autosleep, bevel; gymlogger-x: strong-workout-app, fitbod; mediakit: documents-by-readdle, handbrake; earnlock: one-sec;
 millrace: two-dots; rightsplit: tricount; allpaid: dyme-alternatief), and read EVERY «From the Tier 3 reviews» tell in `_i18n/nl.md`.

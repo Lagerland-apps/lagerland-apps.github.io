@@ -1,7 +1,7 @@
 # Reviewer brief: Italian (it, Italy) Tier 1 pages
 
 For the reviewer agents (TRANSLATION.md section 9). You did not write the pages you review. Never published.
-Repo root: `/Users/anttiaittamaa/Downloads/githubcode/lagerland-apps.github.io-main/`. Edit only the Italian files
+Repo root: `~/Downloads/githubcode/lagerland-apps.github.io-main/`. Edit only the Italian files
 you were given (other sessions work on Spanish and Portuguese in this checkout).
 
 ## Read

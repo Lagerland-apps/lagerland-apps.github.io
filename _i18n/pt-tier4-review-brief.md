@@ -1,7 +1,7 @@
 # Reviewer brief: Portuguese (pt, Portugal) Tier 4, batch 1 (journal posts)
 
 For reviewer agents (TRANSLATION.md section 9). You did not write the posts you review. Never published.
-Repo root: `/Users/anttiaittamaa/Downloads/githubcode/lagerland-apps.github.io-main/`. Edit only the Portuguese files you
+Repo root: `~/Downloads/githubcode/lagerland-apps.github.io-main/`. Edit only the Portuguese files you
 were given. Other sessions (nl, es, it) work in this same checkout: no git commands that change state, no builds.
 
 ## Read
@@ -26,7 +26,7 @@ items), `_i18n/pt-apple-terms.md`, your apps' sections of `_i18n/pt-glossary.md`
    changes only: US context replaced by Portugal context from a source the writer saved (step 3), metric conversion,
    «App Store de Portugal», links to Portuguese pages, «(em inglês)» markers.
 3. **Sources (YMYL additions, Portugal replacements and the local-only post).** The writer saved fetched pages under
-   `/private/tmp/claude-501/-Users-anttiaittamaa--claude-spares-spare-NWyIpj/dc12c9e7-7c3a-4bcf-a153-f479639bd3fa/scratchpad/pt-t4/sources/<slug>/`.
+   `<scratch>/pt-t4/sources/<slug>/`.
    Re-fetch each one live (`curl -sL`, strip HTML with `python3 -I`) and check every Portugal claim against it, claim by
    claim. Remove or soften any claim no source supports. Check that no quote is over 15 words and no sentence is a
    near-verbatim copy. For the local-only post every fact must come from a saved source or MediaKit's facts.

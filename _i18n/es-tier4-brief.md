@@ -1,7 +1,7 @@
 # Writer brief: Spanish (es, Spain) Tier 4, batch 1 (journal posts)
 
 Never published (`_i18n` is excluded from the build). Repo root:
-`/Users/anttiaittamaa/Downloads/githubcode/lagerland-apps.github.io-main/`.
+`~/Downloads/githubcode/lagerland-apps.github.io-main/`.
 
 **Read `_i18n/es-writer-brief.md` first and follow all of it.** This file adds what is different for journal posts.
 Where the two disagree, this file wins. Also read TRANSLATION.md 6.5 (journal posts) and 6.7 (local-only pages).
@@ -12,7 +12,7 @@ Where the two disagree, this file wins. Also read TRANSLATION.md 6.5 (journal po
 - The French post `fr/journal/<slug>/index.md`: structural template only (front-matter key set, how tables, source
   links, English-only links and the app section are written, read_time format). Never translate from French. The
   French writers replaced France-only context; you do the same for SPAIN, never copying French sources.
-- `/Users/anttiaittamaa/Downloads/githubcode/es-tier4-research-2026-11-19.md`: your post's row (primary query, demand,
+- `~/Downloads/githubcode/es-tier4-research-2026-11-19.md`: your post's row (primary query, demand,
   localization notes).
 - `_i18n/es.md` (sheet: register tú, typography, glossary table, tier names, tells to cut, every «Decisions» section),
   `_i18n/es-apple-terms.md`, the sections of `_i18n/es-glossary.md` for the apps your post names.
@@ -87,7 +87,7 @@ copy it). Never `lang`. The English `date` appears nowhere on the page.
 ## Sources (YMYL Spain additions and the local-only page)
 
 Save every page you fetch for a fact into
-`/private/tmp/claude-501/-Users-anttiaittamaa--claude-spares-spare-QSBGdz/ae3f3811-617e-4206-99a4-9a9124fc8c81/scratchpad/es-t4/sources/<slug>/`
+`<scratch>/es-t4/sources/<slug>/`
 (one text file per source, named after the source, with its URL on the first line) so the reviewer can check claim by
 claim. Fetch with `curl -sL` and strip HTML with `python3 -I`. Short quotes only (under 15 words), paraphrase the rest.
 
@@ -170,7 +170,7 @@ or app pages (the main session wires them). Other sessions (nl, fr, de, it, pt) 
 
 Same rules as batch 1, plus the lessons in the sheet's «Found in the Tier 4 batch 1 reviews» and «Decisions from Tier 4 batch 1» (read
 both: they are the most common fixes). Research rows: «Batch 2 shortlist» in the research file. Sources folder:
-`/private/tmp/claude-501/-Users-anttiaittamaa--claude-spares-spare-QSBGdz/ae3f3811-617e-4206-99a4-9a9124fc8c81/scratchpad/es-t4/sources/<slug>/`.
+`<scratch>/es-t4/sources/<slug>/`.
 
 Spanish pages that exist now (link them, never the English, where the sentence fits): the ten batch-1 posts
 (`ls es/journal`), the guides (`ls es/guides`), the comparisons (`ls es/alternatives`), the audience pages (`ls es/for`), the app pages,
@@ -211,7 +211,7 @@ never copy French facts or French sources.
 Same rules as batches 1 and 2. Read the sheet's «Decisions from Tier 4 batch 1» and «batch 2» and every «Found in the Tier 4 … reviews» list
 before writing: they are the most common fixes (hedges, near-verbatim copying, writer conclusions, keyword collisions, «X lo explica» link
 shapes, indefinido for recent past, gendered words). Research rows: «Batch 3 shortlist» in the research file. Sources folder as before:
-`/private/tmp/claude-501/-Users-anttiaittamaa--claude-spares-spare-QSBGdz/ae3f3811-617e-4206-99a4-9a9124fc8c81/scratchpad/es-t4/sources/<slug>/`.
+`<scratch>/es-t4/sources/<slug>/`.
 Check every keyword in Google suggest (hl=es, gl=es) before shipping it.
 
 Spanish pages that exist now: `ls es/journal es/guides es/alternatives es/for`, the app pages, plus these batch-3 posts:

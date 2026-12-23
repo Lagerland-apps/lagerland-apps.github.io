@@ -1,16 +1,16 @@
 # Writer brief: Portuguese (pt, Portugal) Tier 3, batch 4 (the must-have comparisons left)
 
 Batch 4 reuses the batch 1 to 3 brief with these changes: the pages table, the store file
-(`/Users/anttiaittamaa/Downloads/githubcode/pt-tier3-store-batch4-2026-11-19.md`), the collisions and the review lessons at
+(`~/Downloads/githubcode/pt-tier3-store-batch4-2026-11-19.md`), the collisions and the review lessons at
 the end (now including batch 3). Where this header and the rest disagree, this header wins.
 
 Never published (`_i18n` is excluded from the build). Repo root:
-`/Users/anttiaittamaa/Downloads/githubcode/lagerland-apps.github.io-main/`.
+`~/Downloads/githubcode/lagerland-apps.github.io-main/`.
 
 **Read `_i18n/pt-writer-brief.md` first and follow all of it** (except its scratch path: use the one below). This file
 adds what is different for Tier 3. Where the two disagree, this file wins.
 
-Scratch folder for anything you save: `/private/tmp/claude-501/-Users-anttiaittamaa--claude-spares-spare-SuqGrw/ac5625c2-89a4-434e-865e-fa71b5eeaae2/scratchpad/pt-t3b4/`
+Scratch folder for anything you save: `<scratch>/pt-t3b4/`
 (never write scratch files in the repo).
 
 ## Your inputs
@@ -20,9 +20,9 @@ Scratch folder for anything you save: `/private/tmp/claude-501/-Users-anttiaitta
   skeleton, table and card markup, how links and tokens are written, how the Spanish writer replaced US competitor data
   with Spain data). Never translate from Spanish; write from English. Watch for Spanish leaking in («Comparativas»,
   «suscripción», «valoraciones», «frente a», «ficha» for a card, «caráter»).
-- `/Users/anttiaittamaa/Downloads/githubcode/pt-tier3-research-2026-11-19.md`: your page's row (Portuguese primary
+- `~/Downloads/githubcode/pt-tier3-research-2026-11-19.md`: your page's row (Portuguese primary
   query, the Portuguese suggest phrasings that show demand).
-- `/Users/anttiaittamaa/Downloads/githubcode/pt-tier3-store-batch4-2026-11-19.md`: the competitor in the PORTUGUESE App
+- `~/Downloads/githubcode/pt-tier3-store-batch4-2026-11-19.md`: the competitor in the PORTUGUESE App
   Store, checked today (Portuguese store name, Portuguese ratings, languages, IAP rows in euro, full store description).
 - `_i18n/pt.md` (sheet: register, typography, glossary, tells to cut, ALL of it), `_i18n/pt-apple-terms.md`,
   `_i18n/pt-glossary.md` (your app's section), `_i18n/pt-keywords.md` (your app's section), and the Portuguese app page
@@ -149,7 +149,7 @@ Batch-specific facts:
 
 - Never cite a US listing or US data on a Portuguese page: privacy labels, Family Sharing, devices and prices come from the
   Portuguese store file (raw product pages are saved in
-  `/private/tmp/claude-501/-Users-anttiaittamaa--claude-spares-spare-SuqGrw/ac5625c2-89a4-434e-865e-fa71b5eeaae2/scratchpad/pt-t3b4/research/page-<slug>-<id>.html`;
+  `<scratch>/pt-t3b4/research/page-<slug>-<id>.html`;
   grep them for «Privacidade da app», «Partilha com a família», «Compatibilidade»). What the English page says about how the
   product works may stay, without a «US listing» attribution.
 - «IAP rows: none shown» means no rows were rendered: never write «sem compras integradas» from it.

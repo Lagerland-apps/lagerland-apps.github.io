@@ -1,7 +1,7 @@
 # Reviewer brief: Spanish (es, Spain) Tier 4, batch 1 (journal posts)
 
 For reviewer agents (TRANSLATION.md section 9). You did not write the posts you review. Never published.
-Repo root: `/Users/anttiaittamaa/Downloads/githubcode/lagerland-apps.github.io-main/`. Edit only the Spanish files you
+Repo root: `~/Downloads/githubcode/lagerland-apps.github.io-main/`. Edit only the Spanish files you
 were given. Other sessions (nl, fr, de, it, pt) work in this same checkout: no git commands that change state, no builds.
 
 ## Read
@@ -24,7 +24,7 @@ sections of `_i18n/es-glossary.md`, TRANSLATION.md 6.5, 6.7, 7.2, 8, 9.
    Allowed changes only: US context replaced by Spain context from a source the writer saved (step 3), metric
    conversion, «App Store de España», links to Spanish pages, «(en inglés)» markers.
 3. **Sources (YMYL additions and the local-only page).** The writer saved fetched pages under
-   `/private/tmp/claude-501/-Users-anttiaittamaa--claude-spares-spare-QSBGdz/ae3f3811-617e-4206-99a4-9a9124fc8c81/scratchpad/es-t4/sources/<slug>/`.
+   `<scratch>/es-t4/sources/<slug>/`.
    Re-fetch each one live (`curl -sL`, strip HTML with `python3 -I`) and check every Spain claim against it, claim by
    claim. Remove or soften any claim no source supports. Check that no quote is over 15 words and no sentence is a
    near-verbatim copy. For the local-only page every fact must come from a saved source, the two English posts it

@@ -1,7 +1,7 @@
 # Writer brief: Spanish (es, Spain) Tier 2, batch 1 (guides and audience pages)
 
 Never published (`_i18n` is excluded from the build). Repo root:
-`/Users/anttiaittamaa/Downloads/githubcode/lagerland-apps.github.io-main/`.
+`~/Downloads/githubcode/lagerland-apps.github.io-main/`.
 
 **Read `_i18n/es-writer-brief.md` first and follow all of it.** This file adds what is different for Tier 2.
 Where the two disagree, this file wins.
@@ -12,7 +12,7 @@ Where the two disagree, this file wins.
 - The French page with the same path under `fr/`: structural template only (Liquid, JSON-LD skeleton, card and table
   markup, how links and tokens are written). The French writers already replaced US-only context (US prices, US
   ratings) with France data; you do the same with SPAIN data. Never translate from French.
-- `/Users/anttiaittamaa/Downloads/githubcode/es-tier2-research-2026-11-19.md`: your page's row (Spanish primary and
+- `~/Downloads/githubcode/es-tier2-research-2026-11-19.md`: your page's row (Spanish primary and
   secondary queries, demand) and the Spanish App Store data at the bottom (which competitors are sold in Spain, their
   Spanish store names, Spanish rating counts, Spanish in-app prices where fetched).
 - `_i18n/es.md` (sheet), `_i18n/es-apple-terms.md`, `_i18n/es-glossary.md` (the sections of the apps your page names).
@@ -99,7 +99,7 @@ VFC (SDNN) for Observa's HRV, sleep stages Despierto, REM, Esencial, Sueño prof
     EarnLock's prices only through `{P_MONTHLY@earnlock}`, `{P_YEARLY@earnlock}`, `{P_LIFETIME@earnlock}` as the French
     page does. Disclose that EarnLock is ours, as the French page does.
 - Save every page you fetch for facts into
-  `/private/tmp/claude-501/-Users-anttiaittamaa--claude-spares-spare-Pj9vQR/70be057c-fdb0-4a19-959a-48f6b17f7b81/scratchpad/es-t2/sources/limitar-tiempo-de-pantalla-iphone/`
+  `<scratch>/es-t2/sources/limitar-tiempo-de-pantalla-iphone/`
   (one file per source, named by app or Apple page) so the reviewer can check claim by claim.
 - Scope note as in the French page: these apps limit your own use; the guide does not cover parental controls.
 - Short quotes only (under 15 words), paraphrase the rest.
@@ -148,7 +148,7 @@ Same rules as batch 1. Research rows: the «Batch 2» section at the bottom of t
   «cuenta atrás», never «cuenta regresiva». If iOS itself has no countdown widget, say what the Apple page does show
   (for example the Calendar widget's upcoming events) only if the Apple page you fetched says so.
 - Sources for the bill tracker (Fintonic) and the countdown guide go in
-  `/private/tmp/claude-501/-Users-anttiaittamaa--claude-spares-spare-Pj9vQR/70be057c-fdb0-4a19-959a-48f6b17f7b81/scratchpad/es-t2/sources/<slug>/`.
+  `<scratch>/es-t2/sources/<slug>/`.
 - Blueprints: use only §10 (claims register); §8 lists non-claims and §9 hidden items, never sources.
 - Lessons from batch 1 reviews: type U+00A0 before % and € (no writer did); subjunctive where Spanish needs it; no
   gendered audience words («harto», «atrapado»); no raw keyword seo.titles without «de/para»; no «(2026)» or «guía honesta»

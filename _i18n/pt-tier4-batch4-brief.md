@@ -1,7 +1,7 @@
 # Writer brief: Portuguese (pt, Portugal) Tier 4, batch 4 (10 local-only posts)
 
 Never published (`_i18n` is excluded from the build). Repo root:
-`/Users/anttiaittamaa/Downloads/githubcode/lagerland-apps.github.io-main/`.
+`~/Downloads/githubcode/lagerland-apps.github.io-main/`.
 
 **Read `_i18n/pt-tier4-batch3-brief.md` first and follow all of it** (it points to the batch 2 brief, `_i18n/pt-tier4-brief.md`
 and `_i18n/pt-writer-brief.md`: read those too). Every rule there applies: the three rules, local-only front matter, sources,
@@ -36,9 +36,9 @@ iphone`; AfterShift keeps `como dormir de dia quem trabalha à noite`, `dívida 
 
 ## Sources folder
 
-`/private/tmp/claude-501/-Users-anttiaittamaa-Downloads-githubcode/dc12c9e7-7c3a-4bcf-a153-f479639bd3fa/scratchpad/pt-t4b4/sources/<slug>/`
+`<scratch>/pt-t4b4/sources/<slug>/`
 (this replaces the batch 3 path). PubMed via NCBI efetch; diariodarepublica.pt via pgdlisboa.pt; PDFs: the Swift PDFKit extractor
-at `/private/tmp/claude-501/-Users-anttiaittamaa-Downloads-githubcode/dc12c9e7-7c3a-4bcf-a153-f479639bd3fa/scratchpad/pt-t4b3/pdftxt`
+at `<scratch>/pt-t4b3/pdftxt`
 (usage: `pdftxt file.pdf > file.txt`). Models (structure only; never translate them, re-fetch every source): the es, it and fr
 posts named per row.
 

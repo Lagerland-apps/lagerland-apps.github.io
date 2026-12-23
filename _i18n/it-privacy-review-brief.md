@@ -1,7 +1,7 @@
 # Writer and reviewer brief: Italian privacy policies and terms (it, Italy)
 
 For the agents who write and review the Italian privacy pages. Never published. Repo:
-`/Users/anttiaittamaa/Downloads/githubcode/lagerland-apps.github.io-main/`. Edit only the Italian files you were given
+`~/Downloads/githubcode/lagerland-apps.github.io-main/`. Edit only the Italian files you were given
 (other sessions work on Spanish and Portuguese in this checkout).
 
 Read `_i18n/it-writer-brief.md` (general rules), `_i18n/it.md`, `_i18n/it-apple-terms.md`, TRANSLATION.md 6.2.

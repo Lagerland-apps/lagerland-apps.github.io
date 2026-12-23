@@ -1,7 +1,7 @@
 # Writer brief: Dutch (nl, Netherlands) Tier 4, batch 2 (journal posts)
 
 Never published (`_i18n` is excluded from the build). Repo root:
-`/Users/anttiaittamaa/Downloads/githubcode/lagerland-apps.github.io-main/`.
+`~/Downloads/githubcode/lagerland-apps.github.io-main/`.
 
 **Read `_i18n/nl-tier4-brief.md` first (everything above its «Per-post notes» heading) and follow it**, and through it
 `_i18n/nl-writer-brief.md`. This file replaces only the parts listed here. Batch 1 is live; read one reviewed batch 1 post
@@ -10,10 +10,10 @@ Never published (`_i18n` is excluded from the build). Repo root:
 
 ## What changes for batch 2
 
-- **Research file:** `/Users/anttiaittamaa/Downloads/githubcode/nl-tier4-research-2026-11-19.md`, section «Batch 2» and its raw
+- **Research file:** `~/Downloads/githubcode/nl-tier4-research-2026-11-19.md`, section «Batch 2» and its raw
   list (keywords only from there, from the batch 1 raw list, `_i18n/nl.md` or `_i18n/nl-keywords.md`).
 - **Sources folder:** save every fetched page into
-  `/private/tmp/claude-501/-Users-anttiaittamaa-Downloads-githubcode/b562e572-a501-462e-86d4-d96e70f0914a/scratchpad/nl-t4b2/sources/<slug>/`
+  `<scratch>/nl-t4b2/sources/<slug>/`
   (one text file per source, URL on the first line). Fetch with `curl -sL`, strip HTML with `python3 -I`. A page you could not
   fetch is not a source. Short quotes only (under 15 words); no near-verbatim paraphrase of Apple or government sentences.
 - **Templates:** the translated posts use the German twin `de/journal/<slug>/index.md` (and the pt/es/fr/it twin where one exists)

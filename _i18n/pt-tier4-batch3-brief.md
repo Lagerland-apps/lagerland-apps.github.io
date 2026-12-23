@@ -1,7 +1,7 @@
 # Writer brief: Portuguese (pt, Portugal) Tier 4, batch 3 (3 translations, 7 local-only posts)
 
 Never published (`_i18n` is excluded from the build). Repo root:
-`/Users/anttiaittamaa/Downloads/githubcode/lagerland-apps.github.io-main/`.
+`~/Downloads/githubcode/lagerland-apps.github.io-main/`.
 
 **Read `_i18n/pt-tier4-batch2-brief.md` first and follow all of it** (it points to `_i18n/pt-tier4-brief.md` and
 `_i18n/pt-writer-brief.md`: read those too). Its three rules, local-only front matter, sources rules, Do NOT and Reply with all
@@ -46,7 +46,7 @@ keeps `gorjeta nos estados unidos`.
 
 ## Sources folder
 
-`/private/tmp/claude-501/-Users-anttiaittamaa-Downloads-githubcode/dc12c9e7-7c3a-4bcf-a153-f479639bd3fa/scratchpad/pt-t4b3/sources/<slug>/`
+`<scratch>/pt-t4b3/sources/<slug>/`
 (this replaces the batch 2 path). PubMed web pages block curl: use NCBI efetch
 (`https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=<PMID>&rettype=abstract&retmode=text`) or the PMC page.
 diariodarepublica.pt returns an empty app shell to curl: pgdlisboa.pt carries consolidated law text.

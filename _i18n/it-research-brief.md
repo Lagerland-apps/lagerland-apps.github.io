@@ -1,7 +1,7 @@
 # Research brief: Italian (it, Italy) setup, 2026-11-19
 
 For the research agents of the Italian launch. Never published (`_i18n` is excluded from the build).
-Repo: `/Users/anttiaittamaa/Downloads/githubcode/lagerland-apps.github.io-main/`.
+Repo: `~/Downloads/githubcode/lagerland-apps.github.io-main/`.
 
 Market: Italy. Folder `/it/`, `<html lang="it">`, hreflang `it`, og:locale `it_IT`, territory ITA, currency EUR.
 Register default (TRANSLATION.md 13): **tu**. Checked 2026-11-19: the Italian App Store prints `9,99 €` (U+00A0 before €)

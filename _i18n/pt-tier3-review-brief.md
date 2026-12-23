@@ -1,15 +1,15 @@
 # Reviewer brief: Portuguese (pt, Portugal) Tier 3, batch 1 (comparison pages)
 
-Never published. Repo root: `/Users/anttiaittamaa/Downloads/githubcode/lagerland-apps.github.io-main/`. You did not write
+Never published. Repo root: `~/Downloads/githubcode/lagerland-apps.github.io-main/`. You did not write
 the pages you review. Edit only the Portuguese files you were given. Scratch:
-`/private/tmp/claude-501/-Users-anttiaittamaa--claude-spares-spare-vvPVmP/a07fe73c-d938-475e-b597-e41503062630/scratchpad/pt-t3/`.
+`<scratch>/pt-t3/`.
 
 ## Read
 
 `_i18n/pt-reviewer-brief.md` (the Tier 1 review procedure: follow its steps on every page), `_i18n/pt-tier3-brief.md`
 (what the writers were told), `_i18n/pt.md` (all of it, especially the tells to cut), `_i18n/pt-apple-terms.md`, the
-glossary sections of the apps named, `/Users/anttiaittamaa/Downloads/githubcode/pt-tier3-research-2026-11-19.md`
-(queries) and `/Users/anttiaittamaa/Downloads/githubcode/pt-tier3-store-2026-11-19.md` (Portuguese store data).
+glossary sections of the apps named, `~/Downloads/githubcode/pt-tier3-research-2026-11-19.md`
+(queries) and `~/Downloads/githubcode/pt-tier3-store-2026-11-19.md` (Portuguese store data).
 
 ## Procedure, per page
 

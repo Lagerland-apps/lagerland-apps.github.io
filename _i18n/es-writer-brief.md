@@ -1,7 +1,7 @@
 # Writer brief: Spanish (es, Spain) Tier 1 pages
 
 For the agents who write and review the Spanish pages. Never published (`_i18n` is excluded from the build).
-Repo root: `/Users/anttiaittamaa/Downloads/githubcode/lagerland-apps.github.io-main/`.
+Repo root: `~/Downloads/githubcode/lagerland-apps.github.io-main/`.
 
 ## Read first (only what you need)
 

@@ -1,7 +1,7 @@
 # Reviewer brief: Portuguese privacy policies and terms (pt, Portugal)
 
 For reviewer agents. You did not write these pages. Never published. Repo:
-`/Users/anttiaittamaa/Downloads/githubcode/lagerland-apps.github.io-main/`. Edit only the Portuguese files you were given.
+`~/Downloads/githubcode/lagerland-apps.github.io-main/`. Edit only the Portuguese files you were given.
 
 Read `_i18n/pt-reviewer-brief.md` (general rules), `_i18n/pt.md`, `_i18n/pt-apple-terms.md`, TRANSLATION.md 6.2.
 

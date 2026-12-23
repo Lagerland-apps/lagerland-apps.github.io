@@ -1,7 +1,7 @@
 # Reviewer brief: Dutch (nl, Netherlands) Tier 3, batch 1 (comparison pages)
 
 You did not write these pages. Never published. Repo root:
-`/Users/anttiaittamaa/Downloads/githubcode/lagerland-apps.github.io-main/`. Edit ONLY the Dutch files assigned to you
+`~/Downloads/githubcode/lagerland-apps.github.io-main/`. Edit ONLY the Dutch files assigned to you
 (Spanish, Italian and Portuguese sessions work in this checkout; never run git commands that change state, never run
 jekyll build, `i18n.py map` or the stamp script).
 
@@ -10,10 +10,10 @@ jekyll build, `i18n.py map` or the stamp script).
 `_i18n/nl-reviewer-brief.md` (the Tier 1 review method: copy-editing, fact diff, glossary, SEO, house rules, structure)
 and follow it, with the Tier 3 differences below. Also: `_i18n/nl-tier3-brief.md` (the writers' brief: what they were
 allowed to use), `_i18n/nl.md` (sheet, ALL of «Tells to cut»), `_i18n/nl-apple-terms.md`, the app sections of
-`_i18n/nl-glossary.md`, `/Users/anttiaittamaa/Downloads/githubcode/nl-tier3-store-2026-11-19.md` (the Dutch App Store
-data for each competitor, checked today), `/Users/anttiaittamaa/Downloads/githubcode/nl-tier3-research-2026-11-19.md`
+`_i18n/nl-glossary.md`, `~/Downloads/githubcode/nl-tier3-store-2026-11-19.md` (the Dutch App Store
+data for each competitor, checked today), `~/Downloads/githubcode/nl-tier3-research-2026-11-19.md`
 (primaries and keyword evidence) and the writers' notes in
-`/private/tmp/claude-501/-Users-anttiaittamaa--claude-spares-spare-UxGsub/f5e34407-a458-4d5c-863d-92d8a8cb7431/scratchpad/nl-t3/notes/<slug>.md`
+`<scratch>/nl-t3/notes/<slug>.md`
 (each page's known risks: added FAQs, added listing facts, skipped skill passes; check every one).
 
 ## Tier 3 checks
@@ -58,9 +58,9 @@ Then English-side issues for ISSUES.md (one line each, with file).
 
 ## Batch 2 (2026-11-19)
 
-Same method. Store and web data: `/Users/anttiaittamaa/Downloads/githubcode/nl-tier3-store-batch2-2026-11-19.md`. Writer rules:
+Same method. Store and web data: `~/Downloads/githubcode/nl-tier3-store-batch2-2026-11-19.md`. Writer rules:
 the «Batch 2» section of nl-tier3-brief.md. Writers' notes:
-`/private/tmp/claude-501/-Users-anttiaittamaa-Downloads-githubcode/f5e34407-a458-4d5c-863d-92d8a8cb7431/scratchpad/nl-t3b2/notes/<slug>.md`.
+`<scratch>/nl-t3b2/notes/<slug>.md`.
 Extra checks:
 - HandBrake and CloudConvert are a desktop app and a web service: facts only from the store file's web sections; no App Store
   claim or rating for HandBrake; no CloudConvert rating (★6); no paid CloudConvert amounts (not in the fetched page); no
@@ -76,18 +76,18 @@ Extra checks:
 
 ## Batch 3 (2026-11-19)
 
-Same method and the batch 2 checks. Store and web data: `/Users/anttiaittamaa/Downloads/githubcode/nl-tier3-store-batch3-2026-11-19.md`.
+Same method and the batch 2 checks. Store and web data: `~/Downloads/githubcode/nl-tier3-store-batch3-2026-11-19.md`.
 Writer rules: the «Batch 3» section of nl-tier3-brief.md. Writers' notes:
-`/private/tmp/claude-501/-Users-anttiaittamaa-Downloads-githubcode/f5e34407-a458-4d5c-863d-92d8a8cb7431/scratchpad/nl-t3b3/notes/<slug>.md`.
+`<scratch>/nl-t3b3/notes/<slug>.md`.
 Extra checks: grep every Millrace page for «2048» (must be zero); Brick and Unpluq pages give no device price; Tare's hint and star rules
 exactly as the brief; the six EarnLock pages and all 30 Dutch comparisons have distinct primaries and seo.title formulas; every batch 1
 and 2 tell in nl.md checked.
 
 ## Batch 4 (2026-11-19)
 
-Same method and the batch 2 and 3 checks. Store data: `/Users/anttiaittamaa/Downloads/githubcode/nl-tier3-store-batch4-2026-11-19.md`.
+Same method and the batch 2 and 3 checks. Store data: `~/Downloads/githubcode/nl-tier3-store-batch4-2026-11-19.md`.
 Writer rules: the «Batch 4» section of nl-tier3-brief.md. Writers' notes:
-`/private/tmp/claude-501/-Users-anttiaittamaa--claude-spares-spare-9yVUda/ece2d429-efbb-49e4-9722-d366e374c50a/scratchpad/nl-t3b4/notes/<slug>.md`.
+`<scratch>/nl-t3b4/notes/<slug>.md`.
 Extra checks:
 - Every competitor price against the store file row by row: a period only where the row names one («Premium» rows on Way of Life,
   «Sleep Improvement Membership» on RISE, «Premium» on iZip, unlabelled Ladder and Magnus Trainer rows have none); ranges cover all

@@ -1,10 +1,10 @@
 # Writer brief: Portuguese (pt, Portugal) Tier 2, batch 1 (guides and audience pages)
 
 Never published (`_i18n` is excluded from the build). Repo root:
-`/Users/anttiaittamaa/Downloads/githubcode/lagerland-apps.github.io-main/`.
+`~/Downloads/githubcode/lagerland-apps.github.io-main/`.
 
 **Read `_i18n/pt-writer-brief.md` first and follow all of it.** This file adds what is different for Tier 2.
-Where the two disagree, this file wins. Scratch folder for anything you save: `/private/tmp/claude-501/-Users-anttiaittamaa--claude-spares-spare-n8q8Hr/80c59503-7bb0-423d-955c-db00baf42c73/scratchpad/pt-t2/` (never write scratch files in the repo).
+Where the two disagree, this file wins. Scratch folder for anything you save: `<scratch>/pt-t2/` (never write scratch files in the repo).
 
 ## Your inputs
 
@@ -13,7 +13,7 @@ Where the two disagree, this file wins. Scratch folder for anything you save: `/
   markup, how links and tokens are written, `{%- include t.html -%}` and token includes). The Spanish writers replaced
   US-only context (US prices, US ratings) with Spain data; you do the same with PORTUGAL data. Never translate from
   Spanish; write from English. Watch for Spanish words leaking in (Spanish «app de gimnasio», «suscripción», «valoraciones»).
-- `/Users/anttiaittamaa/Downloads/githubcode/pt-tier2-research-2026-11-19.md`: your page's row (Portuguese primary and
+- `~/Downloads/githubcode/pt-tier2-research-2026-11-19.md`: your page's row (Portuguese primary and
   secondary queries, demand) and the Portuguese App Store data at the bottom (which competitors are sold in Portugal,
   Portuguese store names, Portuguese rating counts and averages, euro prices of paid apps).
 - `_i18n/pt.md` (sheet), `_i18n/pt-apple-terms.md`, `_i18n/pt-glossary.md` (the sections of the apps your page names),
@@ -53,7 +53,7 @@ trabalha à noite`, `distúrbio do sono trabalho por turnos` (AfterShift), `app 
 - Competitor prices: only Portuguese euro prices you verified today. Paid-app prices are in the research file. For
   in-app prices you may look up the app's Portugal page `https://apps.apple.com/pt/app/id<ID>` with curl (the
   «Compras integradas» rows; apps.apple.com rate-limits with HTTP 429: wait 60 s and retry once; if it fails, drop the
-  number). Save what you fetched in `/private/tmp/claude-501/-Users-anttiaittamaa--claude-spares-spare-n8q8Hr/80c59503-7bb0-423d-955c-db00baf42c73/scratchpad/pt-t2/sources/competitors/<app>.html`. Type prices as `9,99 €` with U+00A0, with
+  number). Save what you fetched in `<scratch>/pt-t2/sources/competitors/<app>.html`. Type prices as `9,99 €` with U+00A0, with
   «(App Store de Portugal, consultado a 19 de novembro de 2026)» once per page. A dollar figure on the English page
   with no Portuguese price: drop the number, keep the qualitative fact («paga», «subscrição mensal ou anual», «compra
   única»). Never convert dollars. Never arithmetic on OUR prices; on a competitor's verified euro price only where the
@@ -128,10 +128,10 @@ makes the general point; never cite a law you did not read.
     Portuguese: paraphrase into European Portuguese, never quote a Brazilian sentence); no prices unless the listing
     states them. Portuguese ratings from the research file.
   - EarnLock facts from `_apps/earnlock.md`, the Portuguese page `pt/apps/earnlock/index.md` and its APP_BLUEPRINT.md §10
-    (claims register only; find the blueprint path in `/Users/anttiaittamaa/Downloads/githubcode/.agents/product-marketing.md`).
+    (claims register only; find the blueprint path in `~/Downloads/githubcode/.agents/product-marketing.md`).
     EarnLock's prices only through `{P_MONTHLY@earnlock}`, `{P_YEARLY@earnlock}`, `{P_LIFETIME@earnlock}` as the Spanish page
     does. Disclose that EarnLock is ours, as the Spanish page does.
-- Save every page you fetch for facts into `/private/tmp/claude-501/-Users-anttiaittamaa--claude-spares-spare-n8q8Hr/80c59503-7bb0-423d-955c-db00baf42c73/scratchpad/pt-t2/sources/limitar-tempo-de-ecra-iphone/` (one file per source, named by
+- Save every page you fetch for facts into `<scratch>/pt-t2/sources/limitar-tempo-de-ecra-iphone/` (one file per source, named by
   app or Apple page) so the reviewer can check claim by claim.
 - Scope note as in the Spanish page: these apps limit one's own use; the guide does not cover parental controls.
 - Short quotes only (under 15 words), paraphrase the rest.
@@ -167,13 +167,13 @@ Portugal-data patterns (rating and price sentences, check-date line), and reuse 
   does. Shogiful is ours (pt/apps/shogiful/index.md and its glossary section give the feature names; prices via tokens).
   Spanish twin es/guides/best-shogi-apps-iphone.html is the structural template. Check ISSUES I-0354 (shogi guide: two
   wordings for Shogi Wars and the JSA, stale dates, Kanazawa without a URL) and I-0053 in
-  /Users/anttiaittamaa/Downloads/githubcode/ISSUES.md and handle them the way the Spanish page did.
+  ~/Downloads/githubcode/ISSUES.md and handle them the way the Spanish page did.
 - **Bill tracker**: Rocket Money, Truebill, Monarch and Copilot are not sold in Portugal, and Portugal has no single bank-linked
   default. Rewrite the comparison around the two apps sold in Portugal whose OWN listing says they connect to the bank:
   **Wallet - Finanças pessoais** (BudgetBakers, id 1032467659) and **Spendee** (id 635861140). Moneyboard (id 625887028) may
   appear as the manual-entry option only if the English page's structure has a place for one (the English page's point is
   bank login vs no bank login). Use ONLY what each app's own Portuguese App Store description says: the saved lookups are in
-  `/private/tmp/claude-501/-Users-anttiaittamaa--claude-spares-spare-n8q8Hr/80c59503-7bb0-423d-955c-db00baf42c73/scratchpad/pt-t2/sources/bill-tracker-without-bank-connection/lookup-<id>.json` (field `description`); both Wallet and Spendee listings
+  `<scratch>/pt-t2/sources/bill-tracker-without-bank-connection/lookup-<id>.json` (field `description`); both Wallet and Spendee listings
   are Brazilian Portuguese: paraphrase into European Portuguese, never quote a Brazilian sentence. Keep the English page's general
   points about bank aggregation only where they do not name a US company or a US rule; drop Plaid, US banks and US law. Never claim
   anything about their security, fees, data sharing or bank coverage in Portugal that the listing does not say (Wallet's listing
@@ -194,7 +194,7 @@ Portugal-data patterns (rating and price sentences, check-date line), and reuse 
   Soon.'s `_apps/soon.md`, `pt/apps/soon/index.md` and its APP_BLUEPRINT.md §10 (prices via `{P_…@soon}` tokens; disclose it is
   ours). Portuguese ratings from the research file. «contagem decrescente», never «contagem regressiva» (Brazilian) except when
   naming Big Days' store title. If iOS itself has no countdown widget, say only what the Apple page you fetched shows. Sources go
-  in `/private/tmp/claude-501/-Users-anttiaittamaa--claude-spares-spare-n8q8Hr/80c59503-7bb0-423d-955c-db00baf42c73/scratchpad/pt-t2/sources/como-fazer-contagem-decrescente-iphone/`.
+  in `<scratch>/pt-t2/sources/como-fazer-contagem-decrescente-iphone/`.
 - Blueprints: only §10 (claims register); §8 lists non-claims and §9 hidden items, never sources.
 
 ### Lessons from the batch 1 reviews (the most common fixes; avoid them)

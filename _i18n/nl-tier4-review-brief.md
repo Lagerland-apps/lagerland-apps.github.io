@@ -1,7 +1,7 @@
 # Reviewer brief: Dutch (nl, Netherlands) Tier 4, batch 1 (journal posts)
 
 For reviewer agents (TRANSLATION.md section 9). You did not write the posts you review. Never published.
-Repo root: `/Users/anttiaittamaa/Downloads/githubcode/lagerland-apps.github.io-main/`. Edit only the Dutch files you
+Repo root: `~/Downloads/githubcode/lagerland-apps.github.io-main/`. Edit only the Dutch files you
 were given. Other sessions (pt, es, it) work in this same checkout: no git commands that change state, no builds.
 
 ## Read
@@ -25,7 +25,7 @@ typography, glossary, keyword tables, every «Decisions» and «Tells to cut» s
    changes only: US context replaced by Netherlands context from a source the writer saved (step 3), metric conversion,
    «de Nederlandse App Store», links to Dutch pages, «(in het Engels)» markers.
 3. **Sources (YMYL additions, Netherlands replacements and the local-only post).** The writer saved fetched pages under
-   `/private/tmp/claude-501/-Users-anttiaittamaa--claude-spares-spare-LLnc71/b562e572-a501-462e-86d4-d96e70f0914a/scratchpad/nl-t4/sources/<slug>/`.
+   `<scratch>/nl-t4/sources/<slug>/`.
    Re-fetch each one live (`curl -sL`, strip HTML with `python3 -I`) and check every Netherlands claim against it, claim by
    claim. Remove or soften any claim no source supports. Check that no quote is over 15 words and no sentence is a
    near-verbatim copy. For the local-only post every fact must come from a saved source or MediaKit's facts.

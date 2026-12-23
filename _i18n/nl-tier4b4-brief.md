@@ -1,7 +1,7 @@
 # Writer brief: Dutch (nl, Netherlands) Tier 4, batch 4 (journal posts)
 
 Never published (`_i18n` is excluded from the build). Repo root:
-`/Users/anttiaittamaa/Downloads/githubcode/lagerland-apps.github.io-main/`.
+`~/Downloads/githubcode/lagerland-apps.github.io-main/`.
 
 **Read `_i18n/nl-tier4b3-brief.md` (everything above its «Per-post notes») and, through it, `_i18n/nl-tier4b2-brief.md`, and follow them** (it points you to `_i18n/nl-tier4-brief.md` above its «Per-post notes»
 heading and to `_i18n/nl-writer-brief.md`). This file replaces only what it lists. Read one reviewed batch 3 local-only post
@@ -12,9 +12,9 @@ copies of Apple or government sentences, no contrast reveals).
 
 ## What changes for batch 4
 
-- **Research file:** `/Users/anttiaittamaa/Downloads/githubcode/nl-tier4-research-2026-11-19.md`, section «Batch 4» and all raw
+- **Research file:** `~/Downloads/githubcode/nl-tier4-research-2026-11-19.md`, section «Batch 4» and all raw
   lists (keywords only from there, `_i18n/nl.md` or `_i18n/nl-keywords.md`).
-- **Sources folder:** `/private/tmp/claude-501/-Users-anttiaittamaa-Downloads-githubcode/b562e572-a501-462e-86d4-d96e70f0914a/scratchpad/nl-t4b4/sources/<slug>/`.
+- **Sources folder:** `<scratch>/nl-t4b4/sources/<slug>/`.
   Save the page TEXT (not condensed notes), URL on line 1. `curl -sL` + `python3 -I` to strip HTML; if a site blocks curl, use
   WebFetch and say so in the file; PubMed blocks curl, use Europe PMC or NCBI E-utilities. A page you could not fetch is not a source.
 - **Dutch pages you may link:** everything in `ls nl/journal nl/guides nl/for nl/alternatives` plus the ten batch 4 posts:

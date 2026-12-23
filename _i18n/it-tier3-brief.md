@@ -1,7 +1,7 @@
 # Writer brief: Italian (it, Italy) Tier 3, batch 1 (comparison pages)
 
 Never published (`_i18n` is excluded from the build). Repo root:
-`/Users/anttiaittamaa/Downloads/githubcode/lagerland-apps.github.io-main/`.
+`~/Downloads/githubcode/lagerland-apps.github.io-main/`.
 
 **Read `_i18n/it-writer-brief.md` first and follow all of it.** This file adds what is different for Tier 3.
 Where the two disagree, this file wins.
@@ -12,9 +12,9 @@ Where the two disagree, this file wins.
 - The Spanish page `es/alternatives/<slug>.html` and the French page `fr/alternatives/<slug>.html`: structural template
   only (Liquid, JSON-LD skeleton, table and card markup, how links and tokens are written, how they replaced US
   competitor data with their own store's data). Never translate from French or Spanish; write from English.
-- `/Users/anttiaittamaa/Downloads/githubcode/it-tier3-research-2026-11-19.md`: your page's row (Italian primary query,
+- `~/Downloads/githubcode/it-tier3-research-2026-11-19.md`: your page's row (Italian primary query,
   the Italian suggest phrasings that show demand).
-- `/Users/anttiaittamaa/Downloads/githubcode/it-tier3-store-2026-11-19.md`: the competitor in the ITALIAN App Store,
+- `~/Downloads/githubcode/it-tier3-store-2026-11-19.md`: the competitor in the ITALIAN App Store,
   checked today (Italian store name, Italian ratings, languages, IAP rows in euro, full Italian description).
 - `_i18n/it.md` (sheet), `_i18n/it-apple-terms.md`, `_i18n/it-glossary.md` (your app's section), `_i18n/it-keywords.md`
   (your app's section), and the Italian app page `it/apps/<app>/index.md` (its wording, tier names and feature names
@@ -112,7 +112,7 @@ o whoop` may be a secondary on both).
   budgetbakers opinioni`, `spendee o wallet`, `app scadenze senza collegare la banca` only if a source supports it
   (else leave it out).
 - Save any extra page you fetch into
-  `/private/tmp/claude-501/-Users-anttiaittamaa--claude-spares-spare-uxS8e6/ac98050c-36df-44ef-84c7-3da2924e56aa/scratchpad/it-t3/sources/wallet/`.
+  `<scratch>/it-t3/sources/wallet/`.
 
 ## Lessons from the French, Spanish and Italian Tier 2 reviews (most common must-fix items)
 
@@ -144,7 +144,7 @@ and every place where the Italian store contradicted the English page.
 ## Batch 2 (2026-11-19)
 
 Same rules as batch 1, with these differences. Research rows: «Batch 2» at the bottom of the research file. Store and web
-data: `/Users/anttiaittamaa/Downloads/githubcode/it-tier3-store-batch2-2026-11-19.md`.
+data: `~/Downloads/githubcode/it-tier3-store-batch2-2026-11-19.md`.
 
 | English source | Write to | Our app | Primary query | Structural models |
 |---|---|---|---|---|
@@ -184,7 +184,7 @@ data: `/Users/anttiaittamaa/Downloads/githubcode/it-tier3-store-batch2-2026-11-1
 ## Batch 3 (2026-11-19)
 
 Same rules as batches 1 and 2 (read both sections above; batch 2's «Lessons» list applies, plus the batch 2 review tells now
-in the sheet). Store and web data: `/Users/anttiaittamaa/Downloads/githubcode/it-tier3-store-batch3-2026-11-19.md` (it now
+in the sheet). Store and web data: `~/Downloads/githubcode/it-tier3-store-batch3-2026-11-19.md` (it now
 includes each app's Italian App Privacy label; quote a label only from there).
 
 | English source | Write to | Our app | Primary query | Structural models |
@@ -217,10 +217,10 @@ includes each app's Italian App Privacy label; quote a label only from there).
 
 Same rules as batches 1 to 3 (read all three sections above; batch 2's «Lessons» list applies, plus every batch 2 and 3
 review tell now in the sheet). Research rows: «Batch 4 shortlist» in the research file. Store and web data:
-`/Users/anttiaittamaa/Downloads/githubcode/it-tier3-store-batch4-2026-11-19.md` (includes each app's Italian App Privacy
+`~/Downloads/githubcode/it-tier3-store-batch4-2026-11-19.md` (includes each app's Italian App Privacy
 label and an «English page claims to check» list per competitor: follow it; where the Italian data contradicts the English
 page, follow the Italian data and report it). Writer notes go into
-`/private/tmp/claude-501/-Users-anttiaittamaa--claude-spares-spare-8uOgRv/283749dc-223e-4f60-b1dc-dcaf5366b46b/scratchpad/it-t3/notes/<slug>.md` (append one section per page:
+`<scratch>/it-t3/notes/<slug>.md` (append one section per page:
 risks, added FAQs, dropped facts, contradictions, whether you ran the copy-editing skill).
 
 | English source | Write to | Our app | Primary query | Structural models |

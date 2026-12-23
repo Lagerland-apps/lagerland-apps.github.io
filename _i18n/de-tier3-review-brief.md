@@ -1,6 +1,6 @@
 # Reviewer brief: German (de) Tier 3, batch 4 (comparison pages), 2026-11-19
 
-Never published. Repo root: `/Users/anttiaittamaa/Downloads/githubcode/lagerland-apps.github.io-main/`.
+Never published. Repo root: `~/Downloads/githubcode/lagerland-apps.github.io-main/`.
 You did not write these pages. You review a group of German comparison pages, fix what you find directly in those
 files, and report. Writers worked from `_i18n/de-tier3-brief.md`: read it first, it is the spec you check against.
 
@@ -11,10 +11,10 @@ files, and report. Writers worked from `_i18n/de-tier3-brief.md`: read it first,
 3. `TRANSLATION.md` sections 6.4, 6.7, 7.2, 8 and 9.
 4. The copy-editing skill: `~/.claude/skills/copy-editing/SKILL.md` (full Seven Sweeps plus its AI-tell removal),
    applied to German text. House rules in TRANSLATION.md 8.3 and the sheet win over the skill.
-5. `/Users/anttiaittamaa/Downloads/githubcode/de-tier3-store-2026-11-19.md` (German store facts, checked today).
+5. `~/Downloads/githubcode/de-tier3-store-2026-11-19.md` (German store facts, checked today).
 6. For each page: the English source `alternatives/<slug>.html` (none for the local-only Splid page), the German app
    page `de/apps/<app>/index.md`, the app's section of `_i18n/de-glossary.md`, `_i18n/de-apple-terms.md`, and the
-   app's blueprint §10 (paths in `/Users/anttiaittamaa/Downloads/githubcode/.agents/product-marketing.md`).
+   app's blueprint §10 (paths in `~/Downloads/githubcode/.agents/product-marketing.md`).
 
 ## Per page, in this order
 

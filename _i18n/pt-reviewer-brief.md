@@ -1,7 +1,7 @@
 # Reviewer brief: Portuguese (pt, Portugal) Tier 1 pages
 
 For the reviewer agents (TRANSLATION.md section 9). You did not write the pages you review. Never published.
-Repo root: `/Users/anttiaittamaa/Downloads/githubcode/lagerland-apps.github.io-main/`. Edit only the Portuguese files
+Repo root: `~/Downloads/githubcode/lagerland-apps.github.io-main/`. Edit only the Portuguese files
 you were given.
 
 ## Read

@@ -1,7 +1,7 @@
 # Writer brief: Portuguese (pt, Portugal) Tier 4, batch 1 (journal posts)
 
 Never published (`_i18n` is excluded from the build). Repo root:
-`/Users/anttiaittamaa/Downloads/githubcode/lagerland-apps.github.io-main/`.
+`~/Downloads/githubcode/lagerland-apps.github.io-main/`.
 
 **Read `_i18n/pt-writer-brief.md` first and follow all of it** (register, vocabulary, typography, tokens, facts, Do NOT).
 This file adds what is different for journal posts. Where the two disagree, this file wins. Also read TRANSLATION.md 6.5
@@ -13,7 +13,7 @@ This file adds what is different for journal posts. Where the two disagree, this
 - The French post `fr/journal/<slug>/index.md` (reviewed, live): structural template only (front-matter key set, how
   tables, source links, English-only links and the app section are written). Never translate from French. The French
   writers replaced France-only context; you do the same for PORTUGAL, never copying French sources or French facts.
-- `/Users/anttiaittamaa/Downloads/githubcode/pt-tier4-research-2026-11-19.md`: your post's row (primary query, demand,
+- `~/Downloads/githubcode/pt-tier4-research-2026-11-19.md`: your post's row (primary query, demand,
   localization notes).
 - `_i18n/pt.md` (sheet: impersonal register, typography, glossary table, every «Decisions» and «Tells to cut» section:
   read them all, they are the reviewers' must-fix list), `_i18n/pt-apple-terms.md`, the sections of `_i18n/pt-glossary.md`
@@ -96,7 +96,7 @@ appears nowhere on the page.
 ## Sources (YMYL Portugal additions and the local-only post)
 
 Save every page you fetch for a fact into
-`/private/tmp/claude-501/-Users-anttiaittamaa--claude-spares-spare-NWyIpj/dc12c9e7-7c3a-4bcf-a153-f479639bd3fa/scratchpad/pt-t4/sources/<slug>/`
+`<scratch>/pt-t4/sources/<slug>/`
 (one text file per source, named after the source, with its URL on the first line) so the reviewer can check claim by
 claim. Fetch with `curl -sL` and strip HTML with `python3 -I`. Short quotes only (under 15 words), paraphrase the rest.
 If a page cannot be fetched, do not use it.

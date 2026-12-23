@@ -1,7 +1,7 @@
 # Reviewer brief: Dutch privacy policies and terms (nl, Netherlands)
 
 For reviewer agents. You did not write these pages. Never published. Repo:
-`/Users/anttiaittamaa/Downloads/githubcode/lagerland-apps.github.io-main/`. Edit only the Dutch files you were given.
+`~/Downloads/githubcode/lagerland-apps.github.io-main/`. Edit only the Dutch files you were given.
 
 Read `_i18n/nl-reviewer-brief.md` (general rules), `_i18n/nl.md`, `_i18n/nl-apple-terms.md`, TRANSLATION.md 6.2.
 

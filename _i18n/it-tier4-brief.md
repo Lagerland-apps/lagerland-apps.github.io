@@ -1,7 +1,7 @@
 # Writer brief: Italian (it, Italy) Tier 4, batch 1 (journal posts)
 
 Never published (`_i18n` is excluded from the build). Repo root:
-`/Users/anttiaittamaa/Downloads/githubcode/lagerland-apps.github.io-main/`.
+`~/Downloads/githubcode/lagerland-apps.github.io-main/`.
 
 **Read `_i18n/it-writer-brief.md` first and follow all of it.** This file adds what is different for journal posts.
 Where the two disagree, this file wins. Also read TRANSLATION.md 6.5 (journal posts) and 6.7 (local-only pages).
@@ -13,7 +13,7 @@ Where the two disagree, this file wins. Also read TRANSLATION.md 6.5 (journal po
   structural template only (front-matter key set, how tables, source links, English-only links and the app section are
   written, read_time format). Never translate from French or Spanish. They replaced France- or Spain-only context; you
   do the same for ITALY, never copying their sources.
-- `/Users/anttiaittamaa/Downloads/githubcode/it-tier4-research-2026-11-19.md`: your post's row (primary query, demand,
+- `~/Downloads/githubcode/it-tier4-research-2026-11-19.md`: your post's row (primary query, demand,
   localization notes).
 - `_i18n/it.md` (sheet: register tu, typography, glossary table, tier names, every «Decisions» and «Tells» section),
   `_i18n/it-apple-terms.md`, the sections of `_i18n/it-glossary.md` for the apps your post names.
@@ -95,7 +95,7 @@ Keep any other front-matter key the English post has that is text; copy fact lis
 ## Sources (YMYL Italy additions and the local-only page)
 
 Save every page you fetch for a fact into
-`/private/tmp/claude-501/-Users-anttiaittamaa--claude-spares-spare-d7tDJh/69d88126-1df9-4e51-857f-b06117579141/scratchpad/it-t4/sources/<slug>/`
+`<scratch>/it-t4/sources/<slug>/`
 (one text file per source, named after the source, with its URL on the first line) so the reviewer can check claim by
 claim. Fetch with `curl -sL -A "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/605.1.15 (KHTML, like Gecko)
 Version/17.0 Safari/605.1.15"` and strip HTML with `python3 -I`. Short quotes only (under 15 words), paraphrase the rest.
@@ -221,9 +221,9 @@ Tier 4 reviews» lists in `_i18n/it.md` (batch 2 additions included). Read one f
 tone, sourcing and front matter: health `it/journal/sonno-rem/index.md`, pets `it/journal/passaporto-europeo-cane/index.md`, media
 `it/journal/convertire-mkv-in-mp4/index.md`, gym `it/journal/sovraccarico-progressivo/index.md`, calendar `it/journal/festivita-2027/index.md`.
 
-**Sources folder for batch 3** (new path): `/private/tmp/claude-501/-Users-anttiaittamaa-Downloads-githubcode/69d88126-1df9-4e51-857f-b06117579141/scratchpad/it-t4/sources/<slug>/`
+**Sources folder for batch 3** (new path): `<scratch>/it-t4/sources/<slug>/`
 (one text file per source, URL on line 1). Batch 1 and 2 sources stay readable at
-`/private/tmp/claude-501/-Users-anttiaittamaa--claude-spares-spare-d7tDJh/69d88126-1df9-4e51-857f-b06117579141/scratchpad/it-t4/sources/<slug>/`;
+`<scratch>/it-t4/sources/<slug>/`;
 copy any you rely on into your own folder.
 
 Italian posts you may link: all twenty in `ls it/journal/`, plus these ten (will exist): `/it/journal/estrarre-audio-da-video-iphone/`,
@@ -262,8 +262,8 @@ and the Italian app page, never §3/§4/§11), and every Tier 4 «Decisions» an
 consultate», «studi letti», «lette il 19 novembre»); absence claims built from a page's examples; near-verbatim copies of a source
 sentence; ranges written «4 o 12»; a hedge or a legal condition dropped; app claims from the wrong blueprint section. Avoid them.
 
-Sources folder (same as batch 3): `/private/tmp/claude-501/-Users-anttiaittamaa-Downloads-githubcode/69d88126-1df9-4e51-857f-b06117579141/scratchpad/it-t4/sources/<slug>/`.
-Earlier sources you may copy: that folder (batch 3) and `/private/tmp/claude-501/-Users-anttiaittamaa--claude-spares-spare-d7tDJh/69d88126-1df9-4e51-857f-b06117579141/scratchpad/it-t4/sources/` (batches 1 and 2).
+Sources folder (same as batch 3): `<scratch>/it-t4/sources/<slug>/`.
+Earlier sources you may copy: that folder (batch 3) and `<scratch>/it-t4/sources/` (batches 1 and 2).
 
 Italian posts you may link: all thirty in `ls it/journal/`, plus these ten (will exist): `/it/journal/scadenza-bollo-auto/`,
 `/it/journal/10000-passi-quanti-km/`, `/it/journal/convertire-heic-in-jpg/`, `/it/journal/convertire-mov-in-mp4/`,

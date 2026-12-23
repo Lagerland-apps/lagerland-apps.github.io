@@ -1,7 +1,7 @@
 # Writer brief: Italian (it, Italy) Tier 1 pages
 
 For the agents who write the Italian pages. Never published (`_i18n` is excluded from the build).
-Repo root: `/Users/anttiaittamaa/Downloads/githubcode/lagerland-apps.github.io-main/`.
+Repo root: `~/Downloads/githubcode/lagerland-apps.github.io-main/`.
 Other sessions are translating Spanish and Portuguese in this same checkout at the same time: touch ONLY the file(s)
 you were given.
 

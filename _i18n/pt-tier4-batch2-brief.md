@@ -1,7 +1,7 @@
 # Writer brief: Portuguese (pt, Portugal) Tier 4, batch 2 (journal posts, mostly local-only)
 
 Never published (`_i18n` is excluded from the build). Repo root:
-`/Users/anttiaittamaa/Downloads/githubcode/lagerland-apps.github.io-main/`.
+`~/Downloads/githubcode/lagerland-apps.github.io-main/`.
 
 **Read `_i18n/pt-tier4-brief.md` first and follow all of it** (it points to `_i18n/pt-writer-brief.md`: read that too).
 This file adds batch 2. Where they disagree, this file wins. Batch 1 is live under `/pt/journal/`: read one reviewed post
@@ -80,7 +80,7 @@ rem must not take each other's primary (each may name the other once).
 ## Sources
 
 Save every fetched page into
-`/private/tmp/claude-501/-Users-anttiaittamaa--claude-spares-spare-NWyIpj/dc12c9e7-7c3a-4bcf-a153-f479639bd3fa/scratchpad/pt-t4b2/sources/<slug>/`
+`<scratch>/pt-t4b2/sources/<slug>/`
 (one text file per source, URL on the first line). `curl -sL --compressed`, strip HTML with `python3 -I`. Quotes under
 15 words; paraphrase the rest. A page you could not fetch is not a source. Portuguese official sources first (SNS 24
 sns24.gov.pt, DGS dgs.pt, Diário da República diariodarepublica.pt, DGAV dgav.pt, ePortugal / gov.pt), then primary

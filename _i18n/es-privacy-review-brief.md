@@ -1,7 +1,7 @@
 # Reviewer brief: Spanish privacy policies and terms (es, Spain)
 
 For reviewer agents. You did not write these pages. Never published. Repo:
-`/Users/anttiaittamaa/Downloads/githubcode/lagerland-apps.github.io-main/`. Edit only the Spanish files you were given.
+`~/Downloads/githubcode/lagerland-apps.github.io-main/`. Edit only the Spanish files you were given.
 
 Read `_i18n/es-reviewer-brief.md` (general rules), `_i18n/es.md`, `_i18n/es-apple-terms.md`, TRANSLATION.md 6.2.
 

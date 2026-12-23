@@ -1,7 +1,7 @@
 # Writer brief: Dutch (nl, Netherlands) Tier 4, batch 1 (journal posts)
 
 Never published (`_i18n` is excluded from the build). Repo root:
-`/Users/anttiaittamaa/Downloads/githubcode/lagerland-apps.github.io-main/`.
+`~/Downloads/githubcode/lagerland-apps.github.io-main/`.
 
 **Read `_i18n/nl-writer-brief.md` first and follow all of it** (register je, vocabulary, typography, tokens, facts, Do NOT).
 This file adds what is different for journal posts. Where the two disagree, this file wins. Also read TRANSLATION.md 6.5
@@ -14,7 +14,7 @@ This file adds what is different for journal posts. Where the two disagree, this
   tables, source links, English-only links and the app section are written). Never translate from Portuguese. The Portuguese
   writers replaced Portugal-only context; you do the same for the NETHERLANDS, never copying Portuguese sources or facts.
   (For the local-only MKV post the models are `pt/journal/converter-mkv-para-mp4/index.md` and `fr/journal/convertir-mkv-en-mp4/index.md`.)
-- `/Users/anttiaittamaa/Downloads/githubcode/nl-tier4-research-2026-11-19.md`: your post's row and the raw Google suggest list
+- `~/Downloads/githubcode/nl-tier4-research-2026-11-19.md`: your post's row and the raw Google suggest list
   (the only allowed source of keywords besides `_i18n/nl.md` and `_i18n/nl-keywords.md`).
 - `_i18n/nl.md` (sheet: register, typography, glossary table, every «Decisions» and «Tells to cut» section: read them all, they
   are the reviewers' must-fix list), `_i18n/nl-apple-terms.md`, the sections of `_i18n/nl-glossary.md` for the apps your post names.
@@ -96,7 +96,7 @@ appears nowhere on the page. Write `read_time` as «N min lezen».
 ## Sources (YMYL Netherlands additions and the local-only post)
 
 Save every page you fetch for a fact into
-`/private/tmp/claude-501/-Users-anttiaittamaa--claude-spares-spare-LLnc71/b562e572-a501-462e-86d4-d96e70f0914a/scratchpad/nl-t4/sources/<slug>/`
+`<scratch>/nl-t4/sources/<slug>/`
 (one text file per source, named after the source, with its URL on the first line) so the reviewer can check claim by
 claim. Fetch with `curl -sL` and strip HTML with `python3 -I`. Short quotes only (under 15 words), paraphrase the rest.
 If a page cannot be fetched, do not use it.

@@ -1,7 +1,7 @@
 # Reviewer brief: Italian (it, Italy) Tier 3, batch 1 (comparison pages)
 
 You did not write these pages. Never published. Repo root:
-`/Users/anttiaittamaa/Downloads/githubcode/lagerland-apps.github.io-main/`. Edit ONLY the Italian files assigned to you
+`~/Downloads/githubcode/lagerland-apps.github.io-main/`. Edit ONLY the Italian files assigned to you
 (Dutch, Spanish and Portuguese sessions work in this checkout; never run git commands that change state, never run
 jekyll build, `i18n.py map` or the stamp script).
 
@@ -10,9 +10,9 @@ jekyll build, `i18n.py map` or the stamp script).
 `_i18n/it-reviewer-brief.md` (the Tier 1 review method: copy-editing, fact diff, glossary, SEO, house rules,
 structure) and follow it, with the Tier 3 differences below. Also: `_i18n/it-tier3-brief.md` (the writers' brief: what
 they were allowed to use), `_i18n/it.md` (sheet, all of «Tells to cut»), `_i18n/it-apple-terms.md`, the app sections of
-`_i18n/it-glossary.md`, `/Users/anttiaittamaa/Downloads/githubcode/it-tier3-store-2026-11-19.md` (the Italian App Store
+`_i18n/it-glossary.md`, `~/Downloads/githubcode/it-tier3-store-2026-11-19.md` (the Italian App Store
 data for each competitor, checked today) and the writers' own notes in
-`/private/tmp/claude-501/-Users-anttiaittamaa--claude-spares-spare-uxS8e6/ac98050c-36df-44ef-84c7-3da2924e56aa/scratchpad/it-t3/writer-notes.md`
+`<scratch>/it-t3/writer-notes.md`
 (each page's known risks: added FAQs, added listing facts, skipped skill passes; check every one).
 
 ## Tier 3 differences
@@ -38,7 +38,7 @@ data for each competitor, checked today) and the writers' own notes in
    is one person: «non li riportiamo», «non abbiamo provato» → passive or «Lagerland Apps …» unless English says we).
    No «per ora» / «non ancora» (implied translation promises).
 4. **SEO**: primaries per page as in it-tier3-brief.md; no two pages in this batch share a seo.title pattern or
-   primary; seo.keywords only real queries (research file `/Users/anttiaittamaa/Downloads/githubcode/it-tier3-research-2026-11-19.md`
+   primary; seo.keywords only real queries (research file `~/Downloads/githubcode/it-tier3-research-2026-11-19.md`
    or it-keywords.md); no app-page primary used as a primary here.
 5. **Structure**: JSON-LD skeleton identical to `es/alternatives/<slug>.html` (WebPage / BreadcrumbList / FAQPage);
    parse every `<script type="application/ld+json">` block after stripping Liquid (`{{ … }}` → "x") to catch JSON
@@ -52,7 +52,7 @@ Then English-side issues for ISSUES.md (one line each, with file).
 
 ## Batch 2 (2026-11-19)
 
-Same method. Store and web data: `/Users/anttiaittamaa/Downloads/githubcode/it-tier3-store-batch2-2026-11-19.md`.
+Same method. Store and web data: `~/Downloads/githubcode/it-tier3-store-batch2-2026-11-19.md`.
 Writer notes: the same `writer-notes.md` (batch 2 section; batch 1 notes are in `writer-notes-batch1.md`). Batch 2 rules
 for writers are the «Batch 2» section of it-tier3-brief.md. Extra checks:
 - HandBrake, Convertio, CloudConvert are web or desktop tools: facts from the English page plus their own sites as the
@@ -69,16 +69,16 @@ for writers are the «Batch 2» section of it-tier3-brief.md. Extra checks:
 
 ## Batch 3 (2026-11-19)
 
-Same method and batch 2 checks. Store/web data: `/Users/anttiaittamaa/Downloads/githubcode/it-tier3-store-batch3-2026-11-19.md`
+Same method and batch 2 checks. Store/web data: `~/Downloads/githubcode/it-tier3-store-batch3-2026-11-19.md`
 (includes the Italian App Privacy labels). Writer notes: `writer-notes.md` (batch 3). Research rows: «Batch 3» in the
 research file. Batch 3 rules: the «Batch 3» section of it-tier3-brief.md (Sleep Cycle: Observa has no alarm and records no
 sound; Monefy: AllPaid is not an expense tracker). Most writers again did a hand pass only: run the full skill.
 
 ## Batch 4 (2026-11-19)
 
-Same method and batch 2 checks. Store/web data: `/Users/anttiaittamaa/Downloads/githubcode/it-tier3-store-batch4-2026-11-19.md`
+Same method and batch 2 checks. Store/web data: `~/Downloads/githubcode/it-tier3-store-batch4-2026-11-19.md`
 (Italian App Privacy labels and an «English page claims to check» list per competitor). Writer notes:
-`/private/tmp/claude-501/-Users-anttiaittamaa--claude-spares-spare-8uOgRv/283749dc-223e-4f60-b1dc-dcaf5366b46b/scratchpad/it-t3/notes/<slug>.md`. Research rows: «Batch 4 shortlist» in the research file. Writer rules: the «Batch 4» section of
+`<scratch>/it-t3/notes/<slug>.md`. Research rows: «Batch 4 shortlist» in the research file. Writer rules: the «Batch 4» section of
 it-tier3-brief.md. Extra checks: Millrace pages never contain the digits of the number game it replaced (grep for 2048);
 AfterShift and Observa pages keep every health caveat and make no medical claim; WanderWiki pages never claim offline reading
 or Italian-language Wikipedia unless the English page or it/apps/wanderwiki/index.md says so; the three WanderWiki pages and

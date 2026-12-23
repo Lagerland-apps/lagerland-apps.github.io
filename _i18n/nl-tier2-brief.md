@@ -1,11 +1,11 @@
 # Writer brief: Dutch (nl, Netherlands) Tier 2, batch 1 (guides and audience pages)
 
 Never published (`_i18n` is excluded from the build). Repo root:
-`/Users/anttiaittamaa/Downloads/githubcode/lagerland-apps.github.io-main/`.
+`~/Downloads/githubcode/lagerland-apps.github.io-main/`.
 
 **Read `_i18n/nl-writer-brief.md` first and follow all of it.** This file adds what is different for Tier 2.
 Where the two disagree, this file wins. Scratch folder for anything you save (never write scratch files in the repo):
-`/private/tmp/claude-501/-Users-anttiaittamaa--claude-spares-spare-MVirY8/10bb35b8-de8b-405d-996b-c7615d2e76fa/scratchpad/nl-t2/`
+`<scratch>/nl-t2/`
 (below: `$S`).
 
 ## Your inputs
@@ -16,7 +16,7 @@ Where the two disagree, this file wins. Scratch folder for anything you save (ne
   and the check-date line are placed). The Italian writers replaced US-only context (US prices, US ratings) with
   Italy data; you do the same with NETHERLANDS data. Never translate from Italian. Watch for Italian structures
   leaking in.
-- `/Users/anttiaittamaa/Downloads/githubcode/nl-tier2-research-2026-11-19.md`: your page's row (Dutch primary and
+- `~/Downloads/githubcode/nl-tier2-research-2026-11-19.md`: your page's row (Dutch primary and
   secondary queries, demand) and the Dutch App Store data in «Raw data» (which competitors are sold in the Netherlands,
   Dutch store names, Dutch rating counts and averages, euro prices of paid apps, which listings have a Dutch UI).
 - `$S/iap-nl.txt`: the in-app purchase rows of each competitor on its Dutch App Store page, fetched 2026-11-19 (the raw
@@ -122,7 +122,7 @@ the English page makes the general point; never cite a law or authority you did 
     quotes as if it were the app's text. Describe each app only with what its listing says; no prices unless the
     listing or `$S/iap-nl.txt` states them. Dutch ratings from the research file.
   - EarnLock facts from `_apps/earnlock.md`, the Dutch page `nl/apps/earnlock/index.md` and its APP_BLUEPRINT.md §10
-    (claims register only; the blueprint path is in `/Users/anttiaittamaa/Downloads/githubcode/.agents/product-marketing.md`).
+    (claims register only; the blueprint path is in `~/Downloads/githubcode/.agents/product-marketing.md`).
     EarnLock's prices only through `{P_MONTHLY@earnlock}`, `{P_YEARLY@earnlock}`, `{P_LIFETIME@earnlock}` as the Italian
     page does. Disclose that EarnLock is ours, as the Italian page does.
 - Save every page you fetch for facts into `$S/sources/schermtijd-beperken-iphone/` (one file per source, named by
@@ -202,7 +202,7 @@ Kakinoki Shogi is not sold in the Netherlands: drop it and every sentence that d
 listing and 0 to 3 Dutch ratings: no rating sentences. Shogiful is ours (nl/apps/shogiful/index.md and its glossary section;
 sheet decisions: castle «burcht», handicap «voorgift»; prices via tokens). Kanazawa Shogi 2 costs € 6,99 (research file).
 Structural model it/guides/best-shogi-apps-iphone.html. Check ISSUES I-0354 (two wordings for Shogi Wars and the JSA,
-stale dates, Kanazawa without a URL) in /Users/anttiaittamaa/Downloads/githubcode/ISSUES.md and handle them the way the
+stale dates, Kanazawa without a URL) in ~/Downloads/githubcode/ISSUES.md and handle them the way the
 Italian page did (Kanazawa's Dutch store URL: https://apps.apple.com/nl/app/id911654012).
 
 ### Bill tracker
