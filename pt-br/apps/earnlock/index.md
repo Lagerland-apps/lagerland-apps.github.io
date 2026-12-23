@@ -242,7 +242,7 @@ faq:
     a: "É uma estimativa, e o cartão avisa isso. O iOS não deixa os apps lerem seu Tempo de Uso real por app, então o EarnLock conta o que consegue ver: cada vez que um app bloqueado barra você. Ele multiplica essas tentativas por 9 minutos."
 
 related_journal:
-  anchor: "O que um app de iPhone consegue mesmo bloquear e o que ele nunca vai bloquear"
+  anchor: "Bloquear aplicativos no iPhone: o que um app consegue mesmo bloquear e o que ele nunca vai bloquear"
 
 enrichment:
   use_cases:

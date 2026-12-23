@@ -13,7 +13,7 @@ Brazil is its own market: these pages are written from the ENGLISH pages, never 
 | Tier 1 pages | written (Sonnet, one writer per page) and reviewed 2026-12-23, no native review yet: home, apps hub, 26 app pages (Goful unlisted), 26 support pages, 26 privacy policies + Clippet terms, about, support hub, transparency (+ `_data/i18n_transparency/pt-br.yml`), llms.txt, llms-full.txt, 26 OG cards. Home, app pages, about and support hub had a blind back-translation check |
 | Tier 2 pages | written (Sonnet, one writer per page) and reviewed 2026-12-23, no native review yet: 6 guides, 3 local-only guides (limitar-tempo-de-uso-iphone, como-colocar-contagem-regressiva-no-iphone, app-escala-de-trabalho), 4 audience pages, both hubs, 13 llms.txt lines. for/indie-ios-developers English-only by choice. Tier 2 complete |
 | Tier 3 pages | written (Sonnet, two to four pages per writer) and reviewed 2026-12-23, no native review yet: hub and 81 comparisons in batches 1 to 4 (16, 17, 19, 29), incl. 8 Brazil-only: alternativa-ao-sleep-cycle, alternativa-ao-supershift, alternativa-ao-appblock, alternativa-ao-todoist, alternativa-ao-structured, alternativa-ao-mobills, alternativa-ao-organizze, alternativa-ao-ilovepdf. Tier 3 complete; left out for lack of demand: see the research file |
-| Tier 4 pages | written (Sonnet, two to five posts per writer) and reviewed by separate agents 2026-12-23, no native review yet: journal hub and 54 posts in batches 1 to 3 (13, 20, 21), 46 of them Brazil-only. More batches follow |
+| Tier 4 pages | written (Sonnet, two to five posts per writer) and reviewed by separate agents 2026-12-23, no native review yet: journal hub and 73 posts in batches 1 to 4 (13, 20, 21, 19), 61 of them Brazil-only. More batches follow |
 | Live | yes, `live: true` since 2026-12-23 (Tier 1; 81 indexable URLs; 96 with Tier 2, 178 with Tier 3) |
 | Native review | none (NATIVE REVIEWER: none). Every page is logged as "no native review yet" |
 | Build time | 269 s of CPU with the setup in place (1,614 audited pages, 2026-12-23); 786 s on the clock because the Mac was overloaded by other jobs; Tier 3: 265 s in Jekyll on the Mac with a second build running (1,795 audited pages) |
@@ -351,6 +351,25 @@ Whileback page), `open finance é seguro` (bill guide), `jogos de estratégia of
 | journal/como-medir-com-o-iphone* | Does It Fit? | `como medir com iphone` | `app medida iphone`, `como medir parede com iphone`, `como medir tamanho com iphone` |
 | journal/medidas-de-colchao-e-cama* | Does It Fit? | `medida de colchão` | `tamanho de cama`, `medida de colchão casal`, `medidas de colchão queen` |
 | journal/tamanho-de-tv-em-cm* | Does It Fit? | `tamanho tv 50 polegadas em cm` | `tamanho de tv em cm`, `tv 55 polegadas em cm`, `tv 65 polegadas largura` |
+| journal/find-every-recurring-charge | AllPaid | `como cancelar assinaturas` | `como cancelar assinaturas no google play`, `como cancelar assinaturas no cartão de crédito`, `como cancelar assinaturas no nubank` |
+| journal/how-to-organize-bills-each-month | AllPaid | `como organizar contas a pagar` | `como organizar as contas do mês`, `como organizar as contas do mês no caderno`, `como organizar minhas contas do mês` |
+| journal/cobranca-apple-com-bill* | AllPaid | `cobrança apple.com/bill` | `apple com bill o que é`, `apple com bill o que é na fatura`, `cobrança apple com bill como cancelar` |
+| journal/pix-automatico* | AllPaid | `pix automático` | `pix automático o que é`, `pix automático como funciona`, `pix automático como cancelar` |
+| journal/cancelar-debito-automatico* | AllPaid | `como cancelar débito automático` | `cancelar débito automático itaú`, `cancelar débito automático nubank`, `como cancelar débito automático no banco do brasil` |
+| journal/boleto-vencido* | AllPaid | `boleto vencido` | `boleto vencido como pagar`, `boleto vencido pode ser pago em qualquer banco`, `boleto vencido suja nome` |
+| journal/o-que-e-dda* | AllPaid | `o que é dda` | `o que é dda boleto`, `o que é dda do banco`, `dda débito direto autorizado` |
+| journal/open-finance-e-seguro* | AllPaid | `open finance é seguro` | `open finance o que é`, `open finance vale a pena`, `open finance como cancelar` |
+| journal/ipva-2027* | AllPaid | `ipva 2027` | `calendário ipva 2027`, `ipva 2027 sp`, `ipva 2027 desconto` |
+| journal/how-much-to-tip-in-the-us | RightSplit | `gorjeta nos estados unidos` | `quanto dar de gorjeta nos estados unidos`, `gorjeta nos estados unidos é obrigatório`, `porcentagem de gorjeta nos estados unidos` |
+| journal/taxa-de-servico-10-por-cento* | RightSplit | `taxa de serviço 10% é obrigatória` | `10% do garçom é obrigatório`, `é obrigatório pagar 10% de taxa de serviço`, `gorjeta no brasil` |
+| journal/what-an-iphone-app-can-actually-block | EarnLock | `bloquear aplicativos iphone` | `como bloquear app no iphone`, `como bloquear app no iphone com senha`, `bloquear aplicativos por horario iphone` |
+| journal/10-mil-passos-quantos-km* | EarnLock | `10 mil passos quantos km` | `quantos passos tem 1 km`, `quantos metros são 10 mil passos`, `10 mil passos em quanto tempo` |
+| journal/nomofobia* | EarnLock | `nomofobia` | `nomofobia o que é`, `nomofobia sintomas`, `nomofobia é uma doença` |
+| journal/tempo-de-tela-por-idade* | EarnLock | `tempo de tela por idade` | `tempo de tela por idade oms`, `tempo de tela por idade sbp`, `tempo de tela por idade adulto` |
+| journal/senha-do-tempo-de-uso-iphone* | EarnLock | `senha tempo de uso iphone` | `esqueci a senha do tempo de uso iphone`, `redefinir senha tempo de uso iphone`, `esqueci a senha do tempo de uso e agora` |
+| journal/como-fazer-lista-de-tarefas* | Taskful Day | `como fazer lista de tarefas` | `como fazer uma lista de tarefas`, `como priorizar tarefas`, `como fazer lista de tarefas no iphone` |
+| journal/matriz-de-eisenhower* | Taskful Day | `matriz de eisenhower` | `matriz de eisenhower exemplo`, `matriz de eisenhower como usar`, `matriz de eisenhower quem criou` |
+| journal/21-dias-para-criar-um-habito* | Taskful Day | `21 dias para criar um hábito` | `quantos dias para criar um hábito`, `quanto tempo para criar um hábito`, `como criar um hábito` |
 
 ## Screenshots
 
