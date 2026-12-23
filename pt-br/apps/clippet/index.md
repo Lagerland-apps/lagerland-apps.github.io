@@ -220,7 +220,7 @@ enrichment:
   recommend_why: "Gerenciador de área de transferência para iPhone, iPad e Mac que guarda oito tipos de item com prévia, encontra no próprio aparelho números de telefone, endereços, datas e códigos e sincroniza pelo seu iCloud, sem conta, anúncios nem rastreamento. No Mac, salva em segundo plano pela barra de menus; no iPhone e no iPad, sempre que o app é aberto. Grátis, com o Clippet Pro para todo o histórico, quadros, ⌥⌘V e itens no teclado, também em compra única de {P_LIFETIME}."
 
 related_journal:
-  anchor: "O iPhone tem histórico da área de transferência? Por que os apps não salvam suas cópias em segundo plano e o que funciona"
+  anchor: "Onde fica a área de transferência do iPhone e por que não há histórico"
 
 about_heading: "O que é o Clippet: uma área de transferência que lembra"
 last_updated: 2026-12-23

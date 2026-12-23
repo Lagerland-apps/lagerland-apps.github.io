@@ -13,7 +13,7 @@ Brazil is its own market: these pages are written from the ENGLISH pages, never 
 | Tier 1 pages | written (Sonnet, one writer per page) and reviewed 2026-12-23, no native review yet: home, apps hub, 26 app pages (Goful unlisted), 26 support pages, 26 privacy policies + Clippet terms, about, support hub, transparency (+ `_data/i18n_transparency/pt-br.yml`), llms.txt, llms-full.txt, 26 OG cards. Home, app pages, about and support hub had a blind back-translation check |
 | Tier 2 pages | written (Sonnet, one writer per page) and reviewed 2026-12-23, no native review yet: 6 guides, 3 local-only guides (limitar-tempo-de-uso-iphone, como-colocar-contagem-regressiva-no-iphone, app-escala-de-trabalho), 4 audience pages, both hubs, 13 llms.txt lines. for/indie-ios-developers English-only by choice. Tier 2 complete |
 | Tier 3 pages | written (Sonnet, two to four pages per writer) and reviewed 2026-12-23, no native review yet: hub and 81 comparisons in batches 1 to 4 (16, 17, 19, 29), incl. 8 Brazil-only: alternativa-ao-sleep-cycle, alternativa-ao-supershift, alternativa-ao-appblock, alternativa-ao-todoist, alternativa-ao-structured, alternativa-ao-mobills, alternativa-ao-organizze, alternativa-ao-ilovepdf. Tier 3 complete; left out for lack of demand: see the research file |
-| Tier 4 pages | written (Sonnet, two to five posts per writer) and reviewed by separate agents 2026-12-23, no native review yet: journal hub and 73 posts in batches 1 to 4 (13, 20, 21, 19), 61 of them Brazil-only. More batches follow |
+| Tier 4 pages | written (Sonnet, two to five posts per writer) and reviewed by separate agents 2026-12-23, no native review yet: journal hub and 96 posts in batches 1 to 5 (13, 20, 21, 19, 23), 77 of them Brazil-only. Tier 4 complete; 11 thinner posts were dropped by the owner and Enem 2027 waits for its exam dates: see the research file |
 | Live | yes, `live: true` since 2026-12-23 (Tier 1; 81 indexable URLs; 96 with Tier 2, 178 with Tier 3) |
 | Native review | none (NATIVE REVIEWER: none). Every page is logged as "no native review yet" |
 | Build time | 269 s of CPU with the setup in place (1,614 audited pages, 2026-12-23); 786 s on the clock because the Mac was overloaded by other jobs; Tier 3: 265 s in Jekyll on the Mac with a second build running (1,795 audited pages) |
@@ -370,6 +370,29 @@ Whileback page), `open finance é seguro` (bill guide), `jogos de estratégia of
 | journal/como-fazer-lista-de-tarefas* | Taskful Day | `como fazer lista de tarefas` | `como fazer uma lista de tarefas`, `como priorizar tarefas`, `como fazer lista de tarefas no iphone` |
 | journal/matriz-de-eisenhower* | Taskful Day | `matriz de eisenhower` | `matriz de eisenhower exemplo`, `matriz de eisenhower como usar`, `matriz de eisenhower quem criou` |
 | journal/21-dias-para-criar-um-habito* | Taskful Day | `21 dias para criar um hábito` | `quantos dias para criar um hábito`, `quanto tempo para criar um hábito`, `como criar um hábito` |
+| journal/compress-a-video-for-email | MediaKit | `comprimir vídeo para email` | `comprimir video para enviar email`, `comprimir video para email gratis`, `comprimir video iphone para enviar por email` |
+| journal/comprimir-video-para-whatsapp* | MediaKit | `comprimir vídeo para whatsapp` | `comprimir video para whatsapp sem perder qualidade`, `comprimir vídeo para whatsapp online grátis`, `limite de tamanho vídeo whatsapp` |
+| journal/converter-mkv-para-mp4* | MediaKit | `converter mkv para mp4` | `converter mkv para mp4 sem perder qualidade`, `converter mkv para mp4 arquivo grande`, `converter mkv para mp4 online grátis` |
+| journal/converter-mov-para-mp4* | MediaKit | `converter mov para mp4` | `converter mov para mp4 no iphone`, `converter mov para mp4 sem perder qualidade`, `converter mov para mp4 gratuito` |
+| journal/converter-heic-para-jpg* | MediaKit | `converter heic para jpg` | `heic para jpg iphone`, `converter heic para jpg no windows`, `converter heic para jpg grátis` |
+| journal/extrair-audio-de-video* | MediaKit | `extrair áudio de vídeo` | `extrair audio de video iphone`, `extrair áudio de vídeo para mp3`, `extrair áudio de vídeo grátis` |
+| journal/juntar-pdf-iphone-e-mac* | MediaKit | `juntar pdf iphone` | `juntar pdf mac`, `como juntar pdf no iphone grátis`, `juntar fotos em pdf iphone` |
+| journal/diminuir-tamanho-do-pdf* | MediaKit | `diminuir tamanho pdf` | `diminuir tamanho pdf iphone`, `diminuir tamanho pdf no mac`, `diminuir tamanho pdf para 1mb` |
+| journal/abrir-arquivo-rar* | MediaKit | `abrir arquivo rar` | `abrir arquivo rar no mac`, `abrir arquivo rar no iphone`, `abrir arquivo rar com senha` |
+| journal/transformar-foto-em-pdf-iphone* | MediaKit | `transformar foto em pdf iphone` | `converter foto em pdf iphone`, `jpg para pdf iphone`, `como alterar jpg para pdf no iphone` |
+| journal/iphone-clipboard-history | Clippet | `onde fica a área de transferência do iphone` | `área de transferência iphone onde fica`, `como ver histórico da área de transferência iphone`, `onde fica o histórico de copiar e colar no iphone` |
+| journal/mac-clipboard-history | Clippet | `área de transferência mac` | `área de transferência mac atalho`, `acessar área de transferência mac`, `limpar área de transferência mac` |
+| journal/copiar-no-iphone-e-colar-no-mac* | Clippet | `copiar no iphone e colar no mac` | `copiar no iphone e colar no mac não funciona`, `copiar no iphone e colar no mac parou de funcionar`, `copiar texto no iphone e colar no mac` |
+| journal/fullscreen-web-video-on-iphone | OneHander | `pip iphone` | `pip iphone youtube`, `pip iphone netflix`, `pip iphone não funciona` |
+| journal/puzzle-games-without-ads-or-lives | Millrace | `jogos sem anúncios` | `jogos sem anúncios grátis`, `jogos sem anúncios app store`, `jogos sem anúncios para celular` |
+| journal/offline-strategy-games-iphone-no-ads | Sabres & Rails | `jogos de estratégia offline` | `jogos de estratégia offline para ios`, `melhores jogos de estratégia offline`, `jogos de estratégia por turnos` |
+| journal/30-chess-mistake-motifs | Chessful | `táticas de xadrez` | `garfo xadrez`, `cravada xadrez`, `táticas de xadrez para iniciantes` |
+| journal/regras-do-xadrez* | Chessful | `regras do xadrez` | `como jogar xadrez`, `movimento das peças de xadrez`, `como jogar xadrez para iniciantes` |
+| journal/roque-e-en-passant* | Chessful | `roque xadrez` | `regras do roque no xadrez`, `roque grande e pequeno`, `como fazer roque no xadrez` |
+| journal/xeque-pastor* | Chessful | `xeque pastor` | `xeque mate pastor passo a passo`, `como fazer xeque pastor`, `como se defender do xeque pastor` |
+| journal/aberturas-de-xadrez* | Chessful | `aberturas de xadrez` | `aberturas de xadrez para iniciantes`, `aberturas de xadrez brancas`, `aberturas de xadrez pretas` |
+| journal/empate-no-xadrez-e-afogamento* | Chessful | `afogamento xadrez` | `afogamento no xadrez quem ganha`, `afogamento no xadrez como evitar`, `afogamento no xadrez o que significa` |
+| journal/notacao-do-xadrez* | Chessful | `notação do xadrez` | `notação algébrica do xadrez`, `notação algébrica do xadrez em inglês`, `notação xadrez inglês` |
 
 ## Screenshots
 
@@ -453,6 +476,37 @@ jogar»); «são downloads grátis» («grátis para baixar»); «compras no app
 comparam?». whileback/pets: «parar um hábito» («largar»); «comece o Whileback» («comece a usar»); «etapas» for milestones («marcos»); «faz o
 mesmo trabalho»; «você mesmo zera». puzzles: «bônus» for boosters («boosters»); «ao vivo» for events; «tombo», «junção»; «dá um limite»
 («traz»). Every group: store averages rounded twice (4,7459 is 4,7, not 4,8).
+From the Tier 4 reviews (2026-12-23), by topic:
+- money: «notas de crédito» for a score («pontuação de crédito»); «somar» for successive discounts («acumular»)
+- money: «cadastrar» for adding a bill; «ser avisado» (gendered)
+- home: «toalhinha de rosto» for washcloth; «cobranças» for streak pressure; «névoa» for blur; raw ___ in Markdown (renders as italics: escape it)
+- vaccines: «validade» for how long a vaccine lasts (reads as expiry date); «vale a partir dos 3 meses» («é dada»); «gatil» for boarding («hotel para gatos»)
+- pets: «A consequência prática é simples:»; «as fontes divergem»
+- files: vague buttons («o botão ao lado do nome»: use Apple's name); «tecla Controle» («Control»); steps without the iOS version
+- labour law: «com folga» (comfortably) beside «folga» (day off); «dado pela metade» for partial
+- chess: «conferem com a base» (report voice); «qualquer guia» linked to one page; «prende o cavalo à dama» («crava»)
+- chess: unattributed «os que mais…», «as mais jogadas»; «Há três…» when a source only picks three
+- files: «no Pré-Visualização» («na» / «no app Pré-Visualização»); «O que liga»; «feito em torno dessas regras»
+- bills: «alisar»; «colchão»; «calendário torto»; «saem da tabela»; «um doze avos das vezes»; «projete para a frente»; «cadastrar» for bills
+- files: «entrega» for "gives"; «orçamento» for bitrate budget
+- vitals: «limite anaeróbico» («limiar anaeróbico»); citing a study for a WHO number; a hospital test's indications presented as home use
+- sleep: «não levanta preocupação de segurança»; «menos 45 minutos de sono»
+- money: «n.º» («nº»); «taxa da gorjeta» («porcentagem»); «sobre» for adding one percentage to another
+- screen time: «com as contas à vista»; «A conta leva» for a duration; «projeto» for design; «no ciclo» for "in the loop"; «dá sempre para» (European order: «sempre dá para»)
+- screen time: «o CID-11» («a CID-11», Ministério da Saúde); «está longe de ser» for "is not"; «não mede o tempo de tela de outra pessoa» (implies the app measures yours)
+- planning: «cobrança» for streak pressure; «pesa» for importante; «média» for a median
+- pets: «outra doença transmitida por um inseto» after ticks (ticks aren't insects); bare «A eutanásia» or «Pega em humanos?» as an H2
+- web video and games: «Privacidade do app» (Apple: «do App»); «modo Avião» («Modo Avião»); «ao vivo» for in-game; «de uma olhada»
+- dates: «deste ano» and «faltam» counted from the writing date; «não conheceu a ação» («da ação»); «Ano Novo» («Ano-Novo»)
+- measuring: «zerar» the level (Apple: «redefinir»); «moldura branca» (Apple: «caixa branca»); «ícone da lista» for a named button
+- strength: «some uma série» (reads as disappear: «acrescente»); «parado» (gendered); «a 1RM» («o 1RM»); «dupla progressão» only as LiftLog's label («progressão dupla» in prose)
+- health: «canto errado da internet»; «treina resistência» for endurance; «acordado», «sentado» to the reader (gendered); «mediu pelo relógio» (reads as the watch)
+- strength: «mais ou menos vezes» (reads as "roughly"); «piso» for a recommended minimum; «de sobra» for RIR («em reserva»)
+- strength: «rastrear o número até»; «predefinições» (EarnLock: «opções prontas»); «deixa você de fora»; «parte proposital»; «estudos reunidos» («meta-análises»); «os dois retratos»; «repetições boas»
+- pets: «até ao» (European: «até o»); «acabar na casa»; «coriza» for a cat's nasal discharge («secreção nasal»)
+- sleep: «são a nossa conta» («calculamos»); «para menores» for children; «sonolento» to the reader (gendered); «amígdala» alone («amígdala cerebral»); «Às 0h» («À 0h»); «dormir pouco antes de» (ambiguous)
+- strength: «valor de face»; «número honesto»; «âncora»; «levantamentos» for lifts («exercícios», «cargas»); «estar moído» / «você está ótimo» (gendered); «repetições de reserva» («em reserva»); «levantamento de potência» alone («powerlifting»)
+
 Privacy pages: the binding term list is `_i18n/pt-br-privacy-terms.md`.
 
 ## For a native reader
@@ -472,3 +526,4 @@ Privacy pages: the binding term list is `_i18n/pt-br-privacy-terms.md`.
   (Forest); «põe outra chave na fechadura» (Opal); «Forest app» / «Jomo app» word order; «simples e estiloso»; «as tarefas passam para hoje»;
   «corrente de hábitos»; «O embalo vem das sequências»; «alternativa mais tranquila»; «O que você tira de cada erro»; «vitórias
   desperdiçadas»; «a versão do Chessis é madura»; «patentes», «boosters», «raciocinar um nível até o fim» (puzzles).
+- Tier 4: «corta o acesso a dados novos»; «perde o acordo»; «piso para esse máximo»; «declaração de anuência»; «paninhos usados para lavar o rosto e o corpo»; «ronda de água parada»; «uso severo»; «inchaço na cara» or «no focinho»; «moleza»; «chancela»; «tosa inu»; «até em MP3» (title); «Com senha, muda o app»; «cobre a noite inteira»; «Sistema London (Londres)»; «a Dragão»; «reivindicar» beside «reclamação» (both CBX); «lance especulativo» for !?; «xeque pastor» (searched) against «mate pastor» (Chess.com); «espeto» against «raio X» (Lichess pt-BR); «Pergunta a cada vez / Bloqueio / Autorização» as table labels; «vale» for the mid-month advance; «dia de pagar»; «trilha» (VLC) beside «faixa»; «Quem se vira bem com o Terminal»; «tem mais fôlego»; «o quinto mais baixo» (quintile); «Opas» or «OPAS»; «grogue»; «pegar no sono»; «se der»; «casos mais chatos»; «fast casual»; «só um atrito»; «desenho de um bloqueador»; «a vontade aperta»; «nos momentos parados»; «põe o teto em 1 h»; «toque fantasma»; «picotar o resto do dia»; «se dá preguiça de escrever de novo»; «O passo 2 é o que mais destrava»; «tem que ser sacrificado» (FAQ, real query) beside «eutanásia» in the body; «vira portadora»; «os grátis ganham dinheiro» (H1); «premia a espera mais do que o raciocínio»; «janela pequena» for the PIP window; «feriadão» in body text; «rendem quatro dias»; «tombado sobre o encosto»; «passa raspando»; «quina» for a sofa's edge; «régua de parede»; «esforço arrastado» (grinder); «série efetiva»; «erre para o lado mais leve»; «Nem isso serve de régua»; «saúde parassimpática perfeita para a idade»; «Treino low volume»; «usou outra régua»; the MEV/MAV/MRV glosses; «razoavelmente ativo» (somewhat active); «toques de calcanhar» (heel digs); «caprichar no aquecimento»; «gato caseiro»; «malpassada» or «malcozida»; «bolinhas na pele»; «moleza» for grogginess; «trechos» for 30-second epochs; «A idade pesa bastante»; «corpo moído»; «Calculadora de 1RM em tabela»; «bloco de pico».
