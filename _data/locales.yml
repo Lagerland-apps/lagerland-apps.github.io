@@ -8,6 +8,10 @@
 #                what the App Store shows in that storefront (checked date in the language sheet).
 #   strings      the standard price line ("Free, Premium from $3.99/mo, $24.99/yr, or $39.99 lifetime"),
 #                the platform list join word and the free-trial label pattern ({n} = number of days/months).
+#   punct        optional: the marks the templates put between words where the default is ", " " " "." ":"
+#                (list, word, stop, colon). Only languages that don't use Latin punctuation need it (Japanese).
+#   stamp_date   optional: date format on stamps and postmarks (default "%d.%m.%y"; Japan reads year first)
+#   badge        optional: "name_first" when Apple's badge puts a large "App Store" above the small line (Japanese)
 en:
   territory: USA
   html_lang: en
@@ -307,3 +311,40 @@ es-mx:
     trial_days: "{n} días de prueba gratis"
     trial_months: "{n} meses de prueba gratis"
     trial_years: "{n} años de prueba gratis"
+ja:
+  territory: JPN
+  html_lang: ja
+  hreflang: [ja]
+  og_locale: ja_JP
+  dir: ltr
+  native_name: "日本語"
+  live: false
+  # Checked 2026-12-24 against the Japanese App Store (iTunes lookup API, country=jp, lang=ja_jp, and the
+  # apps.apple.com/jp pages of all 25 live apps): "¥2,000", "¥600" with a half-width yen sign (U+00A5), no space,
+  # thousands comma, no decimals; free apps "無料".
+  currencies:
+    JPY: { symbol: "¥", position: before, decimals: 0, decimal: ".", group: "," }
+  punct: { list: "、", word: "", stop: "。", colon: "：" }
+  badge: name_first
+  stamp_date: "%y.%m.%d"
+  strings:
+    free: "無料"
+    from: "は"
+    per_month: "/月"
+    per_year: "/年"
+    per_week: "/週"
+    lifetime: "（買い切り）"
+    once: "1回だけ"
+    or: "または"
+    and: "と"
+    one_time_purchase: "買い切り"
+    default_tier: "プレミアム"
+    family_sharing: "ファミリー共有"
+    decimal: "."
+    serial_comma: ""
+    trial_one_day: "1日間の無料トライアル"
+    trial_one_month: "1か月間の無料トライアル"
+    trial_one_year: "1年間の無料トライアル"
+    trial_days: "{n}日間の無料トライアル"
+    trial_months: "{n}か月間の無料トライアル"
+    trial_years: "{n}年間の無料トライアル"

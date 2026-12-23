@@ -65,6 +65,10 @@ defaults:
     values:
       lang: es-mx
   - scope:
+      path: "ja"
+    values:
+      lang: ja
+  - scope:
       path: ""
       type: apps
     values:

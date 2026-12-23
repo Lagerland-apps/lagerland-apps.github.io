@@ -1,0 +1,214 @@
+# Language sheet: Japanese (ja), Japan
+
+Never published (`_i18n` is excluded from the build). Rulebook: TRANSLATION.md. Read this sheet before writing or
+reviewing any Japanese page. Every decision a translator would otherwise make differently per page lives here.
+Pages are written from the ENGLISH pages, never from another translation.
+
+## Status
+
+| Item | Status |
+|---|---|
+| Setup (config default, locales.yml block, `_data/i18n/ja.yml`, sitemap and feed stubs) | done 2026-12-24 (ja.yml written by a Sonnet agent, reviewed and copy-edited by another model: 103 of 371 values changed; rendered with throwaway app, support and privacy pages at 1280 and 320 px) |
+| Keyword research (Tier 1) | 2026-12-24: Google suggest (hl=ja, gl=jp), Bing (ja-JP), App Store hints (storefront 143462), "People also ask" for 10 queries, Search Console filtered to Japan. Raw data: `_i18n/ja-keywords.md` |
+| Tier 1 pages | not started: waits for the owner's OK on this sheet |
+| Tier 2, 3, 4 | not started |
+| Live | no (`live: false`) |
+| Native review | none (NATIVE REVIEWER: none). Every page is logged as "no native review yet" |
+| Build time | 219 s for the full site before Japanese (2026-12-24) |
+
+## Market and register
+
+- Market: Japan. Folder `/ja/`, `<html lang="ja">`, hreflang `ja`, og:locale `ja_JP`, territory JPN, currency JPY.
+- Engines (TRANSLATION.md 7.4): Google first (Yahoo! JAPAN shows Google's results), then Bing. Tools: Search Console, Bing Webmaster Tools.
+- **Formality: です・ます on every page, without あなた.** Reasons: the rulebook default; Apple Japan writes です・ます; our 26 apps'
+  Japanese catalogs write です・ます (about 14,000 strings with it), so app strings can be quoted as they are.
+- Drop the subject. Where a contrast needs one: 「自分の」, 「手元の」, 「ご自身の」 (health and privacy). Third person in policies: 「ユーザー」. Never 「お客様」
+  (a company voice; the site speaks for a one-person studio) and never あなた, except inside a quoted app string.
+- だ・である never, except in 体言止め headings, labels, table cells and list items. Within one list: all 体言止め or all です・ます.
+- Instructions: 「〜をタップします」 in steps, 「〜してください」 only for a real request. Requests for contact: 「ご連絡ください」.
+- The studio: 「Lagerland Apps」 or 「開発者」. "we / I" is dropped or written 「開発者」. Never 弊社, 当社, 私.
+- Keigo stays light: no 「〜させていただきます」, no 「ご利用いただけます」 where 「使えます」 says it.
+
+## Typography and punctuation
+
+- Full-width 、。「」（）：？！ ; nested quotes 『』. No “ ” and no straight quotes in visible text. No full stop after a closing 」 that ends a label.
+- Half-width digits and Latin letters. **No space between Japanese and Latin letters or digits** (Apple Japan: 5,861 against 77).
+  Our app strings are mixed: remove the space when a label is quoted in running text.
+- ！ at most never in body text. ？ is full-width, also after Latin.
+- Lists of nouns: 、 in sentences, ・ in titles, labels and headings (「睡眠・HRV・回復」). Before the last item no 「と」 is needed.
+- Ranges with 〜 (「3〜5回」, 「24〜48時間」). No em or en dash anywhere, and no ― or ── as a pause: write two sentences.
+- Menu paths as Apple Japan writes them: 「設定」＞「[自分の名前]」＞「サブスクリプション」 (full-width ＞, each part in 「」). UI labels in 「」.
+- Numbers: 1,000 with a comma, decimal point, 30% half-width, units without a space (5kg, 8時間, 35℃, 5GB). 万 for round numbers from 10,000 up in prose.
+- Times: 「午後10時30分」 or 「22:30」 (one form per page). Dates 「2026年12月24日」, printed by date.html.
+- SEO titles: 30 characters or fewer, searched words first, the app name last after ｜ (「カウントダウンアプリ｜Soon.」). Descriptions 50 to 100 characters.
+- Katakana with the long vowel: ユーザー, ブラウザー is written ブラウザ (searched form), サーバー, フォルダ, カテゴリ, デベロッパ only when Apple's label is quoted (else 開発者).
+- Counters: アプリ「本」 (「{APP_COUNT}本のアプリ」), ウィジェット「種類」, 画面「枚」, 問題「問」.
+- Kanji or kana: ください, できる, すべて, さまざまな (a tell, avoid), とき, こと, もの, ため, ほか, いつでも in kana; 今日, 毎日, 一度 in kanji.
+- Line breaks: never force one with <br> inside a word; CSS handles `line-break: strict`.
+
+## Formats (checked 2026-12-24 against the Japanese App Store)
+
+Source: iTunes lookup API (`country=jp&lang=ja_jp`) for all 25 live apps and Things 3, and their apps.apple.com/jp product pages.
+
+| What | Format seen | Where | In the site |
+|---|---|---|---|
+| Price | `¥2,000`, `¥150`, `¥600`: half-width ¥ (U+00A5) first, no space, comma for thousands, no decimals | Mockly, OneHander, Things 3 (`¥1,500`); purchase rows (「プレミアム月額 ¥600」) | locales.yml `JPY: position before, decimals 0, group ","` |
+| Free app | `無料` | every free app of ours | `strings.free` |
+| In-app purchases | 「アプリ内購入」 | Observa page | glossary |
+| Privacy label | 「データの収集なし」 | Observa page | glossary |
+| Family Sharing | 「ファミリー共有」 | Observa page | `strings.family_sharing` |
+| Ratings / reviews | 「評価とレビュー」, 「1件の評価」 | Observa page | glossary |
+
+Stamp and postmark dates are year first (`26.03.28`, `stamp_date` in locales.yml): 03.12.25 would read as 2003. The home page prints two such dates
+itself (`pm_date`, `pm`): use `%y.%m.%d` there too.
+
+Price line pattern: `無料、プレミアムは¥600/月、¥4,000/年または¥6,000（買い切り）`. Trial label `7日間の無料トライアル`. Zero price: `{P_ZERO}` prints `¥0`.
+The joining marks 、。： and the missing spaces come from the `punct` block in locales.yml, new with this language.
+Note: the App Store shows the developer's personal name and address. That never goes on the site: "Lagerland Apps".
+
+## Glossary
+
+Companion files: `_i18n/ja-glossary.md` (per app: verbatim Japanese strings, App Store name, subtitle and keyword field) and
+`_i18n/ja-apple-terms.md` (Apple Japan's own names with sources). A feature name is written exactly as the app's Japanese
+interface shows it unless the glossary flags it as defective; an Apple name exactly as Apple Japan writes it.
+
+**Language claims.** All 26 apps have a Japanese catalog (99 to 100% of keys), and the Japanese storefront lists Japanese for all 25 live
+apps (read 2026-12-24), OneHander included since 1.3.7. So every page may say the app is in Japanese.
+Siri phrases have no Japanese in AppMeta Pulse, LiftLog, MediaKit, RightSplit and Whileback: never print a Japanese Siri command for them.
+
+**Paid tier names** per app: table at the top of `_i18n/ja-glossary.md` (from the Japanese store's purchase rows). Monthly and yearly are 月額 and 年額.
+
+**App names in Japan.** Names stay in Latin script (TRANSLATION.md 8.3). Two apps carry a Japanese name in the store: Chessful is
+「チェスフル」 there (its Home Screen name stays Chessful), and Whileback is 「いつぶり」 in the store AND under the icon. Proposal, waiting for the
+owner: write Chessful and Whileback everywhere, and name the Japanese form once near the top of those app pages and in their FAQ, so readers find the app.
+
+The terms that matter most across the site:
+
+| English | Japanese on the site | Source |
+|---|---|---|
+| (address) you | no pronoun; です・ます | this sheet |
+| Download on the App Store (badge) | App Store / からダウンロード (large name first) | Apple badge artwork ja-jp, read 2026-12-24 |
+| Free / In-App Purchases | 無料 / アプリ内購入 | Japanese App Store |
+| subscription / cancel | サブスクリプション (サブスク in titles, keywords and light prose) / 解約; the button is 「サブスクリプションをキャンセル」 | support.apple.com/ja-jp/118428, keywords |
+| request a refund | reportaproblem.apple.com: 「返金をリクエストする」 | support.apple.com/ja-jp/118223 |
+| lifetime (purchase) | 買い切り everywhere on the site (apps show 買い切り, 永久, 永久版 or ライフタイム: flagged in the glossary) | store purchase rows, keywords |
+| free trial | 無料トライアル | Apple Japan, app catalogs |
+| Family Sharing | ファミリー共有 | Apple Japan |
+| Settings / System Settings | 「設定」 / 「システム設定」 | Apple Japan |
+| Apple Account | Apple Account | Apple Japan (317 hits, never アカウント) |
+| Health app / Apple Health | ヘルスケアアプリ, 「ヘルスケア」 / Appleのヘルスケア | Apple Japan |
+| HRV | 心拍変動（HRV） at first mention, then HRV as in Observa; SDNN for Apple Health | Apple Japan, Observa catalog |
+| resting heart rate | 安静時心拍数 | Apple Japan, Observa |
+| readiness | Observa レディネス, AfterShift 準備度, GymLogger X コンディション: each app's own label. Apple's own Watch feature is also 準備度: write 「AfterShiftの準備度」 where the two could be confused | app catalogs, support.apple.com/ja-jp watchOS guide |
+| sleep score / sleep debt | 睡眠スコア / 睡眠負債 | Apple Japan, catalogs, keywords |
+| sleep stages | 覚醒, レム, コア, 深い as labels; 「レム睡眠」, 「コア睡眠」, 「深い睡眠」 in sentences; 睡眠ステージ | Apple Japan, Observa |
+| heart rate zones | 心拍数範囲 for Apple's feature; an app's own label otherwise | Apple Japan |
+| video | 動画 in our copy (searched, and in MediaKit); ビデオ only in Apple's own labels | keywords, Apple Japan |
+| Screen Time | スクリーンタイム; iOS 27 「スケジュール」 and 「許容時間」 (iOS 26 and earlier: 「休止時間」) | Apple Japan |
+| Focus / Sleep Focus | 集中モード / 「睡眠」集中モード | Apple Japan |
+| Home Screen / Lock Screen | ホーム画面 / ロック画面 | Apple Japan |
+| Live Activities / Smart Stack | ライブアクティビティ / スマートスタック | Apple Japan |
+| Dynamic Island / StandBy | Dynamic Island / スタンバイ | Apple Japan |
+| iCloud sync | iCloud同期, iCloudで同期 | catalogs |
+| VO2 max / Cardio Fitness | 最大酸素摂取量（VO2 max） / 心肺機能レベル | Apple Japan |
+| widget / Shortcuts / Wallet | ウィジェット / ショートカット / ウォレット | Apple Japan |
+| tracking / no tracking | トラッキング / トラッキングなし; iOS button 「アプリにトラッキングしないように要求」 | support.apple.com/ja-jp/102420 |
+| Data Not Collected / App Privacy | データの収集なし / アプリのプライバシー | Japanese App Store |
+| clipboard / paste | クリップボード / ペースト (コピー&ペースト, コピペ in keywords and light prose) | Apple Japan, keywords |
+| shift / roster / night shift / nap | シフト / シフト表 / 夜勤 / 仮眠 | AfterShift |
+| bill (AllPaid) | 支払い in prose; the app's own label is 「請求」. 請求書 alone reads as a business invoice: never as the lead word | AllPaid catalog, keywords |
+| split the bill / settle up | 割り勘 / 精算 | RightSplit, keywords |
+| vaccination record / pet record book | ワクチン接種記録 / ペット手帳 | Pawza, keywords |
+| workout / set / rep / rest | ワークアウト (筋トレ in titles and prose) / セット / 回 (レップ only as GymLogger X's label) / 休憩 | GymLogger X, LiftLog, keywords |
+| blunder / mistake / review (chess) | 大悪手 / ミス / 棋譜レビュー; Shogiful 大悪手 / 悪手 / 検討; Xiangqiful 大悪手 / 悪手 / 解析 | app catalogs |
+| xiangqi | 中国将棋（シャンチー） at first mention, then シャンチー; 「シャンチー」 alone is mostly the Marvel film in search | keywords, Xiangqiful |
+| chess puzzle / tsume | チェス問題 / 詰将棋 | keywords, Shogiful |
+| Civil War / Union / Confederacy | 南北戦争 / 北軍 / 南軍 | Sabres & Rails |
+| countdown / days left | カウントダウン / あと何日 | Soon., keywords |
+| to-do | タスク, やること, ToDoリスト | Taskful Day, keywords |
+| logic puzzle | 論理パズル, パズルゲーム. ロジックパズル in Japan is mostly nonograms: only in keywords | keywords |
+| Journal (section) | ブログ; URLs stay `/ja/journal/` (ジャーナル is Apple's app) | as for es-mx and pt-br |
+| Comparisons / Alternatives | 比較 / 代わりになるアプリ | this sheet |
+| transparency report | 透明性レポート (also the nav label) | this sheet |
+| about page (nav) | 開発者について | strings review |
+| privacy-first | プライバシー重視 | strings review |
+| developer tools | 開発ツール | strings review |
+| free with paid options | 基本無料 (sticky bar), 無料・Pro (stamps) | strings review |
+| rating N out of 5 | 5点満点中N点 | strings review |
+| stamp sheet (design metaphor) | 切手シート, 「シート2025-{year}・フィンランドで発行」; first-day postmark 「初日印」 | Japanese stamp-collecting terms |
+| developer | 開発者; 個人開発 for the one-person studio | keywords |
+
+## Keyword research
+
+Raw suggestions and the reasoning per page: `_i18n/ja-keywords.md`. This table is final. Strength is a judgment from suggestion depth,
+intent fit and App Store hints: there are no search volumes. Japanese queries are typed with spaces; pages write them as natural
+compounds (「筋トレ記録アプリ」 for `筋トレ 記録 アプリ`), and `seo.keywords` keep the typed form.
+
+| Page | Primary query | Secondary queries | Strength |
+|---|---|---|---|
+| Home (/ja/) | `広告なし アプリ` | `買い切り アプリ`, `mac アプリ おすすめ`, `apple watch アプリ おすすめ` | weak (tails are games and YouTube) |
+| Apps hub (/ja/apps/) | `iphone 便利アプリ` | `iphone アプリ おすすめ`, `ipad アプリ おすすめ` | medium |
+| About | `個人開発 アプリ` | `個人開発者` | weak (brand page) |
+| Support hub | `サブスク 解約 iphone` | `app store 返金`, `iphone サブスク 確認`, `apple.com/bill とは` | strong |
+| Transparency | `アプリ トラッキング` | `アプリ トラッキング 許可`, `アプリ 安全性 確認`, `sdk とは` | strong |
+| AfterShift | `シフト勤務 アプリ` | `夜勤明け 睡眠`, `看護師 シフト アプリ`, `睡眠負債` | medium (`シフト管理 アプリ` is staff scheduling and part-time pay: avoid) |
+| AllPaid | `支払い管理 アプリ` | `サブスク管理 アプリ`, `固定費 管理 アプリ`, `支払い リマインダー` | strong |
+| AppMeta | `app store connect mac` | `app store connect api`, `aso ツール` | medium |
+| AppMeta Pulse | `app store connect iphone` | `アプリ 売上 確認`, `mrr とは` | weak |
+| Chessful | `チェス アプリ` | `チェス 練習`, `チェス 解析`, `チェス 初心者`, `チェス 問題` | strong |
+| Clippet | `クリップボード 履歴 iphone` | `クリップボード アプリ`, `クリップボード 履歴 mac`, `コピペ アプリ` | strong |
+| Does It Fit? | `家具 サイズ アプリ` | `メジャー アプリ`, `寸法 測る アプリ`, `iphone 計測アプリ` | medium |
+| EarnLock | `スマホ依存 アプリ` (write スマホ依存対策; no medical claim) | `アプリ制限 アプリ`, `アプリ ロック iphone`, `インスタ 制限 アプリ` | strong |
+| GymLogger X | `apple watch 筋トレ` | `筋トレ 記録 apple watch`, `トレーニング 記録 アプリ` | medium |
+| LiftLog | `筋トレ 記録 アプリ` | `筋トレ アプリ 買い切り`, `筋トレ ノート`, `ジム 記録 アプリ` | strong |
+| MediaKit | `動画 圧縮 iphone` | `動画 圧縮 mac`, `heic jpg 変換`, `pdf 結合 mac`, `動画 変換 アプリ` (MediaKit writes no MP3) | strong |
+| Millrace (never the number title) | `パズルゲーム 広告なし` | `パズルゲーム オフライン`, `論理パズル アプリ` | strong |
+| Mockly | `モックアップ iphone` | `モックアップ 作成`, `app store スクリーンショット 作成`, `app store スクリーンショット サイズ` | medium |
+| Observa | `apple watch 心拍変動` | `睡眠スコア`, `睡眠 アプリ apple watch`, `hrv アプリ` (`自律神経 アプリ`: keyword only, no medical claim) | strong |
+| OneHander | `動画 ブラウザ` (tails want downloads: never promise them) | `iphone 片手操作`, `iphone ブラウザ おすすめ` | weak |
+| Pawza | `ペット 手帳 アプリ` | `ペット 健康管理 アプリ`, `犬 ワクチン スケジュール`, `犬 健康管理 アプリ` | strong |
+| RightSplit | `割り勘 アプリ` | `割り勘 レシート`, `旅行 割り勘 アプリ`, `割り勘 計算` | strong |
+| Sabres & Rails | `南北戦争 ゲーム` | `戦略ゲーム アプリ`, `ターン制 ストラテジー` | weak |
+| Shogiful | `将棋 棋譜解析` | `将棋 解析`, `将棋 アプリ`, `詰将棋 アプリ`, `将棋 初心者 アプリ` | strong |
+| Soon. | `カウントダウン アプリ` | `カウントダウン ウィジェット`, `あと何日 アプリ`, `記念日 アプリ` | strong |
+| Tare | `天秤 パズル` | `脳トレ アプリ`, `頭の体操 アプリ`, `論理パズル アプリ` | medium |
+| Taskful Day | `タスク管理 アプリ` | `todoリスト アプリ`, `mac タスク管理`, `一日の予定 アプリ` | strong |
+| WanderWiki | `ウィキペディア ランダム` | `雑学 アプリ`, `wikipedia アプリ` | medium |
+| Whileback | `家事 管理 アプリ` | `家事 記録 アプリ`, `最後にやった日 アプリ`, `前回いつ` (App Store hints only) | medium |
+| Xiangqiful | `中国将棋` | `シャンチー ルール`, `シャンチー アプリ`, `中国将棋 ルール` | medium |
+| Goful (unreleased, unlisted) | `囲碁 アプリ` | `囲碁 初心者 アプリ`, `詰碁 アプリ`, `囲碁 ルール` | strong |
+
+Search Console, country Japan (read 2026-12-24): lagerland.app had 0 clicks and 33 impressions (29.10 to 21.12), the old github.io property 51
+clicks and 3.25k impressions (14.4 to 21.12, 231 queries, most clicks hidden by Google). Nearly all of it is English: wikiwand,
+shogi pieces, habitnow, fastlane frameit. The Japanese ones are about shogi (`詰将棋 アプリ`, `将棋アプリ 無料`, `将棋 アプリ おすすめ`,
+`将棋ウォーズ無料`), so Shogiful is the page with a head start. Nothing changes a Tier 1 primary.
+
+## Content that needs care in Japan
+
+- Shogiful, Goful: Japanese readers know shogi and go. Don't explain the game as the English page does for newcomers; keep every fact about the app.
+- RightSplit: no tipping in Japan. Tip features are for trips abroad; the everyday case is 飲み会 and 旅行の割り勘. Tax included in menu prices is normal.
+- Pawza: 狂犬病 and フィラリア are what owners look for, but add no veterinary or legal claim the English page lacks.
+- AllPaid: Japanese bills are often 口座振替 or コンビニ払い. Add no payment feature the app lacks.
+- Health and money pages: keep every caveat (「医療上の助言ではありません」). No 効果 or 改善 promise.
+
+## Screenshots
+
+`assets/screenshots/<slug>/ja/` already holds complete sets for 23 apps. MediaKit, Mockly and OneHander have none and keep the English set.
+
+## Tells to cut in Japanese (TRANSLATION.md 8.2, plus what reviews find)
+
+- 「いかがでしたか」, 「〜と言えるでしょう」, 「〜ではないでしょうか」, 「さまざまな」, 「〜することが重要です」, 「〜することができます」 (write 〜できます), a まとめ that repeats the page.
+- 「〜だけでなく、〜も」 and 「〜ではなく、〜です」 as a reveal; 「〜なし、〜なし、〜なし」 triads; 「まさに」, 「ぜひ」, 「手軽に」, 「簡単に」 as filler; 「あなたの」.
+- From the strings review (2026-12-24): 「プライバシーを第一にした」 (write プライバシー重視), 「個人のApple開発者」 (Appleプラットフォームの個人開発者), 「データ経済」, 「未編集」 (原文のまま), 「〜を支える方法」 (〜の仕組み), 「5点中N」 (5点満点中N点).
+- Katakana buzzwords: シームレス, ソリューション, パワフル, スマートに, サポートします for every verb, 実現, 体験.
+- Translationese: それは/これは at the start of every sentence, plural 〜たち for things, long noun chains with の three times in a row, passive where Japanese uses an active verb, 「〜を提供します」.
+
+## Review log
+
+| Page | Written | Reviewed | Back-translation | Native review |
+|---|---|---|---|---|
+
+## For a native reader
+
+- 「切手シート」 as the breadcrumb and 「シート2025-2026・フィンランドで発行」 in the header: does the stamp metaphor land?
+- 「機微なデータ」 as a privacy heading; 「一人で営む」 for the one-person studio.
