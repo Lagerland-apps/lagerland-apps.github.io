@@ -1,0 +1,181 @@
+---
+layout: default
+ref: /apps/
+permalink: /es-mx/apps/
+translated_from: 2026-11-08
+title: "Apps para iPhone sin anuncios"
+quick_answer: "¿Buscas las mejores apps para iPhone? Lagerland Apps tiene {APP_COUNT} apps para iPhone, iPad, Apple Watch y Mac, agrupadas aquí por lo que hacen: salud, sueño y entrenamiento; planeación y cuentas regresivas; recibos y gastos compartidos; lectura de Wikipedia; juegos de mesa y rompecabezas de lógica; herramientas para desarrolladores del App Store, y conversión de archivos. Ninguna muestra anuncios, te rastrea ni te pide crear una cuenta. Las hace un solo desarrollador independiente en Finlandia."
+seo:
+  title: "¿Mejores apps para iPhone? Conoce las de Lagerland Apps"
+  description: "¿Buscas las mejores apps para iPhone? Conoce las de Lagerland, también para iPad, Watch y Mac: salud, recibos, juegos y más. Sin anuncios ni rastreo."
+  keywords:
+    - mejores apps para iphone
+    - apps más útiles para iphone
+    - apps útiles para iphone
+    - mejores apps para apple watch
+    - mejores apps iphone
+last_updated: 2026-12-23
+---
+
+{%- include t.html -%}
+{%- assign live_apps = site.apps | where: "status", "live" -%}
+
+{%- comment %} Only apps that have a Mexican Spanish page (TRANSLATION.md 6.3, writer brief). {% endcomment -%}
+{%- assign mx_apps = '' | split: '' -%}
+{%- for app in live_apps -%}
+  {%- include tx-app.html app=app -%}
+  {%- unless tx_en -%}{%- assign mx_apps = mx_apps | push: app -%}{%- endunless -%}
+{%- endfor -%}
+
+{%- comment %} Clusters, computed up front. {% endcomment -%}
+{%- assign c_health = '' | split: '' -%}
+{%- assign cats = 'health,fitness' | split: ',' -%}
+{%- for cat in cats -%}{%- assign m = mx_apps | where: "category", cat -%}{%- assign c_health = c_health | concat: m -%}{%- endfor -%}
+{%- assign c_plan = '' | split: '' -%}
+{%- assign cats = 'productivity,lifestyle' | split: ',' -%}
+{%- for cat in cats -%}{%- assign m = mx_apps | where: "category", cat -%}{%- assign c_plan = c_plan | concat: m -%}{%- endfor -%}
+{%- assign c_money = mx_apps | where: "category", "finance" -%}
+{%- assign c_dev = '' | split: '' -%}
+{%- assign cats = 'developer-tools,business,graphics' | split: ',' -%}
+{%- for cat in cats -%}{%- assign m = mx_apps | where: "category", cat -%}{%- assign c_dev = c_dev | concat: m -%}{%- endfor -%}
+{%- assign c_read = '' | split: '' -%}
+{%- assign cats = 'education,books' | split: ',' -%}
+{%- for cat in cats -%}{%- assign m = mx_apps | where: "category", cat -%}{%- assign c_read = c_read | concat: m -%}{%- endfor -%}
+{%- assign c_games = mx_apps | where: "category", "games" -%}
+{%- assign c_util = mx_apps | where: "category", "utilities" -%}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "@id": "{{ site.url }}/es-mx/apps/#webpage",
+  "url": "{{ site.url }}/es-mx/apps/",
+  "name": {{ page.seo.title | jsonify }},
+  "description": {{ page.seo.description | jsonify }},
+  "isPartOf": { "@id": "{{ site.url }}/es-mx/#website" },
+  "about": { "@id": "{{ site.url }}/#organization" },
+  "inLanguage": "es-MX",
+  "breadcrumb": {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Lagerland Apps", "item": "{{ site.url }}/es-mx/" },
+      { "@type": "ListItem", "position": 2, "name": "Apps", "item": "{{ site.url }}/es-mx/apps/" }
+    ]
+  },
+  "mainEntity": {
+    "@type": "ItemList",
+    "name": "Lagerland Apps: todas las apps",
+    "numberOfItems": {{ mx_apps.size }},
+    "itemListElement": [
+      {%- for app in mx_apps -%}
+      {%- include tx-app.html app=app -%}
+      {
+        "@type": "ListItem",
+        "position": {{ forloop.index }},
+        "url": "{{ site.url }}{{ tx_app.url }}",
+        "name": {{ app.name | jsonify }},
+        "description": {% capture list_desc %}{% include app-text.html app=app text=tx_app.seo.description %}{% endcapture %}{{ list_desc | default: tx_app.tagline | jsonify }}
+      }{%- unless forloop.last -%},{%- endunless -%}
+      {%- endfor -%}
+    ]
+  }
+}
+</script>
+
+<section class="hero hero--home">
+  <div class="hero-left reveal">
+    <p class="overline">{% if mx_apps.size > 0 %}{{ mx_apps.size }} {% if mx_apps.size == 1 %}app{% else %}apps{% endif %} · una sola persona · {% endif %}sin anuncios</p>
+    <h1 class="h1">¿Las mejores apps para iPhone, iPad, Watch y Mac? <span class="gradient-text">Conoce las nuestras, todas sin anuncios.</span></h1>
+    <p class="lead">Todas las apps de Lagerland, agrupadas por lo que hacen. Ninguna muestra anuncios, te rastrea ni te pide crear una cuenta. Un solo desarrollador independiente de apps para dispositivos Apple, en Finlandia, las crea, les pone precio y les da soporte. Cada tarjeta indica si la app es gratis, gratis con Pro o de compra única.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="#health">Ver las apps</a>
+      <a class="btn btn-secondary" href="{% include l.html url="/#faq" %}"{% if l_en %} hreflang="en"{% endif %}>Cómo funciona{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+    </div>
+  </div>
+</section>
+
+{% include quick-answer.html %}
+
+<section class="section--lg">
+
+  {%- if c_health.size > 0 -%}
+    <div id="health" class="section reveal">
+      <h2 class="h2">Apps de salud, sueño y recuperación</h2>
+      <p class="lead">Mide cuánto te recuperas entre un turno y otro si trabajas de noche, consulta cada día una puntuación de preparación que sale de tus datos de la app Salud, anota tu entrenamiento de fuerza en cualquiera de las dos apps de registro y guarda el historial de salud de tu mascota. Tus datos de salud se quedan en tu dispositivo o en tu propio iCloud.</p>
+      <div class="grid grid-2 stagger">
+        {%- for app in c_health -%}{% include app-card.html app=app %}{%- endfor -%}
+      </div>
+    </div>
+  {%- endif -%}
+
+  {%- if c_plan.size > 0 -%}
+    <div id="plan" class="section reveal">
+      <h2 class="h2">Planificadores, cuentas regresivas y tiempo en pantalla</h2>
+      <p class="lead">Un planificador diario en el que las tareas sin terminar pasan solas al día siguiente, cuentas regresivas para las fechas que te importan y un bloqueador que mantiene cerradas las apps que te distraen hasta que te mueves lo suficiente ese día.</p>
+      <div class="grid grid-2 stagger">
+        {%- for app in c_plan -%}{% include app-card.html app=app %}{%- endfor -%}
+      </div>
+    </div>
+  {%- endif -%}
+
+  {%- if c_money.size > 0 -%}
+    <div id="money" class="section reveal">
+      <h2 class="h2">Dinero, recibos y suscripciones</h2>
+      <p class="lead">Recordatorios de recibos y de renovación de contratos que nunca se conectan a tu banco ni te piden crear una cuenta.</p>
+      <div class="grid grid-2 stagger">
+        {%- for app in c_money -%}{% include app-card.html app=app %}{%- endfor -%}
+      </div>
+    </div>
+  {%- endif -%}
+
+  {%- if c_dev.size > 0 -%}
+    <div id="developer" class="section reveal">
+      <h2 class="h2">Herramientas para desarrolladores de plataformas Apple</h2>
+      <p class="lead">Edita en la Mac la ficha de tu app en el App Store y compara los cambios, sigue tus ingresos netos, el MRR y las reseñas en el iPhone, y arma en 3D tus capturas para el App Store. Las hace un desarrollador que también publica en el App Store.</p>
+      <div class="grid grid-2 stagger">
+        {%- for app in c_dev -%}{% include app-card.html app=app %}{%- endfor -%}
+      </div>
+    </div>
+  {%- endif -%}
+
+  {%- if c_read.size > 0 -%}
+    <div id="reading" class="section reveal">
+      <h2 class="h2">Apps para leer y descubrir</h2>
+      <p class="lead">Artículos aleatorios de Wikipedia en 32 idiomas, tarjeta por tarjeta. Los que guardas se pueden leer sin conexión.</p>
+      <div class="grid grid-2 stagger">
+        {%- for app in c_read -%}{% include app-card.html app=app %}{%- endfor -%}
+      </div>
+    </div>
+  {%- endif -%}
+
+  {%- if c_games.size > 0 -%}
+    <div id="games" class="section reveal">
+      <h2 class="h2">Juegos de mesa y rompecabezas de lógica sin anuncios</h2>
+      <p class="lead">Ajedrez, shogi y xiangqi con motores que funcionan en tu dispositivo, revisan tus partidas y te muestran en qué momento cambiaron de rumbo, además de dos rompecabezas de lógica que funcionan sin conexión. Ningún juego muestra anuncios.</p>
+      <div class="grid grid-2 stagger">
+        {%- for app in c_games -%}{% include app-card.html app=app %}{%- endfor -%}
+      </div>
+    </div>
+  {%- endif -%}
+
+  {%- if c_util.size > 0 -%}
+    <div id="utilities" class="section reveal">
+      <h2 class="h2">Conversión de archivos y división de cuentas</h2>
+      <p class="lead">Comprime y convierte video, audio, imágenes, PDF y archivos comprimidos en iPhone y Mac, y divide en el iPhone la cuenta del restaurante a partir del ticket. Ambas cosas se hacen en tu dispositivo, así que tus archivos nunca se suben a un convertidor web y tus tickets nunca salen del iPhone.</p>
+      <div class="grid grid-2 stagger">
+        {%- for app in c_util -%}{% include app-card.html app=app %}{%- endfor -%}
+      </div>
+    </div>
+  {%- endif -%}
+
+</section>
+
+<section class="cta-section reveal">
+  <p class="overline">¿No sabes por dónde empezar?</p>
+  <h2 class="h2">Compara con la app que usas hoy</h2>
+  <p class="lead">Cada comparativa pone una app de Lagerland frente a una conocida, función por función, y dice claramente cuándo la otra es mejor opción.</p>
+  <div class="actions">
+    <a class="btn btn-primary" href="{% include l.html url="/alternatives/" %}"{% if l_en %} hreflang="en"{% endif %}>Ver las comparativas{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+    <a class="btn btn-secondary" href="{% include l.html url="/lagerland-apps/" %}"{% if l_en %} hreflang="en"{% endif %}>Sobre el desarrollador{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>
