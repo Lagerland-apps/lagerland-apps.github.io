@@ -13,7 +13,7 @@ Mexico is its own market: these pages are written from the ENGLISH pages, never 
 | Tier 1 pages | written (Sonnet, one writer per app page) and reviewed 2026-12-23, no native review yet: home, apps hub, 26 app pages (Goful unlisted), 26 support pages, 26 privacy policies + Clippet terms, about, support hub, transparency (+ `_data/i18n_transparency/es-mx.yml`), llms.txt, llms-full.txt, 26 OG cards. Home, hub, app pages, about and support hub had a blind back-translation check |
 | Tier 2 pages | written (Sonnet, one writer per page) and reviewed 2026-12-23, no native review yet: 6 guides, 3 local-only guides (limitar-tiempo-de-pantalla-iphone, como-poner-cuenta-regresiva-en-iphone, app-calendario-de-turnos), 4 audience pages, both hubs, 13 llms.txt lines. for/indie-ios-developers English-only by choice. Tier 2 complete |
 | Tier 3 pages | written (Sonnet, three to five pages per writer) and reviewed 2026-12-23, no native review yet: hub and 103 comparisons in batches 1 to 4 (24, 21, 22, 36), incl. 23 Mexico-only: alternativa-a-monefy, alternativa-a-mobills, alternativa-a-spendee, alternativa-a-wallet-budgetbakers, alternativa-a-splid, alternativa-a-duolingo-ajedrez, alternativa-a-freeletics, alternativa-a-sleep-cycle, alternativa-a-shuteye, alternativa-a-stresswatch, alternativa-a-supershift, alternativa-a-shifter, alternativa-a-appblock, alternativa-a-ilovepdf, alternativa-a-smallpdf, alternativa-a-aloha-browser, alternativa-a-todoist, alternativa-a-structured, alternativa-a-ticktick, alternativa-a-tiimo, alternativa-a-microsoft-to-do, alternativa-a-lumosity, alternativa-a-medidas-iphone. Tier 3 complete; left out for lack of demand or because the app is not sold in Mexico: see the research file |
-| Tier 4 pages | written (Sonnet, two to five posts per writer) and reviewed by separate agents on another model, 2026-12-23, no native review yet: journal hub and 82 posts in batches 1 to 4 (16, 21, 26, 19), 67 of them Mexico-only. More batches follow |
+| Tier 4 pages | written (Sonnet, two to five posts per writer) and reviewed by separate agents on another model, 2026-12-23, no native review yet: journal hub and 112 posts in batches 1 to 5 (16, 21, 26, 19, 30), 90 of them Mexico-only. Tier 4 complete; what was left out and why: see the research file |
 | Live | yes, `live: true` since 2026-12-23 (Tier 1; 81 indexable URLs, 96 with Tier 2, Goful's 3 pages unlisted) |
 | Native review | none (NATIVE REVIEWER: none). Every page is logged as "no native review yet" |
 | Build time | 321 s for the full site with Tier 2 (1,991 audited pages, 2026-12-23); a look build without the other languages, the journal and the comparisons takes 15 s |
@@ -416,6 +416,36 @@ Queries that moved to a post: `frecuencia cardiaca en reposo` (from the Observa 
 | journal/como-hacer-una-lista-de-pendientes* | Taskful Day | `cómo hacer una lista de pendientes` | `formato de lista de pendientes`, `cómo priorizar pendientes`, `lista de pendientes del trabajo` |
 | journal/matriz-de-eisenhower* | Taskful Day | `matriz de eisenhower` | `matriz de eisenhower plantilla`, `matriz de eisenhower ejemplos`, `qué es la matriz de eisenhower` |
 | journal/21-dias-para-crear-un-habito* | Taskful Day | `21 días para crear un hábito` | `en cuántos días se crea un hábito`, `en cuánto tiempo se crea un hábito`, `cómo crear un hábito` |
+| journal/compress-a-video-for-email | MediaKit | `comprimir video para correo` | `comprimir video para enviar por correo`, `comprimir un video para mandarlo por correo`, `cómo enviar un video pesado por correo` |
+| journal/iphone-clipboard-history | Clippet | `dónde está el portapapeles en iphone` | `cómo ver el portapapeles en iphone`, `cómo ver lo que copié en iphone`, `permitir pegar iphone` |
+| journal/mac-clipboard-history | Clippet | `ver portapapeles en mac` | `cómo ver el portapapeles en mac`, `historial de portapapeles en mac`, `dónde está el portapapeles en mac` |
+| journal/fullscreen-web-video-on-iphone | OneHander | `picture in picture iphone` | `picture in picture iphone youtube`, `picture in picture iphone no funciona`, `imagen dentro de otra iphone` |
+| journal/puzzle-games-without-ads-or-lives | Millrace | `juegos sin anuncios` | `juegos sin anuncios gratis`, `juegos sin vidas`, `juegos de rompecabezas sin anuncios` |
+| journal/offline-strategy-games-iphone-no-ads | Sabres & Rails | `juegos de estrategia sin internet` | `juegos de estrategia gratis sin internet`, `juegos de estrategia para iphone sin anuncios`, `juegos por turnos sin internet` |
+| journal/30-chess-mistake-motifs | Chessful | `tácticas de ajedrez` | `tácticas de ajedrez para principiantes`, `ajedrez tácticas y estrategias`, `técnicas de ajedrez` |
+| journal/comprimir-video-para-whatsapp* | MediaKit | `comprimir video para whatsapp` | `comprimir video para whatsapp gratis`, `comprimir video para enviar por whatsapp`, `cómo mandar un video pesado por whatsapp` |
+| journal/cuanto-pesa-un-video-de-un-minuto* | MediaKit | `cuánto pesa un video de un minuto` | `cuánto pesa un video de 5 minutos`, `cuánto pesa un video de 10 minutos`, `cuánto pesa un video de 1 hora` |
+| journal/convertir-mkv-a-mp4* | MediaKit | `convertir mkv a mp4` | `convertir mkv a mp4 sin perder calidad`, `convertir mkv a mp4 con vlc`, `convertir mkv a mp4 gratis` |
+| journal/convertir-mov-a-mp4* | MediaKit | `convertir mov a mp4` | `convertir mov a mp4 gratis`, `convertir mov a mp4 sin perder calidad`, `convertir video de iphone a mp4` |
+| journal/convertir-heic-a-jpg* | MediaKit | `convertir heic a jpg` | `convertir heic a jpg gratis`, `qué es un archivo heic`, `convertir heic a jpg windows` |
+| journal/extraer-audio-de-un-video* | MediaKit | `extraer audio de un video` | `extraer audio de un video gratis`, `extraer audio de un video en iphone`, `extraer audio de un video mp3` |
+| journal/unir-pdf-iphone-y-mac* | MediaKit | `unir pdf en mac` | `unir pdf en iphone`, `unir pdf con mac`, `cómo unir un pdf` |
+| journal/reducir-tamano-de-pdf* | MediaKit | `reducir tamaño de pdf` | `reducir tamaño de pdf sin perder calidad`, `reducir tamaño de pdf a 2 mb`, `reducir tamaño de pdf gratis` |
+| journal/abrir-archivo-rar* | MediaKit | `abrir archivo rar` | `abrir archivo rar en iphone`, `abrir archivo rar en mac`, `cómo abrir un archivo rar` |
+| journal/convertir-foto-a-pdf-iphone* | MediaKit | `convertir foto a pdf iphone` | `pasar foto a pdf iphone`, `convertir imagen a pdf en iphone`, `cómo convertir una foto a pdf en iphone` |
+| journal/reducir-peso-de-imagen* | MediaKit | `reducir peso de imagen` | `reducir peso de imagen jpg`, `reducir peso de imagen png`, `reducir peso de imagen sin perder calidad` |
+| journal/quitar-metadatos-de-una-foto* | MediaKit | `quitar metadatos de una foto` | `cómo quitar metadatos de una foto`, `quitar metadatos foto`, `quitar metadatos a fotos` |
+| journal/copiar-en-iphone-y-pegar-en-mac* | Clippet | `copiar en iphone y pegar en mac` | `portapapeles universal`, `portapapeles universal no funciona`, `cómo activar el portapapeles universal` |
+| journal/pegar-sin-formato-en-mac* | Clippet | `pegar sin formato mac` | `cómo pegar sin formato en mac`, `comando pegar sin formato`, `atajo pegar sin formato mac` |
+| journal/reglas-del-ajedrez* | Chessful | `reglas del ajedrez` | `reglas del ajedrez básicas`, `cómo jugar ajedrez`, `cómo se mueven las piezas de ajedrez` |
+| journal/enroque-y-captura-al-paso* | Chessful | `captura al paso` | `captura al paso ajedrez es legal`, `comer al paso en ajedrez`, `enroque en ajedrez` |
+| journal/jaque-pastor* | Chessful | `jaque pastor` | `jaque mate pastor`, `mate pastor ajedrez`, `jaque mate pastor paso a paso` |
+| journal/aperturas-de-ajedrez* | Chessful | `aperturas de ajedrez` | `aperturas de ajedrez para principiantes`, `aperturas de ajedrez con blancas`, `aperturas de ajedrez con negras` |
+| journal/tablas-en-ajedrez* | Chessful | `tablas en ajedrez` | `cuándo es tablas en ajedrez`, `tablas en ajedrez significado`, `rey ahogado` |
+| journal/notacion-de-ajedrez* | Chessful | `notación de ajedrez` | `notación algebraica ajedrez`, `notación algebraica de ajedrez`, `notación de ajedrez en español` |
+| journal/elo-en-ajedrez* | Chessful | `qué es el elo en ajedrez` | `elo ajedrez`, `elo en ajedrez y cómo se mide`, `elo ajedrez niveles` |
+| journal/acertijos-de-logica-con-respuestas* | Tare | `acertijos de lógica con respuestas` | `acertijos de lógica`, `acertijos de lógica difíciles`, `acertijos de lógica matemática con respuesta` |
+| journal/guerra-civil-estadounidense* | Sabres & Rails | `guerra civil estadounidense resumen` | `guerra civil estadounidense causas`, `cuándo fue la guerra civil estadounidense`, `guerra civil de estados unidos` |
 
 ## Screenshots
 
@@ -481,6 +511,111 @@ the buttons); «quita el video de tu camino»; «sin conexión» («sin internet
 «Cambia…» for "they differ in"; «para que» for a consequence («con lo que»); «frente a tu línea base» («comparado con»); «pondera»; «detrás de una suscripción»; «se
 explica sola»; «su página no lo anuncia» said of our own app.
 
+From the Tier 4 reviews (2026-12-23 and 24), by topic (wrong → right):
+
+Strength and steps: «miles altos» for "high thousands" → «antes de los 10,000 o cerca de esa cifra»; «pasar pasos a distancia» → «estimar la distancia»; «día de
+escritorio» → «día de oficina»; «una meta que … no hace nada» → «no cambia nada»; «se siente como un precio justo o como un muro» → «que el bloqueo te parezca un precio
+justo o un muro»; «a paso veloz» for a brisk walk → «a paso rápido»; «declaración de posición» for "position stand" → «posicionamiento»; «los curls se recuperan rápido» →
+«de una serie de curls te recuperas rápido»; «el crecimiento siguió al volumen» → «dependió del volumen»; «descansos cortos y largos desarrollan músculo» → «se gana
+músculo con descansos cortos y con largos»; «para que la siguiente serie no salga recortada» → «para completar la siguiente serie»; «En pocas palabras:» → cut; «cuatro
+huecos seguros» for slots → «cuatro días seguros»; «tiempo entrenando» for training age → «el tiempo que llevas con cada ejercicio»; «muro social» → «feed social»; «somos
+el estudio equivocado» → «no somos para ti»; «siempre que ya hayas cumplido 6 días antes» (reads six days ago) → «siempre que alguna vez ya hayas sostenido seis días por
+semana»; «yo» in one paragraph and «nuestra app» in the next → «nosotros» throughout; "atletas de fuerza y físico" → "de fuerza y fisicoculturismo" (strength and
+physique); "no frenó el músculo" → "no frenó el crecimiento muscular"; "Para quién encaja" (where it fits) → "Cuándo conviene"; "terreno perdido" (lost ground) → "un
+retroceso"; "es una señal de recuperación" (recovery signal, reads as "you have recovered") → "te falta recuperación"; "topes de seguridad" (safety arms) → "barras de
+seguridad"; "ataron el número a algo" (tied the number) → "ligaron el número"; "al 10 redondo" (flat 10) → "al 10 cerrado"; "va formando un registro de cuánto te cuesta
+en kilos" → "con el tiempo sabes cuántos kilos mueves"; "elige un registro que tenga un campo" (a log) → "una app o un diario"; "topes de seguridad" → "barras de
+seguridad"; "ayudante" (spotter) → "alguien que te asista"; "toma prestada una curva ajena, y el préstamo empeora" → "usa una curva ajena, y el error crece"; "fabrica un
+progreso" (manufactures progress) → "verás progresos que nunca pasaron"; "Dale series" (feed it sets) → "Usa series"; «subir de peso» for the bar (also means gaining body
+weight) → «subir la carga» or «subir el peso», in H1, FAQ and headings; «apenas 2 kg» → «unos 2 kg»; «mantenerte sano» (gendered) → cut; «Colegio Estadounidense» →
+«Colegio Americano de Medicina del Deporte (ACSM)», «el ACSM»; “meta-análisis”, “meta-regresión” → “metaanálisis”, “metarregresión”; “el retorno de cada serie”, “sumar
+series” (add) → “cada serie extra aporta menos”, “agregar series”; “un volumen bajo o moderado” suelto y “la carga manda sobre todo cuando” → frases con el dato; “Hay un
+piso” → “hay un mínimo”; “La respuesta corta:”, “Escucha cómo te recuperas”, “si eres nuevo” → fuera; «Colegio Estadounidense de Medicina del Deporte» → «Colegio
+Americano de Medicina del Deporte (ACSM)», masculine «el ACSM», as in the sibling posts; «repeticiones de sobra» → «en reserva»; «cabe en cualquier rincón» → «no pide
+equipo»; «Ahora sí, el peso del día» → «ya con el peso del día»; «no inflan tu total» (which total?) → «no inflan ese número» after «volumen semanal de series»; «agujetas
+leves» as the condition for training has no source → give what to lower and for how long; “Una lectura razonable:”, “Lo que sí importa es…” → frases directas; «el orden
+pesa mucho menos» (pun beside «pesas») → «no encontraron que un orden sea mejor que otro»; «Diez mil pasos no miden lo mismo para todos, porque…» → open with the reason
+(«El paso crece con la estatura, así que…»); «Para medir el tuyo» without a referent → «Si quieres saber tu cifra»; «el Apple Watch … marca» a question answered without
+«Porque» → start with «Porque».
+
+Health, sleep and shift work: «entrenar resistencia» for endurance (reads as resistance training) → «resistencia aeróbica»; «Para quien experimenta consigo» → «Si haces
+experimentos contigo»; «quédate despierto hasta», «mantenerte dormido» (gendered) → «acuéstate a las 3 o 4 a.m.», «seguir durmiendo»; «pone la vara en» (sets the bar) →
+«la referencia del NIOSH es»; «room-darkening shades»: «cortinas blackout» is what people buy in Mexico; «baja respecto del día y puede quedar bajo 60» → «puede bajar de
+60»; «mira el HRV bajo» → «lee qué significa un HRV bajo»; «describe que», «calcula que» for a source that only states something → «según …» at the end of the sentence;
+«apenas 6 horas» → «suman 6 horas»; «acertarle a» → «atinarle a»; one name per organisation: «National Sleep Foundation», never also «Fundación del Sueño»; «más
+probabilidad» for an odds ratio → «más posibilidades»; «frente a quienes» → «la diferencia con quienes»; «cambios de conducta» → «de comportamiento» (NIGMS's own
+Spanish); «sitúa el inicio», «el tamaño de la taza pesa mucho» → «empieza», «el tamaño del vaso cambia la cuenta»; «es la apuesta más segura», «un punto medio incómodo»,
+«Un truco:» → plain statements.
+
+Pets, dates and home: «cada pocas semanas» → «cada 2 a 4 semanas»; «se llenan solos» → «se llenan automáticamente»; «va fuera de la cuadrícula» → «de la tabla»; «sigue su
+propio camino» → «va aparte»; «suma una nota» → «agrega una nota»; «Con la fecha enfrente» → «Con la fecha a la vista»; «lo que se recorre» → «lo que se va recorriendo»;
+«combinar enfermedades» por «proteger contra»; «es otra historia» (muletilla); «gripe felina» (España) → «enfermarse de las vías respiratorias»; «lo decidirá él» (género
+del veterinario); «se sale a buscarlos»; «dos momentos fuertes»; «SENASICA señala que», «el texto habla de» → verbo directo con la fuente enlazada; «La ley admite dos
+lecturas», «Es nuestra lectura de la ley» → lo que dice la ley y lo que dice la autoridad, con fecha; "¿Fin de semana largo?" as a column heading → "¿Hace puente?" (the
+word Mexicans search); "Aplica para las escuelas" → "Vale para las escuelas"; "descansos largos" → "puentes" / "descansos de tres días o más"; "arranca con el Domingo de
+Ramos" → "empieza"; "fin de semana largo previo" → "fin de semana largo"; "Nochevieja" (Spain) → "fin de año"; "compras navideñas, cuenta con esa fecha como límite legal"
+→ cut; «Con base en la NOM» repetido, «tómalo como referencia», «no una regla» → frase directa; «imprégnala en el cepillo» → «moja el cepillo en la cubeta»; «Las tres
+filas que más se apoyan en fuentes» → «Tres de estas tareas tienen un plazo recomendado»; «De dónde sale: Propuesta» → «Sugerencia»; «sube a dos» → «dos si lo usan varias
+personas»; «Hay un matiz en Mazda» → «Mazda agrega dos detalles»; «el sintético no autoriza por sí mismo a estirar el plazo» → «El sintético no siempre alarga el plazo»;
+«aceite sintético completo» (calque of full synthetic in the manual) → «totalmente sintético»; «Las fuentes dan plazos parecidos…» (research voice) → cut; «cada pocas
+semanas» → cut; «Hay dos avisos. El primero… El segundo…» → say each fact where it changes the estimate; «Es la cocina sola» → «si solo cocinas»; two sections with nearly
+the same heading («Cómo medir un mueble antes de comprarlo», «Si vas a comprar un mueble») → one.
+
+Money, screen time and planning: «cada quien cobra la suya y se cancela ahí» → «se cancela donde se cobra»; «(ejemplo)» after a figure → «Por ejemplo, …» / «Digamos que
+…»; «El barrido» for "the sweep" → «para encontrar lo que falta»; “diga lo que diga el calendario”, “cada cobro entrega” → “de cada cobro salen”; “tratar el vencimiento
+como la meta” (due date as the target) → “dejar el pago para el día del vencimiento”; “guarda el lado de los recibos” (holds the bill side) → “lleva la parte de los
+recibos”; con las cuentas (the arithmetic) → con ejemplos; por reflejo (reflexive) → por costumbre; la propina sigue a la comida → cada quien aplica el mismo porcentaje a
+lo que pidió; quien sostiene el celular → solo una persona necesita tener la app; «el estado del bloqueo vive en» → «el bloqueo se guarda en»; «levantar la pantalla» →
+«activar la pantalla de restricción»; «la mitad equivocada del ciclo» → «no toca esa parte del problema»; «la escalera» for the ladder of exits → «las salidas»; «bloque
+opaco» → «dato opaco»; «app de otra empresa» in every sentence → «app de terceros»; «no es una promesa de no hacerlo: no puede»; «la pared no es el producto. El precio
+sí»; «dispositivo que dejaste atrás» → «que guardaste»; «más pulidas» → «acabado más cuidado»; never «pantalla de bloqueo» for the shield (reads as the Lock Screen) →
+«pantalla de restricción»; “apretar tuercas” → “hacerte sentir mal al siguiente”; “Lo que publica este estudio” (estudio se lee como investigación) → “Qué hacemos
+nosotros”; “No me burlo”, “mi queja”, “mi mejor consejo” → plural “nosotros”; «El monto no cuadra» kept; «Los sospechosos se reenvían» → «Los correos sospechosos» (reads
+as suspects); «¿Con quién se cancela?» table header → «Quién lo cancela»; “tu estado de cuenta manda” → “la que cuenta es la de tu estado de cuenta”; “corren la fecha” →
+“se recorre”; “No se indica” repetido en una tabla → quitar la columna; “dejar un pago en el aire” → “que un pago te caiga en día inhábil”; “La quincena se amarra al
+calendario” → “sigue el calendario”; “Quien no cumplió el año” → “Si llevas menos de un año en ese trabajo”; qué meses te toca → qué meses te tocan; “Vale platicarlo” →
+“Mejor platicarlo”; “No te pide registro, pero el registro vive en un solo iPhone” → “No necesitas crear una cuenta. … todo se queda en un solo iPhone”; «usar o alcanzar
+tu celular» (calque of "use or access") → «usar tu celular o tenerlo a la mano»; «renunciar a la comodidad» → «perder»; «separar lo que se ha medido de lo que se repite»;
+«cambian el entorno sin prometer curar nada»; «Las cifras pierden peso»; «mirar lo que desplaza» → «ver qué te está quitando»; «armar un plan»; «los ajustes» for iPhone
+settings → «la configuración»; «momento de flaqueza»; «olvidado o por quitar» in a title → «qué hacer si lo olvidaste»; “Archivar las recibos” → “Archivar los recibos”;
+“pasa solo a hoy” → “pasa automáticamente a hoy”; “Carro” (ejemplo) → “Auto”.
+
+Files, clipboard, video and games: «Gmail cambia solo un adjunto» (reads "only") → «cambia automáticamente»; «un límite no recibe un archivo» → «no cabe un archivo en un
+límite»; «una tasa holgada o apretada según el cuadro que debe llenar» → «que una tasa alcance o no depende de la resolución»; «así que manda el más bajo» next to «mandar
+un correo» → «cuenta el más bajo»; «si no le atinó» for a program → «si no quedó como debía»; "una copia a la vez" → "solo la última copia"; "lo arme por ti" → "lo haga
+por ti"; "el aviso de “Permitir pegar”" → "el aviso “Permitir pegar”"; "una búsqueda encuentra lo de la semana pasada" → "con una búsqueda encuentras lo que copiaste la
+semana pasada"; "los atajos que llegan más lejos" (go further) → "los atajos para copiar y pegar"; "sumar un administrador" → "agregar"; "Más memoria" (reads as RAM) →
+"Un historial más largo"; "Tu iPhone también" → "Lo que copias en el iPhone"; "Una rutina con el teclado" → "¿Cómo se usa un administrador con el teclado?"; «pone lado a
+lado dos navegadores» → «compara dos navegadores»; «pensado alrededor de ella» → «hecho para eso»; «La causa son unas cuantas reglas» → «Todo eso viene de unas cuantas
+reglas»; «a pantalla completa» → «en pantalla completa»; «quedaron fuera por diseño» → «los descartamos desde el diseño del juego»; «no las regresa» → «no las recupera»;
+«Una partida falla» → «Cuando pierdes»; «ruta ganadora» → «un movimiento que lleva a ganar»; «juegos que juegan por turnos» → «son por turnos»; «Los seis de un vistazo» →
+a question heading; «va a detalle»; «El modo Estrategia juega toda la guerra» → «En el modo Estrategia, toda la guerra se juega…»; skewer → "enfilada" (the app says
+"Pinchos", so "también se le dice pincho" once), never "rayos X": in the app that is another theme, "Ataques de rayos X" (attack through a piece); back-rank mate → "mate
+del pasillo" (once "o de última fila"); smothered mate → "mate de la coz" (the app says "Mate ahogado", which gets confused with "rey ahogado"); fork → "horquilla", with
+"tenedor" at first mention; pin → "clavada" (absoluta / relativa); discovered attack → "ataque a la descubierta", "jaque a la descubierta"; deflection → "desviación";
+overload → "sobrecarga"; outpost → "puesto avanzado"; pawn break → "ruptura"; passed pawn → "peón pasado"; promotion → "coronación", "casilla de coronación"; stalemate →
+"(rey) ahogado"; "fila" for queue in a chess text (reads as a rank) → "lista"; "los más fáciles de atacar" for mistakes → "de corregir"; "la salida del motor" (engine
+output) → "el motor por sí solo"; "te comiste el reloj" → "gastaste demasiado tiempo"; «la ayuda no se pone de acuerdo» as an opening → give the usable rule first; «no
+hay una cifra de Apple en esas páginas», «la columna reproduce lo que publica Apple» (research-report voice) → state the fact and link it; «se crea solo», «se guardan
+solos» → «automáticamente»; «el camino pasa por» → «se hace en»; «la guía de Apple no describe una función para» → give the steps; «El precio suele pagarse en la nitidez»
+→ «Las imágenes pueden perder nitidez»; «achicar pensando en leerlo» → «reduce»; «Que lo puedas abrir sin instalar nada depende del aparato en el que lo recibiste» → say
+which devices; «No promete borrar la fecha» → «Eso quita solo el lugar»; «conservan lo suyo» → «conservan su ubicación»; "das Comando + V" → "presionas"; "equipo" for a
+device → "dispositivo"; "No es una app ni una pantalla…: …" (not X but Y) → "No tiene app ni pantalla propia"; "La tecla Alt hace de Opción" → "presiona Alt en lugar de
+Opción"; "que … sobrevivan" cut; "la columna va de la a a la h" → letters in bold; "Dama" → "Dama o reina" once, then dama; "I adjust" → "compongo" (Spanish text of the
+Laws), not "acomodo"; moves without a space after the number (1.f3 e5 2.g4 Dh4#), as in the other chess posts; "el derecho se pierde" → "pierdes el derecho"; "solo lo
+frenan por ahora" → "solo lo impiden mientras duren"; "aunque den pie a discusiones" (unsourced filler) → cut; “el patrón sigue vivo” → “ha ocurrido”; “el alfil mira a
+f7” → “apunta a f7”; “el rival gana tiempo mientras la persigue” → “saca piezas mientras la ataca”; “10 ideas” en seo.title → “10 para empezar”; “disputar d4 desde un
+costado” → “pelear por d4 con el peón c”; “jugada silenciosa” → “jugada que no dé jaque”; “se aplica sola” → “es automática”; “sin capturas ni peones” → “sin capturas ni
+movimientos de peón”; "a.p." is the FIDE Spanish abbreviation for en passant; "e.p." is the English one (enroque-y-captura-al-paso writes "e.p."); ellipsis before a Black
+move: "5…Ah5" (as in jaque-pastor and aperturas), not "5... Ah5"; "ganar la calidad" = win the exchange; "si eres nuevo", "eres adulto" (gendered) → "cuando acabas de
+entrar a la lista", "más de 18 años"; "puntuación" is the word, "rating" allowed after "puntuación, o rating"; Chessful's label is "rating"; "móvil" is allowed for the
+hanging mobile (Tare's own page); at first mention "móvil colgante"; «hizo de prohibir la esclavitud su bandera» → «con la prohibición de la esclavitud… como tema
+principal»; «Juega la guerra en el mapa» as the heading after a history of the war → «Un juego ambientado en la Guerra Civil»; millas → km.
+
+Decisions shared by all posts: Colegio Americano de Medicina del Deporte (ACSM), masculine «el ACSM»; tinaco «al menos cada 6 meses»; chess: horquilla (tenedor at first mention), clavada, enfilada
+(pincho once), ataque a la descubierta, desviación, mate del pasillo, mate de la coz, rey ahogado, «a.p.», moves in Spanish letters without a space after the number; the app Medición (not Medidas, which is
+Spain's name); a site that refuses automated requests (cdc.gov, cfe.gob.mx, imss.gob.mx, lichess.org …) is never a source, not even through a copy: a Mexico-only post that needs it uses another source or drops the claim.
+
 **Shared sentences, one form on every app page:** one-time price on a plan card «{P_LIFETIME} una vez» (longer labels push the last card past the page margin) · «Precios del App Store de México, en pesos mexicanos; en otros países, el App
 Store muestra tu moneda local al pagar.» (no «MXN» on a page: `i18n.py check` treats a currency code as a typed price; the label «Precio (MXN)» carries it) · «Apple gestiona los reembolsos con el proceso habitual del App Store.» · «modo de vuelo» ·
 «sin internet» · «versión gratis» · App Store labels «No se recopilan datos», «Datos usados para rastrearte», «Datos no asociados con tu
@@ -508,3 +643,48 @@ identidad» · App Store Connect: «Usuarios y acceso», «Integraciones» (Engl
   «ajedrecistas con título», «te sales de la teoría», «brazos nivelados», «temario», «recorte» for a Pastebot clipping, «lanzador (launcher)», «Pide macOS 26», «poner a
   flotar», «temporizador de sueño», «vista de lectura», «activada de inicio», «calcomanía “Perfecto”», «aspectos (skins)», «para rato», «cruzar los dedos», «¿Cuánto sueño
   debo?», «¿Voy dentro de lo saludable?», «si el estrés te rebasa», «le salen muy bien».
+- Tier 4: «por qué pagar con movimiento» (link text): does it read naturally?; «fondos» for dips and «compuestos» as a noun for compound lifts: do
+  both read naturally in a Mexican gym?; «con todo y el martes en que sales de la oficina», «plan chueco», «a duras penas», «cortar a la segunda»;
+  "volver a apretar" (push again), "sentir el cuerpo molido" (beaten up), "recórrela una semana"; "sacó a duras penas la última", "al 10 cerrado",
+  "número borroso"; "bloque de puesta a punto" for a peaking block; "llegar con descanso"; «se atoran antes», «acabar sin poder moverte», «te salen
+  mal» for sets with poor form; “se enciman” para filas que se traslapan; “volumen adaptativo máximo” para MAV; “castiga más las articulaciones”;
+  “ardor molesto”; “torso y pierna” o “tren superior e inferior” para el reparto de 4 días; «se queda abajo a propósito», «ponerle peso a la barra»,
+  «el ardor normal del músculo»; «series de aproximación» and «las aproximaciones» for warm-up sets; «Toques de talón al frente» for heel digs;
+  «quedan bajo más esfuerzo los ligamentos y tendones»; «orina café rojiza o color té»; “si le atinaste”; “se te quede a medio camino”; «andar en
+  bicicleta» and «al correr» for cycling vs running; «Dos momentos libres en el día»; «zancada» = two steps, «paso» = one: does a Mexican reader keep
+  them apart as the post explains?; «compara tu día de hoy con tu propio valor normal»; «se viene una enfermedad»; «guardapolvo» for a draft stopper;
+  «siesta profiláctica»; «Eso se platica con tu médico»; «un pulso acelerado» as a synonym of «frecuencia cardiaca acelerada»; «95% central» for the
+  2.5th to 97.5th percentile; « polipnea » next to « respiración rápida »; « ventilan en promedio 29% más » ; « hace un quejido al respirar » for
+  grunting in a child; «zonas de frecuencia cardiaca a detalle», «quema de grasa» for fat oxidation; «atinarle al minuto de la alarma»; « baumanómetro
+  » without explaining it; « refresco de cola »; «tomar un camión» for the bus; «hubo que detenerlos antes por seguridad»; «pega más hacia el este»;
+  «desfasados»; «ocho conductores de tráiler»; «se quedan con 30»; “razón de momios”; “desvelarse”; “el personal de jornada de 8 horas que la acumula
+  de noche”; «piquete», «pensión» y «estética canina» para boarding y grooming; «piquete» para la inyección; «renglón de la cartilla»; «escurrimiento
+  nasal»; «piquete»; «rasguñó con los colmillos» (la fuente dice «arañazos con colmillos»); «zorrillo»; «estética canina» for the groomer; «le bastan
+  1 o 2 desparasitaciones al año»; «lo limpie otra persona»; «gato de interior»; «cacharros», «pegado a la piel», «avisa al veterinario»; «un curso de
+  varias semanas» for a course of treatment; «le dicen “la enfermedad de la garrapata”»; «que te pueden dejar en tierra», «deslinde de
+  responsabilidad», «perros chatos»; «escáner pegado al pelaje», «dar de baja el registro»; "la ley no da el viernes 17", "te da el día por su
+  cuenta"; "quedan justo los 185 días", "descarga administrativa"; "remonta al Concilio de Nicea", "El Viernes Santo también se ayuna"; "no te da
+  puente", "resta la fecha a 25"; «Dejar a una persona de confianza a cargo de los proveedores»; «Ojo con el desodorante en aerosol», «rastrillo»,
+  «curitas»; fuentes: la página de la UMA del INEGI y sirme.sre.gob.mx respondieron con captcha; no se usan. La del INEGI se reintentó una vez con
+  --js antes de ver el captcha. sirme.sre.gob.mx quedó en refused.txt; el boletín EMAT del INEGI (post de boda) se había abierto sin captcha; «por
+  ratos», «temporada de secas», «medio vacía»; «lo que junte agua», «zoclos»; «ralentí» or «marcha en vacío» (the manuals use both); «cochera»; «a
+  cada rato»; «el interruptor se bota seguido»; H1 changed so it holds the query: «Cada cuánto limpiar el minisplit y qué mantenimiento puedes hacer
+  tú»; «prendidos» for burners, «hornillas» next to «quemador», «a ras del suelo», «cargar el estacionario»; «el queen», «el king» (colchón) y «la
+  queen», «la king» (cama) conviven en la página: ¿suena natural?; “paso libre” y “hoja” (de la puerta): ¿se entienden sin explicación?; jlint's
+  «piso» lines are the floor, as Apple Mexico writes it («desde el piso hasta su cabeza»); «parejo con el piso», «jaladeras»; «una cancelación que no
+  quedó»; “cobro” para el día en que te pagan; “recibos domiciliados”; «A quien batalla a una hora y en un lugar concretos», «lo que te jala», «en
+  pleno antojo»; “te va a pesar en febrero”, “por muy poco no llegaste a tu meta”; «De entrada muestra los últimos 90 días»; «exige tu acuse», «Ojo
+  con el último punto»; “se recorre al siguiente día hábil” para una fecha límite; “cierran once fechas”; “el hábil anterior” en la tabla; “ir a la
+  mitad” para 50/50; «pila» and «saldo» for a phone in a health text; «echarle toda la culpa al teléfono»; «subir de peso», «te topas con» for risks
+  teenagers meet online; «háblenlo» in a table cell; “te atoras en el tercer renglón”; “reacomodar carpetas”, “espera callado”; “palomear”, “papitas”;
+  "el pegado" as a noun; «darle play» as the running verb, and «arrancar sin sonido» for muted autoplay; «de paga» and «de pago» both appear on our
+  Mexican pages (themes, games); this post uses «de paga»; "pincho" for a skewer and "mate del pasillo" (es.wikipedia also gives "del tubo", "de
+  casita"): which one does a Mexican club player say?; «cómo bajarle el peso a un video», «un archivo chico»; H1 «de un minuto, de 5, de 10 y de 1
+  hora»; "recodificar" and "remux" as the working terms (bold at first use): natural for a Mexican reader?; “Piénsalo dos veces si es una
+  identificación o una foto familiar”; “Un extractor en línea” for an online audio extractor: natural?; «páginas salteadas»; «la casa de WinRAR»; «te
+  ahorras la foto»; «se comió una orilla»; “si no exageras” for moderate compression; «Eso borra el lugar» for location data; the remapping was not
+  tried on a Mac; jlint's "Todas las aplicaciones" is Apple's own label; "brincar" for a knight jumping over pieces: natural in Mexico, or "saltar"?;
+  “posiciones agudas” (en México también se oye “filosas”); “reclamo” para “claim” (el texto de la FIDE en español dice “reclamación”); "las negras se
+  la comen" next to "capturan": same register as reglas-del-ajedrez; "Clase A, Clase B" for Elo's 1978 categories: does a Mexican club player say
+  "primera, segunda fuerza"?; "pasa a él tres del lado ligero", "la balanza la señala" in the 12-coin steps: clear when read aloud?; «Guerra Civil
+  estadounidense» with capitals in prose as the sheet says; lowercase in the keywords only.

@@ -4284,6 +4284,10 @@
      "q": "¿Clippet está en español?"
     }
    ],
+   "related_post": {
+    "lede": "Copias un teléfono, luego una dirección, y el teléfono desaparece. El iPhone no trae historial del portapapeles, y dos reglas que Apple puso a propósito impiden que una app lo guarde en segundo plano. Aun así, hay un ajuste que quita el aviso “Permitir pegar” y cuatro formas de conservar lo que copias.",
+    "title": "¿Dónde está el portapapeles en iPhone y por qué no tiene historial?"
+   },
    "seo": {
     "description": "Historial del portapapeles para iPhone, iPad y Mac. Guarda texto, enlaces, imágenes, PDF y código, se sincroniza con tu iCloud y pega con ⌥⌘V. Sin cuenta."
    },

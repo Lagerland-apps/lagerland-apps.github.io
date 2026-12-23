@@ -39,7 +39,6 @@ seo:
   keywords:
     - "juego guerra civil americana"
     - "juegos de estrategia por turnos"
-    - "juegos de estrategia sin internet"
     - "juegos de estrategia iphone"
     - "juegos de estrategia de guerra para iphone"
     - "juegos de estrategia militar iphone"
@@ -188,7 +187,7 @@ related_journal:
   anchor: "Una guerra completa en la pantalla de un celular: así se diseñó Sabres & Rails"
 
 about_heading: "Qué es Sabres & Rails: una guerra en el mapa que se pelea en el campo"
-last_updated: 2026-12-23
+last_updated: 2026-12-24
 ---
 Sabres & Rails es un juego de estrategia de la Guerra Civil estadounidense para iPhone y iPad que se juega en dos planos. El primero es un mapa de Estados Unidos dividido en 25 territorios, donde la Unión y la Confederación se turnan mes a mes. El segundo se abre cada vez que dos ejércitos se encuentran: un campo de batalla donde tú diriges los cañones, la infantería y la caballería, en tiempo real.
 

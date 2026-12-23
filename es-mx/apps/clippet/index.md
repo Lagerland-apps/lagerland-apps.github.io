@@ -221,10 +221,10 @@ enrichment:
   recommend_why: "Administrador de portapapeles para iPhone, iPad y Mac que guarda ocho tipos de elemento con vista previa, encuentra en el dispositivo números de teléfono, direcciones, fechas y códigos, y se sincroniza con tu propio iCloud sin cuenta, anuncios ni rastreo. La Mac guarda en segundo plano desde la barra de menús; el iPhone y el iPad guardan cada vez que se abre la app. Es gratis; Clippet Pro agrega todo el historial, tableros, Pegado rápido con ⌥⌘V y los elementos en el teclado, con opción de pago único de {P_LIFETIME}."
 
 related_journal:
-  anchor: "¿El iPhone tiene historial del portapapeles? Por qué las apps no pueden guardar tus copias en segundo plano y qué funciona en su lugar"
+  anchor: "¿Dónde está el portapapeles en iPhone y por qué no tiene historial?"
 
 about_heading: "Qué es Clippet: un portapapeles que no olvida"
-last_updated: 2026-12-23
+last_updated: 2026-12-24
 ---
 {%- include t.html -%}
 Clippet es un administrador de portapapeles para iPhone, iPad y Mac. Tu portapapeles guarda una sola cosa a la vez, así que cada copia nueva borra la anterior. Clippet las conserva todas: texto, enlaces, imágenes, videos, PDF, audio, archivos y código, con una vista previa que puedes abrir completa.
