@@ -19,7 +19,7 @@ reviewing any Portuguese page. Every decision a translator would otherwise make 
 
 ## Market and register
 
-- Market: Portugal. Folder `/pt/`, `<html lang="pt-PT">`, hreflang `pt-PT` plus the bare `pt` until `/pt-br/` exists
+- Market: Portugal. Folder `/pt/`, `<html lang="pt-PT">`, hreflang `pt-PT` (the bare `pt` moved to `/pt-br/` on 2026-12-23)
   (TRANSLATION.md 2: moving the bare tag later changes only hreflang, never a URL), og:locale `pt_PT`, territory PRT,
   currency EUR. Brazilian readers who land here see EUR prices; the App Store link opens their own storefront.
 - Engines (TRANSLATION.md 7.4): Google first, then Bing (also feeds DuckDuckGo, Ecosia, Copilot). Tools: Search

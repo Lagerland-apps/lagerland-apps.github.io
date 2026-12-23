@@ -10,8 +10,8 @@ Brazil is its own market: these pages are written from the ENGLISH pages, never 
 |---|---|
 | Setup (config default, locales.yml block, `_data/i18n/pt-br.yml`, sitemap and feed stubs) | done 2026-12-23 (pt-br.yml written by one agent, reviewed and copy-edited by another: 45 of 371 values changed) |
 | Keyword research (Tier 1) | 2026-12-23: Google suggest (hl=pt-BR, gl=br), Bing, App Store hints (storefront 143503) and iTunes Search (country=br); Search Console filtered to Brazil read 2026-12-23 (see Keyword research) |
-| Tier 1 pages | not started |
-| Live | no (`live: false`) |
+| Tier 1 pages | written (Sonnet, one writer per page) and reviewed 2026-12-23, no native review yet: home, apps hub, 26 app pages (Goful unlisted), 26 support pages, 26 privacy policies + Clippet terms, about, support hub, transparency (+ `_data/i18n_transparency/pt-br.yml`), llms.txt, llms-full.txt, 26 OG cards. Home, app pages, about and support hub had a blind back-translation check |
+| Live | yes, `live: true` since 2026-12-23 (Tier 1; 81 indexable URLs) |
 | Native review | none (NATIVE REVIEWER: none). Every page is logged as "no native review yet" |
 | Build time | 269 s of CPU with the setup in place (1,614 audited pages, 2026-12-23); 786 s on the clock because the Mac was overloaded by other jobs |
 

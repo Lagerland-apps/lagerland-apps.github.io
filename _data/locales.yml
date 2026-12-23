@@ -174,7 +174,7 @@ es:
 pt:
   territory: PRT
   html_lang: pt-PT
-  hreflang: [pt-PT, pt]           # carries the bare pt tag until /pt-br/ exists (TRANSLATION.md 2)
+  hreflang: [pt-PT]               # the bare pt tag moved to /pt-br/ on 2026-12-23 (TRANSLATION.md 2)
   og_locale: pt_PT
   dir: ltr
   native_name: "Português (Portugal)"
@@ -242,11 +242,11 @@ nl:
 pt-br:
   territory: BRA
   html_lang: pt-BR
-  hreflang: [pt-BR]               # the go-live commit adds the bare pt here and removes it from the pt block (TRANSLATION.md 2)
+  hreflang: [pt-BR, pt]           # carries the bare pt tag (TRANSLATION.md 2)
   og_locale: pt_BR
   dir: ltr
   native_name: "Português (Brasil)"
-  live: false
+  live: true
   # Checked 2026-12-23 against the Brazilian App Store (iTunes lookup API, country=br, lang=pt_br, and the
   # apps.apple.com/br pages of Mockly and Observa): "R$ 39,90", "R$ 6,90", "R$ 129,90" with a no-break space
   # (U+00A0) after R$, decimal comma; free apps "Grátis". Thousands with a dot.
