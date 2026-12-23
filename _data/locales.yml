@@ -141,7 +141,7 @@ it:
 es:
   territory: ESP
   html_lang: es-ES
-  hreflang: [es-ES, es]           # carries the bare es tag until /es-mx/ exists (TRANSLATION.md 2)
+  hreflang: [es-ES]               # the bare es tag moved to /es-mx/ on 2026-12-23 (TRANSLATION.md 2)
   og_locale: es_ES
   dir: ltr
   native_name: "Español (España)"
@@ -276,11 +276,11 @@ pt-br:
 es-mx:
   territory: MEX
   html_lang: es-MX
-  hreflang: [es-MX]               # the go-live commit adds the bare es here and removes it from the es block (TRANSLATION.md 2)
+  hreflang: [es-MX, es]           # carries the bare es tag (TRANSLATION.md 2)
   og_locale: es_MX
   dir: ltr
   native_name: "Español (México)"
-  live: false
+  live: true
   # Checked 2026-12-23 against the Mexican App Store (iTunes lookup API, country=mx, lang=es_mx, and the
   # apps.apple.com/mx pages of all 25 live apps): "$129.00", "$19.00", "$39.00" with no space after $, decimal point,
   # always two decimals, no "MXN"; free apps "Gratis". Thousands with a comma, as Apple Mexico writes "100,000".

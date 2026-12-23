@@ -12,7 +12,7 @@ Mexico is its own market: these pages are written from the ENGLISH pages, never 
 | Keyword research (Tier 1) | 2026-12-23: Google suggest and "People also ask" (Mexico), Bing, App Store hints (storefront 143468), iTunes Search (country=mx). Search Console filtered to Mexico read 2026-12-23, second pass (see Keyword research) |
 | Tier 1 pages | written (Sonnet, one writer per app page) and reviewed 2026-12-23, no native review yet: home, apps hub, 26 app pages (Goful unlisted), 26 support pages, 26 privacy policies + Clippet terms, about, support hub, transparency (+ `_data/i18n_transparency/es-mx.yml`), llms.txt, llms-full.txt, 26 OG cards. Home, hub, app pages, about and support hub had a blind back-translation check |
 | Tiers 2 to 4 | not started: guides, audience pages, comparisons and blog link to English |
-| Live | no (`live: false`) |
+| Live | yes, `live: true` since 2026-12-23 (Tier 1; 81 indexable URLs, Goful's 3 pages unlisted) |
 | Native review | none (NATIVE REVIEWER: none). Every page is logged as "no native review yet" |
 | Build time | 345 s for the full site with Tier 1 live (1,976 audited pages, 2026-12-23); a look build without the other languages, the journal and the comparisons takes 15 s |
 

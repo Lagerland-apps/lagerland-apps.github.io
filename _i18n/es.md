@@ -26,7 +26,7 @@ reviewing any Spanish page. Every decision a translator would otherwise make dif
 
 ## Market and register
 
-- Market: Spain. Folder `/es/`, `<html lang="es-ES">`, hreflang `es-ES` plus the bare `es` until `/es-mx/` exists
+- Market: Spain. Folder `/es/`, `<html lang="es-ES">`, hreflang `es-ES` (the bare `es` moved to `/es-mx/` on 2026-12-23)
   (TRANSLATION.md 2: moving the bare tag later changes only hreflang, never a URL), og:locale `es_ES`, territory
   ESP, currency EUR. Readers in Latin America who land here see EUR prices; the App Store link opens their own
   storefront.
