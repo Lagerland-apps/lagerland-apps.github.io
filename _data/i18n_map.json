@@ -21,6 +21,10 @@
     "pt": "/pt/alternatives/",
     "pt-br": "/pt-br/alternatives/"
   },
+  "/alternatives/11pets/": {
+    "en": "/alternatives/11pets/",
+    "es-mx": "/es-mx/alternatives/11pets/"
+  },
   "/alternatives/alpha-progression/": {
     "de": "/de/alternatives/alpha-progression/",
     "en": "/alternatives/alpha-progression/",
@@ -32,10 +36,12 @@
   },
   "/alternatives/app-store-connect-app/": {
     "en": "/alternatives/app-store-connect-app/",
+    "es-mx": "/es-mx/alternatives/app-store-connect-app/",
     "pt-br": "/pt-br/alternatives/app-store-connect-app/"
   },
   "/alternatives/app-store-connect-web/": {
     "en": "/alternatives/app-store-connect-web/",
+    "es-mx": "/es-mx/alternatives/app-store-connect-web/",
     "pt-br": "/pt-br/alternatives/app-store-connect-web/"
   },
   "/alternatives/athlytic/": {
@@ -61,6 +67,7 @@
   "/alternatives/baba-is-you/": {
     "en": "/alternatives/baba-is-you/",
     "es": "/es/alternatives/baba-is-you/",
+    "es-mx": "/es-mx/alternatives/baba-is-you/",
     "fr": "/fr/alternatives/baba-is-you/",
     "pt": "/pt/alternatives/baba-is-you/",
     "pt-br": "/pt-br/alternatives/baba-is-you/"
@@ -137,6 +144,7 @@
     "de": "/de/alternatives/civil-war-1863/",
     "en": "/alternatives/civil-war-1863/",
     "es": "/es/alternatives/civil-war-1863/",
+    "es-mx": "/es-mx/alternatives/civil-war-1863/",
     "fr": "/fr/alternatives/civil-war-1863/",
     "it": "/it/alternatives/civil-war-1863/",
     "nl": "/nl/alternatives/civil-war-1863/",
@@ -173,6 +181,7 @@
   "/alternatives/countdown-star/": {
     "de": "/de/alternatives/countdown-star/",
     "en": "/alternatives/countdown-star/",
+    "es-mx": "/es-mx/alternatives/countdown-star/",
     "nl": "/nl/alternatives/countdown-star/",
     "pt": "/pt/alternatives/countdown-star/",
     "pt-br": "/pt-br/alternatives/countdown-star/"
@@ -181,6 +190,7 @@
     "de": "/de/alternatives/days-since-app/",
     "en": "/alternatives/days-since-app/",
     "es": "/es/alternatives/days-since-app/",
+    "es-mx": "/es-mx/alternatives/days-since-app/",
     "fr": "/fr/alternatives/days-since-app/",
     "it": "/it/alternatives/days-since-app/",
     "nl": "/nl/alternatives/days-since-app/",
@@ -198,6 +208,10 @@
     "pt": "/pt/alternatives/documents-by-readdle/",
     "pt-br": "/pt-br/alternatives/documents-by-readdle/"
   },
+  "/alternatives/dragonbox-algebra/": {
+    "en": "/alternatives/dragonbox-algebra/",
+    "es-mx": "/es-mx/alternatives/dragonbox-algebra/"
+  },
   "/alternatives/fitbod/": {
     "de": "/de/alternatives/fitbod/",
     "en": "/alternatives/fitbod/",
@@ -212,6 +226,7 @@
   "/alternatives/flow-free/": {
     "en": "/alternatives/flow-free/",
     "es": "/es/alternatives/flow-free/",
+    "es-mx": "/es-mx/alternatives/flow-free/",
     "fr": "/fr/alternatives/flow-free/",
     "it": "/it/alternatives/flow-free/",
     "nl": "/nl/alternatives/flow-free/",
@@ -243,6 +258,7 @@
     "de": "/de/alternatives/habitica/",
     "en": "/alternatives/habitica/",
     "es": "/es/alternatives/habitica/",
+    "es-mx": "/es-mx/alternatives/habitica/",
     "fr": "/fr/alternatives/habitica/",
     "it": "/it/alternatives/habitica/",
     "pt": "/pt/alternatives/habitica/",
@@ -252,6 +268,7 @@
     "de": "/de/alternatives/habitnow/",
     "en": "/alternatives/habitnow/",
     "es": "/es/alternatives/habitnow/",
+    "es-mx": "/es-mx/alternatives/habitnow/",
     "pt-br": "/pt-br/alternatives/habitnow/"
   },
   "/alternatives/handbrake/": {
@@ -326,6 +343,7 @@
   },
   "/alternatives/kami-2/": {
     "en": "/alternatives/kami-2/",
+    "es-mx": "/es-mx/alternatives/kami-2/",
     "fr": "/fr/alternatives/kami-2/",
     "nl": "/nl/alternatives/kami-2/",
     "pt": "/pt/alternatives/kami-2/",
@@ -334,6 +352,7 @@
   "/alternatives/kiwix/": {
     "en": "/alternatives/kiwix/",
     "es": "/es/alternatives/kiwix/",
+    "es-mx": "/es-mx/alternatives/kiwix/",
     "it": "/it/alternatives/kiwix/",
     "pt": "/pt/alternatives/kiwix/",
     "pt-br": "/pt-br/alternatives/kiwix/"
@@ -350,6 +369,7 @@
     "de": "/de/alternatives/last-time-tracker/",
     "en": "/alternatives/last-time-tracker/",
     "es": "/es/alternatives/last-time-tracker/",
+    "es-mx": "/es-mx/alternatives/last-time-tracker/",
     "fr": "/fr/alternatives/last-time-tracker/",
     "it": "/it/alternatives/last-time-tracker/",
     "nl": "/nl/alternatives/last-time-tracker/",
@@ -394,6 +414,7 @@
   },
   "/alternatives/nonograms-katana/": {
     "en": "/alternatives/nonograms-katana/",
+    "es-mx": "/es-mx/alternatives/nonograms-katana/",
     "fr": "/fr/alternatives/nonograms-katana/",
     "nl": "/nl/alternatives/nonograms-katana/",
     "pt": "/pt/alternatives/nonograms-katana/",
@@ -469,6 +490,7 @@
     "de": "/de/alternatives/polytopia/",
     "en": "/alternatives/polytopia/",
     "es": "/es/alternatives/polytopia/",
+    "es-mx": "/es-mx/alternatives/polytopia/",
     "fr": "/fr/alternatives/polytopia/",
     "it": "/it/alternatives/polytopia/",
     "nl": "/nl/alternatives/polytopia/",
@@ -478,6 +500,7 @@
   "/alternatives/productive/": {
     "de": "/de/alternatives/productive/",
     "en": "/alternatives/productive/",
+    "es-mx": "/es-mx/alternatives/productive/",
     "nl": "/nl/alternatives/productive/",
     "pt": "/pt/alternatives/productive/",
     "pt-br": "/pt-br/alternatives/productive/"
@@ -495,6 +518,7 @@
   },
   "/alternatives/revenuecat/": {
     "en": "/alternatives/revenuecat/",
+    "es-mx": "/es-mx/alternatives/revenuecat/",
     "pt-br": "/pt-br/alternatives/revenuecat/"
   },
   "/alternatives/rise-sleep-tracker/": {
@@ -512,6 +536,7 @@
     "de": "/de/alternatives/risk-global-domination/",
     "en": "/alternatives/risk-global-domination/",
     "es": "/es/alternatives/risk-global-domination/",
+    "es-mx": "/es-mx/alternatives/risk-global-domination/",
     "fr": "/fr/alternatives/risk-global-domination/",
     "nl": "/nl/alternatives/risk-global-domination/",
     "pt": "/pt/alternatives/risk-global-domination/",
@@ -562,6 +587,7 @@
   "/alternatives/streaks-app/": {
     "de": "/de/alternatives/streaks-app/",
     "en": "/alternatives/streaks-app/",
+    "es-mx": "/es-mx/alternatives/streaks-app/",
     "fr": "/fr/alternatives/streaks-app/",
     "nl": "/nl/alternatives/streaks-app/",
     "pt": "/pt/alternatives/streaks-app/",
@@ -590,22 +616,29 @@
   },
   "/alternatives/suika-game/": {
     "en": "/alternatives/suika-game/",
+    "es-mx": "/es-mx/alternatives/suika-game/",
     "pt-br": "/pt-br/alternatives/suika-game/"
   },
   "/alternatives/sweepy/": {
     "de": "/de/alternatives/sweepy/",
     "en": "/alternatives/sweepy/",
     "es": "/es/alternatives/sweepy/",
+    "es-mx": "/es-mx/alternatives/sweepy/",
     "fr": "/fr/alternatives/sweepy/",
     "it": "/it/alternatives/sweepy/",
     "nl": "/nl/alternatives/sweepy/",
     "pt": "/pt/alternatives/sweepy/",
     "pt-br": "/pt-br/alternatives/sweepy/"
   },
+  "/alternatives/threes/": {
+    "en": "/alternatives/threes/",
+    "es-mx": "/es-mx/alternatives/threes/"
+  },
   "/alternatives/tody/": {
     "de": "/de/alternatives/tody/",
     "en": "/alternatives/tody/",
     "es": "/es/alternatives/tody/",
+    "es-mx": "/es-mx/alternatives/tody/",
     "fr": "/fr/alternatives/tody/",
     "it": "/it/alternatives/tody/",
     "nl": "/nl/alternatives/tody/",
@@ -626,6 +659,7 @@
   "/alternatives/two-dots/": {
     "en": "/alternatives/two-dots/",
     "es": "/es/alternatives/two-dots/",
+    "es-mx": "/es-mx/alternatives/two-dots/",
     "fr": "/fr/alternatives/two-dots/",
     "it": "/it/alternatives/two-dots/",
     "nl": "/nl/alternatives/two-dots/",
@@ -652,6 +686,7 @@
     "de": "/de/alternatives/war-and-peace-civil-war/",
     "en": "/alternatives/war-and-peace-civil-war/",
     "es": "/es/alternatives/war-and-peace-civil-war/",
+    "es-mx": "/es-mx/alternatives/war-and-peace-civil-war/",
     "fr": "/fr/alternatives/war-and-peace-civil-war/",
     "it": "/it/alternatives/war-and-peace-civil-war/",
     "nl": "/nl/alternatives/war-and-peace-civil-war/",
@@ -661,6 +696,7 @@
   "/alternatives/way-of-life/": {
     "de": "/de/alternatives/way-of-life/",
     "en": "/alternatives/way-of-life/",
+    "es-mx": "/es-mx/alternatives/way-of-life/",
     "nl": "/nl/alternatives/way-of-life/",
     "pt-br": "/pt-br/alternatives/way-of-life/"
   },
@@ -690,6 +726,7 @@
     "de": "/de/alternatives/wikipedia-app/",
     "en": "/alternatives/wikipedia-app/",
     "es": "/es/alternatives/wikipedia-app/",
+    "es-mx": "/es-mx/alternatives/wikipedia-app/",
     "fr": "/fr/alternatives/wikipedia-app/",
     "it": "/it/alternatives/wikipedia-app/",
     "nl": "/nl/alternatives/wikipedia-app/",
@@ -698,6 +735,7 @@
   },
   "/alternatives/wikiwand/": {
     "en": "/alternatives/wikiwand/",
+    "es-mx": "/es-mx/alternatives/wikiwand/",
     "it": "/it/alternatives/wikiwand/",
     "pt-br": "/pt-br/alternatives/wikiwand/"
   },

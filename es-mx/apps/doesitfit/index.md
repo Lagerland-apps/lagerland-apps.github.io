@@ -141,7 +141,7 @@ faq:
   - q: "¿La app es gratis?"
     a: "Sí, la descarga es gratis y la versión gratis trae todas las funciones sin límite de tiempo, con 3 espacios, 3 objetos, 10 comprobaciones y 5 productos guardados. Pro quita esos cuatro límites. Cuesta {P_MONTHLY} al mes o {P_YEARLY} al año, o {P_LIFETIME} una sola vez con el Desbloqueo de por vida. Precios del App Store de México, en pesos mexicanos; en otros países, el App Store muestra tu moneda local al pagar. No hay prueba gratis y no se necesita cuenta."
   - q: "¿Qué tan precisas son las medidas con la cámara?"
-    a: "Son estimaciones, buenas para una revisión rápida, y la app lo dice. Cada lectura de la cámara muestra una calificación de confianza alta, media o baja y qué la redujo, como poca luz o una superficie brillante, y puedes corregir el número antes de guardarlo. Si algo va muy justo, revísalo con un flexómetro."
+    a: "Son estimaciones, buenas para una revisión rápida, y la app lo dice. Cada lectura de la cámara muestra una calificación de confianza alta, media o baja y qué la redujo, como poca luz o una superficie brillante, y puedes corregir el número antes de guardarlo. Si algo va muy justo, revísalo con un flexómetro. La <a href=\"/es-mx/alternatives/alternativa-a-medidas-iphone/\">comparativa con Medición</a>, la app para medir de Apple, explica cuándo basta con ella."
   - q: "¿Necesito un iPhone con LiDAR?"
     a: "No. Medir una línea con la cámara, “Medir como caja” y “Medir con una tarjeta” funcionan en todos los iPhone que pueden usar la app. Solo “Capturar y medir”, que calcula el tamaño de un objeto con forma de caja a partir de una foto, y medir después sobre esa foto necesitan un iPhone Pro con LiDAR."
   - q: "¿Qué significan “Cabe”, “Justo” y “No cabe”?"

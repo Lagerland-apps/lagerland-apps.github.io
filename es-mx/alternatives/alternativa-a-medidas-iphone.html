@@ -1,0 +1,207 @@
+---
+layout: default
+local_only: true
+permalink: /es-mx/alternatives/alternativa-a-medidas-iphone/
+title: "Alternativa a la app Medición del iPhone"
+quick_answer: "La app de medidas del iPhone se llama Medición. Es de Apple, es gratis y usa la cámara para medir objetos que estén cerca, con resultados aproximados. Para medir algo en el momento, es suficiente. Si lo que quieres saber es si un mueble o un aparato cabe en tu casa, Does It Fit?, nuestra app, compara las medidas del producto con las de los espacios que guardaste."
+seo:
+  title: "App de medidas del iPhone: para qué sirve y cómo se usa"
+  description: "La app de medidas del iPhone es Medición, de Apple. Mira cómo se usa y cuándo conviene Does It Fit? para saber si un mueble cabe en tu casa."
+  keywords:
+    - "app medidas iphone"
+    - "app medidas iphone cómo usar"
+    - "para qué sirve la app medidas"
+    - "medir con iphone cámara"
+    - "app medidas"
+    - "app medidas iphone gratis"
+last_updated: 2026-12-23
+---
+{%- include t.html -%}
+{%- assign app = site.apps | where: "slug", "doesitfit" | first -%}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "{{ site.url }}/es-mx/alternatives/alternativa-a-medidas-iphone/#webpage",
+  "url": "{{ site.url }}/es-mx/alternatives/alternativa-a-medidas-iphone/",
+  "name": {{ page.seo.title | jsonify }},
+  "description": {{ page.seo.description | jsonify }},
+  "isPartOf": { "@id": "{{ site.url }}/es-mx/#website" },
+  "about": { "@id": "{{ site.url }}/#organization" },
+  "inLanguage": "es-MX",
+  "breadcrumb": {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Lagerland Apps", "item": "{{ site.url }}/es-mx/" },
+      { "@type": "ListItem", "position": 2, "name": "Comparativas", "item": "{{ site.url }}/es-mx/alternatives/" },
+      { "@type": "ListItem", "position": 3, "name": "Alternativa a la app Medición", "item": "{{ site.url }}/es-mx/alternatives/alternativa-a-medidas-iphone/" }
+    ]
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "es-MX",
+  "mainEntity": [
+    { "@type": "Question", "name": "¿Cómo se usa la app de medidas del iPhone?", "acceptedAnswer": { "@type": "Answer", "text": "Abre Medición, que está en la carpeta Utilidades, y mueve el iPhone lentamente para escanear lo que tienes cerca. Alinea el punto del centro de la pantalla con el inicio de lo que quieres medir y toca el botón Agregar; luego mueve el iPhone lentamente hasta el final y vuelve a tocar el botón para ver la longitud. Si el iPhone detecta un objeto rectangular, lo enmarca en un recuadro blanco; tócalo para ver sus dimensiones. Son los pasos del Manual de uso del iPhone de Apple." } },
+    { "@type": "Question", "name": "¿Para qué sirve la app de medidas del iPhone?", "acceptedAnswer": { "@type": "Answer", "text": "Sirve para medir con la cámara objetos que estén cerca. Detecta automáticamente las dimensiones de objetos rectangulares y, en modelos compatibles, también mide la altura de una persona. Apple aclara que las medidas son aproximadas." } },
+    { "@type": "Question", "name": "¿Cómo sé si un mueble cabe en mi casa?", "acceptedAnswer": { "@type": "Answer", "text": "Compara el ancho, el alto y la profundidad del mueble con los del espacio, y deja un margen para el zoclo o la puerta. Con Does It Fit? guardas las medidas del espacio una vez y en la tienda escribes las del mueble: la app te dice si “Cabe”, va “Justo” o “No cabe”." } },
+    { "@type": "Question", "name": "¿Does It Fit? es gratis?", "acceptedAnswer": { "@type": "Answer", "text": "Sí, la descarga es gratis e incluye todas las funciones, sin límite de tiempo, con 3 espacios, 3 objetos, 10 comprobaciones y 5 productos guardados. Pro quita esos límites." } },
+    { "@type": "Question", "name": "¿Las medidas con la cámara son exactas?", "acceptedAnswer": { "@type": "Answer", "text": "No. Apple dice que las de Medición son aproximadas, y las de Does It Fit? son estimaciones que puedes corregir antes de guardar. Si algo va muy justo, revísalo con un flexómetro." } },
+    { "@type": "Question", "name": "¿Puedo medir con el iPhone sin LiDAR?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. En Does It Fit? puedes medir una línea, usar “Medir como caja” o “Medir con una tarjeta” sin LiDAR. Solo “Capturar y medir”, y medir después sobre esa foto, necesitan un iPhone Pro con LiDAR." } }
+  ]
+}
+</script>
+
+<section class="hero hero--home">
+  <div class="hero-left reveal">
+    <p class="overline">Medir con la cámara · Guardar medidas · Saber si cabe</p>
+    <h1 class="h1">La app de medidas del iPhone se llama Medición.<br><span class="gradient-text">Para saber si cabe, Does It Fit?</span></h1>
+    <p class="lead">Medición, de Apple, mide con la cámara. <a href="{% include l.html url="/apps/doesitfit/" %}"{% if l_en %} hreflang="en"{% endif %}>Does It Fit?{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a> guarda las medidas de tu casa y, en la tienda, te dice si un producto “Cabe”, va “Justo” o “No cabe”.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="{% include l.html url="/apps/doesitfit/" %}"{% if l_en %} hreflang="en"{% endif %}>Ver Does It Fit?{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+      <a class="btn btn-secondary" href="#compare">Comparar</a>
+    </div>
+  </div>
+</section>
+
+{% include quick-answer.html %}
+
+<section id="compare" class="section reveal">
+  <h2 class="h2">¿Qué hace cada app con tus medidas?</h2>
+  <p class="lead">Medición mide; Does It Fit? compara las medidas de un producto con las que guardaste. Los datos de Medición vienen de Apple.</p>
+  <div class="grid grid-2 stagger">
+    <div class="card">
+      <div class="card-title">Para qué sirve</div>
+      <div class="card-text"><strong>Does It Fit?:</strong> Guardar las medidas de tus espacios y objetos, y comprobar si un producto cabe o si un reemplazo es del mismo tamaño.<br><br><strong>Medición:</strong> Convertir el iPhone o el iPad en una cinta métrica para medir objetos y, en modelos compatibles, la altura de una persona.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">Cómo mide</div>
+      <div class="card-text"><strong>Does It Fit?:</strong> Marcas dos puntos con la cámara, usas “Medir como caja” o tomas una foto con una tarjeta bancaria puesta sobre el lado que quieres medir. También puedes escribir las medidas.<br><br><strong>Medición:</strong> Marcas el punto de inicio y el de fin, o dejas que detecte un objeto rectangular. Apple recomienda usarla con objetos bien definidos, de 0.5 a 3 metros del iPhone.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">Lo que se guarda</div>
+      <div class="card-text"><strong>Does It Fit?:</strong> Cada espacio, con su ancho, alto y profundidad máximos, márgenes de seguridad, foto y notas.<br><br><strong>Medición:</strong> Puedes tomar una foto de la medición. En modelos compatibles también hay una lista con las medidas de la sesión, que guardas al copiarla y pegarla en otra app, como Notas.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">La respuesta</div>
+      <div class="card-text"><strong>Does It Fit?:</strong> Un sello “Cabe”, “Justo” o “No cabe”, con lo que sobra o falta en cada lado.<br><br><strong>Medición:</strong> La longitud de una línea o las dimensiones de un objeto rectangular.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">Precio</div>
+      <div class="card-text"><strong>Does It Fit?:</strong> Gratis con 3 espacios, 3 objetos, 10 comprobaciones y 5 productos guardados. Pro quita esos límites por {P_MONTHLY@doesitfit} al mes, {P_YEARLY@doesitfit} al año o {P_LIFETIME@doesitfit} una sola vez.<br><br><strong>Medición:</strong> Gratis en el App Store de México.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">Modelos</div>
+      <div class="card-text"><strong>Does It Fit?:</strong> iPhone con iOS 18 o posterior. “Capturar y medir” necesita un iPhone Pro con LiDAR.<br><br><strong>Medición:</strong> iPhone y iPad con iOS 12 o iPadOS 12, o posterior. Algunas funciones, como medir la altura de una persona, solo están en modelos compatibles, entre ellos el iPhone 12 Pro.</div>
+    </div>
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">Does It Fit? y Medición, función por función</h2>
+  <p class="lead">Los datos de Medición vienen del Manual de uso del iPhone y del App Store de México.</p>
+  <div class="card" style="overflow-x:auto;padding:0;">
+    <table class="compare-matrix" style="width:100%;border-collapse:collapse;font-size:var(--text-sm);">
+      <thead>
+        <tr style="text-align:left;">
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">Función</th>
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">Does It Fit?</th>
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">Medición</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>Precio</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Gratis con límites; Pro los quita</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Gratis</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>Medir con la cámara</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Sí, como estimación</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Sí, con medidas aproximadas</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>Medir la altura de una persona</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">No tiene esa función</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Sí, en modelos compatibles</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>Guardar medidas</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Las de cada espacio y objeto</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">La lista de una sesión, en modelos compatibles</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>Comprobar si un producto cabe</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Sí, medida por medida</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Su página no lo menciona</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>Márgenes de seguridad</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Sí</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Su página no los menciona</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>iPad</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Sin versión para iPad</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Sí</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>En español</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Sí</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Sí</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);"><strong>Ideal para</strong></td><td style="padding:var(--s-3) var(--s-4);">Comprar muebles y aparatos que tienen que caber</td><td style="padding:var(--s-3) var(--s-4);">Medir algo en el momento</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="testimonials-footnote" style="margin-top:var(--s-3);">Fuentes: Manual de uso del iPhone de Apple y App Store de México, consulta del 23 de diciembre de 2026. Las funciones y los precios pueden cambiar. Los datos de Does It Fit? salen de <a href="{% include l.html url="/apps/doesitfit/" %}"{% if l_en %} hreflang="en"{% endif %}>su página{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>.</p>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">¿Medir o comprobar si cabe?</h2>
+  <div class="grid grid-2 stagger">
+    <div class="card">
+      <div class="card-title">Elige Does It Fit? si…</div>
+      <ul class="bullets">
+        <li>Vas a comprar un espejo, una TV o un electrodoméstico y te preocupa que no quepa</li>
+        <li>Quieres tener en la tienda las medidas de tu casa</li>
+        <li>Necesitas dejar lugar para el zoclo, para que abra una puerta o para la ventilación</li>
+        <li>Buscas un reemplazo del mismo tamaño que lo que ya tienes</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="card-title">Quédate con Medición si…</div>
+      <ul class="bullets">
+        <li>Solo quieres medir algo rápido, sin guardar espacios</li>
+        <li>Quieres medir la altura de una persona y tu modelo es compatible</li>
+        <li>Usas un iPad</li>
+        <li>Tu iPhone no puede instalar iOS 18</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+{% if app %}
+<section class="section reveal">
+  <h2 class="h2">Sobre Does It Fit?</h2>
+  <div class="grid grid-2 stagger">
+    {% include app-card.html app=app %}
+  </div>
+</section>
+{% endif %}
+
+<section id="faq" class="section reveal">
+  <div class="section-center"><p class="overline">Preguntas</p><h2 class="h2">Preguntas frecuentes</h2></div>
+  <div class="faq">
+    <details class="faq-item" open><summary>¿Cómo se usa la app de medidas del iPhone?</summary><div class="faq-a">Abre Medición, que está en la carpeta Utilidades, y mueve el iPhone lentamente para escanear lo que tienes cerca. Alinea el punto del centro de la pantalla con el inicio de lo que quieres medir y toca el botón Agregar; luego mueve el iPhone lentamente hasta el final y vuelve a tocar el botón para ver la longitud. Si el iPhone detecta un objeto rectangular, lo enmarca en un recuadro blanco; tócalo para ver sus dimensiones. Son los pasos del Manual de uso del iPhone de Apple.</div></details>
+    <details class="faq-item"><summary>¿Para qué sirve la app de medidas del iPhone?</summary><div class="faq-a">Sirve para medir con la cámara objetos que estén cerca. Detecta automáticamente las dimensiones de objetos rectangulares y, en modelos compatibles, también mide la altura de una persona. Apple aclara que las medidas son aproximadas.</div></details>
+    <details class="faq-item"><summary>¿Cómo sé si un mueble cabe en mi casa?</summary><div class="faq-a">Compara el ancho, el alto y la profundidad del mueble con los del espacio, y deja un margen para el zoclo o la puerta. Con Does It Fit? guardas las medidas del espacio una vez y en la tienda escribes las del mueble: la app te dice si “Cabe”, va “Justo” o “No cabe”.</div></details>
+    <details class="faq-item"><summary>¿Does It Fit? es gratis?</summary><div class="faq-a">Sí, la descarga es gratis e incluye todas las funciones, sin límite de tiempo, con 3 espacios, 3 objetos, 10 comprobaciones y 5 productos guardados. Pro quita esos límites.</div></details>
+    <details class="faq-item"><summary>¿Las medidas con la cámara son exactas?</summary><div class="faq-a">No. Apple dice que las de Medición son aproximadas, y las de Does It Fit? son estimaciones que puedes corregir antes de guardar. Si algo va muy justo, revísalo con un flexómetro.</div></details>
+    <details class="faq-item"><summary>¿Puedo medir con el iPhone sin LiDAR?</summary><div class="faq-a">Sí. En Does It Fit? puedes medir una línea, usar “Medir como caja” o “Medir con una tarjeta” sin LiDAR. Solo “Capturar y medir”, y medir después sobre esa foto, necesitan un iPhone Pro con LiDAR.</div></details>
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">Otras comparativas</h2>
+  <p class="lead">Comparamos otras herramientas para iPhone con nuestras apps.</p>
+  <div class="grid grid-3 stagger">
+    <a class="card" href="/es-mx/alternatives/tody/">
+      <div class="card-title">Tody, la app de limpieza, y una alternativa personal</div>
+      <div class="card-text">Un registro personal de cuándo hiciste algo por última vez, sea de limpieza o no. Tody planea la limpieza, cuarto por cuarto, para una casa compartida.</div>
+    </a>
+    <a class="card" href="/es-mx/alternatives/sweepy/">
+      <div class="card-title">Sweepy en español: idiomas y una alternativa sin puntos</div>
+      <div class="card-text">Registra cuándo hiciste cada tarea, en español y sin rachas, monedas ni cuenta. Sweepy reparte la limpieza entre las personas de una casa.</div>
+    </a>
+    <a class="card" href="/es-mx/alternatives/days-since-app/">
+      <div class="card-title">App Days Since: otra opción para tus tareas</div>
+      <div class="card-text">Registra las tareas que sigues haciendo, como cambiar las sábanas. Para contar los días desde que dejaste un hábito, te conviene más Days Since.</div>
+    </a>
+  </div>
+  <div class="actions" style="margin-top:var(--s-4);justify-content:center;">
+    <a class="btn btn-secondary" href="{% include l.html url="/alternatives/" %}"{% if l_en %} hreflang="en"{% endif %}>{{ t.alt_all_comparisons }}{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>
+
+<section class="cta-section reveal">
+  <p class="overline">Pruébala</p>
+  <h2 class="h2">Abre Does It Fit?</h2>
+  <p class="lead">Guarda gratis tu primer espacio y ten sus medidas a la mano cuando vayas a la tienda.</p>
+  <div class="actions">
+    <a class="btn btn-primary" href="{% include l.html url="/apps/doesitfit/" %}"{% if l_en %} hreflang="en"{% endif %}>Más sobre Does It Fit?{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>

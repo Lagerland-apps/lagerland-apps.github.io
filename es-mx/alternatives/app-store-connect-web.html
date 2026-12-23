@@ -1,0 +1,155 @@
+---
+layout: default
+ref: /alternatives/app-store-connect-web/
+permalink: /es-mx/alternatives/app-store-connect-web/
+translated_from: 2026-10-29
+title: "App Store Connect: qué es y una app para Mac"
+quick_answer: "App Store Connect es el servicio de Apple con el que los desarrolladores administran las apps que publican en el App Store. AppMeta es una app nativa para Mac que se conecta con él, pensada para desarrolladores independientes que hoy editan sus fichas en el navegador. Reúne todos los idiomas en una ventana, compara campo por campo tus cambios con la ficha publicada antes de enviarlos y guarda tu clave de API en el llavero de la Mac (Keychain), sin un servidor en medio. Las compras dentro de la app, las suscripciones, TestFlight, Game Center, las reseñas y el envío a revisión están en la misma app. Los datos de Privacidad de la app se siguen llenando en el sitio web, y ahí también se agregan los testers de TestFlight. La descarga gratis abre un modo de demostración con datos de ejemplo; para tu propia cuenta necesitas Pro."
+seo:
+  title: "App Store Connect: qué es y una app para Mac"
+  description: "Qué es App Store Connect y cómo usarlo desde una app para Mac: AppMeta reúne todos los idiomas y compara los cambios de la ficha antes de publicarlos."
+  keywords:
+    - "app store connect qué es"
+    - "app store connect apple developer"
+    - "app store connect login"
+    - "app store connect api key"
+    - "app store connect users and access"
+    - "app store connect developer"
+last_updated: 2026-12-23
+---
+{%- include t.html -%}
+{%- assign app = site.apps | where: "slug", "appmeta" | first -%}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "{{ site.url }}/es-mx/alternatives/app-store-connect-web/#webpage",
+  "url": "{{ site.url }}/es-mx/alternatives/app-store-connect-web/",
+  "name": {{ page.seo.title | jsonify }},
+  "description": {{ page.seo.description | jsonify }},
+  "isPartOf": { "@id": "{{ site.url }}/es-mx/#website" },
+  "about": { "@id": "{{ site.url }}/#organization" },
+  "inLanguage": "es-MX",
+  "breadcrumb": {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Lagerland Apps", "item": "{{ site.url }}/es-mx/" },
+      { "@type": "ListItem", "position": 2, "name": "Comparativas", "item": "{{ site.url }}/es-mx/alternatives/" },
+      { "@type": "ListItem", "position": 3, "name": "Alternativa a App Store Connect en la web", "item": "{{ site.url }}/es-mx/alternatives/app-store-connect-web/" }
+    ]
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "es-MX",
+  "mainEntity": [
+    { "@type": "Question", "name": "¿Qué es App Store Connect y existe una app para Mac?", "acceptedAnswer": { "@type": "Answer", "text": "App Store Connect es el servicio de Apple donde administras las apps que publicas en el App Store. Sí existe una app nativa para Mac: AppMeta (macOS 14 o posterior), hecha sobre la API de App Store Connect. Edita tu ficha en todos los idiomas, las compras dentro de la app y las suscripciones, TestFlight, Game Center, las reseñas y el envío a revisión, y compara campo por campo con la ficha publicada antes de publicar tus cambios. Tu clave de API se guarda en el llavero de la Mac. AppMeta es una herramienta de terceros y no está afiliada a Apple." } },
+    { "@type": "Question", "name": "¿Por qué usar AppMeta en vez del sitio de App Store Connect?", "acceptedAnswer": { "@type": "Answer", "text": "Por cómo maneja las fichas en varios idiomas. AppMeta muestra todos los idiomas en una ventana, o un mismo campo en todos ellos en la pestaña Campos, y cuenta los caracteres igual que App Store Connect. Los cambios en la ficha se quedan en tu Mac hasta que los publicas, y antes la vista previa enlista cada campo modificado junto a su valor publicado. La pestaña “Palabras clave” marca los caracteres desperdiciados y las palabras que se repiten entre el nombre, el subtítulo y las palabras clave, algo que el sitio web no hace." } },
+    { "@type": "Question", "name": "¿AppMeta guarda mis credenciales de App Store Connect?", "acceptedAnswer": { "@type": "Answer", "text": "Tu Issuer ID, tu Key ID y tu clave .p8 se guardan en el llavero como elementos exclusivos de esa Mac, sin sincronizarse con iCloud. AppMeta firma tokens de corta duración en tu Mac, el archivo .p8 nunca sale de ahí y las solicitudes van directo a Apple. No hay un servidor de AppMeta." } },
+    { "@type": "Question", "name": "¿AppMeta reemplaza a Fastlane?", "acceptedAnswer": { "@type": "Answer", "text": "No, se usan juntos. Fastlane automatiza pasos del lanzamiento desde la línea de comandos. AppMeta es una app para Mac para lo que editas a mano, con una comparación antes de cada publicación. Puedes conservar Fastlane en tu proceso y usar AppMeta para las ediciones a mano." } }
+  ]
+}
+</script>
+
+<section class="hero hero--home">
+  <div class="hero-left reveal">
+    <p class="overline">Nativa para Mac · API de App Store Connect · Llavero</p>
+    <h1 class="h1">Qué es App Store Connect<br><span class="gradient-text">y cómo usarlo sin el navegador.</span></h1>
+    <p class="lead">Si publicas apps de iOS por tu cuenta, ya conoces el sitio de App Store Connect: un idioma a la vez desde un menú desplegable, varias pestañas abiertas y ninguna forma de ver qué va a cambiar al guardar. AppMeta es una app nativa para Mac que usa la API de App Store Connect, reúne todos los idiomas en una ventana y te muestra las diferencias antes de publicar.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="{% include l.html url="/apps/appmeta/" %}"{% if l_en %} hreflang="en"{% endif %}>Ver AppMeta{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+      <a class="btn btn-secondary" href="#compare">Comparar</a>
+    </div>
+  </div>
+</section>
+
+{% include quick-answer.html %}
+
+<section id="compare" class="section reveal">
+  <h2 class="h2">¿En qué se diferencia AppMeta de App Store Connect en la web?</h2>
+  <div class="grid grid-2 stagger">
+    <div class="card"><div class="card-title">Trabajo con idiomas</div><div class="card-text"><strong>AppMeta:</strong> La pestaña Localizaciones edita todos los campos de un idioma; la pestaña Campos hace lo contrario y abre un mismo campo en todos los idiomas a la vez. Administra los 50 códigos de idioma de App Store Connect y cuenta los caracteres igual que Apple.<br><br><strong>Versión web:</strong> Un idioma a la vez desde un menú desplegable, algo tedioso si tus apps están en muchos idiomas.</div></div>
+    <div class="card"><div class="card-title">Seguridad al publicar</div><div class="card-text"><strong>AppMeta:</strong> Los cambios en la ficha se quedan en tu Mac hasta que los publicas. La vista previa muestra cada campo modificado junto a su valor publicado, y después de confirmar publicas un campo, un idioma o todos. Los campos que cambiaron en App Store Connect desde la última vez que obtuviste los datos quedan marcados.<br><br><strong>Versión web:</strong> No trae una comparación integrada, y es fácil equivocarse en páginas llenas de metadatos.</div></div>
+    <div class="card"><div class="card-title">Palabras clave</div><div class="card-text"><strong>AppMeta:</strong> El “Resumen de estado” de cada idioma marca los caracteres desperdiciados, los duplicados y las palabras que se repiten entre el nombre, el subtítulo y las palabras clave. La investigación en vivo es opcional y califica la dificultad de una frase a partir de sus diez primeras apps, con la evidencia enlistada.<br><br><strong>Versión web:</strong> Un cuadro de 100 caracteres con contador.</div></div>
+    <div class="card"><div class="card-title">Credenciales</div><div class="card-text"><strong>AppMeta:</strong> Tu clave de API está en el llavero de la Mac, y las solicitudes van directo de tu Mac a Apple, sin un servidor en medio.<br><br><strong>Versión web:</strong> Una sesión del navegador iniciada con tu cuenta de Apple.</div></div>
+    <div class="card"><div class="card-title">Lo que sigue en el sitio web</div><div class="card-text"><strong>AppMeta:</strong> Muestra los datos de Privacidad de la app en un resumen de solo lectura con un enlace. Agregar testers a TestFlight, subir imágenes de Game Center y lanzar clasificaciones se hace en App Store Connect.<br><br><strong>Versión web:</strong> Todo, incluidos los roles del equipo y los acuerdos.</div></div>
+    <div class="card"><div class="card-title">Precio</div><div class="card-text"><strong>AppMeta:</strong> Modo de demostración gratis con datos de ejemplo. Para tu cuenta necesitas Pro, por {P_YEARLY@appmeta}/año, que empieza con {TRIAL@appmeta}, o {P_LIFETIME@appmeta} en un solo pago.<br><br><strong>Versión web:</strong> Gratis con tu membresía del Apple Developer Program.</div></div>
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">¿Cuál te conviene, AppMeta o la versión web?</h2>
+  <div class="grid grid-2 stagger">
+    <div class="card">
+      <div class="card-title">Elige AppMeta si…</div>
+      <ul class="bullets">
+        <li>Editas con frecuencia los metadatos de varias apps o en varios idiomas</li>
+        <li>Alguna vez te equivocaste en el sitio web y te habría gustado ver antes las diferencias</li>
+        <li>También administras compras dentro de la app, notas de TestFlight, Game Center y respuestas a reseñas, y quieres todo en una app para Mac</li>
+        <li>Quieres una opción de pago único para el trabajo que hoy haces en el navegador</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="card-title">Quédate con la versión web si…</div>
+      <ul class="bullets">
+        <li>Editas los metadatos una vez cada varios meses, y no te conviene pagar una app para eso</li>
+        <li>La mayor parte de tu trabajo está en lo que AppMeta deja al sitio web, como los datos de Privacidad de la app o agregar testers a TestFlight</li>
+        <li>No usas Mac</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+{% if app %}
+<section class="section reveal">
+  <h2 class="h2">Sobre AppMeta</h2>
+  <div class="grid grid-2 stagger">
+    {% include app-card.html app=app %}
+  </div>
+</section>
+{% endif %}
+
+<section id="faq" class="section reveal">
+  <div class="section-center"><p class="overline">Preguntas</p><h2 class="h2">Preguntas frecuentes</h2></div>
+  <div class="faq">
+    <details class="faq-item" open><summary>¿Qué es App Store Connect y existe una app para Mac?</summary><div class="faq-a">App Store Connect es el servicio de Apple donde administras las apps que publicas en el App Store. Sí existe una app nativa para Mac: AppMeta (macOS 14 o posterior), hecha sobre la API de App Store Connect. Edita tu ficha en todos los idiomas, las compras dentro de la app y las suscripciones, TestFlight, Game Center, las reseñas y el envío a revisión, y compara campo por campo con la ficha publicada antes de publicar tus cambios. Tu clave de API se guarda en el llavero de la Mac. AppMeta es una herramienta de terceros y no está afiliada a Apple.</div></details>
+    <details class="faq-item"><summary>¿Por qué usar AppMeta en vez del sitio de App Store Connect?</summary><div class="faq-a">Por cómo maneja las fichas en varios idiomas. AppMeta muestra todos los idiomas en una ventana, o un mismo campo en todos ellos en la pestaña Campos, y cuenta los caracteres igual que App Store Connect. Los cambios en la ficha se quedan en tu Mac hasta que los publicas, y antes la vista previa enlista cada campo modificado junto a su valor publicado. La pestaña “Palabras clave” marca los caracteres desperdiciados y las palabras que se repiten entre el nombre, el subtítulo y las palabras clave, algo que el sitio web no hace.</div></details>
+    <details class="faq-item"><summary>¿AppMeta guarda mis credenciales de App Store Connect?</summary><div class="faq-a">Tu Issuer ID, tu Key ID y tu clave .p8 se guardan en el llavero como elementos exclusivos de esa Mac, sin sincronizarse con iCloud. AppMeta firma tokens de corta duración en tu Mac, el archivo .p8 nunca sale de ahí y las solicitudes van directo a Apple. No hay un servidor de AppMeta.</div></details>
+    <details class="faq-item"><summary>¿AppMeta reemplaza a Fastlane?</summary><div class="faq-a">No, se usan juntos. Fastlane automatiza pasos del lanzamiento desde la línea de comandos. AppMeta es una app para Mac para lo que editas a mano, con una comparación antes de cada publicación. Puedes conservar Fastlane en tu proceso y usar AppMeta para las ediciones a mano.</div></details>
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">Otras comparativas</h2>
+  <div class="grid grid-3 stagger">
+    <a class="card" href="/es-mx/alternatives/app-store-connect-app/">
+      <div class="card-title">App Store Connect app: para qué sirve y un panel de ventas</div>
+      <div class="card-text">La app gratis de Apple maneja lanzamientos, TestFlight y notificaciones; AppMeta Pulse agrega un panel de ingresos netos, MRR y suscripciones, sin controles de lanzamiento.</div>
+    </a>
+    <a class="card" href="/es-mx/alternatives/revenuecat/">
+      <div class="card-title">¿RevenueCat es gratis? Qué es y una alternativa sin SDK</div>
+      <div class="card-text">RevenueCat es un backend de compras con paywalls y gráficas casi en tiempo real; AppMeta Pulse lee los reportes de Apple sin agregar nada a tu app.</div>
+    </a>
+    <a class="card" href="/es-mx/alternatives/bobby/">
+      <div class="card-title">Alternativa a la app Bobby</div>
+      <div class="card-text">Captura manual y sin acceso a tu banco, igual que Bobby. AllPaid también ordena renta, seguros y contratos por fecha de vencimiento y te avisa antes de que un contrato se renueve automáticamente. Si solo llevas suscripciones, Bobby es más sencilla.</div>
+    </a>
+  </div>
+  <div class="actions" style="margin-top:var(--s-4);justify-content:center;">
+    <a class="btn btn-secondary" href="{% include l.html url="/alternatives/" %}"{% if l_en %} hreflang="en"{% endif %}>{{ t.alt_all_comparisons }}{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>
+
+<section class="cta-section reveal">
+  <p class="overline">Pruébala</p>
+  <h2 class="h2">Abre AppMeta.</h2>
+  <p class="lead">Descárgala gratis y recorre todas las pantallas en el modo de demostración, con datos de ejemplo y sin cuenta.</p>
+  <div class="actions">
+    <a class="btn btn-primary" href="{% include l.html url="/apps/appmeta/" %}"{% if l_en %} hreflang="en"{% endif %}>Conoce AppMeta{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>

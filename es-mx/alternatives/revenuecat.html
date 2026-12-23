@@ -1,0 +1,219 @@
+---
+layout: default
+ref: /alternatives/revenuecat/
+permalink: /es-mx/alternatives/revenuecat/
+translated_from: 2026-12-23
+title: "¿RevenueCat es gratis? Qué es y una alternativa sin SDK"
+quick_answer: "RevenueCat es un backend de compras dentro de la app: un SDK y un servidor que manejan permisos de acceso (entitlements), paywalls y experimentos en el App Store, Google Play, Stripe y otras tiendas, además de gráficas y una app gratis para el celular. Es gratis hasta cierto monto mensual de ingresos registrados y después cobra 1% de los ingresos registrados. AppMeta Pulse hace otra cosa y no agrega nada a tu app. Con tu clave de API de App Store Connect lee los reportes de Ventas y Tendencias y de suscripciones de Apple, y muestra ingresos netos, MRR, pruebas gratis y descargas de todas las apps de la cuenta. También guarda tu historial de ventas en el iPhone más allá del límite de un año de Apple. Elige RevenueCat si quieres que maneje tus compras; elige Pulse si solo quieres leer tus números del App Store."
+seo:
+  title: "¿RevenueCat es gratis? Qué es y una alternativa sin SDK"
+  description: "RevenueCat es un backend de compras con SDK, paywalls y gráficas. AppMeta Pulse solo lee los reportes de Apple, sin agregar nada a tu app."
+  keywords:
+    - "revenuecat qué es"
+    - "revenuecat para qué sirve"
+    - "revenuecat es gratis"
+    - "revenuecat"
+    - "revenuecat pricing"
+    - "revenuecat cómo funciona"
+    - "alternativa a revenuecat"
+last_updated: 2026-12-23
+---
+{%- include t.html -%}
+{%- assign app = site.apps | where: "slug", "appmeta-pulse" | first -%}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "{{ site.url }}/es-mx/alternatives/revenuecat/#webpage",
+  "url": "{{ site.url }}/es-mx/alternatives/revenuecat/",
+  "name": {{ page.seo.title | jsonify }},
+  "description": {{ page.seo.description | jsonify }},
+  "isPartOf": { "@id": "{{ site.url }}/es-mx/#website" },
+  "about": { "@id": "{{ site.url }}/#organization" },
+  "inLanguage": "es-MX",
+  "breadcrumb": {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Lagerland Apps", "item": "{{ site.url }}/es-mx/" },
+      { "@type": "ListItem", "position": 2, "name": "Comparativas", "item": "{{ site.url }}/es-mx/alternatives/" },
+      { "@type": "ListItem", "position": 3, "name": "Alternativa a RevenueCat", "item": "{{ site.url }}/es-mx/alternatives/revenuecat/" }
+    ]
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "es-MX",
+  "mainEntity": [
+    { "@type": "Question", "name": "¿AppMeta Pulse es una alternativa a RevenueCat?", "acceptedAnswer": { "@type": "Answer", "text": "Solo en la parte del panel. RevenueCat es un backend de compras dentro de la app con SDK, permisos de acceso, paywalls, experimentos, integraciones y gráficas de varias tiendas. AppMeta Pulse es un panel de App Store Connect que lee los reportes de Apple. Si usas RevenueCat para manejar tus compras, consérvalo. Si lo pensabas usar solo para ver ingresos y suscripciones del App Store, Pulse lo hace sin agregar nada a tu app." } },
+    { "@type": "Question", "name": "¿Necesito agregar un SDK para usar AppMeta Pulse?", "acceptedAnswer": { "@type": "Answer", "text": "No. AppMeta Pulse lee los reportes de Apple de Ventas y Tendencias, de suscripciones y de eventos de suscripción por medio de la API de App Store Connect, con una clave con el rol de Administrador (Admin) que creas en App Store Connect. No cambia nada en tu app, y funciona con todas las apps de la cuenta, incluidas las de pago y las que ya no actualizas." } },
+    { "@type": "Question", "name": "¿RevenueCat puede funcionar sin su SDK?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. RevenueCat documenta una integración sin SDK: conectas la tienda, configuras las notificaciones de servidor del App Store y activas el seguimiento de compras nuevas, o envías recibos a su API REST. Registra compras desde que empieza a recibirlas; las anteriores requieren importar recibos." } },
+    { "@type": "Question", "name": "¿Por qué RevenueCat y AppMeta Pulse muestran ingresos distintos?", "acceptedAnswer": { "@type": "Answer", "text": "Porque miden en momentos distintos. La vista Overview de RevenueCat muestra ingresos brutos, antes de comisiones de la tienda e impuestos, actualizados casi en tiempo real a partir de las compras que recibe. AppMeta Pulse muestra los ingresos netos de Apple, después de comisión e impuestos, o las ventas, según su ajuste “Mostrar monto”, a partir de los reportes diarios de Apple, que llegan al día siguiente. Los tipos de cambio y el momento en que se registran los reembolsos también son distintos." } },
+    { "@type": "Question", "name": "¿AppMeta Pulse funciona con Google Play o Stripe?", "acceptedAnswer": { "@type": "Answer", "text": "No. AppMeta Pulse solo lee App Store Connect. Si también vendes suscripciones en Google Play, Stripe o la web, te conviene más RevenueCat, que reúne varias tiendas." } },
+    { "@type": "Question", "name": "¿RevenueCat es gratis?", "acceptedAnswer": { "@type": "Answer", "text": "Sí, RevenueCat es gratis hasta cierto monto mensual de ingresos registrados; después cobra 1% de los ingresos registrados. La app RevenueCat Mobile es gratis para cualquier cuenta de RevenueCat. AppMeta Pulse cuesta {P_MONTHLY@appmeta-pulse} al mes o {P_YEARLY@appmeta-pulse} al año, cada plan con {TRIAL@appmeta-pulse} al inicio, o {P_LIFETIME@appmeta-pulse} en un solo pago por la opción de por vida. Revisa los precios vigentes de ambos antes de decidir." } }
+  ]
+}
+</script>
+
+<section class="hero hero--home">
+  <div class="hero-left reveal">
+    <p class="overline">Ingresos del App Store · Sin SDK · Reportes de Apple</p>
+    <h1 class="h1">Qué es RevenueCat<br><span class="gradient-text">y qué usar si solo quieres las gráficas.</span></h1>
+    <p class="lead">
+      RevenueCat es muy bueno para lo que fue creado. Su SDK y su backend manejan compras, permisos de acceso, paywalls y experimentos en varias tiendas, y su app gratis RevenueCat Mobile, con 4.9 de 5 y 62 calificaciones en el App Store de México, pone gráficas, historial de clientes y avisos de compra en tu celular. Si quieres que ese sistema maneje tus suscripciones, úsalo. Pero hay quien solo quiere ver sus números del App Store y no quiere un backend de compras para eso. AppMeta Pulse es para ese caso: lee con una clave de API los reportes que Apple ya publica, sin meter nada en tu app.
+    </p>
+    <div class="actions">
+      <a class="btn btn-primary" href="{% include l.html url="/apps/appmeta-pulse/" %}"{% if l_en %} hreflang="en"{% endif %}>Ver AppMeta Pulse{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+      <a class="btn btn-secondary" href="#compare">Comparar</a>
+    </div>
+  </div>
+</section>
+
+{% include quick-answer.html %}
+
+<section id="compare" class="section reveal">
+  <h2 class="h2">¿En qué se diferencia AppMeta Pulse de RevenueCat?</h2>
+  <p class="lead">RevenueCat registra las compras cuando ocurren, por la vía que configuras. Pulse lee después los reportes de Apple. De ahí salen casi todas las diferencias.</p>
+  <div class="grid grid-2 stagger">
+    <div class="card">
+      <div class="card-title">Qué es</div>
+      <div class="card-text"><strong>AppMeta Pulse:</strong> Un panel para App Store Connect. Lee los reportes de Apple de Ventas y Tendencias, de suscripciones y de eventos de suscripción, las impresiones y vistas de página del App Store y las reseñas de clientes, y conserva en tu iPhone cada día que descarga.<br><br><strong>RevenueCat:</strong> Una plataforma de compras dentro de la app: SDK, backend, permisos de acceso, paywalls, experimentos A/B, integraciones, un panel web con gráficas y la app RevenueCat Mobile.<br><br>RevenueCat hace mucho más. Pulse solo hace la parte de lectura.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">Configuración</div>
+      <div class="card-text"><strong>AppMeta Pulse:</strong> Creas una clave de API de App Store Connect con el rol de Administrador (Admin) y agregas tu número de proveedor (Vendor Number). No hay SDK que agregar, código que cambiar ni versión nueva de tu app que publicar.<br><br><strong>RevenueCat:</strong> Integras el SDK, o conectas la tienda y activas el seguimiento de compras nuevas con las notificaciones de servidor del App Store, lo que RevenueCat documenta como su vía sin SDK. Las compras anteriores a la configuración requieren importar recibos.<br><br>Pulse también funciona con apps que nunca tocaron RevenueCat, incluidas apps de pago y proyectos viejos.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">Qué números ves</div>
+      <div class="card-text"><strong>AppMeta Pulse:</strong> Los términos de Apple. Ingresos netos después de comisión e impuestos, o ventas, según el ajuste “Mostrar monto”; MRR de los reportes de suscripciones de Apple; pruebas gratis, bajas y descargas ya sin reembolsos. Las cifras son del día siguiente, porque Apple publica los reportes diarios al otro día.<br><br><strong>RevenueCat:</strong> Sus propias métricas: pruebas activas, suscripciones activas, MRR, ingresos, clientes nuevos y activos, actualizadas casi en tiempo real. La tarjeta de ingresos de Overview muestra el monto bruto, antes de comisiones de la tienda e impuestos.<br><br>Es normal que no coincidan. Miden en momentos distintos y sobre bases distintas.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">Tiendas y clientes</div>
+      <div class="card-text"><strong>AppMeta Pulse:</strong> Solo el App Store, con todas las apps de tu cuenta de App Store Connect. Los reportes de Apple vienen agregados, así que no hay historial por cliente.<br><br><strong>RevenueCat:</strong> App Store, Google Play, Stripe y otras tiendas juntas, con el historial de compras de cada cliente.<br><br>Para un negocio de suscripciones en varias plataformas, RevenueCat es la mejor herramienta.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">En el celular</div>
+      <div class="card-text"><strong>AppMeta Pulse:</strong> 12 widgets para la pantalla de inicio y la pantalla bloqueada, respuestas a reseñas (hasta 25 a la vez) con borradores opcionales escritos en el dispositivo y sincronización con iCloud, también opcional, entre tu iPhone y tu Mac. Sin notificaciones.<br><br><strong>RevenueCat:</strong> La app RevenueCat Mobile, con gráficas, historial de clientes, avisos de compra, widgets, Siri y Atajos, el asistente de IA “Rico” y un editor de paywalls con IA. iPhone, iPad, Mac con chip de Apple y Vision Pro, iOS 18 o posterior.<br><br>Si quieres un aviso por cada compra, RevenueCat Mobile lo tiene y Pulse no.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">Precio y privacidad</div>
+      <div class="card-text"><strong>AppMeta Pulse:</strong> {P_MONTHLY@appmeta-pulse} al mes o {P_YEARLY@appmeta-pulse} al año después de {TRIAL@appmeta-pulse}, o {P_LIFETIME@appmeta-pulse} en un solo pago. Sin anuncios, rastreo ni analítica de terceros. Las solicitudes a App Store Connect van directo de tu iPhone a Apple; nada pasa por un servidor de Lagerland Apps.<br><br><strong>RevenueCat:</strong> Gratis hasta cierto monto mensual de ingresos registrados y después 1% de los ingresos registrados; RevenueCat Mobile es gratis. La etiqueta de privacidad de la app para el celular enlista información de contacto y datos de uso asociados con tu identidad. El servicio en sí procesa las compras de tus clientes, porque para eso está hecho.<br><br>Si no llegas a ese monto, RevenueCat puede no costarte nada. Revisa los precios vigentes de ambos.</div>
+    </div>
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">AppMeta Pulse frente a RevenueCat, función por función</h2>
+  <p class="lead">Según la página de precios y la documentación de RevenueCat (octubre de 2026), la ficha de su app en el App Store de México (consulta del 23 de diciembre de 2026) y el código fuente de AppMeta Pulse.</p>
+  <div class="card" style="overflow-x:auto;padding:0;">
+    <table class="compare-matrix" style="width:100%;border-collapse:collapse;font-size:var(--text-sm);">
+      <thead>
+        <tr style="text-align:left;">
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">Función</th>
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">AppMeta Pulse</th>
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">RevenueCat</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>Qué es</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Panel para App Store Connect</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Backend de compras dentro de la app, con SDK, panel web y app para el celular</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>Qué se agrega a tu app</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Nada</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">El SDK, o notificaciones de servidor en la vía sin SDK</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>Origen de los datos</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Reportes de Ventas y Tendencias y de suscripciones de Apple</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Compras que RevenueCat recibe de tu app o de las tiendas</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>Compras previas a la configuración</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Sí, hasta donde llegan los reportes de Apple (alrededor de un año de reportes diarios), y desde ahí se guardan en tu iPhone</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Solo si importas los recibos</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>Tiendas</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">App Store</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">App Store, Google Play, Stripe y otras</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>Base de los ingresos</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Ingresos netos o ventas, según un ajuste</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Los ingresos de Overview son brutos, antes de comisiones de la tienda e impuestos</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>Qué tan recientes son los datos</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Al día siguiente, cuando Apple publica</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Casi en tiempo real en la mayoría de las métricas</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>MRR, pruebas gratis y suscripciones activas</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Sí</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Sí</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>Historial por cliente</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">No</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Sí</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>Permisos de acceso, paywalls y experimentos</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">No</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Sí</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>Avisos de compra</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">No</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Sí, en RevenueCat Mobile</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>Widgets</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">12, pantalla de inicio y pantalla bloqueada</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Sí, incluidas las pruebas activas y un feed de transacciones en vivo</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>Plataformas de la app</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">iPhone (iOS 17+) y Mac (macOS 14+)</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">iPhone, iPad, Mac con chip de Apple, Vision Pro; iOS 18+</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>Precio</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">{P_MONTHLY@appmeta-pulse}/mes o {P_YEARLY@appmeta-pulse}/año después de {TRIAL@appmeta-pulse}, o {P_LIFETIME@appmeta-pulse} en un solo pago</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Gratis hasta cierto monto mensual de ingresos registrados, después 1%; la app para el celular es gratis</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>Privacidad (app para el celular)</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Sin anuncios, rastreo ni analítica de terceros</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">La etiqueta enlista información de contacto y datos de uso asociados con tu identidad</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);"><strong>Ideal para</strong></td><td style="padding:var(--s-3) var(--s-4);">Leer tus números del App Store sin integrar nada</td><td style="padding:var(--s-3) var(--s-4);">Manejar suscripciones en varias plataformas</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">¿Cuál te conviene, AppMeta Pulse o RevenueCat?</h2>
+  <div class="grid grid-2 stagger">
+    <div class="card">
+      <div class="card-title">Elige AppMeta Pulse si…</div>
+      <ul class="bullets">
+        <li>Escribes tu propio código de StoreKit y no quieres un backend de compras solo para ver gráficas</li>
+        <li>Quieres los números en los términos de Apple, ingresos netos y ventas, leídos de sus reportes</li>
+        <li>Tienes apps de pago o apps viejas que nunca van a recibir una actualización con SDK</li>
+        <li>Quieres el historial anterior a tu conexión, con el año de reportes diarios que Apple todavía ofrece, y conservarlo desde ahí en tu iPhone</li>
+        <li>Quieres una app sin rastreo ni analítica de terceros</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="card-title">Quédate con RevenueCat si…</div>
+      <ul class="bullets">
+        <li>Quieres que alguien más se encargue de los permisos de acceso, los paywalls o las pruebas A/B</li>
+        <li>Vendes en Google Play, Stripe o la web además del App Store</li>
+        <li>Necesitas historial de compras por cliente, webhooks o integraciones</li>
+        <li>Quieres avisos de compra y números en tiempo real</li>
+        <li>Tus ingresos mensuales registrados no llegan al límite del plan gratis, y con ese plan te basta</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+{% if app %}
+<section class="section reveal">
+  <h2 class="h2">Sobre AppMeta Pulse</h2>
+  <div class="grid grid-2 stagger">
+    {% include app-card.html app=app %}
+  </div>
+</section>
+{% endif %}
+
+<section id="faq" class="section reveal">
+  <div class="section-center"><p class="overline">Preguntas</p><h2 class="h2">Preguntas frecuentes</h2></div>
+  <div class="faq">
+    <details class="faq-item" open><summary>¿AppMeta Pulse es una alternativa a RevenueCat?</summary><div class="faq-a">Solo en la parte del panel. RevenueCat es un backend de compras dentro de la app con SDK, permisos de acceso, paywalls, experimentos, integraciones y gráficas de varias tiendas. AppMeta Pulse es un panel de App Store Connect que lee los reportes de Apple. Si usas RevenueCat para manejar tus compras, consérvalo. Si lo pensabas usar solo para ver ingresos y suscripciones del App Store, Pulse lo hace sin agregar nada a tu app.</div></details>
+    <details class="faq-item"><summary>¿Necesito agregar un SDK para usar AppMeta Pulse?</summary><div class="faq-a">No. AppMeta Pulse lee los reportes de Apple de Ventas y Tendencias, de suscripciones y de eventos de suscripción por medio de la API de App Store Connect, con una clave con el rol de Administrador (Admin) que creas en App Store Connect. No cambia nada en tu app, y funciona con todas las apps de la cuenta, incluidas las de pago y las que ya no actualizas.</div></details>
+    <details class="faq-item"><summary>¿RevenueCat puede funcionar sin su SDK?</summary><div class="faq-a">Sí. RevenueCat documenta una integración sin SDK: conectas la tienda, configuras las notificaciones de servidor del App Store y activas el seguimiento de compras nuevas, o envías recibos a su API REST. Registra compras desde que empieza a recibirlas; las anteriores requieren importar recibos.</div></details>
+    <details class="faq-item"><summary>¿Por qué RevenueCat y AppMeta Pulse muestran ingresos distintos?</summary><div class="faq-a">Porque miden en momentos distintos. La vista Overview de RevenueCat muestra ingresos brutos, antes de comisiones de la tienda e impuestos, actualizados casi en tiempo real a partir de las compras que recibe. AppMeta Pulse muestra los ingresos netos de Apple, después de comisión e impuestos, o las ventas, según su ajuste “Mostrar monto”, a partir de los reportes diarios de Apple, que llegan al día siguiente. Los tipos de cambio y el momento en que se registran los reembolsos también son distintos.</div></details>
+    <details class="faq-item"><summary>¿AppMeta Pulse funciona con Google Play o Stripe?</summary><div class="faq-a">No. AppMeta Pulse solo lee App Store Connect. Si también vendes suscripciones en Google Play, Stripe o la web, te conviene más RevenueCat, que reúne varias tiendas.</div></details>
+    <details class="faq-item"><summary>¿RevenueCat es gratis?</summary><div class="faq-a">Sí, RevenueCat es gratis hasta cierto monto mensual de ingresos registrados; después cobra 1% de los ingresos registrados. La app RevenueCat Mobile es gratis para cualquier cuenta de RevenueCat. AppMeta Pulse cuesta {P_MONTHLY@appmeta-pulse} al mes o {P_YEARLY@appmeta-pulse} al año, cada plan con {TRIAL@appmeta-pulse} al inicio, o {P_LIFETIME@appmeta-pulse} en un solo pago por la opción de por vida. Revisa los precios vigentes de ambos antes de decidir.</div></details>
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">Otras comparativas</h2>
+  <div class="grid grid-3 stagger">
+    <a class="card" href="/es-mx/alternatives/app-store-connect-app/">
+      <div class="card-title">App Store Connect app: para qué sirve y un panel de ventas</div>
+      <div class="card-text">La app gratis de Apple maneja lanzamientos, TestFlight y notificaciones; AppMeta Pulse agrega un panel de ingresos netos, MRR y suscripciones, sin controles de lanzamiento.</div>
+    </a>
+    <a class="card" href="/es-mx/alternatives/app-store-connect-web/">
+      <div class="card-title">App Store Connect: qué es y una app para Mac</div>
+      <div class="card-text">App nativa para Mac que edita los metadatos de App Store Connect, con vista previa de los cambios y credenciales en el llavero. Si editas tu ficha pocas veces al año, basta con el sitio web.</div>
+    </a>
+    <a class="card" href="/es-mx/alternatives/paste-app/">
+      <div class="card-title">Alternativa a la app Paste para Mac</div>
+      <div class="card-text">Un historial del portapapeles para iPhone, iPad y Mac con una versión gratis que puedes seguir usando, sincronizado con tu iCloud. Paste gana si necesitas Pinboards compartidos o buscar texto en capturas.</div>
+    </a>
+  </div>
+  <div class="actions" style="margin-top:var(--s-4);justify-content:center;">
+    <a class="btn btn-secondary" href="{% include l.html url="/alternatives/" %}"{% if l_en %} hreflang="en"{% endif %}>{{ t.alt_all_comparisons }}{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>
+
+<section class="cta-section reveal">
+  <p class="overline">Pruébala</p>
+  <h2 class="h2">Abre AppMeta Pulse.</h2>
+  <p class="lead">Tus ingresos netos, MRR y suscripciones del App Store, leídos de los reportes de Apple sin agregar nada a tu app. La descarga gratis abre una demo con datos de ejemplo.</p>
+  <div class="actions">
+    <a class="btn btn-primary" href="{% include l.html url="/apps/appmeta-pulse/" %}"{% if l_en %} hreflang="en"{% endif %}>Conoce AppMeta Pulse{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+    <a class="btn btn-secondary" href="{% include l.html url="/alternatives/app-store-connect-app/" %}"{% if l_en %} hreflang="en"{% endif %}>AppMeta Pulse frente a la app App Store Connect{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>

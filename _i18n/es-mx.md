@@ -12,7 +12,7 @@ Mexico is its own market: these pages are written from the ENGLISH pages, never 
 | Keyword research (Tier 1) | 2026-12-23: Google suggest and "People also ask" (Mexico), Bing, App Store hints (storefront 143468), iTunes Search (country=mx). Search Console filtered to Mexico read 2026-12-23, second pass (see Keyword research) |
 | Tier 1 pages | written (Sonnet, one writer per app page) and reviewed 2026-12-23, no native review yet: home, apps hub, 26 app pages (Goful unlisted), 26 support pages, 26 privacy policies + Clippet terms, about, support hub, transparency (+ `_data/i18n_transparency/es-mx.yml`), llms.txt, llms-full.txt, 26 OG cards. Home, hub, app pages, about and support hub had a blind back-translation check |
 | Tier 2 pages | written (Sonnet, one writer per page) and reviewed 2026-12-23, no native review yet: 6 guides, 3 local-only guides (limitar-tiempo-de-pantalla-iphone, como-poner-cuenta-regresiva-en-iphone, app-calendario-de-turnos), 4 audience pages, both hubs, 13 llms.txt lines. for/indie-ios-developers English-only by choice. Tier 2 complete |
-| Tier 3 pages | written (Sonnet, three to five pages per writer) and reviewed 2026-12-23, no native review yet: hub and 67 comparisons in batches 1 to 3 (24, 21, 22), incl. 16 Mexico-only: alternativa-a-monefy, alternativa-a-mobills, alternativa-a-spendee, alternativa-a-wallet-budgetbakers, alternativa-a-splid, alternativa-a-duolingo-ajedrez, alternativa-a-freeletics, alternativa-a-sleep-cycle, alternativa-a-shuteye, alternativa-a-stresswatch, alternativa-a-supershift, alternativa-a-shifter, alternativa-a-appblock, alternativa-a-ilovepdf, alternativa-a-smallpdf, alternativa-a-aloha-browser. More batches follow |
+| Tier 3 pages | written (Sonnet, three to five pages per writer) and reviewed 2026-12-23, no native review yet: hub and 103 comparisons in batches 1 to 4 (24, 21, 22, 36), incl. 23 Mexico-only: alternativa-a-monefy, alternativa-a-mobills, alternativa-a-spendee, alternativa-a-wallet-budgetbakers, alternativa-a-splid, alternativa-a-duolingo-ajedrez, alternativa-a-freeletics, alternativa-a-sleep-cycle, alternativa-a-shuteye, alternativa-a-stresswatch, alternativa-a-supershift, alternativa-a-shifter, alternativa-a-appblock, alternativa-a-ilovepdf, alternativa-a-smallpdf, alternativa-a-aloha-browser, alternativa-a-todoist, alternativa-a-structured, alternativa-a-ticktick, alternativa-a-tiimo, alternativa-a-microsoft-to-do, alternativa-a-lumosity, alternativa-a-medidas-iphone. Tier 3 complete; left out for lack of demand or because the app is not sold in Mexico: see the research file |
 | Tier 4 | not started: the blog links to English |
 | Live | yes, `live: true` since 2026-12-23 (Tier 1; 81 indexable URLs, 96 with Tier 2, Goful's 3 pages unlisted) |
 | Native review | none (NATIVE REVIEWER: none). Every page is logged as "no native review yet" |
@@ -293,6 +293,42 @@ pages (`~/Downloads/githubcode/tools-translation/es-mx/tier3/`).
 | alternatives/video-lite | OneHander | `video lite para qué sirve` | `video lite es seguro`, `video lite cómo funciona`, `video lite iphone` |
 | alternatives/yubepip | OneHander | `yubepip` | `yubepip app`, `yubepip iphone`, `yubepip ios` |
 | alternatives/alternativa-a-aloha-browser* | OneHander | `aloha browser es seguro` | `aloha browser qué es`, `aloha browser para qué sirve`, `aloha browser gratis` |
+| alternatives/habitica | Taskful Day | `habitica en español` | `habitica es gratis`, `habitica que es`, `habitica para que sirve` |
+| alternatives/productive | Taskful Day | `productive app` | `productive app premium`, `productive app free`, `productive app for iphone` |
+| alternatives/streaks-app | Taskful Day | `streaks app` | `streaks app iphone`, `streaks app free`, `streaks app ios` |
+| alternatives/way-of-life | Taskful Day | `way of life app` | `way of life app premium`, `way of life app free`, `way of life app cost` |
+| alternatives/habitnow | Taskful Day | `habitnow para iphone` | `habitnow iphone`, `habitnow ios`, `habitnow es gratis` |
+| alternatives/alternativa-a-todoist* | Taskful Day | `alternativa a todoist` | `alternativa gratis a todoist`, `todoist es gratis`, `todoist para qué sirve` |
+| alternatives/alternativa-a-structured* | Taskful Day | `structured app es gratis` | `structured app precio`, `structured app cómo funciona`, `structured app en español` |
+| alternatives/alternativa-a-ticktick* | Taskful Day | `ticktick es gratis` | `ticktick precio`, `ticktick cómo funciona`, `ticktick en español` |
+| alternatives/alternativa-a-tiimo* | Taskful Day | `tiimo es gratis` | `tiimo es de paga`, `tiimo precio`, `tiimo opiniones` |
+| alternatives/alternativa-a-microsoft-to-do* | Taskful Day | `alternativa a microsoft to do` | `microsoft to do alternativas`, `microsoft to do es gratis`, `microsoft to do para qué sirve` |
+| alternatives/countdown-star | Soon. | `countdown star app` | `countdown star widget iphone`, `alternativa a countdown star`, `countdown app iphone` |
+| alternatives/tody | Whileback | `tody app` | `tody app gratis`, `tody app premium`, `tody app iphone` |
+| alternatives/sweepy | Whileback | `sweepy en español` | `que es sweepy`, `sweepy gratis`, `sweepy app en español` |
+| alternatives/days-since-app | Whileback | `days since app` | `days since app iphone`, `days since app alternative`, `days since app widget` |
+| alternatives/last-time-tracker | Whileback | `last time tracker app` | `last time tracker`, `alternativa a last time`, `last time app` |
+| alternatives/flow-free | Millrace | `flow free juego` | `flow free gratis`, `juego flow free gratis`, `flow free qué es` |
+| alternatives/two-dots | Millrace | `two dots juego` | `two dots gratis`, `juego two dots`, `two dots conecta colores` |
+| alternatives/kami-2 | Millrace | `kami 2` | `kami 2 game`, `kami 2 juego`, `kami 2 gratis` |
+| alternatives/suika-game | Millrace | `suika game para iphone` | `suika game iphone`, `suika game gratis`, `suika game precio` |
+| alternatives/threes | Millrace | `threes juego` | `juego threes`, `threes gratis`, `alternativa a threes` |
+| alternatives/nonograms-katana | Tare | `nonogramas katana` | `nonograms katana`, `nonograms katana online`, `alternativa a nonogramas katana` |
+| alternatives/baba-is-you | Tare | `baba is you iphone` | `baba is you free iphone`, `baba is you iphone review`, `alternativa a baba is you` |
+| alternatives/dragonbox-algebra | Tare | `dragonbox qué es` | `dragonbox gratis`, `dragonbox español`, `dragonbox algebra` |
+| alternatives/alternativa-a-lumosity* | Tare | `lumosity es gratis` | `lumosity precio`, `lumosity en español`, `lumosity para qué sirve` |
+| alternatives/risk-global-domination | Sabres & Rails | `risk global domination` | `alternativa a risk global domination`, `juegos como risk para iphone`, `juego de estrategia sin internet` |
+| alternatives/polytopia | Sabres & Rails | `polytopia en español` | `polytopia es gratis`, `polytopia qué es`, `polytopia precio` |
+| alternatives/war-and-peace-civil-war | Sabres & Rails | `war and peace civil war` | `war and peace civil war app`, `war and peace civil war game`, `alternativa a war and peace civil war` |
+| alternatives/civil-war-1863 | Sabres & Rails | `civil war 1863` | `civil war 1863 game`, `alternativa a civil war 1863`, `juego de la guerra civil por turnos` |
+| alternatives/wikipedia-app | WanderWiki | `app wikipedia` | `app wikipedia sin internet`, `app wikipedia español`, `app wikipedia gratis` |
+| alternatives/kiwix | WanderWiki | `kiwix en español` | `descargar kiwix en español`, `qué es kiwix`, `kiwix cómo funciona` |
+| alternatives/wikiwand | WanderWiki | `wikiwand qué es` | `wikiwand`, `wikiwand app`, `wikiwand español` |
+| alternatives/11pets | Pawza | `11pets app` | `11pets`, `11pets pet care`, `11pets pet care app` |
+| alternatives/app-store-connect-web | AppMeta | `app store connect qué es` | `app store connect apple developer`, `app store connect login`, `app store connect api key` |
+| alternatives/app-store-connect-app | AppMeta Pulse | `app store connect app` | `app store connect app analytics`, `app store connect app review`, `app store connect sales vs proceeds` |
+| alternatives/revenuecat | AppMeta Pulse | `revenuecat qué es` | `revenuecat para qué sirve`, `revenuecat es gratis`, `revenuecat` |
+| alternatives/alternativa-a-medidas-iphone* | Does It Fit? | `app medidas iphone` | `app medidas iphone cómo usar`, `para qué sirve la app medidas`, `medir con iphone cámara` |
 
 ## Screenshots
 
