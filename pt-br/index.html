@@ -310,10 +310,10 @@ last_updated: 2026-12-23
 
 <!-- ============================
      COMPARED-TO: surface /alternatives/ pages from the home page
-     (Brazilian Portuguese comparisons do not exist yet: the count is the English one and the links fall back to English)
+     (the count is the number of Brazilian Portuguese comparisons; a comparison without a translation falls back to English)
      ============================ -->
 <section class="section reveal" aria-labelledby="compare-title">
-  {%- assign comparison_count = site.pages | where: "lang", "en" | where_exp: "p", "p.url contains '/alternatives/'" | size | minus: 1 -%}
+  {%- assign comparison_count = site.pages | where: "lang", "pt-br" | where_exp: "p", "p.url contains '/alternatives/'" | size | minus: 1 -%}
   <h2 class="h2" id="compare-title">Comparativos com os apps que você já conhece</h2>
   <p class="lead">{{ comparison_count }} comparativos lado a lado com os apps que mais gente está deixando, inclusive os casos em que o outro app é a melhor escolha. Quatro estão aqui; os outros ficam na página de comparativos.</p>
   <div class="pairs stagger">

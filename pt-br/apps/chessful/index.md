@@ -183,7 +183,7 @@ comparison_table:
   competitors: ["Chessful", "Chess.com", "Lichess", "Magnus Trainer", "Chessis"]
   rows:
     - feature: "Análise funciona offline"
-      values: ["Sim, o Stockfish roda no aparelho", "Não, análise na nuvem", "Principalmente na nuvem", "Não, na nuvem", "Sim, Stockfish no aparelho"]
+      values: ["Sim, o Stockfish roda no aparelho", "Sim, segundo a página na App Store", "No aparelho ou no servidor", "Não, na nuvem", "Sim, Stockfish no aparelho"]
     - feature: "Conta obrigatória"
       values: ["Sem conta", "Obrigatória", "Opcional, mas esperada", "Login com conta própria", "Sem conta"]
     - feature: "Limite diário de análises"
@@ -201,8 +201,8 @@ comparison_table:
     - feature: "Privacidade: sem rastreamento nem SDKs de terceiros"
       values: ["Sem anúncios, análise de uso, rastreamento ou SDKs de terceiros", "SDKs comuns de análise de uso e de anúncios", "Sem anúncios, análise de uso mínima", "Rastreamento de localização, informações de contato, identificadores e uso (ficha da App Store)", "Coleta mínima, sem anúncios no Pro"]
     - feature: "Plataformas"
-      values: ["iPhone + iPad + Mac (uma só compra)", "Web + iPhone + iPad + Mac + Android", "Web + iPhone + iPad + Android", "iPhone (também Mac com chip da Apple + Vision Pro)", "Android; fora da App Store dos EUA"]
-  footnote: "Posicionamento dos concorrentes resumido a partir da página pública e da ficha da App Store de cada app em 13 de maio de 2026; as células de conta, privacidade e plataformas do Magnus Trainer e a de plataformas do Chessis foram conferidas de novo em 8 de novembro de 2026. Preços e recursos mudam com frequência, então confira antes de trocar de app."
+      values: ["iPhone + iPad + Mac (uma só compra)", "Web + iPhone + iPad + Mac + Android", "Web + iPhone + iPad + Android (também Mac com chip da Apple)", "iPhone (também Mac com chip da Apple + Vision Pro)", "Android; não encontrado na App Store do Brasil"]
+  footnote: "Posicionamento dos concorrentes resumido a partir da página pública e da ficha da App Store de cada app em 13 de maio de 2026; as células de conta, privacidade e plataformas do Magnus Trainer foram conferidas de novo em 8 de novembro de 2026; as de análise offline do Chess.com e do Lichess e as de plataformas do Lichess e do Chessis, na App Store do Brasil, em 23 de dezembro de 2026. Preços e recursos mudam com frequência, então confira antes de trocar de app."
 
 screenshot_captions:
   - alt: "Revisão de uma partida no Chessful no iPhone, com a precisão e os momentos-chave"

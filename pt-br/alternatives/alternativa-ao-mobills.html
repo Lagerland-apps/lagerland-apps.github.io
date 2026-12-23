@@ -1,0 +1,201 @@
+---
+layout: default
+local_only: true
+permalink: /pt-br/alternatives/alternativa-ao-mobills/
+title: "Alternativa ao Mobills"
+quick_answer: "O AllPaid, nosso app, é uma alternativa ao Mobills para quem só quer lembrar das contas a pagar. Você digita cada conta uma vez, e ele avisa antes do vencimento, sem login no banco e sem cadastro. É grátis para até 3 contas. O Mobills vai bem além disso: segundo a página dele na App Store, acompanha despesas, receitas, cartões, metas e orçamento, e o Mobills Premium, pago, dá acesso a integrações automáticas com os principais bancos. Se você quer tudo isso num só lugar, fique com o Mobills."
+seo:
+  title: "Alternativa ao Mobills só para lembrar das contas"
+  description: "Alternativa ao Mobills para lembrar das contas a pagar sem conectar o banco. Veja o preço do Mobills Premium, os dados que ele declara e o que muda."
+  keywords:
+    - "alternativa ao mobills"
+    - "mobills é pago ou gratuito"
+    - "mobills é seguro"
+    - "mobills premium"
+    - "mobills preço"
+    - "mobills vale a pena"
+last_updated: 2026-12-23
+---
+{%- include t.html -%}
+{%- assign app = site.apps | where: "slug", "allpaid" | first -%}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "{{ site.url }}/pt-br/alternatives/alternativa-ao-mobills/#webpage",
+  "url": "{{ site.url }}/pt-br/alternatives/alternativa-ao-mobills/",
+  "name": {{ page.seo.title | jsonify }},
+  "description": {{ page.seo.description | jsonify }},
+  "isPartOf": { "@id": "{{ site.url }}/pt-br/#website" },
+  "about": { "@id": "{{ site.url }}/#organization" },
+  "inLanguage": "pt-BR",
+  "breadcrumb": {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Lagerland Apps", "item": "{{ site.url }}/pt-br/" },
+      { "@type": "ListItem", "position": 2, "name": "Comparativos", "item": "{{ site.url }}/pt-br/alternatives/" },
+      { "@type": "ListItem", "position": 3, "name": "Alternativa ao Mobills", "item": "{{ site.url }}/pt-br/alternatives/alternativa-ao-mobills/" }
+    ]
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "pt-BR",
+  "mainEntity": [
+    { "@type": "Question", "name": "O Mobills é pago ou gratuito?", "acceptedAnswer": { "@type": "Answer", "text": "Os dois. O Mobills é grátis para baixar, tem publicidade e vende o Mobills Premium dentro do app. Na App Store do Brasil, essas compras vão de R$ 14,90 a R$ 199,90, e a loja não informa o período de cada uma. Segundo a página do app, o Premium dá acesso a integrações automáticas com os principais bancos." } },
+    { "@type": "Question", "name": "O Mobills é seguro?", "acceptedAnswer": { "@type": "Answer", "text": "Não avaliamos a segurança do Mobills. O que dá para consultar na App Store é a declaração do próprio desenvolvedor: informações de contato e identificadores podem ser usados para rastrear você, e informações financeiras e localização estão entre os dados que podem ser vinculados à sua identidade. A Apple não verificou essa declaração, então leia a política de privacidade antes de decidir. O AllPaid não se conecta a nenhum banco e não envia nada para nós." } },
+    { "@type": "Question", "name": "O Mobills vale a pena?", "acceptedAnswer": { "@type": "Answer", "text": "Depende do que você quer controlar. Pela página do app, o Mobills serve para acompanhar despesas, receitas, cartões, metas e orçamento num só lugar. Se você só quer lembrar de pagar as contas, o AllPaid faz isso sem conectar o banco. O guia para organizar contas sem conectar o banco compara os dois com o Organizze." } },
+    { "@type": "Question", "name": "O AllPaid substitui o Mobills?", "acceptedAnswer": { "@type": "Answer", "text": "Só para as contas a pagar. O AllPaid não faz orçamento, não registra receitas, não importa transações nem acompanha as compras do cartão. Para isso, fique com o Mobills." } },
+    { "@type": "Question", "name": "Quanto custa o AllPaid?", "acceptedAnswer": { "@type": "Answer", "text": "A versão grátis acompanha até 3 contas. O Pro libera contas ilimitadas, vários lembretes por conta, Análise de gastos, histórico de pagamentos e Sincronização do iCloud por {P_MONTHLY@allpaid}/mês, {P_YEARLY@allpaid}/ano ou {P_LIFETIME@allpaid} uma vez." } }
+  ]
+}
+</script>
+
+<section class="hero hero--home">
+  <div class="hero-left reveal">
+    <p class="overline">Só contas a pagar · Sem login no banco · Sem cadastro</p>
+    <h1 class="h1">Alternativa ao Mobills<br><span class="gradient-text">para quem só quer o lembrete das contas.</span></h1>
+    <p class="lead">O Mobills cuida do orçamento inteiro. O AllPaid cuida só de contas e contratos: você digita cada conta uma vez, e ele avisa antes do vencimento, sem acesso ao seu banco.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="{% include l.html url="/apps/allpaid/" %}"{% if l_en %} hreflang="en"{% endif %}>Conhecer o AllPaid{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+      <a class="btn btn-secondary" href="#compare">Comparar</a>
+    </div>
+  </div>
+</section>
+
+{% include quick-answer.html %}
+
+<section id="compare" class="section reveal">
+  <h2 class="h2">O que muda entre o Mobills e o AllPaid?</h2>
+  <p class="lead">O Mobills é um app de controle financeiro. O AllPaid é um lembrete de contas a pagar e de contratos.</p>
+  <div class="grid grid-2 stagger">
+    <div class="card">
+      <div class="card-title">Para que serve</div>
+      <div class="card-text"><strong>AllPaid:</strong> Lembretes de contas, assinaturas e contratos, com um resumo mensal dos totais a pagar, pago e restante.<br><br><strong>Mobills:</strong> Segundo a página do app na App Store, acompanha contas a pagar, despesas, receitas e cartões num planejamento mensal, com gráficos, relatórios, metas e orçamento.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">Conexão bancária</div>
+      <div class="card-text"><strong>AllPaid:</strong> Nenhuma. Você adiciona cada conta à mão.<br><br><strong>Mobills:</strong> A página anuncia a conexão automática de contas e cartões de crédito. O Mobills Premium dá acesso a integrações automáticas com os principais bancos.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">Pago ou grátis</div>
+      <div class="card-text"><strong>AllPaid:</strong> Grátis para até 3 contas, com lembrete na véspera. O Pro custa {P_MONTHLY@allpaid}/mês, {P_YEARLY@allpaid}/ano ou {P_LIFETIME@allpaid} uma vez.<br><br><strong>Mobills:</strong> Grátis para baixar, com publicidade e compras dentro do app. Na App Store do Brasil, as compras chamadas Mobills Premium vão de R$ 14,90 a R$ 199,90, e a loja não informa o período de cada uma.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">Privacidade</div>
+      <div class="card-text"><strong>AllPaid:</strong> Sem anúncios, análise de uso nem SDKs de terceiros, e nada é enviado para nós. As contas ficam nos seus aparelhos, ou no seu iCloud privado se você ativar a sincronização (Pro).<br><br><strong>Mobills:</strong> Na App Store, o desenvolvedor declara que informações de contato e identificadores podem ser usados para rastrear você, e que informações financeiras e localização, entre outros dados, podem ser vinculadas à sua identidade. A Apple não verificou essa declaração.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">Onde usar</div>
+      <div class="card-text"><strong>AllPaid:</strong> iPhone, iPad e Mac, com widgets e Siri.<br><br><strong>Mobills:</strong> iPhone e iPad, além de uma versão web. A página também lista o Mac com chip M1 ou posterior.</div>
+    </div>
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">AllPaid e Mobills, recurso por recurso</h2>
+  <p class="lead">A coluna do Mobills traz o que a página dele na App Store informa.</p>
+  <div class="card" style="overflow-x:auto;padding:0;">
+    <table class="compare-matrix" style="width:100%;border-collapse:collapse;font-size:var(--text-sm);">
+      <thead>
+        <tr style="text-align:left;">
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">Recurso</th>
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">AllPaid</th>
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">Mobills</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>Lembrete antes do vencimento</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Sim, às 9h</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Não citado na página, que fala em gestão de contas a pagar</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>Orçamento e metas</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Não</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Sim</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>Importação automática do banco</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Não</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Sim, no Mobills Premium</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>Fim de contrato</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Data de término, com lembrete às 10h</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Não citado na página</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>Anexos</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">PDF do contrato ou comprovante junto da conta</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Não citado na página</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>Anúncios</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Não</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Sim, segundo a App Store</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>Versão web</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Não</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Sim</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>Idiomas</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">37</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">6, incluindo português</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);"><strong>Indicado para</strong></td><td style="padding:var(--s-3) var(--s-4);">Não esquecer contas e contratos, sem conectar o banco</td><td style="padding:var(--s-3) var(--s-4);">Controlar o orçamento inteiro, com cartões e metas</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="testimonials-footnote" style="margin-top:var(--s-3);">Dados do Mobills: página do app na App Store do Brasil, consulta em 23 de dezembro de 2026. Lá, ele aparece como “Mobills - Controle de gastos” e tem nota 4,7, com 171.214 classificações. Preços e recursos podem mudar.</p>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">AllPaid ou Mobills: qual escolher?</h2>
+  <div class="grid grid-2 stagger">
+    <div class="card">
+      <div class="card-title">Escolha o AllPaid se…</div>
+      <ul class="bullets">
+        <li>Só quer um aviso antes de vencer o aluguel, a luz ou a internet</li>
+        <li>Não quer conectar a conta bancária a nenhum app</li>
+        <li>Prefere um app sem anúncios e sem cadastro</li>
+        <li>Quer a opção de pagar o Pro uma vez só</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="card-title">Fique com o Mobills se…</div>
+      <ul class="bullets">
+        <li>Quer ver despesas, receitas e cartões juntos</li>
+        <li>Precisa de orçamento, metas e relatórios</li>
+        <li>Prefere que o app puxe os dados do banco automaticamente</li>
+        <li>Também quer usar pelo navegador</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+{% if app %}
+<section class="section reveal">
+  <h2 class="h2">Sobre o AllPaid</h2>
+  <div class="grid grid-2 stagger">
+    {% include app-card.html app=app %}
+  </div>
+</section>
+{% endif %}
+
+<section id="faq" class="section reveal">
+  <div class="section-center"><p class="overline">Perguntas</p><h2 class="h2">Perguntas frequentes</h2></div>
+  <div class="faq">
+    <details class="faq-item" open><summary>O Mobills é pago ou gratuito?</summary><div class="faq-a">Os dois. O Mobills é grátis para baixar, tem publicidade e vende o Mobills Premium dentro do app. Na App Store do Brasil, essas compras vão de R$ 14,90 a R$ 199,90, e a loja não informa o período de cada uma. Segundo a página do app, o Premium dá acesso a integrações automáticas com os principais bancos.</div></details>
+    <details class="faq-item"><summary>O Mobills é seguro?</summary><div class="faq-a">Não avaliamos a segurança do Mobills. O que dá para consultar na App Store é a declaração do próprio desenvolvedor: informações de contato e identificadores podem ser usados para rastrear você, e informações financeiras e localização estão entre os dados que podem ser vinculados à sua identidade. A Apple não verificou essa declaração, então leia a política de privacidade antes de decidir. O AllPaid não se conecta a nenhum banco e não envia nada para nós.</div></details>
+    <details class="faq-item"><summary>O Mobills vale a pena?</summary><div class="faq-a">Depende do que você quer controlar. Pela página do app, o Mobills serve para acompanhar despesas, receitas, cartões, metas e orçamento num só lugar. Se você só quer lembrar de pagar as contas, o AllPaid faz isso sem conectar o banco. O <a href="{% include l.html url="/guides/bill-tracker-without-bank-connection/" %}"{% if l_en %} hreflang="en"{% endif %}>guia para organizar contas sem conectar o banco{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a> compara os dois com o Organizze.</div></details>
+    <details class="faq-item"><summary>O AllPaid substitui o Mobills?</summary><div class="faq-a">Só para as contas a pagar. O AllPaid não faz orçamento, não registra receitas, não importa transações nem acompanha as compras do cartão. Para isso, fique com o Mobills.</div></details>
+    <details class="faq-item"><summary>Quanto custa o AllPaid?</summary><div class="faq-a">A versão grátis acompanha até 3 contas. O Pro libera contas ilimitadas, vários lembretes por conta, Análise de gastos, histórico de pagamentos e Sincronização do iCloud por {P_MONTHLY@allpaid}/mês, {P_YEARLY@allpaid}/ano ou {P_LIFETIME@allpaid} uma vez.</div></details>
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">Outros comparativos</h2>
+  <p class="lead">Mais opções para quem quer controlar contas e assinaturas.</p>
+  <div class="grid grid-3 stagger">
+    <a class="card" href="/pt-br/alternatives/alternativa-ao-organizze/">
+      <div class="card-title">O Organizze é pago? Planos e uma alternativa</div>
+      <div class="card-text">O Organizze vende planos por mês ou por ano. O AllPaid só avisa antes de contas e contratos vencerem, é grátis para até 3 contas e tem opção vitalícia. Para cartões e investimentos, fique com o Organizze.</div>
+    </a>
+    <a class="card" href="/pt-br/alternatives/bobby/">
+      <div class="card-title">Alternativa ao app Bobby</div>
+      <div class="card-text">Como o Bobby, o AllPaid funciona sem login no banco. Ele também ordena aluguel, seguro e contratos por vencimento e avisa antes de um contrato renovar sozinho.</div>
+    </a>
+    <a class="card" href="/pt-br/alternatives/splitwise/">
+      <div class="card-title">Alternativa ao Splitwise</div>
+      <div class="card-text">No RightSplit, você escaneia o recibo, toca em quem pediu o quê e manda a cada um o seu valor com um link para pagar você, sem cadastro. A divisão item por item vem com o Pro+.</div>
+    </a>
+  </div>
+  <div class="actions" style="margin-top:var(--s-4);justify-content:center;">
+    <a class="btn btn-secondary" href="{% include l.html url="/alternatives/" %}"{% if l_en %} hreflang="en"{% endif %}>{{ t.alt_all_comparisons }}{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>
+
+<section class="cta-section reveal">
+  <p class="overline">Experimente</p>
+  <h2 class="h2">Abra o AllPaid.</h2>
+  <p class="lead">Adicione as contas uma vez e receba o aviso antes de cada vencimento. Os detalhes estão na <a href="{% include l.html url="/apps/allpaid/" %}"{% if l_en %} hreflang="en"{% endif %}>página do AllPaid{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>.</p>
+  <div class="actions">
+    <a class="btn btn-primary" href="{% include l.html url="/apps/allpaid/" %}"{% if l_en %} hreflang="en"{% endif %}>Saiba mais sobre o AllPaid{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>

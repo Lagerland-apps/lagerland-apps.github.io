@@ -16,7 +16,8 @@
     "fr": "/fr/alternatives/",
     "it": "/it/alternatives/",
     "nl": "/nl/alternatives/",
-    "pt": "/pt/alternatives/"
+    "pt": "/pt/alternatives/",
+    "pt-br": "/pt-br/alternatives/"
   },
   "/alternatives/alpha-progression/": {
     "de": "/de/alternatives/alpha-progression/",
@@ -59,7 +60,8 @@
   },
   "/alternatives/bobby/": {
     "en": "/alternatives/bobby/",
-    "nl": "/nl/alternatives/bobby/"
+    "nl": "/nl/alternatives/bobby/",
+    "pt-br": "/pt-br/alternatives/bobby/"
   },
   "/alternatives/brave-browser/": {
     "de": "/de/alternatives/brave-browser/",
@@ -86,7 +88,8 @@
     "fr": "/fr/alternatives/chess-com/",
     "it": "/it/alternatives/chess-com/",
     "nl": "/nl/alternatives/chess-com/",
-    "pt": "/pt/alternatives/chess-com/"
+    "pt": "/pt/alternatives/chess-com/",
+    "pt-br": "/pt-br/alternatives/chess-com/"
   },
   "/alternatives/chessable/": {
     "de": "/de/alternatives/chessable/",
@@ -94,7 +97,12 @@
     "es": "/es/alternatives/chessable/",
     "fr": "/fr/alternatives/chessable/",
     "nl": "/nl/alternatives/chessable/",
-    "pt": "/pt/alternatives/chessable/"
+    "pt": "/pt/alternatives/chessable/",
+    "pt-br": "/pt-br/alternatives/chessable/"
+  },
+  "/alternatives/chessis/": {
+    "en": "/alternatives/chessis/",
+    "pt-br": "/pt-br/alternatives/chessis/"
   },
   "/alternatives/civil-war-1863/": {
     "de": "/de/alternatives/civil-war-1863/",
@@ -157,7 +165,8 @@
     "fr": "/fr/alternatives/fitbod/",
     "it": "/it/alternatives/fitbod/",
     "nl": "/nl/alternatives/fitbod/",
-    "pt": "/pt/alternatives/fitbod/"
+    "pt": "/pt/alternatives/fitbod/",
+    "pt-br": "/pt-br/alternatives/fitbod/"
   },
   "/alternatives/flow-free/": {
     "en": "/alternatives/flow-free/",
@@ -212,7 +221,8 @@
     "fr": "/fr/alternatives/hevy/",
     "it": "/it/alternatives/hevy/",
     "nl": "/nl/alternatives/hevy/",
-    "pt": "/pt/alternatives/hevy/"
+    "pt": "/pt/alternatives/hevy/",
+    "pt-br": "/pt-br/alternatives/hevy/"
   },
   "/alternatives/hrv4training/": {
     "de": "/de/alternatives/hrv4training/",
@@ -240,7 +250,8 @@
     "fr": "/fr/alternatives/jefit/",
     "it": "/it/alternatives/jefit/",
     "nl": "/nl/alternatives/jefit/",
-    "pt": "/pt/alternatives/jefit/"
+    "pt": "/pt/alternatives/jefit/",
+    "pt-br": "/pt-br/alternatives/jefit/"
   },
   "/alternatives/jomo/": {
     "de": "/de/alternatives/jomo/",
@@ -284,7 +295,8 @@
     "fr": "/fr/alternatives/lichess/",
     "it": "/it/alternatives/lichess/",
     "nl": "/nl/alternatives/lichess/",
-    "pt": "/pt/alternatives/lichess/"
+    "pt": "/pt/alternatives/lichess/",
+    "pt-br": "/pt-br/alternatives/lichess/"
   },
   "/alternatives/maccy/": {
     "de": "/de/alternatives/maccy/",
@@ -300,7 +312,8 @@
     "es": "/es/alternatives/magnus-trainer/",
     "fr": "/fr/alternatives/magnus-trainer/",
     "nl": "/nl/alternatives/magnus-trainer/",
-    "pt": "/pt/alternatives/magnus-trainer/"
+    "pt": "/pt/alternatives/magnus-trainer/",
+    "pt-br": "/pt-br/alternatives/magnus-trainer/"
   },
   "/alternatives/medika/": {
     "en": "/alternatives/medika/",
@@ -430,7 +443,8 @@
     "es": "/es/alternatives/settle-up/",
     "it": "/it/alternatives/settle-up/",
     "nl": "/nl/alternatives/settle-up/",
-    "pt": "/pt/alternatives/settle-up/"
+    "pt": "/pt/alternatives/settle-up/",
+    "pt-br": "/pt-br/alternatives/settle-up/"
   },
   "/alternatives/splitwise/": {
     "de": "/de/alternatives/splitwise/",
@@ -439,7 +453,8 @@
     "fr": "/fr/alternatives/splitwise/",
     "it": "/it/alternatives/splitwise/",
     "nl": "/nl/alternatives/splitwise/",
-    "pt": "/pt/alternatives/splitwise/"
+    "pt": "/pt/alternatives/splitwise/",
+    "pt-br": "/pt-br/alternatives/splitwise/"
   },
   "/alternatives/streaks-app/": {
     "de": "/de/alternatives/streaks-app/",
@@ -455,7 +470,8 @@
     "fr": "/fr/alternatives/strong-workout-app/",
     "it": "/it/alternatives/strong-workout-app/",
     "nl": "/nl/alternatives/strong-workout-app/",
-    "pt": "/pt/alternatives/strong-workout-app/"
+    "pt": "/pt/alternatives/strong-workout-app/",
+    "pt-br": "/pt-br/alternatives/strong-workout-app/"
   },
   "/alternatives/stronglifts-5x5/": {
     "de": "/de/alternatives/stronglifts-5x5/",
@@ -463,7 +479,8 @@
     "es": "/es/alternatives/stronglifts-5x5/",
     "fr": "/fr/alternatives/stronglifts-5x5/",
     "nl": "/nl/alternatives/stronglifts-5x5/",
-    "pt": "/pt/alternatives/stronglifts-5x5/"
+    "pt": "/pt/alternatives/stronglifts-5x5/",
+    "pt-br": "/pt-br/alternatives/stronglifts-5x5/"
   },
   "/alternatives/sweepy/": {
     "de": "/de/alternatives/sweepy/",
@@ -490,7 +507,8 @@
     "fr": "/fr/alternatives/tricount/",
     "it": "/it/alternatives/tricount/",
     "nl": "/nl/alternatives/tricount/",
-    "pt": "/pt/alternatives/tricount/"
+    "pt": "/pt/alternatives/tricount/",
+    "pt-br": "/pt-br/alternatives/tricount/"
   },
   "/alternatives/two-dots/": {
     "en": "/alternatives/two-dots/",

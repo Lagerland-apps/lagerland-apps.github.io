@@ -12,6 +12,7 @@ Brazil is its own market: these pages are written from the ENGLISH pages, never 
 | Keyword research (Tier 1) | 2026-12-23: Google suggest (hl=pt-BR, gl=br), Bing, App Store hints (storefront 143503) and iTunes Search (country=br); Search Console filtered to Brazil read 2026-12-23 (see Keyword research) |
 | Tier 1 pages | written (Sonnet, one writer per page) and reviewed 2026-12-23, no native review yet: home, apps hub, 26 app pages (Goful unlisted), 26 support pages, 26 privacy policies + Clippet terms, about, support hub, transparency (+ `_data/i18n_transparency/pt-br.yml`), llms.txt, llms-full.txt, 26 OG cards. Home, app pages, about and support hub had a blind back-translation check |
 | Tier 2 pages | written (Sonnet, one writer per page) and reviewed 2026-12-23, no native review yet: 6 guides, 3 local-only guides (limitar-tempo-de-uso-iphone, como-colocar-contagem-regressiva-no-iphone, app-escala-de-trabalho), 4 audience pages, both hubs, 13 llms.txt lines. for/indie-ios-developers English-only by choice. Tier 2 complete |
+| Tier 3 pages | written (Sonnet, two to four pages per writer) and reviewed 2026-12-23, no native review yet: hub and 16 comparisons in batch 1 (16), incl. 2 Brazil-only: alternativa-ao-mobills, alternativa-ao-organizze. More batches follow |
 | Live | yes, `live: true` since 2026-12-23 (Tier 1; 81 indexable URLs; 96 with Tier 2) |
 | Native review | none (NATIVE REVIEWER: none). Every page is logged as "no native review yet" |
 | Build time | 269 s of CPU with the setup in place (1,614 audited pages, 2026-12-23); 786 s on the clock because the Mac was overloaded by other jobs |
@@ -197,6 +198,31 @@ Bill tracker: Rocket Money, Monarch and Copilot aren't sold in Brazil; the guide
 listings. Candidates for Tier 3 from the same research: Hevy, Mobills and Organizze (local-only), Splitwise, tricount, Opal, Forest,
 ScreenZen, one sec, AppBlock (local-only), Plantãozinho and Supershift (local-only), Countdown Star, WHOOP, Welltory, Chess.com.
 
+## Tier 3 keywords (2026-12-23)
+
+Research and Brazilian store data: `~/Downloads/githubcode/pt-br-tier3-research-2026-12-23.md`. Comparisons own the queries with another app's name; app pages
+and guides keep theirs. `*` = Brazil-only page. Method: the English pages' text was extracted to string files, writers and reviewers edited only the
+strings, and a script built the pages (`~/Downloads/githubcode/tools-translation/tier3/`).
+
+| Page | App | Primary query | Secondary queries |
+|---|---|---|---|
+| alternatives/hevy | LiftLog | `hevy é pago` | `hevy é gratuito`, `hevy preço`, `hevy pro preço` |
+| alternatives/strong-workout-app | GymLogger X | `strong app treino` | `alternativa ao app strong`, `strong app apple watch`, `strong app grátis` |
+| alternatives/fitbod | GymLogger X | `fitbod é pago` | `fitbod preço`, `fitbod é gratuito`, `fitbod é bom` |
+| alternatives/jefit | GymLogger X | `alternativa ao jefit` | `alternativa jefit`, `jefit grátis`, `jefit iphone` |
+| alternatives/stronglifts-5x5 | GymLogger X | `stronglifts 5x5` | `stronglifts`, `alternativa ao stronglifts`, `stronglifts o que é` |
+| alternatives/bobby | AllPaid | `bobby app` | `bobby app iphone`, `alternativa ao bobby`, `app para controlar assinaturas` |
+| alternatives/alternativa-ao-mobills* | AllPaid | `alternativa ao mobills` | `mobills é pago ou gratuito`, `mobills é seguro`, `mobills premium` |
+| alternatives/alternativa-ao-organizze* | AllPaid | `organizze é pago` | `organizze é pago ou gratuito`, `organizze preço`, `organizze mensalidade` |
+| alternatives/splitwise | RightSplit | `alternativa ao splitwise` | `splitwise alternativa`, `splitwise como funciona`, `splitwise é pago` |
+| alternatives/tricount | RightSplit | `tricount como funciona` | `tricount o que é`, `tricount é pago`, `tricount é gratuito` |
+| alternatives/settle-up | RightSplit | `settle up como funciona` | `settle up app como funciona`, `settle up app`, `settle up em português` |
+| alternatives/chess-com | Chessful | `alternativa ao chess.com` | `chess.com é pago`, `analisar partida chess.com grátis`, `chess.com alternativas` |
+| alternatives/lichess | Chessful | `lichess como funciona` | `lichess vs chess.com`, `lichess é pago`, `lichess é gratuito` |
+| alternatives/magnus-trainer | Chessful | `magnus trainer` | `magnus trainer app`, `magnus trainer chess app`, `magnus carlsen trainer app` |
+| alternatives/chessable | Chessful | `chessable gratis` | `chessable grátis`, `chessable`, `chessable pro` |
+| alternatives/chessis | Chessful | `chessis para iphone` | `chessis`, `chessis analisador de xadrez`, `chessis analysis` |
+
 ## Screenshots
 
 pt-BR sets are already in the repo for 23 apps. MediaKit, Mockly and OneHander show the English set.
@@ -253,6 +279,33 @@ fundo» («explorar a fundo»); «pede conta» («exige cadastro»); «apps priv
 «a parte funda da piscina», «A versão curta»; «quebra-cabeças de imagem» (jigsaw); «grátis por inteiro»; «contas a pagar à mão»;
 `{PLATFORMS}` in the middle of a sentence (prints iOS, iPadOS: put it in brackets); «o que há a receber» («o que você tem a receber»); «A página
 registra» with the page as the subject of what the app does. «ser lembrado» (gendered); «Fechar o app» for blocking one. English "streak", "roster" and "membership" are the words to watch.
+From the Tier 3 reviews (2026-12-23). chess: «currículo» for curriculum (reads as CV: «programa de estudos»); «grandes mestres com nome»;
+«treina cursos»; «ler tudo bem»; «vai além no retorno»; «compra universal» («uma só compra»). habits: «só passa para hoje na próxima vez»
+(reads as "only when"); «responde a correntes / à gamificação» («se motiva com»); «como eu atravesso o meu dia»; «manter vivo» for keep
+alive; «o deixa de fora»; «passa adiante» alone in table cells; «sequência» beside the app name Streaks («dias seguidos»). planners:
+«sequência recorde» (app: «Melhor sequência»); «ligar calendários», «temporizador» (Structured's European listing: «conectar», «timer»);
+«dia perdido» for missed day; «se compara ao» in price questions; «em torno dele». screen time: «Baseado em movimento», «Bloqueio por
+movimento» (reads as movement causing the block); «é privado?» about an app («coleta meus dados?»); «construído / pensado em torno de»;
+«coloca uma respiração antes de abrir»; «caem quando o prazo termina». money: «saldos que continuam»; «fazem trabalhos diferentes»; «gira em
+torno de»; «só lembra das contas» («avisa antes»); «mensagem com o seu valor» (whose?); «Exige conta» on AllPaid pages (reads as a bill:
+«exige cadastro»); «ser avisado» (gendered); «uma conta só» in titles (bank account). strength: «atrás de uma conta» («com conta
+obrigatória»); «baseado em conta» («funciona com conta»); «usa os amigos»; «por conta própria» beside «conta» («treina solo»); «semanas de
+descarga» for a load reset; «Selo da App Store» («Rótulo de privacidade»). observa: «orientação na nuvem» («coach na nuvem»); «o WHOOP
+vende…» (a device that sells); «coração do Apple Watch»; «entrega» for gives; «nomeia»; «vestíveis» («wearables»). files: «tarefas
+utilitárias» («práticas»); «editor profundo» («completo»); «companheiro» («complemento»); «arquivar» for "file" («guardar»); «clipe»
+(«vídeo»); «links» for cloud connections («conexão»); «Quem deve escolher X ou Y?» («X ou Y: qual escolher?»). recovery: «leitura matinal
+feita de propósito» («medição pela manhã»); «marca marcos» («sinaliza»); «pesa sono, VFC» («considera»); «monitor» for a tracker
+(«dispositivo»); list items starting with a bare «Quer…». clipboard: «mínima» for minimal («minimalista»); «sem marca» for unmarked;
+«grátis, mostrando…»; «vive de»; «os dois caminhos» for two ways to buy. converters: «ou de valor maior»; «Conversão principal» («básica»);
+«{preço} uma vez» («em pagamento único»); «conversão única» («avulsa»); «ao lado de» for "next to"; «o adoram»; hub cards that don't name
+our app; «Alcance» for Scope («O que cobre»). wiki/dev: «App App Store Connect» («app da Apple»); «Espere que os dois sejam diferentes»;
+«alternados pelo ajuste»; «comparar à mão»; «Segurança» for Safety («proteção contra erros»); «redesenha com IA». web video: «teclas» for
+on-screen buttons («botões»); «layout para canhotos» («para a mão esquerda»); «soma uma linha do tempo» for adds; «ganha com folga»;
+«off-line / on-line». strategy: «você mesmo luta» (gendered); «Dados do RISK» (reads as dice); «o modo Estratégia joga a guerra» («permite
+jogar»); «são downloads grátis» («grátis para baixar»); «compras no app» («dentro do app»); «multijogador» («multiplayer»); «como eles se
+comparam?». whileback/pets: «parar um hábito» («largar»); «comece o Whileback» («comece a usar»); «etapas» for milestones («marcos»); «faz o
+mesmo trabalho»; «você mesmo zera». puzzles: «bônus» for boosters («boosters»); «ao vivo» for events; «tombo», «junção»; «dá um limite»
+(«traz»). Every group: store averages rounded twice (4,7459 is 4,7, not 4,8).
 Privacy pages: the binding term list is `_i18n/pt-br-privacy-terms.md`.
 
 ## For a native reader
@@ -263,3 +316,12 @@ Privacy pages: the binding term list is `_i18n/pt-br-privacy-terms.md`.
 - «folha de selos» in the home lede; «um deslize por vez» (OneHander, WanderWiki); the question-style H1 on the apps hub.
 - Tier 2: «explora a fundo o app Saúde» (power user); «sem a pressão de manter a sequência»; the workout guide's H1; «na 12x36» without
   «escala»; «skins opcionais»; «sem valer ranking»; «uma parte gratuita de verdade».
+- Tier 3: «registro da última vez»; «nível de necessidade de cada tarefa»; «leva o crédito»; «patentes» (ranks); «fichas» (RISK tokens); «Pass
+  & Play»; «ciclo 4X»; «jogos tipo War» as a query; «modo Leitor»; «timer para dormir»; «entitlements» in English; «receita mensal rastreada»;
+  «vs» in the Wikiwand title; «quando bate o tédio»; «cada passagem» (encoder pass); «Só o veredito não basta»; «encorajador, com foco em
+  evitar o esgotamento»; «lançador de apps» or «launcher»; «pilhas (stacks)»; «versão grátis que não expira»; «treina solo»; «deload» beside
+  «descarga»; «O deload automático cuida das estagnações»; «strain» left in English; «Tem que pagar mensalidade no Oura Ring?»; «Padrões
+  ranqueados»; «path traversal»; «Só o básico»; «encerra o assunto»; «joga a favor dele»; «contas avulsas»; «deixou o foco mais gostoso»
+  (Forest); «põe outra chave na fechadura» (Opal); «Forest app» / «Jomo app» word order; «simples e estiloso»; «as tarefas passam para hoje»;
+  «corrente de hábitos»; «O embalo vem das sequências»; «alternativa mais tranquila»; «O que você tira de cada erro»; «vitórias
+  desperdiçadas»; «a versão do Chessis é madura»; «patentes», «boosters», «raciocinar um nível até o fim» (puzzles).

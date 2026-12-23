@@ -1,0 +1,182 @@
+---
+layout: default
+ref: /alternatives/lichess/
+permalink: /pt-br/alternatives/lichess/
+translated_from: 2026-11-19
+title: "Lichess: como funciona e uma alternativa para treinar"
+quick_answer: "O Lichess é uma plataforma de xadrez online gratuita, com partidas ao vivo contra pessoas. O Chessful é um app de treino para iPhone, iPad e Mac que complementa o Lichess: você importa suas partidas em PGN, o Stockfish confere cada lance no aparelho, cada erro é explicado em linguagem simples e seus erros viram o treino diário. Os dois usam o Stockfish, e nenhum mostra anúncios. O Chessful funciona offline e sem conta, com 2 análises por dia no plano grátis e sem limite no Pro."
+seo:
+  title: "Lichess: como funciona e alternativa para treinar offline"
+  description: "Fique no Lichess para jogar ao vivo. O Chessful analisa suas partidas offline: importe o PGN, o Stockfish roda no aparelho e cada erro é explicado."
+  keywords:
+    - "lichess como funciona"
+    - "lichess vs chess.com"
+    - "lichess é pago"
+    - "lichess é gratuito"
+    - "lichess para iphone"
+    - "lichess análise"
+last_updated: 2026-12-23
+---
+{%- include t.html -%}
+{%- assign app = site.apps | where: "slug", "chessful" | first -%}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "{{ site.url }}/pt-br/alternatives/lichess/#webpage",
+  "url": "{{ site.url }}/pt-br/alternatives/lichess/",
+  "name": {{ page.seo.title | jsonify }},
+  "description": {{ page.seo.description | jsonify }},
+  "isPartOf": { "@id": "{{ site.url }}/pt-br/#website" },
+  "about": { "@id": "{{ site.url }}/#organization" },
+  "inLanguage": "pt-BR",
+  "breadcrumb": {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Lagerland Apps", "item": "{{ site.url }}/pt-br/" },
+      { "@type": "ListItem", "position": 2, "name": "Comparativos", "item": "{{ site.url }}/pt-br/alternatives/" },
+      { "@type": "ListItem", "position": 3, "name": "Alternativa ao Lichess", "item": "{{ site.url }}/pt-br/alternatives/lichess/" }
+    ]
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "pt-BR",
+  "mainEntity": [
+    { "@type": "Question", "name": "Como funciona o Lichess? Dá para usar offline?", "acceptedAnswer": { "@type": "Answer", "text": "O Lichess é uma plataforma online gratuita com partidas ao vivo contra pessoas, e parte dela funciona offline: o app roda o Stockfish no aparelho ou no servidor, grátis e sem limite, e tem problemas para resolver sem internet. As partidas ao vivo precisam de conexão. O Chessful é uma alternativa que funciona offline em tudo o que você faz com xadrez, embora não tenha partidas ao vivo contra pessoas. Ele também vai além na explicação: descreve cada erro em linguagem simples, classifica em um de 10 tipos e monta o treino com as suas partidas, tudo sem conta. Só as compras e o Game Center precisam de conexão." } },
+    { "@type": "Question", "name": "O Chessful substitui o Lichess?", "acceptedAnswer": { "@type": "Answer", "text": "Não. O Lichess é a ferramenta certa para partidas valendo rating contra pessoas, pareamento ao vivo, Puzzle Storm e seu grande banco de aberturas. O Chessful não tem nada disso. É um app de treino e análise para usar junto com o Lichess ou o Chess.com: jogue lá e depois traga as partidas para o Chessful para ver o que deu errado." } },
+    { "@type": "Question", "name": "Dá para importar minhas partidas do Lichess no Chessful?", "acceptedAnswer": { "@type": "Answer", "text": "Sim, como arquivos PGN. Exporte suas partidas do Lichess e abra o arquivo no Chessful pelo app Arquivos, pelo iCloud Drive ou por AirDrop, ou cole o texto PGN. Uma importação aceita até 2.000 partidas, avisa sobre duplicadas e deixa você escolher de que lado jogou. O Chessful não se conecta ao Lichess nem busca partidas pelo nome de usuário." } },
+    { "@type": "Question", "name": "Por que usar o Chessful se o Lichess já analisa de graça?", "acceptedAnswer": { "@type": "Answer", "text": "A análise do Lichess mostra um gráfico de avaliação e linhas do motor. O Chessful explica em palavras: cada cartão de erro mostra o que você jogou, qual era o melhor lance, por que ele funciona e a linha que pune o seu, em linguagem adequada ao nível de coaching que você escolher. Depois, seus erros viram os problemas do treino diário, e a repetição espaçada traz de volta os que você errar. Tudo funciona offline, sem conta." } },
+    { "@type": "Question", "name": "O Chessful é grátis como o Lichess?", "acceptedAnswer": { "@type": "Answer", "text": "Em parte. O Chessful é grátis com limites diários: 2 análises, 3 problemas e 2 dicas do Coach por dia, além das 156 lições, de todas as explicações de erros e dos 10 primeiros adversários. O Pro tira os limites e libera os 40 adversários e os 96 finais por {P_MONTHLY@chessful}/mês ou {P_YEARLY@chessful}/ano, ambos com {TRIAL@chessful}, ou {P_LIFETIME@chessful} uma única vez. O Lichess é totalmente grátis e mantido por doações." } }
+  ]
+}
+</script>
+
+<section class="hero hero--home">
+  <div class="hero-left reveal">
+    <p class="overline">Offline · Stockfish · Sem conta</p>
+    <h1 class="h1">Lichess: como funciona e uma alternativa<br><span class="gradient-text">para o treino entre uma partida e outra.</span></h1>
+    <p class="lead">
+      O Lichess é grátis, sem anúncios, de código aberto e cheio de adversários. O Chessful não tenta ocupar o lugar dele. Importe suas partidas do Lichess em PGN, e o Stockfish confere cada lance no seu aparelho, sem internet e sem conta. Cada erro vem com uma frase que explica o motivo, e os erros que você comete viram seu treino diário. Dá para usar os dois.
+    </p>
+    <div class="actions">
+      <a class="btn btn-primary" href="{% include l.html url="/apps/chessful/" %}"{% if l_en %} hreflang="en"{% endif %}>Conhecer o Chessful{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+      <a class="btn btn-secondary" href="#compare">Comparar</a>
+    </div>
+  </div>
+</section>
+
+{% include quick-answer.html %}
+
+<section id="compare" class="section reveal">
+  <h2 class="h2">Como o Chessful se sai na comparação com o Lichess?</h2>
+  <p class="lead">Os dois têm pontos em comum, mas cada um resolve um problema diferente.</p>
+  <div class="grid grid-2 stagger">
+    <div class="card">
+      <div class="card-title">Onde a análise roda</div>
+      <div class="card-text"><strong>Chessful:</strong> O Stockfish roda no seu iPhone, iPad ou Mac e não precisa de conexão, então funciona no avião ou no metrô.<br><br><strong>Lichess:</strong> Grátis e sem limite. O app roda o Stockfish no seu aparelho ou no servidor do Lichess (segundo a página do app na App Store do Brasil).</div>
+    </div>
+    <div class="card">
+      <div class="card-title">Como os erros são explicados</div>
+      <div class="card-text"><strong>Chessful:</strong> Um cartão para cada erro, com o que você jogou, qual era o melhor lance, o motivo e a linha que refuta o seu, explicados para o nível de coaching que você escolher. Cada erro entra em um de 10 tipos.<br><br><strong>Lichess:</strong> Gráfico de avaliação e linhas do motor. É excelente e grátis, mas interpretar tudo isso exige prática.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">Treino</div>
+      <div class="card-text"><strong>Chessful:</strong> O “Treino de hoje” monta problemas com os seus próprios erros, e a repetição espaçada traz de volta o que você errou. A biblioteca acrescenta 15.000 problemas em 53 temas, tirados do banco aberto de problemas do Lichess e incluídos no app para uso offline.<br><br><strong>Lichess:</strong> Puzzle Storm, Puzzle Racer e um grande acervo de problemas por tema, que também dá para resolver offline no app. Os problemas não vêm das suas partidas.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">Jogo ao vivo contra pessoas</div>
+      <div class="card-text"><strong>Chessful:</strong> Não tem. Você joga contra 40 adversários do próprio app, de 400 a 2400 Elo, cada um com estilo de jogo, pontos fortes e pontos fracos.<br><br><strong>Lichess:</strong> Partidas ao vivo contra pessoas a qualquer hora do dia, e é por isso que ele é mais conhecido.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">Conta e privacidade</div>
+      <div class="card-text"><strong>Chessful:</strong> Sem conta nem cadastro. Sem anúncios, análise de uso nem rastreamento, e as partidas ficam no seu aparelho.<br><br><strong>Lichess:</strong> Conta opcional para partidas valendo rating e nenhum anúncio. Na App Store, todos os dados declarados têm como finalidade a “Funcionalidade do app” (a Apple não verifica essas declarações). Para uma plataforma online, é difícil fazer melhor, mas ela continua sendo online.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">Preço</div>
+      <div class="card-text"><strong>Chessful:</strong> Grátis com limites diários (2 análises, 3 problemas, 2 dicas do Coach). Pro por {P_MONTHLY@chessful}/mês, {P_YEARLY@chessful}/ano ou {P_LIFETIME@chessful} vitalício.<br><br><strong>Lichess:</strong> Grátis, mantido por uma organização sem fins lucrativos que vive de doações.</div>
+    </div>
+  </div>
+  <p class="testimonials-footnote" style="margin-top:var(--s-3);">Dados do Lichess: App Store do Brasil, consulta em 23 de dezembro de 2026. Lá, o app tem nota 4,6, com 78 classificações.</p>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">Qual usar: os dois, para tarefas diferentes</h2>
+  <div class="grid grid-2 stagger">
+    <div class="card">
+      <div class="card-title">Use o Chessful para…</div>
+      <ul class="bullets">
+        <li>Revisar suas partidas do Lichess com cada erro explicado em palavras</li>
+        <li>Treinar com os seus próprios erros, em vez de um acervo geral de problemas</li>
+        <li>Jogar e analisar offline, sem conta</li>
+        <li>Ter um estudo estruturado, com 156 lições e 96 finais</li>
+        <li>Usar no iPhone, no iPad e no Mac com uma só compra</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="card-title">Fique com o Lichess para…</div>
+      <ul class="bullets">
+        <li>Partidas ao vivo valendo rating contra pessoas</li>
+        <li>Puzzle Storm, Puzzle Racer e a biblioteca completa de problemas</li>
+        <li>O banco de aberturas, a ferramenta de estudo e as transmissões</li>
+        <li>Análise com Stockfish grátis e sem limite, no aparelho ou no servidor</li>
+        <li>Apoiar uma organização sem fins lucrativos</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+{% if app %}
+<section class="section reveal">
+  <h2 class="h2">Sobre o Chessful</h2>
+  <div class="grid grid-2 stagger">
+    {% include app-card.html app=app %}
+  </div>
+</section>
+{% endif %}
+
+<section id="faq" class="section reveal">
+  <div class="section-center"><p class="overline">Perguntas</p><h2 class="h2">Perguntas frequentes</h2></div>
+  <div class="faq">
+    <details class="faq-item" open><summary>Como funciona o Lichess? Dá para usar offline?</summary><div class="faq-a">O Lichess é uma plataforma online gratuita com partidas ao vivo contra pessoas, e parte dela funciona offline: o app roda o Stockfish no aparelho ou no servidor, grátis e sem limite, e tem problemas para resolver sem internet. As partidas ao vivo precisam de conexão. O Chessful é uma alternativa que funciona offline em tudo o que você faz com xadrez, embora não tenha partidas ao vivo contra pessoas. Ele também vai além na explicação: descreve cada erro em linguagem simples, classifica em um de 10 tipos e monta o treino com as suas partidas, tudo sem conta. Só as compras e o Game Center precisam de conexão.</div></details>
+    <details class="faq-item"><summary>O Chessful substitui o Lichess?</summary><div class="faq-a">Não. O Lichess é a ferramenta certa para partidas valendo rating contra pessoas, pareamento ao vivo, Puzzle Storm e seu grande banco de aberturas. O Chessful não tem nada disso. É um app de treino e análise para usar junto com o Lichess ou o Chess.com: jogue lá e depois traga as partidas para o Chessful para ver o que deu errado.</div></details>
+    <details class="faq-item"><summary>Dá para importar minhas partidas do Lichess no Chessful?</summary><div class="faq-a">Sim, como arquivos PGN. Exporte suas partidas do Lichess e abra o arquivo no Chessful pelo app Arquivos, pelo iCloud Drive ou por AirDrop, ou cole o texto PGN. Uma importação aceita até 2.000 partidas, avisa sobre duplicadas e deixa você escolher de que lado jogou. O Chessful não se conecta ao Lichess nem busca partidas pelo nome de usuário.</div></details>
+    <details class="faq-item"><summary>Por que usar o Chessful se o Lichess já analisa de graça?</summary><div class="faq-a">A análise do Lichess mostra um gráfico de avaliação e linhas do motor. O Chessful explica em palavras: cada cartão de erro mostra o que você jogou, qual era o melhor lance, por que ele funciona e a linha que pune o seu, em linguagem adequada ao nível de coaching que você escolher. Depois, seus erros viram os problemas do treino diário, e a repetição espaçada traz de volta os que você errar. Tudo funciona offline, sem conta.</div></details>
+    <details class="faq-item"><summary>O Chessful é grátis como o Lichess?</summary><div class="faq-a">Em parte. O Chessful é grátis com limites diários: 2 análises, 3 problemas e 2 dicas do Coach por dia, além das 156 lições, de todas as explicações de erros e dos 10 primeiros adversários. O Pro tira os limites e libera os 40 adversários e os 96 finais por {P_MONTHLY@chessful}/mês ou {P_YEARLY@chessful}/ano, ambos com {TRIAL@chessful}, ou {P_LIFETIME@chessful} uma única vez. O Lichess é totalmente grátis e mantido por doações.</div></details>
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">Outros comparativos</h2>
+  <div class="grid grid-3 stagger">
+    <a class="card" href="/pt-br/alternatives/magnus-trainer/">
+      <div class="card-title">Alternativa ao Magnus Trainer</div>
+      <div class="card-text">Ensina com as suas partidas, sem criar conta, e tem opção vitalícia de {P_LIFETIME@chessful}. Para lições do próprio Magnus Carlsen, escolha o Magnus Trainer.</div>
+    </a>
+    <a class="card" href="/pt-br/alternatives/chessable/">
+      <div class="card-title">O Chessable é grátis? Preço e uma alternativa</div>
+      <div class="card-text">Repetição espaçada com os seus próprios erros, em vez de cursos prontos de grandes mestres. Funciona offline e sem conta, com opção vitalícia de {P_LIFETIME@chessful}.</div>
+    </a>
+    <a class="card" href="/pt-br/alternatives/chessis/">
+      <div class="card-title">Chessis para iPhone: uma alternativa com treino</div>
+      <div class="card-text">Também roda o Stockfish no aparelho e explica os erros em linguagem simples, no iPhone, no iPad e no Mac, com treino adaptativo e 40 adversários. Se você usa Android, fique com o Chessis.</div>
+    </a>
+  </div>
+  <div class="actions" style="margin-top:var(--s-4);justify-content:center;">
+    <a class="btn btn-secondary" href="{% include l.html url="/alternatives/" %}"{% if l_en %} hreflang="en"{% endif %}>{{ t.alt_all_comparisons }}{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>
+
+<section class="cta-section reveal">
+  <p class="overline">Experimente</p>
+  <h2 class="h2">Abra o Chessful</h2>
+  <p class="lead">Traga suas partidas do Lichess e veja cada erro explicado, no seu aparelho.</p>
+  <div class="actions">
+    <a class="btn btn-primary" href="{% include l.html url="/apps/chessful/" %}"{% if l_en %} hreflang="en"{% endif %}>Saiba mais sobre o Chessful{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>

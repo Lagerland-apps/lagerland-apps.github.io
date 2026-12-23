@@ -210,8 +210,8 @@ founder:
     - "A chave de API fica nas Chaves do iPhone, e as requisições vão por HTTPS direto para a Apple"
     - "Financiado pelas vendas dos apps do próprio estúdio, sem anúncios e sem investidores"
   external_link:
-    href: "/alternatives/"
-    label: "Compare o AppMeta Pulse com o AppStats, o App Sales e o Appfigures (em inglês)"
+    href: "/pt-br/alternatives/"
+    label: "Veja os comparativos entre os apps da Lagerland e apps conhecidos"
 
 enrichment:
   use_cases:
