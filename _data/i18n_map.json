@@ -6,7 +6,8 @@
     "fr": "/fr/",
     "it": "/it/",
     "nl": "/nl/",
-    "pt": "/pt/"
+    "pt": "/pt/",
+    "pt-br": "/pt-br/"
   },
   "/alternatives/": {
     "de": "/de/alternatives/",
@@ -584,7 +585,8 @@
     "fr": "/fr/apps/",
     "it": "/it/apps/",
     "nl": "/nl/apps/",
-    "pt": "/pt/apps/"
+    "pt": "/pt/apps/",
+    "pt-br": "/pt-br/apps/"
   },
   "/apps/aftershift/": {
     "de": "/de/apps/aftershift/",
@@ -593,7 +595,8 @@
     "fr": "/fr/apps/aftershift/",
     "it": "/it/apps/aftershift/",
     "nl": "/nl/apps/aftershift/",
-    "pt": "/pt/apps/aftershift/"
+    "pt": "/pt/apps/aftershift/",
+    "pt-br": "/pt-br/apps/aftershift/"
   },
   "/apps/aftershift/privacy/": {
     "de": "/de/apps/aftershift/privacy/",
@@ -602,7 +605,8 @@
     "fr": "/fr/apps/aftershift/privacy/",
     "it": "/it/apps/aftershift/privacy/",
     "nl": "/nl/apps/aftershift/privacy/",
-    "pt": "/pt/apps/aftershift/privacy/"
+    "pt": "/pt/apps/aftershift/privacy/",
+    "pt-br": "/pt-br/apps/aftershift/privacy/"
   },
   "/apps/aftershift/support/": {
     "de": "/de/apps/aftershift/support/",
@@ -611,7 +615,8 @@
     "fr": "/fr/apps/aftershift/support/",
     "it": "/it/apps/aftershift/support/",
     "nl": "/nl/apps/aftershift/support/",
-    "pt": "/pt/apps/aftershift/support/"
+    "pt": "/pt/apps/aftershift/support/",
+    "pt-br": "/pt-br/apps/aftershift/support/"
   },
   "/apps/allpaid/": {
     "de": "/de/apps/allpaid/",
@@ -620,7 +625,8 @@
     "fr": "/fr/apps/allpaid/",
     "it": "/it/apps/allpaid/",
     "nl": "/nl/apps/allpaid/",
-    "pt": "/pt/apps/allpaid/"
+    "pt": "/pt/apps/allpaid/",
+    "pt-br": "/pt-br/apps/allpaid/"
   },
   "/apps/allpaid/privacy/": {
     "de": "/de/apps/allpaid/privacy/",
@@ -629,7 +635,8 @@
     "fr": "/fr/apps/allpaid/privacy/",
     "it": "/it/apps/allpaid/privacy/",
     "nl": "/nl/apps/allpaid/privacy/",
-    "pt": "/pt/apps/allpaid/privacy/"
+    "pt": "/pt/apps/allpaid/privacy/",
+    "pt-br": "/pt-br/apps/allpaid/privacy/"
   },
   "/apps/allpaid/support/": {
     "de": "/de/apps/allpaid/support/",
@@ -638,7 +645,8 @@
     "fr": "/fr/apps/allpaid/support/",
     "it": "/it/apps/allpaid/support/",
     "nl": "/nl/apps/allpaid/support/",
-    "pt": "/pt/apps/allpaid/support/"
+    "pt": "/pt/apps/allpaid/support/",
+    "pt-br": "/pt-br/apps/allpaid/support/"
   },
   "/apps/appmeta-pulse/": {
     "de": "/de/apps/appmeta-pulse/",
@@ -647,7 +655,8 @@
     "fr": "/fr/apps/appmeta-pulse/",
     "it": "/it/apps/appmeta-pulse/",
     "nl": "/nl/apps/appmeta-pulse/",
-    "pt": "/pt/apps/appmeta-pulse/"
+    "pt": "/pt/apps/appmeta-pulse/",
+    "pt-br": "/pt-br/apps/appmeta-pulse/"
   },
   "/apps/appmeta-pulse/privacy/": {
     "de": "/de/apps/appmeta-pulse/privacy/",
@@ -656,7 +665,8 @@
     "fr": "/fr/apps/appmeta-pulse/privacy/",
     "it": "/it/apps/appmeta-pulse/privacy/",
     "nl": "/nl/apps/appmeta-pulse/privacy/",
-    "pt": "/pt/apps/appmeta-pulse/privacy/"
+    "pt": "/pt/apps/appmeta-pulse/privacy/",
+    "pt-br": "/pt-br/apps/appmeta-pulse/privacy/"
   },
   "/apps/appmeta-pulse/support/": {
     "de": "/de/apps/appmeta-pulse/support/",
@@ -665,7 +675,8 @@
     "fr": "/fr/apps/appmeta-pulse/support/",
     "it": "/it/apps/appmeta-pulse/support/",
     "nl": "/nl/apps/appmeta-pulse/support/",
-    "pt": "/pt/apps/appmeta-pulse/support/"
+    "pt": "/pt/apps/appmeta-pulse/support/",
+    "pt-br": "/pt-br/apps/appmeta-pulse/support/"
   },
   "/apps/appmeta/": {
     "de": "/de/apps/appmeta/",
@@ -674,7 +685,8 @@
     "fr": "/fr/apps/appmeta/",
     "it": "/it/apps/appmeta/",
     "nl": "/nl/apps/appmeta/",
-    "pt": "/pt/apps/appmeta/"
+    "pt": "/pt/apps/appmeta/",
+    "pt-br": "/pt-br/apps/appmeta/"
   },
   "/apps/appmeta/privacy/": {
     "de": "/de/apps/appmeta/privacy/",
@@ -683,7 +695,8 @@
     "fr": "/fr/apps/appmeta/privacy/",
     "it": "/it/apps/appmeta/privacy/",
     "nl": "/nl/apps/appmeta/privacy/",
-    "pt": "/pt/apps/appmeta/privacy/"
+    "pt": "/pt/apps/appmeta/privacy/",
+    "pt-br": "/pt-br/apps/appmeta/privacy/"
   },
   "/apps/appmeta/support/": {
     "de": "/de/apps/appmeta/support/",
@@ -692,7 +705,8 @@
     "fr": "/fr/apps/appmeta/support/",
     "it": "/it/apps/appmeta/support/",
     "nl": "/nl/apps/appmeta/support/",
-    "pt": "/pt/apps/appmeta/support/"
+    "pt": "/pt/apps/appmeta/support/",
+    "pt-br": "/pt-br/apps/appmeta/support/"
   },
   "/apps/chessful/": {
     "de": "/de/apps/chessful/",
@@ -701,7 +715,8 @@
     "fr": "/fr/apps/chessful/",
     "it": "/it/apps/chessful/",
     "nl": "/nl/apps/chessful/",
-    "pt": "/pt/apps/chessful/"
+    "pt": "/pt/apps/chessful/",
+    "pt-br": "/pt-br/apps/chessful/"
   },
   "/apps/chessful/privacy/": {
     "de": "/de/apps/chessful/privacy/",
@@ -710,7 +725,8 @@
     "fr": "/fr/apps/chessful/privacy/",
     "it": "/it/apps/chessful/privacy/",
     "nl": "/nl/apps/chessful/privacy/",
-    "pt": "/pt/apps/chessful/privacy/"
+    "pt": "/pt/apps/chessful/privacy/",
+    "pt-br": "/pt-br/apps/chessful/privacy/"
   },
   "/apps/chessful/support/": {
     "de": "/de/apps/chessful/support/",
@@ -719,7 +735,8 @@
     "fr": "/fr/apps/chessful/support/",
     "it": "/it/apps/chessful/support/",
     "nl": "/nl/apps/chessful/support/",
-    "pt": "/pt/apps/chessful/support/"
+    "pt": "/pt/apps/chessful/support/",
+    "pt-br": "/pt-br/apps/chessful/support/"
   },
   "/apps/clippet/": {
     "de": "/de/apps/clippet/",
@@ -728,7 +745,8 @@
     "fr": "/fr/apps/clippet/",
     "it": "/it/apps/clippet/",
     "nl": "/nl/apps/clippet/",
-    "pt": "/pt/apps/clippet/"
+    "pt": "/pt/apps/clippet/",
+    "pt-br": "/pt-br/apps/clippet/"
   },
   "/apps/clippet/privacy/": {
     "de": "/de/apps/clippet/privacy/",
@@ -737,7 +755,8 @@
     "fr": "/fr/apps/clippet/privacy/",
     "it": "/it/apps/clippet/privacy/",
     "nl": "/nl/apps/clippet/privacy/",
-    "pt": "/pt/apps/clippet/privacy/"
+    "pt": "/pt/apps/clippet/privacy/",
+    "pt-br": "/pt-br/apps/clippet/privacy/"
   },
   "/apps/clippet/support/": {
     "de": "/de/apps/clippet/support/",
@@ -746,7 +765,8 @@
     "fr": "/fr/apps/clippet/support/",
     "it": "/it/apps/clippet/support/",
     "nl": "/nl/apps/clippet/support/",
-    "pt": "/pt/apps/clippet/support/"
+    "pt": "/pt/apps/clippet/support/",
+    "pt-br": "/pt-br/apps/clippet/support/"
   },
   "/apps/clippet/terms/": {
     "de": "/de/apps/clippet/terms/",
@@ -755,7 +775,8 @@
     "fr": "/fr/apps/clippet/terms/",
     "it": "/it/apps/clippet/terms/",
     "nl": "/nl/apps/clippet/terms/",
-    "pt": "/pt/apps/clippet/terms/"
+    "pt": "/pt/apps/clippet/terms/",
+    "pt-br": "/pt-br/apps/clippet/terms/"
   },
   "/apps/doesitfit/": {
     "de": "/de/apps/doesitfit/",
@@ -764,7 +785,8 @@
     "fr": "/fr/apps/doesitfit/",
     "it": "/it/apps/doesitfit/",
     "nl": "/nl/apps/doesitfit/",
-    "pt": "/pt/apps/doesitfit/"
+    "pt": "/pt/apps/doesitfit/",
+    "pt-br": "/pt-br/apps/doesitfit/"
   },
   "/apps/doesitfit/privacy/": {
     "de": "/de/apps/doesitfit/privacy/",
@@ -773,7 +795,8 @@
     "fr": "/fr/apps/doesitfit/privacy/",
     "it": "/it/apps/doesitfit/privacy/",
     "nl": "/nl/apps/doesitfit/privacy/",
-    "pt": "/pt/apps/doesitfit/privacy/"
+    "pt": "/pt/apps/doesitfit/privacy/",
+    "pt-br": "/pt-br/apps/doesitfit/privacy/"
   },
   "/apps/doesitfit/support/": {
     "de": "/de/apps/doesitfit/support/",
@@ -782,7 +805,8 @@
     "fr": "/fr/apps/doesitfit/support/",
     "it": "/it/apps/doesitfit/support/",
     "nl": "/nl/apps/doesitfit/support/",
-    "pt": "/pt/apps/doesitfit/support/"
+    "pt": "/pt/apps/doesitfit/support/",
+    "pt-br": "/pt-br/apps/doesitfit/support/"
   },
   "/apps/earnlock/": {
     "de": "/de/apps/earnlock/",
@@ -791,7 +815,8 @@
     "fr": "/fr/apps/earnlock/",
     "it": "/it/apps/earnlock/",
     "nl": "/nl/apps/earnlock/",
-    "pt": "/pt/apps/earnlock/"
+    "pt": "/pt/apps/earnlock/",
+    "pt-br": "/pt-br/apps/earnlock/"
   },
   "/apps/earnlock/privacy/": {
     "de": "/de/apps/earnlock/privacy/",
@@ -800,7 +825,8 @@
     "fr": "/fr/apps/earnlock/privacy/",
     "it": "/it/apps/earnlock/privacy/",
     "nl": "/nl/apps/earnlock/privacy/",
-    "pt": "/pt/apps/earnlock/privacy/"
+    "pt": "/pt/apps/earnlock/privacy/",
+    "pt-br": "/pt-br/apps/earnlock/privacy/"
   },
   "/apps/earnlock/support/": {
     "de": "/de/apps/earnlock/support/",
@@ -809,7 +835,8 @@
     "fr": "/fr/apps/earnlock/support/",
     "it": "/it/apps/earnlock/support/",
     "nl": "/nl/apps/earnlock/support/",
-    "pt": "/pt/apps/earnlock/support/"
+    "pt": "/pt/apps/earnlock/support/",
+    "pt-br": "/pt-br/apps/earnlock/support/"
   },
   "/apps/goful/": {
     "de": "/de/apps/goful/",
@@ -818,7 +845,8 @@
     "fr": "/fr/apps/goful/",
     "it": "/it/apps/goful/",
     "nl": "/nl/apps/goful/",
-    "pt": "/pt/apps/goful/"
+    "pt": "/pt/apps/goful/",
+    "pt-br": "/pt-br/apps/goful/"
   },
   "/apps/goful/privacy/": {
     "de": "/de/apps/goful/privacy/",
@@ -827,7 +855,8 @@
     "fr": "/fr/apps/goful/privacy/",
     "it": "/it/apps/goful/privacy/",
     "nl": "/nl/apps/goful/privacy/",
-    "pt": "/pt/apps/goful/privacy/"
+    "pt": "/pt/apps/goful/privacy/",
+    "pt-br": "/pt-br/apps/goful/privacy/"
   },
   "/apps/goful/support/": {
     "de": "/de/apps/goful/support/",
@@ -836,7 +865,8 @@
     "fr": "/fr/apps/goful/support/",
     "it": "/it/apps/goful/support/",
     "nl": "/nl/apps/goful/support/",
-    "pt": "/pt/apps/goful/support/"
+    "pt": "/pt/apps/goful/support/",
+    "pt-br": "/pt-br/apps/goful/support/"
   },
   "/apps/gymlogger-x/": {
     "de": "/de/apps/gymlogger-x/",
@@ -845,7 +875,8 @@
     "fr": "/fr/apps/gymlogger-x/",
     "it": "/it/apps/gymlogger-x/",
     "nl": "/nl/apps/gymlogger-x/",
-    "pt": "/pt/apps/gymlogger-x/"
+    "pt": "/pt/apps/gymlogger-x/",
+    "pt-br": "/pt-br/apps/gymlogger-x/"
   },
   "/apps/gymlogger-x/privacy/": {
     "de": "/de/apps/gymlogger-x/privacy/",
@@ -854,7 +885,8 @@
     "fr": "/fr/apps/gymlogger-x/privacy/",
     "it": "/it/apps/gymlogger-x/privacy/",
     "nl": "/nl/apps/gymlogger-x/privacy/",
-    "pt": "/pt/apps/gymlogger-x/privacy/"
+    "pt": "/pt/apps/gymlogger-x/privacy/",
+    "pt-br": "/pt-br/apps/gymlogger-x/privacy/"
   },
   "/apps/gymlogger-x/support/": {
     "de": "/de/apps/gymlogger-x/support/",
@@ -863,7 +895,8 @@
     "fr": "/fr/apps/gymlogger-x/support/",
     "it": "/it/apps/gymlogger-x/support/",
     "nl": "/nl/apps/gymlogger-x/support/",
-    "pt": "/pt/apps/gymlogger-x/support/"
+    "pt": "/pt/apps/gymlogger-x/support/",
+    "pt-br": "/pt-br/apps/gymlogger-x/support/"
   },
   "/apps/liftlog/": {
     "de": "/de/apps/liftlog/",
@@ -872,7 +905,8 @@
     "fr": "/fr/apps/liftlog/",
     "it": "/it/apps/liftlog/",
     "nl": "/nl/apps/liftlog/",
-    "pt": "/pt/apps/liftlog/"
+    "pt": "/pt/apps/liftlog/",
+    "pt-br": "/pt-br/apps/liftlog/"
   },
   "/apps/liftlog/privacy/": {
     "de": "/de/apps/liftlog/privacy/",
@@ -881,7 +915,8 @@
     "fr": "/fr/apps/liftlog/privacy/",
     "it": "/it/apps/liftlog/privacy/",
     "nl": "/nl/apps/liftlog/privacy/",
-    "pt": "/pt/apps/liftlog/privacy/"
+    "pt": "/pt/apps/liftlog/privacy/",
+    "pt-br": "/pt-br/apps/liftlog/privacy/"
   },
   "/apps/liftlog/support/": {
     "de": "/de/apps/liftlog/support/",
@@ -890,7 +925,8 @@
     "fr": "/fr/apps/liftlog/support/",
     "it": "/it/apps/liftlog/support/",
     "nl": "/nl/apps/liftlog/support/",
-    "pt": "/pt/apps/liftlog/support/"
+    "pt": "/pt/apps/liftlog/support/",
+    "pt-br": "/pt-br/apps/liftlog/support/"
   },
   "/apps/mediakit/": {
     "de": "/de/apps/mediakit/",
@@ -899,7 +935,8 @@
     "fr": "/fr/apps/mediakit/",
     "it": "/it/apps/mediakit/",
     "nl": "/nl/apps/mediakit/",
-    "pt": "/pt/apps/mediakit/"
+    "pt": "/pt/apps/mediakit/",
+    "pt-br": "/pt-br/apps/mediakit/"
   },
   "/apps/mediakit/privacy/": {
     "de": "/de/apps/mediakit/privacy/",
@@ -908,7 +945,8 @@
     "fr": "/fr/apps/mediakit/privacy/",
     "it": "/it/apps/mediakit/privacy/",
     "nl": "/nl/apps/mediakit/privacy/",
-    "pt": "/pt/apps/mediakit/privacy/"
+    "pt": "/pt/apps/mediakit/privacy/",
+    "pt-br": "/pt-br/apps/mediakit/privacy/"
   },
   "/apps/mediakit/support/": {
     "de": "/de/apps/mediakit/support/",
@@ -917,7 +955,8 @@
     "fr": "/fr/apps/mediakit/support/",
     "it": "/it/apps/mediakit/support/",
     "nl": "/nl/apps/mediakit/support/",
-    "pt": "/pt/apps/mediakit/support/"
+    "pt": "/pt/apps/mediakit/support/",
+    "pt-br": "/pt-br/apps/mediakit/support/"
   },
   "/apps/millrace/": {
     "de": "/de/apps/millrace/",
@@ -926,7 +965,8 @@
     "fr": "/fr/apps/millrace/",
     "it": "/it/apps/millrace/",
     "nl": "/nl/apps/millrace/",
-    "pt": "/pt/apps/millrace/"
+    "pt": "/pt/apps/millrace/",
+    "pt-br": "/pt-br/apps/millrace/"
   },
   "/apps/millrace/privacy/": {
     "de": "/de/apps/millrace/privacy/",
@@ -935,7 +975,8 @@
     "fr": "/fr/apps/millrace/privacy/",
     "it": "/it/apps/millrace/privacy/",
     "nl": "/nl/apps/millrace/privacy/",
-    "pt": "/pt/apps/millrace/privacy/"
+    "pt": "/pt/apps/millrace/privacy/",
+    "pt-br": "/pt-br/apps/millrace/privacy/"
   },
   "/apps/millrace/support/": {
     "de": "/de/apps/millrace/support/",
@@ -944,7 +985,8 @@
     "fr": "/fr/apps/millrace/support/",
     "it": "/it/apps/millrace/support/",
     "nl": "/nl/apps/millrace/support/",
-    "pt": "/pt/apps/millrace/support/"
+    "pt": "/pt/apps/millrace/support/",
+    "pt-br": "/pt-br/apps/millrace/support/"
   },
   "/apps/mockly/": {
     "de": "/de/apps/mockly/",
@@ -953,7 +995,8 @@
     "fr": "/fr/apps/mockly/",
     "it": "/it/apps/mockly/",
     "nl": "/nl/apps/mockly/",
-    "pt": "/pt/apps/mockly/"
+    "pt": "/pt/apps/mockly/",
+    "pt-br": "/pt-br/apps/mockly/"
   },
   "/apps/mockly/privacy/": {
     "de": "/de/apps/mockly/privacy/",
@@ -962,7 +1005,8 @@
     "fr": "/fr/apps/mockly/privacy/",
     "it": "/it/apps/mockly/privacy/",
     "nl": "/nl/apps/mockly/privacy/",
-    "pt": "/pt/apps/mockly/privacy/"
+    "pt": "/pt/apps/mockly/privacy/",
+    "pt-br": "/pt-br/apps/mockly/privacy/"
   },
   "/apps/mockly/support/": {
     "de": "/de/apps/mockly/support/",
@@ -971,7 +1015,8 @@
     "fr": "/fr/apps/mockly/support/",
     "it": "/it/apps/mockly/support/",
     "nl": "/nl/apps/mockly/support/",
-    "pt": "/pt/apps/mockly/support/"
+    "pt": "/pt/apps/mockly/support/",
+    "pt-br": "/pt-br/apps/mockly/support/"
   },
   "/apps/observa/": {
     "de": "/de/apps/observa/",
@@ -980,7 +1025,8 @@
     "fr": "/fr/apps/observa/",
     "it": "/it/apps/observa/",
     "nl": "/nl/apps/observa/",
-    "pt": "/pt/apps/observa/"
+    "pt": "/pt/apps/observa/",
+    "pt-br": "/pt-br/apps/observa/"
   },
   "/apps/observa/privacy/": {
     "de": "/de/apps/observa/privacy/",
@@ -989,7 +1035,8 @@
     "fr": "/fr/apps/observa/privacy/",
     "it": "/it/apps/observa/privacy/",
     "nl": "/nl/apps/observa/privacy/",
-    "pt": "/pt/apps/observa/privacy/"
+    "pt": "/pt/apps/observa/privacy/",
+    "pt-br": "/pt-br/apps/observa/privacy/"
   },
   "/apps/observa/support/": {
     "de": "/de/apps/observa/support/",
@@ -998,7 +1045,8 @@
     "fr": "/fr/apps/observa/support/",
     "it": "/it/apps/observa/support/",
     "nl": "/nl/apps/observa/support/",
-    "pt": "/pt/apps/observa/support/"
+    "pt": "/pt/apps/observa/support/",
+    "pt-br": "/pt-br/apps/observa/support/"
   },
   "/apps/onehander/": {
     "de": "/de/apps/onehander/",
@@ -1007,7 +1055,8 @@
     "fr": "/fr/apps/onehander/",
     "it": "/it/apps/onehander/",
     "nl": "/nl/apps/onehander/",
-    "pt": "/pt/apps/onehander/"
+    "pt": "/pt/apps/onehander/",
+    "pt-br": "/pt-br/apps/onehander/"
   },
   "/apps/onehander/privacy/": {
     "de": "/de/apps/onehander/privacy/",
@@ -1016,7 +1065,8 @@
     "fr": "/fr/apps/onehander/privacy/",
     "it": "/it/apps/onehander/privacy/",
     "nl": "/nl/apps/onehander/privacy/",
-    "pt": "/pt/apps/onehander/privacy/"
+    "pt": "/pt/apps/onehander/privacy/",
+    "pt-br": "/pt-br/apps/onehander/privacy/"
   },
   "/apps/onehander/support/": {
     "de": "/de/apps/onehander/support/",
@@ -1025,7 +1075,8 @@
     "fr": "/fr/apps/onehander/support/",
     "it": "/it/apps/onehander/support/",
     "nl": "/nl/apps/onehander/support/",
-    "pt": "/pt/apps/onehander/support/"
+    "pt": "/pt/apps/onehander/support/",
+    "pt-br": "/pt-br/apps/onehander/support/"
   },
   "/apps/pawza/": {
     "de": "/de/apps/pawza/",
@@ -1034,7 +1085,8 @@
     "fr": "/fr/apps/pawza/",
     "it": "/it/apps/pawza/",
     "nl": "/nl/apps/pawza/",
-    "pt": "/pt/apps/pawza/"
+    "pt": "/pt/apps/pawza/",
+    "pt-br": "/pt-br/apps/pawza/"
   },
   "/apps/pawza/privacy/": {
     "de": "/de/apps/pawza/privacy/",
@@ -1043,7 +1095,8 @@
     "fr": "/fr/apps/pawza/privacy/",
     "it": "/it/apps/pawza/privacy/",
     "nl": "/nl/apps/pawza/privacy/",
-    "pt": "/pt/apps/pawza/privacy/"
+    "pt": "/pt/apps/pawza/privacy/",
+    "pt-br": "/pt-br/apps/pawza/privacy/"
   },
   "/apps/pawza/support/": {
     "de": "/de/apps/pawza/support/",
@@ -1052,7 +1105,8 @@
     "fr": "/fr/apps/pawza/support/",
     "it": "/it/apps/pawza/support/",
     "nl": "/nl/apps/pawza/support/",
-    "pt": "/pt/apps/pawza/support/"
+    "pt": "/pt/apps/pawza/support/",
+    "pt-br": "/pt-br/apps/pawza/support/"
   },
   "/apps/rightsplit/": {
     "de": "/de/apps/rightsplit/",
@@ -1061,7 +1115,8 @@
     "fr": "/fr/apps/rightsplit/",
     "it": "/it/apps/rightsplit/",
     "nl": "/nl/apps/rightsplit/",
-    "pt": "/pt/apps/rightsplit/"
+    "pt": "/pt/apps/rightsplit/",
+    "pt-br": "/pt-br/apps/rightsplit/"
   },
   "/apps/rightsplit/privacy/": {
     "de": "/de/apps/rightsplit/privacy/",
@@ -1070,7 +1125,8 @@
     "fr": "/fr/apps/rightsplit/privacy/",
     "it": "/it/apps/rightsplit/privacy/",
     "nl": "/nl/apps/rightsplit/privacy/",
-    "pt": "/pt/apps/rightsplit/privacy/"
+    "pt": "/pt/apps/rightsplit/privacy/",
+    "pt-br": "/pt-br/apps/rightsplit/privacy/"
   },
   "/apps/rightsplit/support/": {
     "de": "/de/apps/rightsplit/support/",
@@ -1079,7 +1135,8 @@
     "fr": "/fr/apps/rightsplit/support/",
     "it": "/it/apps/rightsplit/support/",
     "nl": "/nl/apps/rightsplit/support/",
-    "pt": "/pt/apps/rightsplit/support/"
+    "pt": "/pt/apps/rightsplit/support/",
+    "pt-br": "/pt-br/apps/rightsplit/support/"
   },
   "/apps/sabres-and-rails/": {
     "de": "/de/apps/sabres-and-rails/",
@@ -1088,7 +1145,8 @@
     "fr": "/fr/apps/sabres-and-rails/",
     "it": "/it/apps/sabres-and-rails/",
     "nl": "/nl/apps/sabres-and-rails/",
-    "pt": "/pt/apps/sabres-and-rails/"
+    "pt": "/pt/apps/sabres-and-rails/",
+    "pt-br": "/pt-br/apps/sabres-and-rails/"
   },
   "/apps/sabres-and-rails/privacy/": {
     "de": "/de/apps/sabres-and-rails/privacy/",
@@ -1097,7 +1155,8 @@
     "fr": "/fr/apps/sabres-and-rails/privacy/",
     "it": "/it/apps/sabres-and-rails/privacy/",
     "nl": "/nl/apps/sabres-and-rails/privacy/",
-    "pt": "/pt/apps/sabres-and-rails/privacy/"
+    "pt": "/pt/apps/sabres-and-rails/privacy/",
+    "pt-br": "/pt-br/apps/sabres-and-rails/privacy/"
   },
   "/apps/sabres-and-rails/support/": {
     "de": "/de/apps/sabres-and-rails/support/",
@@ -1106,7 +1165,8 @@
     "fr": "/fr/apps/sabres-and-rails/support/",
     "it": "/it/apps/sabres-and-rails/support/",
     "nl": "/nl/apps/sabres-and-rails/support/",
-    "pt": "/pt/apps/sabres-and-rails/support/"
+    "pt": "/pt/apps/sabres-and-rails/support/",
+    "pt-br": "/pt-br/apps/sabres-and-rails/support/"
   },
   "/apps/shogiful/": {
     "de": "/de/apps/shogiful/",
@@ -1115,7 +1175,8 @@
     "fr": "/fr/apps/shogiful/",
     "it": "/it/apps/shogiful/",
     "nl": "/nl/apps/shogiful/",
-    "pt": "/pt/apps/shogiful/"
+    "pt": "/pt/apps/shogiful/",
+    "pt-br": "/pt-br/apps/shogiful/"
   },
   "/apps/shogiful/privacy/": {
     "de": "/de/apps/shogiful/privacy/",
@@ -1124,7 +1185,8 @@
     "fr": "/fr/apps/shogiful/privacy/",
     "it": "/it/apps/shogiful/privacy/",
     "nl": "/nl/apps/shogiful/privacy/",
-    "pt": "/pt/apps/shogiful/privacy/"
+    "pt": "/pt/apps/shogiful/privacy/",
+    "pt-br": "/pt-br/apps/shogiful/privacy/"
   },
   "/apps/shogiful/support/": {
     "de": "/de/apps/shogiful/support/",
@@ -1133,7 +1195,8 @@
     "fr": "/fr/apps/shogiful/support/",
     "it": "/it/apps/shogiful/support/",
     "nl": "/nl/apps/shogiful/support/",
-    "pt": "/pt/apps/shogiful/support/"
+    "pt": "/pt/apps/shogiful/support/",
+    "pt-br": "/pt-br/apps/shogiful/support/"
   },
   "/apps/soon/": {
     "de": "/de/apps/soon/",
@@ -1142,7 +1205,8 @@
     "fr": "/fr/apps/soon/",
     "it": "/it/apps/soon/",
     "nl": "/nl/apps/soon/",
-    "pt": "/pt/apps/soon/"
+    "pt": "/pt/apps/soon/",
+    "pt-br": "/pt-br/apps/soon/"
   },
   "/apps/soon/privacy/": {
     "de": "/de/apps/soon/privacy/",
@@ -1151,7 +1215,8 @@
     "fr": "/fr/apps/soon/privacy/",
     "it": "/it/apps/soon/privacy/",
     "nl": "/nl/apps/soon/privacy/",
-    "pt": "/pt/apps/soon/privacy/"
+    "pt": "/pt/apps/soon/privacy/",
+    "pt-br": "/pt-br/apps/soon/privacy/"
   },
   "/apps/soon/support/": {
     "de": "/de/apps/soon/support/",
@@ -1160,7 +1225,8 @@
     "fr": "/fr/apps/soon/support/",
     "it": "/it/apps/soon/support/",
     "nl": "/nl/apps/soon/support/",
-    "pt": "/pt/apps/soon/support/"
+    "pt": "/pt/apps/soon/support/",
+    "pt-br": "/pt-br/apps/soon/support/"
   },
   "/apps/tare/": {
     "de": "/de/apps/tare/",
@@ -1169,7 +1235,8 @@
     "fr": "/fr/apps/tare/",
     "it": "/it/apps/tare/",
     "nl": "/nl/apps/tare/",
-    "pt": "/pt/apps/tare/"
+    "pt": "/pt/apps/tare/",
+    "pt-br": "/pt-br/apps/tare/"
   },
   "/apps/tare/privacy/": {
     "de": "/de/apps/tare/privacy/",
@@ -1178,7 +1245,8 @@
     "fr": "/fr/apps/tare/privacy/",
     "it": "/it/apps/tare/privacy/",
     "nl": "/nl/apps/tare/privacy/",
-    "pt": "/pt/apps/tare/privacy/"
+    "pt": "/pt/apps/tare/privacy/",
+    "pt-br": "/pt-br/apps/tare/privacy/"
   },
   "/apps/tare/support/": {
     "de": "/de/apps/tare/support/",
@@ -1187,7 +1255,8 @@
     "fr": "/fr/apps/tare/support/",
     "it": "/it/apps/tare/support/",
     "nl": "/nl/apps/tare/support/",
-    "pt": "/pt/apps/tare/support/"
+    "pt": "/pt/apps/tare/support/",
+    "pt-br": "/pt-br/apps/tare/support/"
   },
   "/apps/taskful-day/": {
     "de": "/de/apps/taskful-day/",
@@ -1196,7 +1265,8 @@
     "fr": "/fr/apps/taskful-day/",
     "it": "/it/apps/taskful-day/",
     "nl": "/nl/apps/taskful-day/",
-    "pt": "/pt/apps/taskful-day/"
+    "pt": "/pt/apps/taskful-day/",
+    "pt-br": "/pt-br/apps/taskful-day/"
   },
   "/apps/taskful-day/privacy/": {
     "de": "/de/apps/taskful-day/privacy/",
@@ -1205,7 +1275,8 @@
     "fr": "/fr/apps/taskful-day/privacy/",
     "it": "/it/apps/taskful-day/privacy/",
     "nl": "/nl/apps/taskful-day/privacy/",
-    "pt": "/pt/apps/taskful-day/privacy/"
+    "pt": "/pt/apps/taskful-day/privacy/",
+    "pt-br": "/pt-br/apps/taskful-day/privacy/"
   },
   "/apps/taskful-day/support/": {
     "de": "/de/apps/taskful-day/support/",
@@ -1214,7 +1285,8 @@
     "fr": "/fr/apps/taskful-day/support/",
     "it": "/it/apps/taskful-day/support/",
     "nl": "/nl/apps/taskful-day/support/",
-    "pt": "/pt/apps/taskful-day/support/"
+    "pt": "/pt/apps/taskful-day/support/",
+    "pt-br": "/pt-br/apps/taskful-day/support/"
   },
   "/apps/wanderwiki/": {
     "de": "/de/apps/wanderwiki/",
@@ -1223,7 +1295,8 @@
     "fr": "/fr/apps/wanderwiki/",
     "it": "/it/apps/wanderwiki/",
     "nl": "/nl/apps/wanderwiki/",
-    "pt": "/pt/apps/wanderwiki/"
+    "pt": "/pt/apps/wanderwiki/",
+    "pt-br": "/pt-br/apps/wanderwiki/"
   },
   "/apps/wanderwiki/privacy/": {
     "de": "/de/apps/wanderwiki/privacy/",
@@ -1232,7 +1305,8 @@
     "fr": "/fr/apps/wanderwiki/privacy/",
     "it": "/it/apps/wanderwiki/privacy/",
     "nl": "/nl/apps/wanderwiki/privacy/",
-    "pt": "/pt/apps/wanderwiki/privacy/"
+    "pt": "/pt/apps/wanderwiki/privacy/",
+    "pt-br": "/pt-br/apps/wanderwiki/privacy/"
   },
   "/apps/wanderwiki/support/": {
     "de": "/de/apps/wanderwiki/support/",
@@ -1241,7 +1315,8 @@
     "fr": "/fr/apps/wanderwiki/support/",
     "it": "/it/apps/wanderwiki/support/",
     "nl": "/nl/apps/wanderwiki/support/",
-    "pt": "/pt/apps/wanderwiki/support/"
+    "pt": "/pt/apps/wanderwiki/support/",
+    "pt-br": "/pt-br/apps/wanderwiki/support/"
   },
   "/apps/whileback/": {
     "de": "/de/apps/whileback/",
@@ -1250,7 +1325,8 @@
     "fr": "/fr/apps/whileback/",
     "it": "/it/apps/whileback/",
     "nl": "/nl/apps/whileback/",
-    "pt": "/pt/apps/whileback/"
+    "pt": "/pt/apps/whileback/",
+    "pt-br": "/pt-br/apps/whileback/"
   },
   "/apps/whileback/privacy/": {
     "de": "/de/apps/whileback/privacy/",
@@ -1259,7 +1335,8 @@
     "fr": "/fr/apps/whileback/privacy/",
     "it": "/it/apps/whileback/privacy/",
     "nl": "/nl/apps/whileback/privacy/",
-    "pt": "/pt/apps/whileback/privacy/"
+    "pt": "/pt/apps/whileback/privacy/",
+    "pt-br": "/pt-br/apps/whileback/privacy/"
   },
   "/apps/whileback/support/": {
     "de": "/de/apps/whileback/support/",
@@ -1268,7 +1345,8 @@
     "fr": "/fr/apps/whileback/support/",
     "it": "/it/apps/whileback/support/",
     "nl": "/nl/apps/whileback/support/",
-    "pt": "/pt/apps/whileback/support/"
+    "pt": "/pt/apps/whileback/support/",
+    "pt-br": "/pt-br/apps/whileback/support/"
   },
   "/apps/xiangqiful/": {
     "de": "/de/apps/xiangqiful/",
@@ -1277,7 +1355,8 @@
     "fr": "/fr/apps/xiangqiful/",
     "it": "/it/apps/xiangqiful/",
     "nl": "/nl/apps/xiangqiful/",
-    "pt": "/pt/apps/xiangqiful/"
+    "pt": "/pt/apps/xiangqiful/",
+    "pt-br": "/pt-br/apps/xiangqiful/"
   },
   "/apps/xiangqiful/privacy/": {
     "de": "/de/apps/xiangqiful/privacy/",
@@ -1286,7 +1365,8 @@
     "fr": "/fr/apps/xiangqiful/privacy/",
     "it": "/it/apps/xiangqiful/privacy/",
     "nl": "/nl/apps/xiangqiful/privacy/",
-    "pt": "/pt/apps/xiangqiful/privacy/"
+    "pt": "/pt/apps/xiangqiful/privacy/",
+    "pt-br": "/pt-br/apps/xiangqiful/privacy/"
   },
   "/apps/xiangqiful/support/": {
     "de": "/de/apps/xiangqiful/support/",
@@ -1295,7 +1375,8 @@
     "fr": "/fr/apps/xiangqiful/support/",
     "it": "/it/apps/xiangqiful/support/",
     "nl": "/nl/apps/xiangqiful/support/",
-    "pt": "/pt/apps/xiangqiful/support/"
+    "pt": "/pt/apps/xiangqiful/support/",
+    "pt-br": "/pt-br/apps/xiangqiful/support/"
   },
   "/black-friday/": {
     "de": "/de/black-friday/",
@@ -1774,7 +1855,8 @@
     "fr": "/fr/lagerland-apps/",
     "it": "/it/lagerland-apps/",
     "nl": "/nl/lagerland-apps/",
-    "pt": "/pt/lagerland-apps/"
+    "pt": "/pt/lagerland-apps/",
+    "pt-br": "/pt-br/lagerland-apps/"
   },
   "/support/": {
     "de": "/de/support/",
@@ -1783,7 +1865,8 @@
     "fr": "/fr/support/",
     "it": "/it/support/",
     "nl": "/nl/support/",
-    "pt": "/pt/support/"
+    "pt": "/pt/support/",
+    "pt-br": "/pt-br/support/"
   },
   "/transparency/": {
     "de": "/de/transparency/",
@@ -1792,6 +1875,7 @@
     "fr": "/fr/transparency/",
     "it": "/it/transparency/",
     "nl": "/nl/transparency/",
-    "pt": "/pt/transparency/"
+    "pt": "/pt/transparency/",
+    "pt-br": "/pt-br/transparency/"
   }
 }
