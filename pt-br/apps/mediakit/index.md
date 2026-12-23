@@ -149,7 +149,7 @@ faq:
   - q: "Dá para automatizar o MediaKit?"
     a: "Sim. Com o Pro, salve qualquer sequência de ferramentas como Receita e execute em novos arquivos. No Mac, a “Automação de pastas” executa uma Receita em cada arquivo que chega a uma pasta que você escolher. No iPhone e no Mac, há seis ações no app Atalhos: “Comprimir vídeo”, “Converter imagem”, “Comprimir imagem”, “Mesclar PDFs”, “Criar ZIP” e “Extrair texto de imagem”."
   - q: "Qual é a diferença entre o MediaKit e os conversores online?"
-    a: "Um conversor online envia seu arquivo a um servidor, processa lá e devolve o resultado. O MediaKit faz as mesmas tarefas no seu iPhone, iPad ou Mac, então um contrato, um documento digitalizado ou um vídeo de família nunca sai do aparelho, e não há envio para esperar. Além disso, ele cobre seis tipos de arquivo em um só app, mostra o tamanho estimado antes de executar uma ferramenta e deixa você comparar o resultado com o original."
+    a: "Um conversor online envia seu arquivo a um servidor, processa lá e devolve o resultado. O MediaKit faz as mesmas tarefas no seu iPhone, iPad ou Mac, então um contrato, um documento digitalizado ou um vídeo de família nunca sai do aparelho, e não há envio para esperar. Além disso, ele cobre seis tipos de arquivo em um só app, mostra o tamanho estimado antes de executar uma ferramenta e deixa você comparar o resultado com o original. Veja também a <a href=\"/pt-br/alternatives/alternativa-ao-ilovepdf/\">alternativa ao iLovePDF</a>."
 
 enrichment:
   use_cases:

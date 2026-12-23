@@ -12,7 +12,7 @@ Brazil is its own market: these pages are written from the ENGLISH pages, never 
 | Keyword research (Tier 1) | 2026-12-23: Google suggest (hl=pt-BR, gl=br), Bing, App Store hints (storefront 143503) and iTunes Search (country=br); Search Console filtered to Brazil read 2026-12-23 (see Keyword research) |
 | Tier 1 pages | written (Sonnet, one writer per page) and reviewed 2026-12-23, no native review yet: home, apps hub, 26 app pages (Goful unlisted), 26 support pages, 26 privacy policies + Clippet terms, about, support hub, transparency (+ `_data/i18n_transparency/pt-br.yml`), llms.txt, llms-full.txt, 26 OG cards. Home, app pages, about and support hub had a blind back-translation check |
 | Tier 2 pages | written (Sonnet, one writer per page) and reviewed 2026-12-23, no native review yet: 6 guides, 3 local-only guides (limitar-tempo-de-uso-iphone, como-colocar-contagem-regressiva-no-iphone, app-escala-de-trabalho), 4 audience pages, both hubs, 13 llms.txt lines. for/indie-ios-developers English-only by choice. Tier 2 complete |
-| Tier 3 pages | written (Sonnet, two to four pages per writer) and reviewed 2026-12-23, no native review yet: hub and 33 comparisons in batches 1 to 2 (16, 17), incl. 5 Brazil-only: alternativa-ao-sleep-cycle, alternativa-ao-supershift, alternativa-ao-appblock, alternativa-ao-mobills, alternativa-ao-organizze. More batches follow |
+| Tier 3 pages | written (Sonnet, two to four pages per writer) and reviewed 2026-12-23, no native review yet: hub and 52 comparisons in batches 1 to 3 (16, 17, 19), incl. 6 Brazil-only: alternativa-ao-sleep-cycle, alternativa-ao-supershift, alternativa-ao-appblock, alternativa-ao-mobills, alternativa-ao-organizze, alternativa-ao-ilovepdf. More batches follow |
 | Live | yes, `live: true` since 2026-12-23 (Tier 1; 81 indexable URLs; 96 with Tier 2) |
 | Native review | none (NATIVE REVIEWER: none). Every page is logged as "no native review yet" |
 | Build time | 269 s of CPU with the setup in place (1,614 audited pages, 2026-12-23); 786 s on the clock because the Mac was overloaded by other jobs |
@@ -234,6 +234,25 @@ strings, and a script built the pages (`~/Downloads/githubcode/tools-translation
 | alternatives/splitwise | RightSplit | `alternativa ao splitwise` | `splitwise alternativa`, `splitwise como funciona`, `splitwise é pago` |
 | alternatives/tricount | RightSplit | `tricount como funciona` | `tricount o que é`, `tricount é pago`, `tricount é gratuito` |
 | alternatives/settle-up | RightSplit | `settle up como funciona` | `settle up app como funciona`, `settle up app`, `settle up em português` |
+| alternatives/pdf-expert | MediaKit | `pdf expert preço` | `alternativa a pdf expert`, `pdf expert premium`, `pdf expert grátis` |
+| alternatives/documents-by-readdle | MediaKit | `documents by readdle` | `documents by readdle app`, `documents by readdle iphone`, `documents by readdle grátis` |
+| alternatives/izip | MediaKit | `izip iphone` | `izip download iphone`, `zip iphone`, `zip grátis` |
+| alternatives/image-size | MediaKit | `tamanho da imagem app` | `image size app`, `image size app iphone`, `app para redimensionar foto` |
+| alternatives/compress-videos-resize-video | MediaKit | `app comprimir vídeos iphone` | `app para comprimir vídeo iphone grátis`, `comprimir vídeos app grátis`, `comprimir vídeos app` |
+| alternatives/cloudconvert | MediaKit | `cloudconvert é confiável` | `como funciona cloudconvert`, `cloudconvert o que é`, `cloudconvert é gratuito` |
+| alternatives/convertio | MediaKit | `convertio alternativa` | `convertio ou cloudconvert`, `como funciona convertio`, `convertio o que é` |
+| alternatives/handbrake | MediaKit | `alternativa ao handbrake` | `alternativas handbrake`, `handbrake iphone`, `handbrake para iphone` |
+| alternatives/wondershare-uniconverter | MediaKit | `uniconverter é gratuito` | `uniconverter é pago`, `wondershare uniconverter preço`, `o que é uniconverter` |
+| alternatives/xnconvert | MediaKit | `xnconvert o que é` | `xnconvert iphone`, `xnconvert mac`, `xnconvert windows` |
+| alternatives/alternativa-ao-ilovepdf* | MediaKit | `alternativa ao ilovepdf` | `alternativas ilovepdf`, `ilovepdf é seguro`, `ilovepdf é seguro para documentos` |
+| alternatives/paste-app | Clippet | `paste app mac` | `paste app iphone`, `paste app alternative`, `alternativa ao paste` |
+| alternatives/maccy | Clippet | `maccy como usar` | `maccy mac`, `maccy iphone`, `baixar maccy` |
+| alternatives/pastebot | Clippet | `pastebot` | `pastebot mac`, `pastebot iphone`, `pastebot ios` |
+| alternatives/raycast | Clippet | `raycast como funciona` | `raycast o que é`, `raycast para que serve`, `raycast mac` |
+| alternatives/safari-video | OneHander | `vídeo no safari iphone` | `vídeo safari iphone`, `picture in picture iphone`, `alternativa ao safari` |
+| alternatives/brave-browser | OneHander | `brave picture in picture iphone` | `brave navegador iphone`, `brave navegador é pago`, `navegador brave é gratuito` |
+| alternatives/video-lite | OneHander | `video lite como funciona` | `video lite para que serve`, `video lite iphone`, `video lite app` |
+| alternatives/yubepip | OneHander | `yubepip` | `yubepip app`, `yubepip pro`, `yubepip iphone` |
 | alternatives/chess-com | Chessful | `alternativa ao chess.com` | `chess.com é pago`, `analisar partida chess.com grátis`, `chess.com alternativas` |
 | alternatives/lichess | Chessful | `lichess como funciona` | `lichess vs chess.com`, `lichess é pago`, `lichess é gratuito` |
 | alternatives/magnus-trainer | Chessful | `magnus trainer` | `magnus trainer app`, `magnus trainer chess app`, `magnus carlsen trainer app` |

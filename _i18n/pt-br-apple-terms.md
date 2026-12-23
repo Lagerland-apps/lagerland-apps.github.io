@@ -95,6 +95,9 @@ Three things to know first:
 | Copy / Paste | Copiar / Colar | ig/iph220ea8dca | |
 | Handoff / AirDrop | Handoff; AirDrop ("o AirDrop") | a/102426 ; ig/iphcd8b9f0af | |
 | Picture in Picture | **PIP** ("Multitarefa com PIP") | ig/iphcc3587b5d | |
+| Reachability | **Alcançabilidade** | ig/iph145eba8e9 | read 2026-12-23 |
+| Minimize Video (button) | **Minimizar Vídeo** | ig/iphcc3587b5d | read 2026-12-23 |
+| Safari tab bar layouts | **Compacta**, **Inferior**, **Superior** | ig/ipha9ffea1a3 | read 2026-12-23 |
 | Airplane Mode | **Modo Avião** | ig/iph59095ec58 ; wg/apdc22c9d320 | |
 | Low Power Mode | **Modo Pouca Energia** ; "Consumo Adaptável" | ig/iphcab9aecd1 ; a/120276 | |
 | Dark Mode | **Modo Escuro**; setting Ajustes > **Aparência** > Escura (iOS 26 and earlier: Tela e Brilho) | a/108350 | |
