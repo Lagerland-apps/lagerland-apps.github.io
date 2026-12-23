@@ -318,7 +318,7 @@ ja:
   og_locale: ja_JP
   dir: ltr
   native_name: "日本語"
-  live: false
+  live: true
   # Checked 2026-12-24 against the Japanese App Store (iTunes lookup API, country=jp, lang=ja_jp, and the
   # apps.apple.com/jp pages of all 25 live apps): "¥2,000", "¥600" with a half-width yen sign (U+00A5), no space,
   # thousands comma, no decimals; free apps "無料".

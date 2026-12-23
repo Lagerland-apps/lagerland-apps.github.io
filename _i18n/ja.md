@@ -12,7 +12,7 @@ Pages are written from the ENGLISH pages, never from another translation.
 | Keyword research (Tier 1) | 2026-12-24: Google suggest (hl=ja, gl=jp), Bing (ja-JP), App Store hints (storefront 143462), "People also ask" for 10 queries, Search Console filtered to Japan. Raw data: `_i18n/ja-keywords.md` |
 | Tier 1 pages | written (Sonnet, one writer per app page) and reviewed by separate agents on another model 2026-12-24, no native review yet: home, apps hub, 26 app pages (Goful unlisted), 26 support pages, 26 privacy policies + Clippet terms, about, support hub, transparency (+ `_data/i18n_transparency/ja.yml`), llms.txt, llms-full.txt, 26 OG cards. Home, hub, about and every app page had a blind back-translation check |
 | Tier 2, 3, 4 | not started |
-| Live | no (`live: false`) |
+| Live | yes, `live: true` since 2026-12-24 (Tier 1; 81 indexable URLs, Goful's 3 pages unlisted) |
 | Native review | none (NATIVE REVIEWER: none). Every page is logged as "no native review yet" |
 | Build time | 219 s for the full site before Japanese (2026-12-24) |
 

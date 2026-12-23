@@ -42,6 +42,10 @@ sitemap: false
     <lastmod>{{ site.time | date: "%Y-%m-%d" }}</lastmod>
   </sitemap>
   <sitemap>
+    <loc>{{ site.url }}/ja/sitemap.xml</loc>
+    <lastmod>{{ site.time | date: "%Y-%m-%d" }}</lastmod>
+  </sitemap>
+  <sitemap>
     <loc>{{ site.url }}/ai-sitemap.xml</loc>
     <lastmod>{{ site.time | date: "%Y-%m-%d" }}</lastmod>
   </sitemap>
