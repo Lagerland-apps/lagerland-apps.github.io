@@ -1,0 +1,155 @@
+---
+layout: default
+ref: /journal/
+permalink: /es-mx/journal/
+translated_from: 2026-10-26
+title: "Blog"
+quick_answer: "El blog de Lagerland Apps, un estudio de una sola persona, responde preguntas de todos los días, cita la fuente de cada dato y dice en qué ayuda una de nuestras apps y en qué no. En español de México, los temas son entrenamiento de fuerza y pasos al día. Los artículos sobre salud, mascotas, leyes y dinero citan a instituciones oficiales y estudios, y no sustituyen a un médico, un veterinario, un abogado o un asesor financiero."
+seo:
+  title: "Blog: entrenamiento de fuerza y pasos, con fuentes"
+  description: "Artículos con fuentes sobre entrenamiento de fuerza: descansos, series, repeticiones, descarga y fallo muscular, y cuántos pasos caminar al día."
+  keywords:
+    - cuántos pasos al día
+    - blog lagerland apps
+    - cuánto descansar entre series
+    - semana de descarga gym
+    - entrenar al fallo
+    - rutina full body
+last_updated: 2026-12-24
+---
+{%- include t.html -%}
+{%- assign posts = site.pages | where: "lang", "es-mx" | where: "layout", "journal" | sort: "title" -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Blog",
+  "@id": "{{ site.url }}/es-mx/journal/#blog",
+  "url": "{{ site.url }}/es-mx/journal/",
+  "name": "Blog de Lagerland Apps",
+  "description": {{ page.seo.description | jsonify }},
+  "inLanguage": "es-MX",
+  "publisher": { "@id": "{{ site.url }}/#organization" },
+  "isPartOf": { "@id": "{{ site.url }}/es-mx/#website" },
+  "blogPost": [
+    {%- for _p in posts -%}{%- assign post = _p -%}
+    {%- assign _img = '/assets/og/default.png' -%}
+    {%- if post.mentioned_apps and post.mentioned_apps.size > 0 -%}{%- assign _img = '/assets/og/es-mx/' | append: post.mentioned_apps[0] | append: '.png' -%}{%- endif %}
+    {
+      "@type": "BlogPosting",
+      "url": "{{ site.url }}{{ post.url }}",
+      "headline": {{ post.title | jsonify }},
+      "inLanguage": "es-MX",
+      "datePublished": "{{ post.date | date: '%Y-%m-%d' }}",
+      "dateModified": "{{ post.last_updated | default: post.date | date: '%Y-%m-%d' }}",
+      "image": "{{ site.url }}{{ _img }}",
+      "author": { "@id": "{{ site.url }}/#organization" }
+    }{%- unless forloop.last -%},{%- endunless -%}
+    {%- endfor %}
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "Artículos del blog en español de México",
+  "numberOfItems": {{ posts.size }},
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "url": "{{ site.url }}/es-mx/journal/how-many-steps-a-day-to-aim-for/", "name": "¿Cuántos pasos al día hay que dar? Lo que encontraron los grandes estudios y cómo elegir tu meta" },
+    { "@type": "ListItem", "position": 2, "url": "{{ site.url }}/es-mx/journal/how-long-to-rest-between-sets/", "name": "¿Cuánto descansar entre series? Lo que encontraron los estudios, ejercicio por ejercicio" },
+    { "@type": "ListItem", "position": 3, "url": "{{ site.url }}/es-mx/journal/choosing-a-strength-program-you-will-finish/", "name": "Rutina push pull legs, upper lower o 5/3/1: cómo elegir un programa que sí vas a terminar" },
+    { "@type": "ListItem", "position": 4, "url": "{{ site.url }}/es-mx/journal/when-to-deload/", "name": "Semana de descarga en el gym: cuándo hacerla, cómo y qué tan sólida es la evidencia" },
+    { "@type": "ListItem", "position": 5, "url": "{{ site.url }}/es-mx/journal/rpe-and-rir-explained/", "name": "Qué es RIR en el gym y en qué se diferencia del RPE: la escala de esfuerzo del 1 al 10" },
+    { "@type": "ListItem", "position": 6, "url": "{{ site.url }}/es-mx/journal/how-to-estimate-your-one-rep-max/", "name": "Cómo calcular tu 1RM: las fórmulas de Epley, Brzycki y cinco más, con tablas en kilos" },
+    { "@type": "ListItem", "position": 7, "url": "{{ site.url }}/es-mx/journal/sobrecarga-progresiva/", "name": "Sobrecarga progresiva: qué es, ejemplos en el gym y cuándo subir la carga" },
+    { "@type": "ListItem", "position": 8, "url": "{{ site.url }}/es-mx/journal/cuantas-series-por-musculo-a-la-semana/", "name": "¿Cuántas series por músculo a la semana? Tabla y cómo contarlas" },
+    { "@type": "ListItem", "position": 9, "url": "{{ site.url }}/es-mx/journal/cuantas-repeticiones-para-hipertrofia/", "name": "¿Cuántas repeticiones para hipertrofia? Tabla por objetivo y qué carga usar" },
+    { "@type": "ListItem", "position": 10, "url": "{{ site.url }}/es-mx/journal/cuantos-dias-ir-al-gym/", "name": "¿Cuántos días ir al gym a la semana? Tabla por nivel y semana de ejemplo" },
+    { "@type": "ListItem", "position": 11, "url": "{{ site.url }}/es-mx/journal/rutina-full-body/", "name": "Rutina full body de 3 días para el gym: plan de ejemplo para principiantes" },
+    { "@type": "ListItem", "position": 12, "url": "{{ site.url }}/es-mx/journal/calentamiento-antes-de-entrenar/", "name": "Calentamiento antes de entrenar en el gym: pasos y ejemplo de series de aproximación" },
+    { "@type": "ListItem", "position": 13, "url": "{{ site.url }}/es-mx/journal/dolor-muscular-despues-de-entrenar/", "name": "Dolor muscular después de entrenar: cuánto dura, cómo quitarlo y si puedes seguir entrenando" },
+    { "@type": "ListItem", "position": 14, "url": "{{ site.url }}/es-mx/journal/entrenar-al-fallo/", "name": "Entrenar al fallo: qué es y si hace falta para ganar músculo" },
+    { "@type": "ListItem", "position": 15, "url": "{{ site.url }}/es-mx/journal/cardio-antes-o-despues-de-pesas/", "name": "¿Cardio antes o después de pesas? El orden según tu objetivo" },
+    { "@type": "ListItem", "position": 16, "url": "{{ site.url }}/es-mx/journal/10000-pasos-cuantos-km/", "name": "10,000 pasos, ¿cuántos km son? Distancia por estatura, tiempo y calorías" }
+  ]
+}
+</script>
+
+<section class="hero hero--home">
+  <div class="hero-left reveal">
+    <h1 class="h1">Preguntas de todos los días,<br><span class="gradient-text">respondidas con fuentes.</span></h1>
+    <p class="lead">Cada artículo responde una pregunta concreta, enseña de dónde sale cada dato y dice en qué ayuda una de nuestras apps y en qué no.</p>
+  </div>
+</section>
+
+{% include quick-answer.html %}
+
+<section class="section reveal" id="tema-1">
+  <h2 class="h2">Entrenamiento de fuerza y pasos</h2>
+  <div class="grid grid-2 stagger">
+    <a class="card card-app" href="/es-mx/journal/how-many-steps-a-day-to-aim-for/">
+      <div class="card-title">¿Cuántos pasos al día hay que dar? Lo que encontraron los grandes estudios y cómo elegir tu meta</div>
+      <div class="card-text">Lo que cuatro grandes estudios encontraron sobre pasos y salud, de dónde salió la cifra de 10,000 y cómo elegir una meta que puedas cumplir.</div>
+    </a>
+    <a class="card card-app" href="/es-mx/journal/how-long-to-rest-between-sets/">
+      <div class="card-title">¿Cuánto descansar entre series? Lo que encontraron los estudios, ejercicio por ejercicio</div>
+      <div class="card-text">Tiempos de descanso por ejercicio y objetivo, lo que hallaron los estudios entre 2009 y 2026 y cómo acortar una sesión sin perder mucho.</div>
+    </a>
+    <a class="card card-app" href="/es-mx/journal/choosing-a-strength-program-you-will-finish/">
+      <div class="card-title">Rutina push pull legs, upper lower o 5/3/1: cómo elegir un programa que sí vas a terminar</div>
+      <div class="card-text">Full body, upper lower, push pull legs, progresión lineal y 5/3/1 frente a frente: días por semana, duración, frecuencia por músculo y cómo falla cada uno, más los cuatro modelos de progresión escritos como reglas que puedes seguir en un mal día.</div>
+    </a>
+    <a class="card card-app" href="/es-mx/journal/when-to-deload/">
+      <div class="card-title">Semana de descarga en el gym: cuándo hacerla, cómo y qué tan sólida es la evidencia</div>
+      <div class="card-text">Qué es la semana de descarga, las señales de que ya toca, cómo se hace, cada cuánto la toman los atletas, qué hallaron los ensayos y cómo la maneja GymLogger X.</div>
+    </a>
+    <a class="card card-app" href="/es-mx/journal/rpe-and-rir-explained/">
+      <div class="card-title">Qué es RIR en el gym y en qué se diferencia del RPE: la escala de esfuerzo del 1 al 10</div>
+      <div class="card-text">La escala de RPE basada en RIR, cómo se convierte uno en el otro, qué tan bien calculamos las repeticiones en reserva, cómo calificar una serie con honestidad y qué registra GymLogger X.</div>
+    </a>
+    <a class="card card-app" href="/es-mx/journal/how-to-estimate-your-one-rep-max/">
+      <div class="card-title">Cómo calcular tu 1RM: las fórmulas de Epley, Brzycki y cinco más, con tablas en kilos</div>
+      <div class="card-text">Las siete fórmulas de 1RM más comunes, tablas con lo que da cada una, por qué se desvían después de 10 repeticiones, los porcentajes para elegir tu peso de trabajo y cuándo conviene probar un máximo real.</div>
+    </a>
+    <a class="card card-app" href="/es-mx/journal/sobrecarga-progresiva/">
+      <div class="card-title">Sobrecarga progresiva: qué es, ejemplos en el gym y cuándo subir la carga</div>
+      <div class="card-text">Qué es la sobrecarga progresiva, cuatro formas de aplicarla, un ejemplo de ocho semanas en press de banca y qué hacer si te estancas.</div>
+    </a>
+    <a class="card card-app" href="/es-mx/journal/cuantas-series-por-musculo-a-la-semana/">
+      <div class="card-title">¿Cuántas series por músculo a la semana? Tabla y cómo contarlas</div>
+      <div class="card-text">Cuántas series semanales por grupo muscular respalda la investigación, cómo contar las efectivas y cómo repartirlas en tus días de gym.</div>
+    </a>
+    <a class="card card-app" href="/es-mx/journal/cuantas-repeticiones-para-hipertrofia/">
+      <div class="card-title">¿Cuántas repeticiones para hipertrofia? Tabla por objetivo y qué carga usar</div>
+      <div class="card-text">Qué repeticiones y qué carga usar según busques músculo, fuerza, potencia o resistencia, y qué parte del rango clásico de 8 a 12 sostiene la investigación.</div>
+    </a>
+    <a class="card card-app" href="/es-mx/journal/cuantos-dias-ir-al-gym/">
+      <div class="card-title">¿Cuántos días ir al gym a la semana? Tabla por nivel y semana de ejemplo</div>
+      <div class="card-text">El mínimo de días de gym que recomiendan la OMS y las guías mexicanas, cuántos van con tu nivel, si puedes entrenar días seguidos y cómo se ve una semana.</div>
+    </a>
+    <a class="card card-app" href="/es-mx/journal/rutina-full-body/">
+      <div class="card-title">Rutina full body de 3 días para el gym: plan de ejemplo para principiantes</div>
+      <div class="card-text">Un plan de ejemplo full body de 3 días con opción de mancuernas, cómo subir el peso y qué encontraron los estudios al compararlo con las rutinas divididas.</div>
+    </a>
+    <a class="card card-app" href="/es-mx/journal/calentamiento-antes-de-entrenar/">
+      <div class="card-title">Calentamiento antes de entrenar en el gym: pasos y ejemplo de series de aproximación</div>
+      <div class="card-text">Cómo calentar antes de las pesas, con un ejemplo de series de aproximación en kg y lo que dicen los estudios sobre rendimiento, lesiones y estiramientos.</div>
+    </a>
+    <a class="card card-app" href="/es-mx/journal/dolor-muscular-despues-de-entrenar/">
+      <div class="card-title">Dolor muscular después de entrenar: cuánto dura, cómo quitarlo y si puedes seguir entrenando</div>
+      <div class="card-text">Cuánto duran las agujetas, qué las alivia, cómo entrenar con ellas y qué síntomas de rabdomiólisis piden ir al médico.</div>
+    </a>
+    <a class="card card-app" href="/es-mx/journal/entrenar-al-fallo/">
+      <div class="card-title">Entrenar al fallo: qué es y si hace falta para ganar músculo</div>
+      <div class="card-text">Qué es el fallo muscular, qué encontraron los estudios sobre músculo y fuerza, cuánto cansa y cómo usarlo sin pasarte.</div>
+    </a>
+    <a class="card card-app" href="/es-mx/journal/cardio-antes-o-despues-de-pesas/">
+      <div class="card-title">¿Cardio antes o después de pesas? El orden según tu objetivo</div>
+      <div class="card-text">Qué hacer primero, cardio o pesas, según quieras fuerza, músculo, potencia, resistencia o perder grasa, con los estudios que hay.</div>
+    </a>
+    <a class="card card-app" href="/es-mx/journal/10000-pasos-cuantos-km/">
+      <div class="card-title">10,000 pasos, ¿cuántos km son? Distancia por estatura, tiempo y calorías</div>
+      <div class="card-text">Cuántos km son 10,000 pasos según tu estatura, cuánto se tarda y cuántas calorías se queman.</div>
+    </a>
+  </div>
+</section>

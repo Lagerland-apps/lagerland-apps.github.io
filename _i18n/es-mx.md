@@ -13,7 +13,7 @@ Mexico is its own market: these pages are written from the ENGLISH pages, never 
 | Tier 1 pages | written (Sonnet, one writer per app page) and reviewed 2026-12-23, no native review yet: home, apps hub, 26 app pages (Goful unlisted), 26 support pages, 26 privacy policies + Clippet terms, about, support hub, transparency (+ `_data/i18n_transparency/es-mx.yml`), llms.txt, llms-full.txt, 26 OG cards. Home, hub, app pages, about and support hub had a blind back-translation check |
 | Tier 2 pages | written (Sonnet, one writer per page) and reviewed 2026-12-23, no native review yet: 6 guides, 3 local-only guides (limitar-tiempo-de-pantalla-iphone, como-poner-cuenta-regresiva-en-iphone, app-calendario-de-turnos), 4 audience pages, both hubs, 13 llms.txt lines. for/indie-ios-developers English-only by choice. Tier 2 complete |
 | Tier 3 pages | written (Sonnet, three to five pages per writer) and reviewed 2026-12-23, no native review yet: hub and 103 comparisons in batches 1 to 4 (24, 21, 22, 36), incl. 23 Mexico-only: alternativa-a-monefy, alternativa-a-mobills, alternativa-a-spendee, alternativa-a-wallet-budgetbakers, alternativa-a-splid, alternativa-a-duolingo-ajedrez, alternativa-a-freeletics, alternativa-a-sleep-cycle, alternativa-a-shuteye, alternativa-a-stresswatch, alternativa-a-supershift, alternativa-a-shifter, alternativa-a-appblock, alternativa-a-ilovepdf, alternativa-a-smallpdf, alternativa-a-aloha-browser, alternativa-a-todoist, alternativa-a-structured, alternativa-a-ticktick, alternativa-a-tiimo, alternativa-a-microsoft-to-do, alternativa-a-lumosity, alternativa-a-medidas-iphone. Tier 3 complete; left out for lack of demand or because the app is not sold in Mexico: see the research file |
-| Tier 4 | not started: the blog links to English |
+| Tier 4 pages | written (Sonnet, two to five posts per writer) and reviewed by separate agents on another model, 2026-12-23, no native review yet: journal hub and 16 posts in batch 1 (16), 10 of them Mexico-only. More batches follow |
 | Live | yes, `live: true` since 2026-12-23 (Tier 1; 81 indexable URLs, 96 with Tier 2, Goful's 3 pages unlisted) |
 | Native review | none (NATIVE REVIEWER: none). Every page is logged as "no native review yet" |
 | Build time | 321 s for the full site with Tier 2 (1,991 audited pages, 2026-12-23); a look build without the other languages, the journal and the comparisons takes 15 s |
@@ -213,8 +213,6 @@ Research, store data and raw suggestions: `~/Downloads/githubcode/es-mx-tier2-re
 | for/calm-productivity | `mejores apps de productividad` | the page shows only our apps, so title and H1 don't say «mejores» |
 | for/offline-games | `juegos sin internet para iphone` | |
 
-Queue for Tier 4 (strong how-to queries): comprimir un video para WhatsApp, dónde está el portapapeles en iPhone, dividir gastos en pareja, cuánto se deja de propina en
-México, fecha de corte y fecha de pago, cada cuánto se desparasita un perro, jornada acumulada IMSS, presupuesto quincenal.
 Competitor prices on guides: typed as in the Mexican store (`$1,499.00`), read 2026-12-23; a period only where the purchase row names it.
 
 ## Tier 3 keywords (2026-12-23)
@@ -328,6 +326,30 @@ pages (`~/Downloads/githubcode/tools-translation/es-mx/tier3/`).
 | alternatives/app-store-connect-app | AppMeta Pulse | `app store connect app` | `app store connect app analytics`, `app store connect app review`, `app store connect sales vs proceeds` |
 | alternatives/revenuecat | AppMeta Pulse | `revenuecat qué es` | `revenuecat para qué sirve`, `revenuecat es gratis`, `revenuecat` |
 | alternatives/alternativa-a-medidas-iphone* | Does It Fit? | `app medidas iphone` | `app medidas iphone cómo usar`, `para qué sirve la app medidas`, `medir con iphone cámara` |
+
+## Tier 4 keywords (2026-12-23)
+
+Research: `~/Downloads/githubcode/es-mx-tier4-research-2026-12-23.md` (Bing Mexico; Google suggest was blocked that day). Briefs: `_i18n/es-mx-tier4-brief.md`, `-review-brief.md`, `-notes.md`. `*` = Mexico-only post.
+Queries that moved to a post: `frecuencia cardiaca en reposo` (from the Observa page), `cuántos días faltan para navidad` (countdown guide), `juegos de estrategia sin internet` (Sabres & Rails page), `tácticas de ajedrez` (Chessful page).
+
+| Post | App | Primary query | Secondary queries |
+|---|---|---|---|
+| journal/how-many-steps-a-day-to-aim-for | EarnLock | `cuántos pasos al día` | `cuántos pasos al día hay que dar`, `cuántos pasos al día son recomendables`, `cuántos pasos al día para bajar de peso` |
+| journal/how-long-to-rest-between-sets | LiftLog | `cuánto descansar entre series` | `cuánto tiempo descansar entre series`, `descanso entre series hipertrofia`, `tiempo de descanso entre series` |
+| journal/choosing-a-strength-program-you-will-finish | LiftLog | `rutina push pull legs` | `rutina upper lower`, `rutina torso pierna`, `rutina push pull legs upper lower` |
+| journal/when-to-deload | GymLogger X | `semana de descarga gym` | `semana de descarga gym como se hace`, `qué es la semana de descarga en el gym`, `cada cuánto hacer semana de descarga` |
+| journal/rpe-and-rir-explained | GymLogger X | `rir gym` | `qué es rir en gym`, `qué significa rir en gym`, `rir en el gym` |
+| journal/how-to-estimate-your-one-rep-max | GymLogger X | `calculadora 1rm` | `calcular 1rm`, `cómo calcular 1rm`, `calcular rm` |
+| journal/sobrecarga-progresiva* | LiftLog | `sobrecarga progresiva` | `sobrecarga progresiva gym`, `sobrecarga progresiva ejemplos`, `sobrecarga progresiva en fuerza` |
+| journal/cuantas-series-por-musculo-a-la-semana* | GymLogger X | `cuántas series por músculo a la semana` | `series semanales por grupo muscular`, `series efectivas por grupo muscular`, `tabla de series semanales por grupo muscular` |
+| journal/cuantas-repeticiones-para-hipertrofia* | GymLogger X | `cuántas repeticiones para hipertrofia` | `número de repeticiones para hipertrofia`, `cuántas repeticiones hacer en el gym`, `repeticiones para fuerza` |
+| journal/cuantos-dias-ir-al-gym* | GymLogger X | `cuántos días ir al gym` | `cuántos días a la semana ir al gym`, `cuántos días es recomendable ir al gym`, `cuántas veces entrenar a la semana` |
+| journal/rutina-full-body* | LiftLog | `rutina full body` | `rutina full body gym`, `rutina full body 3 días`, `rutina full body principiantes` |
+| journal/calentamiento-antes-de-entrenar* | GymLogger X | `calentamiento antes de entrenar` | `ejercicios de calentamiento antes de entrenar`, `calentamiento en casa antes de entrenar`, `calentamiento gym` |
+| journal/dolor-muscular-despues-de-entrenar* | LiftLog | `dolor muscular después de entrenar` | `dolor muscular después del ejercicio`, `entrenar con dolor muscular`, `cuánto dura el dolor muscular por ejercicio` |
+| journal/entrenar-al-fallo* | GymLogger X | `entrenar al fallo` | `qué es el fallo muscular`, `entrenar al fallo muscular`, `fallo muscular hipertrofia` |
+| journal/cardio-antes-o-despues-de-pesas* | GymLogger X | `cardio antes o después de pesas` | `cardio antes o después de las pesas`, `hacer cardio antes o después de pesas`, `cardio antes o después de entrenar` |
+| journal/10000-pasos-cuantos-km* | EarnLock | `10000 pasos cuántos km` | `cuántos km son 10000 pasos`, `cuántos pasos son un kilómetro`, `cuántos pasos son 5 km` |
 
 ## Screenshots
 

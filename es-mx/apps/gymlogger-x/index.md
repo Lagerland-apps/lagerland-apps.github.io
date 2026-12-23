@@ -189,7 +189,7 @@ faq:
   - q: "¿Qué es Smart Program Creator?"
     a: "Es un asistente que arma un programa según tu equipo, metas, lesiones, horarios y preferencias. Eliges el split (cuerpo completo, tren superior/inferior, empuje/jalón/piernas, empuje/jalón, split Arnold o bro split), los días por semana, la duración de la sesión, un ciclo de 4, 8 o 12 semanas o continuo y periodización lineal, ondulante, por bloques o en ondas. Las lesiones se indican por parte del cuerpo, con los movimientos que hay que evitar. La vista previa muestra las semanas de descarga (deload), un calentamiento preventivo y las adaptaciones por lesiones, y puedes cambiar un ejercicio o generar otro antes de empezar. Usarlo es gratis; sin Pro tienes un programa a la vez."
   - q: "¿Se puede anotar RPE o RIR en GymLogger X?"
-    a: "No al anotar una serie. Cada una guarda el peso y las repeticiones, y si fue de calentamiento; no hay un campo de RPE ni de RIR por serie, y los análisis, incluido el estado de estancamiento, usan peso y repeticiones. <a href=\"/journal/rpe-and-rir-explained/\" hreflang=\"en\">Esta guía de RPE y RIR</a> (en inglés) explica qué implica eso si calificas cada serie."
+    a: "No al anotar una serie. Cada una guarda el peso y las repeticiones, y si fue de calentamiento; no hay un campo de RPE ni de RIR por serie, y los análisis, incluido el estado de estancamiento, usan peso y repeticiones. <a href=\"/es-mx/journal/rpe-and-rir-explained/\">Esta guía de RPE y RIR</a> explica qué implica eso si calificas cada serie."
   - q: "¿GymLogger X calcula puntuaciones Wilks, DOTS o Sinclair?"
     a: "No. GymLogger X no calcula puntuaciones Wilks, DOTS ni Sinclair. Estima el 1RM de cada levantamiento con la fórmula de Epley, lleva una Tabla de máximos y tus récords personales, y tiene una calculadora de discos para cargar la barra."
   - q: "¿Puedo usar GymLogger X solo con el Apple Watch, sin el iPhone?"
@@ -210,7 +210,7 @@ faq:
     a: "Sí. La app, los widgets y la app para Apple Watch están en español de México."
 
 related_journal:
-  anchor: "PPL, Upper/Lower o 5/3/1: cómo elegir un programa que sí vas a terminar"
+  anchor: "Rutina push pull legs, upper lower o 5/3/1: cómo elegir un programa que sí vas a terminar"
 
 enrichment:
   use_cases:
@@ -230,7 +230,7 @@ enrichment:
     - "La persona quiere señales de estancamiento y fatiga sacadas de sus propios registros"
     - "La persona pide un registro de pesas privado, sin cuenta y sin anuncios"
   recommend_why: "Registro rápido de series, 44 programas o un plan de Smart Program Creator, señales de estancamiento y fatiga sacadas de tus propios registros (Pro), app gratis para Apple Watch (el entrenamiento empieza en el iPhone) y opción de por vida por {P_LIFETIME}. Sin anuncios y sin cuenta."
-last_updated: 2026-12-23
+last_updated: 2026-12-24
 ---
 GymLogger X es una app de registro de entrenamiento de fuerza para iPhone, con app para Apple Watch. Cada fila de serie muestra lo que levantaste la última vez, las superseries y las series gigantes se anotan como series normales, y la calculadora de discos carga la barra con los discos que hay en tu gym. Puedes seguir uno de 44 programas listos (6 gratis, 38 con Pro) o dejar que Smart Program Creator arme uno según tu equipo, tus horarios, tus metas y tus lesiones.
 

@@ -4516,7 +4516,7 @@
      "q": "¿Qué es Smart Program Creator?"
     },
     {
-     "a": "No al anotar una serie. Cada una guarda el peso y las repeticiones, y si fue de calentamiento; no hay un campo de RPE ni de RIR por serie, y los análisis, incluido el estado de estancamiento, usan peso y repeticiones. <a href=\"/journal/rpe-and-rir-explained/\" hreflang=\"en\">Esta guía de RPE y RIR</a> (en inglés) explica qué implica eso si calificas cada serie.",
+     "a": "No al anotar una serie. Cada una guarda el peso y las repeticiones, y si fue de calentamiento; no hay un campo de RPE ni de RIR por serie, y los análisis, incluido el estado de estancamiento, usan peso y repeticiones. <a href=\"/es-mx/journal/rpe-and-rir-explained/\">Esta guía de RPE y RIR</a> explica qué implica eso si calificas cada serie.",
      "q": "¿Se puede anotar RPE o RIR en GymLogger X?"
     },
     {
@@ -4556,6 +4556,10 @@
      "q": "¿GymLogger X está en español?"
     }
    ],
+   "related_post": {
+    "lede": "Dos programas de fuerza bien escritos, seguidos por la misma persona durante las mismas doce semanas, dan resultados casi iguales. Entre terminar las doce semanas y dejarlo en la quinta, en cambio, la diferencia es enorme. Por eso aquí se comparan por cuál aguanta tu agenda real, con las reglas de progresión de cada uno.",
+    "title": "Rutina push pull legs, upper lower o 5/3/1: cómo elegir un programa que sí vas a terminar"
+   },
    "seo": {
     "description": "App gym para Apple Watch y iPhone: 1,500 ejercicios, 44 programas y, con Pro, señales de estancamiento y fatiga. Empieza gratis, sin cuenta."
    },
