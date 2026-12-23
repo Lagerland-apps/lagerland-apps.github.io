@@ -23,10 +23,15 @@ collections:
 defaults:
   # Every page and document is English unless its language folder says otherwise (TRANSLATION.md 4.2).
   # Each language adds one entry: - scope: { path: "<code>" }  values: { lang: <code> }
+  # Keep this list short: Jekyll matches a page's path against every scope with a `path:` each time a template touches
+  # a page object, so each such scope slows the whole build (I-0523, 2026-12-24).
+  # `collection: null` is there for speed too: Jekyll asks every page for it on every include, and a key that is
+  # not declared costs a search through this whole list. It stays empty for pages, as it was.
   - scope:
       path: ""
     values:
       lang: en
+      collection: null
   - scope:
       path: "de"
     values:
@@ -69,26 +74,6 @@ defaults:
       type: journal
     values:
       layout: journal
-  - scope:
-      path: "google9835ba948bb89980.html"
-    values:
-      sitemap: false
-  - scope:
-      path: "yandex_ad81e17bf10db464.html"
-    values:
-      sitemap: false
-  - scope:
-      path: "naver8c063a2d4bfcc331b0d1f7f45c9ef55b.html"
-    values:
-      sitemap: false
-  - scope:
-      path: "404.html"
-    values:
-      sitemap: false
-  - scope:
-      path: "humans.txt"
-    values:
-      sitemap: false
 
 include:
   - .well-known

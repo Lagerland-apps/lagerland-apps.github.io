@@ -12,12 +12,12 @@
     tx  optional: the page with the words (translated app page), for the plan name. Default: the app's page in
         the current language (tx-app.html).
 {%- endcomment -%}
-{%- assign bf = site.data.sale -%}
+{%- comment %} `bf` is assigned only while the sale runs: Liquid walks everything inside a value it assigns (I-0523). {% endcomment -%}
 {%- assign bf_live = false -%}
 {%- assign bf_app = nil -%}{%- assign bf_was = "" -%}{%- assign bf_now = "" -%}{%- assign bf_product = "" -%}
-{%- if bf -%}
+{%- if site.data.sale -%}
   {%- assign _bf_t = site.time | date: "%s" | plus: 0 -%}
-  {%- if _bf_t < bf.hide_after_epoch -%}{%- assign bf_live = true -%}{%- endif -%}
+  {%- if _bf_t < site.data.sale.hide_after_epoch -%}{%- assign bf_live = true -%}{%- assign bf = site.data.sale -%}{%- endif -%}
 {%- endif -%}
 {%- if bf_live and include.slug -%}
   {%- assign bf_app = bf.apps[include.slug] -%}

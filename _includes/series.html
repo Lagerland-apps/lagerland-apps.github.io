@@ -10,5 +10,4 @@
   {%- when "developer-tools" or "business" or "graphics" or "utilities" -%}{%- assign series_key = "tools" -%}
   {%- else -%}{%- assign series_key = "plan" -%}
 {%- endcase -%}
-{%- assign _st = site.data.i18n[page.lang] | default: site.data.i18n.en -%}
-{%- assign series_label = _st.series[series_key] -%}
+{%- assign series_label = site.data.i18n[page.lang].series[series_key] | default: site.data.i18n.en.series[series_key] -%}

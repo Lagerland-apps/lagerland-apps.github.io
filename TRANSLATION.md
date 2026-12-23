@@ -390,7 +390,7 @@ Without more subsets, Polish ł or Turkish ş render in a fallback font mid-word
 | `/ai-index.json` | one file; gets a `languages` list and a `localized_urls` map per app, page, guide and post | loops plus the map |
 | `robots.txt` | stays open to every crawler; add only the per-language `Sitemap:` lines | static |
 | `_data/i18n_map.json` | the translation map: English URL to `{code: URL}` | `scripts/i18n.py map` |
-| `_data/i18n_apps.json` | the words other pages show for each translated app: `{code: {slug: {url, tagline, seo.description, faq}}}` (read by `_includes/tx-app.html`) | `scripts/i18n.py map` |
+| `_data/i18n_apps.json` | the words other pages show for each translated app: `{code: {slug: {url, tagline, seo.description, faq, related_post}}}` (read by `_includes/tx-app.html`, the footer and `_layouts/app.html`) | `scripts/i18n.py map` |
 
 Write each per-language file as a short stub that includes a shared template, so a fix lands in every language.
 
@@ -461,7 +461,7 @@ Done 2026-10-26. Build time: 9.9 s before, about 12.5 s after, for the same 277 
   `where` over `site.pages` rebuilds each page's front-matter hash, and doing that once per translated page made
   the build grow with pages times languages (157 s before the change, 52 s after, 2026-11-19, identical output).
   Only `llms-full.txt` passes `full=true` for the whole translated page. Keep new per-page code off `site.pages`
-  loops for the same reason.
+  loops for the same reason. The other build speed rules are in CLAUDE.md under "Build speed".
 - Links: `_includes/l.html url="/apps/"` prints the same-language URL from `_data/i18n_map.json` or the English
   URL, and sets `l_en` so the caller adds `hreflang="en"` and `t.english_marker`.
 - Dates: `_includes/date.html date=... fmt="long"|"dmy"`. Prices: `money.html` (position `before_space` added),
@@ -827,7 +827,7 @@ Before every commit that touches a translated page, a language data file or a te
 
 1. Everything in the repo CLAUDE.md SEO / AEO gate (front matter, dates, routing, links, facts, build, audit).
 2. `python3 scripts/i18n.py map` when a translation was added, moved or removed, or a translated app page's
-   tagline, seo.description or faq changed (other pages show those through `_data/i18n_apps.json`).
+   tagline, seo.description or faq changed, or the title or lede of a journal post that an app page links as its related post (other pages show those through `_data/i18n_apps.json`).
 3. `python3 scripts/stamp-last-updated.py --changed`.
 4. Build, then `python3 scripts/i18n.py check` and `python3 scripts/seo-audit.py`, both with 0 errors.
 5. Look at one built page per language touched: right language everywhere, prices in the local currency and

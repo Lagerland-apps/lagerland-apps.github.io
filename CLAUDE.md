@@ -167,6 +167,23 @@ it, then run `scripts/seo-audit.py`.
 
 ---
 
+## Build speed (GitHub stops a Pages build after about ten minutes)
+
+Measured 2026-12-24 with 2,095 pages (I-0523): the render work fell by about 60% with byte-identical output. What was slow, and
+the rules that keep it fast in anything that runs on every page (`_includes/`, `_layouts/`) or loops over pages:
+
+- `{% assign x = site.data.big_file %}` or `= site.data.i18n_apps[page.lang]` makes Liquid walk everything inside the
+  value. Look up the one value you need: `site.data.i18n_apps[page.lang][app.slug].url`.
+- In a loop over `site.pages` or `site.html_pages`, start with `{% assign p = _p %}` and use `p`. Every `_p.something` on
+  the page object itself rebuilds that page's whole front matter. Filter by language once and reuse the list.
+- Never search `site.pages` or `site.static_files` once per page to find one item. Use `_data/i18n_map.json`,
+  `_data/i18n_apps.json`, or the `static_paths` list from `og-image.html`.
+- Keep `defaults:` in `_config.yml` short, above all entries with a `path:`: they are matched on each of those page reads.
+  `collection: null` in the first entry is deliberate; without it every include searches the whole list.
+- After a template change, `jekyll build --profile` lists the slowest templates.
+
+---
+
 ## Master table of platforms and prices (App Store Connect API only)
 
 `_data/asc_master.json` holds every app's platforms (iPhone/iPad/macOS), subscription, lifetime and other-IAP

@@ -200,7 +200,12 @@ class Repo:
     APP_WORDS = ("url", "tagline", "seo", "faq")
 
     def build_apps(self):
+        """{lang: {slug: words}}. `related_post` holds the title and lede of the app's related journal post in that
+        language (the master's related_journal.slug): _layouts/app.html reads them here, because finding one page by
+        URL in site.pages reads every page of the site (I-0523)."""
         out = collections.defaultdict(dict)
+        by_url = {pg["url"]: pg for pg in self.translations()}
+        i18n_map = self.build_map()
         for pg in self.translations():
             fm = pg["fm"]
             if fm.get("layout") != "app" or not fm.get("slug"):
@@ -216,6 +221,11 @@ class Repo:
                 w["seo"] = {"description": seo["description"]}
             if fm.get("faq") is not None:
                 w["faq"] = fm["faq"]
+            master = self.app_master(slug)
+            rj = (master["fm"].get("related_journal") or {}).get("slug") if master else None
+            post = by_url.get(i18n_map.get("/journal/%s/" % rj, {}).get(pg["lang"])) if rj else None
+            if post:
+                w["related_post"] = {k: post["fm"][k] for k in ("title", "lede") if post["fm"].get(k) is not None}
             out[pg["lang"]][slug] = w
         return {k: dict(sorted(v.items())) for k, v in sorted(out.items())}
 

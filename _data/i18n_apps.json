@@ -87,6 +87,10 @@
      "q": "Was ist sozialer Jetlag, und warum ist er für Schichtarbeit wichtig?"
     }
    ],
+   "related_post": {
+    "lede": "Tagsüber nach einer Nachtschicht zu schlafen fällt schwer, und mit Disziplin hat das wenig zu tun. Deine innere Uhr sagt Morgen, draußen ist die Straße wach, und die Sonne steht am Himmel. Einige der konkretesten öffentlichen Ratschläge dazu stehen in einem kostenlosen Schulungskurs des US-Arbeitsschutzinstituts NIOSH, geschrieben für Pflegekräfte. Hier stehen sie in der Reihenfolge, in der du sie brauchst: Schichtende, Heimweg, Schlafzimmer, Nickerchen und freie Tage.",
+    "title": "Schlafen nach der Nachtschicht: Heimweg, dunkles Zimmer, Nickerchen und freie Tage"
+   },
    "seo": {
     "description": "Schlaf bei Schichtarbeit, gemessen von Schicht zu Schicht. Für Pflege, Rettungsdienst und Nachtdienst, Dienstplan 8 Wochen im Voraus. Kostenlos + Premium."
    },
@@ -152,6 +156,10 @@
      "q": "Gibt es AllPaid auf Deutsch?"
     }
    ],
+   "related_post": {
+    "lede": "Finanz-Apps mit Kontoanbindung werben gern und viel. Das Versprechen heißt Bequemlichkeit. Der Preis ist der Lesezugriff auf dein eigenes Girokonto. AllPaid verzichtet mit Absicht auf die Verbindung zur Bank.",
+    "title": "Ich frage nicht nach deinem Bank-Login"
+   },
    "seo": {
     "description": "Fixkosten-App für iPhone, iPad und Mac, ohne Bankzugang: Rechnungen, Abos und Vertragsende im Blick. Kostenlos für 3 Rechnungen, {P_LIFETIME} einmalig."
    },
@@ -456,6 +464,10 @@
      "q": "Gibt es Clippet auf Deutsch?"
     }
    ],
+   "related_post": {
+    "lede": "Du kopierst eine Telefonnummer, dann eine Adresse, und die Telefonnummer ist weg. Das iPhone hat keinen eingebauten Verlauf der Zwischenablage, und dass eine Zwischenablage-App nicht einfach im Hintergrund mitläuft und ihn für dich führt, liegt an zwei Regeln, die Apple mit Absicht so geschrieben hat. Dieser Beitrag erklärt beide Regeln, die Einstellung, die die Abfrage „Einsetzen erlauben“ beendet, und die vier Wege, auf denen eine App trotzdem sammeln kann, was du kopierst.",
+    "title": "Zwischenablage-Verlauf am iPhone: warum keine App deine Kopien im Hintergrund sichert und was hilft"
+   },
    "seo": {
     "description": "Zwischenablage-Manager für iPhone, iPad und Mac: behält Text, Links, Bilder, PDFs und Code, synchronisiert über dein iCloud. Ohne Konto, ohne Werbung."
    },
@@ -598,6 +610,10 @@
      "q": "Wie genau ist die geschätzte eingesparte Bildschirmzeit?"
     }
    ],
+   "related_post": {
+    "lede": "Keine iPhone-App eines Drittanbieters sperrt selbst etwas. Sie bittet iOS darum, über drei Apple-Frameworks mit klaren, veröffentlichten Grenzen. Diese Grenzen erklären, warum dein Blocker die gesperrten Apps nicht beim Namen kennt, warum Mitteilungen trotzdem ankommen und warum die ehrliche Antwort auf „Lässt sich das umgehen?“ immer Ja lautet.",
+    "title": "Apps sperren auf dem iPhone: was eine App wirklich blockieren kann und was grundsätzlich nicht"
+   },
    "seo": {
     "description": "App-Blocker fürs iPhone: EarnLock sperrt Instagram, TikTok oder jede andere App, bis du dein Schrittziel schaffst. Für eine App kostenlos, ohne Konto."
    },
@@ -732,6 +748,10 @@
      "q": "Gibt es GymLogger X auf Deutsch?"
     }
    ],
+   "related_post": {
+    "lede": "Zwei ordentlich geschriebene Trainingspläne, dieselbe Person, dieselben zwölf Wochen: Die Ergebnisse unterscheiden sich kaum. Ob du die zwölf Wochen durchziehst oder in Woche fünf aufhörst, macht dagegen einen riesigen Unterschied. Der nützliche Vergleich fragt also, welcher Plan deinen echten Kalender übersteht, und genau den macht dieser Beitrag, mit ausgeschriebenen Progressionsregeln.",
+    "title": "Push Pull Legs, Oberkörper / Unterkörper, 5/3/1: ein Trainingsplan, den du in zwölf Wochen noch durchziehst"
+   },
    "seo": {
     "description": "Trainingstagebuch für Krafttraining auf iPhone und Apple Watch: 1500 Übungen, 44 Programme, Plateau-Erkennung. Kostenlos, ohne Konto, ohne Werbung."
    },
@@ -1065,6 +1085,10 @@
      "q": "Gibt es Observa auf Deutsch?"
     }
    ],
+   "related_post": {
+    "lede": "Apple Health ist der größte passiv gesammelte Gesundheitsdatensatz, den die meisten Menschen je besitzen werden, und kaum jemand nutzt ihn für das, was er gut kann. Hier steht praktisch, welche Fragen zwei Wochen Daten beantworten, welche 60 Tage brauchen und welche sich gar nicht beantworten lassen.",
+    "title": "Was 14 Tage Apple-Health-Daten zeigen können und was nicht"
+   },
    "seo": {
     "description": "HRV-App für Apple Health: Observa zeigt dir jeden Morgen deine Bereitschaft aus Schlaf, HRV und Herzdaten, mit Begründung, alles auf dem Gerät."
    },
@@ -1122,6 +1146,10 @@
      "q": "Gibt es OneHander auf Deutsch?"
     }
    ],
+   "related_post": {
+    "lede": "Surfen mit einer Hand klappt auf dem iPhone meistens. Bei Web-Videos ist Schluss: Die Zeitleiste liegt quer unter dem Bild, Zurück und Tabs verschwinden im Vollbild, und der obere Rand der Seite ist außer Reichweite. Hier steht, was iOS schon mitbringt, wo es aufhört und was ein Browser anders macht, der für Videos mit einer Hand gebaut ist.",
+    "title": "Web-Videos auf dem iPhone mit einer Hand schauen"
+   },
    "seo": {
     "description": "Video-Browser für eine Hand am iPhone: Scrubber für den Daumen am Bildschirmrand, Video- und Browsertasten zusammen, Clear view. Einmalkauf, ohne Konto."
    },
@@ -1215,6 +1243,10 @@
      "q": "Wie kündige ich ein Abo von Pawza Pro?"
     }
    ],
+   "related_post": {
+    "lede": "Deine Tierarztpraxis hat eine Akte. Es ist ihre Akte über ihre Besuche, und sie endet an der Tür der Praxis. Die Akte, auf die es ankommt, ist die, die du selbst vorzeigen kannst, um 23 Uhr in einer Tierklinik am anderen Ende der Stadt oder in einer Hundepension, die deinen Hund ohne Nachweis gegen Zwingerhusten nicht nimmt. Hier steht, was hineingehört und wer welchen Teil verlangt.",
+    "title": "Impfpass, Heimtierausweis und Tierarztunterlagen: was in die Gesundheitsakte deines Tieres gehört"
+   },
    "seo": {
     "description": "Haustier-App für iPhone und iPad: Impfpass und Befunde auf dem Gerät scannen, Pflege per Widget erfassen, Tierarzt-PDF teilen. Ohne Konto."
    },
@@ -1300,6 +1332,10 @@
      "q": "Gibt es RightSplit auf Deutsch?"
     }
    ],
+   "related_post": {
+    "lede": "Die eine richtige Art, eine Restaurantrechnung aufzuteilen, gibt es nicht. Es gibt etwa sechs vertretbare, sie liegen pro Kopf um zwanzig Euro und mehr auseinander, und dein Tisch hat sich nie auf eine geeinigt. Hier steht jede Regel mit der vollständigen Rechnung: Trinkgeld, die geteilte Flasche und der Cent, der sich nicht teilen lässt.",
+    "title": "Rechnung im Restaurant aufteilen: Trinkgeld, geteilte Gerichte und der übrige Cent"
+   },
    "seo": {
     "description": "Rechnung teilen fürs iPhone: Kassenbon scannen, Artikel zuordnen, allen ihren Betrag mit Link zum Bezahlen schicken. Ohne Konto, kostenlos starten."
    },
@@ -1365,6 +1401,10 @@
      "q": "Ist Sabres & Rails barrierefrei?"
     }
    ],
+   "related_post": {
+    "lede": "Ein Krieg ist lang, ein Handybildschirm ist klein, und für ein Spiel bleiben oft nur ein paar freie Minuten. Sabres & Rails musste mit allen dreien zurechtkommen. Dieser Beitrag geht das Design durch: eine Karte, die du Zug um Zug spielen kannst, Schlachten mit einer Steuerung pro Einheit, einen Weg, die Schlachten ganz zu überspringen, und einen geteilten Bildschirm für zwei.",
+    "title": "Ein ganzer Krieg auf dem Handybildschirm: wie Sabres & Rails gestaltet ist"
+   },
    "seo": {
     "description": "Strategiespiel zum Bürgerkrieg für iPhone und iPad: Armeen auf der Karte, Schlachten per Touch in Echtzeit, zu zweit an einem Gerät. Offline, ohne Werbung."
    },
@@ -1450,6 +1490,10 @@
      "q": "Gibt es Shogiful auf Deutsch?"
     }
    ],
+   "related_post": {
+    "lede": "Jeder Shogi-Stein ist derselbe Holzkeil mit einem aufgedruckten Kanji, und an dieser einen Gestaltungsentscheidung scheitern die meisten Schachspieler lange vor den Regeln. Hier steht jede Figur auf Deutsch: ihr Name, ihr Zeichen, wie sie zieht, wozu sie umgewandelt wird und wie du einen aufgeschriebenen Shogi-Zug liest.",
+    "title": "Shogi-Figuren auf Deutsch: Namen, Züge und Notation, ganz ohne Kanji"
+   },
    "seo": {
     "description": "Shogi-App für iPhone, iPad und Mac: ohne Kanji spielen, jeden Fehler von YaneuraOu auf dem Gerät erklärt bekommen, mit 501 Tsume-Aufgaben üben."
    },
@@ -1519,6 +1563,10 @@
      "q": "Kann ich einen Countdown mit jemandem teilen?"
     }
    ],
+   "related_post": {
+    "lede": "Die meisten Countdown-Apps hören bei der Zahl der Tage auf. Der Planmodus von Soon. schlägt außerdem eine Checkliste und eine Zeitleiste mit Meilensteinen für die Art von Ereignis vor, die du gewählt hast. Hier steht, wie diese Vorschläge funktionieren, warum sie im Voraus geschrieben und nicht erzeugt werden und was wir mit Absicht weggelassen haben.",
+    "title": "Wie der Planmodus eine Checkliste für Hochzeit, Reise oder Baby baut"
+   },
    "seo": {
     "description": "Tage zählen bis Urlaub, Hochzeit oder Geburtstag: Countdown-App fürs iPhone mit 26 Widgets, Checkliste je Ereignis und iCloud-Sync. Kostenlos."
    },
@@ -1791,6 +1839,10 @@
      "q": "Ist Whileback barrierefrei?"
     }
    ],
+   "related_post": {
+    "lede": "Für die meisten Aufgaben im Haushalt gibt es eine Zahl: die Bettwäsche jede Woche waschen, den Luftfilter alle drei Monate wechseln, die Zahnbürste alle drei bis vier Monate. Woher diese Zahlen stammen, wissen die wenigsten, und wann sie die Aufgabe zuletzt erledigt haben, auch nicht. Hier stehen elf gängige Intervalle in einer Tabelle, jedes mit dem Hersteller, der Behörde oder dem Fachverband, von dem es stammt, und danach, wie du Aufgaben im Blick behältst, die in keinen Kalender passen.",
+    "title": "Wie oft Bettwäsche, Luftfilter und Co. wechseln: eine Tabelle mit Quellen"
+   },
    "seo": {
     "description": "Wann hast du zuletzt die Pflanzen gegossen oder die Bettwäsche gewechselt? Ein Tipp trägt es ein, und Whileback lernt, wie oft du es meist machst."
    },
@@ -2340,6 +2392,10 @@
      "q": "¿Está Clippet en español?"
     }
    ],
+   "related_post": {
+    "lede": "Copias un número de teléfono, después una dirección, y el número ha desaparecido. El iPhone no trae historial del portapapeles, y una app de portapapeles no puede quedarse en segundo plano guardándolo por ti por dos reglas que Apple escribió a propósito. Este artículo explica las dos, el ajuste que quita la pregunta «Permitir pegar» y las cuatro formas en que una app sí puede reunir lo que copias.",
+    "title": "¿Tiene el iPhone historial del portapapeles? Por qué ninguna app guarda copias en segundo plano y qué usar"
+   },
    "seo": {
     "description": "Historial del portapapeles para iPhone, iPad y Mac: guarda lo que copias y lo sincroniza con tu iCloud. Sin cuenta ni anuncios."
    },
@@ -2478,6 +2534,10 @@
      "q": "¿Qué fiabilidad tiene la estimación del tiempo de pantalla ahorrado?"
     }
    ],
+   "related_post": {
+    "lede": "En el iPhone, ninguna app de terceros bloquea nada por sí misma. Le pide a iOS que lo haga, con tres frameworks de Apple cuyos límites son claros y están publicados. Esos límites explican por qué tu app de bloqueo no puede nombrar las apps que has bloqueado, por qué las notificaciones siguen llegando y por qué la respuesta sincera a «¿se puede saltar?» es siempre que sí.",
+    "title": "Cómo bloquear una app en iPhone: lo que una app de bloqueo puede hacer de verdad y lo que iOS no le deja"
+   },
    "seo": {
     "description": "Bloquea apps en el iPhone, como Instagram o TikTok, hasta cumplir tu objetivo de pasos. Gratis con una app, sin cuenta y con los datos en tu iPhone."
    },
@@ -2612,6 +2672,10 @@
      "q": "¿Está GymLogger X en español?"
     }
    ],
+   "related_post": {
+    "lede": "Dos rutinas de fuerza bien escritas, la misma persona, las mismas doce semanas: los resultados apenas se distinguen. Llegar a la semana doce o dejarlo en la cinco, en cambio, lo cambia todo. Por eso la comparación útil es qué rutina sobrevive a tu calendario real, y es lo que hace este artículo, con las reglas de progresión explicadas paso a paso.",
+    "title": "Rutina PPL, torso/pierna, full body o 5/3/1: cómo elegir una rutina de fuerza que sigas dentro de doce semanas"
+   },
    "seo": {
     "description": "App de gimnasio para Apple Watch y iPhone: 1500 ejercicios, 44 programas y detección de estancamientos. Gratis, sin cuenta y sin anuncios."
    },
@@ -2998,6 +3062,10 @@
      "q": "¿Está OneHander en español?"
     }
    ],
+   "related_post": {
+    "lede": "Navegar con una mano en el iPhone casi siempre funciona. Ver vídeos de la web es donde falla: la barra de progreso cruza la parte de abajo de la imagen, los botones de atrás y de pestañas desaparecen en pantalla completa y la parte de arriba de la página queda fuera de tu alcance. Esto es lo que ya ofrece iOS, dónde se queda y qué hace distinto un navegador pensado para ver vídeos con una mano.",
+    "title": "Cómo ver vídeos de la web con una mano en el iPhone"
+   },
    "seo": {
     "description": "Navegador para ver vídeos en el iPhone con una mano: una cinta en el borde para el pulgar, los controles del vídeo y del navegador juntos, y pago único."
    },
@@ -3233,6 +3301,10 @@
      "q": "¿Es Sabres & Rails accesible?"
     }
    ],
+   "related_post": {
+    "lede": "Una guerra es larga, la pantalla de un móvil es pequeña y a un juego a menudo solo le tocan unos minutos sueltos. Sabres & Rails tenía que funcionar con las tres cosas. Este artículo recorre el diseño: un mapa que puedes jugar movimiento a movimiento, batallas con un control por unidad, una forma de saltarse las batallas por completo y una pantalla dividida para dos.",
+    "title": "Una guerra entera en la pantalla de un móvil: cómo está diseñado Sabres & Rails"
+   },
    "seo": {
     "description": "Juego de estrategia de la guerra de Secesión para iPhone y iPad: mueve ejércitos por el mapa, libra cada batalla con los dedos y juega a dos. Sin anuncios."
    },
@@ -3379,6 +3451,10 @@
      "q": "¿Puedo compartir una cuenta atrás con alguien?"
     }
    ],
+   "related_post": {
+    "lede": "La mayoría de las apps de cuenta atrás se quedan en el número de días. El modo plan de Soon. también sugiere una lista de tareas y una cronología de hitos para el tipo de evento que elijas. Así funcionan esas sugerencias, por qué están escritas de antemano en lugar de generarse y qué dejamos fuera a propósito.",
+    "title": "Lista para organizar una boda, un viaje o la llegada de un bebé: así la crea el modo plan de Soon."
+   },
    "seo": {
     "description": "Cuenta atrás para iPhone con 26 widgets, una lista de tareas por tipo de evento y sincronización con iCloud. Gratis hasta 5 eventos, con Premium opcional."
    },
@@ -3651,6 +3727,10 @@
      "q": "¿Es accesible Whileback?"
     }
    ],
+   "related_post": {
+    "lede": "Casi todas las tareas de casa llevan una cifra: lavar las sábanas cada semana, cambiar el filtro del aire cada tres meses, el cepillo de dientes cada tres o cuatro. Pocos recuerdan de dónde salen esas cifras, ni cuándo hicieron la tarea por última vez. Este artículo reúne once intervalos habituales en una tabla, cada uno enlazado al fabricante, el organismo o la asociación profesional que lo publica, y luego explica cómo llevar la cuenta de las tareas que no encajan en un calendario.",
+    "title": "Cada cuánto cambiar las sábanas, el filtro del aire y lo demás: una tabla con fuentes"
+   },
    "seo": {
     "description": "Mira cuánto hace que regaste las plantas o cambiaste las sábanas. Un toque lo registra y Whileback aprende cada cuánto lo sueles hacer. iPhone y iPad."
    },
@@ -5699,6 +5779,10 @@
      "q": "Qu’est-ce que le décalage horaire social, et compte-t-il pour le travail posté ?"
     }
    ],
+   "related_post": {
+    "lede": "Dormir en plein jour après une nuit de travail est difficile pour des raisons qui tiennent peu à la discipline : votre horloge interne indique le matin, la rue est réveillée et le soleil est levé. Un cours de formation gratuit du NIOSH, écrit pour des infirmiers, contient certains des conseils publics les plus précis sur ce sujet. Les voici dans l’ordre où vous en aurez besoin : la fin du poste, le trajet du retour, la chambre, la sieste et les jours de repos.",
+    "title": "Bien dormir après une nuit de travail : trajet du retour, chambre sombre, sieste et jours de repos"
+   },
    "seo": {
     "description": "Mesurez votre sommeil d’un poste au suivant : travail de nuit, travail posté, horaires décalés. Planning sur 8 semaines. Gratuit, avec Premium."
    },
@@ -5764,6 +5848,10 @@
      "q": "AllPaid existe-t-elle en français ?"
     }
    ],
+   "related_post": {
+    "lede": "Les applications reliées à la banque promettent la commodité. Le prix, c’est un accès en lecture à votre propre compte courant. AllPaid renonce volontairement à la connexion bancaire.",
+    "title": "Suivre ses factures sans connexion bancaire : je ne vous demanderai pas vos identifiants de banque"
+   },
    "seo": {
     "description": "Application de rappel de factures pour iPhone, iPad et Mac, sans connexion bancaire. Échéances, abonnements et contrats. Gratuite jusqu’à 3 factures."
    },
@@ -6068,6 +6156,10 @@
      "q": "Clippet existe-t-il en français ?"
     }
    ],
+   "related_post": {
+    "lede": "Copiez un numéro de téléphone, puis une adresse : le numéro a disparu. L’iPhone n’a pas d’historique du presse-papiers intégré, et si une app de presse-papiers ne peut pas simplement fonctionner en arrière-plan pour en tenir un, c’est à cause de deux règles qu’Apple a écrites exprès. Cet article explique ces deux règles, le réglage qui fait disparaître la demande « Autoriser à coller » et les quatre façons dont une app peut malgré tout recueillir ce que vous copiez.",
+    "title": "L’iPhone a-t-il un historique du presse-papiers ? Ce qui bloque les apps en arrière-plan et ce qui marche"
+   },
    "seo": {
     "description": "Application de presse-papiers pour iPhone, iPad et Mac : l’historique de vos copies, synchronisé par votre iCloud. Sans compte, sans publicité."
    },
@@ -6206,6 +6298,10 @@
      "q": "Quelle est la fiabilité de l’estimation du temps d’écran économisé ?"
     }
    ],
+   "related_post": {
+    "lede": "Sur iPhone, aucune app tierce ne bloque quoi que ce soit par elle-même : elle demande à iOS de le faire, avec trois frameworks d’Apple aux limites nettes et publiées. Ces limites expliquent pourquoi votre bloqueur ne peut pas nommer les apps que vous avez bloquées, pourquoi les notifications arrivent quand même et pourquoi la réponse honnête à « peut-on le contourner ? » est toujours oui.",
+    "title": "Comment bloquer une app sur iPhone : ce qu’une app peut vraiment bloquer, et ce que le système lui interdit"
+   },
    "seo": {
     "description": "Bloquez Instagram, TikTok ou toute autre app sur iPhone jusqu’à atteindre votre objectif de pas. Gratuit pour une app, sans compte, données sur l’iPhone."
    },
@@ -6344,6 +6440,10 @@
      "q": "GymLogger X existe-t-il en français ?"
     }
    ],
+   "related_post": {
+    "lede": "Deux programmes de force bien écrits, la même personne, les mêmes douze semaines : les résultats diffèrent à peine. Aller au bout des douze semaines ou arrêter en semaine cinq, en revanche, change énormément de choses. La bonne comparaison porte donc sur le programme qui survit à votre calendrier réel, et c’est ce que fait cet article, règles de progression à l’appui.",
+    "title": "PPL, full body, upper/lower ou 5/3/1 : choisir un programme que vous suivrez encore dans douze semaines"
+   },
    "seo": {
     "description": "Carnet de musculation pour iPhone et Apple Watch : 1500 exercices, 44 programmes, détection des plateaux. Gratuit, sans compte et sans publicité."
    },
@@ -6730,6 +6830,10 @@
      "q": "OneHander existe-t-il en français ?"
     }
    ],
+   "related_post": {
+    "lede": "Sur iPhone, naviguer d’une seule main fonctionne la plupart du temps. Regarder une vidéo web, beaucoup moins : la barre de lecture traverse le bas de l’image, les boutons retour et onglets disparaissent en plein écran, et le haut de la page est hors de portée. Voici ce qu’iOS propose déjà, où cela s’arrête, et ce que change un navigateur conçu pour la vidéo à une main.",
+    "title": "Comment regarder une vidéo web d’une seule main sur iPhone"
+   },
    "seo": {
     "description": "Regardez des vidéos web d’une main sur iPhone : une réglette au bord de l’écran, le lecteur et le navigateur réunis, Clear view. Achat unique, sans compte."
    },
@@ -6815,6 +6919,10 @@
      "q": "Comment résilier un abonnement Pawza Pro ?"
     }
    ],
+   "related_post": {
+    "lede": "Votre vétérinaire a un dossier. C’est celui de ses propres consultations, et il s’arrête à la porte de son cabinet. Le dossier qui compte est celui que vous pouvez produire vous-même, à 23 h dans une clinique d’urgence à l’autre bout de la ville, ou dans une pension qui refuse votre chien sans preuve de son vaccin contre la toux du chenil (Bordetella). Cet article détaille ce qu’il contient et qui demande quelle partie.",
+    "title": "Carnet de santé du chien et du chat : que garder dans le dossier médical, et qui demande quoi"
+   },
    "seo": {
     "description": "Carnet de santé du chien, du chat et d’autres animaux sur iPhone et iPad. Scannez les papiers du vétérinaire sur l’appareil, sans compte. Gratuit."
    },
@@ -6900,6 +7008,10 @@
      "q": "RightSplit existe-t-il en français ?"
     }
    ],
+   "related_post": {
+    "lede": "Il n’existe pas une seule bonne façon de partager l’addition au restaurant. Il y en a environ six de défendables, elles donnent des résultats qui peuvent différer de près de 18 € pour une même personne, et votre table ne s’est jamais mise d’accord sur celle qu’elle utilise. Voici chaque règle avec le calcul poussé jusqu’au bout : le pourboire, l’entrée à partager, la bouteille et le centime qui ne se divise pas.",
+    "title": "Partager l’addition entre amis : pourboire, plats à partager et dernier centime"
+   },
    "seo": {
     "description": "Partagez l’addition sur iPhone : scannez le ticket, touchez qui a pris quoi, envoyez à chacun son montant. Sans compte, gratuit pour débuter."
    },
@@ -6965,6 +7077,10 @@
      "q": "Sabres & Rails est-il accessible ?"
     }
    ],
+   "related_post": {
+    "lede": "Une guerre est longue, un écran de téléphone est petit, et on ne consacre souvent à un jeu que quelques minutes libres. Sabres & Rails devait composer avec les trois. Cet article en parcourt la conception : une carte qui se joue un déplacement à la fois, des batailles avec une commande par unité, un moyen de passer entièrement les batailles et un écran partagé pour deux.",
+    "title": "Faire tenir toute une guerre sur un écran de téléphone : la conception de Sabres & Rails"
+   },
    "seo": {
     "description": "Jeu de stratégie guerre de Sécession, iPhone et iPad : armées sur la carte, batailles en temps réel au toucher, à deux sur un écran. Hors ligne, sans pub."
    },
@@ -7111,6 +7227,10 @@
      "q": "Puis-je partager un compte à rebours avec quelqu’un ?"
     }
    ],
+   "related_post": {
+    "lede": "La plupart des applications de compte à rebours s’arrêtent au nombre de jours. Le mode planification de Soon. propose aussi une checklist et une chronologie de jalons pour le type d’événement choisi. Voici comment fonctionnent ces suggestions, pourquoi elles sont rédigées à l’avance plutôt que générées et ce que nous avons écarté volontairement.",
+    "title": "Application pour organiser un mariage ou un voyage : la checklist à rebours du mode planification de Soon."
+   },
    "seo": {
     "description": "Application de compte à rebours pour iPhone : 26 widgets, une checklist par type d’événement et la synchronisation iCloud. Gratuite jusqu’à 5 événements."
    },
@@ -7383,6 +7503,10 @@
      "q": "Whileback est-elle accessible ?"
     }
    ],
+   "related_post": {
+    "lede": "La plupart des tâches de la maison viennent avec un chiffre : laver les draps chaque semaine, changer le filtre à air tous les trois mois, remplacer la brosse à dents tous les trois ou quatre mois. Peu de gens se rappellent d’où viennent ces chiffres, ni quand ils ont fait la tâche pour la dernière fois. Cet article réunit onze intervalles courants dans un tableau, chacun relié au fabricant, à l’organisme ou à l’association professionnelle qui le publie, puis montre comment garder la trace des tâches qui n’entrent pas dans un calendrier.",
+    "title": "Tous les combien changer les draps, le filtre à air et le reste : un tableau de référence avec ses sources"
+   },
    "seo": {
     "description": "Arroser les plantes, changer les draps, la vidange : voyez depuis combien de temps c’est fait. Une touche pour noter, et Whileback apprend votre rythme."
    },
@@ -7932,6 +8056,10 @@
      "q": "Clippet è disponibile in italiano?"
     }
    ],
+   "related_post": {
+    "lede": "Copi un numero di telefono, poi un indirizzo, e il numero è sparito. iPhone non ha una cronologia degli appunti, e un’app per gli appunti non può semplicemente restare in background a costruirne una per via di due regole che Apple ha scritto apposta. Qui trovi entrambe le regole, l’impostazione che ferma la richiesta “Consenti di incollare” e i quattro modi in cui un’app può comunque raccogliere ciò che copi.",
+    "title": "iPhone ha una cronologia degli appunti? Perché le app non salvano le copie in background e cosa funziona"
+   },
    "seo": {
     "description": "Cronologia appunti per iPhone, iPad e Mac: tutto ciò che copi, sincronizzato con il tuo iCloud. Senza account e senza pubblicità."
    },
@@ -8208,6 +8336,10 @@
      "q": "GymLogger X è in italiano?"
     }
    ],
+   "related_post": {
+    "lede": "Due schede di forza scritte bene, la stessa persona, le stesse dodici settimane: i risultati cambiano di poco. Arrivare in fondo alle dodici settimane o mollare alla quinta cambia moltissimo. Il confronto utile riguarda quindi la scheda che sopravvive al tuo calendario reale, ed è quello che fa questo articolo, con le regole di progressione scritte per esteso.",
+    "title": "Push pull legs, upper/lower o 5/3/1: come scegliere una scheda che seguirai ancora tra dodici settimane"
+   },
    "seo": {
     "description": "App scheda palestra per Apple Watch e iPhone: 1.500 esercizi, 44 programmi e segnali di plateau e fatica dai tuoi allenamenti. Gratis, senza account."
    },
@@ -8590,6 +8722,10 @@
      "q": "OneHander è in italiano?"
     }
    ],
+   "related_post": {
+    "lede": "Navigare con una mano su iPhone di solito funziona. Con i video del web le cose si complicano: la barra di avanzamento attraversa la parte bassa dell’immagine, a schermo intero spariscono i tasti indietro e delle schede, e la parte alta della pagina è fuori portata. Ecco cosa offre già iOS, dove si ferma e cosa fa di diverso un browser pensato per guardare i video con una mano.",
+    "title": "Come guardare i video del web con una mano su iPhone"
+   },
    "seo": {
     "description": "Browser per guardare i video del web su iPhone con una mano: scrubber sul bordo dello schermo, controlli del video e del browser insieme e Clear view."
    },
@@ -8825,6 +8961,10 @@
      "q": "Sabres & Rails è accessibile?"
     }
    ],
+   "related_post": {
+    "lede": "Una guerra è lunga, lo schermo di un telefono è piccolo e spesso a un gioco restano solo pochi minuti liberi. Sabres & Rails doveva fare i conti con tutte e tre le cose. Questo articolo ne ripercorre il progetto: una mappa da giocare una mossa alla volta, battaglie con un comando per ogni tipo di unità, un modo per saltare del tutto le battaglie e uno schermo diviso per giocare in due.",
+    "title": "Un’intera guerra sullo schermo di un telefono: come è progettato Sabres & Rails"
+   },
    "seo": {
     "description": "Gioco di strategia sulla guerra di secessione per iPhone e iPad: armate sulla mappa, battaglie in tempo reale con le dita, sfide in due. Offline."
    },
@@ -8971,6 +9111,10 @@
      "q": "Posso condividere un conto alla rovescia con qualcuno?"
     }
    ],
+   "related_post": {
+    "lede": "La maggior parte delle app per il conto alla rovescia si ferma al numero dei giorni. La modalità piano di Soon. suggerisce anche una checklist e una cronologia di tappe per il tipo di evento che hai scelto. Ecco come funzionano questi suggerimenti, perché sono scritti in anticipo invece di essere generati e cosa abbiamo lasciato fuori di proposito.",
+    "title": "Checklist matrimonio, viaggio o bebè: come la prepara la modalità piano di Soon."
+   },
    "seo": {
     "description": "Conto alla rovescia su iPhone per viaggi, matrimoni e compleanni: 26 widget, una checklist per ogni evento e sincronizzazione iCloud. Gratis, con Premium."
    },
@@ -9243,6 +9387,10 @@
      "q": "Whileback è accessibile?"
     }
    ],
+   "related_post": {
+    "lede": "Quasi ogni lavoro di casa ha un numero: le lenzuola ogni settimana, il filtro dell’aria ogni tre mesi, lo spazzolino ogni tre o quattro. Pochi ricordano da dove vengono quei numeri, o quando hanno fatto quel lavoro l’ultima volta. Questo articolo raccoglie undici intervalli comuni in una tabella, ognuno collegato al produttore, all’ente o all’associazione professionale che lo indica, e poi spiega come tenere traccia dei lavori che non stanno su un calendario.",
+    "title": "Ogni quanto cambiare le lenzuola, il filtro dell’aria e il resto: una tabella con le fonti"
+   },
    "seo": {
     "description": "Guarda quanto tempo è passato dall’ultima volta che hai annaffiato le piante o cambiato le lenzuola. Un tocco lo registra e Whileback impara il tuo ritmo."
    },
@@ -9423,6 +9571,10 @@
      "q": "Wat is social jetlag en telt dat mee bij ploegendienst?"
     }
    ],
+   "related_post": {
+    "lede": "Overdag slapen na een nachtdienst is lastig om redenen die weinig met discipline te maken hebben. Je biologische klok zegt dat het ochtend is, buiten is de straat wakker en de zon staat aan de hemel. Een deel van het meest concrete publieke advies hierover staat in een gratis cursus van het Amerikaanse instituut voor arbeidsveiligheid NIOSH, geschreven voor verpleegkundigen. Hieronder staat het in de volgorde waarin je het nodig hebt: het einde van de dienst, de rit naar huis, de slaapkamer, het dutje en de vrije dagen.",
+    "title": "Slapen rond een nachtdienst: de rit naar huis, de donkere kamer, het dutje en de vrije dagen"
+   },
    "seo": {
     "description": "Slapen na nachtdienst telt mee in AfterShift: slaap en herstel gemeten van dienst tot dienst, je rooster 8 weken vooruit gevuld. Gratis, met Premium."
    },
@@ -9792,6 +9944,10 @@
      "q": "Is Clippet beschikbaar in het Nederlands?"
     }
    ],
+   "related_post": {
+    "lede": "Kopieer een telefoonnummer, kopieer daarna een adres, en het telefoonnummer is weg. De iPhone heeft geen ingebouwde klembordgeschiedenis, en dat een klembordapp er niet gewoon op de achtergrond een voor je bijhoudt, komt door twee regels die Apple bewust zo heeft gemaakt. Dit artikel legt beide regels uit, de instelling waarmee de vraag ‘Sta plakken toe’ verdwijnt, en de vier manieren waarop een app toch kan verzamelen wat je kopieert.",
+    "title": "Klembord op je iPhone bekijken: waarom er geen geschiedenis is en wat wel werkt"
+   },
    "seo": {
     "description": "Klembordgeschiedenis voor iPhone, iPad en Mac: bewaar tekst, links, afbeeldingen en code, synchroniseer via je iCloud en plak met ⌥⌘V. Geen account."
    },
@@ -10068,6 +10224,10 @@
      "q": "Is GymLogger X in het Nederlands?"
     }
    ],
+   "related_post": {
+    "lede": "Twee goed geschreven krachtschema’s, dezelfde persoon, dezelfde twaalf weken: de resultaten verschillen nauwelijks. Tussen twaalf weken volhouden en in week vijf stoppen zit wel een enorm verschil. Daarom vergelijkt dit artikel welk schema je echte agenda overleeft, met de progressieregels uitgeschreven.",
+    "title": "Push pull legs, upper/lower of 5/3/1: een krachtschema kiezen dat je na twaalf weken nog volgt"
+   },
    "seo": {
     "description": "Gym-app voor Apple Watch en iPhone: 1500 oefeningen, 44 programma’s en signalen voor plateaus en vermoeidheid uit je eigen logs. Gratis, zonder account."
    },
@@ -10458,6 +10618,10 @@
      "q": "Is OneHander in het Nederlands?"
     }
    ],
+   "related_post": {
+    "lede": "Met één hand browsen op een iPhone gaat meestal prima. Bij video op websites loopt het vast: de spoelbalk loopt onder over het beeld, de knoppen om terug te gaan en van tabblad te wisselen verdwijnen op volledig scherm, en de bovenkant van de pagina is buiten bereik. Hieronder staat wat iOS al biedt, waar het ophoudt en wat een browser die voor video met één hand is gemaakt anders doet.",
+    "title": "Je iPhone met één hand bedienen: zo kijk je video op websites"
+   },
    "seo": {
     "description": "Video kijken met één hand op je iPhone: een scrubber voor je duim aan de schermrand, video- en browserknoppen samen en Clear view. Eenmalig, geen account."
    },
@@ -10689,6 +10853,10 @@
      "q": "Is Sabres & Rails toegankelijk?"
     }
    ],
+   "related_post": {
+    "lede": "Een oorlog duurt lang, een telefoonscherm is klein, en een spel krijgt vaak maar een paar vrije minuten. Sabres & Rails moest met alle drie werken. Dit artikel loopt het ontwerp door: een kaart die je zet voor zet kunt spelen, veldslagen met één bediening per eenheid, een manier om de veldslagen helemaal over te slaan en een gesplitst scherm voor twee.",
+    "title": "Een hele oorlog op een telefoonscherm: zo is Sabres & Rails ontworpen"
+   },
    "seo": {
     "description": "Strategiegame over de Burgeroorlog voor iPhone en iPad: legers op de kaart, veldslagen in realtime, met z’n tweeën op één scherm. Offline, zonder reclame."
    },
@@ -11111,6 +11279,10 @@
      "q": "Is Whileback toegankelijk?"
     }
    ],
+   "related_post": {
+    "lede": "Voor de meeste klussen in huis bestaat een getal: verschoon het bed elke week, vervang het luchtfilter elke drie maanden en je tandenborstel elke drie tot vier. Weinig mensen weten waar die getallen vandaan komen, of wanneer ze de klus voor het laatst deden. Dit artikel zet elf gangbare intervallen in één tabel, elk met een link naar de fabrikant, de instantie of de beroepsorganisatie erachter, en laat daarna zien hoe je klussen bijhoudt die niet in een agenda passen.",
+    "title": "Hoe vaak verschoon je het bed, vervang je het filter en de rest? Een tabel met bronnen"
+   },
    "seo": {
     "description": "Zie hoelang het geleden is dat je de planten water gaf of het bed verschoonde. Eén tik logt het, en Whileback leert hoe vaak je het meestal doet."
    },
@@ -11656,6 +11828,10 @@
      "q": "O Clippet está disponível noutros idiomas?"
     }
    ],
+   "related_post": {
+    "lede": "Copia-se um número de telefone, depois uma morada, e o número desaparece. O iPhone não tem histórico da área de transferência, e uma app de área de transferência não consegue ficar em segundo plano a guardar um por duas regras que a Apple escreveu de propósito. Este artigo explica as duas regras, a definição que acaba com o pedido «Permitir colar» e as quatro formas que uma app ainda tem de reunir o que se copia.",
+    "title": "Área de transferência do iPhone: porque nenhuma app guarda cópias em segundo plano e o que resulta"
+   },
    "seo": {
     "description": "Histórico da área de transferência para iPhone, iPad e Mac: guarda o que se copia e sincroniza com o seu iCloud. Sem conta nem anúncios."
    },
@@ -11928,6 +12104,10 @@
      "q": "O GymLogger X está em português?"
     }
    ],
+   "related_post": {
+    "lede": "Dois programas de força bem escritos, a mesma pessoa, as mesmas doze semanas: os resultados quase não diferem. Chegar ao fim das doze semanas ou desistir na semana cinco, esse sim, faz uma diferença enorme. Por isso, a comparação útil é saber que programa sobrevive ao calendário real, e é isso que este artigo compara, com as regras de progressão escritas por extenso.",
+    "title": "Treino PPL, Upper/Lower ou 5/3/1: como escolher um programa de força que ainda se siga daqui a doze semanas"
+   },
    "seo": {
     "description": "App de treino para Apple Watch e iPhone com 1500 exercícios, 44 programas e deteção de patamares. Grátis, sem conta e sem anúncios."
    },
@@ -12310,6 +12490,10 @@
      "q": "O OneHander está em português?"
     }
    ],
+   "related_post": {
+    "lede": "Navegar com uma só mão no iPhone funciona quase sempre. Ver vídeos da web é onde a coisa falha: a barra de progresso atravessa a parte de baixo da imagem, Voltar e os separadores desaparecem em ecrã inteiro, e o topo da página fica fora de alcance. Segue-se o que o iOS já oferece, onde para e o que faz de diferente um navegador pensado para ver vídeos com uma mão.",
+    "title": "Como ver vídeos da web com uma só mão no iPhone"
+   },
    "seo": {
     "description": "Navegador de vídeos para iPhone com uma mão: régua no rebordo do ecrã, controlos do vídeo e do navegador juntos e Clear view. Compra única, sem conta."
    },
@@ -12549,6 +12733,10 @@
      "q": "O Sabres & Rails é acessível?"
     }
    ],
+   "related_post": {
+    "lede": "Uma guerra é longa, o ecrã de um telemóvel é pequeno e um jogo tem muitas vezes só alguns minutos livres. O Sabres & Rails teve de contar com as três coisas. Este artigo percorre o desenho do jogo: um mapa que se joga um movimento de cada vez, batalhas com um controlo por unidade, uma forma de saltar as batalhas por completo e um ecrã dividido para dois.",
+    "title": "Uma guerra inteira num ecrã de telemóvel: como foi desenhado o Sabres & Rails"
+   },
    "seo": {
     "description": "Estratégia da Guerra Civil Americana no iPhone e iPad: exércitos no mapa, batalhas em tempo real ao toque e dois jogadores num ecrã. Offline, sem anúncios."
    },
@@ -12963,6 +13151,10 @@
      "q": "O Whileback é acessível?"
     }
    ],
+   "related_post": {
+    "lede": "Quase todas as tarefas da casa vêm com um número: mudar os lençóis todas as semanas, trocar o filtro do ar de três em três meses, a escova de dentes de três em três ou de quatro em quatro. Pouca gente sabe de onde vêm esses números, e menos ainda quando fez a tarefa pela última vez. Este artigo junta onze intervalos comuns numa tabela, cada um com a ligação para o fabricante, a agência ou a associação profissional que o publica, e mostra como acompanhar as tarefas que não cabem num calendário.",
+    "title": "Com que frequência mudar os lençóis, o filtro do ar e o resto: tabela de referência com fontes"
+   },
    "seo": {
     "description": "Quando foi a última vez que regou as plantas ou mudou os lençóis? Um toque regista e o Whileback aprende com que frequência costuma fazê-lo."
    },
@@ -13512,6 +13704,10 @@
      "q": "O Clippet está em português?"
     }
    ],
+   "related_post": {
+    "lede": "Você copia um telefone, depois um endereço, e o telefone some. O iPhone não tem histórico da área de transferência, e duas regras que a Apple criou de propósito impedem que um app guarde suas cópias em segundo plano. Há um ajuste que tira o aviso de Permitir Colar e quatro formas de guardar o que você copia.",
+    "title": "Onde fica a área de transferência do iPhone e por que não há histórico"
+   },
    "seo": {
     "description": "Área de transferência do iPhone, iPad e Mac com histórico: textos, links, PDFs e código, sincronizados pelo iCloud. Cole com ⌥⌘V no Mac. Sem conta."
    },
@@ -13650,6 +13846,10 @@
      "q": "A estimativa de tempo de tela economizado é precisa?"
     }
    ],
+   "related_post": {
+    "lede": "Nenhum app de outra empresa bloqueia alguma coisa sozinho no iPhone. Ele pede ao iOS que faça o bloqueio, por três frameworks da Apple com limites publicados. São esses limites que impedem o bloqueador de saber o nome dos apps escolhidos, deixam as notificações chegarem e fazem a resposta a “dá para burlar?” ser sempre sim.",
+    "title": "Bloquear aplicativos no iPhone: o que um app consegue mesmo bloquear e o que ele nunca vai bloquear"
+   },
    "seo": {
     "description": "App para bloquear Instagram, TikTok e outros apps até você cumprir a meta diária de passos. Grátis para um app, sem conta, com os dados no iPhone."
    },
@@ -13784,6 +13984,10 @@
      "q": "O GymLogger X está em português?"
     }
    ],
+   "related_post": {
+    "lede": "Dois bons programas de força, seguidos pela mesma pessoa durante as mesmas doze semanas, dão resultados quase iguais. Terminar as doze semanas ou desistir na quinta faz uma diferença enorme. Por isso a comparação útil é qual programa sobrevive à sua agenda, com as regras de progressão de cada um por escrito.",
+    "title": "Treino upper/lower, PPL ou 5/3/1: como escolher um programa que você ainda vai seguir daqui a doze semanas"
+   },
    "seo": {
     "description": "App de treino para Apple Watch e iPhone: 1.500 exercícios, 44 programas e sinais de platô e fadiga dos seus treinos. Grátis, sem cadastro."
    },
@@ -14827,6 +15031,10 @@
      "q": "O Whileback é acessível?"
     }
    ],
+   "related_post": {
+    "lede": "Quase toda tarefa de casa tem um número: lençol a cada uma ou duas semanas, escova de dente a cada três ou quatro meses. O difícil é lembrar de onde vem o número e quando a tarefa foi feita pela última vez. A tabela abaixo junta doze prazos comuns, cada um com o fabricante, o órgão ou a entidade profissional por trás.",
+    "title": "De quanto em quanto tempo trocar lençol, toalha, filtros e o resto: tabela com fontes"
+   },
    "seo": {
     "description": "App organizador de tarefas domésticas: veja quando foi a última vez que você regou as plantas ou trocou os lençóis. Um toque registra. iPhone e iPad."
    },

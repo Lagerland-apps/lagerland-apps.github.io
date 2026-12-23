@@ -1,6 +1,8 @@
 {%- comment %} Nav links go to the page language's version of each hub when it exists, otherwise to English with
   hreflang="en" and the t.english_marker label (TRANSLATION.md 7.6). {% endcomment -%}
 {%- assign hd_nav = "/apps/|nav_apps,/alternatives/|nav_comparisons,/journal/|nav_journal,/transparency/|nav_transparency,/lagerland-apps/|nav_about,/support/|nav_support" | split: "," -%}
+{%- comment %} The same lookup as l.html, written out because it runs six times on every page (I-0523). {% endcomment -%}
+{%- assign hd_en = true -%}{%- if page.lang and page.lang != "en" -%}{%- assign hd_en = false -%}{%- endif -%}
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="{% include l.html url="/" %}">
@@ -17,8 +19,10 @@
     <nav class="nav" aria-label="{{ t.nav_main }}">
       {%- for hd_item in hd_nav -%}
       {%- assign hd_parts = hd_item | split: "|" -%}
-      {%- assign hd_url = hd_parts[0] -%}{%- assign hd_key = hd_parts[1] %}
-      <a href="{% include l.html url=hd_url %}"{% if l_en %} hreflang="en"{% endif %}{% if hd_url == "/support/" %}{% if page.url == l_href %} aria-current="page"{% endif %}{% elsif page.url contains hd_url %} aria-current="page"{% endif %}>{{ t[hd_key] }}{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+      {%- assign hd_url = hd_parts[0] -%}{%- assign hd_key = hd_parts[1] -%}
+        {%- assign l_href = hd_url -%}{%- assign l_en = false -%}
+        {%- unless hd_en -%}{%- assign _lv = site.data.i18n_map[hd_url][page.lang] -%}{%- if _lv -%}{%- assign l_href = _lv -%}{%- else -%}{%- assign l_en = true -%}{%- endif -%}{%- endunless %}
+      <a href="{{ l_href }}"{% if l_en %} hreflang="en"{% endif %}{% if hd_url == "/support/" %}{% if page.url == l_href %} aria-current="page"{% endif %}{% elsif page.url contains hd_url %} aria-current="page"{% endif %}>{{ t[hd_key] }}{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
       {%- endfor %}
     </nav>
     {%- assign hd_year = site.time | date: "%Y" -%}{%- assign hd_imprint = t.header_imprint | replace: "{year}", hd_year %}

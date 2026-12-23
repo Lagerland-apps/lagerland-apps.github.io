@@ -11,12 +11,12 @@
 {%- if page.lang and page.lang != "en" -%}
   {%- assign _sd = shots_from | append: page.lang | append: "/" -%}
   {%- assign _s_ok = true -%}
+  {%- unless static_paths -%}{%- assign static_paths = site.static_files | map: "path" -%}{%- endunless -%}
   {%- for _s in include.app.screenshots -%}
     {%- assign _sp = _s.src | default: _s -%}
     {%- unless _sp contains shots_from -%}{%- assign _s_ok = false -%}{%- break -%}{%- endunless -%}
     {%- assign _sp = _sp | replace: shots_from, _sd -%}
-    {%- assign _shit = site.static_files | where: "path", _sp | first -%}
-    {%- unless _shit -%}{%- assign _s_ok = false -%}{%- break -%}{%- endunless -%}
+    {%- unless static_paths contains _sp -%}{%- assign _s_ok = false -%}{%- break -%}{%- endunless -%}
   {%- endfor -%}
   {%- if _s_ok -%}{%- assign shots_dir = _sd -%}{%- endif -%}
 {%- endif -%}

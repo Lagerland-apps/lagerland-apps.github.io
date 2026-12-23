@@ -13,8 +13,8 @@
 {%- assign tx_en = false -%}
 {%- if page.lang and page.lang != "en" -%}
   {%- assign _tx_slug = include.app.slug -%}
-  {%- assign _tx_words = site.data.i18n_apps[page.lang] -%}
-  {%- assign _txa = _tx_words[_tx_slug] -%}
+  {%- comment %} One lookup: assigning the whole language first makes Liquid walk all of its texts (I-0523). {% endcomment -%}
+  {%- assign _txa = site.data.i18n_apps[page.lang][_tx_slug] -%}
   {%- if _txa and include.full -%}
     {%- unless i18n_apps_lang == page.lang -%}
       {%- assign i18n_apps = site.pages | where: "lang", page.lang | where: "layout", "app" -%}

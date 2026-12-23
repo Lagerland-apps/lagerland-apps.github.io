@@ -6,6 +6,9 @@
 {%- endcomment -%}
 {%- assign lf_lang = page.lang | default: "en" -%}
 {%- assign lf = t.lf -%}
+{%- comment %} The pages of this language, found once. In the loops `assign p = _p` reads a page once; every `p.something` on the
+  page object itself reads it again (I-0523). {% endcomment -%}
+{%- assign lf_pages = site.pages | where: "lang", lf_lang -%}
 {%- if lf_lang == "en" -%}{%- assign lf_pre = "" -%}{%- else -%}{%- assign lf_pre = "/" | append: lf_lang -%}{%- endif -%}
 {% assign live_apps = site.apps | where: "status", "live" %}
 {% for app in live_apps %}{% include tx-app.html app=app full=true %}{% unless tx_en %}{% assign w = tx_app %}{% include app-facts.html app=app text=w %}{% assign lf_cat_key = app.category | replace: '-', '_' %}{% capture app_block %}
@@ -76,8 +79,8 @@
 
 {{ lf.h_audience }}
 
-{% assign lf_hub = lf_pre | append: "/for/" %}{% assign full_hubs = site.pages | where: "lang", lf_lang | where_exp: "p", "p.url contains '/for/'" | where_exp: "p", "p.url != lf_hub" | sort: "url" -%}
-{% for p in full_hubs -%}
+{% assign lf_hub = lf_pre | append: "/for/" %}{% assign full_hubs = lf_pages | where_exp: "p", "p.url contains '/for/'" | where_exp: "p", "p.url != lf_hub" | sort: "url" -%}
+{% for _p in full_hubs -%}{%- assign p = _p -%}
 ## {{ p.title }}
 {{ lf.url }} {{ site.url }}{{ p.url }}
 {% if p.last_updated %}{{ lf.last_updated }} {{ p.last_updated | date: "%Y-%m-%d" }}
@@ -89,8 +92,8 @@
 
 {{ lf.h_guides }}
 
-{% assign lf_hub = lf_pre | append: "/guides/" %}{% assign full_guides = site.pages | where: "lang", lf_lang | where_exp: "p", "p.url contains '/guides/'" | where_exp: "p", "p.url != lf_hub" | sort: "url" -%}
-{% for p in full_guides -%}
+{% assign lf_hub = lf_pre | append: "/guides/" %}{% assign full_guides = lf_pages | where_exp: "p", "p.url contains '/guides/'" | where_exp: "p", "p.url != lf_hub" | sort: "url" -%}
+{% for _p in full_guides -%}{%- assign p = _p -%}
 ## {{ p.title }}
 {{ lf.url }} {{ site.url }}{{ p.url }}
 {% if p.last_updated %}{{ lf.last_updated }} {{ p.last_updated | date: "%Y-%m-%d" }}
@@ -104,8 +107,8 @@
 
 {{ lf.journal_intro }}
 
-{% if lf_lang == "en" %}{% assign full_posts = site.journal | sort: "date" | reverse -%}{% else %}{% assign full_posts = site.pages | where: "lang", lf_lang | where: "layout", "journal" | sort: "date" | reverse -%}{% endif -%}
-{% for p in full_posts -%}
+{% if lf_lang == "en" %}{% assign full_posts = site.journal | sort: "date" | reverse -%}{% else %}{% assign full_posts = lf_pages | where: "layout", "journal" | sort: "date" | reverse -%}{% endif -%}
+{% for _p in full_posts -%}{%- assign p = _p -%}
 ## {{ p.title }}
 {{ lf.url }} {{ site.url }}{{ p.url }}
 {{ lf.published }} {{ p.date | date: "%Y-%m-%d" }}{% if p.last_updated %} · {{ lf.updated }} {{ p.last_updated | date: "%Y-%m-%d" }}{% endif %}
@@ -121,8 +124,8 @@
 
 {{ lf.comparisons_intro }}
 
-{% assign lf_hub = lf_pre | append: "/alternatives/" %}{% assign full_alts = site.pages | where: "lang", lf_lang | where_exp: "p", "p.url contains '/alternatives/'" | where_exp: "p", "p.url != lf_hub" | sort: "url" -%}
-{% for p in full_alts -%}
+{% assign lf_hub = lf_pre | append: "/alternatives/" %}{% assign full_alts = lf_pages | where_exp: "p", "p.url contains '/alternatives/'" | where_exp: "p", "p.url != lf_hub" | sort: "url" -%}
+{% for _p in full_alts -%}{%- assign p = _p -%}
 ## {{ p.title }}
 {{ lf.url }} {{ site.url }}{{ p.url }}
 {% if p.last_updated %}{{ lf.last_updated }} {{ p.last_updated | date: "%Y-%m-%d" }}

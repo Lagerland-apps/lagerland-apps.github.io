@@ -9,9 +9,8 @@
   language has no rule for that currency, so a missing rule is visible instead of silently wrong.
 {%- endcomment -%}
 {%- assign m_lang = include.lang | default: page.lang | default: site.lang | default: "en" -%}
-{%- assign m_loc = site.data.locales[m_lang] | default: site.data.locales.en -%}
 {%- assign m_cur = include.currency | default: "USD" -%}
-{%- assign m_fmt = m_loc.currencies[m_cur] | default: site.data.locales.en.currencies[m_cur] -%}
+{%- assign m_fmt = site.data.locales[m_lang].currencies[m_cur] | default: site.data.locales.en.currencies[m_cur] -%}
 {%- if m_fmt == nil -%}
 {{- include.amount }} {{ m_cur -}}
 {%- else -%}
@@ -20,6 +19,8 @@
   {%- assign m_frac = m_parts[1] | default: "" -%}
   {%- assign m_dec = include.decimals | default: m_fmt.decimals | default: 2 -%}
   {%- assign m_int = "" -%}
+  {%- assign m_len = m_rest | size -%}
+  {%- if m_len > 3 -%}
   {%- for m_i in (1..6) -%}
     {%- assign m_len = m_rest | size -%}
     {%- if m_len > 3 -%}
@@ -29,6 +30,7 @@
       {%- assign m_rest = m_rest | slice: 0, m_cut -%}
     {%- endif -%}
   {%- endfor -%}
+  {%- endif -%}
   {%- assign m_int = m_rest | append: m_int -%}
   {%- if m_dec > 0 -%}
     {%- assign m_frac = m_frac | append: "000000" | slice: 0, m_dec -%}

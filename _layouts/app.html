@@ -607,16 +607,20 @@ layout: default
     {%- assign related_post = site.journal | where: "slug", m.related_journal.slug | first -%}
     {%- if related_post -%}
       {%- comment %} The post in this page's language when it exists, else the English post with the marker. {% endcomment -%}
-      {%- assign rj_post = related_post -%}{%- assign rj_en = false -%}
+      {%- assign rj_url = related_post.url -%}{%- assign rj_title = related_post.title -%}{%- assign rj_lede = related_post.lede -%}{%- assign rj_en = false -%}
       {%- if page.lang != "en" -%}
         {%- assign rj_lv = site.data.i18n_map[related_post.url][page.lang] -%}
-        {%- if rj_lv -%}{%- assign rj_post = site.pages | where: "url", rj_lv | first -%}{%- else -%}{%- assign rj_en = true -%}{%- endif -%}
+        {%- comment %} Title and lede come from _data/i18n_apps.json (scripts/i18n.py map), not from site.pages (I-0523). {% endcomment -%}
+        {%- if rj_lv -%}
+          {%- assign rj_words = site.data.i18n_apps[page.lang][page.slug].related_post -%}
+          {%- assign rj_url = rj_lv -%}{%- assign rj_title = rj_words.title -%}{%- assign rj_lede = rj_words.lede -%}
+        {%- else -%}{%- assign rj_en = true -%}{%- endif -%}
       {%- endif -%}
   <section class="section reveal">
-    <a class="card card-journal" href="{{ rj_post.url }}"{% if rj_en %} hreflang="en"{% endif %}>
-      <h3 class="card-journal-title">{{ page.related_journal.anchor | default: rj_post.title }}{% if rj_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</h3>
-      {%- if rj_post.lede and rj_en == false -%}
-        <p class="card-text" style="margin-top:var(--s-2);">{{ rj_post.lede | strip_html | truncate: 220 }}</p>
+    <a class="card card-journal" href="{{ rj_url }}"{% if rj_en %} hreflang="en"{% endif %}>
+      <h3 class="card-journal-title">{{ page.related_journal.anchor | default: rj_title }}{% if rj_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</h3>
+      {%- if rj_lede and rj_en == false -%}
+        <p class="card-text" style="margin-top:var(--s-2);">{{ rj_lede | strip_html | truncate: 220 }}</p>
       {%- endif -%}
       <span class="card-journal-cta" style="margin-top:var(--s-3);">{{ t.read_post }}</span>
     </a>

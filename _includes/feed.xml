@@ -16,7 +16,8 @@
   <link href="{{ site.url }}{{ fd_pre }}/feed.xml" rel="self"/>
   <link href="{{ site.url }}{{ fd_journal }}"/>
 {%- assign feed_updated = posts.first.date -%}
-{%- for p in posts -%}{%- assign _u = p.last_updated | default: p.date | date: '%s' | plus: 0 -%}{%- assign _f = feed_updated | date: '%s' | plus: 0 -%}{%- if _u > _f -%}{%- assign feed_updated = p.last_updated | default: p.date -%}{%- endif -%}{%- endfor %}
+{%- comment %} `assign p = _p` reads a page once; every `p.something` on the page object itself reads it again (I-0523). {% endcomment -%}
+{%- for _p in posts -%}{%- assign p = _p -%}{%- assign _u = p.last_updated | default: p.date | date: '%s' | plus: 0 -%}{%- assign _f = feed_updated | date: '%s' | plus: 0 -%}{%- if _u > _f -%}{%- assign feed_updated = p.last_updated | default: p.date -%}{%- endif -%}{%- endfor %}
   <updated>{{ feed_updated | date_to_xmlschema }}</updated>
   <id>{{ site.url }}/</id>
   <author>
@@ -27,7 +28,7 @@
   <rights>&#169; {{ "now" | date: "%Y" }} Lagerland Apps</rights>
   <icon>{{ site.url }}/assets/icons/lagerland-mark.png</icon>
   <logo>{{ site.url }}/assets/icons/lagerland-mark.png</logo>
-{% for post in posts %}
+{% for _p in posts %}{% assign post = _p %}
   <entry>
     <title>{{ post.title | xml_escape }}</title>
     <link href="{{ site.url }}{{ post.url }}" rel="alternate" type="text/html"/>

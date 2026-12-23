@@ -21,6 +21,12 @@
 {%- assign f_lang = page.lang | default: site.lang | default: "en" -%}
 {%- assign f_str = site.data.locales[f_lang].strings | default: site.data.locales.en.strings -%}
 {%- assign f_terr = include.territory | default: page.territory | default: site.data.locales[f_lang].territory | default: "USA" -%}
+{%- comment %} A card, its text and its stamp all ask for the same app in a row. The key holds everything the facts depend on;
+  when it has not changed, the f_* variables are still right and nothing below runs again (I-0523). {%- endcomment -%}
+{%- assign f_tx = include.text | default: include.app -%}
+{%- capture f_key_new -%}{{ include.app.slug }}|{{ f_terr }}|{{ f_tx.price_override }}|{{ f_tx.price_lead }}|{{ f_tx.price_tier }}{%- endcapture -%}
+{%- if f_key_new != f_key -%}
+{%- assign f_key = f_key_new -%}
 {%- assign f_cat = site.data.catalog.apps[include.app.slug] -%}
 {%- assign f_count = site.data.catalog.meta.live_app_count -%}
 
@@ -139,7 +145,6 @@
 {%- endif -%}
 
 {%- comment %} ---- the standard price line, or the app's override ---- {%- endcomment -%}
-{%- assign f_tx = include.text | default: include.app -%}
 {%- if f_tx.price_override -%}
   {%- capture f_price_value -%}{%- include tokens.html text=f_tx.price_override -%}{%- endcapture -%}
 {%- elsif f_cat == nil -%}
@@ -158,4 +163,5 @@
   {%- capture f_price_value -%}{{ f_tx.price_lead | default: f_str.free }}, {{ f_tx.price_tier | default: f_str.default_tier }} {{ f_str.from }} {{ f_list }}{%- endcapture -%}
 {%- else -%}
   {%- assign f_price_value = "" -%}
+{%- endif -%}
 {%- endif -%}
