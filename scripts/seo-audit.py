@@ -601,14 +601,14 @@ def main():
                             err(f"page price is not this app's {terr} catalog price in the {code} format", u,
                                 f"{pm.group(0)!r} in {txt.strip()[:50]!r}; expected one of {sorted(ok)}")
                     if cur != "USD" and rule.get("symbol") != "$":
-                        for amt in re.findall(r"\$\s?(\d[\d,]*\.?\d*)", txt):
+                        for amt in re.findall(r"(?<!R)\$\s?(\d[\d,]*\.?\d*)", txt):  # not the $ of R$ (BRL)
                             err(f"USD price on a page whose territory currency is {cur}", u, f"${amt} in {txt.strip()[:50]!r}")
                 if cur != "USD" and rule.get("symbol") != "$":
                     pg = pages.get(SITE + u)
                     vis = " ".join(pg.text) if pg else ""
                     # Body text also carries competitor prices (comparison tables), which can equal our own
                     # USD amounts, so outside the pills and plan cards a dollar amount is only a WARN.
-                    for amt in sorted(set(re.findall(r"\$\s?(\d[\d,]*\.\d\d)\b", vis))):
+                    for amt in sorted(set(re.findall(r"(?<!R)\$\s?(\d[\d,]*\.\d\d)\b", vis))):
                         own = f"{float(amt.replace(',', '')):.2f}" in usd
                         warn("USD amount on a translated app page (untranslated own price or competitor price?)", u,
                              "$" + amt + (" (equals this app's own USD price)" if own else ""))

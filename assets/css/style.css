@@ -774,7 +774,7 @@ a.card:hover, .card-app:hover {
 }
 .series-tabs {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 8px;
   margin: clamp(20px, 3.4vh, 34px) 0 0;
   padding: 0;
@@ -868,10 +868,14 @@ a.card:hover, .card-app:hover {
 @media (max-width: 860px) { .sheet { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 @media (max-width: 640px) {
   .sheet { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
-  .series-tabs { grid-template-columns: 1fr 1fr; }
+  .series-tabs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .sheet-bar { flex-wrap: wrap; }
   .sheet-bar .btn { width: 100%; }
   .stamp__name { font-size: 1.05rem; }
+}
+/* Long one-word labels (Planejamento, Herramientas, Pianificazione) keep their count inside the tab on 320 px phones. */
+@media (max-width: 360px) {
+  .series-tabs a, .series-tabs button { padding-inline: 8px; gap: 6px; font-size: 0.78rem; }
 }
 
 /* ---------- HOME: series lists (the sheet's catalogue, below) ---------- */
