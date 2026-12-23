@@ -327,7 +327,7 @@
      "q": "Was ist Chessful?"
     },
     {
-     "a": "Ja, als PGN-Datei. Exportiere deine Partien von Chess.com oder Lichess und öffne die Datei in Chessful über Dateien, iCloud Drive oder AirDrop, oder füge den PGN-Text ein. Ein Import nimmt bis zu 2.000 Partien auf, markiert Duplikate und lässt dich wählen, mit welcher Farbe du gespielt hast. Chessful verbindet sich mit keiner der beiden Seiten und lädt keine Partien über deinen Benutzernamen. Importieren ist unbegrenzt; die Analyse importierter Partien zählt zu den 2 kostenlosen Analysen pro Tag.",
+     "a": "Ja, per Benutzername oder als PGN-Datei. Gib unter Einstellungen → Import deinen Chess.com- oder Lichess-Benutzernamen ein, und Chessful ruft beim Öffnen deine neuen öffentlichen Partien ab; der Benutzername geht nur an diese Seite, und ein Passwort gibst du dabei nie ein. Beim ersten Mal kommen deine 50 neuesten Partien; ältere exportierst du als PGN-Datei und öffnest sie über Dateien, iCloud Drive oder AirDrop, oder du fügst den PGN-Text ein. Ein PGN-Import nimmt bis zu 2.000 Partien auf, markiert Duplikate und lässt dich wählen, mit welcher Farbe du gespielt hast. Für den Import gibt es kein Tageslimit; die Analyse importierter Partien zählt zu den 2 kostenlosen Analysen pro Tag.",
      "q": "Kann ich meine Partien von Chess.com oder Lichess importieren?"
     },
     {
@@ -339,7 +339,7 @@
      "q": "Hat Chessful Schachaufgaben?"
     },
     {
-     "a": "Chess.com und Lichess sind Online-Plattformen, auf denen du gegen andere Menschen spielst. Chessful ist eine Trainings-App: Du spielst gegen die 40 eingebauten Gegner oder importierst deine Partien von beiden Seiten als PGN, Stockfish analysiert sie auf deinem Gerät, jeder Fehler wird in Worten erklärt, und dein Training entsteht aus genau diesen Fehlern. Ein Konto gibt es nicht. Online-Partien hat Chessful nicht, du kannst also dein Konto bei Chess.com oder Lichess für Partien gegen Menschen behalten und diese Partien mit Chessful auswerten.",
+     "a": "Chess.com und Lichess sind Online-Plattformen, auf denen du gegen andere Menschen spielst. Chessful ist eine Trainings-App: Du spielst gegen die 40 eingebauten Gegner oder importierst deine Partien von beiden Seiten, Stockfish analysiert sie auf deinem Gerät, jeder Fehler wird in Worten erklärt, und dein Training entsteht aus genau diesen Fehlern. Ein Konto gibt es nicht. Online-Partien hat Chessful nicht, du kannst also dein Konto bei Chess.com oder Lichess für Partien gegen Menschen behalten und diese Partien mit Chessful auswerten.",
      "q": "Was unterscheidet Chessful von Chess.com oder Lichess?"
     },
     {
@@ -351,15 +351,15 @@
      "q": "Was unterscheidet Chessful von Chessis?"
     },
     {
-     "a": "Ja, für alles, was mit Schach zu tun hat. Spielen, Stockfish-Analyse, Lektionen, die Aufgabensammlung, Endspiele und Eröffnungen laufen mit Inhalten und einer Engine, die in der App enthalten sind. Pro kaufen oder wiederherstellen, Preise laden und Game Center brauchen eine Verbindung.",
+     "a": "Ja, für alles, was mit Schach zu tun hat. Spielen, Stockfish-Analyse, Lektionen, die Aufgabensammlung, Endspiele und Eröffnungen laufen mit Inhalten und einer Engine, die in der App enthalten sind. Pro kaufen oder wiederherstellen, Preise laden, Game Center, die iCloud-Synchronisierung und das Abrufen von Partien per Benutzername brauchen eine Verbindung.",
      "q": "Funktioniert Chessful offline?"
     },
     {
-     "a": "Stockfish mit NNUE, fest in die App eingebaut. Die Engine läuft auf deinem iPhone, iPad oder Mac. Der Spielbericht bewertet jeden Zug deiner Partie, und im Endspieltrainer spielt Stockfish in voller Stärke gegen dich. Chessful erklärt dann jeden Fehler in klaren Worten.",
+     "a": "Stockfish mit NNUE, fest in die App eingebaut. Die Engine läuft auf deinem iPhone, iPad oder Mac. Der Spielbericht bewertet jeden Zug deiner Partie, und im Endspieltrainer spielt Stockfish in voller Stärke gegen dich. Hat Lichess eine importierte Partie schon analysiert, übernimmt Chessful diese Bewertungen und prüft deine zweifelhaften Züge auf deinem Gerät. Chessful erklärt dann jeden Fehler in klaren Worten.",
      "q": "Welche Schach-Engine nutzt Chessful?"
     },
     {
-     "a": "Chessful lädst du kostenlos, mit täglichen Limits: 2 Partieanalysen, 3 Aufgaben und 2 Coach-Hinweise pro Tag, die ersten 10 Gegner und das erste Endspiel jeder Kategorie. Alle 156 Lektionen, jede Fehlererklärung, der PGN-Import und die Fortschrittsanzeige sind kostenlos. Pro hebt die täglichen Limits auf und schaltet alle 40 Gegner, alle 96 Endspiele, das komplette Eröffnungsrepertoire mit Variantentraining sowie Wochenvergleich und Schwächentrends frei. Pro kostet {P_MONTHLY}/Monat oder {P_YEARLY}/Jahr oder {P_LIFETIME} einmalig für lebenslangen Zugang. Beide Abos kannst du zuerst {TRIAL}. Die Familienfreigabe ist enthalten. Die Preise gelten für den deutschen App Store. In anderen Ländern zeigt der App Store beim Kauf die Preise in deiner Landeswährung.",
+     "a": "Chessful lädst du kostenlos, mit täglichen Limits: 2 Partieanalysen, 3 Aufgaben und 2 Coach-Hinweise pro Tag, die ersten 10 Gegner und das erste Endspiel jeder Kategorie. Alle 156 Lektionen, jede Fehlererklärung, der Partieimport, die iCloud-Synchronisierung und die Fortschrittsanzeige sind kostenlos. Pro hebt die täglichen Limits auf und schaltet alle 40 Gegner, alle 96 Endspiele, das komplette Eröffnungsrepertoire mit Variantentraining sowie Wochenvergleich und Schwächentrends frei. Pro kostet {P_MONTHLY}/Monat oder {P_YEARLY}/Jahr oder {P_LIFETIME} einmalig für lebenslangen Zugang. Beide Abos kannst du zuerst {TRIAL}. Die Familienfreigabe ist enthalten. Die Preise gelten für den deutschen App Store. In anderen Ländern zeigt der App Store beim Kauf die Preise in deiner Landeswährung.",
      "q": "Ist Chessful kostenlos, und was kostet Chessful Pro?"
     },
     {
@@ -367,15 +367,15 @@
      "q": "Zeigt Chessful, ob ich besser werde?"
     },
     {
-     "a": "Nein. Es gibt keine Registrierung und kein Chessful-Konto. Deine Partien, Analysen und dein Trainingsverlauf werden auf deinem Gerät gespeichert. Game Center ist optional, und Käufe laufen über deinen Apple Account.",
+     "a": "Nein. Es gibt keine Registrierung und kein Chessful-Konto. Deine Partien, Analysen und dein Trainingsverlauf werden auf deinen Geräten gespeichert und, wenn du bei iCloud angemeldet bist, in deiner eigenen privaten iCloud-Datenbank. Game Center ist optional, und Käufe laufen über deinen Apple Account.",
      "q": "Brauche ich für Chessful ein Konto?"
     },
     {
-     "a": "Nein. Jedes Gerät speichert seine eigenen Partien und seinen eigenen Fortschritt, eine iCloud-Synchronisierung hat Chessful nicht. Dein Pro-Kauf gilt aber überall: Universal Purchase deckt iPhone, iPad und Mac ab, und „Käufe wiederherstellen“ holt ihn auf jedes Gerät zurück, das mit demselben Apple Account angemeldet ist.",
+     "a": "Ja, über deine eigene iCloud und kostenlos. Deine Partien, Analysen, Aufgaben, dein Training und dein Fortschritt werden zwischen den iPhones, iPads und Macs synchronisiert, die mit demselben iCloud-Account angemeldet sind, und eine nicht beendete Partie kannst du auf einem anderen Gerät fortsetzen. Den Status der Synchronisierung siehst du unter Einstellungen → Daten & Datenschutz. Deine Wahl von Brett und Figuren und die kostenlosen Tageslimits gelten für jedes Gerät einzeln. Auch dein Pro-Kauf gilt überall: Universal Purchase deckt iPhone, iPad und Mac ab, und „Käufe wiederherstellen“ holt ihn auf jedes Gerät zurück, das mit demselben Apple Account angemeldet ist.",
      "q": "Werden meine Partien zwischen iPhone, iPad und Mac synchronisiert?"
     },
     {
-     "a": "Nicht zum Spielen gegen Menschen. Chessful hat keine Online-Partien, kein Matchmaking und keine Bedenkzeit; jede Partie läuft gegen die eingebauten Gegner. Die App ist zum Auswerten und Trainieren da: Importier deine Partien von Chess.com oder Lichess als PGN, lies zu jedem Fehler die Erklärung und übe genau diese Stellen.",
+     "a": "Nicht zum Spielen gegen Menschen. Chessful hat keine Online-Partien, kein Matchmaking und keine Bedenkzeit; jede Partie läuft gegen die eingebauten Gegner. Die App ist zum Auswerten und Trainieren da: Importier deine Partien von Chess.com oder Lichess, lies zu jedem Fehler die Erklärung und übe genau diese Stellen.",
      "q": "Ersetzt Chessful Chess.com oder Lichess?"
     },
     {
@@ -383,7 +383,7 @@
      "q": "Gibt es Chessful für die Apple Watch oder die Apple Vision Pro?"
     },
     {
-     "a": "Ja, kostenlos. Unter Einstellungen → Brettdesign gibt es sieben Bretter, von Walnuss & Ahorn und Marmor bis Club-Vinyl und Parkstein, und die Wahl gilt für das 2D- und das 3D-Brett. Unter Einstellungen → Figurenstil wählst du einen von vier Sätzen für das 2D-Brett: Staunton, Flach, Modernes Holz oder Gedrechseltes Holz. Ist das 3D-Brett an, bietet Einstellungen → 3D-Figurenstil sieben Sätze: Staunton, Marmor & Onyx, Vereinsturnier, Geometrisch modern, Glas, Messing & Zinn und Spielzeug. Zwischen 2D- und 3D-Brett wechselst du ebenfalls in den Einstellungen.",
+     "a": "Ja, kostenlos. Unter Einstellungen → Brettdesign gibt es neun Bretter, von Walnuss & Ahorn und Marmor bis zu den schlichten Brettern Grün & Creme und Braun & Sand, und die Wahl gilt für das 2D- und das 3D-Brett. Unter Einstellungen → Figurenstil wählst du einen von fünf Sätzen für das 2D-Brett: Staunton, Flach, Klassisch, Modernes Holz oder Gedrechseltes Holz. Ist das 3D-Brett an, bietet Einstellungen → 3D-Figurenstil sieben Sätze: Staunton, Marmor & Onyx, Vereinsturnier, Geometrisch modern, Glas, Messing & Zinn und Spielzeug. Zwischen 2D- und 3D-Brett wechselst du ebenfalls in den Einstellungen.",
      "q": "Kann ich in Chessful Brett und Figuren ändern?"
     },
     {
@@ -2211,7 +2211,7 @@
      "q": "¿Qué es Chessful?"
     },
     {
-     "a": "Importando archivos PGN. Exporta tus partidas desde Chess.com o Lichess y abre el archivo en Chessful desde la app Archivos, iCloud Drive o AirDrop, o pega el texto PGN. Una importación admite hasta 2.000 partidas, avisa de los duplicados y te deja elegir con qué bando jugaste. Chessful no se conecta a ninguna de las dos webs ni descarga partidas a partir de un nombre de usuario. Importar no tiene límite; analizar las partidas importadas cuenta para los 2 análisis gratis al día.",
+     "a": "Impórtalas por nombre de usuario o en archivos PGN. Escribe tu nombre de usuario de Chess.com o Lichess en Ajustes > Importar y Chessful obtiene tus nuevas partidas públicas cuando abres la app; el nombre se envía solo a ese sitio, y nunca tienes que dar tu contraseña. La primera comprobación trae tus 50 partidas más recientes; para las anteriores, exporta un archivo PGN y ábrelo desde la app Archivos, iCloud Drive o AirDrop, o pega el texto PGN. Una importación PGN admite hasta 2.000 partidas, avisa de los duplicados y te deja elegir con qué bando jugaste. Importar no tiene límite diario; analizar las partidas importadas cuenta para los 2 análisis gratis al día.",
      "q": "¿Cómo analizo mis partidas de Chess.com o Lichess en Chessful?"
     },
     {
@@ -2223,7 +2223,7 @@
      "q": "¿Tiene Chessful problemas de ajedrez?"
     },
     {
-     "a": "Chess.com y Lichess son plataformas en línea pensadas para jugar contra otras personas. Chessful es una app de entrenamiento: juegas contra sus 40 rivales integrados o importas tus partidas de cualquiera de las dos webs en PGN, Stockfish las analiza en tu dispositivo, cada error se explica con palabras y tu entrenamiento se construye con esos errores. No hay cuenta. Chessful no tiene juego en línea, así que puedes conservar tu cuenta de Chess.com o Lichess para jugar contra personas y usar Chessful para revisar esas partidas.",
+     "a": "Chess.com y Lichess son plataformas en línea pensadas para jugar contra otras personas. Chessful es una app de entrenamiento: juegas contra sus 40 rivales integrados o importas tus partidas de cualquiera de las dos webs, Stockfish las analiza en tu dispositivo, cada error se explica con palabras y tu entrenamiento se construye con esos errores. No hay cuenta. Chessful no tiene juego en línea, así que puedes conservar tu cuenta de Chess.com o Lichess para jugar contra personas y usar Chessful para revisar esas partidas.",
      "q": "¿En qué se diferencia Chessful de Chess.com o Lichess?"
     },
     {
@@ -2235,15 +2235,15 @@
      "q": "¿En qué se diferencia Chessful de Chessis?"
     },
     {
-     "a": "Sí, en todo lo que tiene que ver con el ajedrez. Jugar, el análisis con Stockfish, las lecciones, la biblioteca de problemas, los finales y las aperturas funcionan con contenido y un motor integrados en la app. Comprar o restaurar Pro, cargar los precios y Game Center necesitan conexión.",
+     "a": "Sí, en todo lo que tiene que ver con el ajedrez. Jugar, el análisis con Stockfish, las lecciones, la biblioteca de problemas, los finales y las aperturas funcionan con contenido y un motor integrados en la app. Comprar o restaurar Pro, cargar los precios, Game Center, la sincronización con iCloud y obtener partidas por nombre de usuario necesitan conexión.",
      "q": "¿Funciona Chessful sin conexión?"
     },
     {
-     "a": "Stockfish, con NNUE, integrado en la app. Funciona en tu iPhone, tu iPad o tu Mac. La revisión de partida evalúa cada jugada de tu partida, y el entrenador de finales usa Stockfish a plena potencia como rival. Después, Chessful explica cada error en lenguaje claro.",
+     "a": "Stockfish, con NNUE, integrado en la app. Funciona en tu iPhone, tu iPad o tu Mac. La revisión de partida evalúa cada jugada de tu partida, y el entrenador de finales usa Stockfish a plena potencia como rival. Si Lichess ya ha analizado una partida que importas, Chessful reutiliza esas evaluaciones y comprueba tus jugadas dudosas en tu dispositivo. Después, Chessful explica cada error en lenguaje claro.",
      "q": "¿Qué motor de ajedrez usa Chessful?"
     },
     {
-     "a": "Chessful se descarga gratis, con límites diarios: 2 análisis de partidas, 3 problemas y 2 pistas del entrenador al día, los 10 primeros rivales y el primer final de cada categoría. Las 156 lecciones, todas las explicaciones de errores, la importación PGN y el seguimiento del progreso son gratis. Pro quita los límites diarios y desbloquea los 40 rivales, los 96 finales, el repertorio de aperturas completo con ejercicios de líneas, y la comparación semanal y las tendencias de debilidades. Cuesta {P_MONTHLY}/mes o {P_YEARLY}/año, con {TRIAL} en ambos, o {P_LIFETIME} de una sola vez para tener acceso de por vida. En familia está incluido. Los precios son los del App Store de España. En otros países, el App Store muestra en la compra el precio en tu moneda.",
+     "a": "Chessful se descarga gratis, con límites diarios: 2 análisis de partidas, 3 problemas y 2 pistas del entrenador al día, los 10 primeros rivales y el primer final de cada categoría. Las 156 lecciones, todas las explicaciones de errores, la importación de partidas, la sincronización con iCloud y el seguimiento del progreso son gratis. Pro quita los límites diarios y desbloquea los 40 rivales, los 96 finales, el repertorio de aperturas completo con ejercicios de líneas, y la comparación semanal y las tendencias de debilidades. Cuesta {P_MONTHLY}/mes o {P_YEARLY}/año, con {TRIAL} en ambos, o {P_LIFETIME} de una sola vez para tener acceso de por vida. En familia está incluido. Los precios son los del App Store de España. En otros países, el App Store muestra en la compra el precio en tu moneda.",
      "q": "¿Es gratis Chessful? ¿Cuánto cuesta Chessful Pro?"
     },
     {
@@ -2251,15 +2251,15 @@
      "q": "¿Sigue Chessful mi progreso?"
     },
     {
-     "a": "No. No hay registro ni cuenta de Chessful. Tus partidas, análisis e historial de entrenamiento se guardan en tu dispositivo. Game Center es opcional, y las compras pasan por tu cuenta de Apple.",
+     "a": "No. No hay registro ni cuenta de Chessful. Tus partidas, análisis e historial de entrenamiento se guardan en tus dispositivos y, si tienes la sesión iniciada en iCloud, en tu propia base de datos privada de iCloud. Game Center es opcional, y las compras pasan por tu cuenta de Apple.",
      "q": "¿Hace falta una cuenta para usar Chessful?"
     },
     {
-     "a": "No. Cada dispositivo guarda sus propias partidas y su propio progreso, y Chessful no tiene sincronización con iCloud. Lo que sí te acompaña es la compra de Pro: una sola compra cubre iPhone, iPad y Mac, y «Restaurar compras» la recupera en cualquier dispositivo con la misma cuenta de Apple.",
+     "a": "Sí, mediante tu propio iCloud y sin coste. Tus partidas, análisis, problemas, entrenamiento y progreso se sincronizan entre el iPhone, iPad y Mac con la sesión iniciada en la misma cuenta de iCloud, y puedes continuar una partida sin terminar en otro dispositivo. Ajustes > Datos y Privacidad muestra el estado de la sincronización. El tablero y las piezas que elijas y los límites diarios del plan gratis van por separado en cada dispositivo. La compra de Pro también te acompaña: una sola compra cubre iPhone, iPad y Mac, y «Restaurar compras» la recupera en cualquier dispositivo con la misma cuenta de Apple.",
      "q": "¿Se sincronizan mis partidas entre iPhone, iPad y Mac?"
     },
     {
-     "a": "No para jugar contra personas. Chessful no tiene juego en línea, emparejamiento ni reloj; cada partida es contra sus rivales integrados. Sirve para revisar y entrenar: importa tus partidas de Chess.com o Lichess en PGN, lee la explicación de cada error y practica esas posiciones.",
+     "a": "No para jugar contra personas. Chessful no tiene juego en línea, emparejamiento ni reloj; cada partida es contra sus rivales integrados. Sirve para revisar y entrenar: importa tus partidas de Chess.com o Lichess, lee la explicación de cada error y practica esas posiciones.",
      "q": "¿Sustituye Chessful a Chess.com o Lichess?"
     },
     {
@@ -2267,7 +2267,7 @@
      "q": "¿Funciona Chessful en el Apple Watch o en las Apple Vision Pro?"
     },
     {
-     "a": "Sí, y es gratis. Ajustes > Estilo del tablero ofrece siete tableros, de Nogal y arce y Mármol a Vinilo de club y Piedra de parque, y la elección vale tanto para el tablero 2D como para el 3D. Ajustes > Estilo de piezas ofrece cuatro juegos para el tablero 2D: Staunton, Plano, Madera moderna y Madera torneada. Con el tablero 3D activado, Ajustes > Estilo de piezas 3D ofrece siete: Staunton, Mármol y ónix, Torneo de club, Geométrico moderno, Vidrio, Latón y peltre y Juguete. También se cambia entre el tablero 2D y el 3D en Ajustes.",
+     "a": "Sí, y es gratis. Ajustes > Estilo del tablero ofrece nueve tableros, desde Mármol y «Nogal y arce» hasta los sencillos «Verde y crema» y «Marrón y beige», y la elección vale tanto para el tablero 2D como para el 3D. Ajustes > Estilo de piezas ofrece cinco juegos para el tablero 2D: Staunton, Plano, Clásico, Madera moderna y Madera torneada. Con el tablero 3D activado, Ajustes > Estilo de piezas 3D ofrece siete: Staunton, Mármol y ónix, Torneo de club, Geométrico moderno, Vidrio, Latón y peltre y Juguete. También se cambia entre el tablero 2D y el 3D en Ajustes.",
      "q": "¿Se pueden cambiar el tablero y las piezas en Chessful?"
     },
     {
@@ -4071,8 +4071,8 @@
      "q": "¿Qué es Chessful?"
     },
     {
-     "a": "Sí, en archivos PGN. Exporta tus partidas de Chess.com o Lichess y abre el archivo en Chessful desde Archivos, iCloud Drive o AirDrop, o pega el texto PGN. Cada importación admite hasta 2,000 partidas, avisa si hay duplicadas y te deja elegir de qué lado jugaste. Chessful no se conecta a ninguno de los dos sitios ni busca partidas por nombre de usuario. Importar no tiene límite; analizar las partidas importadas cuenta para los 2 análisis gratis del día.",
-     "q": "¿Puedo analizar partidas exportadas de Chess.com o Lichess?"
+     "a": "Sí, por nombre de usuario o en archivos PGN. Ingresa tu nombre de usuario de Chess.com o Lichess en Ajustes > Importar y Chessful obtiene tus nuevas partidas públicas cuando abres la app; el nombre se envía solo a ese sitio, y nunca tienes que dar tu contraseña. La primera revisión trae tus 50 partidas más recientes; para las anteriores, exporta un archivo PGN y ábrelo desde Archivos, iCloud Drive o AirDrop, o pega el texto PGN. Cada importación en PGN admite hasta 2,000 partidas, avisa si hay duplicadas y te deja elegir de qué lado jugaste. Importar no tiene límite diario; analizar las partidas importadas cuenta para los 2 análisis gratis del día.",
+     "q": "¿Puedo importar y analizar mis partidas de Chess.com o Lichess?"
     },
     {
      "a": "Sí. La pestaña Aprender tiene 156 lecciones gratis en siete secciones: empieza por el tablero y el movimiento de las piezas, y sigue con mates, táctica, aperturas, finales, cómo pensar y estrategia. Si en “Nivel de entrenamiento” eliges “Apenas estoy aprendiendo las reglas”, los errores se explican para ese nivel. Si ya sabes las reglas, puedes pasar directo a jugar y analizar partidas.",
@@ -4083,7 +4083,7 @@
      "q": "¿Chessful tiene problemas de ajedrez?"
     },
     {
-     "a": "Chess.com y Lichess son plataformas en línea hechas para jugar contra otras personas. Chessful es una app de entrenamiento: juegas contra los 40 rivales de la app o importas en PGN tus partidas de cualquiera de los dos sitios, Stockfish las analiza en tu dispositivo, cada error se explica con palabras y tu entrenamiento se arma con esos errores. No necesitas cuenta. Chessful no tiene modo en línea, así que puedes conservar tu cuenta de Chess.com o Lichess para jugar contra personas y usar Chessful para revisar esas partidas.",
+     "a": "Chess.com y Lichess son plataformas en línea hechas para jugar contra otras personas. Chessful es una app de entrenamiento: juegas contra los 40 rivales de la app o importas tus partidas de cualquiera de los dos sitios, Stockfish las analiza en tu dispositivo, cada error se explica con palabras y tu entrenamiento se arma con esos errores. No necesitas cuenta. Chessful no tiene modo en línea, así que puedes conservar tu cuenta de Chess.com o Lichess para jugar contra personas y usar Chessful para revisar esas partidas.",
      "q": "¿En qué se diferencia Chessful de Chess.com o Lichess?"
     },
     {
@@ -4095,15 +4095,15 @@
      "q": "¿En qué se diferencia Chessful de Chessis?"
     },
     {
-     "a": "Sí, para todo lo que haces con el ajedrez. Las partidas, el análisis con Stockfish, las lecciones, la biblioteca de problemas, los finales y las aperturas usan el contenido y el motor que vienen en la app. Solo necesitas conexión para comprar o restaurar Pro, cargar los precios y usar Game Center.",
+     "a": "Sí, para todo lo que haces con el ajedrez. Las partidas, el análisis con Stockfish, las lecciones, la biblioteca de problemas, los finales y las aperturas usan el contenido y el motor que vienen en la app. Solo necesitas conexión para comprar o restaurar Pro, cargar los precios, usar Game Center, sincronizar con iCloud y obtener partidas por nombre de usuario.",
      "q": "¿Chessful funciona sin internet?"
     },
     {
-     "a": "Stockfish, con NNUE, integrado en la app. Corre en tu iPhone, iPad o Mac. La revisión evalúa cada jugada de tu partida, y en el entrenador de finales Stockfish es tu rival, a su máxima fuerza. Después, Chessful explica cada error con palabras sencillas.",
+     "a": "Stockfish, con NNUE, integrado en la app. Corre en tu iPhone, iPad o Mac. La revisión evalúa cada jugada de tu partida, y en el entrenador de finales Stockfish es tu rival, a su máxima fuerza. Si Lichess ya analizó una partida que importas, Chessful reutiliza esas evaluaciones y revisa tus jugadas dudosas en tu dispositivo. Después, Chessful explica cada error con palabras sencillas.",
      "q": "¿Qué motor de ajedrez usa Chessful?"
     },
     {
-     "a": "Chessful se descarga gratis y tiene límites diarios: 2 análisis de partida, 3 problemas y 2 pistas del entrenador al día, los primeros 10 rivales y el primer final de cada categoría. Las 156 lecciones, la explicación de todos los errores, la importación de PGN y el seguimiento de tu progreso son gratis. Pro quita los límites diarios y desbloquea los 40 rivales, los 96 finales, el repertorio de aperturas completo con práctica de líneas, “Comparación semanal” y “Tendencias de debilidades”. Cuesta {P_MONTHLY} al mes o {P_YEARLY} al año, en ambos casos con {TRIAL}, o {P_LIFETIME} en un solo pago por el acceso de por vida. Incluye Compartir en familia. Precios del App Store de México, en pesos mexicanos. En otros países, el App Store muestra tu moneda local al pagar.",
+     "a": "Chessful se descarga gratis y tiene límites diarios: 2 análisis de partida, 3 problemas y 2 pistas del entrenador al día, los primeros 10 rivales y el primer final de cada categoría. Las 156 lecciones, la explicación de todos los errores, la importación de partidas, la sincronización con iCloud y el seguimiento de tu progreso son gratis. Pro quita los límites diarios y desbloquea los 40 rivales, los 96 finales, el repertorio de aperturas completo con práctica de líneas, “Comparación semanal” y “Tendencias de debilidades”. Cuesta {P_MONTHLY} al mes o {P_YEARLY} al año, en ambos casos con {TRIAL}, o {P_LIFETIME} en un solo pago por el acceso de por vida. Incluye Compartir en familia. Precios del App Store de México, en pesos mexicanos. En otros países, el App Store muestra tu moneda local al pagar.",
      "q": "¿Chessful es gratis? ¿Cuánto cuesta Chessful Pro?"
     },
     {
@@ -4111,15 +4111,15 @@
      "q": "¿Chessful me muestra cuánto mejoro?"
     },
     {
-     "a": "No. No hay registro ni cuenta de Chessful. Tus partidas, análisis e historial de entrenamiento se guardan en tu dispositivo. Game Center es opcional, y las compras se hacen con tu cuenta de Apple.",
+     "a": "No. No hay registro ni cuenta de Chessful. Tus partidas, análisis e historial de entrenamiento se guardan en tus dispositivos y, si tienes la sesión iniciada en iCloud, en tu propia base de datos privada de iCloud. Game Center es opcional, y las compras se hacen con tu cuenta de Apple.",
      "q": "¿Necesito una cuenta para usar Chessful?"
     },
     {
-     "a": "No. Cada dispositivo guarda sus propias partidas y su progreso, y Chessful no tiene sincronización con iCloud. La compra de Pro sí se comparte: una sola compra cubre iPhone, iPad y Mac, y con “Restaurar compras” la recuperas en cualquier dispositivo que use la misma cuenta de Apple.",
+     "a": "Sí, con tu propio iCloud y sin costo. Tus partidas, análisis, problemas, entrenamiento y progreso se sincronizan entre el iPhone, iPad y Mac con la sesión iniciada en la misma cuenta de iCloud, y puedes continuar una partida sin terminar en otro dispositivo. En Ajustes > Datos y Privacidad ves el estado de la sincronización. El tablero y las piezas que elijas y los límites diarios de la versión gratis se llevan por separado en cada dispositivo. La compra de Pro también te acompaña: una sola compra cubre iPhone, iPad y Mac, y con “Restaurar compras” la recuperas en cualquier dispositivo que use la misma cuenta de Apple.",
      "q": "¿Mis partidas se sincronizan entre iPhone, iPad y Mac?"
     },
     {
-     "a": "No para jugar contra personas. Chessful no tiene modo en línea, emparejamiento ni reloj; todas las partidas son contra los rivales de la app. Sirve para revisar y entrenar: importa en PGN tus partidas de Chess.com o Lichess, ve la explicación de cada error y practica con ellos.",
+     "a": "No para jugar contra personas. Chessful no tiene modo en línea, emparejamiento ni reloj; todas las partidas son contra los rivales de la app. Sirve para revisar y entrenar: importa tus partidas de Chess.com o Lichess, ve la explicación de cada error y practica con ellos.",
      "q": "¿Chessful reemplaza a Chess.com o Lichess?"
     },
     {
@@ -4127,7 +4127,7 @@
      "q": "¿Chessful funciona en Apple Watch o Apple Vision Pro?"
     },
     {
-     "a": "Sí, gratis. En Ajustes > “Estilo del tablero” hay siete tableros, desde Nogal y maple y Mármol hasta Vinilo de club y Piedra de parque, y el que elijas se aplica tanto al tablero 2D como al 3D. En Ajustes > “Estilo de piezas” hay cuatro juegos para el tablero 2D: Staunton, Plano, Madera moderna y Madera torneada. Con el tablero 3D activado, en Ajustes > “Estilo de piezas 3D” hay siete: Staunton, Mármol y ónix, Torneo de club, Geométrico moderno, Vidrio, Latón y peltre y Juguete. En Ajustes también cambias entre el tablero 2D y el 3D.",
+     "a": "Sí, gratis. En Ajustes > “Estilo del tablero” hay nueve tableros, desde Mármol y “Nogal y maple” hasta los sencillos “Verde y crema” y “Café y beige”, y el que elijas se aplica tanto al tablero 2D como al 3D. En Ajustes > “Estilo de piezas” hay cinco juegos para el tablero 2D: Staunton, Plano, Clásico, Madera moderna y Madera torneada. Con el tablero 3D activado, en Ajustes > “Estilo de piezas 3D” hay siete: Staunton, Mármol y ónix, Torneo de club, Geométrico moderno, Vidrio, Latón y peltre y Juguete. En Ajustes también cambias entre el tablero 2D y el 3D.",
      "q": "¿Puedo cambiar el tablero y las piezas en Chessful?"
     },
     {
@@ -5939,7 +5939,7 @@
      "q": "Qu’est-ce que Chessful ?"
     },
     {
-     "a": "En important des fichiers PGN. Exportez vos parties depuis Chess.com ou Lichess, puis ouvrez le fichier dans Chessful depuis Fichiers, iCloud Drive ou AirDrop, ou collez le texte PGN. Un import accepte jusqu’à 2 000 parties, signale les doublons et vous laisse choisir le camp que vous avez joué. Chessful ne se connecte à aucun des deux sites et ne récupère pas de parties à partir d’un nom d’utilisateur. L’import est illimité ; l’analyse des parties importées compte dans les 2 analyses gratuites par jour.",
+     "a": "Oui, par nom d’utilisateur ou en fichiers PGN. Saisissez votre nom d’utilisateur Chess.com ou Lichess dans Réglages → Importation, et Chessful récupère vos nouvelles parties publiques à son ouverture ; le nom d’utilisateur n’est envoyé qu’à ce site, et vous ne donnez jamais de mot de passe. La première fois, Chessful récupère vos 50 parties les plus récentes ; pour les plus anciennes, exportez un fichier PGN et ouvrez-le depuis Fichiers, iCloud Drive ou AirDrop, ou collez le texte PGN. Un import PGN accepte jusqu’à 2 000 parties, signale les doublons et vous laisse choisir le camp que vous avez joué. L’import n’a pas de limite quotidienne ; l’analyse des parties importées compte dans les 2 analyses gratuites par jour.",
      "q": "Comment analyser mes parties Chess.com ou Lichess dans Chessful ?"
     },
     {
@@ -5951,7 +5951,7 @@
      "q": "Chessful propose-t-elle des puzzles d’échecs ?"
     },
     {
-     "a": "Chess.com et Lichess sont des plateformes en ligne construites autour du jeu contre d’autres personnes. Chessful est une app d’entraînement : vous jouez contre ses 40 adversaires intégrés ou vous importez vos parties de l’un des deux sites en PGN, Stockfish les analyse sur votre appareil, chaque erreur est expliquée avec des mots, et votre entraînement est construit à partir de ces erreurs. Il n’y a aucun compte. Chessful n’a pas de jeu en ligne : gardez donc votre compte Chess.com ou Lichess pour jouer contre des personnes et utilisez Chessful pour revoir ces parties.",
+     "a": "Chess.com et Lichess sont des plateformes en ligne construites autour du jeu contre d’autres personnes. Chessful est une app d’entraînement : vous jouez contre ses 40 adversaires intégrés ou vous importez vos parties de l’un des deux sites, Stockfish les analyse sur votre appareil, chaque erreur est expliquée avec des mots, et votre entraînement est construit à partir de ces erreurs. Il n’y a aucun compte. Chessful n’a pas de jeu en ligne : gardez donc votre compte Chess.com ou Lichess pour jouer contre des personnes et utilisez Chessful pour revoir ces parties.",
      "q": "En quoi Chessful diffère-t-elle de Chess.com ou de Lichess ?"
     },
     {
@@ -5963,15 +5963,15 @@
      "q": "En quoi Chessful diffère-t-elle de Chessis ?"
     },
     {
-     "a": "Oui, pour tout ce qui touche aux échecs. Jouer, l’analyse Stockfish, les leçons, la bibliothèque de puzzles, les finales et les ouvertures reposent sur du contenu et un moteur intégrés à l’app. Acheter ou restaurer Pro, charger les prix et Game Center demandent une connexion.",
+     "a": "Oui, pour tout ce qui touche aux échecs. Jouer, l’analyse Stockfish, les leçons, la bibliothèque de puzzles, les finales et les ouvertures reposent sur du contenu et un moteur intégrés à l’app. Acheter ou restaurer Pro, charger les prix, Game Center, la synchronisation iCloud et la récupération de parties par nom d’utilisateur demandent une connexion.",
      "q": "Chessful fonctionne-t-elle hors ligne ?"
     },
     {
-     "a": "Stockfish, avec NNUE, intégré à l’app. Il tourne sur votre iPhone, votre iPad ou votre Mac. La revue de partie évalue chaque coup de votre partie, et l’entraîneur de finales utilise Stockfish à pleine puissance comme adversaire. Chessful explique ensuite chaque erreur en langage clair.",
+     "a": "Stockfish, avec NNUE, intégré à l’app. Il tourne sur votre iPhone, votre iPad ou votre Mac. La revue de partie évalue chaque coup de votre partie, et l’entraîneur de finales utilise Stockfish à pleine puissance comme adversaire. Si Lichess a déjà analysé une partie que vous importez, Chessful reprend ces évaluations et vérifie vos coups douteux sur votre appareil. Chessful explique ensuite chaque erreur en langage clair.",
      "q": "Quel moteur d’échecs Chessful utilise-t-elle ?"
     },
     {
-     "a": "Chessful se télécharge gratuitement, avec des limites quotidiennes : 2 analyses de parties, 3 puzzles et 2 indices du coach par jour, les 10 premiers adversaires et la première finale de chaque catégorie. Les 156 leçons, toutes les explications d’erreurs, l’import PGN et le suivi des progrès sont gratuits. Pro supprime les limites quotidiennes et débloque les 40 adversaires, les 96 finales, le répertoire d’ouvertures complet avec exercices sur les lignes, ainsi que la comparaison hebdomadaire et les tendances des faiblesses. Il coûte {P_MONTHLY}/mois ou {P_YEARLY}/an, chacun avec {TRIAL}, ou {P_LIFETIME} en achat unique pour un accès à vie. Le partage familial est inclus. Les prix indiqués sont ceux de l’App Store français. Dans les autres pays, l’App Store affiche au moment de l’achat le prix dans votre devise.",
+     "a": "Chessful se télécharge gratuitement, avec des limites quotidiennes : 2 analyses de parties, 3 puzzles et 2 indices du coach par jour, les 10 premiers adversaires et la première finale de chaque catégorie. Les 156 leçons, toutes les explications d’erreurs, l’import de parties, la synchronisation iCloud et le suivi des progrès sont gratuits. Pro supprime les limites quotidiennes et débloque les 40 adversaires, les 96 finales, le répertoire d’ouvertures complet avec exercices sur les lignes, ainsi que la comparaison hebdomadaire et les tendances des faiblesses. Il coûte {P_MONTHLY}/mois ou {P_YEARLY}/an, chacun avec {TRIAL}, ou {P_LIFETIME} en achat unique pour un accès à vie. Le partage familial est inclus. Les prix indiqués sont ceux de l’App Store français. Dans les autres pays, l’App Store affiche au moment de l’achat le prix dans votre devise.",
      "q": "Chessful est-elle gratuite ? Combien coûte Chessful Pro ?"
     },
     {
@@ -5979,15 +5979,15 @@
      "q": "Chessful suit-elle mes progrès ?"
     },
     {
-     "a": "Non. Il n’y a ni inscription ni compte Chessful. Vos parties, vos analyses et votre historique d’entraînement sont stockés sur votre appareil. Game Center est facultatif, et les achats passent par votre compte Apple.",
+     "a": "Non. Il n’y a ni inscription ni compte Chessful. Vos parties, vos analyses et votre historique d’entraînement sont stockés sur vos appareils et, si vous êtes connecté à iCloud, dans votre propre base de données iCloud privée. Game Center est facultatif, et les achats passent par votre compte Apple.",
      "q": "Faut-il un compte pour utiliser Chessful ?"
     },
     {
-     "a": "Non. Chaque appareil garde ses propres parties et ses propres progrès, et Chessful n’a pas de synchronisation iCloud. En revanche, votre achat Pro vous suit : l’achat universel couvre iPhone, iPad et Mac, et « Restaurer les achats » le rétablit sur tout appareil connecté avec le même compte Apple.",
+     "a": "Oui, via votre propre iCloud, sans frais. Vos parties, analyses, puzzles, entraînements et progrès se synchronisent entre les iPhone, iPad et Mac connectés au même compte iCloud, et vous pouvez continuer une partie inachevée sur un autre appareil. Réglages → Données & Confidentialité affiche l’état de la synchronisation. Vos choix de plateau et de pièces ainsi que les limites quotidiennes gratuites restent propres à chaque appareil. Votre achat Pro vous suit aussi : l’achat universel couvre iPhone, iPad et Mac, et « Restaurer les achats » le rétablit sur tout appareil connecté avec le même compte Apple.",
      "q": "Mes parties se synchronisent-elles entre iPhone, iPad et Mac ?"
     },
     {
-     "a": "Pas pour jouer contre des personnes. Chessful n’a ni jeu en ligne, ni appariement, ni pendule ; chaque partie se joue contre ses adversaires intégrés. Elle sert à revoir et à s’entraîner : importez vos parties Chess.com ou Lichess en PGN, lisez l’explication de chaque erreur et travaillez ces positions.",
+     "a": "Pas pour jouer contre des personnes. Chessful n’a ni jeu en ligne, ni appariement, ni pendule ; chaque partie se joue contre ses adversaires intégrés. Elle sert à revoir et à s’entraîner : importez vos parties Chess.com ou Lichess, lisez l’explication de chaque erreur et travaillez ces positions.",
      "q": "Chessful remplace-t-elle Chess.com ou Lichess ?"
     },
     {
@@ -5995,7 +5995,7 @@
      "q": "Chessful fonctionne-t-elle sur l’Apple Watch ou l’Apple Vision Pro ?"
     },
     {
-     "a": "Oui, gratuitement. Réglages → Style du plateau propose sept plateaux, de Noyer et érable et Marbre à Vinyle de club et Pierre de parc, et ce choix vaut pour le plateau 2D comme pour le plateau 3D. Réglages → Style des pièces propose quatre jeux pour le plateau 2D : Staunton, Plat, Bois moderne et Bois tourné. Quand le plateau 3D est activé, Réglages → Style des pièces 3D en propose sept : Staunton, Marbre et onyx, Tournoi de club, Géométrique moderne, Verre, Laiton et étain et Jouet. Vous passez du plateau 2D au plateau 3D dans les Réglages aussi.",
+     "a": "Oui, gratuitement. Réglages → Style du plateau propose neuf plateaux, de Noyer et érable et Marbre aux plateaux sobres Vert et crème et Brun et beige, et ce choix vaut pour le plateau 2D comme pour le plateau 3D. Réglages → Style des pièces propose cinq jeux pour le plateau 2D : Staunton, Plat, Classique, Bois moderne et Bois tourné. Quand le plateau 3D est activé, Réglages → Style des pièces 3D en propose sept : Staunton, Marbre et onyx, Tournoi de club, Géométrique moderne, Verre, Laiton et étain et Jouet. Vous passez du plateau 2D au plateau 3D dans les Réglages aussi.",
      "q": "Peut-on changer le plateau et les pièces dans Chessful ?"
     },
     {
@@ -7803,7 +7803,7 @@
      "q": "Cos’è Chessful?"
     },
     {
-     "a": "Sì, come file PGN. Esporta le tue partite da Chess.com o Lichess, poi apri il file in Chessful da File, iCloud Drive o AirDrop, oppure incolla il testo PGN. Ogni importazione accetta fino a 2.000 partite, segnala i duplicati e ti lascia scegliere da che parte hai giocato. Chessful non si collega a nessuno dei due siti e non recupera partite a partire da un nome utente. L’importazione è senza limiti; l’analisi delle partite importate rientra nelle 2 analisi gratuite al giorno.",
+     "a": "Sì, tramite nome utente o come file PGN. Inserisci il tuo nome utente Chess.com o Lichess in Impostazioni > “Importazione” e Chessful recupera le tue nuove partite pubbliche quando la apri; il nome utente viene inviato solo a quel sito e la password non ti viene mai chiesta. La prima volta arrivano le tue 50 partite più recenti; per quelle più vecchie esporta un file PGN e aprilo da File, iCloud Drive o AirDrop, oppure incolla il testo PGN. Ogni importazione PGN accetta fino a 2.000 partite, segnala i duplicati e ti lascia scegliere da che parte hai giocato. L’importazione non ha limiti giornalieri; l’analisi delle partite importate rientra nelle 2 analisi gratuite al giorno.",
      "q": "Posso importare le mie partite di Chess.com o Lichess in Chessful?"
     },
     {
@@ -7815,7 +7815,7 @@
      "q": "Chessful ha puzzle di scacchi?"
     },
     {
-     "a": "Chess.com e Lichess sono piattaforme online costruite attorno al giocare contro altre persone. Chessful è un’app di allenamento: giochi contro i suoi 40 avversari integrati oppure importi le tue partite di uno dei due siti in PGN, Stockfish le analizza sul tuo dispositivo, ogni errore viene spiegato a parole e il tuo allenamento è costruito su quegli errori. Non c’è nessun account. Chessful non ha il gioco online: puoi quindi tenere il tuo account Chess.com o Lichess per giocare contro le persone e usare Chessful per rivedere quelle partite.",
+     "a": "Chess.com e Lichess sono piattaforme online costruite attorno al giocare contro altre persone. Chessful è un’app di allenamento: giochi contro i suoi 40 avversari integrati oppure importi le tue partite di uno dei due siti, Stockfish le analizza sul tuo dispositivo, ogni errore viene spiegato a parole e il tuo allenamento è costruito su quegli errori. Non c’è nessun account. Chessful non ha il gioco online: puoi quindi tenere il tuo account Chess.com o Lichess per giocare contro le persone e usare Chessful per rivedere quelle partite.",
      "q": "In che cosa Chessful è diversa da Chess.com o Lichess?"
     },
     {
@@ -7827,15 +7827,15 @@
      "q": "In che cosa Chessful è diversa da Chessis?"
     },
     {
-     "a": "Sì, per tutto ciò che riguarda gli scacchi. Giocare, l’analisi di Stockfish, le lezioni, la libreria di puzzle, i finali e le aperture si basano su contenuti e un motore integrati nell’app. Acquistare o ripristinare Pro, caricare i prezzi e Game Center richiedono una connessione.",
+     "a": "Sì, per tutto ciò che riguarda gli scacchi. Giocare, l’analisi di Stockfish, le lezioni, la libreria di puzzle, i finali e le aperture si basano su contenuti e un motore integrati nell’app. Acquistare o ripristinare Pro, caricare i prezzi, Game Center, la sincronizzazione con iCloud e il recupero delle partite tramite nome utente richiedono una connessione.",
      "q": "Chessful funziona offline?"
     },
     {
-     "a": "Stockfish, con NNUE, integrato nell’app. Gira sul tuo iPhone, iPad o Mac. La revisione valuta ogni mossa della tua partita, e l’allenatore di finali usa Stockfish a piena forza come avversario. Chessful poi spiega ogni errore in parole semplici.",
+     "a": "Stockfish, con NNUE, integrato nell’app. Gira sul tuo iPhone, iPad o Mac. La revisione valuta ogni mossa della tua partita, e l’allenatore di finali usa Stockfish a piena forza come avversario. Se Lichess ha già analizzato una partita che importi, Chessful riutilizza quelle valutazioni e controlla le tue mosse dubbie sul tuo dispositivo. Chessful poi spiega ogni errore in parole semplici.",
      "q": "Che motore scacchistico usa Chessful?"
     },
     {
-     "a": "Chessful si scarica gratis, con limiti giornalieri: 2 analisi di partite, 3 puzzle e 2 suggerimenti del coach al giorno, i primi 10 avversari e il primo finale di ogni categoria. Le 156 lezioni, tutte le spiegazioni degli errori, l’importazione PGN e il monitoraggio dei progressi sono gratuiti. Pro toglie i limiti giornalieri e sblocca tutti i 40 avversari, tutti i 96 finali, il repertorio di aperture completo con esercizi sulle linee, “Confronto settimanale” e “Trend delle debolezze”. Costa {P_MONTHLY}/mese o {P_YEARLY}/anno, entrambi con {TRIAL}, oppure {P_LIFETIME} con un acquisto unico per l’accesso a vita. In famiglia è incluso. I prezzi indicati sono quelli di App Store in Italia; negli altri paesi App Store mostra il prezzo nella tua valuta al momento dell’acquisto.",
+     "a": "Chessful si scarica gratis, con limiti giornalieri: 2 analisi di partite, 3 puzzle e 2 suggerimenti del coach al giorno, i primi 10 avversari e il primo finale di ogni categoria. Le 156 lezioni, tutte le spiegazioni degli errori, l’importazione delle partite, la sincronizzazione con iCloud e il monitoraggio dei progressi sono gratuiti. Pro toglie i limiti giornalieri e sblocca tutti i 40 avversari, tutti i 96 finali, il repertorio di aperture completo con esercizi sulle linee, “Confronto settimanale” e “Trend delle debolezze”. Costa {P_MONTHLY}/mese o {P_YEARLY}/anno, entrambi con {TRIAL}, oppure {P_LIFETIME} con un acquisto unico per l’accesso a vita. In famiglia è incluso. I prezzi indicati sono quelli di App Store in Italia; negli altri paesi App Store mostra il prezzo nella tua valuta al momento dell’acquisto.",
      "q": "Chessful è gratis? Quanto costa Chessful Pro?"
     },
     {
@@ -7843,15 +7843,15 @@
      "q": "Chessful tiene traccia dei miei miglioramenti?"
     },
     {
-     "a": "No. Non c’è registrazione né un account Chessful. Le tue partite, le analisi e la cronologia di allenamento sono salvate sul tuo dispositivo. Game Center è facoltativo e gli acquisti passano dal tuo Apple Account.",
+     "a": "No. Non c’è registrazione né un account Chessful. Le tue partite, le analisi e la cronologia di allenamento sono salvate sui tuoi dispositivi e, se hai effettuato l’accesso a iCloud, nel tuo database iCloud privato. Game Center è facoltativo e gli acquisti passano dal tuo Apple Account.",
      "q": "Serve un account per usare Chessful?"
     },
     {
-     "a": "No. Ogni dispositivo conserva le proprie partite e i propri progressi, e Chessful non ha la sincronizzazione con iCloud. L’acquisto di Pro però ti segue: l’acquisto universale copre iPhone, iPad e Mac, e “Ripristina acquisti” lo riporta su qualsiasi dispositivo con lo stesso Apple Account.",
+     "a": "Sì, tramite il tuo iCloud e senza costi. Partite, analisi, puzzle, allenamenti e progressi si sincronizzano tra iPhone, iPad e Mac connessi allo stesso account iCloud, e puoi continuare una partita non finita su un altro dispositivo. Impostazioni > “Dati e Privacy” mostra lo stato della sincronizzazione. Le scelte di scacchiera e pezzi e i limiti giornalieri gratuiti restano separati su ogni dispositivo. Anche l’acquisto di Pro ti segue: l’acquisto universale copre iPhone, iPad e Mac, e “Ripristina acquisti” lo riporta su qualsiasi dispositivo con lo stesso Apple Account.",
      "q": "Le mie partite si sincronizzano tra iPhone, iPad e Mac?"
     },
     {
-     "a": "Non per giocare contro le persone. Chessful non ha gioco online, abbinamento degli avversari né orologio; ogni partita è contro i suoi avversari integrati. Serve a rivedere e ad allenarsi: importa le tue partite di Chess.com o Lichess in PGN, leggi la spiegazione di ogni errore e allenati su quelle posizioni.",
+     "a": "Non per giocare contro le persone. Chessful non ha gioco online, abbinamento degli avversari né orologio; ogni partita è contro i suoi avversari integrati. Serve a rivedere e ad allenarsi: importa le tue partite di Chess.com o Lichess, leggi la spiegazione di ogni errore e allenati su quelle posizioni.",
      "q": "Chessful sostituisce Chess.com o Lichess?"
     },
     {
@@ -7859,7 +7859,7 @@
      "q": "Chessful funziona su Apple Watch o Apple Vision Pro?"
     },
     {
-     "a": "Sì, gratis. Impostazioni > “Stile scacchiera” offre sette scacchiere, da Noce e acero e Marmo a Vinile da club e Pietra da parco, e la scelta vale sia per la scacchiera 2D sia per quella 3D. Impostazioni > “Stile pezzi” offre quattro set per la scacchiera 2D: Staunton, Piatto, Legno moderno e Legno tornito. Con la scacchiera 3D attiva, Impostazioni > “Stile pezzi 3D” ne offre sette: Staunton, Marmo e onice, Torneo di club, Geometrico moderno, Vetro, Ottone e peltro e Giocattolo. Anche il passaggio dalla scacchiera 2D a quella 3D si fa nelle Impostazioni.",
+     "a": "Sì, gratis. Impostazioni > “Stile scacchiera” offre nove scacchiere, da Noce e acero e Marmo alle semplici Verde e crema e Marrone e beige, e la scelta vale sia per la scacchiera 2D sia per quella 3D. Impostazioni > “Stile pezzi” offre cinque set per la scacchiera 2D: Staunton, Piatto, Classico, Legno moderno e Legno tornito. Con la scacchiera 3D attiva, Impostazioni > “Stile pezzi 3D” ne offre sette: Staunton, Marmo e onice, Torneo di club, Geometrico moderno, Vetro, Ottone e peltro e Giocattolo. Anche il passaggio dalla scacchiera 2D a quella 3D si fa nelle Impostazioni.",
      "q": "Posso cambiare la scacchiera e i pezzi in Chessful?"
     },
     {
@@ -9663,7 +9663,7 @@
      "q": "Wat is Chessful?"
     },
     {
-     "a": "Ja, als PGN-bestand. Exporteer je partijen van Chess.com of Lichess en open het bestand in Chessful via Bestanden, iCloud Drive of AirDrop, of plak de PGN-tekst. Eén import verwerkt tot 2.000 partijen, markeert dubbele partijen en laat je kiezen welke kleur je speelde. Chessful maakt geen verbinding met een van beide sites en haalt geen partijen op via een gebruikersnaam. Importeren is onbeperkt; het analyseren van geïmporteerde partijen telt mee voor de 2 gratis analyses per dag.",
+     "a": "Ja, via je gebruikersnaam of als PGN-bestand. Voer in Instellingen > ‘Importeren’ je Chess.com- of Lichess-gebruikersnaam in, en Chessful haalt je nieuwe openbare partijen op wanneer je de app opent; de gebruikersnaam gaat alleen naar die site, en een wachtwoord hoef je nooit in te voeren. De eerste keer komen je 50 nieuwste partijen binnen; voor oudere exporteer je een PGN-bestand en open je dat via Bestanden, iCloud Drive of AirDrop, of je plakt de PGN-tekst. Eén PGN-import verwerkt tot 2.000 partijen, markeert dubbele partijen en laat je kiezen welke kleur je speelde. Voor importeren geldt geen daglimiet; het analyseren van geïmporteerde partijen telt mee voor de 2 gratis analyses per dag.",
      "q": "Kan ik mijn partijen van Chess.com of Lichess importeren?"
     },
     {
@@ -9675,7 +9675,7 @@
      "q": "Heeft Chessful schaakpuzzels?"
     },
     {
-     "a": "Chess.com en Lichess zijn online platforms die draaien om spelen tegen andere mensen. Chessful is een trainingsapp: je speelt tegen de 40 tegenstanders in de app of importeert je partijen van een van beide sites als PGN, Stockfish analyseert ze op je apparaat, elke fout wordt in woorden uitgelegd en je training is opgebouwd uit die fouten. Er is geen account. Chessful heeft geen online spel, dus je kunt je account op Chess.com of Lichess houden om tegen mensen te spelen en Chessful gebruiken om die partijen terug te kijken.",
+     "a": "Chess.com en Lichess zijn online platforms die draaien om spelen tegen andere mensen. Chessful is een trainingsapp: je speelt tegen de 40 tegenstanders in de app of importeert je partijen van een van beide sites, Stockfish analyseert ze op je apparaat, elke fout wordt in woorden uitgelegd en je training is opgebouwd uit die fouten. Er is geen account. Chessful heeft geen online spel, dus je kunt je account op Chess.com of Lichess houden om tegen mensen te spelen en Chessful gebruiken om die partijen terug te kijken.",
      "q": "Wat is het verschil tussen Chessful en Chess.com of Lichess?"
     },
     {
@@ -9687,15 +9687,15 @@
      "q": "Wat is het verschil tussen Chessful en Chessis?"
     },
     {
-     "a": "Ja, voor alles wat met schaken te maken heeft. Spelen, de analyse van Stockfish, de lessen, de puzzelbibliotheek, de eindspelen en de openingen draaien op ingebouwde content en een ingebouwde engine. Voor het kopen of herstellen van Pro, het laden van prijzen en Game Center heb je een verbinding nodig.",
+     "a": "Ja, voor alles wat met schaken te maken heeft. Spelen, de analyse van Stockfish, de lessen, de puzzelbibliotheek, de eindspelen en de openingen draaien op ingebouwde content en een ingebouwde engine. Voor het kopen of herstellen van Pro, het laden van prijzen, Game Center, iCloud-synchronisatie en het ophalen van partijen via een gebruikersnaam heb je een verbinding nodig.",
      "q": "Werkt Chessful offline?"
     },
     {
-     "a": "Stockfish, met NNUE, ingebouwd in de app. Hij draait op je iPhone, iPad of Mac. De partijanalyse evalueert elke zet van je partij, en de eindspeltrainer gebruikt Stockfish op volle sterkte als tegenstander. Chessful legt daarna elke fout in gewone taal uit.",
+     "a": "Stockfish, met NNUE, ingebouwd in de app. Hij draait op je iPhone, iPad of Mac. De partijanalyse evalueert elke zet van je partij, en de eindspeltrainer gebruikt Stockfish op volle sterkte als tegenstander. Heeft Lichess een geïmporteerde partij al geanalyseerd, dan neemt Chessful die evaluaties over en controleert de app je twijfelachtige zetten op je apparaat. Chessful legt daarna elke fout in gewone taal uit.",
      "q": "Welke schaakengine gebruikt Chessful?"
     },
     {
-     "a": "Chessful is gratis te downloaden, met dagelijkse limieten: 2 partijanalyses, 3 puzzels en 2 coachhints per dag, de eerste 10 tegenstanders en het eerste eindspel in elke categorie. Alle 156 lessen, alle uitleg bij fouten, PGN-import en voortgangsregistratie zijn gratis. Pro haalt de dagelijkse limieten weg en ontgrendelt alle 40 tegenstanders, alle 96 eindspelen, het volledige openingsrepertoire met oefeningen op varianten en ‘Wekelijkse vergelijking’ en ‘Zwaktetrends’. Het kost {P_MONTHLY}/maand of {P_YEARLY}/jaar, allebei met een {TRIAL}, of {P_LIFETIME} eenmalig voor levenslange toegang. Delen met gezin is inbegrepen. De prijzen zijn die van de Nederlandse App Store; in andere landen toont de App Store bij het afrekenen de prijs in je eigen valuta.",
+     "a": "Chessful is gratis te downloaden, met dagelijkse limieten: 2 partijanalyses, 3 puzzels en 2 coachhints per dag, de eerste 10 tegenstanders en het eerste eindspel in elke categorie. Alle 156 lessen, alle uitleg bij fouten, de import van partijen, iCloud-synchronisatie en voortgangsregistratie zijn gratis. Pro haalt de dagelijkse limieten weg en ontgrendelt alle 40 tegenstanders, alle 96 eindspelen, het volledige openingsrepertoire met oefeningen op varianten en ‘Wekelijkse vergelijking’ en ‘Zwaktetrends’. Het kost {P_MONTHLY}/maand of {P_YEARLY}/jaar, allebei met een {TRIAL}, of {P_LIFETIME} eenmalig voor levenslange toegang. Delen met gezin is inbegrepen. De prijzen zijn die van de Nederlandse App Store; in andere landen toont de App Store bij het afrekenen de prijs in je eigen valuta.",
      "q": "Is Chessful gratis? Wat kost Chessful Pro?"
     },
     {
@@ -9703,15 +9703,15 @@
      "q": "Houdt Chessful bij hoe ik verbeter?"
     },
     {
-     "a": "Nee. Je logt nergens in en er is geen Chessful-account. Je partijen, analyses en trainingsgeschiedenis worden op je apparaat bewaard. Game Center is optioneel en aankopen lopen via je Apple Account.",
+     "a": "Nee. Je logt nergens in en er is geen Chessful-account. Je partijen, analyses en trainingsgeschiedenis worden op je apparaten bewaard en, als je bij iCloud bent ingelogd, in je eigen privé-iCloud-database. Game Center is optioneel en aankopen lopen via je Apple Account.",
      "q": "Heb ik een account nodig voor Chessful?"
     },
     {
-     "a": "Nee. Elk apparaat bewaart zijn eigen partijen en voortgang, en Chessful heeft geen iCloud-synchronisatie. Je Pro-aankoop gaat wel met je mee: de universele aankoop dekt iPhone, iPad en Mac, en met ‘Aankopen herstellen’ krijg je Pro terug op elk apparaat met hetzelfde Apple Account.",
+     "a": "Ja, via je eigen iCloud, zonder kosten. Je partijen, analyses, puzzels, training en voortgang worden gesynchroniseerd tussen de iPhone, iPad en Mac die bij hetzelfde iCloud-account zijn ingelogd, en een onafgemaakte partij kun je op een ander apparaat hervatten. Onder Instellingen > ‘Gegevens & Privacy’ zie je de status van de synchronisatie. Je keuze van bord en stukken en de gratis daglimieten gelden per apparaat. Ook je Pro-aankoop gaat met je mee: de universele aankoop dekt iPhone, iPad en Mac, en met ‘Aankopen herstellen’ krijg je Pro terug op elk apparaat met hetzelfde Apple Account.",
      "q": "Synchroniseren mijn partijen tussen iPhone, iPad en Mac?"
     },
     {
-     "a": "Niet om tegen mensen te spelen. Chessful heeft geen online spel, geen matchmaking en geen klokken; elke partij is tegen de tegenstanders in de app. De app is bedoeld om terug te kijken en te trainen: importeer je partijen van Chess.com of Lichess als PGN, lees bij elke fout de uitleg en oefen op die stellingen.",
+     "a": "Niet om tegen mensen te spelen. Chessful heeft geen online spel, geen matchmaking en geen klokken; elke partij is tegen de tegenstanders in de app. De app is bedoeld om terug te kijken en te trainen: importeer je partijen van Chess.com of Lichess, lees bij elke fout de uitleg en oefen op die stellingen.",
      "q": "Is Chessful een vervanger voor Chess.com of Lichess?"
     },
     {
@@ -9719,7 +9719,7 @@
      "q": "Werkt Chessful op de Apple Watch of Apple Vision Pro?"
     },
     {
-     "a": "Ja, gratis. Instellingen > ‘Bordstijl’ biedt zeven borden, van Walnoot & esdoorn en Marmer tot Clubvinyl en Parksteen, en je keuze geldt voor het 2D- en het 3D-bord. Instellingen > ‘Stukstijl’ biedt vier sets voor het 2D-bord: Staunton, Plat, Modern hout en Gedraaid hout. Met het 3D-bord aan biedt Instellingen > ‘3D-stukstijl’ er zeven: Staunton, Marmer & onyx, Clubtoernooi, Geometrisch modern, Glas, Messing & tin en Speelgoed. Het wisselen tussen het 2D- en het 3D-bord doe je ook in Instellingen.",
+     "a": "Ja, gratis. Instellingen > ‘Bordstijl’ biedt negen borden, van Walnoot & esdoorn en Marmer tot de eenvoudige borden Groen & crème en Bruin & beige, en je keuze geldt voor het 2D- en het 3D-bord. Instellingen > ‘Stukstijl’ biedt vijf sets voor het 2D-bord: Staunton, Plat, Klassiek, Modern hout en Gedraaid hout. Met het 3D-bord aan biedt Instellingen > ‘3D-stukstijl’ er zeven: Staunton, Marmer & onyx, Clubtoernooi, Geometrisch modern, Glas, Messing & tin en Speelgoed. Het wisselen tussen het 2D- en het 3D-bord doe je ook in Instellingen.",
      "q": "Kan ik het bord en de stukken in Chessful aanpassen?"
     },
     {
@@ -11527,7 +11527,7 @@
      "q": "O que é o Chessful?"
     },
     {
-     "a": "Através de ficheiros PGN. Exporte as partidas do Chess.com ou do Lichess e abra o ficheiro no Chessful a partir da app Ficheiros, do iCloud Drive ou do AirDrop, ou cole o texto PGN. Uma importação aceita até 2000 partidas, assinala as duplicadas e deixa escolher o lado jogado. O Chessful não se liga a nenhum dos dois sites nem descarrega partidas a partir de um nome de utilizador. Importar não tem limite; analisar as partidas importadas conta para as 2 análises grátis por dia.",
+     "a": "Importe-as por nome de utilizador ou em ficheiros PGN. Introduza o nome de utilizador do Chess.com ou do Lichess em Definições > Importação, e o Chessful obtém as novas partidas públicas quando a app é aberta; o nome é enviado apenas para esse site, e a palavra-passe nunca é pedida. A primeira verificação traz as 50 partidas mais recentes; para as anteriores, exporte um ficheiro PGN e abra-o a partir da app Ficheiros, do iCloud Drive ou do AirDrop, ou cole o texto PGN. Uma importação PGN aceita até 2000 partidas, assinala as duplicadas e deixa escolher o lado jogado. Importar não tem limite diário; analisar as partidas importadas conta para as 2 análises grátis por dia.",
      "q": "Como analisar no Chessful as partidas do Chess.com ou do Lichess?"
     },
     {
@@ -11539,7 +11539,7 @@
      "q": "O Chessful tem puzzles de xadrez?"
     },
     {
-     "a": "O Chess.com e o Lichess são plataformas online pensadas para jogar contra outras pessoas. O Chessful é uma app de treino: joga-se contra os 40 adversários integrados ou importam-se as partidas de qualquer dos dois sites em PGN, o Stockfish analisa-as no dispositivo, cada erro é explicado em palavras e o treino é montado com esses erros. Não há conta. O Chessful não tem jogo online, por isso a conta do Chess.com ou do Lichess pode ficar para as partidas contra pessoas, e o Chessful serve para rever essas partidas.",
+     "a": "O Chess.com e o Lichess são plataformas online pensadas para jogar contra outras pessoas. O Chessful é uma app de treino: joga-se contra os 40 adversários integrados ou importam-se as partidas de qualquer dos dois sites, o Stockfish analisa-as no dispositivo, cada erro é explicado em palavras e o treino é montado com esses erros. Não há conta. O Chessful não tem jogo online, por isso a conta do Chess.com ou do Lichess pode ficar para as partidas contra pessoas, e o Chessful serve para rever essas partidas.",
      "q": "Em que difere o Chessful do Chess.com ou do Lichess?"
     },
     {
@@ -11551,15 +11551,15 @@
      "q": "Em que difere o Chessful do Chessis?"
     },
     {
-     "a": "Sim, em tudo o que diz respeito ao xadrez. As partidas, a análise com o Stockfish, as lições, a biblioteca de puzzles, os finais e as aberturas funcionam com conteúdo e um motor integrados na app. Comprar ou restaurar o Pro, carregar os preços e o Game Center precisam de ligação.",
+     "a": "Sim, em tudo o que diz respeito ao xadrez. As partidas, a análise com o Stockfish, as lições, a biblioteca de puzzles, os finais e as aberturas funcionam com conteúdo e um motor integrados na app. Comprar ou restaurar o Pro, carregar os preços, o Game Center, a sincronização com o iCloud e a obtenção de partidas por nome de utilizador precisam de ligação.",
      "q": "O Chessful funciona sem ligação à internet?"
     },
     {
-     "a": "O Stockfish, com NNUE, integrado na app. Corre no iPhone, no iPad ou no Mac. A revisão de partida avalia cada lance e o treinador de finais usa o Stockfish em força máxima como adversário. Depois, o Chessful explica cada erro em linguagem simples.",
+     "a": "O Stockfish, com NNUE, integrado na app. Corre no iPhone, no iPad ou no Mac. A revisão de partida avalia cada lance e o treinador de finais usa o Stockfish em força máxima como adversário. Se o Lichess já tiver analisado uma partida importada, o Chessful reutiliza essas avaliações e verifica no dispositivo os lances duvidosos do utilizador. Depois, o Chessful explica cada erro em linguagem simples.",
      "q": "Que motor de xadrez usa o Chessful?"
     },
     {
-     "a": "O Chessful descarrega-se grátis, com limites diários: 2 análises de partidas, 3 puzzles e 2 dicas do treinador por dia, os 10 primeiros adversários e o primeiro final de cada categoria. As 156 lições, todas as explicações de erros, a importação de PGN e o acompanhamento do progresso são grátis. O Pro tira os limites diários e desbloqueia os 40 adversários, os 96 finais, o repertório de aberturas completo com exercícios de variantes, e a comparação semanal e as tendências de fraquezas. Custa {P_MONTHLY}/mês ou {P_YEARLY}/ano, com {TRIAL} em ambos, ou {P_LIFETIME} uma só vez para acesso vitalício. A Partilha com a família está incluída. Os preços são os da App Store de Portugal. Noutros países, a App Store mostra o preço na moeda local no momento da compra.",
+     "a": "O Chessful descarrega-se grátis, com limites diários: 2 análises de partidas, 3 puzzles e 2 dicas do treinador por dia, os 10 primeiros adversários e o primeiro final de cada categoria. As 156 lições, todas as explicações de erros, a importação de partidas, a sincronização com o iCloud e o acompanhamento do progresso são grátis. O Pro tira os limites diários e desbloqueia os 40 adversários, os 96 finais, o repertório de aberturas completo com exercícios de variantes, e a comparação semanal e as tendências de fraquezas. Custa {P_MONTHLY}/mês ou {P_YEARLY}/ano, com {TRIAL} em ambos, ou {P_LIFETIME} uma só vez para acesso vitalício. A Partilha com a família está incluída. Os preços são os da App Store de Portugal. Noutros países, a App Store mostra o preço na moeda local no momento da compra.",
      "q": "O Chessful é grátis? Quanto custa o Chessful Pro?"
     },
     {
@@ -11567,15 +11567,15 @@
      "q": "O Chessful acompanha a evolução?"
     },
     {
-     "a": "Não. Não há registo nem conta do Chessful. As partidas, as análises e o histórico de treino ficam guardados no dispositivo. O Game Center é opcional, e as compras passam pela conta Apple.",
+     "a": "Não. Não há registo nem conta do Chessful. As partidas, as análises e o histórico de treino ficam guardados nos seus dispositivos e, com sessão iniciada no iCloud, na sua base de dados privada do iCloud. O Game Center é opcional, e as compras passam pela conta Apple.",
      "q": "É preciso conta para usar o Chessful?"
     },
     {
-     "a": "Não. Cada dispositivo guarda as suas próprias partidas e o seu próprio progresso, e o Chessful não tem sincronização com o iCloud. A compra do Pro, essa, passa de um dispositivo para outro: uma só compra cobre o iPhone, o iPad e o Mac, e «Restaurar compras» recupera-a em qualquer dispositivo com sessão iniciada na mesma conta Apple.",
+     "a": "Sim, através do seu iCloud e sem custos. As partidas, as análises, os puzzles, o treino e o progresso sincronizam-se entre o iPhone, o iPad e o Mac com sessão iniciada na mesma conta iCloud, e é possível continuar uma partida por terminar noutro dispositivo. Em Definições > Dados e Privacidade vê-se o estado da sincronização. O tabuleiro e as peças escolhidos e os limites diários do plano grátis são separados em cada dispositivo. A compra do Pro também passa de um dispositivo para outro: uma só compra cobre o iPhone, o iPad e o Mac, e «Restaurar compras» recupera-a em qualquer dispositivo com sessão iniciada na mesma conta Apple.",
      "q": "As partidas sincronizam-se entre o iPhone, o iPad e o Mac?"
     },
     {
-     "a": "Não para jogar contra pessoas. O Chessful não tem jogo online, emparelhamento nem relógio; cada partida é contra os adversários integrados. Serve para rever e treinar: importam-se as partidas do Chess.com ou do Lichess em PGN, lê-se a explicação de cada erro e praticam-se essas posições.",
+     "a": "Não para jogar contra pessoas. O Chessful não tem jogo online, emparelhamento nem relógio; cada partida é contra os adversários integrados. Serve para rever e treinar: importam-se as partidas do Chess.com ou do Lichess, lê-se a explicação de cada erro e praticam-se essas posições.",
      "q": "O Chessful substitui o Chess.com ou o Lichess?"
     },
     {
@@ -11583,7 +11583,7 @@
      "q": "O Chessful funciona no Apple Watch ou no Apple Vision Pro?"
     },
     {
-     "a": "Sim, e é grátis. Definições > Estilo do tabuleiro tem sete tabuleiros, de Nogueira e ácer e Mármore a Vinil de clube e Pedra de parque, e a escolha vale tanto para o tabuleiro 2D como para o 3D. Definições > Estilo das peças tem quatro conjuntos para o tabuleiro 2D: Staunton, Plano, Madeira moderna e Madeira torneada. Com o tabuleiro 3D ativo, Definições > Estilo das peças 3D tem sete: Staunton, Mármore e ónix, Torneio de clube, Geométrico moderno, Vidro, Latão e estanho e Brinquedo. A troca entre o tabuleiro 2D e o 3D também se faz nas Definições.",
+     "a": "Sim, e é grátis. Definições > Estilo do tabuleiro tem nove tabuleiros, de Mármore e «Nogueira e ácer» aos simples «Verde e creme» e «Castanho e bege», e a escolha vale tanto para o tabuleiro 2D como para o 3D. Definições > Estilo das peças tem cinco conjuntos para o tabuleiro 2D: Staunton, Plano, Clássico, Madeira moderna e Madeira torneada. Com o tabuleiro 3D ativo, Definições > Estilo das peças 3D tem sete: Staunton, Mármore e ónix, Torneio de clube, Geométrico moderno, Vidro, Latão e estanho e Brinquedo. A troca entre o tabuleiro 2D e o 3D também se faz nas Definições.",
      "q": "É possível mudar o tabuleiro e as peças no Chessful?"
     },
     {
@@ -13383,7 +13383,7 @@
      "q": "O que é o Chessful?"
     },
     {
-     "a": "Importe a partida como arquivo PGN. Exporte suas partidas do Chess.com ou do Lichess e abra o arquivo no Chessful pelo app Arquivos, pelo iCloud Drive ou por AirDrop, ou cole o texto PGN. Uma importação aceita até 2.000 partidas, avisa sobre duplicadas e deixa você escolher de que lado jogou. O Chessful não se conecta a nenhum dos dois sites nem busca partidas pelo nome de usuário. A importação é ilimitada; analisar as partidas importadas conta nas 2 análises grátis por dia.",
+     "a": "Importe a partida pelo nome de usuário ou como arquivo PGN. Informe seu nome de usuário do Chess.com ou do Lichess em Ajustes > Importação, e o Chessful busca suas novas partidas públicas quando você abre o app; o nome é enviado somente a esse site, e sua senha nunca é pedida. A primeira verificação traz suas 50 partidas mais recentes; para as anteriores, exporte um arquivo PGN e abra-o pelo app Arquivos, pelo iCloud Drive ou por AirDrop, ou cole o texto PGN. Uma importação PGN aceita até 2.000 partidas, avisa sobre duplicadas e deixa você escolher de que lado jogou. A importação não tem limite diário; analisar as partidas importadas conta nas 2 análises grátis por dia.",
      "q": "Como analisar uma partida de xadrez do Chess.com ou do Lichess no Chessful?"
     },
     {
@@ -13395,7 +13395,7 @@
      "q": "O Chessful tem problemas de xadrez?"
     },
     {
-     "a": "O Chess.com e o Lichess são plataformas online feitas para jogar contra outras pessoas. O Chessful é um app de treino: você joga contra os 40 adversários do próprio app ou importa partidas dos dois sites em PGN, o Stockfish analisa tudo no seu aparelho, cada erro é explicado em palavras e o treino é montado com esses erros. Não há conta. O Chessful não tem jogo online, então você pode manter sua conta do Chess.com ou do Lichess para jogar contra pessoas e usar o Chessful para revisar essas partidas.",
+     "a": "O Chess.com e o Lichess são plataformas online feitas para jogar contra outras pessoas. O Chessful é um app de treino: você joga contra os 40 adversários do próprio app ou importa partidas dos dois sites, o Stockfish analisa tudo no seu aparelho, cada erro é explicado em palavras e o treino é montado com esses erros. Não há conta. O Chessful não tem jogo online, então você pode manter sua conta do Chess.com ou do Lichess para jogar contra pessoas e usar o Chessful para revisar essas partidas.",
      "q": "Qual é a diferença entre o Chessful e o Chess.com ou o Lichess?"
     },
     {
@@ -13407,15 +13407,15 @@
      "q": "Qual é a diferença entre o Chessful e o Chessis?"
     },
     {
-     "a": "Sim, em tudo o que você faz com xadrez. Partidas, análise com o Stockfish, lições, biblioteca de problemas, finais e aberturas usam conteúdo e motor incluídos no app. Comprar ou restaurar o Pro, carregar os preços e o Game Center precisam de conexão.",
+     "a": "Sim, em tudo o que você faz com xadrez. Partidas, análise com o Stockfish, lições, biblioteca de problemas, finais e aberturas usam conteúdo e motor incluídos no app. Comprar ou restaurar o Pro, carregar os preços, o Game Center, a sincronização pelo iCloud e a busca de partidas pelo nome de usuário precisam de conexão.",
      "q": "O Chessful funciona offline?"
     },
     {
-     "a": "O Stockfish, com NNUE, compilado dentro do app. Ele roda no seu iPhone, iPad ou Mac. A revisão de partida avalia cada lance, e o treinador de finais usa o Stockfish com força total como seu adversário. Depois, o Chessful explica cada erro em linguagem simples.",
+     "a": "O Stockfish, com NNUE, compilado dentro do app. Ele roda no seu iPhone, iPad ou Mac. A revisão de partida avalia cada lance, e o treinador de finais usa o Stockfish com força total como seu adversário. Se o Lichess já tiver analisado uma partida que você importar, o Chessful reaproveita essas avaliações e confere no seu aparelho os seus lances duvidosos. Depois, o Chessful explica cada erro em linguagem simples.",
      "q": "Qual motor de xadrez o Chessful usa?"
     },
     {
-     "a": "O Chessful é grátis para baixar, com limites diários: 2 análises de partida, 3 problemas e 2 dicas do Coach por dia, os 10 primeiros adversários e o primeiro final de cada categoria. As 156 lições, todas as explicações de erros, a importação de PGN e o acompanhamento do progresso são grátis. O Pro tira os limites diários e libera os 40 adversários, os 96 finais, o repertório de aberturas completo com treino de linhas, a “Comparação semanal” e as “Tendências de fraquezas”. Custa {P_MONTHLY}/mês ou {P_YEARLY}/ano, ambos com {TRIAL}, ou {P_LIFETIME} uma única vez pelo acesso vitalício. O Compartilhamento Familiar está incluído. Os preços são os da App Store do Brasil. Em outros países, a App Store mostra na compra o preço na moeda local.",
+     "a": "O Chessful é grátis para baixar, com limites diários: 2 análises de partida, 3 problemas e 2 dicas do Coach por dia, os 10 primeiros adversários e o primeiro final de cada categoria. As 156 lições, todas as explicações de erros, a importação de partidas, a sincronização pelo iCloud e o acompanhamento do progresso são grátis. O Pro tira os limites diários e libera os 40 adversários, os 96 finais, o repertório de aberturas completo com treino de linhas, a “Comparação semanal” e as “Tendências de fraquezas”. Custa {P_MONTHLY}/mês ou {P_YEARLY}/ano, ambos com {TRIAL}, ou {P_LIFETIME} uma única vez pelo acesso vitalício. O Compartilhamento Familiar está incluído. Os preços são os da App Store do Brasil. Em outros países, a App Store mostra na compra o preço na moeda local.",
      "q": "O Chessful é grátis? Quanto custa o Chessful Pro?"
     },
     {
@@ -13423,15 +13423,15 @@
      "q": "O Chessful acompanha minha evolução no xadrez?"
     },
     {
-     "a": "Não. Não há cadastro nem conta do Chessful. Suas partidas, análises e histórico de treino ficam guardados no seu aparelho. O Game Center é opcional, e as compras passam pela sua Conta Apple.",
+     "a": "Não. Não há cadastro nem conta do Chessful. Suas partidas, análises e histórico de treino ficam guardados nos seus aparelhos e, se eles estiverem conectados ao iCloud, no seu próprio banco de dados privado do iCloud. O Game Center é opcional, e as compras passam pela sua Conta Apple.",
      "q": "O Chessful precisa de conta?"
     },
     {
-     "a": "Não. Cada aparelho guarda as próprias partidas e o próprio progresso, e o Chessful não tem sincronização pelo iCloud. A compra do Pro, sim, vai com você: uma só compra cobre iPhone, iPad e Mac, e “Restaurar compras” a recupera em qualquer aparelho conectado à mesma Conta Apple.",
+     "a": "Sim, pelo seu próprio iCloud e sem custo. Suas partidas, análises, problemas, treino e progresso são sincronizados entre o iPhone, o iPad e o Mac conectados à mesma conta do iCloud, e você pode continuar uma partida inacabada em outro aparelho. Em Ajustes > Dados e Privacidade, você vê o status da sincronização. O tabuleiro e as peças que você escolhe e os limites diários do plano grátis são separados em cada aparelho. A compra do Pro também vai com você: uma só compra cobre iPhone, iPad e Mac, e “Restaurar compras” a recupera em qualquer aparelho conectado à mesma Conta Apple.",
      "q": "Minhas partidas sincronizam entre iPhone, iPad e Mac?"
     },
     {
-     "a": "Não para jogar contra pessoas. O Chessful não tem jogo online, pareamento nem relógio; toda partida é contra os adversários do app. Ele serve para revisar e treinar: importe suas partidas do Chess.com ou do Lichess em PGN, veja a explicação de cada erro e treine com eles.",
+     "a": "Não para jogar contra pessoas. O Chessful não tem jogo online, pareamento nem relógio; toda partida é contra os adversários do app. Ele serve para revisar e treinar: importe suas partidas do Chess.com ou do Lichess, veja a explicação de cada erro e treine com eles.",
      "q": "O Chessful substitui o Chess.com ou o Lichess?"
     },
     {
@@ -13439,7 +13439,7 @@
      "q": "O Chessful funciona no Apple Watch ou no Apple Vision Pro?"
     },
     {
-     "a": "Sim, e de graça. Em Ajustes > Estilo do tabuleiro há sete tabuleiros, de Nogueira e bordo e Mármore a Vinil de clube e Pedra de parque, e a escolha vale para o tabuleiro 2D e o 3D. Em Ajustes > Estilo das peças há quatro conjuntos para o tabuleiro 2D: Staunton, Plano, Madeira moderna e Madeira torneada. Com o tabuleiro 3D ativado, há sete em Ajustes > Estilo das peças 3D: Staunton, Mármore e ônix, Torneio de clube, Geométrico moderno, Vidro, Latão e estanho e Brinquedo. A troca entre o tabuleiro 2D e o 3D também é feita nos Ajustes.",
+     "a": "Sim, e de graça. Em Ajustes > Estilo do tabuleiro há nove tabuleiros, de Mármore e “Nogueira e bordo” aos simples “Verde e creme” e “Marrom e bege”, e a escolha vale para o tabuleiro 2D e o 3D. Em Ajustes > Estilo das peças há cinco conjuntos para o tabuleiro 2D: Staunton, Plano, Clássico, Madeira moderna e Madeira torneada. Com o tabuleiro 3D ativado, há sete em Ajustes > Estilo das peças 3D: Staunton, Mármore e ônix, Torneio de clube, Geométrico moderno, Vidro, Latão e estanho e Brinquedo. A troca entre o tabuleiro 2D e o 3D também é feita nos Ajustes.",
      "q": "Dá para mudar o tabuleiro e as peças no Chessful?"
     },
     {

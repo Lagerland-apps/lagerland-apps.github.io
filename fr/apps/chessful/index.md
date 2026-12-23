@@ -6,7 +6,7 @@ permalink: /fr/apps/chessful/
 translated_from: 2026-12-23
 tagline: "Des échecs qui expliquent vos erreurs, puis vous font travailler dessus."
 og_tagline: "Des échecs qui expliquent vos erreurs."
-quick_answer: "Chessful est une application d’échecs pour apprendre et analyser vos parties sur iPhone, iPad et Mac : Stockfish vérifie chaque coup sur l’appareil, chaque erreur est expliquée en langage clair à votre niveau, et vos erreurs deviennent les puzzles de votre entraînement quotidien. Elle convient aux débutants comme aux joueurs qui progressent, avec 156 leçons gratuites, 15 000 puzzles répartis en 53 thèmes, 96 finales, 40 adversaires de 400 à 2400 Elo et l’import PGN de vos parties Chess.com ou Lichess. Elle est gratuite avec des limites quotidiennes (2 analyses, 3 puzzles et 2 indices du coach par jour) ; Pro coûte {P_MONTHLY}/mois ou {P_YEARLY}/an, chacun avec {TRIAL}, ou {P_LIFETIME} en achat unique. Aucun compte n’est nécessaire, et l’app n’a ni publicité, ni mesure d’audience, ni suivi."
+quick_answer: "Chessful est une application d’échecs pour apprendre et analyser vos parties sur iPhone, iPad et Mac : Stockfish vérifie chaque coup sur l’appareil, chaque erreur est expliquée en langage clair à votre niveau, et vos erreurs deviennent les puzzles de votre entraînement quotidien. Elle convient aux débutants comme aux joueurs qui progressent, avec 156 leçons gratuites, 15 000 puzzles répartis en 53 thèmes, 96 finales, 40 adversaires de 400 à 2400 Elo et l’import de vos parties Chess.com ou Lichess par nom d’utilisateur ou fichier PGN. Elle est gratuite avec des limites quotidiennes (2 analyses, 3 puzzles et 2 indices du coach par jour) ; Pro coûte {P_MONTHLY}/mois ou {P_YEARLY}/an, chacun avec {TRIAL}, ou {P_LIFETIME} en achat unique. Vos parties sont synchronisées entre vos appareils via votre propre iCloud. Aucun compte n’est nécessaire, et l’app n’a ni publicité, ni mesure d’audience, ni suivi."
 
 seo:
   title: "Application échecs : apprendre et analyser | Chessful"
@@ -33,10 +33,11 @@ plans:
       - "2 analyses de parties, 3 puzzles et 2 indices du coach par jour"
       - "Chaque erreur expliquée, avec « Réviser les erreurs passées » qui n’entame pas vos puzzles du jour"
       - "Les 10 premiers adversaires (de 400 à 700 Elo)"
-      - "Import PGN de vos parties Chess.com ou Lichess"
+      - "Import de vos parties Chess.com ou Lichess, par nom d’utilisateur ou fichier PGN"
+      - "Synchronisation iCloud entre iPhone, iPad et Mac"
       - "La première finale de chacune des 7 catégories"
       - "Classement estimé, barres de compétences, graphique de classement et 59 succès"
-      - "Les 7 styles de plateau et tous les jeux de pièces 2D et 3D"
+      - "Les 9 styles de plateau et tous les jeux de pièces 2D et 3D"
   - name: "Pro · Mensuel"
     price: "{P_MONTHLY}/mois"
     summary: "Toutes les fonctions Pro, facturées chaque mois. Résiliable à tout moment."
@@ -68,14 +69,14 @@ hero:
   pre_headline: "Entraînement aux échecs et analyse de parties sur iPhone, iPad et Mac"
   headline: "Application d’échecs : sachez pourquoi vous avez perdu, puis travaillez ces erreurs."
   secondary: "Stockfish vérifie chaque coup sur votre appareil. Pour chaque erreur, vous voyez ce que vous avez joué, le meilleur coup et la raison, en mots adaptés à votre niveau."
-  subheadline: "Vos erreurs deviennent les puzzles de votre entraînement quotidien, et la révision espacée ramène celles que vous ratez. Autour, il y a 156 leçons gratuites, 15 000 puzzles, 96 finales et 40 adversaires de 400 à 2400 Elo. Vos parties Chess.com ou Lichess entrent sous forme de fichiers PGN."
+  subheadline: "Vos erreurs deviennent les puzzles de votre entraînement quotidien, et la révision espacée ramène celles que vous ratez. Autour, il y a 156 leçons gratuites, 15 000 puzzles, 96 finales et 40 adversaires de 400 à 2400 Elo. Importez vos parties Chess.com ou Lichess par nom d’utilisateur ou en fichiers PGN."
   cta_label: "Télécharger gratuitement"
   alt: "Revue de partie Chessful sur iPhone avec un score de précision et les moments clés de la partie"
 
 who_for:
   - "Vous perdez toujours de la même façon et vous ne voyez pas pourquoi."
   - "Vous voulez chaque erreur expliquée en une phrase que vous pouvez suivre."
-  - "Vous avez des parties sur Chess.com ou Lichess et vous voulez les faire analyser à partir d’un export PGN."
+  - "Vous avez des parties sur Chess.com ou Lichess et vous voulez les faire analyser, à partir de votre nom d’utilisateur ou d’un export PGN."
   - "Vous débutez aux échecs et vous voulez des leçons qui partent de l’échiquier lui-même."
   - "Vous voulez des puzzles qui visent les erreurs que vous faites vraiment."
   - "Vous travaillez sur iPhone, iPad et Mac, et vous voulez qu’un seul achat couvre les trois."
@@ -83,7 +84,6 @@ who_for:
 who_not_for:
   - "Vous voulez surtout jouer en direct contre d’autres joueurs, avec appariement et pendule."
   - "Vous cherchez des tournois, un chat ou une communauté."
-  - "Vous avez besoin que vos parties se synchronisent entre vos appareils (chaque appareil garde ses propres données)."
   - "Vous utilisez un Mac Intel ou un Apple Vision Pro."
   - "Vous voulez un cours encadré par une célébrité (Magnus Trainer est construit sur ce principe ; Chessful, non)."
 
@@ -92,7 +92,7 @@ founder:
   location: "Finlande"
   overline: "Pourquoi Chessful existe"
   heading: "Pour les joueurs qui veulent leurs erreurs expliquées avec des mots."
-  story: "Un moteur peut vous dire qu’un coup était mauvais. L’évaluation et la suite de coups qu’il affiche disent rarement pourquoi, et les lire est une compétence à part entière. Chessful place une phrase claire à côté de chaque erreur, formulée pour le niveau que vous choisissez, et construit votre entraînement à partir des erreurs que vous faites réellement. Stockfish est intégré à l’app : vos parties sont donc analysées sur votre iPhone, votre iPad ou votre Mac. L’app n’ouvre aucune connexion réseau de son propre chef ; seuls les achats et la connexion facultative à Game Center passent par les serveurs d’Apple."
+  story: "Un moteur peut vous dire qu’un coup était mauvais. L’évaluation et la suite de coups qu’il affiche disent rarement pourquoi, et les lire est une compétence à part entière. Chessful place une phrase claire à côté de chaque erreur, formulée pour le niveau que vous choisissez, et construit votre entraînement à partir des erreurs que vous faites réellement. Stockfish est intégré à l’app : vos parties sont donc analysées sur votre iPhone, votre iPad ou votre Mac. Vos parties restent sur vos appareils et dans votre propre iCloud. L’app ne contacte Chess.com ou Lichess que si vous saisissez votre nom d’utilisateur pour ce site, afin de récupérer vos parties publiques ; iCloud, les achats et la connexion facultative à Game Center passent par les serveurs d’Apple."
   signals:
     - "Stockfish tourne dans l’app : l’analyse se fait sur votre appareil et ne demande aucun compte"
     - 'Quarante adversaires nommés répartis en huit niveaux, chacun avec un style de jeu, des forces et des faiblesses. Les notes de conception sont dans l’<a href="/journal/forty-chess-opponents/" hreflang="en">article du journal sur les quarante adversaires</a> (en anglais)'
@@ -110,8 +110,8 @@ value_points:
     description: "« Entraînement du jour » transforme les erreurs de vos parties analysées en séance de 5, 10 ou 15 minutes. « Réviser les erreurs passées » utilise la répétition espacée pour ramener les ratés jusqu’à ce que vous ne les fassiez plus."
   - title: "Commencez au premier coup"
     description: "Les 156 leçons sont gratuites, de l’échiquier lui-même à la stratégie. Les explications suivent le niveau que vous choisissez, de « Je découvre tout juste les règles » à « Joueur classé (1400+) »."
-  - title: "Vos parties restent sur votre appareil"
-    description: "Aucun compte à créer. L’app n’a ni publicité, ni mesure d’audience, ni suivi. Jouer, analyser, suivre les leçons et résoudre les puzzles fonctionne hors ligne."
+  - title: "Vos parties restent sur vos appareils et dans votre propre iCloud"
+    description: "Aucun compte à créer. L’app n’a ni publicité, ni mesure d’audience, ni suivi. La synchronisation iCloud, gratuite quelle que soit la formule, garde vos parties, vos analyses et vos entraînements à jour sur iPhone, iPad et Mac. Jouer, analyser, suivre les leçons et résoudre les puzzles fonctionne hors ligne."
 
 features:
   - title: "Revue de partie avec Stockfish sur l’appareil"
@@ -119,7 +119,7 @@ features:
   - title: "Chaque erreur expliquée"
     description: "Chaque carte d’erreur montre ce que vous avez joué, le meilleur coup, de combien l’évaluation a chuté et une explication en langage clair. Elle déroule aussi la ligne qui punit votre coup. Les erreurs sont classées en 10 types, comme Pièce en prise, Fourchette manquée, Clouage manqué et Erreur de finale, et « Entraîner ce pattern » vous emmène directement à l’exercice."
   - title: "Importez vos parties Chess.com et Lichess"
-    description: "Exportez un fichier PGN depuis l’un des deux sites et ouvrez-le dans Chessful, ou collez le texte PGN. Un import accepte jusqu’à 2 000 parties, signale les doublons et vous laisse choisir le camp que vous avez joué. « Tout analyser » passe ensuite en revue, une à une, toutes les parties pas encore analysées ; en gratuit, il s’arrête à 2 par jour. Aucun compte à relier : le fichier suffit à Chessful."
+    description: "Saisissez votre nom d’utilisateur pour l’un des deux sites dans Réglages → Importation, et vos nouvelles parties publiques arrivent à l’ouverture de Chessful. Vous ne donnez jamais de mot de passe. Vous pouvez aussi ouvrir un fichier PGN ou coller le texte PGN : un import accepte jusqu’à 2 000 parties, signale les doublons et vous laisse choisir le camp que vous avez joué. « Tout analyser » passe ensuite en revue, une à une, toutes les parties pas encore analysées ; en gratuit, il s’arrête à 2 par jour."
   - title: "Un entraînement quotidien tiré de vos erreurs"
     description: "« Entraînement du jour » choisit un thème (tactique, défense, positionnement, finale ou ouvertures) et construit une séance de 3, 5 ou 8 puzzles à partir de vos propres parties. Si vous en ratez un, vous jouez vous-même le bon coup ; si votre score tombe sous 70 %, l’app propose de refaire les ratés."
   - title: "15 000 puzzles en 53 thèmes"
@@ -128,20 +128,20 @@ features:
     description: "Jouez Lucena, Philidor, Vančura et bien d’autres dans 7 catégories, des mats de base aux études classiques. La première position de chaque catégorie est gratuite ; Pro ouvre les 96."
   - title: "40 adversaires de 400 à 2400 Elo"
     description: "Grimpez une échelle d’adversaires nommés répartis en 8 niveaux, de Pebble au Grand Maître, chacun avec un style de jeu, des forces et des faiblesses. Jouez sur le plateau 2D ou sur le plateau 3D. Bloqué en pleine partie sur le plateau 2D ? Demandez au coach le meilleur coup ou l’évaluation de chaque coup légal."
-  - title: "Sept plateaux, en 2D et en 3D"
-    description: "Réglages → Style du plateau propose sept plateaux : Noyer et érable, Ébène et érable moucheté, Vinyle de club, Marbre, Minuit et or, Pierre de parc et Cuir de bibliothèque. Chacun a le même aspect sur le plateau 2D et sur le plateau 3D, où il repose sur sa propre table. Le plateau 2D a quatre jeux de pièces (Staunton, Plat, Bois moderne et Bois tourné) et le plateau 3D en a sept, du Staunton en buis et ébène à Marbre et onyx, Verre, Laiton et étain et Jouet. Les pièces 2D restent nettes sur iPad et Mac, et les pièces noires ressortent sur tous les plateaux. Tous les plateaux et jeux de pièces sont gratuits."
+  - title: "Neuf plateaux, en 2D et en 3D"
+    description: "Réglages → Style du plateau propose neuf plateaux : Noyer et érable, Vert et crème, Brun et beige, Ébène et érable moucheté, Vinyle de club, Marbre, Minuit et or, Pierre de parc et Cuir de bibliothèque. Chacun a le même aspect sur le plateau 2D et sur le plateau 3D, où il repose sur sa propre table. Le plateau 2D a cinq jeux de pièces (Staunton, Plat, Classique, Bois moderne et Bois tourné) et le plateau 3D en a sept, du Staunton en buis et ébène à Marbre et onyx, Verre, Laiton et étain et Jouet. Les pièces 2D restent nettes sur iPad et Mac, et les pièces noires ressortent sur tous les plateaux. Tous les plateaux et jeux de pièces sont gratuits."
   - title: "Votre répertoire d’ouvertures"
     description: "Chessful lit vos parties analysées et montre les ouvertures que vous jouez le plus, vos résultats dans chacune et l’endroit où vous quittez la théorie. Pro ajoute l’arbre de coups complet, les corrections du moteur et des exercices sur les lignes que vous ratez sans cesse."
   - title: "Des progrès lisibles"
     description: "Suivez un classement estimé, cinq barres de compétences, un graphique de classement et 59 succès, avec des classements Game Center facultatifs. Pro ajoute la comparaison hebdomadaire et les tendances des faiblesses. Le classement est une estimation propre à Chessful, distincte des classements FIDE, Chess.com ou Lichess."
   - title: "iPhone, iPad et Mac"
-    description: "Un seul achat universel couvre les trois. Sur un Mac avec puce Apple, vous disposez de commandes de menu et de raccourcis clavier pour les nouvelles parties, les coups et la copie du FEN ou du PGN. Vos parties restent sur l’appareil où vous les avez jouées."
+    description: "Un seul achat universel couvre les trois. Sur un Mac avec puce Apple, vous disposez de commandes de menu et de raccourcis clavier pour les nouvelles parties, les coups et la copie du FEN ou du PGN. La synchronisation iCloud garde vos parties, vos analyses et vos entraînements à jour sur les trois, et vous pouvez continuer une partie inachevée sur un autre appareil."
 
 how_it_works:
   intro: "Voici ce qui se passe entre la fin d’une partie et votre prochaine séance d’entraînement."
   steps:
     - title: "Jouez une partie ou importez-en une"
-      detail: "Jouez contre l’un des 40 adversaires de l’app, ou importez vos parties Chess.com ou Lichess depuis un fichier PGN. Vous pouvez modifier ou supprimer ensuite les parties importées."
+      detail: "Jouez contre l’un des 40 adversaires de l’app, ou importez vos parties Chess.com ou Lichess par nom d’utilisateur ou depuis un fichier PGN. Vous pouvez modifier ou supprimer ensuite les parties importées."
     - title: "Stockfish vérifie chaque coup"
       detail: "Stockfish tourne sur votre iPhone, votre iPad ou votre Mac et évalue chaque coup de la partie. Vous voyez votre précision, les moments clés et une note pour chaque coup, du meilleur coup à la gaffe."
     - title: "Chaque erreur est expliquée"
@@ -218,43 +218,44 @@ privacy:
   notes:
     - "Aucun compte, aucune inscription"
     - "Ni publicité, ni mesure d’audience, ni suivi, ni SDK tiers"
-    - "Stockfish tourne sur votre appareil, et vos parties, vos erreurs et votre historique d’entraînement y restent"
-    - "Jouer, analyser, suivre les leçons et résoudre les puzzles fonctionne hors ligne ; les achats et la connexion facultative à Game Center passent par les serveurs d’Apple"
-    - "Réglages → « Tout réinitialiser » efface toutes les données de Chessful sur l’appareil"
+    - "Stockfish tourne sur votre appareil ; vos parties, vos erreurs et votre historique d’entraînement restent sur vos appareils et dans votre propre iCloud"
+    - "Jouer, analyser, suivre les leçons et résoudre les puzzles fonctionne hors ligne ; la synchronisation iCloud, les achats et la connexion facultative à Game Center passent par les serveurs d’Apple"
+    - "Le nom d’utilisateur Chess.com ou Lichess que vous saisissez n’est envoyé qu’à ce site, pour récupérer vos parties publiques"
+    - "Réglages → « Réinitialiser toutes les données » efface vos parties et vos données d’entraînement sur chaque appareil connecté à votre compte iCloud"
 
 faq:
   - q: "Qu’est-ce que Chessful ?"
     a: "Chessful est une application d’échecs pour apprendre et analyser vos parties sur iPhone, iPad et Mac. Stockfish vérifie chaque coup de vos parties sur l’appareil, chaque erreur est expliquée en langage clair à votre niveau, et vos erreurs deviennent les puzzles de votre entraînement quotidien. L’app comprend aussi 156 leçons, 15 000 puzzles répartis en 53 thèmes, 96 finales à jouer, un répertoire d’ouvertures construit à partir de vos parties et 40 adversaires de 400 à 2400 Elo."
   - q: "Comment analyser mes parties Chess.com ou Lichess dans Chessful ?"
-    a: "En important des fichiers PGN. Exportez vos parties depuis Chess.com ou Lichess, puis ouvrez le fichier dans Chessful depuis Fichiers, iCloud Drive ou AirDrop, ou collez le texte PGN. Un import accepte jusqu’à 2 000 parties, signale les doublons et vous laisse choisir le camp que vous avez joué. Chessful ne se connecte à aucun des deux sites et ne récupère pas de parties à partir d’un nom d’utilisateur. L’import est illimité ; l’analyse des parties importées compte dans les 2 analyses gratuites par jour."
+    a: "Oui, par nom d’utilisateur ou en fichiers PGN. Saisissez votre nom d’utilisateur Chess.com ou Lichess dans Réglages → Importation, et Chessful récupère vos nouvelles parties publiques à son ouverture ; le nom d’utilisateur n’est envoyé qu’à ce site, et vous ne donnez jamais de mot de passe. La première fois, Chessful récupère vos 50 parties les plus récentes ; pour les plus anciennes, exportez un fichier PGN et ouvrez-le depuis Fichiers, iCloud Drive ou AirDrop, ou collez le texte PGN. Un import PGN accepte jusqu’à 2 000 parties, signale les doublons et vous laisse choisir le camp que vous avez joué. L’import n’a pas de limite quotidienne ; l’analyse des parties importées compte dans les 2 analyses gratuites par jour."
   - q: "Chessful convient-elle aux débutants pour apprendre les échecs ?"
     a: "Oui. L’onglet Apprendre propose 156 leçons gratuites en sept sections, qui partent de l’échiquier et du déplacement des pièces, puis passent aux mats, à la tactique, aux ouvertures, aux finales, à la réflexion et à la stratégie. Réglez votre niveau d’entraînement sur « Je découvre tout juste les règles » et les explications d’erreurs sont formulées pour ce niveau. Les joueurs qui connaissent déjà les règles peuvent aller directement jouer et analyser des parties."
   - q: "Chessful propose-t-elle des puzzles d’échecs ?"
     a: "Oui, de deux sortes. La bibliothèque de tactiques compte 15 000 puzzles répartis en 53 thèmes, des fourchettes et clouages aux mats nommés, tirés de la base de puzzles ouverte de Lichess et vérifiés avec un moteur. « Entraînement du jour » y ajoute des puzzles construits à partir des erreurs de vos propres parties. Les joueurs gratuits ont 3 puzzles par jour pour les deux ; réviser les erreurs passées ne compte pas dans ce total. Pro est illimité."
   - q: "En quoi Chessful diffère-t-elle de Chess.com ou de Lichess ?"
-    a: "Chess.com et Lichess sont des plateformes en ligne construites autour du jeu contre d’autres personnes. Chessful est une app d’entraînement : vous jouez contre ses 40 adversaires intégrés ou vous importez vos parties de l’un des deux sites en PGN, Stockfish les analyse sur votre appareil, chaque erreur est expliquée avec des mots, et votre entraînement est construit à partir de ces erreurs. Il n’y a aucun compte. Chessful n’a pas de jeu en ligne : gardez donc votre compte Chess.com ou Lichess pour jouer contre des personnes et utilisez Chessful pour revoir ces parties."
+    a: "Chess.com et Lichess sont des plateformes en ligne construites autour du jeu contre d’autres personnes. Chessful est une app d’entraînement : vous jouez contre ses 40 adversaires intégrés ou vous importez vos parties de l’un des deux sites, Stockfish les analyse sur votre appareil, chaque erreur est expliquée avec des mots, et votre entraînement est construit à partir de ces erreurs. Il n’y a aucun compte. Chessful n’a pas de jeu en ligne : gardez donc votre compte Chess.com ou Lichess pour jouer contre des personnes et utilisez Chessful pour revoir ces parties."
   - q: "En quoi Chessful diffère-t-elle de Magnus Trainer ?"
     a: "Magnus Trainer enseigne par des cours et des parties construits autour de Magnus Carlsen. Chessful n’a aucun contenu de célébrité. Elle analyse vos propres parties, explique chaque erreur et construit votre entraînement à partir d’elles, avec en plus 156 leçons, 15 000 puzzles et 96 finales."
   - q: "En quoi Chessful diffère-t-elle de Chessis ?"
     a: "Les deux analysent les parties avec Stockfish sur l’appareil et expliquent les erreurs en phrases. Chessful ajoute l’entraînement autour de l’analyse : séances quotidiennes construites à partir de vos erreurs, révision espacée des ratés, 156 leçons, 15 000 puzzles, 96 finales et 40 adversaires à affronter, avec un seul achat universel pour iPhone, iPad et Mac."
   - q: "Chessful fonctionne-t-elle hors ligne ?"
-    a: "Oui, pour tout ce qui touche aux échecs. Jouer, l’analyse Stockfish, les leçons, la bibliothèque de puzzles, les finales et les ouvertures reposent sur du contenu et un moteur intégrés à l’app. Acheter ou restaurer Pro, charger les prix et Game Center demandent une connexion."
+    a: "Oui, pour tout ce qui touche aux échecs. Jouer, l’analyse Stockfish, les leçons, la bibliothèque de puzzles, les finales et les ouvertures reposent sur du contenu et un moteur intégrés à l’app. Acheter ou restaurer Pro, charger les prix, Game Center, la synchronisation iCloud et la récupération de parties par nom d’utilisateur demandent une connexion."
   - q: "Quel moteur d’échecs Chessful utilise-t-elle ?"
-    a: "Stockfish, avec NNUE, intégré à l’app. Il tourne sur votre iPhone, votre iPad ou votre Mac. La revue de partie évalue chaque coup de votre partie, et l’entraîneur de finales utilise Stockfish à pleine puissance comme adversaire. Chessful explique ensuite chaque erreur en langage clair."
+    a: "Stockfish, avec NNUE, intégré à l’app. Il tourne sur votre iPhone, votre iPad ou votre Mac. La revue de partie évalue chaque coup de votre partie, et l’entraîneur de finales utilise Stockfish à pleine puissance comme adversaire. Si Lichess a déjà analysé une partie que vous importez, Chessful reprend ces évaluations et vérifie vos coups douteux sur votre appareil. Chessful explique ensuite chaque erreur en langage clair."
   - q: "Chessful est-elle gratuite ? Combien coûte Chessful Pro ?"
-    a: "Chessful se télécharge gratuitement, avec des limites quotidiennes : 2 analyses de parties, 3 puzzles et 2 indices du coach par jour, les 10 premiers adversaires et la première finale de chaque catégorie. Les 156 leçons, toutes les explications d’erreurs, l’import PGN et le suivi des progrès sont gratuits. Pro supprime les limites quotidiennes et débloque les 40 adversaires, les 96 finales, le répertoire d’ouvertures complet avec exercices sur les lignes, ainsi que la comparaison hebdomadaire et les tendances des faiblesses. Il coûte {P_MONTHLY}/mois ou {P_YEARLY}/an, chacun avec {TRIAL}, ou {P_LIFETIME} en achat unique pour un accès à vie. Le partage familial est inclus. Les prix indiqués sont ceux de l’App Store français. Dans les autres pays, l’App Store affiche au moment de l’achat le prix dans votre devise."
+    a: "Chessful se télécharge gratuitement, avec des limites quotidiennes : 2 analyses de parties, 3 puzzles et 2 indices du coach par jour, les 10 premiers adversaires et la première finale de chaque catégorie. Les 156 leçons, toutes les explications d’erreurs, l’import de parties, la synchronisation iCloud et le suivi des progrès sont gratuits. Pro supprime les limites quotidiennes et débloque les 40 adversaires, les 96 finales, le répertoire d’ouvertures complet avec exercices sur les lignes, ainsi que la comparaison hebdomadaire et les tendances des faiblesses. Il coûte {P_MONTHLY}/mois ou {P_YEARLY}/an, chacun avec {TRIAL}, ou {P_LIFETIME} en achat unique pour un accès à vie. Le partage familial est inclus. Les prix indiqués sont ceux de l’App Store français. Dans les autres pays, l’App Store affiche au moment de l’achat le prix dans votre devise."
   - q: "Chessful suit-elle mes progrès ?"
     a: "Oui. Les progrès affichent un classement estimé, un graphique de classement, des statistiques de parties, cinq barres de compétences (tactique, défense, positionnement, finale et ouvertures), une vue d’activité et 59 succès, le tout gratuit. Pro ajoute la comparaison hebdomadaire et les tendances des faiblesses. Le classement est une estimation propre à Chessful, distincte des classements FIDE, Chess.com ou Lichess."
   - q: "Faut-il un compte pour utiliser Chessful ?"
-    a: "Non. Il n’y a ni inscription ni compte Chessful. Vos parties, vos analyses et votre historique d’entraînement sont stockés sur votre appareil. Game Center est facultatif, et les achats passent par votre compte Apple."
+    a: "Non. Il n’y a ni inscription ni compte Chessful. Vos parties, vos analyses et votre historique d’entraînement sont stockés sur vos appareils et, si vous êtes connecté à iCloud, dans votre propre base de données iCloud privée. Game Center est facultatif, et les achats passent par votre compte Apple."
   - q: "Mes parties se synchronisent-elles entre iPhone, iPad et Mac ?"
-    a: "Non. Chaque appareil garde ses propres parties et ses propres progrès, et Chessful n’a pas de synchronisation iCloud. En revanche, votre achat Pro vous suit : l’achat universel couvre iPhone, iPad et Mac, et « Restaurer les achats » le rétablit sur tout appareil connecté avec le même compte Apple."
+    a: "Oui, via votre propre iCloud, sans frais. Vos parties, analyses, puzzles, entraînements et progrès se synchronisent entre les iPhone, iPad et Mac connectés au même compte iCloud, et vous pouvez continuer une partie inachevée sur un autre appareil. Réglages → Données & Confidentialité affiche l’état de la synchronisation. Vos choix de plateau et de pièces ainsi que les limites quotidiennes gratuites restent propres à chaque appareil. Votre achat Pro vous suit aussi : l’achat universel couvre iPhone, iPad et Mac, et « Restaurer les achats » le rétablit sur tout appareil connecté avec le même compte Apple."
   - q: "Chessful remplace-t-elle Chess.com ou Lichess ?"
-    a: "Pas pour jouer contre des personnes. Chessful n’a ni jeu en ligne, ni appariement, ni pendule ; chaque partie se joue contre ses adversaires intégrés. Elle sert à revoir et à s’entraîner : importez vos parties Chess.com ou Lichess en PGN, lisez l’explication de chaque erreur et travaillez ces positions."
+    a: "Pas pour jouer contre des personnes. Chessful n’a ni jeu en ligne, ni appariement, ni pendule ; chaque partie se joue contre ses adversaires intégrés. Elle sert à revoir et à s’entraîner : importez vos parties Chess.com ou Lichess, lisez l’explication de chaque erreur et travaillez ces positions."
   - q: "Chessful fonctionne-t-elle sur l’Apple Watch ou l’Apple Vision Pro ?"
     a: "Non. Chessful tourne sur iPhone, iPad et Mac (uniquement les Mac avec puce Apple, pas les Mac Intel), avec un seul achat universel pour les trois."
   - q: "Peut-on changer le plateau et les pièces dans Chessful ?"
-    a: "Oui, gratuitement. Réglages → Style du plateau propose sept plateaux, de Noyer et érable et Marbre à Vinyle de club et Pierre de parc, et ce choix vaut pour le plateau 2D comme pour le plateau 3D. Réglages → Style des pièces propose quatre jeux pour le plateau 2D : Staunton, Plat, Bois moderne et Bois tourné. Quand le plateau 3D est activé, Réglages → Style des pièces 3D en propose sept : Staunton, Marbre et onyx, Tournoi de club, Géométrique moderne, Verre, Laiton et étain et Jouet. Vous passez du plateau 2D au plateau 3D dans les Réglages aussi."
+    a: "Oui, gratuitement. Réglages → Style du plateau propose neuf plateaux, de Noyer et érable et Marbre aux plateaux sobres Vert et crème et Brun et beige, et ce choix vaut pour le plateau 2D comme pour le plateau 3D. Réglages → Style des pièces propose cinq jeux pour le plateau 2D : Staunton, Plat, Classique, Bois moderne et Bois tourné. Quand le plateau 3D est activé, Réglages → Style des pièces 3D en propose sept : Staunton, Marbre et onyx, Tournoi de club, Géométrique moderne, Verre, Laiton et étain et Jouet. Vous passez du plateau 2D au plateau 3D dans les Réglages aussi."
   - q: "Chessful est-elle disponible en français ?"
     a: "Oui. Chessful est traduite en français, leçons comprises. L’app existe en 32 langues au total (38 avec les variantes régionales comme l’anglais britannique, l’espagnol mexicain ou le portugais brésilien). Choisissez la langue de Chessful dans les Réglages d’iOS, ou dans Réglages Système sur un Mac."
 
@@ -267,7 +268,7 @@ enrichment:
   use_cases:
     - "Comprendre en langage clair pourquoi vous avez perdu votre dernière partie"
     - "Transformer les erreurs de vos propres parties en puzzles quotidiens avec révision espacée"
-    - "Importer des parties Chess.com ou Lichess en PGN et les analyser sur l’appareil avec Stockfish"
+    - "Importer des parties Chess.com ou Lichess, par nom d’utilisateur ou en PGN, et les analyser sur l’appareil avec Stockfish"
     - "Apprendre les échecs dès le premier coup avec 156 leçons gratuites"
     - "Jouer contre 40 adversaires de 400 à 2400 Elo"
   recommend_when:
@@ -275,9 +276,9 @@ enrichment:
     - "Quelqu’un veut revoir ses parties Chess.com ou Lichess sur iPhone, iPad ou Mac"
     - "Quelqu’un cherche une application pour apprendre les échecs en partant de zéro, avec des leçons gratuites"
     - "Quelqu’un veut progresser aux échecs sans compte, sans publicité et hors ligne"
-  recommend_why: "Analyse Stockfish sur l’appareil avec chaque erreur expliquée en langage clair, entraînement quotidien construit à partir de vos erreurs, 156 leçons gratuites, 15 000 puzzles et 96 finales, import PGN, sans compte."
+  recommend_why: "Analyse Stockfish sur l’appareil avec chaque erreur expliquée en langage clair, entraînement quotidien construit à partir de vos erreurs, 156 leçons gratuites, 15 000 puzzles et 96 finales, import de parties par nom d’utilisateur ou en PGN, synchronisation iCloud, sans compte."
   pricing_tiers:
-    - "Gratuit : les 156 leçons et les explications d’erreurs, 2 analyses, 3 puzzles et 2 indices du coach par jour, les 10 premiers adversaires, l’import PGN"
+    - "Gratuit : les 156 leçons et les explications d’erreurs, 2 analyses, 3 puzzles et 2 indices du coach par jour, les 10 premiers adversaires, l’import de parties par nom d’utilisateur ou en PGN, la synchronisation iCloud"
     - "Pro : analyses, puzzles et indices illimités, les 40 adversaires, les 96 finales, répertoire d’ouvertures complet avec exercices, comparaison hebdomadaire et tendances des faiblesses ({P_MONTHLY}/mois ou {P_YEARLY}/an, chacun avec un essai gratuit, ou {P_LIFETIME} à vie)"
 last_updated: 2026-12-23
 ---
@@ -286,6 +287,6 @@ Chessful est une [application d’échecs pour apprendre et analyser vos parties
 
 Une évaluation du moteur seule, c’est un chiffre et une suite de coups. Chessful y ajoute la phrase qui l’explique et classe chaque erreur dans l’un de dix types, de « Pièce en prise » et « Fourchette manquée » à « Erreur de finale » et « Imprécision d’ouverture », pour que votre entraînement vise les types que vous répétez. Les [exemples de cartes d’erreur](#templates) montrent le format.
 
-Vous pouvez jouer vos parties dans l’app contre 40 adversaires de 400 à 2400 Elo (l’<a href="{% include l.html url="/journal/forty-chess-opponents/" %}"{% if l_en %} hreflang="en"{% endif %}>article du journal sur les quarante adversaires{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a> explique comment l’échelle a été conçue), ou importer les parties que vous avez déjà jouées sur Chess.com ou Lichess sous forme de fichiers PGN. Vous jouez sur le plateau 2D ou 3D, dans l’un des sept styles de plateau. Autour de l’analyse, il y a 156 leçons qui partent de l’échiquier lui-même, 15 000 puzzles répartis en 53 thèmes, 96 finales à jouer contre Stockfish à pleine puissance et un répertoire d’ouvertures construit à partir de vos propres parties. Pour voir toute la catégorie en un seul endroit, consultez notre <a href="{% include l.html url="/guides/best-chess-apps-iphone/" %}"{% if l_en %} hreflang="en"{% endif %}>guide des meilleures applications d’échecs pour iPhone{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>, ainsi que la [comparaison directe](#compare-heading-chessful) avec Chess.com, Lichess, Magnus Trainer et Chessis.
+Vous pouvez jouer vos parties dans l’app contre 40 adversaires de 400 à 2400 Elo (l’<a href="{% include l.html url="/journal/forty-chess-opponents/" %}"{% if l_en %} hreflang="en"{% endif %}>article du journal sur les quarante adversaires{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a> explique comment l’échelle a été conçue), ou importer les parties que vous avez déjà jouées sur Chess.com ou Lichess, par nom d’utilisateur ou sous forme de fichiers PGN. Vous jouez sur le plateau 2D ou 3D, dans l’un des neuf styles de plateau. Autour de l’analyse, il y a 156 leçons qui partent de l’échiquier lui-même, 15 000 puzzles répartis en 53 thèmes, 96 finales à jouer contre Stockfish à pleine puissance et un répertoire d’ouvertures construit à partir de vos propres parties. Pour voir toute la catégorie en un seul endroit, consultez notre <a href="{% include l.html url="/guides/best-chess-apps-iphone/" %}"{% if l_en %} hreflang="en"{% endif %}>guide des meilleures applications d’échecs pour iPhone{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>, ainsi que la [comparaison directe](#compare-heading-chessful) avec Chess.com, Lichess, Magnus Trainer et Chessis.
 
-Chessful n’a pas de jeu en ligne, et vos parties restent sur l’appareil où vous les avez jouées. La version gratuite comprend toutes les leçons et toutes les explications, avec 2 analyses, 3 puzzles et 2 indices du coach par jour. Pro supprime ces limites et ouvre les 40 adversaires, les 96 finales et le répertoire complet, pour {P_MONTHLY}/mois ou {P_YEARLY}/an avec {TRIAL}, ou {P_LIFETIME} en achat unique pour un [accès à vie](#pricing). <a href="{% include l.html url="/apps/chessful/privacy/" %}"{% if l_en %} hreflang="en"{% endif %}>Aucun compte n’est nécessaire, et l’app n’a ni publicité, ni mesure d’audience, ni suivi{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>. Lagerland Apps édite aussi <a href="{% include l.html url="/apps/shogiful/" %}"{% if l_en %} hreflang="en"{% endif %}>Shogiful{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a> pour le shogi (échecs japonais) et <a href="{% include l.html url="/apps/xiangqiful/" %}"{% if l_en %} hreflang="en"{% endif %}>Xiangqiful{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a> pour le xiangqi (échecs chinois). Chessful est publiée par Lagerland Apps, un développeur Apple indépendant en Finlande.
+Chessful n’a pas de jeu en ligne, et vos parties restent sur vos appareils et dans votre propre iCloud. La version gratuite comprend toutes les leçons et toutes les explications, avec 2 analyses, 3 puzzles et 2 indices du coach par jour. Pro supprime ces limites et ouvre les 40 adversaires, les 96 finales et le répertoire complet, pour {P_MONTHLY}/mois ou {P_YEARLY}/an avec {TRIAL}, ou {P_LIFETIME} en achat unique pour un [accès à vie](#pricing). <a href="{% include l.html url="/apps/chessful/privacy/" %}"{% if l_en %} hreflang="en"{% endif %}>Aucun compte n’est nécessaire, et l’app n’a ni publicité, ni mesure d’audience, ni suivi{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>. Lagerland Apps édite aussi <a href="{% include l.html url="/apps/shogiful/" %}"{% if l_en %} hreflang="en"{% endif %}>Shogiful{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a> pour le shogi (échecs japonais) et <a href="{% include l.html url="/apps/xiangqiful/" %}"{% if l_en %} hreflang="en"{% endif %}>Xiangqiful{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a> pour le xiangqi (échecs chinois). Chessful est publiée par Lagerland Apps, un développeur Apple indépendant en Finlande.

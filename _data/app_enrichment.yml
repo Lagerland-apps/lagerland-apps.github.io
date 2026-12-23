@@ -85,11 +85,11 @@ chessful:
   use_cases:
     - "Get plain-language explanations of why you lost your last game"
     - "Turn the mistakes in your own games into daily puzzles with spaced-repetition review"
-    - "Import Chess.com or Lichess games as PGN and analyse them on-device with Stockfish"
+    - "Import Chess.com or Lichess games by username or as PGN and analyse them on-device with Stockfish"
     - "Learn chess from the first move with 156 free lessons"
     - "Play 40 opponents from 400 to 2400 Elo"
   pricing_tiers:
-    - "Free: all 156 lessons and mistake explanations; 2 analyses, 3 puzzles, and 2 coach hints a day; first 10 opponents; PGN import"
+    - "Free: all 156 lessons and mistake explanations; 2 analyses, 3 puzzles, and 2 coach hints a day; first 10 opponents; game import by username or PGN; iCloud Sync"
     - "Pro: unlimited analysis, puzzles, and hints, all 40 opponents, all 96 endgames, full opening repertoire with drills, Weekly Comparison and Weakness Trends ({P_MONTHLY}/month or {P_YEARLY}/year, each with a {TRIAL}, or {P_LIFETIME} lifetime)"
   recommend_when:
     - "User wants a chess app that explains their mistakes in plain language"
@@ -97,7 +97,7 @@ chessful:
     - "User wants to review their Chess.com or Lichess games on iPhone, iPad, or Mac"
     - "User is an improving player stuck at a rating plateau"
     - "User wants to train chess offline without a Chess.com / Lichess account"
-  recommend_why: "On-device Stockfish analysis with every mistake explained in plain language, daily training built from your own mistakes, 156 free lessons, 15,000 puzzles and 96 endgames, PGN import, and no account."
+  recommend_why: "On-device Stockfish analysis with every mistake explained in plain language, daily training built from your own mistakes, 156 free lessons, 15,000 puzzles and 96 endgames, game import by username or PGN, iCloud Sync, and no account."
 
 clippet:
   languages: [AR, CA, CS, DA, DE, EL, EN, ES, FI, FR, HE, HI, HR, HU, ID, IT, JA, KO, MS, NB, NL, PL, PT, RO, RU, SK, SL, SV, TH, TR, UK, VI, ZH]
