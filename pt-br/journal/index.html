@@ -4,18 +4,19 @@ ref: /journal/
 permalink: /pt-br/journal/
 translated_from: 2026-10-26
 title: "Blog"
-quick_answer: "O blog da Lagerland Apps, um estúdio de uma pessoa só, responde a perguntas do dia a dia com as fontes de cada resposta e diz onde um dos nossos apps ajuda e onde não ajuda. Em português, os temas são treino de força e passos por dia. Os artigos sobre saúde de pessoas ou de animais e sobre leis citam órgãos oficiais e estudos, e não substituem um médico, um veterinário ou um advogado."
+quick_answer: "O blog da Lagerland Apps, um estúdio de uma pessoa só, responde a perguntas do dia a dia com as fontes de cada resposta e diz onde um dos nossos apps ajuda e onde não ajuda. Em português, os temas são treino de força e passos por dia; coração, respiração e sono; e trabalho noturno e escalas. Os artigos sobre saúde de pessoas ou de animais e sobre leis citam órgãos oficiais e estudos, e não substituem um médico, um veterinário ou um advogado."
 seo:
   title: "Blog: treino, sono e saúde, com as fontes"
   description: "Artigos com fontes que respondem a perguntas do dia a dia: treino de força, passos por dia, sono, saúde e o que muda no trabalho em turnos."
   keywords:
     - quantos passos por dia
     - divisão de treino
+    - frequência cardíaca em repouso
+    - fim da escala 6x1
     - blog lagerland apps
     - quanto tempo descansar entre séries
     - semana de deload
     - como calcular 1rm
-    - treinar até a falha
 last_updated: 2026-12-23
 ---
 {%- include t.html -%}
@@ -68,7 +69,27 @@ last_updated: 2026-12-23
     { "@type": "ListItem", "position": 10, "url": "{{ site.url }}/pt-br/journal/quantas-vezes-treinar-por-semana/", "name": "Quantas vezes treinar por semana para ganhar massa, emagrecer ou começar?" },
     { "@type": "ListItem", "position": 11, "url": "{{ site.url }}/pt-br/journal/aquecimento-antes-do-treino/", "name": "Aquecimento antes do treino: como fazer na musculação, com exemplo de séries em kg" },
     { "@type": "ListItem", "position": 12, "url": "{{ site.url }}/pt-br/journal/dor-muscular-depois-do-treino/", "name": "Dor muscular depois do treino: quanto tempo dura, o que fazer e quando se preocupar" },
-    { "@type": "ListItem", "position": 13, "url": "{{ site.url }}/pt-br/journal/treinar-ate-a-falha/", "name": "Treinar até a falha é necessário para hipertrofia? Quando vale a pena e quando parar antes" }
+    { "@type": "ListItem", "position": 13, "url": "{{ site.url }}/pt-br/journal/treinar-ate-a-falha/", "name": "Treinar até a falha é necessário para hipertrofia? Quando vale a pena e quando parar antes" },
+    { "@type": "ListItem", "position": 14, "url": "{{ site.url }}/pt-br/journal/apple-watch-hrv-without-a-baseline/", "name": "HRV baixo no Apple Watch: sem uma linha de base, o número diz quase nada" },
+    { "@type": "ListItem", "position": 15, "url": "{{ site.url }}/pt-br/journal/frequencia-cardiaca-em-repouso/", "name": "Frequência cardíaca em repouso: quantos batimentos por minuto são normais" },
+    { "@type": "ListItem", "position": 16, "url": "{{ site.url }}/pt-br/journal/frequencia-cardiaca-dormindo/", "name": "Frequência cardíaca dormindo: o que é normal, alta e mínima" },
+    { "@type": "ListItem", "position": 17, "url": "{{ site.url }}/pt-br/journal/frequencia-respiratoria-normal/", "name": "Frequência respiratória normal: adultos, crianças e idosos" },
+    { "@type": "ListItem", "position": 18, "url": "{{ site.url }}/pt-br/journal/saturacao-de-oxigenio-normal/", "name": "Saturação de oxigênio normal: qual valor é esperado e quando se preocupar" },
+    { "@type": "ListItem", "position": 19, "url": "{{ site.url }}/pt-br/journal/vo2-maximo/", "name": "VO2 máximo: tabela por idade e sexo e o que o Apple Watch estima" },
+    { "@type": "ListItem", "position": 20, "url": "{{ site.url }}/pt-br/journal/zonas-de-frequencia-cardiaca/", "name": "Zonas de frequência cardíaca: como calcular as cinco zonas e a zona 2" },
+    { "@type": "ListItem", "position": 21, "url": "{{ site.url }}/pt-br/journal/sono-profundo/", "name": "Sono profundo: quanto tempo é normal por noite e o que o reduz" },
+    { "@type": "ListItem", "position": 22, "url": "{{ site.url }}/pt-br/journal/sono-rem/", "name": "Sono REM: o que é, quanto tempo dura e por que varia" },
+    { "@type": "ListItem", "position": 23, "url": "{{ site.url }}/pt-br/journal/ciclo-do-sono/", "name": "Ciclo do sono: quanto dura e como calcular a hora de dormir" },
+    { "@type": "ListItem", "position": 24, "url": "{{ site.url }}/pt-br/journal/quantas-horas-de-sono-por-idade/", "name": "Quantas horas de sono por idade: tabela de bebês a idosos" },
+    { "@type": "ListItem", "position": 25, "url": "{{ site.url }}/pt-br/journal/trabalhar-a-noite-faz-mal/", "name": "Trabalhar de madrugada faz mal? O que as pesquisas mostram e o que ajuda" },
+    { "@type": "ListItem", "position": 26, "url": "{{ site.url }}/pt-br/journal/ciclo-circadiano/", "name": "Ciclo circadiano: o que é, sintomas de desregulação e como regular" },
+    { "@type": "ListItem", "position": 27, "url": "{{ site.url }}/pt-br/journal/cafeina-quanto-tempo-dura/", "name": "Cafeína: quanto tempo dura no corpo e quando parar antes de dormir" },
+    { "@type": "ListItem", "position": 28, "url": "{{ site.url }}/pt-br/journal/quanto-tempo-deve-durar-um-cochilo/", "name": "Cochilo: quanto tempo deve durar para descansar sem acordar grogue" },
+    { "@type": "ListItem", "position": 29, "url": "{{ site.url }}/pt-br/journal/escala-12x36/", "name": "Escala 12x36: como funciona, horas semanais, feriado e intervalo" },
+    { "@type": "ListItem", "position": 30, "url": "{{ site.url }}/pt-br/journal/fim-da-escala-6x1/", "name": "Fim da escala 6x1: quando entrou em vigor e como fica a 5x2" },
+    { "@type": "ListItem", "position": 31, "url": "{{ site.url }}/pt-br/journal/turno-de-revezamento/", "name": "Turno de revezamento: jornada de 6 horas, CLT e escalas 4x2, 6x2 e 4x4" },
+    { "@type": "ListItem", "position": 32, "url": "{{ site.url }}/pt-br/journal/adicional-noturno/", "name": "Adicional noturno: horário, percentual, hora reduzida e como calcular" },
+    { "@type": "ListItem", "position": 33, "url": "{{ site.url }}/pt-br/journal/intervalo-entre-jornadas/", "name": "Intervalo entre jornadas: as 11 horas, a 12x36 e o que acontece se não for cumprido" }
   ]
 }
 </script>
@@ -136,6 +157,98 @@ last_updated: 2026-12-23
     <a class="card card-app" href="/pt-br/journal/treinar-ate-a-falha/">
       <div class="card-title">Treinar até a falha é necessário para hipertrofia? Quando vale a pena e quando parar antes</div>
       <div class="card-text">O que dizem as meta-análises sobre treinar até a falha, o que é repetição em reserva e como decidir em cada série.</div>
+    </a>
+  </div>
+</section>
+
+<section class="section reveal" id="tema-2">
+  <h2 class="h2">Coração, respiração e sono</h2>
+  <div class="grid grid-2 stagger">
+    <a class="card card-app" href="/pt-br/journal/apple-watch-hrv-without-a-baseline/">
+      <div class="card-title">HRV baixo no Apple Watch: sem uma linha de base, o número diz quase nada</div>
+      <div class="card-text">Uma VFC de 42 ms é excelente para uma pessoa e preocupante para outra, e a sua linha de base é o que mostra em qual caso você está.</div>
+    </a>
+    <a class="card card-app" href="/pt-br/journal/frequencia-cardiaca-em-repouso/">
+      <div class="card-title">Frequência cardíaca em repouso: quantos batimentos por minuto são normais</div>
+      <div class="card-text">A faixa de um adulto vai de cerca de 50 a 100 bpm, conforme a referência, e valores mais baixos são comuns em atletas.</div>
+    </a>
+    <a class="card card-app" href="/pt-br/journal/frequencia-cardiaca-dormindo/">
+      <div class="card-title">Frequência cardíaca dormindo: o que é normal, alta e mínima</div>
+      <div class="card-text">Quanto o coração desacelera à noite em adultos e crianças, quando um valor baixo é comum e quando procurar um médico.</div>
+    </a>
+    <a class="card card-app" href="/pt-br/journal/frequencia-respiratoria-normal/">
+      <div class="card-title">Frequência respiratória normal: adultos, crianças e idosos</div>
+      <div class="card-text">Os valores de referência de respirações por minuto em adultos, crianças e idosos, como contar em casa e quando procurar atendimento.</div>
+    </a>
+    <a class="card card-app" href="/pt-br/journal/saturacao-de-oxigenio-normal/">
+      <div class="card-title">Saturação de oxigênio normal: qual valor é esperado e quando se preocupar</div>
+      <div class="card-text">Os valores de referência da saturação de oxigênio, os limites de alerta, o que muda no sono e o que o Apple Watch mede.</div>
+    </a>
+    <a class="card card-app" href="/pt-br/journal/vo2-maximo/">
+      <div class="card-title">VO2 máximo: tabela por idade e sexo e o que o Apple Watch estima</div>
+      <div class="card-text">A tabela brasileira de percentis de VO2 máximo por sexo e idade, como o valor é medido e o que o número do Apple Watch quer dizer.</div>
+    </a>
+    <a class="card card-app" href="/pt-br/journal/zonas-de-frequencia-cardiaca/">
+      <div class="card-title">Zonas de frequência cardíaca: como calcular as cinco zonas e a zona 2</div>
+      <div class="card-text">Fórmulas para a frequência máxima, tabela das cinco zonas por idade, zona 2, queima de gordura e Apple Watch.</div>
+    </a>
+    <a class="card card-app" href="/pt-br/journal/sono-profundo/">
+      <div class="card-title">Sono profundo: quanto tempo é normal por noite e o que o reduz</div>
+      <div class="card-text">Quanto sono profundo é normal por noite, o que o diferencia do REM e como ler o número do relógio.</div>
+    </a>
+    <a class="card card-app" href="/pt-br/journal/sono-rem/">
+      <div class="card-title">Sono REM: o que é, quanto tempo dura e por que varia</div>
+      <div class="card-text">O que é o sono REM, quanto tempo ele dura, o que o deixa mais curto ou mais longo e o que o relógio consegue medir.</div>
+    </a>
+    <a class="card card-app" href="/pt-br/journal/ciclo-do-sono/">
+      <div class="card-title">Ciclo do sono: quanto dura e como calcular a hora de dormir</div>
+      <div class="card-text">O que acontece em cada ciclo, uma tabela de horários para acordar às 6h e às 7h e os limites da regra dos 90 minutos.</div>
+    </a>
+    <a class="card card-app" href="/pt-br/journal/quantas-horas-de-sono-por-idade/">
+      <div class="card-title">Quantas horas de sono por idade: tabela de bebês a idosos</div>
+      <div class="card-text">A tabela de horas de sono por idade, o que muda entre as fontes e o que dizem os estudos sobre dormir 6 horas.</div>
+    </a>
+  </div>
+</section>
+
+<section class="section reveal" id="tema-3">
+  <h2 class="h2">Trabalho noturno, escalas e cansaço</h2>
+  <div class="grid grid-2 stagger">
+    <a class="card card-app" href="/pt-br/journal/trabalhar-a-noite-faz-mal/">
+      <div class="card-title">Trabalhar de madrugada faz mal? O que as pesquisas mostram e o que ajuda</div>
+      <div class="card-text">O que as grandes revisões e a IARC dizem sobre o trabalho noturno, o que elas não provam e o que ajuda quem precisa trabalhar de madrugada.</div>
+    </a>
+    <a class="card card-app" href="/pt-br/journal/ciclo-circadiano/">
+      <div class="card-title">Ciclo circadiano: o que é, sintomas de desregulação e como regular</div>
+      <div class="card-text">O que é o ciclo circadiano, como a luz o ajusta, quais sinais indicam que ele está fora de hora e o que fazer.</div>
+    </a>
+    <a class="card card-app" href="/pt-br/journal/cafeina-quanto-tempo-dura/">
+      <div class="card-title">Cafeína: quanto tempo dura no corpo e quando parar antes de dormir</div>
+      <div class="card-text">Quanto tempo a cafeína fica no corpo, quanto sobra hora a hora, o limite diário e o horário para parar antes de dormir.</div>
+    </a>
+    <a class="card card-app" href="/pt-br/journal/quanto-tempo-deve-durar-um-cochilo/">
+      <div class="card-title">Cochilo: quanto tempo deve durar para descansar sem acordar grogue</div>
+      <div class="card-text">A duração ideal do cochilo para o dia a dia e para o turno da noite, com o que os estudos mostram sobre cochilos longos.</div>
+    </a>
+    <a class="card card-app" href="/pt-br/journal/escala-12x36/">
+      <div class="card-title">Escala 12x36: como funciona, horas semanais, feriado e intervalo</div>
+      <div class="card-text">Plantões por mês, feriado, intervalo, noite e o que muda na 12x36 com o fim da 6x1.</div>
+    </a>
+    <a class="card card-app" href="/pt-br/journal/fim-da-escala-6x1/">
+      <div class="card-title">Fim da escala 6x1: quando entrou em vigor e como fica a 5x2</div>
+      <div class="card-text">Datas, regras da 5x2, exceções, salário e horas extras depois da Emenda Constitucional 141/2026.</div>
+    </a>
+    <a class="card card-app" href="/pt-br/journal/turno-de-revezamento/">
+      <div class="card-title">Turno de revezamento: jornada de 6 horas, CLT e escalas 4x2, 6x2 e 4x4</div>
+      <div class="card-text">O que diz a lei, quando há revezamento, o que acontece com 8 horas, exemplos de escalas e o efeito sobre o sono.</div>
+    </a>
+    <a class="card card-app" href="/pt-br/journal/adicional-noturno/">
+      <div class="card-title">Adicional noturno: horário, percentual, hora reduzida e como calcular</div>
+      <div class="card-text">Horário, percentual, hora reduzida, prorrogação após as 5h, 12x36 e um cálculo em reais.</div>
+    </a>
+    <a class="card card-app" href="/pt-br/journal/intervalo-entre-jornadas/">
+      <div class="card-title">Intervalo entre jornadas: as 11 horas, a 12x36 e o que acontece se não for cumprido</div>
+      <div class="card-text">A regra das 11 horas, exemplos de horários, o intrajornada, a 12x36, motoristas e o que mudou em 2025.</div>
     </a>
   </div>
 </section>

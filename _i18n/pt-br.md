@@ -13,7 +13,7 @@ Brazil is its own market: these pages are written from the ENGLISH pages, never 
 | Tier 1 pages | written (Sonnet, one writer per page) and reviewed 2026-12-23, no native review yet: home, apps hub, 26 app pages (Goful unlisted), 26 support pages, 26 privacy policies + Clippet terms, about, support hub, transparency (+ `_data/i18n_transparency/pt-br.yml`), llms.txt, llms-full.txt, 26 OG cards. Home, app pages, about and support hub had a blind back-translation check |
 | Tier 2 pages | written (Sonnet, one writer per page) and reviewed 2026-12-23, no native review yet: 6 guides, 3 local-only guides (limitar-tempo-de-uso-iphone, como-colocar-contagem-regressiva-no-iphone, app-escala-de-trabalho), 4 audience pages, both hubs, 13 llms.txt lines. for/indie-ios-developers English-only by choice. Tier 2 complete |
 | Tier 3 pages | written (Sonnet, two to four pages per writer) and reviewed 2026-12-23, no native review yet: hub and 81 comparisons in batches 1 to 4 (16, 17, 19, 29), incl. 8 Brazil-only: alternativa-ao-sleep-cycle, alternativa-ao-supershift, alternativa-ao-appblock, alternativa-ao-todoist, alternativa-ao-structured, alternativa-ao-mobills, alternativa-ao-organizze, alternativa-ao-ilovepdf. Tier 3 complete; left out for lack of demand: see the research file |
-| Tier 4 pages | written (Sonnet, two to five posts per writer) and reviewed by separate agents 2026-12-23, no native review yet: journal hub and 13 posts in batch 1 (13), 8 of them Brazil-only. More batches follow |
+| Tier 4 pages | written (Sonnet, two to five posts per writer) and reviewed by separate agents 2026-12-23, no native review yet: journal hub and 33 posts in batches 1 to 2 (13, 20), 27 of them Brazil-only. More batches follow |
 | Live | yes, `live: true` since 2026-12-23 (Tier 1; 81 indexable URLs; 96 with Tier 2, 178 with Tier 3) |
 | Native review | none (NATIVE REVIEWER: none). Every page is logged as "no native review yet" |
 | Build time | 269 s of CPU with the setup in place (1,614 audited pages, 2026-12-23); 786 s on the clock because the Mac was overloaded by other jobs; Tier 3: 265 s in Jekyll on the Mac with a second build running (1,795 audited pages) |
@@ -310,6 +310,26 @@ Whileback page), `open finance é seguro` (bill guide), `jogos de estratégia of
 | journal/aquecimento-antes-do-treino* | GymLogger X | `aquecimento antes do treino` | `aquecimento antes do treino de musculação`, `aquecimento antes do treino de pernas`, `aquecimento antes do treino de costas` |
 | journal/dor-muscular-depois-do-treino* | LiftLog | `dor muscular depois do treino` | `dor muscular depois do treino o que fazer`, `dor muscular tardia`, `dor muscular tardia quanto tempo dura` |
 | journal/treinar-ate-a-falha* | GymLogger X | `treinar até a falha` | `treinar até a falha é bom`, `treinar até a falha hipertrofia`, `treinar até a falha faz mal` |
+| journal/apple-watch-hrv-without-a-baseline | Observa | `hrv baixo` | `hrv baixo o que significa`, `vfc baixa`, `vfc baixa o que fazer` |
+| journal/frequencia-cardiaca-em-repouso* | Observa | `frequência cardíaca em repouso` | `frequência cardíaca em repouso ideal`, `batimentos por minuto normal`, `frequência cardíaca em repouso abaixo de 60` |
+| journal/frequencia-cardiaca-dormindo* | Observa | `frequência cardíaca dormindo` | `frequência cardíaca dormindo normal`, `frequência cardíaca dormindo adulto`, `frequência cardíaca mínima dormindo` |
+| journal/frequencia-respiratoria-normal* | Observa | `frequência respiratória normal` | `frequência respiratória normal adulto`, `frequência respiratória normal por idade`, `frequência respiratória normal idoso` |
+| journal/saturacao-de-oxigenio-normal* | Observa | `saturação de oxigênio normal` | `saturação de oxigênio normal em idoso`, `saturação de oxigênio normal em crianças`, `saturação de oxigênio durante o sono` |
+| journal/vo2-maximo* | Observa | `vo2 max tabela` | `vo2 máximo`, `vo2 max por idade`, `vo2 max ideal` |
+| journal/zonas-de-frequencia-cardiaca* | Observa | `zonas de frequência cardíaca` | `zonas de frequência cardíaca por idade`, `frequência cardíaca máxima`, `zona 2 cardio` |
+| journal/sono-profundo* | Observa | `sono profundo` | `sono profundo quantas horas`, `quanto de sono profundo é normal`, `quanto tempo de sono profundo é normal por noite` |
+| journal/sono-rem* | Observa | `sono rem` | `o que é sono rem`, `sono rem o que significa`, `sono rem quanto tempo` |
+| journal/ciclo-do-sono* | Observa | `ciclo do sono` | `ciclo do sono calcular`, `ciclo do sono dura quanto tempo`, `ciclo do sono para acordar as 6` |
+| journal/quantas-horas-de-sono-por-idade* | Observa | `quantas horas de sono por idade` | `quantas horas de sono por dia`, `quantas horas de sono adulto`, `quantas horas de sono criança` |
+| journal/trabalhar-a-noite-faz-mal* | AfterShift | `trabalhar de madrugada faz mal` | `trabalhar à noite faz mal`, `trabalhar de madrugada faz mal à saúde`, `trabalhar a noite faz mal pro coração` |
+| journal/ciclo-circadiano* | AfterShift | `ciclo circadiano` | `ciclo circadiano do sono como regular`, `ciclo circadiano desregulado sintomas`, `ciclo circadiano para quem trabalha a noite` |
+| journal/cafeina-quanto-tempo-dura* | AfterShift | `cafeína quanto tempo dura` | `cafeina quanto tempo dura no corpo`, `cafeina quanto tempo dura o efeito`, `cafeina quanto tempo para fazer efeito` |
+| journal/quanto-tempo-deve-durar-um-cochilo* | AfterShift | `cochilo quanto tempo` | `cochilo de quanto tempo faz bem`, `cochilo reparador quanto tempo`, `cochilo da tarde quanto tempo` |
+| journal/escala-12x36* | AfterShift | `escala 12x36` | `escala 12x36 quantas horas semanais`, `escala 12x36 tem direito a feriado`, `escala 12x36 intervalo` |
+| journal/fim-da-escala-6x1* | AfterShift | `fim da escala 6x1` | `escala 6x1 quando entra em vigor`, `escala 5x2 como funciona`, `fim da escala 6x1 quem fica de fora` |
+| journal/turno-de-revezamento* | AfterShift | `turno de revezamento` | `turno ininterrupto de revezamento`, `turno de revezamento clt`, `turno de revezamento 8 horas` |
+| journal/adicional-noturno* | AfterShift | `adicional noturno` | `adicional noturno como calcular`, `adicional noturno é quantos por cento`, `adicional noturno é de que horas a que horas` |
+| journal/intervalo-entre-jornadas* | AfterShift | `intervalo entre jornadas` | `intervalo entre jornadas clt`, `intervalo entre jornadas 11 horas`, `intervalo interjornada e intrajornada` |
 
 ## Screenshots
 
