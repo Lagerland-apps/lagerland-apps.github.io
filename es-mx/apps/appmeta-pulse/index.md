@@ -209,8 +209,8 @@ founder:
     - "La clave de API se queda en el llavero del iPhone y las solicitudes van por HTTPS directo a Apple"
     - "Se financia con las ventas de las apps del estudio, sin anuncios ni inversionistas"
   external_link:
-    href: "/alternatives/"
-    label: "Compara AppMeta Pulse con AppStats, App Sales y Appfigures (en inglés)"
+    href: "/es-mx/alternatives/"
+    label: "Mira las comparativas entre las apps de Lagerland y otras apps conocidas"
 
 enrichment:
   use_cases:

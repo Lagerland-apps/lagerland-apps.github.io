@@ -1,0 +1,206 @@
+---
+layout: default
+local_only: true
+permalink: /es-mx/alternatives/alternativa-a-monefy/
+title: "Alternativa a Monefy"
+quick_answer: "Sí, Monefy es gratis para descargar. Monefy Premium se paga aparte: en el App Store de México aparece a $959.00 y a $1,299.00, en pesos mexicanos, y su descripción habla de una suscripción que se renueva automáticamente. Monefy sirve para anotar lo que gastas y verlo en una gráfica. AllPaid, nuestra app, lleva los pagos que se repiten, como la renta, los servicios, las suscripciones y los contratos, y te avisa antes de que venzan. No es una app de presupuestos ni anota gastos diarios. Si quieres saber en qué se va tu dinero, Monefy te conviene más."
+seo:
+  title: "¿Monefy es gratis o de paga? Precio y una alternativa"
+  description: "Monefy se descarga gratis y Premium se paga aparte. Aquí están sus precios en México, cómo funciona y en qué caso te sirve más AllPaid."
+  keywords:
+    - "monefy es gratis"
+    - "monefy precio"
+    - "monefy cómo funciona"
+    - "monefy premium"
+    - "monefy gratis"
+    - "monefy en español"
+    - "monefy app"
+last_updated: 2026-12-23
+---
+{%- include t.html -%}
+{%- assign app = site.apps | where: "slug", "allpaid" | first -%}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "{{ site.url }}/es-mx/alternatives/alternativa-a-monefy/#webpage",
+  "url": "{{ site.url }}/es-mx/alternatives/alternativa-a-monefy/",
+  "name": {{ page.seo.title | jsonify }},
+  "description": {{ page.seo.description | jsonify }},
+  "isPartOf": { "@id": "{{ site.url }}/es-mx/#website" },
+  "about": { "@id": "{{ site.url }}/#organization" },
+  "inLanguage": "es-MX",
+  "breadcrumb": {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Lagerland Apps", "item": "{{ site.url }}/es-mx/" },
+      { "@type": "ListItem", "position": 2, "name": "Comparativas", "item": "{{ site.url }}/es-mx/alternatives/" },
+      { "@type": "ListItem", "position": 3, "name": "Alternativa a Monefy", "item": "{{ site.url }}/es-mx/alternatives/alternativa-a-monefy/" }
+    ]
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "es-MX",
+  "mainEntity": [
+    { "@type": "Question", "name": "¿Monefy es gratis?", "acceptedAnswer": { "@type": "Answer", "text": "Sí, la descarga es gratis. Lo que se paga es Monefy Premium, una suscripción que se renueva automáticamente, según su descripción." } },
+    { "@type": "Question", "name": "¿Cuánto cuesta Monefy Premium en México?", "acceptedAnswer": { "@type": "Answer", "text": "En el App Store de México aparecen dos precios: $959.00 y $1,299.00. La lista no dice a qué periodo corresponde cada uno, así que revísalo antes de confirmar la compra. Si después quieres cancelar, entra a Configuración > [tu nombre] > Suscripciones." } },
+    { "@type": "Question", "name": "¿Cómo funciona Monefy?", "acceptedAnswer": { "@type": "Answer", "text": "Cada vez que gastas, agregas un registro con el monto, y la app muestra la distribución de tus gastos en una gráfica. La lista de registros da más detalle, y puedes crear o cambiar categorías. Así lo explica su descripción en el App Store." } },
+    { "@type": "Question", "name": "¿Monefy está en español?", "acceptedAnswer": { "@type": "Answer", "text": "Sí, el español está entre los idiomas que indica su página del App Store de México." } },
+    { "@type": "Question", "name": "¿Puedo usar AllPaid en lugar de Monefy?", "acceptedAnswer": { "@type": "Answer", "text": "Para anotar gastos, no: AllPaid no registra tus compras ni tus ingresos y no hace presupuestos. Si también se te pasan las fechas de pago, puedes usar las dos, Monefy para los gastos y AllPaid para recibos, suscripciones y contratos." } }
+  ]
+}
+</script>
+
+<section class="hero hero--home">
+  <div class="hero-left reveal">
+    <p class="overline">Registro de gastos · Avisos de pago · Precio en México</p>
+    <h1 class="h1">¿Monefy es gratis?<br><span class="gradient-text">Su precio en México y una alternativa para tus pagos.</span></h1>
+    <p class="lead">Según su página del App Store, Monefy es una app para anotar lo que gastas, por categorías, y verlo en una gráfica. En México aparece como “Monefy - Budget Planner”. AllPaid se ocupa de lo que falta por pagar: agregas cada recibo y te avisa antes de que venza.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="{% include l.html url="/apps/allpaid/" %}"{% if l_en %} hreflang="en"{% endif %}>Ver AllPaid{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+      <a class="btn btn-secondary" href="#compare">Comparar</a>
+    </div>
+  </div>
+</section>
+
+{% include quick-answer.html %}
+
+<section id="compare" class="section reveal">
+  <h2 class="h2">¿Cómo funciona Monefy y en qué se distingue de AllPaid?</h2>
+  <p class="lead">En una anotas lo que ya gastaste; en la otra, lo que tienes que pagar.</p>
+  <div class="grid grid-2 stagger">
+    <div class="card">
+      <div class="card-title">Qué anotas</div>
+      <div class="card-text"><strong>AllPaid:</strong> Cada recibo una sola vez, con su fecha de vencimiento y cada cuánto se repite. También suscripciones y contratos.<br><br><strong>Monefy:</strong> Cada gasto, según su descripción: escribes el monto, y puedes crear o cambiar las categorías.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">Cuándo te sirve</div>
+      <div class="card-text"><strong>AllPaid:</strong> Antes del vencimiento. El recordatorio llega a las 9:00 a.m., y ahí mismo puedes marcar el pago como hecho.<br><br><strong>Monefy:</strong> Después de gastar, para ver en una gráfica y en la lista de registros en qué se fue el dinero.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">Presupuesto y monedas</div>
+      <div class="card-text"><strong>AllPaid:</strong> No arma presupuestos, no registra ingresos y no convierte monedas. El Resumen de gastos muestra cuánto cuestan tus recibos recurrentes al mes y al año.<br><br><strong>Monefy:</strong> Su descripción menciona un modo de presupuesto, varias cuentas, varias monedas y una calculadora integrada.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">Respaldo y sincronización</div>
+      <div class="card-text"><strong>AllPaid:</strong> Tus recibos se quedan en tus dispositivos. Con Pro puedes activar la sincronización con iCloud, en tu propio iCloud privado. No exporta datos.<br><br><strong>Monefy:</strong> Su descripción menciona sincronización con tu cuenta de Google Drive o Dropbox, respaldo y exportación de datos.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">Privacidad</div>
+      <div class="card-text"><strong>AllPaid:</strong> No pide cuenta ni muestra anuncios, y no incluye analítica ni SDK de terceros.<br><br><strong>Monefy:</strong> Su sección de privacidad declara datos no asociados con tu identidad, entre ellos el ID del dispositivo para publicidad de terceros. Apple no verifica esa información.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">Precio</div>
+      <div class="card-text"><strong>AllPaid:</strong> Gratis con hasta 3 recibos. Pro cuesta {P_MONTHLY@allpaid}/mes, {P_YEARLY@allpaid}/año o {P_LIFETIME@allpaid} una sola vez.<br><br><strong>Monefy:</strong> La descarga es gratis. Monefy Premium aparece a $959.00 y a $1,299.00, y la lista no indica el periodo de cada precio.</div>
+    </div>
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">AllPaid y Monefy en una tabla</h2>
+  <p class="lead">Los datos de Monefy vienen de su página del App Store de México.</p>
+  <div class="card" style="overflow-x:auto;padding:0;">
+    <table class="compare-matrix" style="width:100%;border-collapse:collapse;font-size:var(--text-sm);">
+      <thead>
+        <tr style="text-align:left;">
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">Función</th>
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">AllPaid</th>
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">Monefy</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>Registro de gastos diarios</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">No, solo recibos, suscripciones y contratos</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Sí</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>Avisos antes de cada vencimiento</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Sí, a las 9:00 a.m.</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Su descripción no los menciona</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>Fechas de fin de contrato</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Sí</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Su descripción no las menciona</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>Modo de presupuesto</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">No</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Sí</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>Exportar datos</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">No</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Sí</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>Bloqueo de la app</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Face ID, Touch ID o código</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Con contraseña, según su descripción</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>Dispositivos</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">iPhone, iPad y Mac</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">iPhone, con iOS 18 o posterior</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>En español</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Sí</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Sí</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);"><strong>Ideal para</strong></td><td style="padding:var(--s-3) var(--s-4);">Que no se te pase un vencimiento</td><td style="padding:var(--s-3) var(--s-4);">Ver en qué gastas</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="testimonials-footnote" style="margin-top:var(--s-3);">Fuente: página de Monefy en el App Store de México, consulta del 23 de diciembre de 2026. Ahí tiene 4.8 de 5, con 4,173 calificaciones. Los precios y las funciones cambian, así que revisa la página antes de decidir.</p>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">¿Anotar gastos o recordar pagos?</h2>
+  <div class="grid grid-2 stagger">
+    <div class="card">
+      <div class="card-title">Elige AllPaid si…</div>
+      <ul class="bullets">
+        <li>Lo que te preocupa es que se te pase la renta, la luz o el internet</li>
+        <li>Quieres un aviso antes de que un contrato termine y se renueve</li>
+        <li>Quieres guardar el comprobante o el contrato en PDF con su recibo</li>
+        <li>Prefieres una app sin anuncios, sin cuenta y con los datos en tus propios dispositivos</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="card-title">Quédate con Monefy si…</div>
+      <ul class="bullets">
+        <li>Quieres anotar cada gasto y ver en una gráfica a dónde va tu dinero</li>
+        <li>Te sirve un modo de presupuesto</li>
+        <li>Manejas varias monedas o varias cuentas</li>
+        <li>Quieres exportar tus datos o sincronizarlos con Google Drive o Dropbox</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+{% if app %}
+<section class="section reveal">
+  <h2 class="h2">Sobre AllPaid</h2>
+  <div class="grid grid-2 stagger">
+    {% include app-card.html app=app %}
+  </div>
+</section>
+{% endif %}
+
+<section id="faq" class="section reveal">
+  <div class="section-center"><p class="overline">Preguntas</p><h2 class="h2">Preguntas frecuentes</h2></div>
+  <div class="faq">
+    <details class="faq-item" open><summary>¿Monefy es gratis?</summary><div class="faq-a">Sí, la descarga es gratis. Lo que se paga es Monefy Premium, una suscripción que se renueva automáticamente, según su descripción.</div></details>
+    <details class="faq-item"><summary>¿Cuánto cuesta Monefy Premium en México?</summary><div class="faq-a">En el App Store de México aparecen dos precios: $959.00 y $1,299.00. La lista no dice a qué periodo corresponde cada uno, así que revísalo antes de confirmar la compra. Si después quieres cancelar, entra a Configuración > [tu nombre] > Suscripciones.</div></details>
+    <details class="faq-item"><summary>¿Cómo funciona Monefy?</summary><div class="faq-a">Cada vez que gastas, agregas un registro con el monto, y la app muestra la distribución de tus gastos en una gráfica. La lista de registros da más detalle, y puedes crear o cambiar categorías. Así lo explica su descripción en el App Store.</div></details>
+    <details class="faq-item"><summary>¿Monefy está en español?</summary><div class="faq-a">Sí, el español está entre los idiomas que indica su página del App Store de México.</div></details>
+    <details class="faq-item"><summary>¿Puedo usar AllPaid en lugar de Monefy?</summary><div class="faq-a">Para anotar gastos, no: AllPaid no registra tus compras ni tus ingresos y no hace presupuestos. Si también se te pasan las fechas de pago, puedes usar las dos, Monefy para los gastos y AllPaid para recibos, suscripciones y contratos.</div></details>
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">Más comparativas</h2>
+  <p class="lead">Otras apps de dinero y pagos frente a AllPaid.</p>
+  <div class="grid grid-3 stagger">
+    <a class="card" href="/es-mx/alternatives/alternativa-a-mobills/">
+      <div class="card-title">Mobills: qué es y una alternativa</div>
+      <div class="card-text">Mobills reúne tarjetas, presupuestos y alertas. AllPaid lleva solo recibos y contratos, sin crear una cuenta; te basta si no necesitas un presupuesto.</div>
+    </a>
+    <a class="card" href="/es-mx/alternatives/alternativa-a-spendee/">
+      <div class="card-title">Alternativa a Spendee</div>
+      <div class="card-text">AllPaid te recuerda pagos y contratos sin conectarse a tu banco. Para presupuestos y gastos clasificados automáticamente, Spendee es mejor opción.</div>
+    </a>
+    <a class="card" href="/es-mx/alternatives/alternativa-a-wallet-budgetbakers/">
+      <div class="card-title">Alternativa a Wallet by BudgetBakers</div>
+      <div class="card-text">Wallet reúne bancos, deudas y acciones. AllPaid solo recuerda pagos y contratos que agregas a mano. Si quieres ver todo tu dinero junto, elige Wallet.</div>
+    </a>
+  </div>
+  <div class="actions" style="margin-top:var(--s-4);justify-content:center;">
+    <a class="btn btn-secondary" href="{% include l.html url="/alternatives/" %}"{% if l_en %} hreflang="en"{% endif %}>{{ t.alt_all_comparisons }}{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>
+
+<section class="cta-section reveal">
+  <p class="overline">Pruébala</p>
+  <h2 class="h2">Empieza con tres recibos gratis.</h2>
+  <p class="lead">Agrega la renta y los servicios, y recibe un aviso antes de cada vencimiento.</p>
+  <div class="actions">
+    <a class="btn btn-primary" href="{% include l.html url="/apps/allpaid/" %}"{% if l_en %} hreflang="en"{% endif %}>Más sobre AllPaid{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>

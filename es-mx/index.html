@@ -310,10 +310,10 @@ last_updated: 2026-12-23
 
 <!-- ============================
      COMPARED-TO: surface /alternatives/ pages from the home page
-     (Mexican Spanish comparisons do not exist yet: the count is the English one and the links fall back to English)
+     (the count is the number of Mexican Spanish comparisons; a comparison without a translation falls back to English)
      ============================ -->
 <section class="section reveal" aria-labelledby="compare-title">
-  {%- assign comparison_count = site.pages | where: "lang", "en" | where_exp: "p", "p.url contains '/alternatives/'" | size | minus: 1 -%}
+  {%- assign comparison_count = site.pages | where: "lang", "es-mx" | where_exp: "p", "p.url contains '/alternatives/'" | size | minus: 1 -%}
   <h2 class="h2" id="compare-title">Comparativas con las apps que ya conoces</h2>
   <p class="lead">{{ comparison_count }} comparativas lado a lado con las apps que más gente está dejando. También dicen en qué casos la otra app es la mejor opción. Aquí van cuatro; las demás están en la página de comparativas.</p>
   <div class="pairs stagger">

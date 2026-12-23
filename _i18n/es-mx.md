@@ -12,7 +12,8 @@ Mexico is its own market: these pages are written from the ENGLISH pages, never 
 | Keyword research (Tier 1) | 2026-12-23: Google suggest and "People also ask" (Mexico), Bing, App Store hints (storefront 143468), iTunes Search (country=mx). Search Console filtered to Mexico read 2026-12-23, second pass (see Keyword research) |
 | Tier 1 pages | written (Sonnet, one writer per app page) and reviewed 2026-12-23, no native review yet: home, apps hub, 26 app pages (Goful unlisted), 26 support pages, 26 privacy policies + Clippet terms, about, support hub, transparency (+ `_data/i18n_transparency/es-mx.yml`), llms.txt, llms-full.txt, 26 OG cards. Home, hub, app pages, about and support hub had a blind back-translation check |
 | Tier 2 pages | written (Sonnet, one writer per page) and reviewed 2026-12-23, no native review yet: 6 guides, 3 local-only guides (limitar-tiempo-de-pantalla-iphone, como-poner-cuenta-regresiva-en-iphone, app-calendario-de-turnos), 4 audience pages, both hubs, 13 llms.txt lines. for/indie-ios-developers English-only by choice. Tier 2 complete |
-| Tiers 3 and 4 | not started: comparisons and blog link to English |
+| Tier 3 pages | written (Sonnet, three to five pages per writer) and reviewed 2026-12-23, no native review yet: hub and 24 comparisons in batch 1 (24), incl. 7 Mexico-only: alternativa-a-monefy, alternativa-a-mobills, alternativa-a-spendee, alternativa-a-wallet-budgetbakers, alternativa-a-splid, alternativa-a-duolingo-ajedrez, alternativa-a-freeletics. More batches follow |
+| Tier 4 | not started: the blog links to English |
 | Live | yes, `live: true` since 2026-12-23 (Tier 1; 81 indexable URLs, 96 with Tier 2, Goful's 3 pages unlisted) |
 | Native review | none (NATIVE REVIEWER: none). Every page is logged as "no native review yet" |
 | Build time | 321 s for the full site with Tier 2 (1,991 audited pages, 2026-12-23); a look build without the other languages, the journal and the comparisons takes 15 s |
@@ -217,6 +218,39 @@ México, fecha de corte y fecha de pago, cada cuánto se desparasita un perro, j
 Competitor prices on guides: typed as in the Mexican store (`$1,499.00`), read 2026-12-23; a period only where the purchase row names it.
 AfterShift: until I-0554 is decided, no page of ours says it has or lacks a Watch app, or gives a maximum cycle length (the Tier 1 app page still does).
 
+## Tier 3 keywords (2026-12-23)
+
+Research and Mexican store data: `~/Downloads/githubcode/es-mx-tier3-research-2026-12-23.md`. Briefs: `_i18n/es-mx-tier3-brief.md`, `-review-brief.md`. Comparisons own the queries with another app's name;
+app pages and guides keep theirs. `*` = Mexico-only page. Method: the English pages' text was extracted to string files, writers and reviewers edited only the strings, and a script built the
+pages (`~/Downloads/githubcode/tools-translation/es-mx/tier3/`).
+
+| Page | App | Primary query | Secondary queries |
+|---|---|---|---|
+| alternatives/bobby | AllPaid | `bobby app` | `bobby app for iphone`, `bobby app para iphone`, `alternativa a bobby app` |
+| alternatives/alternativa-a-monefy* | AllPaid | `monefy es gratis` | `monefy precio`, `monefy cómo funciona`, `monefy premium` |
+| alternatives/alternativa-a-mobills* | AllPaid | `mobills qué es` | `mobills es seguro`, `mobills precio`, `mobills alternativa` |
+| alternatives/alternativa-a-spendee* | AllPaid | `spendee es gratis` | `spendee app`, `spendee precio`, `spendee premium` |
+| alternatives/alternativa-a-wallet-budgetbakers* | AllPaid | `wallet by budgetbakers es gratis` | `wallet budgetbakers`, `wallet budgetbakers precio`, `wallet budgetbakers premium` |
+| alternatives/splitwise | RightSplit | `alternativa a splitwise` | `splitwise alternativas`, `alternativas gratis a splitwise`, `apps como splitwise` |
+| alternatives/tricount | RightSplit | `tricount cómo funciona` | `qué es tricount y cómo funciona`, `app tricount cómo funciona`, `tricount es gratis` |
+| alternatives/settle-up | RightSplit | `settle up en español` | `settle up español`, `settle up cómo funciona`, `settle up app` |
+| alternatives/alternativa-a-splid* | RightSplit | `splid app` | `splid app gratis`, `splid app vs splitwise`, `splid vs splitwise` |
+| alternatives/chess-com | Chessful | `alternativa a chess.com` | `alternativa a chess com`, `chess com alternativas`, `chess.com es gratis` |
+| alternatives/lichess | Chessful | `lichess es gratis` | `lichess en español`, `lichess iphone app`, `lichess es seguro` |
+| alternatives/chessable | Chessful | `chessable en español` | `chessable cursos en español`, `chessable es gratis`, `chessable precio` |
+| alternatives/magnus-trainer | Chessful | `magnus trainer` | `magnus trainer app`, `magnus trainer premium`, `magnus trainer aprende ajedrez` |
+| alternatives/chessis | Chessful | `chessis para iphone` | `qué es chessis`, `chessis iphone`, `chessis analizador de ajedrez` |
+| alternatives/chessly | Chessful | `chessly es gratis` | `chessly qué es`, `chessly app`, `chessly gothamchess` |
+| alternatives/alternativa-a-duolingo-ajedrez* | Chessful | `duolingo ajedrez es gratis` | `duolingo ajedrez opiniones`, `duolingo ajedrez es bueno`, `ajedrez duolingo cómo jugar` |
+| alternatives/hevy | LiftLog | `hevy es gratis` | `hevy precio`, `precio hevy pro`, `hevy app para que sirve` |
+| alternatives/ladder | LiftLog | `ladder app precio` | `ladder app`, `ladder app vs hevy app`, `ladder app reviews` |
+| alternatives/alternativa-a-freeletics* | LiftLog | `alternativa a freeletics` | `alternativas a freeletics`, `freeletics precio mexico`, `freeletics precio` |
+| alternatives/strong-workout-app | GymLogger X | `strong app gym` | `strong app gratis`, `strong app precio`, `app strong en español` |
+| alternatives/fitbod | GymLogger X | `fitbod es gratis` | `fitbod precio`, `fitbod gratis`, `fitbod en español` |
+| alternatives/jefit | GymLogger X | `jefit en español` | `jefit es gratis`, `jefit precio`, `jefit opiniones` |
+| alternatives/stronglifts-5x5 | GymLogger X | `stronglifts 5x5 español` | `stronglifts 5x5 que es`, `stronglifts 5x5`, `stronglifts 5x5 app` |
+| alternatives/alpha-progression | GymLogger X | `alpha progression opiniones` | `alpha progression gratis`, `alpha progression`, `alpha progression app` |
+
 ## Screenshots
 
 es-MX sets are already in the repo for 23 apps. MediaKit, Mockly and OneHander show the English set.
@@ -254,6 +288,33 @@ From the Tier 2 reviews (2026-12-23): «lo toma» for an app (feminine); «ir co
 «app configurada» («que configuraste»); «avanzan solos» («automáticamente»).
 «lado a lado»; «uno a uno»; «cuesta menos» for "easier"; «como invitado» («en modo invitado»); «tiene problemas sin conexión» for puzzles (reads "has faults offline").
 
+From the Tier 3 reviews (2026-12-23): «SDK de analíticas» («analítica»); «el corazón de tu Apple Watch» (reads as the watch's heart); «construida alrededor»; «alimentar a
+un coach»; «alternativa cercana»; «va detrás de una membresía»; «no se ha comprobado con» («no está probada con»); «filas» for purchase rows; «llegan llenas»; «coaches
+con nombre»; «decida tu programación»; «cubre el registro»; «por tu cuenta, sin cuenta»; «X, mientras que Y» in every llms reason; «grabar DVD» (Mexico: «quemar»);
+«límite de peso» for file size («tamaño»); «le queda a quien»; «quedan parejas»; «para ti» tacked onto a keyword; «te lleva ahí»; «Manifiesto» with a capital; «tocas
+quién pidió» («marcas»); «cuenta suelta», «cenas sueltas»; «Sin cuenta» next to «cuenta» meaning the bill («sin registro»); «saldos continuos»; «por defecto» («de forma
+predeterminada»); bare «registro» for a ledger («registro compartido», «registro de gastos»); «Según su página» opening every card (say it once in the section lead);
+«gratis de descargar»; «app pulida»; «duermes siestas» («tomas»); «empieza donde termina el calendario»; «cargar» for carrying a device («llevar», «traer»); «semana de
+prueba» beside a free trial; «no hay cuenta» («no necesitas cuenta»); «X sí es privada» after a competitor (implies a verdict); «por omisión»; «dejar atrás» for leave
+behind; «cueste una caminata» without «le»; «Registro gratis» for free logging (reads "free sign-up": «Anotar es gratis»); «No se anuncia» for "not advertised" («No lo
+menciona»); «descarga» alone for a deload week («descarga (deload)» at first mention); «proveedores» for vets («profesionales»); «ideas de programación» for training
+plans; «te queda mejor»; «pasa solo a hoy» for carry over (reads "only": «pasa automáticamente»); «fuera de Apple» for non-Apple devices («dispositivos que no son de
+Apple»); «según la fila de compra»; «se queda con el plan»; «Gratis permite…»; «[app] planea tu día» (the app plans for you: «con [app] planeas el día»); «día fallado»;
+«Vida social» for "Social"; «vistas visuales»; «responden a las rachas»; «capa de RPG»; «se categorizan solos», «llegan solas» («automáticamente»); «vinculados a tu
+identidad» («asociados con tu identidad», Apple's label); «más parecida» for "closest fit"; «la computadora responde» for "fights back" («contraataca»); «El modo X juega
+la guerra»; «Los desarrolladores declaran estas etiquetas y pueden cambiar» (ambiguous subject); «se guarda sola»; «gente lejos»; «cubren eso»; «La Tody app» («la app
+Tody»); «suma puntos» for extra credit; «lista» as a verb; «Nada de…/Cero…» after «si quieres…»; «datos asociados contigo» («con tu identidad»); «dedicado» for
+specialized; «utilidad» for an app; «reproductor de contenido» («multimedia»); «sincronización profunda»; «por diseño»; «Extraer archivos» (add «comprimidos»); «escaneos»
+(«documentos escaneados»); «para descubrir» without an object; «cuestionar» for "ask questions" («hacerle preguntas»); «archivo» for "archive" («copia»); «sin conexión de
+verdad»; «App App Store Connect»; «alternativa privada»; «Grandes Maestros con nombre»; «entrenador fuerte»; «diagnosticar» a weakness; «va más allá en la
+retroalimentación»; «lecciones en forma de juego de Magnus Carlsen»; «comprobado por máquina» («un programa comprueba»); «colección cerrada» («completa»); «plan de
+estudios» for a puzzle game («temario»); «tú mismo» (gendered); «pistas» for both hints and clue cards («tarjetas ilustradas»); «pilas» for Stacks (batteries); «listas
+negras» («listas de bloqueo»); «hasta diciembre de 2026» for "as of" (ambiguous); «usuarios intensivos»; «se llenan solos»; «profundidad en la Mac»; «teclas» for
+on-screen keys («botones»); «a pantalla completa» («en pantalla completa»); «video de la web» («videos de internet»); «deja atrás y pestañas» (reads "leaves behind": name
+the buttons); «quita el video de tu camino»; «sin conexión» («sin internet»); «los menos movimientos»; «casi fallos» for near misses; «caída con física»; «y contando»;
+«Cambia…» for "they differ in"; «para que» for a consequence («con lo que»); «frente a tu línea base» («comparado con»); «pondera»; «detrás de una suscripción»; «se
+explica sola»; «su página no lo anuncia» said of our own app.
+
 **Shared sentences, one form on every app page:** one-time price on a plan card «{P_LIFETIME} una vez» (longer labels push the last card past the page margin) · «Precios del App Store de México, en pesos mexicanos; en otros países, el App
 Store muestra tu moneda local al pagar.» (no «MXN» on a page: `i18n.py check` treats a currency code as a typed price; the label «Precio (MXN)» carries it) · «Apple gestiona los reembolsos con el proceso habitual del App Store.» · «modo de vuelo» ·
 «sin internet» · «versión gratis» · App Store labels «No se recopilan datos», «Datos usados para rastrearte», «Datos no asociados con tu
@@ -270,3 +331,14 @@ identidad» · App Store Connect: «Usuarios y acceso», «Integraciones» (Engl
 - Tier 2: «cuando algo rebasa su tiempo habitual», «cuando traes muchas cosas encima», «captura inicial», «se te va», «dar seguimiento a mi recuperación», «enlazar» for pairing,
   «rompecabezas de fichas» (could suggest a jigsaw), «despejar la caja», «El detalle es que…», «ganarte tus apps», «saltártelo», «regulador» (Apple's word).
 - Tier 2 board games: «última fila débil», «horquillas de colocación», «partidas clasificatorias», «se brinca»; «La edición para México», «Para sacarle provecho a la app Salud».
+- Tier 3: «asesoría en la nube que gire en torno a ella», «¿hoy te exiges o te recuperas?», «sale más barata», «rendirle cuentas» (community accountability), «dale un
+  vistazo a», «Ya te hartaste de las suscripciones», «empareja los nombres de los ejercicios», «ajustar a detalle», «en privacidad empatan», «opción perpetua», «el súper
+  de las fiestas» (holiday grocery run), «quedar a mano», «no tiene caso meterla», «deja saldada una sola», «próxima entrada» for shift start, «bajones de energía»,
+  «Desbloqueo con movimiento», «la llave es moverte», «en lo que toca a apps», «descarga (deload)», «bloque de pico de forma», «te baja la carga», «échale un vistazo»,
+  «de pago» or «de paga»; «Ahí promedia 4.9 de 5», «te sabe a pequeño fracaso», «te juegan en contra», «un día se te va», «palomear», «recibos de única vez», «Los
+  recurrentes se repiten desde cada semana hasta cada año», «pay to win» in English, «partidas clasificatorias», «mosquete estriado», «Una guerra conocida», «Pass &
+  Play», «app tipo last time tracker», «qué tanta falta hace cada tarea», «Juego o calma», «gestor» or «administrador de archivos», «censurar» for redact, «aplicar OCR»,
+  «no le encontramos app», «permisos de acceso (entitlements)», «ingresos registrados», «descargas ya sin reembolsos», «mazo», «te vuelve a poner los que fallas»,
+  «ajedrecistas con título», «te sales de la teoría», «brazos nivelados», «temario», «recorte» for a Pastebot clipping, «lanzador (launcher)», «Pide macOS 26», «poner a
+  flotar», «temporizador de sueño», «vista de lectura», «activada de inicio», «calcomanía “Perfecto”», «aspectos (skins)», «para rato», «cruzar los dedos», «¿Cuánto sueño
+  debo?», «¿Voy dentro de lo saludable?», «si el estrés te rebasa», «le salen muy bien».

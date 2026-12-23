@@ -1,0 +1,204 @@
+---
+layout: default
+local_only: true
+permalink: /es-mx/alternatives/alternativa-a-splid/
+title: "La app Splid y una alternativa"
+quick_answer: "La app Splid es gratis y sirve para llevar gastos compartidos: según su página del App Store, anotas los gastos en la cuenta del grupo y te dice quién le debe cuánto a quién, sin necesidad de registrarse. RightSplit, nuestra app, es para otro momento: escaneas el ticket de una sola cuenta, marcas quién pidió cada artículo y le mandas a cada persona su monto con un enlace para pagarte. Si el grupo quiere sincronizar gastos entre sus celulares, te conviene más Splid."
+seo:
+  title: "Splid app: qué hace, qué cuesta y cuándo usar RightSplit"
+  description: "La app Splid es gratis, está en español y no pide registro. Mira qué compras ofrece en México y cuándo te conviene escanear el ticket con RightSplit."
+  keywords:
+    - "splid app"
+    - "splid app gratis"
+    - "splid app vs splitwise"
+    - "splid vs splitwise"
+    - "splid vs tricount"
+    - "splid iphone app"
+last_updated: 2026-12-23
+---
+{%- include t.html -%}
+{%- assign app = site.apps | where: "slug", "rightsplit" | first -%}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "{{ site.url }}/es-mx/alternatives/alternativa-a-splid/#webpage",
+  "url": "{{ site.url }}/es-mx/alternatives/alternativa-a-splid/",
+  "name": {{ page.seo.title | jsonify }},
+  "description": {{ page.seo.description | jsonify }},
+  "isPartOf": { "@id": "{{ site.url }}/es-mx/#website" },
+  "about": { "@id": "{{ site.url }}/#organization" },
+  "inLanguage": "es-MX",
+  "breadcrumb": {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Lagerland Apps", "item": "{{ site.url }}/es-mx/" },
+      { "@type": "ListItem", "position": 2, "name": "Comparativas", "item": "{{ site.url }}/es-mx/alternatives/" },
+      { "@type": "ListItem", "position": 3, "name": "Alternativa a Splid", "item": "{{ site.url }}/es-mx/alternatives/alternativa-a-splid/" }
+    ]
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "es-MX",
+  "mainEntity": [
+    { "@type": "Question", "name": "¿La app Splid es gratis?", "acceptedAnswer": { "@type": "Answer", "text": "Sí, Splid se descarga gratis. Su ficha del App Store de México muestra dos compras dentro de la app, Splid Plus a $89.00 y “2 grupos” a $69.00, y aclara que la exportación a Excel requiere una compra." } },
+    { "@type": "Question", "name": "¿Hay que registrarse para usar Splid?", "acceptedAnswer": { "@type": "Answer", "text": "No. Su página del App Store dice que no hace falta registrarse. RightSplit tampoco pide crear una cuenta." } },
+    { "@type": "Question", "name": "¿Splid funciona sin internet?", "acceptedAnswer": { "@type": "Answer", "text": "Sí, según su página: sin conexión puedes crear un grupo local, y en línea puedes sincronizar los gastos de todo el grupo. RightSplit escanea y divide sin internet; solo necesita conexión para enviar los mensajes y actualizar los tipos de cambio." } },
+    { "@type": "Question", "name": "¿Splid o Splitwise?", "acceptedAnswer": { "@type": "Answer", "text": "Splid conviene si tu grupo no quiere registrarse, porque según su página no hace falta. En Splitwise, cada persona necesita su propia cuenta para ver o agregar gastos. Si solo quieres dividir una cena con el ticket en la mano, RightSplit lee los artículos y arma un mensaje por persona. Más detalles en la comparativa de RightSplit y Splitwise." } },
+    { "@type": "Question", "name": "¿RightSplit puede llevar los gastos de un viaje?", "acceptedAnswer": { "@type": "Answer", "text": "Sí, con Pro+, pero solo en tu teléfono. Un Espacio reúne los tickets y gastos del viaje, muestra el saldo de cada persona y busca el menor número de transferencias para quedar a mano. Como no se sincroniza, los demás no pueden agregar gastos; para eso te conviene más Splid." } }
+  ]
+}
+</script>
+
+<section class="hero hero--home">
+  <div class="hero-left reveal">
+    <p class="overline">Gastos del grupo · Una sola cuenta · Sin registro</p>
+    <h1 class="h1">La app Splid, para los gastos del grupo;<br><span class="gradient-text">RightSplit, para la cuenta de hoy.</span></h1>
+    <p class="lead">Splid junta los gastos de un grupo y calcula quién le debe a quién. <a href="{% include l.html url="/apps/rightsplit/" %}"{% if l_en %} hreflang="en"{% endif %}>RightSplit{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a> resuelve la cuenta que acaba de llegar a la mesa: lee el ticket en tu iPhone, marcas qué pidió cada persona y le mandas lo que le toca.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="{% include l.html url="/apps/rightsplit/" %}"{% if l_en %} hreflang="en"{% endif %}>Ver RightSplit{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+      <a class="btn btn-secondary" href="#compare">Comparar</a>
+    </div>
+  </div>
+</section>
+
+{% include quick-answer.html %}
+
+<section id="compare" class="section reveal">
+  <h2 class="h2">¿En qué se diferencia RightSplit de Splid?</h2>
+  <p class="lead">Splid lleva las cuentas de un grupo; RightSplit divide un ticket a la vez.</p>
+  <div class="grid grid-2 stagger">
+    <div class="card">
+      <div class="card-title">Para qué sirve</div>
+      <div class="card-text"><strong>RightSplit:</strong> Divide una cuenta a partir del ticket y arma un mensaje para cada persona con su monto exacto.<br><br><strong>Splid:</strong> Según su página del App Store, reúne los gastos de parejas, amigos o roomies y dice quién le debe cuánto a quién.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">Cómo entran los gastos</div>
+      <div class="card-text"><strong>RightSplit:</strong> Escaneas el ticket con la cámara, eliges una foto o ingresas los artículos a mano, y puedes editar cada renglón.<br><br><strong>Splid:</strong> Agregas los gastos en la cuenta del grupo. Un gasto puede tener varios pagadores o dividirse en partes desiguales.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">Compartir con el grupo</div>
+      <div class="card-text"><strong>RightSplit:</strong> Los tickets y los nombres se quedan en tu iPhone, sin sincronización. A los demás les llega un mensaje.<br><br><strong>Splid:</strong> En línea puedes sincronizar los gastos de todo el grupo, y sin conexión puedes crear un grupo local.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">Monedas</div>
+      <div class="card-text"><strong>RightSplit:</strong> Divide en 58 monedas. Con Pro+, un Espacio se puede saldar en la que elijas con los tipos de cambio diarios del Banco Central Europeo, disponibles para 30 de ellas.<br><br><strong>Splid:</strong> Según su página, maneja más de 150 monedas y puede convertir todos los gastos a una sola al saldar cuentas.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">Exportar</div>
+      <div class="card-text"><strong>RightSplit:</strong> Con Pro+, puedes exportar un Espacio en CSV o PDF.<br><br><strong>Splid:</strong> Exporta el resumen de gastos a PDF o Excel; el Excel requiere una compra dentro de la app.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">Idiomas y dispositivos</div>
+      <div class="card-text"><strong>RightSplit:</strong> App para iPhone, en español de México.<br><br><strong>Splid:</strong> App para iPhone, en español, alemán, francés, inglés e italiano.</div>
+    </div>
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">RightSplit y Splid, función por función</h2>
+  <p class="lead">Una divide el ticket en la mesa; la otra lleva los gastos del grupo.</p>
+  <div class="card" style="overflow-x:auto;padding:0;">
+    <table class="compare-matrix" style="width:100%;border-collapse:collapse;font-size:var(--text-sm);">
+      <thead>
+        <tr style="text-align:left;">
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">Función</th>
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">RightSplit</th>
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">Splid</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>Precio</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Gratis; Pro+ {P_YEARLY@rightsplit}/año o {P_LIFETIME@rightsplit} de por vida</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Gratis, con compras dentro de la app: Splid Plus $89.00 y “2 grupos” $69.00 (en pesos mexicanos)</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>Requiere cuenta</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">No</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">No</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>Escaneo de tickets</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Sí, en tu iPhone; el primero gratis, después con Pro+</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Su ficha no lo menciona</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>División por artículos</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Gratis en tu primer escaneo, después con Pro+</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Su ficha solo menciona divisiones desiguales</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>Gastos sincronizados con el grupo</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">No</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Sí, en línea</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>Funciona sin internet</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Sí (para enviar se necesita conexión)</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Sí, según su página</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>Exportar</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">CSV o PDF de un Espacio (Pro+)</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">PDF o Excel (Excel con compra dentro de la app)</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);"><strong>Ideal para</strong></td><td style="padding:var(--s-3) var(--s-4);">Dividir un ticket en el momento</td><td style="padding:var(--s-3) var(--s-4);">Llevar los gastos de un grupo</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="testimonials-footnote" style="margin-top:var(--s-3);">Lo que decimos de Splid sale de su ficha del App Store de México (consulta del 23 de diciembre de 2026), donde tiene 4.9 de 5 con 736 calificaciones. Los precios y las funciones pueden cambiar.</p>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">¿Cuál te conviene?</h2>
+  <div class="grid grid-2 stagger">
+    <div class="card">
+      <div class="card-title">Elige RightSplit si…</div>
+      <ul class="bullets">
+        <li>Tienes una cuenta de restaurante que dividir ahora mismo</li>
+        <li>Prefieres escanear el ticket a teclear los artículos</li>
+        <li>Quieres que cada persona reciba su monto y un enlace para pagarte</li>
+        <li>Quieres que nadie más tenga que instalar una app</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="card-title">Quédate con Splid si…</div>
+      <ul class="bullets">
+        <li>Tu grupo quiere sincronizar los gastos entre sus celulares</li>
+        <li>Van anotando gastos durante un viaje o entre roomies</li>
+        <li>Necesitas más monedas que las 58 de RightSplit</li>
+        <li>Quieres el resumen de gastos en Excel, con una compra dentro de la app</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+{% if app %}
+<section class="section reveal">
+  <h2 class="h2">Sobre RightSplit</h2>
+  <div class="grid grid-2 stagger">
+    {% include app-card.html app=app %}
+  </div>
+</section>
+{% endif %}
+
+<section id="faq" class="section reveal">
+  <div class="section-center"><p class="overline">Preguntas</p><h2 class="h2">Preguntas frecuentes</h2></div>
+  <div class="faq">
+    <details class="faq-item" open><summary>¿La app Splid es gratis?</summary><div class="faq-a">Sí, Splid se descarga gratis. Su ficha del App Store de México muestra dos compras dentro de la app, Splid Plus a $89.00 y “2 grupos” a $69.00, y aclara que la exportación a Excel requiere una compra.</div></details>
+    <details class="faq-item"><summary>¿Hay que registrarse para usar Splid?</summary><div class="faq-a">No. Su página del App Store dice que no hace falta registrarse. RightSplit tampoco pide crear una cuenta.</div></details>
+    <details class="faq-item"><summary>¿Splid funciona sin internet?</summary><div class="faq-a">Sí, según su página: sin conexión puedes crear un grupo local, y en línea puedes sincronizar los gastos de todo el grupo. RightSplit escanea y divide sin internet; solo necesita conexión para enviar los mensajes y actualizar los tipos de cambio.</div></details>
+    <details class="faq-item"><summary>¿Splid o Splitwise?</summary><div class="faq-a">Splid conviene si tu grupo no quiere registrarse, porque según su página no hace falta. En Splitwise, cada persona necesita su propia cuenta para ver o agregar gastos. Si solo quieres dividir una cena con el ticket en la mano, RightSplit lee los artículos y arma un mensaje por persona. Más detalles en la <a href="{% include l.html url="/alternatives/splitwise/" %}"{% if l_en %} hreflang="en"{% endif %}>comparativa de RightSplit y Splitwise{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>.</div></details>
+    <details class="faq-item"><summary>¿RightSplit puede llevar los gastos de un viaje?</summary><div class="faq-a">Sí, con Pro+, pero solo en tu teléfono. Un Espacio reúne los tickets y gastos del viaje, muestra el saldo de cada persona y busca el menor número de transferencias para quedar a mano. Como no se sincroniza, los demás no pueden agregar gastos; para eso te conviene más Splid.</div></details>
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">Otras comparativas</h2>
+  <p class="lead">Más apps para dividir gastos frente a RightSplit.</p>
+  <div class="grid grid-3 stagger">
+    <a class="card" href="/es-mx/alternatives/splitwise/">
+      <div class="card-title">Alternativa a Splitwise</div>
+      <div class="card-text">Escaneas el ticket, marcas quién pidió qué y le mandas a cada persona su monto con un enlace para pagarte, sin registro (la división por artículos viene con Pro+). Si todo el grupo anota gastos, te conviene más Splitwise.</div>
+    </a>
+    <a class="card" href="/es-mx/alternatives/tricount/">
+      <div class="card-title">Tricount: cómo funciona y una alternativa</div>
+      <div class="card-text">Tricount lleva las cuentas de un viaje en grupo; RightSplit deja saldada una sola: escaneas, divides y mandas cada monto sin armar un grupo.</div>
+    </a>
+    <a class="card" href="/es-mx/alternatives/settle-up/">
+      <div class="card-title">Settle Up en español: precio y alternativa</div>
+      <div class="card-text">Settle Up lleva el registro de gastos de todo el grupo; RightSplit salda una sola cuenta. Marcas quién pidió cada artículo, también los platillos compartidos, y nadie más necesita la app.</div>
+    </a>
+  </div>
+  <div class="actions" style="margin-top:var(--s-4);justify-content:center;">
+    <a class="btn btn-secondary" href="{% include l.html url="/alternatives/" %}"{% if l_en %} hreflang="en"{% endif %}>{{ t.alt_all_comparisons }}{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>
+
+<section class="cta-section reveal">
+  <p class="overline">Pruébala</p>
+  <h2 class="h2">Abre RightSplit.</h2>
+  <p class="lead">Escanea el ticket y mándale a cada quien lo que le toca, sin registrarte.</p>
+  <div class="actions">
+    <a class="btn btn-primary" href="{% include l.html url="/apps/rightsplit/" %}"{% if l_en %} hreflang="en"{% endif %}>Más sobre RightSplit{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>
