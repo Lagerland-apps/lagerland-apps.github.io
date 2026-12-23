@@ -1,0 +1,253 @@
+# _data/transparency.yml の日本語テキスト（数値、真偽値、SDK名、日付は英語ファイルに置いたまま）。
+# キーはアプリのslugで、項目名は英語ファイルと同じ。/ja/ のページはここから文章を読み込む。
+# account_requiredは英語の値が文章の場合だけ（falseはt.word_noを表示）。
+# third_party_sdks_listは英語の一覧が文章の場合だけ（pawza）。name/urlの形式は英語ファイルに残す。
+# リスト（collected_data、required_reason_apis、permissions）は英語ファイルと同じ順序と件数。
+# データの種類の名称は日本のApp Store「アプリのプライバシー」に合わせる。SDK名、API名、理由コードは訳さない。
+apps:
+  aftershift:
+    network_calls: "通信はありません。使うのはHealthKitとEventKit（どちらもデバイス内のフレームワーク）だけで、クラウド同期はありません。Apple Watchアプリがやり取りする相手は、自分のiPhoneだけです。"
+    data_leaves_device: "自分でレポートを書き出すか、フィードバックのメールを送らない限り、iPhoneとApple Watchの外には何も送られません。"
+    analytics: "なし"
+    collected_data:
+      - "健康とフィットネス（目的：アプリの機能。ユーザーと関連付けず、トラッキングにも使いません）"
+    required_reason_apis:
+      - "UserDefaults（CA92.1：アプリ自身のユーザーデフォルトの読み書き）"
+    permissions:
+      - "カレンダー（読み取りのみ）：勤務シフトの検出"
+      - "HealthKit（睡眠の読み取り）：シフトとシフトの間の回復度の計算"
+    notes: "カレンダーとヘルスケアのデータがサーバーに送られることはありません。"
+  allpaid:
+    network_calls: "基本の支払い管理では通信はありません。任意のiCloud同期には、自分のiCloudを使います。"
+    data_leaves_device: "オンにした場合に限り、自分のiCloudにだけ送られます。"
+    analytics: "なし"
+    required_reason_apis:
+      - "UserDefaults（CA92.1）"
+    permissions:
+      - "ローカル通知：支払期日のリマインダー"
+      - "Face ID／Touch ID：任意のアプリロック"
+    notes: "支払い、サブスクリプション、支払期日のデータは、初期設定ではデバイス上に保存されます。iCloud同期はオンにして使うProの機能で、自分のiCloudのプライベートデータベースを使います。PrivacyInfo.xcprivacyはまだ同梱していません。アカウント、広告、トラッキングはありません。"
+  appmeta:
+    account_required: "自分のデベロッパアカウントで発行したApp Store ConnectのチームAPIキー（Issuer ID、Key ID、.p8）が必要で、AppMetaのアカウントはありません。キーはそのMacのmacOSキーチェーンにだけ保存され、Lagerland Appsに送られることはありません。"
+    network_calls: "App Store Connect API（api.appstoreconnect.apple.com）と、APIが返すレポートのダウンロードリンク。アプリのアイコン、競合アプリの価格、オンにした場合のキーワード調査には、AppleのApp Storeの公開エンドポイント（apps.apple.com、itunes.apple.com、search.itunes.apple.com、amp-api-edge.apps.apple.com）。Apple Ads（api.ads.apple.com、appleid.apple.com）は接続した場合だけ。売上グラフには欧州中央銀行（ECB）の為替レート（data-api.ecb.europa.eu）。AIプロバイダーを使う場合は、自分で選んだ事業者。Lagerland Appsのサーバーはありません。"
+    data_leaves_device: "掲載情報は、自分のキーを使ってAppleのApp Store Connect APIにだけ送られます。調べたキーワードとアプリIDはAppleのApp Storeの公開エンドポイントに送られ、クラウドのAIプロバイダーに翻訳や分析を依頼したテキストはその事業者に送られます。Lagerland Appsには何も送られません。"
+    analytics: "なし"
+    required_reason_apis:
+      - "UserDefaults（CA92.1）"
+    permissions:
+      - "通知：新しいレビューと診断情報の任意の通知"
+    notes: "App Store ConnectのネイティブMacクライアントです。編集は手元で行い、そのあとAppleのAPIで送信します。"
+  appmeta-pulse:
+    account_required: "Lagerland Appsのアカウントはありません。自分のApp Store Connect APIキーを使います。"
+    network_calls: "AppleのApp Store Connect API（APIが返すアナリティクスレポートのダウンロードリンクを含む）、AppleのiTunes Lookupとそこで指定されるアプリアイコン、購入のためのApp Store、レビューを翻訳するときのAppleのTranslationフレームワーク、欧州中央銀行の公開為替レートAPI。iCloud同期をオンにすると、AppleのiCloud（CloudKit）とプッシュ通知サービスも使います。"
+    data_leaves_device: "自分のキーを使ってApp Store Connectに送られ（自分で送信するレビュー返信を含む）、アプリのIDはAppleのiTunes Lookupに送られます。iCloud同期をオンにすると、履歴、レビュー、設定（.p8キーは含みません）が自分のiCloudのプライベートデータベースにも保存されます。メールを送らない限り、Lagerland Appsには何も届きません。"
+    analytics: "なし"
+    required_reason_apis:
+      - "UserDefaults（CA92.1、1C8F.1）"
+      - "ファイルのタイムスタンプ（C617.1）"
+      - "ディスク容量（E174.1）"
+    notes: "プライバシーマニフェストはアプリとウィジェットの両方に同梱しています。ビルド、価格、メタデータを操作する機能はありません。App Store Connectに書き込むのは、自分で送信するレビュー返信と、アナリティクスレポートのリクエストだけです。"
+  chessful:
+    network_calls: "同期には自分のiCloudのプライベートデータベースを使います（iCloudにサインインしているとオンになり、iCloudの設定でオフにできます）。Chess.comかLichessのユーザー名を入力すると、そのサイトから公開対局を取得します。Stockfish 18エンジンはデバイス上で動きます。"
+    data_leaves_device: "同期のために自分のiCloudに送られます。入力したユーザー名は、Chess.comかLichessにだけ送られます。"
+    analytics: "なし"
+    required_reason_apis:
+      - "UserDefaults（CA92.1）"
+    notes: "対局の解析は、クラウドサービスを使わず、アプリに内蔵したエンジンが行います。"
+  clippet:
+    network_calls: "同期には自分のiCloudのプライベートデータベースを使います（初期設定はオンで、オフにできます）。リンクを保存すると、プレビューを取得するためにそのページに接続します。この動作は「設定」でオフにできます。マップ、ウェブ検索、配送業者、Google翻訳は、その操作をタップしたときだけ開きます。Clippet独自のサーバーはありません。"
+    data_leaves_device: "iCloud同期がオンの間だけ、自分のiCloudにだけ送られます。"
+    analytics: "なし"
+    required_reason_apis:
+      - "UserDefaults（CA92.1、1C8F.1）"
+      - "システム起動時刻（35F9.1）"
+      - "ディスク容量（E174.1）"
+      - "ファイルのタイムスタンプ（C617.1、3B52.1）"
+    notes: "アプリと各拡張機能のPrivacyInfo.xcprivacyは、NSPrivacyTrackingをfalseと宣言しています。トラッキングドメインも、収集するデータの種類もありません。AppleのApp Storeのプライバシー表示は「データの収集なし」です。Clippetのキーボードは通信をせず、入力先のテキスト欄を読み取ることもありません。カード番号を含むクリップはバックアップから除かれ、そのコピーは2分で期限切れになります。"
+  earnlock:
+    network_calls: "通信はありません。EarnLockのサーバーは存在しません。HealthKitとFamily Controlsはデバイス内のフレームワークです。"
+    data_leaves_device: "外に送られません。"
+    analytics: "なし"
+    permissions:
+      - "HealthKit（歩数、アクティブエネルギー、エクササイズ時間の読み取り）：ロック解除の目標に向けた進み具合の計測"
+      - "Family Controls／スクリーンタイム（.individualモード）：目標を達成するまで、気が散るアプリをブロック"
+      - "ローカル通知：進み具合とロック解除の通知"
+    notes: "アカウントも解析ツールもなく、アプリ独自の通信もしません。HealthKitは読み取りのみで、データがデバイスの外に出ることはありません。Family ControlsがEarnLockに渡すのは中身のわからないトークンなので、どのアプリをブロックしたかはEarnLockにもわかりません。自分自身を制限するためのアプリで、ペアレンタルコントロール用ではありません。アカウントもサーバーもありません。"
+  gymlogger-x:
+    network_calls: "iCloudにサインインしていると、ワークアウトのデータは自分のiCloud（CloudKitのプライベートデータベース）で同期します。アプリ独自のサーバーはなく、開発者のサーバーにも接続しません。"
+    data_leaves_device: "ワークアウトは自分のiCloudに送られ、許可した場合はヘルスケアにも保存されます。Lagerland Appsには何も送られません。"
+    analytics: "なし。解析SDKはなく、何もアップロードしません。"
+    collected_data:
+      - "健康とフィットネス（目的：アプリの機能。ユーザーと関連付けず、トラッキングにも使いません）"
+    required_reason_apis:
+      - "UserDefaults（CA92.1、1C8F.1）"
+      - "ファイルのタイムスタンプ（C617.1）"
+      - "システム起動時刻（35F9.1）"
+    permissions:
+      - "Apple Watchとの接続：iPhoneでセッションを進めながら、手首でセットを記録"
+      - "HealthKit：ワークアウトの保存、心拍数とアクティブエネルギーの読み取り"
+    notes: "1,500種目のエクササイズと44のプログラムをアプリに内蔵しています。インストールID、購入記録、コーチのログイン、紹介の仕組みは削除したため、開発者のサーバーには何も送らなくなりました。プライバシーマニフェストは、トラッキングなしと、上記の1種類のデータを宣言しています。"
+  liftlog:
+    network_calls: "記録には通信を使いません。買い切りの購入ではStoreKitがAppleに接続します。クラウド同期はありません。"
+    data_leaves_device: "自分で送るものだけです。書き出しをオンにした場合はワークアウトとアクティブエネルギーがヘルスケアに送られ、バックアップやCSVのファイルは自分で共有したときに送られます。"
+    analytics: "なし"
+    required_reason_apis:
+      - "UserDefaults（CA92.1）"
+      - "ファイルのタイムスタンプ（DDA9.1）"
+      - "ディスク容量（E174.1）"
+      - "システム起動時刻（35F9.1）"
+    permissions:
+      - "触覚：セットを記録したことの確認"
+      - "HealthKit（ワークアウトとアクティブエネルギーの書き込みのみ）：ヘルスケアへの任意の書き出し"
+      - "ローカル通知：休憩終了とトレーニングのリマインダー（任意）"
+    notes: "Required Reason APIはすべて、アプリの機能に使う標準的なカテゴリで、フィンガープリントには使っていません。"
+  mediakit:
+    network_calls: "通信はありません。ファイル変換は100%デバイス上で行います。"
+    data_leaves_device: "外に送られません。ファイルがデバイスの外に出ることはありません。"
+    analytics: "なし"
+    permissions:
+      - "ユーザーが選んだファイル：ファイルをドラッグして入れたときだけ"
+    notes: "動画、音声、画像、PDF、アーカイブ向けの152のネイティブツールを備え、すべてデバイス上で処理します。"
+  millrace:
+    network_calls: "通信はありません。アプリには通信を行うコードがありません。ステージ、ソルバー、3Dの盤面、すべてのテーマはデバイス上で動きます。任意のGame Centerとアプリ内購入はAppleが処理します。"
+    data_leaves_device: "外に送られません。"
+    analytics: "なし"
+    required_reason_apis:
+      - "UserDefaults（CA92.1）"
+    notes: "PrivacyInfo.xcprivacyはNSPrivacyTrackingをfalseと宣言しています。トラッキングドメインも、収集するデータの種類もありません。広告SDKと解析SDKは組み込んでいません。エンタイトルメントはGame Centerだけで、iCloud、CloudKit、キーチェーン、App Groupは使いません。進行状況はデバイス上に保存されます。"
+  observa:
+    network_calls: "アプリ独自の通信はありません。分析はすべてデバイス上で行います。オンラインに接続するのは、Appleが処理する購入と、自分で開くリンクだけです。"
+    data_leaves_device: "外に送られません。"
+    analytics: "なし"
+    collected_data:
+      - "健康（目的：アプリの機能。ユーザーと関連付けず、トラッキングにも使いません）"
+    required_reason_apis:
+      - "UserDefaults（CA92.1）"
+    permissions:
+      - "HealthKit（睡眠、HRV、心電図、アクティビティの読み取り）：インサイトの生成"
+      - "HealthKit（データの書き込み）：記録した水分と、Apple Watchで記録したワークアウトの保存"
+    notes: "パターンの検出はデバイス上で行います。ヘルスケアのデータがデバイスの外に出ることはありません。"
+  onehander:
+    network_calls: "通信するのは、開いたウェブページと検索だけで、一般のブラウザと同じようにWebKitが読み込みます。検索は自分で選んだ検索エンジン（初期設定はDuckDuckGo）に送られます。アプリ独自のサーバーも、独自の通信コードもありません。"
+    data_leaves_device: "一般のブラウザが、訪れたウェブサイトに送る情報だけです。"
+    analytics: "なし"
+    required_reason_apis:
+      - "UserDefaults（CA92.1）"
+    notes: "PrivacyInfo.xcprivacyはNSPrivacyTrackingをfalseと宣言しています。トラッキングドメインも、収集するデータの種類もありません。AppleのApp Storeのプライバシー表示は「データの収集なし」です。閲覧履歴は保存しません。ページ内の動画を見つけるスクリプトはアプリに内蔵されていて、サーバーからダウンロードや更新をすることはありません。"
+  pawza:
+    third_party_sdks_list:
+      - "ZIPFoundation（書き出し用のアーカイブをデバイス上で処理。通信なし）"
+    network_calls: "アプリ独自の通信はありません。書類のスキャンとAIによる読み取りはデバイス上で行います。デバイスがiCloudにサインインしていると、記録は自分のCloudKitプライベートデータベースでも同期します。"
+    data_leaves_device: "デバイスがiCloudにサインインしている場合に、自分のiCloudにだけ送られます。"
+    analytics: "なし"
+    collected_data:
+      - "健康とフィットネス（ワクチン接種、投薬。目的：アプリの機能。ユーザーと関連付けず、トラッキングにも使いません）"
+      - "写真またはビデオ（目的：アプリの機能。ユーザーと関連付けず、トラッキングにも使いません）"
+      - "その他のユーザーコンテンツ（メモ、スキャンした書類。目的：アプリの機能。ユーザーと関連付けず、トラッキングにも使いません）"
+      - "購入履歴（目的：アプリの機能。ユーザーと関連付けず、トラッキングにも使いません）"
+    required_reason_apis:
+      - "UserDefaults（CA92.1：アプリ自身のユーザーデフォルトの読み書き）"
+      - "ファイルのタイムスタンプ（C617.1：アプリのコンテナ内にあるファイルのタイムスタンプの参照）"
+    permissions:
+      - "カメラ：動物病院の書類のスキャン"
+      - "写真ライブラリ：手元の写真や書類の添付"
+      - "ローカル通知：ワクチン、投薬、健診のリマインダー"
+    notes: "記録、写真、スキャンした書類、メモはデバイス上に保存されます。書類のスキャン（VisionのOCR）は、どのユーザーでもデバイス上で行います。Apple IntelligenceによるAI読み取りにはPawza Proと、対応デバイスのiOS 26以降が必要で、これもデバイス上で行います。処理のために書類をアップロードすることはありません。デバイスがiCloudにサインインしていると、記録は自分のCloudKitプライベートデータベースでも同期します。"
+  rightsplit:
+    network_calls: "通信は1つだけです。通貨換算のために、欧州中央銀行が公開している日次の為替レートファイル（eurofxref-daily.xml）を、多くても1日1回取得します。ユーザーのデータは送りません。レシートのスキャンと割り勘の計算では通信しません。共有にはメッセージやWhatsAppを使います。"
+    data_leaves_device: "自分で選んだときに、iOSの共有シートから送られるだけです。"
+    analytics: "なし"
+    required_reason_apis:
+      - "UserDefaults（CA92.1、1C8F.1）"
+      - "ファイルのタイムスタンプ（C617.1）"
+    permissions:
+      - "カメラ（レシートをスキャンするとき）"
+      - "通知（支払いと定期的な請求のリマインダー）"
+      - "連絡先の選択画面（連絡先からメンバーを追加するとき）"
+    notes: "レシートのOCRは、デバイス上のVisionフレームワークで行います。画像がデバイスの外に出ることはありません。"
+  mockly:
+    account_required: "Lagerland Appsのアカウントはありません。スクリーンショットをアップロードする場合にだけ、自分のApp Store Connect APIキーを使います。"
+    network_calls: "AppleのApp Store Connect API（アップロードするときだけ）。自分で選んだAIプロバイダー（OpenAI、Anthropic、Google）には、翻訳を依頼したときだけ接続します。購入はAppleが処理します。Lagerland Appsのサーバーはありません。"
+    data_leaves_device: "自分で送るものだけです。アップロードすると、書き出したスクリーンショットがAppleに送られます。翻訳すると、翻訳するテキスト、翻訳先の言語、自分のAIキーが、選んだプロバイダーに送られます。キーはmacOSキーチェーンに保存されます。"
+    analytics: "なし"
+    permissions:
+      - "ユーザーが選んだファイル：スクリーンショットを開く・保存する"
+    notes: "画像の生成は自分のMacで行います。翻訳とアップロードは、自分で操作したときだけ実行されます。旧名称はScreenFlow Studioです。"
+  sabres-and-rails:
+    network_calls: "通信はありません。アプリには通信を行うコードがありません。マップ、戦闘、音楽はデバイス内にあります。アプリ内購入はAppleが処理します。"
+    data_leaves_device: "外に送られません。"
+    analytics: "なし"
+    required_reason_apis:
+      - "UserDefaults（CA92.1）"
+      - "システム起動時刻（35F9.1）"
+    notes: "PrivacyInfo.xcprivacyはNSPrivacyTrackingをfalseと宣言しています。トラッキングドメインも、収集するデータの種類もありません。AppleのApp Storeのプライバシー表示は「データの収集なし」です。進行中の戦争は、デバイス上の1つのファイルに保存されます。フィードバック、ヘルプ、プライバシーポリシーは、タップしたときだけメールやSafariで開きます。"
+  shogiful:
+    network_calls: "第三者との通信はありません。やねうら王（YaneuraOu）エンジンはデバイス上で動きます。ニューラルネットワークのファイルは、AppleのApp Storeのサーバーから一度だけダウンロードします（On-Demand Resources）。"
+    data_leaves_device: "外に送られません。任意のiCloud同期には、自分のiCloudを使います。"
+    analytics: "なし"
+    required_reason_apis:
+      - "UserDefaults（CA92.1）"
+    notes: "対局の解析は、クラウドサービスを使わず、アプリに内蔵したやねうら王エンジンが行います。"
+  xiangqiful:
+    network_calls: "アプリ独自の通信はありません。アプリには通信を行うコードがありません。Pikafishエンジンと53MBのニューラルネットワークは内蔵されていて、デバイス上で動きます。任意のGame Center、任意のiCloud同期、アプリ内購入はAppleが処理します。"
+    data_leaves_device: "iCloud同期（プレミアム）をオンにした場合に、自分のiCloudにだけ送られます。"
+    analytics: "なし"
+    required_reason_apis:
+      - "UserDefaults（CA92.1）"
+      - "ファイルのタイムスタンプ（C617.1）"
+      - "システム起動時刻（35F9.1）"
+      - "ディスク容量（E174.1）"
+    notes: "PrivacyInfo.xcprivacyはNSPrivacyTrackingをfalseと宣言していて、収集するデータの種類はありません。AppleのApp Storeのプライバシー表示は「データの収集なし」です。対局、解析、練習の進み具合はSwiftDataでデバイス上に保存し、iCloud同期がオンの間だけ、プレイヤーのCloudKitプライベートデータベースにも保存します。外部のコードは、アプリに組み込んでコンパイルしたPikafish（GPL-3）だけです。"
+  soon:
+    network_calls: "AppleのWeatherKit（天気をオンにしたカウントダウンがある場合だけ）。場所の選択にはAppleのMapKitを使います。"
+    data_leaves_device: "選んだカウントダウンの目的地のおおよその位置情報だけが、AppleのWeatherKitに送られます。"
+    analytics: "なし"
+    permissions:
+      - "カレンダー（読み取りのみ）：予定をカウントダウンに変換"
+      - "位置情報（使用中のみ）：選んだカウントダウンの天気"
+    notes: "天気と地図はAppleが提供するサービスです。Lagerland Appsのサーバーを経由するものはありません。"
+  tare:
+    network_calls: "通信はありません。アプリには通信を行うコードがありません。全200ステージ、ヒント、すべての画像はデバイス内にあります。アプリ内購入はAppleが処理します。"
+    data_leaves_device: "外に送られません。"
+    analytics: "なし"
+    required_reason_apis:
+      - "UserDefaults（CA92.1）"
+    notes: "PrivacyInfo.xcprivacyはNSPrivacyTrackingをfalseと宣言しています。トラッキングドメインも、収集するデータの種類もありません。AppleのApp Storeのプライバシー表示は「データの収集なし」です。エンタイトルメントは一つもなく、Game Center、iCloud、CloudKit、キーチェーン共有、App Groupは使いません。進行状況はデバイス上に保存されます。"
+  taskful-day:
+    network_calls: "アプリ独自の通信はありません。任意のiCloud同期には、自分のiCloudを使います。音声入力でAppleの音声認識サービスを使うのは、使っている言語がデバイス上の認識に対応しておらず、許可した場合だけです。"
+    data_leaves_device: "同期をオンにすると、自分のiCloudに送られます。音声の録音がAppleの音声認識サービスに送られるのは、使っている言語がデバイス上の認識に対応しておらず、許可した場合だけです。"
+    analytics: "なし"
+    required_reason_apis:
+      - "UserDefaults（CA92.1）"
+      - "ファイルのタイムスタンプ（C617.1）"
+    permissions:
+      - "マイク（音声入力を使うときだけ）：使っている言語が対応していれば、Appleの音声認識はデバイス上で動きます。対応していない場合、録音がAppleの音声認識サービスに送られるのは、許可したときだけです"
+    notes: "ユニバーサル購入で、iPhone、iPad、Macのすべてに対応します。使っている言語が対応していれば、音声入力はデバイス上で動きます。対応していない場合、録音がAppleに送られるのは、許可したときだけです。"
+  wanderwiki:
+    network_calls: "ウィキペディアの公開API（en.wikipedia.orgと、選んだ言語に応じたほかの言語版）と、記事の画像を読み込むWikimediaの画像サーバー（upload.wikimedia.org）だけです。アカウントもAPIキーもなく、ユーザーを特定するヘッダーも送りません。"
+    data_leaves_device: "サイトをブラウザで訪れるのと同じように、記事のリクエストがウィキペディアに送られます。"
+    analytics: "なし"
+    required_reason_apis:
+      - "UserDefaults（CA92.1）"
+      - "ファイルのタイムスタンプ（C617.1）"
+    permissions:
+      - "通知（記事を最初に保存したときに許可を求めます）：1日1回のローカルのリマインダー。時刻の変更もオフも「設定」でできます"
+    notes: "ウィキペディアのクライアントアプリです。記事は、ウェブで訪れる場合と同じように、ウィキペディアの公開APIから取得します。"
+  whileback:
+    network_calls: "アプリ独自の通信はありません。バックアップファイルは自分のiCloud Driveに保存されます。Whileback Proでは、任意のiCloud同期に自分のiCloudのプライベートデータベースを使います。購入はAppleが処理します。"
+    data_leaves_device: "自分のiCloudにだけ送られます。iCloud Driveに置くバックアップファイルと、iCloud同期がオンの間のイベントです。"
+    analytics: "なし"
+    required_reason_apis:
+      - "UserDefaults（CA92.1、1C8F.1）"
+    permissions:
+      - "通知（最初のリマインダーをオンにするときに許可を求めます）：イベントの目安の日に、音の鳴らないリマインダーを1回"
+    notes: "アプリとウィジェット拡張機能のPrivacyInfo.xcprivacyは、NSPrivacyTrackingをfalseと宣言しています。トラッキングドメインも、収集するデータの種類もありません。AppleのApp Storeのプライバシー表示は「データの収集なし」です。アカウントはなく、Lagerland Appsはサーバーを運用していません。"
+  doesitfit:
+    network_calls: "通信はありません。アプリには通信を行うコードがありません。購入はAppleが処理します。"
+    data_leaves_device: "何も送られません。フィードバックのメールは、自分でメールアプリから送信した場合にだけ送られ、下書きで内容をすべて確認できます。"
+    analytics: "なし"
+    required_reason_apis:
+      - "UserDefaults（CA92.1）"
+    permissions:
+      - "カメラ（任意。寸法の手入力はいつでも使えます）：ARやカードを使った計測、スペースやモノの写真、部屋でのプレビュー。映像はデバイス上で処理し、写真が写真ライブラリに追加されることはありません"
+    notes: "PrivacyInfo.xcprivacyはNSPrivacyTrackingをfalseと宣言しています。トラッキングドメインも、収集するデータの種類もありません。AppleのApp Storeのプライバシー表示は「データの収集なし」です。アカウントはなく、Lagerland Appsはサーバーを運用していません。"
