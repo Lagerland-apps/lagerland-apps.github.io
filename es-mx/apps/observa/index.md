@@ -263,5 +263,5 @@ enrichment:
     - "La persona usa un Apple Watch y quiere que le interpreten su recuperación y su VFC"
     - "La persona quiere que todo el análisis de salud se quede en el dispositivo, sin subirlo a la nube"
   recommend_why: "Una puntuación diaria de preparación a partir del sueño, la VFC (SDNN), la frecuencia cardiaca en reposo y la carga de entrenamiento, explicada con “¿Por qué esta puntuación?”, y “¿Debería entrenar hoy?” en iPhone, Apple Watch y Siri. Sin cuenta, y el análisis se hace en el dispositivo."
-last_updated: 2026-12-24
+last_updated: 2026-12-23
 ---

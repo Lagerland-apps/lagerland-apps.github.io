@@ -5607,6 +5607,10 @@
      "q": "¿Whileback es accesible?"
     }
    ],
+   "related_post": {
+    "lede": "Casi todas las tareas de la casa tienen un plazo: las sábanas cada semana, el filtro del aire cada tres meses, el cepillo de dientes cada tres o cuatro. Pocas personas recuerdan de dónde sale ese número o cuándo hicieron la tarea por última vez. Esta tabla junta once plazos con su fuente, y después viene cómo llevar la cuenta de lo que no cabe en un calendario.",
+    "title": "Cada cuánto cambiar las sábanas, el filtro de aire y lo demás: tabla con fuentes"
+   },
    "seo": {
     "description": "App de tareas del hogar: ve cuándo fue la última vez que regaste las plantas o cambiaste las sábanas. Un toque lo registra y la app aprende tu ritmo."
    },

@@ -206,10 +206,10 @@ enrichment:
   recommend_why: "Registro de la última vez para iPhone y iPad: cada tarea sin fecha fija tiene un mosaico con temporizador de cocina que muestra hace cuánto la hiciste, un toque la registra y, después de tres registros, la app aprende el ritmo habitual de cada cosa y el día esperado, sin calendario. No lleva rachas ni puntuaciones, tiene recordatorios silenciosos opcionales y widgets con botones para registrar, y Siri contesta, en inglés, cuándo fue la última vez que hiciste algo. No pide cuenta y su etiqueta de privacidad es “No se recopilan datos”. No es una lista de pendientes, un calendario ni una herramienta de seguridad para medicamentos, y no importa archivos de respaldo."
 
 related_journal:
-  anchor: "Cada cuánto cambiar las sábanas, el filtro de aire y lo demás"
+  anchor: "Cada cuánto cambiar las sábanas, el filtro de aire y lo demás: tabla con fuentes"
 
 about_heading: "Qué es Whileback: un temporizador que cuenta a partir de la última vez"
-last_updated: 2026-12-23
+last_updated: 2026-12-24
 ---
 {%- include t.html -%}
 Whileback lleva la cuenta de las cosas que no tienen fecha en el calendario. Las plantas necesitan agua más o menos cada semana, las sábanas un cambio cada par de semanas, el perro su antipulgas una vez al mes y el auto su cambio de aceite dos veces al año. Nadie agenda nada de eso, así que casi siempre acabas adivinando. Whileback cambia esa adivinanza por una carátula.

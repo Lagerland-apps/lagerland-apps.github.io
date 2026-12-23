@@ -13,7 +13,7 @@ Mexico is its own market: these pages are written from the ENGLISH pages, never 
 | Tier 1 pages | written (Sonnet, one writer per app page) and reviewed 2026-12-23, no native review yet: home, apps hub, 26 app pages (Goful unlisted), 26 support pages, 26 privacy policies + Clippet terms, about, support hub, transparency (+ `_data/i18n_transparency/es-mx.yml`), llms.txt, llms-full.txt, 26 OG cards. Home, hub, app pages, about and support hub had a blind back-translation check |
 | Tier 2 pages | written (Sonnet, one writer per page) and reviewed 2026-12-23, no native review yet: 6 guides, 3 local-only guides (limitar-tiempo-de-pantalla-iphone, como-poner-cuenta-regresiva-en-iphone, app-calendario-de-turnos), 4 audience pages, both hubs, 13 llms.txt lines. for/indie-ios-developers English-only by choice. Tier 2 complete |
 | Tier 3 pages | written (Sonnet, three to five pages per writer) and reviewed 2026-12-23, no native review yet: hub and 103 comparisons in batches 1 to 4 (24, 21, 22, 36), incl. 23 Mexico-only: alternativa-a-monefy, alternativa-a-mobills, alternativa-a-spendee, alternativa-a-wallet-budgetbakers, alternativa-a-splid, alternativa-a-duolingo-ajedrez, alternativa-a-freeletics, alternativa-a-sleep-cycle, alternativa-a-shuteye, alternativa-a-stresswatch, alternativa-a-supershift, alternativa-a-shifter, alternativa-a-appblock, alternativa-a-ilovepdf, alternativa-a-smallpdf, alternativa-a-aloha-browser, alternativa-a-todoist, alternativa-a-structured, alternativa-a-ticktick, alternativa-a-tiimo, alternativa-a-microsoft-to-do, alternativa-a-lumosity, alternativa-a-medidas-iphone. Tier 3 complete; left out for lack of demand or because the app is not sold in Mexico: see the research file |
-| Tier 4 pages | written (Sonnet, two to five posts per writer) and reviewed by separate agents on another model, 2026-12-23, no native review yet: journal hub and 37 posts in batches 1 to 2 (16, 21), 29 of them Mexico-only. More batches follow |
+| Tier 4 pages | written (Sonnet, two to five posts per writer) and reviewed by separate agents on another model, 2026-12-23, no native review yet: journal hub and 63 posts in batches 1 to 3 (16, 21, 26), 53 of them Mexico-only. More batches follow |
 | Live | yes, `live: true` since 2026-12-23 (Tier 1; 81 indexable URLs, 96 with Tier 2, Goful's 3 pages unlisted) |
 | Native review | none (NATIVE REVIEWER: none). Every page is logged as "no native review yet" |
 | Build time | 321 s for the full site with Tier 2 (1,991 audited pages, 2026-12-23); a look build without the other languages, the journal and the comparisons takes 15 s |
@@ -371,6 +371,32 @@ Queries that moved to a post: `frecuencia cardiaca en reposo` (from the Observa 
 | journal/jornada-nocturna* | AfterShift | `jornada nocturna` | `jornada nocturna en méxico`, `jornada nocturna ley federal del trabajo`, `jornada nocturna horas` |
 | journal/reforma-40-horas* | AfterShift | `reforma 40 horas` | `reforma 40 horas cuando entra en vigor`, `reforma 40 horas dof`, `reforma 40 horas laborales méxico` |
 | journal/jornada-acumulada* | AfterShift | `jornada acumulada` | `jornada acumulada imss`, `jornada acumulada fin de semana`, `jornada acumulada ley federal del trabajo` |
+| journal/puppy-and-kitten-vaccination-schedule | Pawza | `calendario de vacunación perros` | `calendario de vacunación perros y gatos`, `vacunas para cachorros`, `primera vacuna de un perro` |
+| journal/how-often-to-change-sheets-and-air-filters | Whileback | `cada cuánto cambiar las sábanas` | `cada cuánto se lavan las sábanas`, `cada cuánto cambiar las toallas`, `cada cuánto cambiar el cepillo de dientes` |
+| journal/vacuna-quintuple-o-sextuple-perro* | Pawza | `vacuna séxtuple perro` | `vacuna quíntuple perro`, `vacuna puppy perros`, `que contiene la vacuna sextuple para perros` |
+| journal/vacuna-triple-felina* | Pawza | `vacuna triple felina` | `vacuna triple felina para que sirve`, `vacuna triple felina con rabia`, `vacuna leucemia felina` |
+| journal/vacuna-antirrabica-perros-y-gatos* | Pawza | `vacuna antirrábica para perros` | `vacuna antirrábica para perros y gatos`, `vacuna antirrábica gatos`, `cada cuánto vacunar a un perro contra la rabia` |
+| journal/cada-cuanto-se-desparasita-un-perro* | Pawza | `cada cuánto se desparasita un perro` | `cada cuánto desparasitar a un perro`, `a qué edad se desparasitan los perros`, `desparasitar cachorros` |
+| journal/cada-cuanto-desparasitar-a-un-gato* | Pawza | `cada cuánto desparasitar a un gato` | `cada cuánto se debe desparasitar un gato`, `a qué edad se desparasitan los gatos`, `cómo desparasitar a un gato` |
+| journal/pulgas-y-garrapatas-en-perros* | Pawza | `garrapatas en perros` | `cómo quitar garrapatas a un perro`, `cómo eliminar garrapatas en perros`, `garrapatas en perros se pegan a los humanos` |
+| journal/ehrlichia-en-perros* | Pawza | `ehrlichia en perros` | `ehrlichia en perros síntomas`, `ehrlichia en perros tiene cura`, `tratamiento ehrlichia perros` |
+| journal/viajar-con-perro-en-avion* | Pawza | `viajar con perro en avión` | `requisitos para viajar con perro en avión`, `viajar con perro en avión volaris`, `viajar con gato en avión` |
+| journal/registro-de-mascotas-cdmx-ruac* | Pawza | `registro de mascotas cdmx` | `registro de mascotas cdmx ruac`, `registro de mascotas cdmx es obligatorio`, `registro de perros cdmx` |
+| journal/dias-festivos-2027* | Soon. | `días festivos 2027` | `días festivos 2027 méxico oficiales`, `días festivos 2027 méxico dof`, `días feriados 2027 méxico` |
+| journal/calendario-escolar-2026-2027* | Soon. | `calendario escolar 2026-2027` | `calendario escolar 2026 2027 sep`, `calendario sep 2026 a 2027`, `calendario escolar 2026 2027 pdf` |
+| journal/semana-santa-2027* | Soon. | `semana santa 2027` | `semana santa 2027 méxico`, `semana santa 2027 fechas`, `vacaciones semana santa 2027` |
+| journal/cuantos-dias-faltan-para-navidad* | Soon. | `cuántos días faltan para navidad` | `cuántos días faltan para navidad en méxico`, `cuántos días faltan para navidad 2027`, `cuántas semanas faltan para navidad` |
+| journal/lista-para-organizar-una-boda* | Soon. | `lista para organizar una boda` | `pasos para organizar una boda`, `lista para organizar una boda sencilla`, `checklist para organizar una boda` |
+| journal/lista-de-maleta-para-viaje* | Soon. | `lista de maleta para viaje` | `lista para hacer la maleta`, `lista de viaje para hacer la maleta`, `lista de maleta de viaje` |
+| journal/como-lavar-el-tinaco* | Whileback | `cómo lavar el tinaco` | `cómo lavar un tinaco`, `cada cuánto se lava un tinaco`, `cómo lavar una cisterna` |
+| journal/rol-de-limpieza* | Whileback | `rol de limpieza` | `rol de limpieza de la casa`, `rol de limpieza semanal`, `rol de limpieza formato` |
+| journal/cada-cuanto-cambiar-el-aceite-del-carro* | Whileback | `cuántos kilómetros cambio de aceite` | `cada cuánto se cambia el aceite`, `cambio de aceite sintético cada cuántos km`, `cada cuánto cambiar aceite del auto` |
+| journal/mantenimiento-minisplit* | Whileback | `cada cuánto limpiar minisplit` | `cómo limpiar un minisplit sin desmontarlo`, `mantenimiento de minisplit`, `cómo dar mantenimiento a minisplit` |
+| journal/cuanto-dura-un-tanque-de-gas* | Whileback | `cuánto dura un tanque de gas de 30 kilos` | `cuánto dura un tanque de gas de 10 kilos`, `cuánto dura un tanque de gas de 20 kilos`, `cuánto dura un tanque de gas estacionario` |
+| journal/medidas-de-colchones* | Does It Fit? | `medidas de colchones` | `medidas de colchones en méxico`, `medidas de colchones en cm`, `medidas cama matrimonial` |
+| journal/medidas-de-tv-en-cm* | Does It Fit? | `medidas de tv en cm` | `medidas de las tv en cm`, `medidas de una tv de 50 pulgadas en cm`, `tv de 65 pulgadas medidas en cm` |
+| journal/medidas-de-puertas* | Does It Fit? | `medidas de puertas` | `medidas de puertas estándar`, `medidas de puertas de baño`, `medidas de puertas principales` |
+| journal/como-medir-con-el-iphone* | Does It Fit? | `cómo medir con el iphone` | `medir distancia con iphone`, `medir altura con iphone`, `tomar medidas con iphone` |
 
 ## Screenshots
 
