@@ -8,8 +8,8 @@ layout: privacy
 # code (no URLSession), no analytics, no crash reporter, no third-party SDKs;
 # the game in progress as one JSON file in Application Support, deleted after
 # the endings; setup choices, sound and settings in UserDefaults; the tutorial
-# never saved; one non-consumable through StoreKit 2 with Ask to Buy and Family
-# Sharing; no permission prompts, no links out of the app, no motion sensor;
+# never saved; one non-consumable (Ask to Buy, Family Sharing) and, since 1.2.1,
+# three consumable tips through StoreKit 2, counted in UserDefaults; no permission prompts, no links out of the app, no motion sensor;
 # privacy manifest declares no tracking and no collected data (UserDefaults
 # CA92.1, system boot time 35F9.1). Planned App Privacy answer: Data Not Collected.
 
@@ -26,7 +26,7 @@ seo:
 title: "Privacy Policy"
 app_name: "Sabres & Rails"
 slug: sabres-and-rails
-last_updated: 2026-11-22
+last_updated: 2026-12-23
 
 overview: >
   Sabres & Rails is a Civil War strategy game for iPhone and iPad, made by
@@ -34,7 +34,7 @@ overview: >
   and no advertising, and it contains no networking code and no third-party
   code: the game never sends or receives anything itself. This policy explains
   what Sabres & Rails keeps on your device and what Apple handles when you buy
-  The Whole War.
+  The Whole War or leave a tip.
 
 data_collection: none
 
@@ -48,8 +48,9 @@ data_storage: >
   setup screen, your sound choices (music and sound effects on or off, and their
   volumes) and your settings (haptics, screen shake, map speed, and which battle
   tips you have already seen) in its local preferences. If you buy The Whole
-  War, the game keeps only the fact that it is unlocked. None of this is
-  personal data, none of it is uploaded or synced to iCloud, and deleting the
+  War, the game keeps only the fact that it is unlocked. If you leave a tip, it
+  keeps a count of your tips and the App Store transaction numbers of the latest
+  ones, so that none is counted twice. None of this is personal data, none of it is uploaded or synced to iCloud, and deleting the
   app removes it. If you back up your device to iCloud or a computer, the game's
   data may be included in that backup under your Apple settings.
 
@@ -59,11 +60,12 @@ third_parties: >
   privacy manifest declares no tracking and no collected data. The game makes no
   network requests and never contacts Lagerland Apps. One Apple service is
   involved, and only when you use it.
-  <strong>Purchase:</strong> The Whole War is sold through the App Store. If you
-  buy or restore it, Apple handles the payment under its own privacy policy;
+  <strong>Purchases:</strong> The Whole War and three optional tips, which unlock
+  nothing, are sold through the App Store. When you buy one of them or restore
+  The Whole War, Apple handles the payment under its own privacy policy;
   Sabres & Rails never sees your payment details or your Apple Account and
-  receives only Apple's confirmation that the purchase belongs to you. Ask to
-  Buy and Family Sharing of the purchase are managed by Apple in the same way.
+  receives only Apple's confirmation of the purchase. Apple also manages
+  Ask to Buy, and Family Sharing of The Whole War; tips are not shared.
   <strong>Bundled content:</strong> the map, music, sounds and fonts are files
   inside the app. Nothing is downloaded or sent to show or play them.
 
@@ -83,7 +85,7 @@ sensitive_data: >
 
 refund_requests:
   intro: >
-    If you ask Apple for a refund of The Whole War, Apple may ask us for
+    If you ask Apple for a refund of The Whole War or a tip, Apple may ask us for
     information to help it decide. By making a purchase, you agree that we may
     answer with the following information about that purchase:
   items:

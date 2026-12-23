@@ -4,17 +4,18 @@ layout: privacy
 # The app hard-codes this URL (Xiangqi/Store/ExternalLinks.swift `privacy`,
 # linked from the paywall) and App Store Connect's privacy policy URL points here.
 #
-# Every statement below is checked against the app's source (main, 2026-09-24):
+# iCloud Sync added 2026-12-23 (live since 1.4.2, 2026-12-12; blueprint §6, §9, §10).
+# Every other statement below is checked against the app's source (main, 2026-09-24):
 # no networking code of its own (no URLSession anywhere), PrivacyInfo.xcprivacy
-# with no collected data types and no tracking, SwiftData with no CloudKit
-# container, Game Center that never presents its sign-in sheet
+# with no collected data types and no tracking, SwiftData mirrored to the
+# player's private CloudKit database only while iCloud Sync is on, Game Center that never presents its sign-in sheet
 # (Opponents/GameCenterManager.swift), and four outbound links
 # (Store/ExternalLinks.swift). Apple's live label reads "Data Not Collected"
 # (checked 2026-10-01).
 
 seo:
   title: "Xiangqiful Privacy Policy — No Tracking, No Account"
-  description: "Xiangqiful collects no data: no tracking, no ads, no account. Your xiangqi games and training stay on your device. What it stores and what Apple handles."
+  description: "Xiangqiful collects no data: no tracking, no ads, no account. Your games stay on your device, or in your private iCloud if you turn on sync."
   keywords:
     - "Xiangqiful privacy policy"
     - "Xiangqiful privacy"
@@ -24,7 +25,7 @@ seo:
 
 title: "Privacy Policy"
 app_name: "Xiangqiful"
-last_updated: 2026-11-14
+last_updated: 2026-12-23
 
 overview: >
   Xiangqiful is a xiangqi (Chinese chess) training app for iPhone, iPad and Mac.
@@ -39,7 +40,8 @@ overview: >
 data_collection: none
 
 data_storage: >
-  Everything Xiangqiful records stays on your device. That includes the games
+  Everything Xiangqiful records stays on your device unless you turn on iCloud
+  Sync, described below. That includes the games
   you play and import (the moves, the result, the opponent, your side and the
   date), the engine's analysis of them (move grades, evaluations and the
   mistakes it found), your lesson, drill and puzzle progress and the review
@@ -48,19 +50,27 @@ data_storage: >
   progress, and your settings (piece style, piece set, characters, notation, board, sound
   and haptics). It also keeps the day's free-tier counters and a cached copy of
   your Premium status, so the app knows what you own when you are offline. All
-  of this is stored with Apple's SwiftData and UserDefaults on the device only.
-  It is not uploaded, not synced to iCloud, and not shared with anyone. If you
+  of this is stored on the device with Apple's SwiftData and UserDefaults, and
+  none of it is shared with anyone.
+  <strong>iCloud Sync:</strong> this optional Premium feature is off until you
+  turn it on in Settings. While it is on, your games, your unfinished game, your
+  puzzle reviews, your lesson and drill progress and your ladder record are also
+  kept in your own private iCloud database, so that they reach your other devices.
+  Only your Apple Account can read that database; we cannot. Settings such as
+  board, pieces and display stay on each device. If you turn sync off, new changes
+  are saved on that device only, and the copy already in your iCloud is left as it
+  is. If you
   back up your device to iCloud or a computer, your Xiangqiful data may be
   included in that backup under your Apple settings — Apple acts as the storage
   provider and Xiangqiful has no access to it. Deleting the app removes the data
-  from your device.
+  from your device, but not a copy that iCloud Sync has placed in your iCloud.
 
 third_parties: >
   Xiangqiful contains no third-party analytics, advertising, attribution,
   crash-reporting or tracking SDKs. The one piece of outside software in it is
   the open-source Pikafish engine, which is compiled into the app, runs on your
   device and makes no network connections. The app's privacy manifest declares
-  no collected data types, no tracking and no tracking domains. Two optional
+  no collected data types, no tracking and no tracking domains. Three optional
   Apple services involve Apple when you use them. Purchases — Premium and the
   optional tips — are handled entirely by Apple through the App Store under
   Apple's own privacy policy; Xiangqiful never sees your payment details or your
@@ -73,7 +83,9 @@ third_parties: >
   Apple processes these under its own privacy policy, and other players may see
   your leaderboard scores according to your Game Center settings. Signing out of
   Game Center in your device settings stops the reporting, and the app loses
-  nothing, because it never reads anything back. When you import a game,
+  nothing, because it never reads anything back. iCloud Sync, if you turn it on, stores
+  the data described above in your private iCloud database, and Apple processes it
+  under its own privacy policy. When you import a game,
   Xiangqiful reads only the file you pick, or the clipboard only when you choose
   it as the source; when you share or copy a game record, it goes only where you
   send it. Finally, a few links open outside the app: the paywall links to this
@@ -99,7 +111,7 @@ refund_requests:
     - "whether a free version of the app was available before you bought it"
     - "whether we would prefer that Apple approve or decline the refund"
   closing: >
-    We don’t send your games, training history, or any other personal data, because Xiangqiful keeps that data on your device and we don’t have it.
+    We don’t send your games, training history, or any other personal data, because Xiangqiful keeps that data on your device, and in your private iCloud if you turn on iCloud Sync, and we don’t have it.
     Apple makes the final decision on every refund.
 
 children: >
@@ -111,9 +123,7 @@ children: >
   Time. We do not knowingly collect personal information from children.
 
 changes: >
-  We may update this privacy policy from time to time — for example, if a future
-  version of Xiangqiful adds optional iCloud sync of your progress between your
-  own devices. Any change will be published on this page before the version it
+  We may update this privacy policy from time to time. Any change will be published on this page before the version it
   describes is released, and this policy will always describe the version of
   Xiangqiful currently on the App Store.
 

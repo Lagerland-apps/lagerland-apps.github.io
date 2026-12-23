@@ -25,7 +25,7 @@ price_override: "20 levels free · {P_IAP:Tare Full Access} unlocks 180 more"
 
 pricing_note: "Every price is on the App Store listing. There is no subscription to cancel, and Chapter I stays free, with no trial and no card."
 
-plans_footnote: "Tare is a free download, and Chapter I stays free for good. The one purchase is a non-consumable: you pay once, it stays yours, and you can restore it any time from Settings or the unlock screen. It works with Family Sharing. There are no subscriptions, ads, or other purchases. Chapters still open in order after you buy. US pricing shown; the App Store shows your local price at checkout."
+plans_footnote: "Tare is a free download, and Chapter I stays free for good. The chapter unlock is a non-consumable: you pay once, it stays yours, and you can restore it any time from Settings or the unlock screen. It works with Family Sharing. There are no subscriptions or ads. Three optional tips in Settings support the developer and unlock nothing. Chapters still open in order after you buy. US pricing shown; the App Store shows your local price at checkout."
 
 plans:
   - name: "Chapter I"
@@ -182,7 +182,7 @@ faq:
   - q: "Is every level actually solvable?"
     a: "Yes. Every level is handmade and then checked by a solver. It must have exactly one balanced arrangement, every hidden weight must follow from its cards, and any spare piece must fit nowhere."
   - q: "Is Tare free?"
-    a: "The download is free, and Chapter I, with its 20 levels, stays free; it is not a timed trial. One {P_IAP:Tare Full Access} purchase opens Chapters II to X, the other 180 levels, for good. It is a one-time purchase with no subscription, and it works with Family Sharing. There are no ads and nothing else to buy."
+    a: "The download is free, and Chapter I, with its 20 levels, stays free; it is not a timed trial. One {P_IAP:Tare Full Access} purchase opens Chapters II to X, the other 180 levels, for good. It is a one-time purchase with no subscription, and it works with Family Sharing. There are no ads, and the optional tips in Settings unlock nothing."
   - q: "I bought the unlock. Why is Chapter II still closed?"
     a: "Chapters open in order, purchase or not. Keep solving Chapter I and Chapter II opens, and each later chapter opens the same way. Within a chapter you can play up to three levels past the last one you solved."
   - q: "How do I restore my purchase on a new iPhone or iPad?"
@@ -210,7 +210,7 @@ privacy:
     - "Progress, star grades, and settings are stored only on your device"
     - "No analytics, advertising, or third-party SDKs"
     - "The motion sensor drives a background parallax effect; it switches off under Reduce Motion"
-    - "Apple handles the one purchase; the game keeps only the fact that the chapters are unlocked"
+    - "Apple handles purchases; the game keeps only the fact that the chapters are unlocked"
     - "No permission prompts for camera, photos, microphone, location, contacts, or health data"
   policy_url: "/apps/tare/privacy/"
 
@@ -226,7 +226,7 @@ founder:
     - "No ads, analytics, or third-party SDKs, and no network connections of its own"
     - "Every level checked by a solver before it ships: one answer, hidden weights fixed by their cards, spare pieces that fit nowhere"
     - "VoiceOver, Dynamic Type, High contrast, Reduce Motion, and Reduce Transparency support"
-    - "Paid for by one purchase, never by ads or data"
+    - "Paid for by the chapter unlock and optional tips, never by ads or data"
 
 support:
   email: "support@lagerland.app"
@@ -234,8 +234,8 @@ support:
 
 release:
   first_release: "2026-10-09"
-  last_updated: "2026-10-27"
-  version: "1.1"
+  last_updated: "2026-12-21"
+  version: "1.5"
 
 related_apps: ["millrace", "chessful", "xiangqiful"]
 
@@ -245,7 +245,7 @@ related_journal:
 
 show_body: true
 about_heading: "What Tare is: a balance puzzle you solve by deduction"
-last_updated: 2026-11-08
+last_updated: 2026-12-23
 
 ratings:
   value: "5.0"

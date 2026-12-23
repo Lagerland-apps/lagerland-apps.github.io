@@ -3,7 +3,7 @@ layout: app
 slug: sabres-and-rails
 ref: /apps/sabres-and-rails/
 permalink: /fr/apps/sabres-and-rails/
-translated_from: 2026-12-03
+translated_from: 2026-12-23
 og_tagline: "Préparez la guerre. Livrez chaque bataille vous-même."
 tagline: "La guerre de Sécession en jeu de stratégie, sur iPhone et iPad. Préparez la campagne sur la carte, puis livrez chaque bataille vous-même, au toucher."
 
@@ -13,7 +13,7 @@ price_override: "Gratuit pour commencer · un seul achat débloque toute la guer
 
 pricing_note: "Les trois premiers mois de chaque guerre sont gratuits, sans limite de temps et sans carte bancaire. « Toute la guerre » est un achat unique qui ne se renouvelle jamais."
 
-plans_footnote: "Sabres & Rails se télécharge gratuitement. Chaque guerre est gratuite jusqu’en avril de son année de départ, contre l’ordinateur ou contre un ami, et le tutoriel guidé est entièrement gratuit. « Toute la guerre » est un achat non consommable : vous l’achetez une fois, il reste à vous, et vous pouvez le restaurer depuis les Réglages ou l’écran de déblocage. Il fonctionne avec le partage familial. Il n’y a ni publicité ni autre achat. Le prix indiqué est celui de l’App Store français ; dans les autres pays, l’App Store affiche au moment de l’achat le prix dans votre devise."
+plans_footnote: "Sabres & Rails se télécharge gratuitement. Chaque guerre est gratuite jusqu’en avril de son année de départ, contre l’ordinateur ou contre un ami, et le tutoriel guidé est entièrement gratuit. « Toute la guerre » est un achat non consommable : vous l’achetez une fois, il reste à vous, et vous pouvez le restaurer depuis les Réglages ou l’écran de déblocage. Il fonctionne avec le partage familial. Il n’y a pas de publicité. Trois pourboires facultatifs, dans les Réglages, soutiennent le développeur et ne débloquent rien. Le prix indiqué est celui de l’App Store français ; dans les autres pays, l’App Store affiche au moment de l’achat le prix dans votre devise."
 
 plans:
   - name: "Les trois premiers mois"
@@ -126,7 +126,7 @@ privacy:
     - "Aucun compte, et le jeu n’ouvre aucune connexion réseau de lui-même"
     - "Votre guerre enregistrée, vos choix de mise en place et vos réglages ne sont stockés que sur votre appareil"
     - "Aucun outil d’analyse, aucune publicité, aucun SDK tiers"
-    - "Apple gère l’unique achat ; le jeu retient seulement que l’achat « Toute la guerre » est débloqué"
+    - "Apple gère les achats ; le jeu retient seulement que « Toute la guerre » est débloqué, ainsi que le nombre de pourboires éventuels"
     - "Aucune demande d’autorisation pour l’appareil photo, les photos, le micro, la position, les contacts ou les données de santé"
 
 faq:
@@ -149,7 +149,7 @@ faq:
   - q: "Sabres & Rails fonctionne-t-il hors ligne ?"
     a: "Oui. Tout le jeu se joue hors ligne, sans compte ni identifiant. Seuls l’achat et la restauration de « Toute la guerre » passent par Apple et demandent une connexion. Votre guerre est enregistrée sur l’appareil après chaque déplacement."
   - q: "Sabres & Rails collecte-t-il des données ?"
-    a: "Non. Le jeu ne contient ni outil d’analyse, ni publicité, ni SDK tiers, et il ne contacte jamais aucun serveur. Votre guerre enregistrée et vos réglages restent sur votre appareil. Apple gère l’unique achat."
+    a: "Non. Le jeu ne contient ni outil d’analyse, ni publicité, ni SDK tiers, et il ne contacte jamais aucun serveur. Votre guerre enregistrée et vos réglages restent sur votre appareil. Apple gère les achats."
   - q: "Sur quels appareils fonctionne Sabres & Rails ?"
     a: "Sur iPhone et iPad avec iOS ou iPadOS 26 ou version ultérieure. Le jeu se joue en paysage et, sur iPad, il s’affiche en plein écran, sans Split View ni Slide Over. Il n’existe pas de version pour Mac, Apple Watch, Apple TV ou Android."
   - q: "Sabres & Rails existe-t-il en français ?"
@@ -165,14 +165,14 @@ founder:
   response_time: "Nous répondons personnellement aux e-mails d’assistance, en général sous un jour."
   signals:
     - "Ni publicité, ni outil d’analyse, ni SDK tiers, ni connexion réseau de son propre chef"
-    - "Financé par un seul achat, jamais par la publicité ni par les données"
+    - "Financé par « Toute la guerre » et des pourboires facultatifs, jamais par la publicité ni par les données"
     - "VoiceOver sur la carte et les menus, prise en charge de Dynamic Type et de « Réduire les animations »"
 
 related_journal:
   anchor: "Faire tenir toute une guerre sur un écran de téléphone : la conception de Sabres & Rails"
 
 about_heading: "Ce qu’est Sabres & Rails : une guerre sur la carte, livrée sur le terrain"
-last_updated: 2026-12-03
+last_updated: 2026-12-23
 ---
 {%- include t.html -%}
 Sabres & Rails est un jeu de stratégie sur la guerre de Sécession pour iPhone et iPad, qui se joue sur deux plans. Le premier est une carte des États-Unis découpée en 25 territoires, où l’Union et la Confédération jouent à tour de rôle, mois après mois. Le second s’ouvre chaque fois que deux armées se rencontrent : un champ de bataille où vous commandez vous-même les canons, l’infanterie et la cavalerie, en temps réel.

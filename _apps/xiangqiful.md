@@ -11,8 +11,8 @@ tagline: "Learn Chinese chess from your first move, then play, review, and train
 # position (no evaluation graph); "a strong open-source engine", never "tops the
 # rating lists"; no engine file size; the move guide on touched pieces is confirmed
 # (blueprint 2026-11-08); no iPhone Duo claim until its real-device check;
-# "VoiceOver support", never "throughout"; no Dynamic Type, light mode, sound,
-# sync claims; the rating is Xiangqiful's own estimate. Boards and pieces (1.3.3,
+# "VoiceOver support", never "throughout"; no Dynamic Type, light mode or
+# sound claims; iCloud Sync (1.4.2, live 2026-12-12) is Premium and opt-in, §10 rows of 2026-12-07; the rating is Xiangqiful's own estimate. Boards and pieces (1.3.3,
 # 2026-11-14, §10 rows of that date): 7 boards, 8 piece sets, any set on any board,
 # 2D and 3D, all free, default Ivory on Boxwood. Family Sharing on Monthly,
 # Yearly, and Lifetime comes from MASTER.md (2026-10-29), which beats the blueprint.
@@ -57,6 +57,7 @@ plans:
       - "Unlimited training puzzles and coach hints"
       - "Every drill in every module, including the 30 Classical Studies"
       - "Skill profile, weakness trends, and this week against last"
+      - "iCloud Sync of games and progress across iPhone, iPad, and Mac"
       - "{TRIAL} for new subscribers"
   - name: "Premium · Yearly"
     price: "{P_YEARLY}/yr"
@@ -132,7 +133,7 @@ who_for:
 who_not_for:
   - "You want to play other people: Xiangqiful is single-player, with no online games"
   - "You want a database of master games or an opening explorer; Xiangqiful has neither"
-  - "You need your progress to sync between devices; each device keeps its own games and progress"
+  - "You want your progress on every device without paying: iCloud Sync is part of Premium, and without it each device keeps its own games and progress"
   - "You're on Android or Windows: Xiangqiful needs iOS 18 or iPadOS 18 or later, or a Mac"
   - "You're looking for janggi (Korean chess), a different game with its own rules"
 
@@ -271,7 +272,7 @@ privacy:
   notes:
     - "No account, and no servers of the developer"
     - "Pikafish, the analysis, and the coaching all run on your device"
-    - "Games, lessons, drills, and progress are stored only on your device"
+    - "Games, lessons, drills, and progress are stored on your device, and in your private iCloud if you turn on iCloud Sync"
     - "No analytics, advertising, or tracking SDKs"
     - "No camera, photos, microphone, location, or contacts access"
     - "Purchases and the optional Game Center are handled by Apple"
@@ -293,7 +294,7 @@ faq:
   - q: "Can I play against other people?"
     a: "No. Xiangqiful is a single-player training app with no accounts, servers, or online matches. It is meant to make you better between the games you play with people, whether at a club, online, or in the park."
   - q: "Does Xiangqiful work offline?"
-    a: "Yes. Lessons, games, the engine, analysis, training, and progress all run on your device. A connection is needed only for things Apple handles: loading prices, buying or restoring Premium, and Game Center if you use it."
+    a: "Yes. Lessons, games, the engine, analysis, training, and progress all run on your device. A connection is needed only for things Apple handles: loading prices, buying or restoring Premium, and Game Center and iCloud Sync if you use them."
   - q: "Is Xiangqiful free? What does Premium cost?"
     a: "Xiangqiful is free to download, and the free tier has no time limit: all 80 lessons, the skill assessment, every board and piece set, unlimited games against the first 10 opponents, the first drill set in every module, 2 game analyses a day, 3 training puzzles a day (mate puzzles included), and 2 in-game coach hints a day. Premium opens all 40 opponents and every drill, removes the daily limits, and adds deep multi-line analysis, the skill profile, and weakness trends. It costs {P_MONTHLY} a month or {P_YEARLY} a year, each with a {TRIAL} for new subscribers, or {P_LIFETIME} once, and all three support Family Sharing. Prices are in USD; the App Store shows your local price. There are no ads in either tier."
   - q: "Where do the mate puzzles come from?"
@@ -309,7 +310,7 @@ faq:
   - q: "Can I change the board and pieces in Xiangqiful?"
     a: "Yes, for free. In Settings, under Board, you choose from seven boards (Boxwood, Rosewood, Park Stone Table, Club Mat, Xuan Paper Scroll, Red Lacquer & Gold, and Marble & Jade) and eight piece sets (Ivory, Carved Wood, Club Melamine, Jade, River Stone, Rosewood & Brass, Porcelain, and Gilded Lacquer). Any set stands on any board. The 2D board and the optional 3D board for live games both show what you pick, and each set follows your piece style: traditional, western, or hybrid. The default is the Ivory set on Boxwood."
   - q: "Does my progress sync between iPhone, iPad and Mac?"
-    a: "No. Your games, analysis, and training progress are stored on the device you use, and there is no account or server to sync through. One Premium purchase does cover iPhone, iPad, and Mac with the same Apple Account; on another device, use Restore purchases to unlock it."
+    a: "Yes, with Premium. Turn on iCloud Sync in Settings, then close the app and open it again: your games, an unfinished game, puzzle reviews, lesson and drill progress, and ladder record sync through your own private iCloud database, which we can't see. Board, pieces, and display settings stay separate on each device. Sync is off until you turn it on, and with it off everything stays on the device you use. One Premium purchase covers iPhone, iPad, and Mac with the same Apple Account; on another device, use Restore purchases to unlock it."
   - q: "Does Xiangqiful use Game Center?"
     a: "Only if you want it to; signing in is optional. Your results feed 62 achievements and eight leaderboards: estimated rating, best game accuracy, accuracy this week, longest win streak, opponents defeated, training streak, puzzles solved, and overall skill. The app also has its own Achievements screen."
   - q: "Is Xiangqiful accessible?"
@@ -321,8 +322,8 @@ support:
 
 release:
   first_release: "2026-09-30"
-  last_updated: "2026-11-14"
-  version: "1.3.3"
+  last_updated: "2026-12-12"
+  version: "1.4.2"
 
 related_apps: ["shogiful", "chessful"]
 
@@ -337,7 +338,7 @@ ratings:
   value: "5.0"
   count: 4
   last_synced: "2026-11-16"
-last_updated: 2026-11-14
+last_updated: 2026-12-23
 ---
 Xiangqiful is a [xiangqi app for iPhone, iPad, and Mac](#features) that teaches the game from your first move and then helps you get better at it. Xiangqi is Chinese chess: two armies of sixteen pieces on the intersections of a nine-by-ten board, a river across the middle, and a palace at each end that the generals may never leave. Outside Asia, many people stop at the first look, because every piece is a Chinese character painted on a wooden disc.
 

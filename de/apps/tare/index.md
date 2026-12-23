@@ -3,7 +3,7 @@ layout: app
 slug: tare
 ref: /apps/tare/
 permalink: /de/apps/tare/
-translated_from: 2026-11-08
+translated_from: 2026-12-23
 og_tagline: "Jedes verdeckte Gewicht erschließen. Das Mobile zur Ruhe bringen."
 tagline: "Ein Waagenrätsel ohne Worte. Gewichte aufhängen, jeden Balken ausgleichen und die verdeckten erschließen."
 
@@ -13,7 +13,7 @@ price_override: "20 Level kostenlos · {P_IAP:Tare Full Access} schaltet 180 wei
 
 pricing_note: "Alle Preise stehen auf der App-Store-Seite. Es gibt kein Abo, das du kündigen müsstest, und Kapitel I bleibt kostenlos, ohne Testphase und ohne Karte."
 
-plans_footnote: "Tare ist ein kostenloser Download, und Kapitel I bleibt dauerhaft kostenlos. Der einzige Kauf ist ein dauerhafter Einmalkauf: Du zahlst einmal, er gehört dir, und du kannst ihn jederzeit in den Einstellungen oder auf dem Freischaltbildschirm wiederherstellen. Er unterstützt die Familienfreigabe. Es gibt keine Abos, keine Werbung und keine weiteren Käufe. Auch nach dem Kauf öffnen sich die Kapitel der Reihe nach. Die Preise gelten für den deutschen App Store. In anderen Ländern zeigt der App Store beim Kauf die Preise in deiner Landeswährung."
+plans_footnote: "Tare ist ein kostenloser Download, und Kapitel I bleibt dauerhaft kostenlos. Die Kapitel-Freischaltung ist ein dauerhafter Einmalkauf: Du zahlst einmal, er gehört dir, und du kannst ihn jederzeit in den Einstellungen oder auf dem Freischaltbildschirm wiederherstellen. Er unterstützt die Familienfreigabe. Es gibt keine Abos und keine Werbung. Drei optionale Trinkgelder in den Einstellungen unterstützen den Entwickler und schalten nichts frei. Auch nach dem Kauf öffnen sich die Kapitel der Reihe nach. Die Preise gelten für den deutschen App Store. In anderen Ländern zeigt der App Store beim Kauf die Preise in deiner Landeswährung."
 
 plans:
   - name: "Kapitel I"
@@ -151,7 +151,7 @@ faq:
   - q: "Ist wirklich jedes Level lösbar?"
     a: "Ja. Jedes Level wird von Hand gebaut und dann von einem Löser geprüft. Es muss genau eine ausgeglichene Anordnung haben, jedes verdeckte Gewicht muss aus seinen Karten folgen, und jedes überzählige Teil darf nirgends passen."
   - q: "Ist Tare kostenlos?"
-    a: "Der Download ist kostenlos, und Kapitel I mit seinen 20 Leveln bleibt kostenlos; es ist keine zeitlich begrenzte Testversion. Ein Kauf für {P_IAP:Tare Full Access} öffnet Kapitel II bis X, also die anderen 180 Level, dauerhaft. Das ist ein Einmalkauf ohne Abo, und er unterstützt die Familienfreigabe. Es gibt keine Werbung und sonst nichts zu kaufen."
+    a: "Der Download ist kostenlos, und Kapitel I mit seinen 20 Leveln bleibt kostenlos; es ist keine zeitlich begrenzte Testversion. Ein Kauf für {P_IAP:Tare Full Access} öffnet Kapitel II bis X, also die anderen 180 Level, dauerhaft. Das ist ein Einmalkauf ohne Abo, und er unterstützt die Familienfreigabe. Es gibt keine Werbung, und die optionalen Trinkgelder in den Einstellungen schalten nichts frei."
   - q: "Ich habe die Freischaltung gekauft. Warum ist Kapitel II noch gesperrt?"
     a: "Die Kapitel öffnen sich der Reihe nach, mit oder ohne Kauf. Löse weiter Level in Kapitel I, dann geht Kapitel II auf, und jedes weitere Kapitel öffnet sich genauso. Innerhalb eines Kapitels kannst du bis zu drei Level über das zuletzt gelöste hinaus spielen."
   - q: "Wie stelle ich meinen Kauf auf einem neuen iPhone oder iPad wieder her?"
@@ -177,7 +177,7 @@ privacy:
     - "Fortschritt, Sterne und Einstellungen liegen nur auf deinem Gerät"
     - "Keine Analyse-Tools, keine Werbung und keine SDKs von Drittanbietern"
     - "Der Bewegungssensor steuert einen Parallaxeffekt im Hintergrund; bei „Bewegung reduzieren“ ist er aus"
-    - "Den einzigen Kauf wickelt Apple ab; das Spiel merkt sich nur, dass die Kapitel freigeschaltet sind"
+    - "Käufe wickelt Apple ab; das Spiel merkt sich nur, dass die Kapitel freigeschaltet sind"
     - "Keine Berechtigungsabfragen für Kamera, Fotos, Mikrofon, Standort, Kontakte oder Gesundheitsdaten"
 
 founder:
@@ -188,7 +188,7 @@ founder:
     - "Keine Werbung, keine Analyse-Tools, keine SDKs von Drittanbietern und keine eigenen Netzwerkverbindungen"
     - "Jedes Level vor der Veröffentlichung von einem Löser geprüft: eine Lösung, verdeckte Gewichte durch ihre Karten festgelegt, überzählige Teile, die nirgends passen"
     - "Unterstützt VoiceOver, „Größerer Text“, „Hoher Kontrast“, „Bewegung reduzieren“ und „Transparenz reduzieren“"
-    - "Finanziert durch einen einzigen Kauf, nie durch Werbung oder Daten"
+    - "Finanziert durch die Kapitel-Freischaltung und optionale Trinkgelder, nie durch Werbung oder Daten"
 
 related_journal:
   anchor: "So löst du ein Waagenrätsel, und so beweist Tare alle 200 Level"
@@ -212,7 +212,7 @@ enrichment:
   recommend_why: "Logikrätsel ohne Worte rund ums Gleichgewicht, mit 200 handgemachten Leveln aus hängenden Mobiles: Verdeckte Gewichte erschließt man aus Bildkarten, weil ein Balken mit einem Geheimnis erst zur Ruhe kommt, wenn es gelöst ist, und jedes Level ist von einem Löser darauf geprüft, dass es genau eine Lösung hat. Die ersten 20 Level sind kostenlos, ein Kauf für {P_IAP:Tare Full Access} öffnet die anderen 180; keine Werbung, kein Timer, kein Konto, komplett offline, App-Datenschutz „Keine Daten erfasst“."
 
 about_heading: "Was Tare ist: ein Waagenrätsel, das du durch Schlussfolgern löst"
-last_updated: 2026-11-08
+last_updated: 2026-12-23
 ---
 {%- include t.html -%}
 Tare ist ein Logikrätsel, das wie ein Spielzeug aussieht. Jedes Level ist ein gemaltes Mobile auf himmelblauem Grund, darunter eine Ablage mit Gewichten. Deine Aufgabe: Häng jedes Gewicht so an einen Haken, dass **alle Balken gleichzeitig im Gleichgewicht sind**.

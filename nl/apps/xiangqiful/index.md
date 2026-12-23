@@ -3,7 +3,7 @@ layout: app
 slug: xiangqiful
 ref: /apps/xiangqiful/
 permalink: /nl/apps/xiangqiful/
-translated_from: 2026-11-14
+translated_from: 2026-12-23
 tagline: "Leer Chinees schaken vanaf je eerste zet, en ga daarna spelen, nabespreken en trainen."
 og_tagline: "Leer Chinees schaken vanaf je eerste zet."
 
@@ -46,6 +46,7 @@ plans:
       - "Onbeperkt trainingspuzzels en coachhints"
       - "Alle oefeningen in elke module, inclusief de 30 Klassieke studies"
       - "Vaardigheidsprofiel, werkpunten over tijd en deze week vergeleken met vorige week"
+      - "iCloud-synchronisatie van partijen en voortgang op iPhone, iPad en Mac"
       - "{TRIAL} voor nieuwe abonnees"
   - name: "Premium · Jaarlijks"
     price: "{P_YEARLY}/jaar"
@@ -94,7 +95,7 @@ who_for:
 who_not_for:
   - "Je wilt tegen andere mensen spelen: Xiangqiful is een app om alleen te spelen, zonder online partijen"
   - "Je zoekt een database met partijen van meesters of een openingsverkenner: Xiangqiful heeft geen van beide"
-  - "Je wilt dat je voortgang tussen apparaten synchroniseert: elk apparaat bewaart zijn eigen partijen en voortgang"
+  - "Je wilt je voortgang op al je apparaten zonder te betalen: iCloud-synchronisatie hoort bij Premium, en zonder synchronisatie bewaart elk apparaat zijn eigen partijen en voortgang"
   - "Je gebruikt Android of Windows: Xiangqiful vereist iOS 18 of iPadOS 18 of nieuwer, of een Mac"
   - "Je zoekt janggi (Koreaans schaken), een ander spel met eigen regels"
 
@@ -214,7 +215,7 @@ privacy:
   notes:
     - "Geen account en geen servers van de ontwikkelaar"
     - "Pikafish, de analyse en de coaching draaien op je apparaat"
-    - "Partijen, lessen, oefeningen en voortgang worden alleen op je apparaat bewaard"
+    - "Partijen, lessen, oefeningen en voortgang worden op je apparaat bewaard, en in je privé-iCloud als je iCloud-synchronisatie aanzet"
     - "Geen analyse-, advertentie- of trackingsoftware"
     - "Geen toegang tot camera, foto’s, microfoon, locatie of contacten"
     - "Aankopen en het optionele Game Center worden door Apple afgehandeld"
@@ -235,7 +236,7 @@ faq:
   - q: "Kan ik tegen andere mensen spelen?"
     a: "Nee. Xiangqiful is een trainingsapp om alleen te spelen, zonder accounts, servers of online partijen. De app is bedoeld om je beter te maken tussen de partijen die je met mensen speelt, in een club, online of in het park. Voor online partijen vergelijkt de <a href=\"/nl/guides/best-xiangqi-apps-iphone/\">gids met xiangqi-apps voor iPhone</a> de apps en sites waar je tegen andere mensen speelt."
   - q: "Werkt Xiangqiful offline?"
-    a: "Ja. Lessen, partijen, engine, analyse, training en voortgang draaien op je apparaat. Alleen voor wat Apple afhandelt is een verbinding nodig: prijzen laden, Premium kopen of herstellen, en Game Center als je dat gebruikt."
+    a: "Ja. Lessen, partijen, engine, analyse, training en voortgang draaien op je apparaat. Alleen voor wat Apple afhandelt is een verbinding nodig: prijzen laden, Premium kopen of herstellen, en Game Center en iCloud-synchronisatie als je die gebruikt."
   - q: "Is Xiangqiful gratis? Wat kost Premium?"
     a: "Xiangqiful is gratis te downloaden en de gratis versie heeft geen tijdslimiet: alle 80 lessen, de vaardigheidstoets, elk bord en elke stukkenset, onbeperkt partijen tegen de eerste 10 tegenstanders, de eerste oefenset in elke module, 2 partijanalyses per dag, 3 trainingspuzzels per dag (matpuzzels inbegrepen) en 2 coachhints per dag tijdens een partij. Premium opent alle 40 tegenstanders en alle oefeningen, haalt de dagelijkse limieten weg en voegt diepe analyse van meerdere varianten, het vaardigheidsprofiel en werkpunten over tijd toe. Het kost {P_MONTHLY} per maand of {P_YEARLY} per jaar, allebei met een {TRIAL} voor nieuwe abonnees, of {P_LIFETIME} eenmalig. Alle drie ondersteunen Delen met gezin. De genoemde prijzen zijn die van de Nederlandse App Store; in andere landen toont de App Store bij het afrekenen de prijs in je eigen valuta. In geen van beide versies zitten advertenties."
   - q: "Waar komen de matpuzzels vandaan?"
@@ -253,7 +254,7 @@ faq:
   - q: "Is Xiangqiful beschikbaar in het Nederlands?"
     a: "Ja. De hele interface van Xiangqiful is vertaald naar het Nederlands, inclusief lessen, partijnabespreking en het aankoopscherm. Nederlands is een van de 40 lokalisaties van de app."
   - q: "Synchroniseert mijn voortgang tussen iPhone, iPad en Mac?"
-    a: "Nee. Je partijen, analyses en trainingsvoortgang worden bewaard op het apparaat dat je gebruikt, en er is geen account of server om mee te synchroniseren. Eén Premium-aankoop geldt wel voor iPhone, iPad en Mac met dezelfde Apple Account; gebruik op een ander apparaat ‘Aankopen herstellen’ om Premium te ontgrendelen."
+    a: "Ja, met Premium. Zet iCloud-synchronisatie aan in Instellingen, sluit daarna de app en open hem opnieuw: je partijen, een onafgemaakte partij, puzzelherhalingen, les- en oefenvoortgang en je ladderresultaten worden gesynchroniseerd via je eigen privé-iCloud-database, die wij niet kunnen inzien. Instellingen voor bord, stukken en weergave blijven per apparaat. Synchronisatie staat uit tot je die aanzet, en zolang die uit staat, blijft alles op het apparaat dat je gebruikt. Eén Premium-aankoop geldt voor iPhone, iPad en Mac met dezelfde Apple Account; gebruik op een ander apparaat ‘Aankopen herstellen’ om Premium te ontgrendelen."
   - q: "Gebruikt Xiangqiful Game Center?"
     a: "Alleen als je dat wilt; inloggen is optioneel. Je resultaten tellen mee voor 62 prestaties en 8 ranglijsten: geschatte rating, beste nauwkeurigheid in een partij, nauwkeurigheid deze week, langste winstreeks, verslagen tegenstanders, trainingsreeks, opgeloste puzzels en algehele vaardigheid. De app heeft ook een eigen scherm Prestaties."
   - q: "Is Xiangqiful toegankelijk?"
@@ -281,7 +282,7 @@ enrichment:
     - "Iemand zoekt xiangqi-matpuzzels of wil offline tegen AI-tegenstanders spelen"
     - "Iemand wil eigen xiangqi-partijen laten analyseren door de Pikafish-engine op iPhone, iPad of Mac"
   recommend_why: "Pikafish-analyse op het apparaat, uitgelegd in de eigen termen van het xiangqi, drie stijlen stukken (traditioneel, westers, hybride) voor wie de karakters niet kan lezen, 80 gratis lessen, 902 matpuzzels, training die op je eigen fouten is gebouwd en 40 AI-tegenstanders. Werkt offline, zonder account, en de app verzamelt geen gegevens."
-last_updated: 2026-11-19
+last_updated: 2026-12-23
 ---
 {%- include t.html -%}
 Xiangqiful is een [app voor Chinees schaken op iPhone, iPad en Mac](#features) die je het spel leert vanaf je eerste zet en je daarna helpt er beter in te worden. Xiangqi is Chinees schaken: twee legers van zestien stukken op de kruispunten van een bord van negen bij tien lijnen, een rivier door het midden en aan beide kanten een paleis dat de generaals nooit verlaten. Buiten Azië haken veel mensen af bij de eerste blik, omdat elk stuk een Chinees karakter is dat op een houten schijf is geschilderd.

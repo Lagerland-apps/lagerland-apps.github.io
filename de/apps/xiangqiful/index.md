@@ -3,7 +3,7 @@ layout: app
 slug: xiangqiful
 ref: /apps/xiangqiful/
 permalink: /de/apps/xiangqiful/
-translated_from: 2026-11-14
+translated_from: 2026-12-23
 og_tagline: "Chinesisches Schach, richtig erklärt."
 tagline: "Chinesisches Schach ab dem ersten Zug lernen, dann spielen, analysieren und trainieren."
 
@@ -46,6 +46,7 @@ plans:
       - "Unbegrenzte Trainingsaufgaben und Coach-Hinweise"
       - "Jede Übung in jedem Modul, auch die 30 klassischen Studien"
       - "Fähigkeitsprofil, Schwächentrends und diese Woche im Vergleich zur letzten"
+      - "iCloud-Sync für Partien und Fortschritt auf iPhone, iPad und Mac"
       - "{TRIAL} bei einem neuen Abo"
   - name: "Premium · Jährlich"
     price: "{P_YEARLY}/Jahr"
@@ -94,7 +95,7 @@ who_for:
 who_not_for:
   - "Du willst gegen andere Menschen spielen: Xiangqiful ist eine Einzelspieler-App ohne Online-Partien."
   - "Du suchst eine Datenbank mit Meisterpartien oder einen Eröffnungsexplorer; Xiangqiful hat beides nicht."
-  - "Du willst, dass sich dein Fortschritt zwischen Geräten synchronisiert; jedes Gerät speichert seine eigenen Partien und seinen eigenen Fortschritt."
+  - "Du willst deinen Fortschritt auf allen Geräten haben, ohne zu bezahlen: iCloud-Sync gehört zu Premium, und ohne ihn speichert jedes Gerät seine eigenen Partien und seinen eigenen Fortschritt."
   - "Du nutzt Android oder Windows: Xiangqiful braucht iOS 18 oder iPadOS 18 oder neuer oder einen Mac."
   - "Du suchst Janggi (koreanisches Schach), ein anderes Spiel mit eigenen Regeln."
 
@@ -214,7 +215,7 @@ privacy:
   notes:
     - "Kein Konto und keine Server des Entwicklers"
     - "Pikafish, die Analyse und das Coaching laufen auf deinem Gerät"
-    - "Partien, Lektionen, Übungen und Fortschritt werden nur auf deinem Gerät gespeichert"
+    - "Partien, Lektionen, Übungen und Fortschritt werden auf deinem Gerät gespeichert und, wenn du iCloud-Sync einschaltest, in deiner privaten iCloud"
     - "Keine Analyse-, Werbe- oder Tracking-SDKs"
     - "Kein Zugriff auf Kamera, Fotos, Mikrofon, Standort oder Kontakte"
     - "Käufe und das optionale Game Center wickelt Apple ab"
@@ -237,7 +238,7 @@ faq:
   - q: "Kann ich gegen andere Menschen spielen?"
     a: "Nein. Xiangqiful ist eine Einzelspieler-App zum Trainieren, ohne Konten, Server oder Online-Partien. Sie soll dich zwischen den Partien besser machen, die du mit Menschen spielst, ob im Verein, online oder im Park."
   - q: "Funktioniert Xiangqiful offline?"
-    a: "Ja. Lektionen, Partien, Engine, Analyse, Training und Fortschritt laufen auf deinem Gerät. Eine Verbindung brauchst du nur für das, was Apple abwickelt: Preise laden, Premium kaufen oder wiederherstellen und das Game Center, falls du es nutzt."
+    a: "Ja. Lektionen, Partien, Engine, Analyse, Training und Fortschritt laufen auf deinem Gerät. Eine Verbindung brauchst du nur für das, was Apple abwickelt: Preise laden, Premium kaufen oder wiederherstellen und das Game Center und iCloud-Sync, falls du sie nutzt."
   - q: "Ist Xiangqiful kostenlos? Was kostet Premium?"
     a: "Xiangqiful ist kostenlos zu laden, und die kostenlose Version hat kein Zeitlimit: alle 80 Lektionen, der Fähigkeitstest, alle Bretter und Figurensätze, unbegrenzt viele Partien gegen die ersten 10 Gegner, die erste Übungsreihe in jedem Modul, 2 Partieanalysen am Tag, 3 Trainingsaufgaben am Tag (Mattaufgaben eingeschlossen) und 2 Coach-Hinweise im Spiel am Tag. Premium schaltet alle 40 Gegner und jede Übung frei, hebt die Tageslimits auf und bringt die Tiefenanalyse über mehrere Engine-Linien, das Fähigkeitsprofil und die Schwächentrends. Es kostet {P_MONTHLY} im Monat oder {P_YEARLY} im Jahr oder {P_LIFETIME} einmalig. Bei einem neuen Abo kannst du beide zuerst {TRIAL}. Alle drei Varianten unterstützen die Familienfreigabe. Die Preise gelten für den deutschen App Store. In anderen Ländern zeigt der App Store beim Kauf die Preise in deiner Landeswährung. Werbung gibt es in keiner der beiden Versionen."
   - q: "Woher stammen die Mattaufgaben?"
@@ -255,7 +256,7 @@ faq:
   - q: "Gibt es Xiangqiful auf Deutsch?"
     a: "Ja. Die ganze Oberfläche von Xiangqiful ist ins Deutsche übersetzt, Lektionen, Partieanalyse und Kaufbildschirm eingeschlossen. Deutsch ist eine der 40 Lokalisierungen der App."
   - q: "Synchronisiert sich mein Fortschritt zwischen iPhone, iPad und Mac?"
-    a: "Nein. Deine Partien, Analysen und dein Trainingsfortschritt werden auf dem Gerät gespeichert, das du benutzt, und es gibt kein Konto und keinen Server, über die sie sich synchronisieren könnten. Premium gilt dagegen mit demselben Apple Account auf iPhone, iPad und Mac; auf einem weiteren Gerät tippst du auf „Käufe wiederherstellen“, um es freizuschalten."
+    a: "Ja, mit Premium. Schalte in den Einstellungen iCloud-Sync ein, schließe dann die App und öffne sie erneut: Deine Partien, eine unbeendete Partie, Aufgabenwiederholungen, Lektions- und Übungsfortschritt und deine Ranglisten-Bilanz werden über deine eigene private iCloud-Datenbank synchronisiert, die wir nicht einsehen können. Einstellungen zu Brett, Figuren und Anzeige bleiben auf jedem Gerät getrennt. Der Sync ist ausgeschaltet, bis du ihn einschaltest, und solange er aus ist, bleibt alles auf dem Gerät, das du benutzt. Ein Premium-Kauf gilt mit demselben Apple Account auf iPhone, iPad und Mac; auf einem weiteren Gerät tippst du auf „Käufe wiederherstellen“, um es freizuschalten."
   - q: "Nutzt Xiangqiful das Game Center?"
     a: "Nur wenn du willst, die Anmeldung ist optional. Deine Ergebnisse fließen in 62 Erfolge und acht Bestenlisten ein: geschätzte Wertung, beste Partiegenauigkeit, Genauigkeit diese Woche, längste Siegesserie, besiegte Gegner, Trainingsserie, gelöste Aufgaben und Gesamtfertigkeit. Die App hat außerdem einen eigenen Bildschirm für Erfolge."
   - q: "Ist Xiangqiful barrierefrei?"
@@ -283,7 +284,7 @@ enrichment:
     - "Jemand sucht Xiangqi-Mattaufgaben oder will offline gegen KI-Gegner chinesisches Schach spielen"
     - "Jemand will seine eigenen Xiangqi-Partien auf iPhone, iPad oder Mac mit der Engine Pikafish analysieren"
   recommend_why: "Pikafish analysiert auf dem Gerät und benennt Fehler mit den Begriffen des Xiangqi, drei Figurenstile (traditionell, westlich, hybrid) helfen allen, die die Schriftzeichen nicht lesen können, dazu 80 kostenlose Lektionen, 902 Mattaufgaben, Training aus den eigenen Fehlern und 40 KI-Gegner. Komplett offline, ohne Konto, und die App erfasst keine Daten."
-last_updated: 2026-11-14
+last_updated: 2026-12-23
 ---
 {%- include t.html -%}
 Xiangqiful ist eine [App für chinesisches Schach auf iPhone, iPad und Mac](#features), die dir das Spiel ab dem ersten Zug beibringt und dir danach hilft, besser zu werden. Xiangqi ist chinesisches Schach: zwei Armeen mit je sechzehn Figuren auf den Schnittpunkten eines Bretts mit neun mal zehn Linien, in der Mitte ein Fluss und an jedem Ende ein Palast, den die Generäle nie verlassen dürfen. Außerhalb Asiens bleiben viele beim ersten Blick stehen, weil jede Figur ein chinesisches Schriftzeichen auf einer Holzscheibe ist.

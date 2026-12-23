@@ -181,15 +181,15 @@ apps:
       - "UserDefaults (CA92.1)"
     notes: "De analyse van je partijen doet de YaneuraOu-engine die in de app zit, niet een clouddienst."
   xiangqiful:
-    network_calls: "Geen eigen verbindingen. De app bevat geen netwerkcode; de Pikafish-engine en zijn neurale netwerk van 53 MB zitten in de app en draaien op je apparaat. Game Center (optioneel) en in-app aankopen worden door Apple afgehandeld."
-    data_leaves_device: "Nee."
+    network_calls: "Geen eigen verbindingen. De app bevat geen netwerkcode; de Pikafish-engine en zijn neurale netwerk van 53 MB zitten in de app en draaien op je apparaat. Game Center (optioneel), iCloud-synchronisatie (optioneel) en in-app aankopen worden door Apple afgehandeld."
+    data_leaves_device: "Alleen naar je iCloud, als je iCloud-synchronisatie (Premium) aanzet."
     analytics: "Geen."
     required_reason_apis:
       - "UserDefaults (CA92.1)"
       - "Bestandstijdstempel (C617.1)"
       - "Opstarttijd van het systeem (35F9.1)"
       - "Schijfruimte (E174.1)"
-    notes: "PrivacyInfo.xcprivacy zet NSPrivacyTracking op false en geeft geen verzamelde gegevenstypen op, en het privacylabel in de App Store zegt ‘Er worden geen gegevens verzameld’. Partijen, analyses en trainingsvoortgang staan op het apparaat in SwiftData, zonder CloudKit-container. Pikafish (GPL-3), in de app gecompileerd, is de enige externe code."
+    notes: "PrivacyInfo.xcprivacy zet NSPrivacyTracking op false en geeft geen verzamelde gegevenstypen op, en het privacylabel in de App Store zegt ‘Er worden geen gegevens verzameld’. Partijen, analyses en trainingsvoortgang staan op het apparaat in SwiftData, en alleen zolang iCloud-synchronisatie aan staat ook in je privé-CloudKit-database. Pikafish (GPL-3), in de app gecompileerd, is de enige externe code."
   soon:
     network_calls: "Apple WeatherKit (alleen als voor een aftelling het weer aanstaat). Apple MapKit voor de plaatskiezers."
     data_leaves_device: "Alleen de ruwe locatie van de bestemming van een gekozen aftelling, naar WeatherKit van Apple."
@@ -199,7 +199,7 @@ apps:
       - "Locatie (als de app in gebruik is): het weer voor de gekozen aftelling"
     notes: "Weer en kaarten zijn diensten van Apple; niets loopt via servers van Lagerland."
   tare:
-    network_calls: "Geen. De app bevat geen netwerkcode; alle 200 levels, de hints en elke afbeelding staan op het apparaat. De enige in-app aankoop wordt door Apple afgehandeld."
+    network_calls: "Geen. De app bevat geen netwerkcode; alle 200 levels, de hints en elke afbeelding staan op het apparaat. In-app aankopen worden door Apple afgehandeld."
     data_leaves_device: "Nee."
     analytics: "Geen."
     required_reason_apis:

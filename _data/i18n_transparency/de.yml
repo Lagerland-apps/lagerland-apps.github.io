@@ -177,15 +177,15 @@ apps:
       - "UserDefaults (CA92.1)"
     notes: "Partien analysiert die mitgelieferte Engine YaneuraOu auf dem Gerät, kein Cloud-Dienst."
   xiangqiful:
-    network_calls: "Keine eigenen. Die App enthält keinen Netzwerkcode; die Engine Pikafish und ihr neuronales Netz mit 53 MB sind in der App enthalten und laufen auf dem Gerät. Das optionale Game Center und In-App-Käufe wickelt Apple ab."
-    data_leaves_device: "Nein."
+    network_calls: "Keine eigenen. Die App enthält keinen Netzwerkcode; die Engine Pikafish und ihr neuronales Netz mit 53 MB sind in der App enthalten und laufen auf dem Gerät. Das optionale Game Center, der optionale iCloud-Sync und In-App-Käufe laufen über Apple."
+    data_leaves_device: "Nur in deine iCloud, wenn du iCloud-Sync (Premium) einschaltest."
     analytics: "Keine."
     required_reason_apis:
       - "UserDefaults (CA92.1)"
       - "Dateizeitstempel (C617.1)"
       - "Systemstartzeit (35F9.1)"
       - "Speicherplatz (E174.1)"
-    notes: "PrivacyInfo.xcprivacy setzt NSPrivacyTracking auf false und gibt keine erfassten Datentypen an, und Apples Angabe im App Store lautet „Keine Daten erfasst“. Partien, Analysen und Trainingsfortschritt speichert die App mit SwiftData auf dem Gerät, ohne CloudKit-Container. Pikafish (GPL-3), in die App kompiliert, ist der einzige fremde Code."
+    notes: "PrivacyInfo.xcprivacy setzt NSPrivacyTracking auf false und gibt keine erfassten Datentypen an, und Apples Angabe im App Store lautet „Keine Daten erfasst“. Partien, Analysen und Trainingsfortschritt speichert die App mit SwiftData auf dem Gerät und in deiner privaten CloudKit-Datenbank nur, solange iCloud-Sync eingeschaltet ist. Pikafish (GPL-3), in die App kompiliert, ist der einzige fremde Code."
   soon:
     network_calls: "Apple WeatherKit (nur wenn bei einem Countdown das Wetter eingeschaltet ist). Apple MapKit für die Ortsauswahl."
     data_leaves_device: "Nur der ungefähre Ort eines gewählten Countdown-Ziels, an Apples WeatherKit."
@@ -195,7 +195,7 @@ apps:
       - "Standort (beim Verwenden der App): Wetter für den gewählten Countdown"
     notes: "Wetter und Karten sind Dienste von Apple; nichts läuft über Server von Lagerland."
   tare:
-    network_calls: "Keine. Die App enthält keinen Netzwerkcode; alle 200 Level, die Hinweise und jedes Bild liegen auf dem Gerät. Den einen In-App-Kauf wickelt Apple ab."
+    network_calls: "Keine. Die App enthält keinen Netzwerkcode; alle 200 Level, die Hinweise und jedes Bild liegen auf dem Gerät. In-App-Käufe wickelt Apple ab."
     data_leaves_device: "Nein."
     analytics: "Keine."
     required_reason_apis:

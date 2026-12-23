@@ -3,7 +3,7 @@ layout: app
 slug: tare
 ref: /apps/tare/
 permalink: /nl/apps/tare/
-translated_from: 2026-11-08
+translated_from: 2026-12-23
 tagline: "Een balanspuzzel zonder woorden. Hang de gewichten op, breng elke balk in evenwicht en leid de verborgen gewichten af."
 og_tagline: "Een balanspuzzel zonder woorden."
 
@@ -13,7 +13,7 @@ price_override: "20 levels gratis · {P_IAP:Tare Full Access} ontgrendelt er 180
 
 pricing_note: "Alle prijzen staan bij de app in de App Store. Er is geen abonnement om op te zeggen, en hoofdstuk I blijft gratis, zonder proefperiode en zonder betaalkaart."
 
-plans_footnote: "De getoonde prijzen zijn die van de Nederlandse App Store; in andere landen toont de App Store bij het afrekenen de prijs in je eigen valuta. Tare is gratis te downloaden en hoofdstuk I blijft voor altijd gratis. De enige aankoop is eenmalig en niet verbruikbaar: je betaalt één keer, hij blijft van jou en je kunt hem op elk moment herstellen via ‘Instellingen’ of het ontgrendelscherm. Hij werkt met ‘Delen met gezin’. Er zijn geen abonnementen, advertenties of andere aankopen. Ook na je aankoop gaan de hoofdstukken op volgorde open."
+plans_footnote: "De getoonde prijzen zijn die van de Nederlandse App Store; in andere landen toont de App Store bij het afrekenen de prijs in je eigen valuta. Tare is gratis te downloaden en hoofdstuk I blijft voor altijd gratis. De ontgrendeling van de hoofdstukken is eenmalig en niet verbruikbaar: je betaalt één keer, hij blijft van jou en je kunt hem op elk moment herstellen via ‘Instellingen’ of het ontgrendelscherm. Hij werkt met ‘Delen met gezin’. Er zijn geen abonnementen of advertenties. Met drie optionele fooien in Instellingen steun je de ontwikkelaar; ze ontgrendelen niets. Ook na je aankoop gaan de hoofdstukken op volgorde open."
 
 plans:
   - name: "Hoofdstuk I"
@@ -150,7 +150,7 @@ faq:
   - q: "Is elk level echt op te lossen?"
     a: "Ja. Elk level is met de hand gemaakt en daarna gecontroleerd door een solver. Er moet precies één opstelling in evenwicht zijn, elk verborgen gewicht moet volgen uit zijn kaartjes en een extra stuk moet nergens passen."
   - q: "Is Tare gratis?"
-    a: "De download is gratis, en hoofdstuk I met zijn 20 levels blijft gratis; het is geen proefperiode. Eén aankoop van {P_IAP:Tare Full Access} opent voorgoed hoofdstuk II tot en met X, de andere 180 levels. Het is een eenmalige aankoop zonder abonnement, en hij werkt met ‘Delen met gezin’. Er zijn geen advertenties en niets anders te kopen."
+    a: "De download is gratis, en hoofdstuk I met zijn 20 levels blijft gratis; het is geen proefperiode. Eén aankoop van {P_IAP:Tare Full Access} opent voorgoed hoofdstuk II tot en met X, de andere 180 levels. Het is een eenmalige aankoop zonder abonnement, en hij werkt met ‘Delen met gezin’. Er zijn geen advertenties, en de optionele fooien in Instellingen ontgrendelen niets."
   - q: "Ik heb de ontgrendeling gekocht. Waarom is hoofdstuk II nog dicht?"
     a: "Hoofdstukken gaan op volgorde open, met of zonder aankoop. Blijf hoofdstuk I oplossen en hoofdstuk II gaat open, en elk volgend hoofdstuk op dezelfde manier. Binnen een hoofdstuk kun je tot drie levels voorbij het laatste opgeloste level spelen."
   - q: "Hoe herstel ik mijn aankoop op een nieuwe iPhone of iPad?"
@@ -176,7 +176,7 @@ privacy:
     - "Voortgang, sterrenbeoordelingen en instellingen staan alleen op je apparaat"
     - "Geen analyses, advertenties of SDK’s van derden"
     - "De bewegingssensor stuurt een parallaxeffect op de achtergrond aan; dat gaat uit met ‘Verminderde beweging’"
-    - "Apple handelt de ene aankoop af; het spel onthoudt alleen dat de hoofdstukken zijn ontgrendeld"
+    - "Apple handelt de aankopen af; het spel onthoudt alleen dat de hoofdstukken zijn ontgrendeld"
     - "Geen toestemmingsverzoeken voor camera, foto’s, microfoon, locatie, contacten of gezondheidsgegevens"
 
 founder:
@@ -187,7 +187,7 @@ founder:
     - "Geen advertenties, analyses of SDK’s van derden, en geen eigen netwerkverbindingen"
     - "Elk level gecontroleerd door een solver voor het uitkomt: één oplossing, verborgen gewichten vastgelegd door hun kaartjes, extra stukken die nergens passen"
     - "Werkt met VoiceOver, je tekstgrootte, ‘Hoog contrast’, ‘Verminderde beweging’ en ‘Verminder transparantie’"
-    - "Betaald met één aankoop, nooit met advertenties of gegevens"
+    - "Betaald met de hoofdstukontgrendeling en optionele fooien, nooit met advertenties of gegevens"
 
 related_journal:
   anchor: "Hoe je een balanspuzzel oplost, en hoe Tare alle 200 levels bewijst"
@@ -211,7 +211,7 @@ enrichment:
   recommend_why: "Logische puzzelgame zonder woorden rond evenwicht, met 200 met de hand gemaakte hangmobiellevels: gewicht keer afstand moet op elke balk gelijk zijn, verborgen gewichten leid je af uit beeldkaartjes omdat een balk met een geheim pas tot rust komt als het is opgelost, en elk level is door een solver gecontroleerd op precies één oplossing. De eerste 20 levels zijn gratis, één aankoop van {P_IAP:Tare Full Access} opent de andere 180; geen advertenties, geen timer, geen account, volledig offline, “Er worden geen gegevens verzameld” in het onderdeel Privacy van app."
 
 about_heading: "Wat Tare is: een balanspuzzel die je oplost door af te leiden"
-last_updated: 2026-11-19
+last_updated: 2026-12-23
 ---
 {%- include t.html -%}
 Tare is een logische puzzel die eruitziet als speelgoed. Elk level is een geschilderde hangmobiel op een hemelsblauw bord, met een bak gewichten eronder. Jouw taak is om elk gewicht aan een haakje te hangen, zodat **alle balken tegelijk in evenwicht zijn**.

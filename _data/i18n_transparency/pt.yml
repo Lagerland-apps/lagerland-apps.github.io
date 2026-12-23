@@ -181,15 +181,15 @@ apps:
       - "UserDefaults (CA92.1)"
     notes: "A análise das partidas é feita pelo motor YaneuraOu incluído na app, não por um serviço na nuvem."
   xiangqiful:
-    network_calls: "Nenhuma própria. A app não contém código de rede; o motor Pikafish e a respetiva rede neuronal de 53 MB vêm incluídos e correm no dispositivo. O Game Center (opcional) e as compras integradas são geridos pela Apple."
-    data_leaves_device: "Não."
+    network_calls: "Nenhuma própria. A app não contém código de rede; o motor Pikafish e a respetiva rede neuronal de 53 MB vêm incluídos e correm no dispositivo. O Game Center (opcional), a Sincronização do iCloud (opcional) e as compras integradas são geridos pela Apple."
+    data_leaves_device: "Apenas para o iCloud do utilizador, se ativar a Sincronização do iCloud (Premium)."
     analytics: "Nenhuma."
     required_reason_apis:
       - "UserDefaults (CA92.1)"
       - "Data e hora de ficheiro (C617.1)"
       - "Hora de arranque do sistema (35F9.1)"
       - "Espaço em disco (E174.1)"
-    notes: "O PrivacyInfo.xcprivacy declara NSPrivacyTracking como false e nenhum tipo de dados recolhidos, e a secção «Privacidade da app» da App Store indica «Dados não recolhidos». As partidas, as análises e o progresso de treino ficam guardados no dispositivo com SwiftData, sem contentor do CloudKit. O Pikafish (GPL-3), compilado dentro da app, é o único código externo."
+    notes: "O PrivacyInfo.xcprivacy declara NSPrivacyTracking como false e nenhum tipo de dados recolhidos, e a secção «Privacidade da app» da App Store indica «Dados não recolhidos». As partidas, as análises e o progresso de treino ficam guardados no dispositivo com SwiftData, e na base de dados privada do CloudKit do jogador apenas enquanto a Sincronização do iCloud estiver ativada. O Pikafish (GPL-3), compilado dentro da app, é o único código externo."
   soon:
     network_calls: "Apple WeatherKit (só se uma contagem decrescente tiver a meteorologia ativada). Apple MapKit para os seletores de local."
     data_leaves_device: "Só a localização aproximada do destino de uma contagem decrescente escolhida, para o WeatherKit da Apple."
@@ -199,7 +199,7 @@ apps:
       - "Localização (com a app em utilização): a meteorologia da contagem decrescente selecionada"
     notes: "A meteorologia e os mapas são serviços da Apple; nada passa pelos servidores da Lagerland."
   tare:
-    network_calls: "Nenhuma. A app não contém código de rede; os 200 níveis, as pistas e todas as imagens estão no dispositivo. A única compra integrada é gerida pela Apple."
+    network_calls: "Nenhuma. A app não contém código de rede; os 200 níveis, as pistas e todas as imagens estão no dispositivo. As compras integradas são geridas pela Apple."
     data_leaves_device: "Não."
     analytics: "Nenhuma."
     required_reason_apis:

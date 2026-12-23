@@ -3,7 +3,7 @@ layout: app
 slug: sabres-and-rails
 ref: /apps/sabres-and-rails/
 permalink: /it/apps/sabres-and-rails/
-translated_from: 2026-12-03
+translated_from: 2026-12-23
 og_tagline: "Pianifica la guerra, combatti ogni battaglia."
 tagline: "Strategia nella guerra di secessione, su iPhone e iPad. Pianifica la guerra sulla mappa, poi combatti di persona ogni battaglia, con le dita."
 quick_answer: "Sabres & Rails è un gioco di strategia sulla guerra di secessione americana per iPhone e iPad. Muovi le tue armate su una mappa degli Stati Uniti divisa in 25 territori; quando incontrano il nemico si apre la battaglia, e la combatti tu, con le dita e in tempo reale: punti i cannoni e fai fuoco, fai marciare la fanteria e spari le scariche, lanci la cavalleria alla carica. Puoi anche rapinare i treni dell’oro e assaltare i forti in scene d’azione, oppure lasciarli su Automatico. Sfidi il computer a uno dei tre gradi di difficoltà, oppure un amico sullo stesso dispositivo: in quel caso combattete la stessa battaglia nello stesso momento, su schermo diviso. La guerra comincia nel 1861, 1862, 1863 o 1864, e con la modalità Strategia la giochi tutta sulla mappa. Il download è gratuito e ogni guerra è gratis per i primi tre mesi del calendario di gioco; un solo acquisto, “Tutta la guerra”, la porta fino alla fine. Si gioca offline, senza account e senza pubblicità, e il gioco non raccoglie alcun dato."
@@ -12,7 +12,7 @@ price_override: "Gratis per iniziare · un solo acquisto sblocca tutta la guerra
 
 pricing_note: "I primi tre mesi di ogni guerra sono gratuiti, senza scadenza e senza bisogno di una carta. “Tutta la guerra” è un acquisto unico e non si rinnova mai."
 
-plans_footnote: "Sabres & Rails si scarica gratis. Ogni guerra è gratuita fino ad aprile del suo anno di inizio, contro il computer o contro un amico, e il tutorial guidato è gratuito dall’inizio alla fine. “Tutta la guerra” è un acquisto non consumabile: lo compri una volta, resta tuo e puoi ripristinarlo da Impostazioni o dalla schermata di sblocco. Funziona con In famiglia. Non ci sono pubblicità né altri acquisti. I prezzi indicati sono quelli di App Store in Italia; negli altri paesi App Store mostra il prezzo nella tua valuta al momento dell’acquisto."
+plans_footnote: "Sabres & Rails si scarica gratis. Ogni guerra è gratuita fino ad aprile del suo anno di inizio, contro il computer o contro un amico, e il tutorial guidato è gratuito dall’inizio alla fine. “Tutta la guerra” è un acquisto non consumabile: lo compri una volta, resta tuo e puoi ripristinarlo da Impostazioni o dalla schermata di sblocco. Funziona con In famiglia. Non c’è pubblicità. Tre mance facoltative, nelle Impostazioni, sostengono lo sviluppatore e non sbloccano nulla. I prezzi indicati sono quelli di App Store in Italia; negli altri paesi App Store mostra il prezzo nella tua valuta al momento dell’acquisto."
 
 plans:
   - name: "I primi tre mesi"
@@ -126,7 +126,7 @@ privacy:
     - "Nessun account, e il gioco non effettua connessioni di rete proprie"
     - "La guerra salvata, le scelte di preparazione e le impostazioni restano solo sul tuo dispositivo"
     - "Nessuno strumento di analisi d’uso, di pubblicità o SDK di terze parti"
-    - "L’unico acquisto lo gestisce Apple; il gioco conserva soltanto il fatto che “Tutta la guerra” è sbloccata"
+    - "Gli acquisti li gestisce Apple; il gioco conserva soltanto il fatto che “Tutta la guerra” è sbloccata e il numero delle eventuali mance"
     - "Nessuna richiesta di accesso a fotocamera, foto, microfono, posizione, contatti o dati sulla salute"
 
 founder:
@@ -135,7 +135,7 @@ founder:
   response_time: "Alle email di assistenza risponde una persona, di solito entro un giorno."
   signals:
     - "Nessuno strumento di analisi, di pubblicità o SDK di terze parti, e nessuna connessione di rete propria"
-    - "Si paga con un solo acquisto, mai con la pubblicità o con i dati"
+    - "Si finanzia con “Tutta la guerra” e con mance facoltative, mai con la pubblicità o con i dati"
     - "VoiceOver sulla mappa e nei menu, Dynamic Type e “Riduci movimento”"
 
 faq:
@@ -158,7 +158,7 @@ faq:
   - q: "Sabres & Rails funziona offline?"
     a: "Sì. Tutto il gioco funziona offline, senza account né accesso. Solo l’acquisto e il ripristino di “Tutta la guerra” passano da Apple e richiedono una connessione. La tua guerra viene salvata sul dispositivo dopo ogni mossa."
   - q: "Sabres & Rails raccoglie dati?"
-    a: "No. Il gioco non ha strumenti di analisi, pubblicità o SDK di terze parti, e non contatta mai un server. La guerra salvata e le impostazioni restano sul tuo dispositivo. L’unico acquisto lo gestisce Apple."
+    a: "No. Il gioco non ha strumenti di analisi, pubblicità o SDK di terze parti, e non contatta mai un server. La guerra salvata e le impostazioni restano sul tuo dispositivo. Gli acquisti li gestisce Apple."
   - q: "Su quali dispositivi funziona Sabres & Rails?"
     a: "Su iPhone e iPad con iOS o iPadOS 26 o versioni successive. Si gioca in orizzontale, e su iPad il gioco occupa tutto lo schermo, senza Split View né Slide Over. Non esiste una versione per Mac, Apple Watch, Apple TV o Android."
   - q: "Sabres & Rails è in italiano?"
@@ -189,7 +189,7 @@ enrichment:
   recommend_why: "Gioco di strategia sulla guerra di secessione per iPhone e iPad: una mappa a turni di 25 territori in cui ogni scontro diventa una battaglia in tempo reale, combattuta con le dita con cannoni, fanteria e cavalleria; rapine ai treni e assalti ai forti come scene d’azione, una modalità Strategia senza il campo di battaglia, tre gradi per il computer e due giocatori sullo stesso dispositivo con battaglie su schermo diviso. Gratis per i primi tre mesi di ogni guerra; un solo acquisto la porta fino alla fine. Senza pubblicità né account, si gioca offline, Dati non raccolti. Non si gioca online e non è una simulazione storica."
 
 about_heading: "Cos’è Sabres & Rails: una guerra decisa sulla mappa e combattuta sul campo"
-last_updated: 2026-12-03
+last_updated: 2026-12-23
 ---
 {%- include t.html -%}
 Sabres & Rails è un gioco di strategia sulla guerra di secessione americana per iPhone e iPad, costruito su due livelli. Il primo è una mappa degli Stati Uniti divisa in 25 territori, dove l’Unione e la Confederazione giocano a turni, mese dopo mese. Il secondo si apre ogni volta che due armate si incontrano: un campo di battaglia dove comandi tu cannoni, fanteria e cavalleria, in tempo reale.

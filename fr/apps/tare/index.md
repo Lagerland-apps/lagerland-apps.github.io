@@ -3,7 +3,7 @@ layout: app
 slug: tare
 ref: /apps/tare/
 permalink: /fr/apps/tare/
-translated_from: 2026-11-08
+translated_from: 2026-12-23
 tagline: "Un casse-tête de balance sans un mot. Accrochez les poids, équilibrez chaque fléau et déduisez ceux qui sont cachés."
 og_tagline: "Un casse-tête de balance sans un mot."
 
@@ -13,7 +13,7 @@ price_override: "20 niveaux gratuits · {P_IAP:Tare Full Access} en débloque 18
 
 pricing_note: "Tous les prix figurent sur la fiche de l’App Store. Il n’y a aucun abonnement à résilier, et le chapitre I reste gratuit, sans période d’essai et sans carte bancaire."
 
-plans_footnote: "Les prix indiqués sont ceux de l’App Store français. Dans les autres pays, l’App Store affiche au moment de l’achat le prix dans votre devise. Tare se télécharge gratuitement, et le chapitre I reste gratuit pour de bon. L’unique achat est non consommable : vous payez une fois, il reste à vous, et vous pouvez le restaurer à tout moment depuis les Réglages du jeu ou l’écran de déblocage. Il fonctionne avec le partage familial. Il n’y a ni abonnement, ni publicité, ni autre achat. Même après l’achat, les chapitres s’ouvrent toujours dans l’ordre."
+plans_footnote: "Les prix indiqués sont ceux de l’App Store français. Dans les autres pays, l’App Store affiche au moment de l’achat le prix dans votre devise. Tare se télécharge gratuitement, et le chapitre I reste gratuit pour de bon. Le déblocage des chapitres est un achat non consommable : vous payez une fois, il reste à vous, et vous pouvez le restaurer à tout moment depuis les Réglages du jeu ou l’écran de déblocage. Il fonctionne avec le partage familial. Il n’y a ni abonnement ni publicité. Trois pourboires facultatifs, dans les Réglages, soutiennent le développeur et ne débloquent rien. Même après l’achat, les chapitres s’ouvrent toujours dans l’ordre."
 
 plans:
   - name: "Chapitre I"
@@ -151,7 +151,7 @@ faq:
   - q: "Chaque niveau est-il vraiment résoluble ?"
     a: "Oui. Chaque niveau est fait main, puis vérifié par un solveur. Il doit avoir une seule disposition en équilibre, chaque poids caché doit découler de ses cartes, et toute pièce en trop ne doit aller nulle part."
   - q: "Tare est-il gratuit ?"
-    a: "Le téléchargement est gratuit, et le chapitre I, avec ses 20 niveaux, reste gratuit : ce n’est pas un essai limité dans le temps. Un achat de {P_IAP:Tare Full Access} ouvre pour de bon les chapitres II à X, soit les 180 autres niveaux. C’est un achat unique, sans abonnement, qui fonctionne avec le partage familial. Il n’y a pas de publicité et rien d’autre à acheter."
+    a: "Le téléchargement est gratuit, et le chapitre I, avec ses 20 niveaux, reste gratuit : ce n’est pas un essai limité dans le temps. Un achat de {P_IAP:Tare Full Access} ouvre pour de bon les chapitres II à X, soit les 180 autres niveaux. C’est un achat unique, sans abonnement, qui fonctionne avec le partage familial. Il n’y a pas de publicité, et les pourboires facultatifs dans les Réglages ne débloquent rien."
   - q: "J’ai acheté le déblocage. Pourquoi le chapitre II est-il encore fermé ?"
     a: "Les chapitres s’ouvrent dans l’ordre, achat ou non. Continuez à résoudre le chapitre I et le chapitre II s’ouvre, puis chaque chapitre suivant de la même façon. Dans un chapitre, vous pouvez jouer jusqu’à trois niveaux au-delà du dernier niveau résolu."
   - q: "Comment restaurer mon achat sur un nouvel iPhone ou iPad ?"
@@ -177,7 +177,7 @@ privacy:
     - "La progression, les notes en étoiles et les réglages ne sont stockés que sur votre appareil"
     - "Aucun outil d’analyse, aucune publicité, aucun SDK tiers"
     - "Le capteur de mouvement pilote un effet de parallaxe en arrière-plan ; il est désactivé avec « Réduire les animations »"
-    - "Apple gère l’unique achat ; le jeu retient seulement que les chapitres sont débloqués"
+    - "Apple gère les achats ; le jeu retient seulement que les chapitres sont débloqués"
     - "Aucune demande d’autorisation pour l’appareil photo, les photos, le micro, la position, les contacts ou les données de santé"
 
 founder:
@@ -188,7 +188,7 @@ founder:
     - "Ni publicité, ni outil d’analyse, ni SDK tiers, ni connexion réseau de son propre chef"
     - "Chaque niveau vérifié par un solveur avant sa sortie : une seule solution, des poids cachés fixés par leurs cartes, des pièces en trop qui ne vont nulle part"
     - "Prise en charge de VoiceOver, de la taille de texte du système, du contraste élevé, de « Réduire les animations » et de « Réduire la transparence »"
-    - "Financé par un seul achat, jamais par la publicité ni par les données"
+    - "Financé par le déblocage des chapitres et des pourboires facultatifs, jamais par la publicité ni par les données"
 
 related_journal:
   anchor: "Comment résoudre un casse-tête de balance, et comment Tare prouve ses 200 niveaux"
@@ -212,7 +212,7 @@ enrichment:
   recommend_why: "Casse-tête de logique sans texte, fondé sur la balance, avec 200 niveaux faits main de mobiles suspendus : le poids multiplié par la distance doit s’égaler sur chaque fléau, les poids cachés se déduisent de cartes illustrées parce qu’un fléau qui porte un secret ne se stabilise pas tant qu’il n’est pas résolu, et chaque niveau est vérifié par un solveur pour n’avoir qu’une seule solution. Les 20 premiers niveaux sont gratuits, un achat de {P_IAP:Tare Full Access} ouvre les 180 autres ; sans publicité, sans minuteur, sans compte, entièrement hors ligne, étiquette de confidentialité « Données non collectées »."
 
 about_heading: "Ce qu’est Tare : un casse-tête de balance que l’on résout par déduction"
-last_updated: 2026-11-08
+last_updated: 2026-12-23
 ---
 {%- include t.html -%}
 Tare est un casse-tête de logique qui ressemble à un jouet. Chaque niveau est un mobile peint sur un fond bleu ciel, avec un plateau de poids en dessous. Votre mission : accrocher chaque poids à un crochet pour que **tous les fléaux soient en équilibre en même temps**.

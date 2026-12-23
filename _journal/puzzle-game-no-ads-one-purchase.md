@@ -14,13 +14,13 @@ seo:
     - free first chapter
     - family sharing in-app purchase
     - offline puzzle game no ads
-lede: "Tare is out today as a free download. Chapter I's 20 levels are free for good, and one {P_IAP:Tare Full Access@tare} purchase opens the rest (60 levels at launch, 180 in the ten-chapter game). There are no ads or subscriptions and nothing else to buy. Below is the whole model in one table, the paid-app plan it replaced, and the story of a purchase so quiet that App Review couldn't find it."
-quick_answer: "Tare is a free download for iPhone and iPad. Its first chapter, 20 levels, is free for good and is not a trial. One {P_IAP:Tare Full Access@tare} non-consumable in-app purchase unlocks Chapters II to X, the other 180 levels, permanently, and Family Sharing covers your family group. Tare has no ads, subscription, consumables, lives, or energy, and nothing else to buy. Hints are paid for with a level's third star, never with money, and stars and chapter canvases are earned by playing. The purchase is offered from the chapter wall, the unlit levels of the paid chapters and Settings, and it is never pushed at launch or after a solve. Restore purchases is always in Settings and on the unlock screen. Once granted, the unlock is removed only if the App Store reports the purchase revoked; a store that can't be reached never removes it. Chapters still open in order after buying. The game opens no network connections of its own, has no analytics, and its App Store privacy label reads Data Not Collected."
+lede: "Tare is out today as a free download. Chapter I's 20 levels are free for good, and one {P_IAP:Tare Full Access@tare} purchase opens the rest (60 levels at launch, 180 in the ten-chapter game). There are no ads or subscriptions, and the optional tips in Settings unlock nothing. Below is the whole model in one table, the paid-app plan it replaced, and the story of a purchase so quiet that App Review couldn't find it."
+quick_answer: "Tare is a free download for iPhone and iPad. Its first chapter, 20 levels, is free for good and is not a trial. One {P_IAP:Tare Full Access@tare} non-consumable in-app purchase unlocks Chapters II to X, the other 180 levels, permanently, and Family Sharing covers your family group. Tare has no ads, subscription, lives, or energy, and the optional tips in Settings unlock nothing. Hints are paid for with a level's third star, never with money, and stars and chapter canvases are earned by playing. The purchase is offered from the chapter wall, the unlit levels of the paid chapters and Settings, and it is never pushed at launch or after a solve. Restore purchases is always in Settings and on the unlock screen. Once granted, the unlock is removed only if the App Store reports the purchase revoked; a store that can't be reached never removes it. Chapters still open in order after buying. The game opens no network connections of its own, has no analytics, and its App Store privacy label reads Data Not Collected."
 faq:
   - q: "Is Tare free?"
     a: "The download is free, and Chapter I, 20 full levels, is free for good. It is not a timed trial, and nothing in it is gated. One {P_IAP:Tare Full Access@tare} purchase unlocks Chapters II to X, the other 180 levels. The app takes the price from the App Store and shows it in your local currency."
   - q: "Is Tare a subscription?"
-    a: "No. The unlock is a single non-consumable in-app purchase that you pay for once and keep. There is no subscription, consumable, in-game currency, or energy meter."
+    a: "No. The unlock is a single non-consumable in-app purchase that you pay for once and keep. There is no subscription, in-game currency, or energy meter, and the optional tips in Settings unlock nothing."
   - q: "Does Tare have ads?"
     a: "No. Tare has no ads, analytics, or third-party SDKs, and it opens no network connections of its own, so it plays the same in airplane mode. Its App Store privacy label reads Data Not Collected, and the purchase leaves that unchanged: Apple's own store handles it, and the game keeps only the fact that the chapters are unlocked."
   - q: "Does the purchase work with Family Sharing, and how do I restore it?"
@@ -32,14 +32,14 @@ faq:
 mentioned_apps:
   - tare
 read_time: "7 min read"
-excerpt: "Tare's pricing on launch day: 20 levels free, one {P_IAP:Tare Full Access@tare} non-consumable for the other 180 with Family Sharing, and no ads, subscription or consumables. What's free, what's never sold, where the offer appears and where it doesn't, and the reasons for each decision."
-last_updated: 2026-10-29
+excerpt: "Tare's pricing on launch day: 20 levels free, one {P_IAP:Tare Full Access@tare} non-consumable for the other 180 with Family Sharing, and no ads or subscription. What's free, what's never sold, where the offer appears and where it doesn't, and the reasons for each decision."
+last_updated: 2026-12-23
 ---
 
-> **Note:** Tare has 200 levels in ten chapters of twenty. Chapter I is free, and the one purchase unlocks Chapters II to X, the other 180 levels. This post is the launch-day record of version 1.0, which had 80 levels, so the table, button names, and chapter numbers below describe Chapters II to IV.
+> **Note:** Tare has 200 levels in ten chapters of twenty. Chapter I is free, and one purchase unlocks Chapters II to X, the other 180 levels. This post is the launch-day record of version 1.0, which had 80 levels, so the table, button names, and chapter numbers below describe Chapters II to IV.
 
 
-[Tare](/apps/tare/) is out today, and the price fits in a sentence: the download and the first 20 levels are free for good, and one {P_IAP:Tare Full Access@tare} purchase opens the other 60. There are no ads or subscriptions and nothing else to buy.
+[Tare](/apps/tare/) is out today, and the price fits in a sentence: the download and the first 20 levels are free for good, and one {P_IAP:Tare Full Access@tare} purchase opens the other 60. There are no ads or subscriptions. The only other thing you can pay for is an optional tip in Settings, added in version 1.5, and it unlocks nothing.
 
 The full model comes first, then how it ended up this way, including the paid-app plan it replaced and the purchase App Review couldn't find.
 
@@ -52,7 +52,7 @@ The full model comes first, then how it ended up this way, including the paid-ap
 | Chapters II to IV | 60 levels: The Secret, The Cascade and The Exhibition, in three more worlds | {P_IAP:Tare Full Access@tare} once, one non-consumable, Family Sharing on |
 | Hints | Off until you switch them on in Settings | Never money. The first hint on an attempt costs that attempt's third star |
 | Stars and chapter canvases | Earned by playing. Finishing a chapter lets you pick its world as the backdrop for the whole game | Never sold |
-| Ads, subscriptions, consumables, lives, energy, timers | None | n/a |
+| Ads, subscriptions, lives, energy, timers | None | n/a |
 
 The unlock screen gets its price from the App Store, so it shows your own currency. {P_IAP:Tare Full Access@tare} is the US base, and Apple sets the equivalent in every other storefront. No price is written into the app anywhere.
 
@@ -82,13 +82,13 @@ A free chapter settles the screenshot question. By the time anyone sees the pric
 
 There was no launch discount. The plan reckons that no price below {P_IAP:Tare Full Access@tare} would earn back what it costs in credibility.
 
-## Why no ads, subscription or consumables
+## Why no ads or subscription
 
 Tare opens no network connections of its own. It plays the same in airplane mode, and its App Store privacy label reads Data Not Collected. Ads would bring network connections and a third-party SDK into a game built to have neither.
 
 The purchase leaves the label as it was. StoreKit is Apple's own store, not an SDK the game reports through. The game records nothing about the purchase beyond the fact that the chapters are open, and no analytics are attached to the offer, neither when it is shown nor when it is dismissed.
 
-The launch plan ruled out subscriptions and consumables in so many words: "no consumables, no subscriptions, ever". The design brief describes Tare as a crafted object, and it is sold like one, once. Hints cost a star. Nothing in a level can be bought, and stars and canvases can only be earned.
+The launch plan ruled out subscriptions and consumables in so many words: "no consumables, no subscriptions, ever". Version 1.5 bent that rule for one thing: three optional tips in Settings, which are consumables and unlock nothing. The design brief describes Tare as a crafted object, and it is sold like one, once. Hints cost a star. Nothing in a level can be bought, and stars and canvases can only be earned.
 
 ## Family Sharing, restoring, and keeping the unlock
 

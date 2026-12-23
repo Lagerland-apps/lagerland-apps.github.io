@@ -3,8 +3,8 @@ layout: journal
 slug: puzzle-game-no-ads-one-purchase
 ref: /journal/puzzle-game-no-ads-one-purchase/
 permalink: /de/journal/puzzle-game-no-ads-one-purchase/
-translated_from: 2026-10-29
-last_updated: 2026-10-29
+translated_from: 2026-12-23
+last_updated: 2026-12-23
 date: 2026-10-29
 title: "Ohne Werbung, ohne Abo: warum Tare kostenlos startet und einmalig {P_IAP:Tare Full Access@tare} kostet"
 seo:
@@ -18,14 +18,14 @@ seo:
     - "einmal bezahlen spiel"
     - "familienfreigabe in-app-kauf"
     - "puzzle spiel offline ohne werbung"
-lede: "Tare ist heute als kostenloser Download erschienen. Die 20 Level von Kapitel I bleiben dauerhaft kostenlos, und ein Kauf für {P_IAP:Tare Full Access@tare} öffnet den Rest (60 Level zum Start, 180 im Spiel mit zehn Kapiteln). Es gibt weder Werbung noch Abo und sonst nichts zu kaufen. Unten steht das ganze Modell in einer Tabelle, dazu der Plan als Bezahl-App, den es ersetzt hat, und die Geschichte eines Kaufs, der so unauffällig war, dass ihn die App-Prüfung nicht fand."
-quick_answer: "Tare ist ein kostenloser Download für iPhone und iPad. Das erste Kapitel mit 20 Leveln bleibt dauerhaft kostenlos und ist keine Testversion. Ein einziger dauerhafter In-App-Kauf für {P_IAP:Tare Full Access@tare} schaltet die Kapitel II bis X frei, die übrigen 180 Level, für immer, und die Familienfreigabe deckt deine Familiengruppe ab. Tare hat keine Werbung, kein Abo, keine Verbrauchsartikel, keine Leben und keine Energie und sonst nichts zu kaufen. Hinweise bezahlst du mit dem dritten Stern eines Levels, nie mit Geld, und Sterne und Kapitelbilder verdienst du dir beim Spielen. Angeboten wird der Kauf an der Kapitelwand, auf den dunklen Leveln der kostenpflichtigen Kapitel und in den Einstellungen, und nie drängt er sich beim Start oder nach einer Lösung auf. „Käufe wiederherstellen“ steht immer in den Einstellungen und auf dem Freischaltbildschirm. Einmal gewährt, wird die Freischaltung nur entfernt, wenn der App Store den Kauf als widerrufen meldet; ein nicht erreichbarer Store entfernt sie nie. Auch nach dem Kauf öffnen sich die Kapitel der Reihe nach. Das Spiel baut keine eigenen Netzwerkverbindungen auf, hat keine Analyse-Tools, und sein Datenschutzetikett im App Store lautet „Keine Daten erfasst“."
-excerpt: "Die Preise von Tare am Erscheinungstag: 20 Level kostenlos, ein dauerhafter Kauf für {P_IAP:Tare Full Access@tare} für die anderen 180, mit Familienfreigabe, und weder Werbung noch Abo noch Verbrauchsartikel. Was kostenlos ist, was nie verkauft wird, wo das Angebot erscheint und wo nicht, und die Gründe für jede Entscheidung."
+lede: "Tare ist heute als kostenloser Download erschienen. Die 20 Level von Kapitel I bleiben dauerhaft kostenlos, und ein Kauf für {P_IAP:Tare Full Access@tare} öffnet den Rest (60 Level zum Start, 180 im Spiel mit zehn Kapiteln). Es gibt weder Werbung noch Abo, und die optionalen Trinkgelder in den Einstellungen schalten nichts frei. Unten steht das ganze Modell in einer Tabelle, dazu der Plan als Bezahl-App, den es ersetzt hat, und die Geschichte eines Kaufs, der so unauffällig war, dass ihn die App-Prüfung nicht fand."
+quick_answer: "Tare ist ein kostenloser Download für iPhone und iPad. Das erste Kapitel mit 20 Leveln bleibt dauerhaft kostenlos und ist keine Testversion. Ein einziger dauerhafter In-App-Kauf für {P_IAP:Tare Full Access@tare} schaltet die Kapitel II bis X frei, die übrigen 180 Level, für immer, und die Familienfreigabe deckt deine Familiengruppe ab. Tare hat keine Werbung, kein Abo, keine Leben und keine Energie, und die optionalen Trinkgelder in den Einstellungen schalten nichts frei. Hinweise bezahlst du mit dem dritten Stern eines Levels, nie mit Geld, und Sterne und Kapitelbilder verdienst du dir beim Spielen. Angeboten wird der Kauf an der Kapitelwand, auf den dunklen Leveln der kostenpflichtigen Kapitel und in den Einstellungen, und nie drängt er sich beim Start oder nach einer Lösung auf. „Käufe wiederherstellen“ steht immer in den Einstellungen und auf dem Freischaltbildschirm. Einmal gewährt, wird die Freischaltung nur entfernt, wenn der App Store den Kauf als widerrufen meldet; ein nicht erreichbarer Store entfernt sie nie. Auch nach dem Kauf öffnen sich die Kapitel der Reihe nach. Das Spiel baut keine eigenen Netzwerkverbindungen auf, hat keine Analyse-Tools, und sein Datenschutzetikett im App Store lautet „Keine Daten erfasst“."
+excerpt: "Die Preise von Tare am Erscheinungstag: 20 Level kostenlos, ein dauerhafter Kauf für {P_IAP:Tare Full Access@tare} für die anderen 180, mit Familienfreigabe, und weder Werbung noch Abo. Was kostenlos ist, was nie verkauft wird, wo das Angebot erscheint und wo nicht, und die Gründe für jede Entscheidung."
 faq:
   - q: "Ist Tare kostenlos?"
     a: "Der Download ist kostenlos, und Kapitel I mit 20 vollständigen Leveln bleibt dauerhaft kostenlos. Es ist keine zeitlich begrenzte Testversion, und darin ist nichts gesperrt. Ein Kauf für {P_IAP:Tare Full Access@tare} schaltet die Kapitel II bis X frei, die übrigen 180 Level. Die App holt den Preis aus dem App Store und zeigt ihn in deiner Landeswährung."
   - q: "Ist Tare ein Abo?"
-    a: "Nein. Die Freischaltung ist ein einziger dauerhafter In-App-Kauf, den du einmal bezahlst und behältst. Es gibt kein Abo, keine Verbrauchsartikel, keine Spielwährung und keine Energieanzeige."
+    a: "Nein. Die Freischaltung ist ein einziger dauerhafter In-App-Kauf, den du einmal bezahlst und behältst. Es gibt kein Abo, keine Spielwährung und keine Energieanzeige, und die optionalen Trinkgelder in den Einstellungen schalten nichts frei."
   - q: "Hat Tare Werbung?"
     a: "Nein. Tare hat keine Werbung, keine Analyse-Tools und keine SDKs von Drittanbietern und baut keine eigenen Netzwerkverbindungen auf, es spielt sich also im Flugmodus genauso. Sein Datenschutzetikett im App Store lautet „Keine Daten erfasst“, und der Kauf ändert daran nichts: Ihn wickelt Apples eigener Store ab, und das Spiel speichert nur, dass die Kapitel freigeschaltet sind."
   - q: "Funktioniert der Kauf mit der Familienfreigabe, und wie stelle ich ihn wieder her?"
@@ -39,9 +39,9 @@ mentioned_apps:
 read_time: "9 Min. Lesezeit"
 ---
 
-> **Hinweis:** Tare hat 200 Level in zehn Kapiteln zu je zwanzig. Kapitel I ist kostenlos, und der eine Kauf schaltet die Kapitel II bis X frei, die übrigen 180 Level. Dieser Beitrag ist das Protokoll vom Erscheinungstag der Version 1.0, die 80 Level hatte. Tabelle, Tastennamen und Kapitelnummern unten beschreiben deshalb die Kapitel II bis IV.
+> **Hinweis:** Tare hat 200 Level in zehn Kapiteln zu je zwanzig. Kapitel I ist kostenlos, und ein Kauf schaltet die Kapitel II bis X frei, die übrigen 180 Level. Dieser Beitrag ist das Protokoll vom Erscheinungstag der Version 1.0, die 80 Level hatte. Tabelle, Tastennamen und Kapitelnummern unten beschreiben deshalb die Kapitel II bis IV.
 
-[Tare](/de/apps/tare/) ist heute erschienen, und der Preis passt in einen Satz: Der Download und die ersten 20 Level sind dauerhaft kostenlos, und ein Kauf für {P_IAP:Tare Full Access@tare} öffnet die anderen 60. Es gibt weder Werbung noch Abo und sonst nichts zu kaufen.
+[Tare](/de/apps/tare/) ist heute erschienen, und der Preis passt in einen Satz: Der Download und die ersten 20 Level sind dauerhaft kostenlos, und ein Kauf für {P_IAP:Tare Full Access@tare} öffnet die anderen 60. Es gibt weder Werbung noch Abo. Sonst kannst du nur für ein optionales Trinkgeld in den Einstellungen bezahlen, das es seit Version 1.5 gibt und das nichts freischaltet.
 
 Zuerst kommt das ganze Modell, dann, wie es dazu kam, mit dem Plan als Bezahl-App, den es ersetzt hat, und dem Kauf, den die App-Prüfung nicht fand.
 
@@ -54,7 +54,7 @@ Zuerst kommt das ganze Modell, dann, wie es dazu kam, mit dem Plan als Bezahl-Ap
 | Kapitel II bis IV | 60 Level: Das Geheimnis, Die Kaskade und Die Ausstellung, in drei weiteren Welten | Einmalig {P_IAP:Tare Full Access@tare}, ein dauerhafter Kauf, Familienfreigabe aktiviert |
 | Hinweise | Aus, bis du sie in den Einstellungen einschaltest | Nie Geld. Der erste Hinweis in einem Versuch kostet den dritten Stern dieses Versuchs |
 | Sterne und Kapitelbilder | Beim Spielen verdient. Schließt du ein Kapitel ab, kannst du seine Welt als Hintergrund für das ganze Spiel wählen | Werden nie verkauft |
-| Werbung, Abos, Verbrauchsartikel, Leben, Energie, Timer | Gibt es nicht | entfällt |
+| Werbung, Abos, Leben, Energie, Timer | Gibt es nicht | entfällt |
 
 Der Freischaltbildschirm holt seinen Preis aus dem App Store und zeigt ihn deshalb in deiner Währung. Festgelegt ist der Preis in US-Dollar, und Apple setzt in jedem anderen Land den entsprechenden Betrag; {P_IAP:Tare Full Access@tare} ist der Preis im deutschen App Store. Nirgends in der App steht ein fest eingetragener Preis.
 
@@ -84,13 +84,13 @@ Ein kostenloses Kapitel beantwortet die Frage der Screenshots. Bis jemand den Pr
 
 Einen Einführungsrabatt gab es nicht. Der Plan rechnet damit, dass kein Preis unter {P_IAP:Tare Full Access@tare} wieder einbringen würde, was er an Glaubwürdigkeit kostet.
 
-## Warum keine Werbung, kein Abo und keine Verbrauchsartikel
+## Warum keine Werbung und kein Abo
 
 Tare baut keine eigenen Netzwerkverbindungen auf. Es spielt sich im Flugmodus genauso, und sein Datenschutzetikett im App Store lautet „Keine Daten erfasst“. Werbung würde Netzwerkverbindungen und ein SDK eines Drittanbieters in ein Spiel bringen, das gebaut wurde, um beides nicht zu haben.
 
 Der Kauf lässt das Etikett, wie es war. StoreKit ist Apples eigener Store, kein SDK, über das das Spiel etwas meldet. Das Spiel speichert über den Kauf nur, dass die Kapitel offen sind, und am Angebot hängt keine Analyse, weder beim Anzeigen noch beim Wegklicken.
 
-Abos und Verbrauchsartikel schließt der Startplan ausdrücklich aus: „keine Verbrauchsartikel, keine Abos, niemals“. Das Design-Briefing beschreibt Tare als gefertigtes Objekt, und so wird es auch verkauft: einmal. Hinweise kosten einen Stern. In einem Level lässt sich nichts kaufen, und Sterne und Kapitelbilder lassen sich nur verdienen.
+Abos und Verbrauchsartikel schließt der Startplan ausdrücklich aus: „keine Verbrauchsartikel, keine Abos, niemals“. Version 1.5 hat diese Regel in einem Punkt gelockert: In den Einstellungen gibt es drei optionale Trinkgelder. Sie sind Verbrauchsartikel und schalten nichts frei. Das Design-Briefing beschreibt Tare als gefertigtes Objekt, und so wird es auch verkauft: einmal. Hinweise kosten einen Stern. In einem Level lässt sich nichts kaufen, und Sterne und Kapitelbilder lassen sich nur verdienen.
 
 ## Familienfreigabe, Wiederherstellen und die Freischaltung behalten
 

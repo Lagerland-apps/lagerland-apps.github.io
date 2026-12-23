@@ -33,7 +33,8 @@ data_storage: >
   grade you earned; for a level you left part-way, it stores where the pieces were
   so you can pick up where you stopped. If you buy the chapter unlock, it keeps a
   single record that Chapters II to X are unlocked (no price, no date, and no
-  receipt), so the chapter wall draws correctly when the game starts. Your
+  receipt), so the chapter wall draws correctly when the game starts. Leaving a tip
+  stores nothing. Your
   settings (sound, haptics, hints, high contrast, and your chosen canvas) are saved
   in the game's local preferences. This is stored with Apple's SwiftData and UserDefaults
   on the device only. It is not uploaded, not synced to iCloud, and not shared with
@@ -48,11 +49,12 @@ third_parties: >
   Tare contains no third-party software of any kind — no analytics, advertising,
   attribution, crash-reporting, or tracking SDKs — and every framework it uses is
   Apple's. A few Apple services are involved only when you use them. If you buy
-  the chapter unlock or restore it, the purchase is handled entirely by Apple
+  the chapter unlock, restore it, or leave one of the three optional tips in
+  Settings, the purchase is handled entirely by Apple
   through the App Store under Apple's own privacy policy; Tare never sees your
   payment details or your Apple Account, and receives only Apple's confirmation
-  that the unlock belongs to you. Family Sharing of that purchase is managed by
-  Apple in the same way. After you finish certain chapters, Tare may ask iOS to
+  of the purchase. Tips unlock nothing. Family Sharing of the chapter unlock is
+  managed by Apple in the same way; tips are not shared. After you finish certain chapters, Tare may ask iOS to
   show Apple's standard rating prompt; iOS decides whether it appears, and Tare
   learns nothing about what you do with it. Finally, a few rows in Settings lead
   outside the game: Share Tare opens the system share sheet with a plain link to
@@ -92,7 +94,7 @@ children: >
   Tare is a wordless puzzle suitable for players of any age. It contains no
   advertising, no chat, no user-generated content, and no accounts, and because it
   collects no personal information from anyone, it collects none from children.
-  The one purchase is made through Apple, so parents can manage it with Ask to Buy,
+  Purchases are made through Apple, so parents can manage them with Ask to Buy,
   Family Sharing, and Screen Time. We do not knowingly collect personal information
   from children under 13 or from anyone else.
 
@@ -105,5 +107,5 @@ changes: >
 
 contact_email: "support@lagerland.app"
 back_url: "/apps/tare/"
-last_updated: 2026-11-08
+last_updated: 2026-12-23
 ---

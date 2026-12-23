@@ -1345,7 +1345,7 @@
      "q": "Funktioniert Sabres & Rails offline?"
     },
     {
-     "a": "Nein. Das Spiel enthält keine Analyse-Tools, keine Werbung und keine SDKs von Drittanbietern, und es nimmt nie Kontakt zu einem Server auf. Dein gespeicherter Krieg und deine Einstellungen bleiben auf deinem Gerät. Den einen Kauf wickelt Apple ab.",
+     "a": "Nein. Das Spiel enthält keine Analyse-Tools, keine Werbung und keine SDKs von Drittanbietern, und es nimmt nie Kontakt zu einem Server auf. Dein gespeicherter Krieg und deine Einstellungen bleiben auf deinem Gerät. Käufe wickelt Apple ab.",
      "q": "Erfasst Sabres & Rails Daten?"
     },
     {
@@ -1544,7 +1544,7 @@
      "q": "Ist wirklich jedes Level lösbar?"
     },
     {
-     "a": "Der Download ist kostenlos, und Kapitel I mit seinen 20 Leveln bleibt kostenlos; es ist keine zeitlich begrenzte Testversion. Ein Kauf für {P_IAP:Tare Full Access} öffnet Kapitel II bis X, also die anderen 180 Level, dauerhaft. Das ist ein Einmalkauf ohne Abo, und er unterstützt die Familienfreigabe. Es gibt keine Werbung und sonst nichts zu kaufen.",
+     "a": "Der Download ist kostenlos, und Kapitel I mit seinen 20 Leveln bleibt kostenlos; es ist keine zeitlich begrenzte Testversion. Ein Kauf für {P_IAP:Tare Full Access} öffnet Kapitel II bis X, also die anderen 180 Level, dauerhaft. Das ist ein Einmalkauf ohne Abo, und er unterstützt die Familienfreigabe. Es gibt keine Werbung, und die optionalen Trinkgelder in den Einstellungen schalten nichts frei.",
      "q": "Ist Tare kostenlos?"
     },
     {
@@ -1832,7 +1832,7 @@
      "q": "Kann ich gegen andere Menschen spielen?"
     },
     {
-     "a": "Ja. Lektionen, Partien, Engine, Analyse, Training und Fortschritt laufen auf deinem Gerät. Eine Verbindung brauchst du nur für das, was Apple abwickelt: Preise laden, Premium kaufen oder wiederherstellen und das Game Center, falls du es nutzt.",
+     "a": "Ja. Lektionen, Partien, Engine, Analyse, Training und Fortschritt laufen auf deinem Gerät. Eine Verbindung brauchst du nur für das, was Apple abwickelt: Preise laden, Premium kaufen oder wiederherstellen und das Game Center und iCloud-Sync, falls du sie nutzt.",
      "q": "Funktioniert Xiangqiful offline?"
     },
     {
@@ -1868,7 +1868,7 @@
      "q": "Gibt es Xiangqiful auf Deutsch?"
     },
     {
-     "a": "Nein. Deine Partien, Analysen und dein Trainingsfortschritt werden auf dem Gerät gespeichert, das du benutzt, und es gibt kein Konto und keinen Server, über die sie sich synchronisieren könnten. Premium gilt dagegen mit demselben Apple Account auf iPhone, iPad und Mac; auf einem weiteren Gerät tippst du auf „Käufe wiederherstellen“, um es freizuschalten.",
+     "a": "Ja, mit Premium. Schalte in den Einstellungen iCloud-Sync ein, schließe dann die App und öffne sie erneut: Deine Partien, eine unbeendete Partie, Aufgabenwiederholungen, Lektions- und Übungsfortschritt und deine Ranglisten-Bilanz werden über deine eigene private iCloud-Datenbank synchronisiert, die wir nicht einsehen können. Einstellungen zu Brett, Figuren und Anzeige bleiben auf jedem Gerät getrennt. Der Sync ist ausgeschaltet, bis du ihn einschaltest, und solange er aus ist, bleibt alles auf dem Gerät, das du benutzt. Ein Premium-Kauf gilt mit demselben Apple Account auf iPhone, iPad und Mac; auf einem weiteren Gerät tippst du auf „Käufe wiederherstellen“, um es freizuschalten.",
      "q": "Synchronisiert sich mein Fortschritt zwischen iPhone, iPad und Mac?"
     },
     {
@@ -3213,7 +3213,7 @@
      "q": "¿Funciona Sabres & Rails sin conexión?"
     },
     {
-     "a": "No. El juego no tiene analíticas, publicidad ni SDK de terceros, y nunca se conecta a un servidor. Tu guerra guardada y tus ajustes se quedan en tu dispositivo. Apple gestiona la única compra.",
+     "a": "No. El juego no tiene analíticas, publicidad ni SDK de terceros, y nunca se conecta a un servidor. Tu guerra guardada y tus ajustes se quedan en tu dispositivo. Apple gestiona las compras.",
      "q": "¿Recopila datos Sabres & Rails?"
     },
     {
@@ -3404,7 +3404,7 @@
      "q": "¿Se puede resolver de verdad cada nivel?"
     },
     {
-     "a": "La descarga es gratis y el capítulo I, con sus 20 niveles, sigue siendo gratis; no es una prueba con límite de tiempo. Una compra de {P_IAP:Tare Full Access} abre para siempre los capítulos del II al X, los otros 180 niveles. Es un pago único, sin suscripción, y funciona con «En familia». No hay anuncios ni nada más que comprar.",
+     "a": "La descarga es gratis y el capítulo I, con sus 20 niveles, sigue siendo gratis; no es una prueba con límite de tiempo. Una compra de {P_IAP:Tare Full Access} abre para siempre los capítulos del II al X, los otros 180 niveles. Es un pago único, sin suscripción, y funciona con «En familia». No hay anuncios, y las propinas opcionales de Ajustes no desbloquean nada.",
      "q": "¿Tare es gratis?"
     },
     {
@@ -3688,7 +3688,7 @@
      "q": "¿Puedo jugar contra otras personas?"
     },
     {
-     "a": "Sí. Lecciones, partidas, motor, análisis, entrenamiento y progreso funcionan en tu dispositivo. Solo hace falta conexión para lo que gestiona Apple: cargar los precios, comprar o restaurar Premium y Game Center si lo usas.",
+     "a": "Sí. Lecciones, partidas, motor, análisis, entrenamiento y progreso funcionan en tu dispositivo. Solo hace falta conexión para lo que gestiona Apple: cargar los precios, comprar o restaurar Premium, y Game Center y la Sincronización de iCloud si los usas.",
      "q": "¿Funciona Xiangqiful sin conexión?"
     },
     {
@@ -3724,7 +3724,7 @@
      "q": "¿Está Xiangqiful en español?"
     },
     {
-     "a": "No. Tus partidas, análisis y progreso de entrenamiento se guardan en el dispositivo que usas, y no hay cuenta ni servidor con el que sincronizarlos. Eso sí, una compra de Premium cubre iPhone, iPad y Mac con la misma cuenta de Apple; en otro dispositivo, usa «Restaurar compras» para desbloquearlo.",
+     "a": "Sí, con Premium. Activa la Sincronización de iCloud en Ajustes, cierra la app y vuelve a abrirla: tus partidas, una partida sin terminar, los repasos de problemas, el progreso de lecciones y ejercicios y tu registro de la escalera se sincronizan a través de tu propia base de datos privada de iCloud, que nosotros no podemos ver. Los ajustes de tablero, piezas y pantalla se quedan por separado en cada dispositivo. La sincronización está desactivada hasta que la actives y, mientras lo esté, todo se queda en el dispositivo que usas. Una compra de Premium cubre iPhone, iPad y Mac con la misma cuenta de Apple; en otro dispositivo, usa «Restaurar compras» para desbloquearlo.",
      "q": "¿Se sincroniza mi progreso entre iPhone, iPad y Mac?"
     },
     {
@@ -5077,7 +5077,7 @@
      "q": "Sabres & Rails fonctionne-t-il hors ligne ?"
     },
     {
-     "a": "Non. Le jeu ne contient ni outil d’analyse, ni publicité, ni SDK tiers, et il ne contacte jamais aucun serveur. Votre guerre enregistrée et vos réglages restent sur votre appareil. Apple gère l’unique achat.",
+     "a": "Non. Le jeu ne contient ni outil d’analyse, ni publicité, ni SDK tiers, et il ne contacte jamais aucun serveur. Votre guerre enregistrée et vos réglages restent sur votre appareil. Apple gère les achats.",
      "q": "Sabres & Rails collecte-t-il des données ?"
     },
     {
@@ -5268,7 +5268,7 @@
      "q": "Chaque niveau est-il vraiment résoluble ?"
     },
     {
-     "a": "Le téléchargement est gratuit, et le chapitre I, avec ses 20 niveaux, reste gratuit : ce n’est pas un essai limité dans le temps. Un achat de {P_IAP:Tare Full Access} ouvre pour de bon les chapitres II à X, soit les 180 autres niveaux. C’est un achat unique, sans abonnement, qui fonctionne avec le partage familial. Il n’y a pas de publicité et rien d’autre à acheter.",
+     "a": "Le téléchargement est gratuit, et le chapitre I, avec ses 20 niveaux, reste gratuit : ce n’est pas un essai limité dans le temps. Un achat de {P_IAP:Tare Full Access} ouvre pour de bon les chapitres II à X, soit les 180 autres niveaux. C’est un achat unique, sans abonnement, qui fonctionne avec le partage familial. Il n’y a pas de publicité, et les pourboires facultatifs dans les Réglages ne débloquent rien.",
      "q": "Tare est-il gratuit ?"
     },
     {
@@ -5552,7 +5552,7 @@
      "q": "Puis-je jouer contre d’autres personnes ?"
     },
     {
-     "a": "Oui. Leçons, parties, moteur, analyse, entraînement et progression tournent sur votre appareil. Une connexion n’est nécessaire que pour ce que gère Apple : charger les prix, acheter ou restaurer Premium, et Game Center si vous l’utilisez.",
+     "a": "Oui. Leçons, parties, moteur, analyse, entraînement et progression tournent sur votre appareil. Une connexion n’est nécessaire que pour ce que gère Apple : charger les prix, acheter ou restaurer Premium, ainsi que Game Center et la synchronisation iCloud si vous les utilisez.",
      "q": "Xiangqiful fonctionne-t-il hors ligne ?"
     },
     {
@@ -5588,7 +5588,7 @@
      "q": "Xiangqiful existe-t-il en français ?"
     },
     {
-     "a": "Non. Vos parties, analyses et progression d’entraînement sont stockées sur l’appareil que vous utilisez, et aucun compte ni serveur ne permet de les synchroniser. Premium, en revanche, couvre iPhone, iPad et Mac avec le même compte Apple ; sur un autre appareil, utilisez Restaurer les achats pour le débloquer.",
+     "a": "Oui, avec Premium. Activez « Synchronisation iCloud » dans les Réglages, puis fermez l’app et rouvrez-la : vos parties, une partie en cours, les révisions de problèmes, la progression dans les leçons et les exercices et votre parcours dans l’échelle des adversaires se synchronisent via votre propre base iCloud privée, que nous ne pouvons pas consulter. Les réglages du plateau, des pièces et de l’affichage restent propres à chaque appareil. La synchronisation reste désactivée tant que vous ne l’activez pas, et dans ce cas tout reste sur l’appareil que vous utilisez. Un seul achat de Premium couvre iPhone, iPad et Mac avec le même compte Apple ; sur un autre appareil, utilisez Restaurer les achats pour le débloquer.",
      "q": "Ma progression se synchronise-t-elle entre iPhone, iPad et Mac ?"
     },
     {
@@ -6937,7 +6937,7 @@
      "q": "Sabres & Rails funziona offline?"
     },
     {
-     "a": "No. Il gioco non ha strumenti di analisi, pubblicità o SDK di terze parti, e non contatta mai un server. La guerra salvata e le impostazioni restano sul tuo dispositivo. L’unico acquisto lo gestisce Apple.",
+     "a": "No. Il gioco non ha strumenti di analisi, pubblicità o SDK di terze parti, e non contatta mai un server. La guerra salvata e le impostazioni restano sul tuo dispositivo. Gli acquisti li gestisce Apple.",
      "q": "Sabres & Rails raccoglie dati?"
     },
     {
@@ -7128,7 +7128,7 @@
      "q": "Ogni livello si può davvero risolvere?"
     },
     {
-     "a": "Il download è gratuito, e il capitolo I, con i suoi 20 livelli, resta gratis; non è una prova a tempo. Un solo acquisto di {P_IAP:Tare Full Access} apre per sempre i capitoli da II a X, cioè gli altri 180 livelli. È un acquisto unico, senza abbonamento, e funziona con “In famiglia”. Non c’è pubblicità e non c’è nient’altro da comprare.",
+     "a": "Il download è gratuito, e il capitolo I, con i suoi 20 livelli, resta gratis; non è una prova a tempo. Un solo acquisto di {P_IAP:Tare Full Access} apre per sempre i capitoli da II a X, cioè gli altri 180 livelli. È un acquisto unico, senza abbonamento, e funziona con “In famiglia”. Non c’è pubblicità, e le mance facoltative nelle Impostazioni non sbloccano nulla.",
      "q": "Tare è gratis?"
     },
     {
@@ -7412,7 +7412,7 @@
      "q": "Posso giocare contro altre persone?"
     },
     {
-     "a": "Sì. Lezioni, partite, motore, analisi, allenamento e progressi girano sul tuo dispositivo. Serve una connessione solo per ciò che gestisce Apple: caricare i prezzi, acquistare o ripristinare Premium e Game Center, se lo usi.",
+     "a": "Sì. Lezioni, partite, motore, analisi, allenamento e progressi girano sul tuo dispositivo. Serve una connessione solo per ciò che gestisce Apple: caricare i prezzi, acquistare o ripristinare Premium, oltre a Game Center e alla sincronizzazione iCloud, se li usi.",
      "q": "Xiangqiful funziona offline?"
     },
     {
@@ -7448,7 +7448,7 @@
      "q": "Xiangqiful è disponibile in italiano?"
     },
     {
-     "a": "No. Le tue partite, le analisi e i progressi di allenamento sono salvati sul dispositivo che usi, e non c’è nessun account né server con cui sincronizzarli. Un solo acquisto di Premium vale invece per iPhone, iPad e Mac con lo stesso Apple Account; su un altro dispositivo usa “Ripristina acquisti” per sbloccarlo.",
+     "a": "Sì, con Premium. Attiva “Sincronizzazione iCloud” nelle Impostazioni, poi chiudi l’app e riaprila: le tue partite, una partita in corso, i ripassi dei problemi, i progressi nelle lezioni e negli esercizi e i risultati nella scala degli avversari si sincronizzano tramite il tuo database iCloud privato, che noi non possiamo vedere. Le impostazioni di scacchiera, pezzi e schermo restano separate su ogni dispositivo. La sincronizzazione è disattivata finché non la attivi, e in quel caso tutto resta sul dispositivo che usi. Un solo acquisto di Premium vale per iPhone, iPad e Mac con lo stesso Apple Account; su un altro dispositivo usa “Ripristina acquisti” per sbloccarlo.",
      "q": "I miei progressi si sincronizzano tra iPhone, iPad e Mac?"
     },
     {
@@ -8801,7 +8801,7 @@
      "q": "Werkt Sabres & Rails offline?"
     },
     {
-     "a": "Nee. Het spel heeft geen analysetools, reclame of SDK’s van derden en maakt nooit verbinding met een server. Je opgeslagen oorlog en je instellingen blijven op je apparaat. Apple handelt de ene aankoop af.",
+     "a": "Nee. Het spel heeft geen analysetools, reclame of SDK’s van derden en maakt nooit verbinding met een server. Je opgeslagen oorlog en je instellingen blijven op je apparaat. Apple handelt de aankopen af.",
      "q": "Verzamelt Sabres & Rails gegevens?"
     },
     {
@@ -8992,7 +8992,7 @@
      "q": "Is elk level echt op te lossen?"
     },
     {
-     "a": "De download is gratis, en hoofdstuk I met zijn 20 levels blijft gratis; het is geen proefperiode. Eén aankoop van {P_IAP:Tare Full Access} opent voorgoed hoofdstuk II tot en met X, de andere 180 levels. Het is een eenmalige aankoop zonder abonnement, en hij werkt met ‘Delen met gezin’. Er zijn geen advertenties en niets anders te kopen.",
+     "a": "De download is gratis, en hoofdstuk I met zijn 20 levels blijft gratis; het is geen proefperiode. Eén aankoop van {P_IAP:Tare Full Access} opent voorgoed hoofdstuk II tot en met X, de andere 180 levels. Het is een eenmalige aankoop zonder abonnement, en hij werkt met ‘Delen met gezin’. Er zijn geen advertenties, en de optionele fooien in Instellingen ontgrendelen niets.",
      "q": "Is Tare gratis?"
     },
     {
@@ -9280,7 +9280,7 @@
      "q": "Kan ik tegen andere mensen spelen?"
     },
     {
-     "a": "Ja. Lessen, partijen, engine, analyse, training en voortgang draaien op je apparaat. Alleen voor wat Apple afhandelt is een verbinding nodig: prijzen laden, Premium kopen of herstellen, en Game Center als je dat gebruikt.",
+     "a": "Ja. Lessen, partijen, engine, analyse, training en voortgang draaien op je apparaat. Alleen voor wat Apple afhandelt is een verbinding nodig: prijzen laden, Premium kopen of herstellen, en Game Center en iCloud-synchronisatie als je die gebruikt.",
      "q": "Werkt Xiangqiful offline?"
     },
     {
@@ -9316,7 +9316,7 @@
      "q": "Is Xiangqiful beschikbaar in het Nederlands?"
     },
     {
-     "a": "Nee. Je partijen, analyses en trainingsvoortgang worden bewaard op het apparaat dat je gebruikt, en er is geen account of server om mee te synchroniseren. Eén Premium-aankoop geldt wel voor iPhone, iPad en Mac met dezelfde Apple Account; gebruik op een ander apparaat ‘Aankopen herstellen’ om Premium te ontgrendelen.",
+     "a": "Ja, met Premium. Zet iCloud-synchronisatie aan in Instellingen, sluit daarna de app en open hem opnieuw: je partijen, een onafgemaakte partij, puzzelherhalingen, les- en oefenvoortgang en je ladderresultaten worden gesynchroniseerd via je eigen privé-iCloud-database, die wij niet kunnen inzien. Instellingen voor bord, stukken en weergave blijven per apparaat. Synchronisatie staat uit tot je die aanzet, en zolang die uit staat, blijft alles op het apparaat dat je gebruikt. Eén Premium-aankoop geldt voor iPhone, iPad en Mac met dezelfde Apple Account; gebruik op een ander apparaat ‘Aankopen herstellen’ om Premium te ontgrendelen.",
      "q": "Synchroniseert mijn voortgang tussen iPhone, iPad en Mac?"
     },
     {
@@ -10661,7 +10661,7 @@
      "q": "O Sabres & Rails funciona offline?"
     },
     {
-     "a": "Não. O jogo não tem análise, publicidade nem SDK de terceiros, e nunca contacta um servidor. A guerra guardada e as definições ficam no dispositivo. A Apple trata da única compra.",
+     "a": "Não. O jogo não tem análise, publicidade nem SDK de terceiros, e nunca contacta um servidor. A guerra guardada e as definições ficam no dispositivo. A Apple trata das compras.",
      "q": "O Sabres & Rails recolhe dados?"
     },
     {
@@ -10852,7 +10852,7 @@
      "q": "Todos os níveis têm mesmo solução?"
     },
     {
-     "a": "Descarregar a app é grátis, e o capítulo I, com os seus 20 níveis, continua grátis; não é um teste com limite de tempo. Uma compra de {P_IAP:Tare Full Access} abre para sempre os capítulos II a X, os outros 180 níveis. É um pagamento único, sem subscrição, e funciona com a Partilha com a família. Não há anúncios nem mais nada para comprar.",
+     "a": "Descarregar a app é grátis, e o capítulo I, com os seus 20 níveis, continua grátis; não é um teste com limite de tempo. Uma compra de {P_IAP:Tare Full Access} abre para sempre os capítulos II a X, os outros 180 níveis. É um pagamento único, sem subscrição, e funciona com a Partilha com a família. Não há anúncios, e as gorjetas opcionais nas Definições não desbloqueiam nada.",
      "q": "O Tare é grátis?"
     },
     {
@@ -11132,7 +11132,7 @@
      "q": "É possível jogar contra outras pessoas?"
     },
     {
-     "a": "Sim. Lições, partidas, motor, análise, treino e progresso correm no dispositivo. Só é preciso ligação para o que a Apple trata: carregar os preços, comprar ou restaurar o Premium e o Game Center, se for usado.",
+     "a": "Sim. Lições, partidas, motor, análise, treino e progresso correm no dispositivo. Só é preciso ligação para o que a Apple trata: carregar os preços, comprar ou restaurar o Premium e ainda o Game Center e a Sincronização do iCloud, se forem usados.",
      "q": "O Xiangqiful funciona sem ligação à internet?"
     },
     {
@@ -11168,7 +11168,7 @@
      "q": "O Xiangqiful está disponível em português?"
     },
     {
-     "a": "Não. As partidas, as análises e o progresso do treino ficam guardados no dispositivo usado, e não há conta nem servidor para os sincronizar. Uma só compra do Premium cobre o iPhone, o iPad e o Mac com a mesma conta Apple; noutro dispositivo, «Restaurar compras» desbloqueia-o.",
+     "a": "Sim, com o Premium. Ative a Sincronização do iCloud nas Definições, feche a app e volte a abri-la: as partidas, uma partida por terminar, as revisões de problemas, o progresso em lições e exercícios e o histórico da escada são sincronizados através da base de dados privada do iCloud do próprio utilizador, que não conseguimos ver. As definições de tabuleiro, peças e ecrã ficam separadas em cada dispositivo. A sincronização está desativada até ser ativada e, enquanto estiver desativada, tudo fica no dispositivo usado. Uma só compra do Premium cobre o iPhone, o iPad e o Mac com a mesma conta Apple; noutro dispositivo, «Restaurar compras» desbloqueia-o.",
      "q": "O progresso sincroniza-se entre o iPhone, o iPad e o Mac?"
     },
     {

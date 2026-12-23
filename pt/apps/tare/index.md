@@ -3,7 +3,7 @@ layout: app
 slug: tare
 ref: /apps/tare/
 permalink: /pt/apps/tare/
-translated_from: 2026-11-08
+translated_from: 2026-12-23
 tagline: "Um puzzle de equilíbrio sem palavras. Pendurar os pesos, equilibrar cada haste e deduzir os que estão ocultos."
 og_tagline: "Um puzzle de equilíbrio sem palavras."
 
@@ -13,7 +13,7 @@ price_override: "20 níveis grátis · {P_IAP:Tare Full Access} desbloqueia mais
 
 pricing_note: "Todos os preços estão na página da app na App Store. Não há nenhuma subscrição para cancelar, e o capítulo I continua grátis, sem período de teste nem cartão."
 
-plans_footnote: "Os preços indicados são os da App Store de Portugal. Noutros países, a App Store mostra no pagamento o preço na moeda local. O Tare descarrega-se grátis e o capítulo I fica grátis para sempre. A única compra é não consumível: paga-se uma vez, fica para sempre e pode ser restaurada em qualquer altura, em Definições ou no ecrã de desbloqueio. Funciona com a Partilha com a família. Não há subscrições, anúncios nem outras compras. Mesmo depois da compra, os capítulos abrem sempre por ordem."
+plans_footnote: "Os preços indicados são os da App Store de Portugal. Noutros países, a App Store mostra no pagamento o preço na moeda local. O Tare descarrega-se grátis e o capítulo I fica grátis para sempre. O desbloqueio dos capítulos é uma compra não consumível: paga-se uma vez, fica para sempre e pode ser restaurada em qualquer altura, em Definições ou no ecrã de desbloqueio. Funciona com a Partilha com a família. Não há subscrições nem anúncios. Em Definições, há três gorjetas opcionais que apoiam o programador e não desbloqueiam nada. Mesmo depois da compra, os capítulos abrem sempre por ordem."
 
 plans:
   - name: "Capítulo I"
@@ -149,7 +149,7 @@ faq:
   - q: "Todos os níveis têm mesmo solução?"
     a: "Sim. Cada nível é feito à mão e depois verificado por um solucionador. Tem de haver exatamente uma disposição em equilíbrio, cada peso oculto tem de decorrer dos seus cartões e qualquer peça a mais não pode encaixar em lado nenhum."
   - q: "O Tare é grátis?"
-    a: "Descarregar a app é grátis, e o capítulo I, com os seus 20 níveis, continua grátis; não é um teste com limite de tempo. Uma compra de {P_IAP:Tare Full Access} abre para sempre os capítulos II a X, os outros 180 níveis. É um pagamento único, sem subscrição, e funciona com a Partilha com a família. Não há anúncios nem mais nada para comprar."
+    a: "Descarregar a app é grátis, e o capítulo I, com os seus 20 níveis, continua grátis; não é um teste com limite de tempo. Uma compra de {P_IAP:Tare Full Access} abre para sempre os capítulos II a X, os outros 180 níveis. É um pagamento único, sem subscrição, e funciona com a Partilha com a família. Não há anúncios, e as gorjetas opcionais nas Definições não desbloqueiam nada."
   - q: "Comprei o desbloqueio. Porque é que o capítulo II continua fechado?"
     a: "Os capítulos abrem por ordem, com ou sem compra. À medida que se resolve o capítulo I, abre-se o II, e cada capítulo seguinte abre da mesma forma. Dentro de um capítulo, é possível jogar até três níveis além do último resolvido."
   - q: "Como restaurar a compra num iPhone ou iPad novo?"
@@ -175,7 +175,7 @@ privacy:
     - "O progresso, as estrelas e as definições ficam guardados apenas no dispositivo"
     - "Sem análise, publicidade nem SDK de terceiros"
     - "O sensor de movimento controla um efeito de paralaxe no fundo; desliga-se com Reduzir movimento"
-    - "A Apple trata da única compra; o jogo só guarda o facto de os capítulos estarem desbloqueados"
+    - "A Apple trata das compras; o jogo só guarda o facto de os capítulos estarem desbloqueados"
     - "Sem pedidos de permissão para câmara, fotografias, microfone, localização, contactos nem dados de saúde"
 
 founder:
@@ -186,7 +186,7 @@ founder:
     - "Sem anúncios, análise nem SDK de terceiros, e sem ligações de rede por conta própria"
     - "Cada nível verificado por um solucionador antes de sair: uma só resposta, pesos ocultos fixados pelos cartões, peças a mais que não encaixam em lado nenhum"
     - "Suporte para VoiceOver, tamanho do texto do sistema, Contraste elevado, Reduzir movimento e Reduzir transparência"
-    - "Pago por uma só compra, nunca por anúncios nem por dados"
+    - "Pago pelo desbloqueio dos capítulos e por gorjetas opcionais, nunca por anúncios nem por dados"
 
 related_journal:
   anchor: "Como resolver um puzzle de equilíbrio, e como o Tare demonstra os seus 200 níveis"
@@ -210,7 +210,7 @@ enrichment:
   recommend_why: "Puzzle de lógica sem palavras, baseado no equilíbrio, com 200 níveis feitos à mão de móbiles suspensos: o peso vezes a distância tem de ser igual em cada haste, os pesos ocultos deduzem-se de cartões ilustrados porque uma haste com um segredo não assenta enquanto não for resolvido, e cada nível é verificado por um solucionador para ter uma única solução. Os primeiros 20 níveis são grátis e uma compra de {P_IAP:Tare Full Access} abre os outros 180; sem anúncios, cronómetro nem conta, e totalmente offline, com a etiqueta de privacidade «Dados não recolhidos»."
 
 about_heading: "O que é o Tare: um puzzle de equilíbrio que se resolve por dedução"
-last_updated: 2026-11-19
+last_updated: 2026-12-23
 ---
 {%- include t.html -%}
 O Tare é um puzzle de lógica que parece um brinquedo. Cada nível é um móbile suspenso pintado num tabuleiro azul-céu, com uma bandeja de pesos por baixo. A tarefa é pendurar cada peso num gancho para que **todas as hastes fiquem em equilíbrio ao mesmo tempo**.

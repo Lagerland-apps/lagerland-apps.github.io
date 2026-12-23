@@ -3,7 +3,7 @@ layout: app
 slug: sabres-and-rails
 ref: /apps/sabres-and-rails/
 permalink: /nl/apps/sabres-and-rails/
-translated_from: 2026-12-03
+translated_from: 2026-12-23
 og_tagline: "Plan de oorlog. Vecht elke veldslag zelf uit."
 tagline: "Strategie in de Amerikaanse Burgeroorlog, voor iPhone en iPad. Plan de oorlog op de kaart en vecht daarna elke veldslag zelf uit, met je vingers."
 
@@ -13,7 +13,7 @@ price_override: "Gratis om te beginnen · één aankoop ontgrendelt de hele oorl
 
 pricing_note: "De eerste drie maanden van elke oorlog zijn gratis, zonder tijdslimiet en zonder creditcard. ‘De hele oorlog’ is een eenmalige aankoop die nooit wordt verlengd."
 
-plans_footnote: "Sabres & Rails is gratis te downloaden. Elke oorlog is gratis tot april van het startjaar, tegen de computer of een vriend, en de begeleide tutorial is helemaal gratis. ‘De hele oorlog’ is een niet-verbruikbare aankoop: je koopt hem één keer, hij blijft van jou en je kunt hem herstellen via Instellingen of het ontgrendelscherm. De aankoop werkt met Delen met gezin. Er zijn geen advertenties of andere aankopen. De prijs is die van de Nederlandse App Store; in andere landen toont de App Store bij het afrekenen de prijs in je eigen valuta."
+plans_footnote: "Sabres & Rails is gratis te downloaden. Elke oorlog is gratis tot april van het startjaar, tegen de computer of een vriend, en de begeleide tutorial is helemaal gratis. ‘De hele oorlog’ is een niet-verbruikbare aankoop: je koopt hem één keer, hij blijft van jou en je kunt hem herstellen via Instellingen of het ontgrendelscherm. De aankoop werkt met Delen met gezin. Er zijn geen advertenties. Met drie optionele fooien in Instellingen steun je de ontwikkelaar; ze ontgrendelen niets. De prijs is die van de Nederlandse App Store; in andere landen toont de App Store bij het afrekenen de prijs in je eigen valuta."
 
 plans:
   - name: "De eerste drie maanden"
@@ -143,7 +143,7 @@ faq:
   - q: "Werkt Sabres & Rails offline?"
     a: "Ja. Het hele spel werkt offline, zonder account en zonder in te loggen. Alleen het kopen en herstellen van ‘De hele oorlog’ loopt via Apple en heeft een verbinding nodig. Je oorlog wordt na elke zet op het apparaat bewaard."
   - q: "Verzamelt Sabres & Rails gegevens?"
-    a: "Nee. Het spel heeft geen analysetools, reclame of SDK’s van derden en maakt nooit verbinding met een server. Je opgeslagen oorlog en je instellingen blijven op je apparaat. Apple handelt de ene aankoop af."
+    a: "Nee. Het spel heeft geen analysetools, reclame of SDK’s van derden en maakt nooit verbinding met een server. Je opgeslagen oorlog en je instellingen blijven op je apparaat. Apple handelt de aankopen af."
   - q: "Op welke apparaten werkt Sabres & Rails?"
     a: "Op iPhone en iPad met iOS of iPadOS 26 of nieuwer. Het spel speelt in de liggende stand, en op de iPad schermvullend, zonder Split View of Slide Over. Er is geen versie voor Mac, Apple Watch, Apple TV of Android."
   - q: "Is Sabres & Rails in het Nederlands?"
@@ -160,7 +160,7 @@ privacy:
     - "Geen account, en het spel maakt zelf geen netwerkverbindingen"
     - "Je opgeslagen oorlog, je keuzes bij het instellen en je instellingen staan alleen op je apparaat"
     - "Geen analysetools, advertenties of SDK’s van derden"
-    - "Apple handelt de ene aankoop af; het spel onthoudt alleen dat ‘De hele oorlog’ is ontgrendeld"
+    - "Apple handelt de aankopen af; het spel onthoudt alleen dat ‘De hele oorlog’ is ontgrendeld en hoeveel fooien je hebt gegeven"
     - "Geen toestemmingsverzoeken voor camera, foto’s, microfoon, locatie, contacten of gezondheidsgegevens"
 
 founder:
@@ -169,11 +169,11 @@ founder:
   response_time: "Supportmails worden persoonlijk beantwoord, meestal binnen een dag."
   signals:
     - "Geen advertenties, analysetools of SDK’s van derden, en geen eigen netwerkverbindingen"
-    - "Betaald met één aankoop, nooit met advertenties of gegevens"
+    - "Betaald met ‘De hele oorlog’ en optionele fooien, nooit met advertenties of gegevens"
     - "VoiceOver op de kaart en in de menu’s, Dynamic Type en ondersteuning voor ‘Verminderde beweging’"
 
 about_heading: "Wat Sabres & Rails is: een oorlog op de kaart, uitgevochten op het slagveld"
-last_updated: 2026-12-03
+last_updated: 2026-12-23
 ---
 {%- include t.html -%}
 Sabres & Rails is een strategiegame over de Amerikaanse Burgeroorlog voor iPhone en iPad, in twee lagen. De eerste is een kaart van de Verenigde Staten, verdeeld in 25 gebieden, waarop de Unie en de Confederatie maand voor maand om de beurt aan zet zijn. De tweede opent zodra twee legers elkaar treffen: een slagveld waarop je de kanonnen, de infanterie en de cavalerie zelf aanvoert, in realtime.

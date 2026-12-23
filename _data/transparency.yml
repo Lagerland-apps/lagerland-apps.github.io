@@ -323,7 +323,7 @@ apps:
     third_party_sdks: 0
     third_party_sdks_list: []
     account_required: false
-    network_calls: "None. The app contains no networking code; the map, the battles, and the music are on the device. The one in-app purchase is handled by Apple."
+    network_calls: "None. The app contains no networking code; the map, the battles, and the music are on the device. In-app purchases are handled by Apple."
     data_leaves_device: "No."
     analytics: "None."
     collected_data: []
@@ -355,8 +355,8 @@ apps:
     third_party_sdks: 0
     third_party_sdks_list: []
     account_required: false
-    network_calls: "None of its own. The app contains no networking code; the Pikafish engine and its 53 MB neural network are bundled and run on-device. Optional Game Center and in-app purchases are handled by Apple."
-    data_leaves_device: "No."
+    network_calls: "None of its own. The app contains no networking code; the Pikafish engine and its 53 MB neural network are bundled and run on-device. Optional Game Center, optional iCloud Sync, and in-app purchases are handled by Apple."
+    data_leaves_device: "Your iCloud only, if you turn on iCloud Sync (Premium)."
     analytics: "None."
     collected_data: []
     required_reason_apis:
@@ -365,7 +365,7 @@ apps:
       - "System boot time (35F9.1)"
       - "Disk space (E174.1)"
     permissions: []
-    notes: "PrivacyInfo.xcprivacy declares NSPrivacyTracking false and no collected data types, and Apple's App Store label reads Data Not Collected. Games, analysis and training progress are stored on the device with SwiftData and no CloudKit container. Pikafish (GPL-3), compiled into the app, is the only outside code."
+    notes: "PrivacyInfo.xcprivacy declares NSPrivacyTracking false and no collected data types, and Apple's App Store label reads Data Not Collected. Games, analysis and training progress are stored on the device with SwiftData, and in the player's private CloudKit database only while iCloud Sync is on. Pikafish (GPL-3), compiled into the app, is the only outside code."
 
   - slug: soon
     manifest_source: submission
@@ -391,7 +391,7 @@ apps:
     third_party_sdks: 0
     third_party_sdks_list: []
     account_required: false
-    network_calls: "None. The app contains no networking code; all 200 levels, the hints and every picture are on-device. The one in-app purchase is handled by Apple."
+    network_calls: "None. The app contains no networking code; all 200 levels, the hints and every picture are on-device. In-app purchases are handled by Apple."
     data_leaves_device: "No."
     analytics: "None."
     collected_data: []

@@ -17,7 +17,7 @@ price_override: "Free to start · one purchase unlocks the whole war"
 
 pricing_note: "The first three months of every war are free, with no time limit and no card. The Whole War is a one-time purchase that never renews."
 
-plans_footnote: "Sabres & Rails is a free download. Every war is free until April of its start year, against the computer or a friend, and the guided tutorial is free in full. The Whole War is a non-consumable purchase: you buy it once, it stays yours, and you can restore it from Settings or the unlock screen. It works with Family Sharing. There are no ads or other purchases. US pricing shown; the App Store shows your local price at checkout."
+plans_footnote: "Sabres & Rails is a free download. Every war is free until April of its start year, against the computer or a friend, and the guided tutorial is free in full. The Whole War is a non-consumable purchase: you buy it once, it stays yours, and you can restore it from Settings or the unlock screen. It works with Family Sharing. There are no ads. Three optional tips in Settings support the developer and unlock nothing. US pricing shown; the App Store shows your local price at checkout."
 
 plans:
   - name: "The first three months"
@@ -162,7 +162,7 @@ faq:
   - q: "Does Sabres & Rails work offline?"
     a: "Yes. The whole game plays offline, with no account or sign-in. Only buying and restoring The Whole War go through Apple and need a connection. Your war is saved on the device after every move."
   - q: "Does Sabres & Rails collect any data?"
-    a: "No. The game has no analytics, advertising, or third-party SDKs, and it never contacts a server. Your saved war and settings stay on your device. Apple handles the one purchase."
+    a: "No. The game has no analytics, advertising, or third-party SDKs, and it never contacts a server. Your saved war and settings stay on your device. Apple handles purchases."
   - q: "Which devices does Sabres & Rails run on?"
     a: "iPhone and iPad with iOS or iPadOS 26 or later. The game plays in landscape, and on iPad it runs full screen, without Split View or Slide Over. There is no Mac, Apple Watch, Apple TV, or Android version."
   - q: "Which languages is Sabres & Rails in?"
@@ -181,7 +181,7 @@ privacy:
     - "No account, and the game makes no network connections of its own"
     - "Your saved war, setup choices, and settings are stored only on your device"
     - "No analytics, advertising, or third-party SDKs"
-    - "Apple handles the one purchase; the game keeps only the fact that The Whole War is unlocked"
+    - "Apple handles purchases; the game keeps only the fact that The Whole War is unlocked and a count of any tips"
     - "No permission prompts for camera, photos, microphone, location, contacts, or health data"
   policy_url: "/apps/sabres-and-rails/privacy/"
 
@@ -195,7 +195,7 @@ founder:
   response_time: "Support emails are answered personally, usually within a day."
   signals:
     - "No ads, analytics, or third-party SDKs, and no network connections of its own"
-    - "Paid for by one purchase, never by ads or data"
+    - "Paid for by The Whole War and optional tips, never by ads or data"
     - "VoiceOver on the map and menus, Dynamic Type, and Reduce Motion support"
 
 support:
@@ -215,7 +215,7 @@ related_journal:
 
 show_body: true
 about_heading: "What Sabres & Rails is: a war on the map, fought on the field"
-last_updated: 2026-12-03
+last_updated: 2026-12-23
 ---
 
 Sabres & Rails is a Civil War strategy game for iPhone and iPad in two layers. The first is a map of the United States split into 25 territories, where the Union and the Confederacy take turns month by month. The second opens whenever two armies meet: a battlefield where you command the cannons, infantry, and cavalry yourself, in real time.

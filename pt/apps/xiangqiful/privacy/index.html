@@ -3,12 +3,12 @@ layout: privacy
 slug: xiangqiful
 ref: /apps/xiangqiful/privacy/
 permalink: /pt/apps/xiangqiful/privacy/
-translated_from: 2026-11-14
-last_updated: 2026-11-14
+translated_from: 2026-12-23
+last_updated: 2026-12-23
 title: "Política de privacidade"
 seo:
   title: "Privacidade do Xiangqiful: sem seguimento nem conta"
-  description: "O Xiangqiful não recolhe dados: sem seguimento, sem anúncios e sem conta. As partidas e o treino ficam no dispositivo. O que guarda e o que a Apple trata."
+  description: "O Xiangqiful não recolhe dados: sem seguimento, sem anúncios e sem conta. As partidas ficam no dispositivo, ou no iCloud privado se ativar a sincronização."
   keywords:
     - "xiangqiful privacidade"
     - "xiangqiful política de privacidade"
@@ -30,7 +30,8 @@ overview: >
 data_collection: none
 
 data_storage: >
-  Tudo o que o Xiangqiful regista fica no dispositivo. Isso inclui as partidas
+  Tudo o que o Xiangqiful regista fica no dispositivo, a não ser que o
+  utilizador ative a Sincronização do iCloud, descrita mais abaixo. Isso inclui as partidas
   jogadas e importadas (os lances, o resultado, o adversário, o lado do
   utilizador e a data), a análise que o motor faz dessas partidas (as notas dos
   lances, as avaliações e os erros que encontrou), o progresso nas lições, nos
@@ -41,13 +42,24 @@ data_storage: >
   caracteres, notação, tabuleiro, som e vibração). Guarda também os contadores
   diários do plano gratuito e uma cópia em cache do estado Premium, para que a
   app saiba o que o utilizador possui mesmo sem ligação à internet. Tudo isto é
-  armazenado com o SwiftData e o UserDefaults da Apple, apenas no dispositivo.
-  Não é enviado, não é sincronizado com o iCloud nem partilhado com ninguém. Se o
+  armazenado no dispositivo com o SwiftData e o UserDefaults da Apple, e nada é
+  partilhado com ninguém.
+  <strong>Sincronização do iCloud:</strong> esta funcionalidade opcional do
+  Premium está desativada até o utilizador a ativar nas Definições. Enquanto
+  estiver ativada, as partidas, a partida por terminar, as revisões de problemas,
+  o progresso em lições e exercícios e o histórico da escada são também guardados
+  na base de dados privada do iCloud do próprio utilizador, para chegarem aos
+  seus outros dispositivos. Só a conta Apple do utilizador pode ler essa base de
+  dados; nós não podemos. Definições como tabuleiro, peças e ecrã ficam em cada
+  dispositivo. Se o utilizador desativar a sincronização, as novas alterações são
+  guardadas apenas nesse dispositivo e a cópia que já está no iCloud fica como
+  está. Se o
   utilizador fizer uma cópia de segurança do dispositivo em iCloud ou num
   computador, os dados do Xiangqiful podem ficar incluídos nessa cópia, de
   acordo com as definições da Apple do utilizador; a Apple atua como fornecedora
   de armazenamento e o Xiangqiful não tem acesso à cópia. Eliminar a app remove
-  os dados do dispositivo.
+  os dados do dispositivo, mas não a cópia que a Sincronização do iCloud tenha
+  colocado no iCloud.
 
 third_parties: >
   O Xiangqiful não contém SDK de terceiros de análise, de publicidade, de
@@ -55,7 +67,7 @@ third_parties: >
   externo que inclui é o motor de código aberto Pikafish, que está compilado na
   app, funciona no dispositivo e não estabelece ligações de rede. O manifesto de
   privacidade da app não declara tipos de dados recolhidos, seguimento nem
-  domínios de seguimento. Dois serviços opcionais da Apple envolvem a Apple
+  domínios de seguimento. Três serviços opcionais da Apple envolvem a Apple
   quando o utilizador os usa. As compras (o Premium e as gorjetas opcionais) são
   tratadas inteiramente pela Apple através da App Store, ao abrigo da política
   de privacidade da própria Apple; o Xiangqiful nunca vê os dados de pagamento
@@ -71,7 +83,9 @@ third_parties: >
   utilizador nas tabelas de classificação, de acordo com as definições do Game
   Center. Terminar a sessão no Game Center nas Definições do dispositivo
   interrompe a comunicação, e a app não perde nada, porque nunca lê nada de
-  volta. Quando o utilizador importa uma partida, o Xiangqiful lê apenas o
+  volta. A Sincronização do iCloud, se o utilizador a ativar, guarda os dados
+  descritos acima na sua base de dados privada do iCloud, e a Apple trata-os ao
+  abrigo da sua própria política de privacidade. Quando o utilizador importa uma partida, o Xiangqiful lê apenas o
   ficheiro escolhido, ou a área de transferência apenas quando esta é escolhida
   como origem; quando o utilizador partilha ou copia o registo de uma partida,
   este vai apenas para onde o utilizador o enviar. Por fim, algumas ligações
@@ -99,7 +113,7 @@ refund_requests:
     - "se havia uma versão gratuita da app disponível antes de o utilizador comprar"
     - "se preferimos que a Apple aprove ou recuse o reembolso"
   closing: >
-    Não enviamos as partidas, o histórico de treino nem quaisquer outros dados pessoais, porque o Xiangqiful guarda esses dados no dispositivo e nós não os temos.
+    Não enviamos as partidas, o histórico de treino nem quaisquer outros dados pessoais, porque o Xiangqiful guarda esses dados no dispositivo, e no iCloud privado do utilizador se este ativar a Sincronização do iCloud, e nós não os temos.
     A Apple toma a decisão final sobre cada reembolso.
 
 children: >
@@ -111,10 +125,7 @@ children: >
   «Tempo de ecrã». Não recolhemos conscientemente dados pessoais de crianças.
 
 changes: >
-  Podemos atualizar esta política de privacidade de tempos a tempos, por
-  exemplo, se uma versão futura do Xiangqiful acrescentar a sincronização
-  opcional do progresso entre os próprios dispositivos do utilizador através do
-  iCloud. Qualquer alteração será publicada nesta página antes de a versão que
+  Podemos atualizar esta política de privacidade de tempos a tempos. Qualquer alteração será publicada nesta página antes de a versão que
   descreve ser lançada, e esta política descreverá sempre a versão do
   Xiangqiful que estiver atualmente na App Store.
 ---

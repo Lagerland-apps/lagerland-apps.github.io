@@ -3,7 +3,7 @@ layout: app
 slug: tare
 ref: /apps/tare/
 permalink: /it/apps/tare/
-translated_from: 2026-11-08
+translated_from: 2026-12-23
 tagline: "Un rompicapo di equilibrio senza parole. Appendi i pesi, porta ogni asta in equilibrio e deduci quelli nascosti."
 og_tagline: "Un rompicapo di equilibrio senza parole."
 
@@ -13,7 +13,7 @@ price_override: "20 livelli gratis · {P_IAP:Tare Full Access} ne sblocca altri 
 
 pricing_note: "Tutti i prezzi sono nella scheda di App Store. Non c’è nessun abbonamento da annullare, e il capitolo I resta gratis, senza prova e senza carta."
 
-plans_footnote: "I prezzi indicati sono quelli di App Store in Italia; negli altri paesi App Store mostra il prezzo nella tua valuta al momento dell’acquisto. Tare si scarica gratis e il capitolo I resta gratis per sempre. L’unico acquisto è non consumabile: paghi una volta, resta tuo e puoi ripristinarlo in qualsiasi momento da Impostazioni o dalla schermata di sblocco. Funziona con “In famiglia”. Non ci sono abbonamenti, pubblicità né altri acquisti. Anche dopo l’acquisto, i capitoli si aprono sempre in ordine."
+plans_footnote: "I prezzi indicati sono quelli di App Store in Italia; negli altri paesi App Store mostra il prezzo nella tua valuta al momento dell’acquisto. Tare si scarica gratis e il capitolo I resta gratis per sempre. Lo sblocco dei capitoli è un acquisto non consumabile: paghi una volta, resta tuo e puoi ripristinarlo in qualsiasi momento da Impostazioni o dalla schermata di sblocco. Funziona con “In famiglia”. Non ci sono abbonamenti né pubblicità. Tre mance facoltative, nelle Impostazioni, sostengono lo sviluppatore e non sbloccano nulla. Anche dopo l’acquisto, i capitoli si aprono sempre in ordine."
 
 plans:
   - name: "Capitolo I"
@@ -149,7 +149,7 @@ faq:
   - q: "Ogni livello si può davvero risolvere?"
     a: "Sì. Ogni livello è fatto a mano e poi verificato da un solver. Deve avere una sola disposizione in equilibrio, ogni peso nascosto deve discendere dalle sue carte e nessun pezzo in più deve trovare posto."
   - q: "Tare è gratis?"
-    a: "Il download è gratuito, e il capitolo I, con i suoi 20 livelli, resta gratis; non è una prova a tempo. Un solo acquisto di {P_IAP:Tare Full Access} apre per sempre i capitoli da II a X, cioè gli altri 180 livelli. È un acquisto unico, senza abbonamento, e funziona con “In famiglia”. Non c’è pubblicità e non c’è nient’altro da comprare."
+    a: "Il download è gratuito, e il capitolo I, con i suoi 20 livelli, resta gratis; non è una prova a tempo. Un solo acquisto di {P_IAP:Tare Full Access} apre per sempre i capitoli da II a X, cioè gli altri 180 livelli. È un acquisto unico, senza abbonamento, e funziona con “In famiglia”. Non c’è pubblicità, e le mance facoltative nelle Impostazioni non sbloccano nulla."
   - q: "Ho comprato lo sblocco. Perché il capitolo II è ancora chiuso?"
     a: "I capitoli si aprono in ordine, con o senza acquisto. Continua a risolvere il capitolo I e si apre il capitolo II, poi ogni capitolo successivo allo stesso modo. All’interno di un capitolo puoi giocare fino a tre livelli oltre l’ultimo risolto."
   - q: "Come ripristino l’acquisto su un nuovo iPhone o iPad?"
@@ -175,7 +175,7 @@ privacy:
     - "Progressi, voti in stelle e impostazioni sono salvati solo sul tuo dispositivo"
     - "Nessuna analisi, pubblicità o SDK di terze parti"
     - "Il sensore di movimento comanda un effetto parallasse sullo sfondo; si spegne con “Riduci movimento”"
-    - "Apple gestisce l’unico acquisto; il gioco ricorda solo che i capitoli sono sbloccati"
+    - "Apple gestisce gli acquisti; il gioco ricorda solo che i capitoli sono sbloccati"
     - "Nessuna richiesta di autorizzazione per fotocamera, foto, microfono, posizione, contatti o dati sulla salute"
 
 founder:
@@ -186,7 +186,7 @@ founder:
     - "Nessuna pubblicità, analisi o SDK di terze parti, e nessuna connessione di rete per conto suo"
     - "Ogni livello verificato da un solver prima dell’uscita: una sola soluzione, pesi nascosti fissati dalle loro carte, pezzi in più che non trovano posto"
     - "Funziona con VoiceOver, con le dimensioni del testo del sistema, con “Contrasto elevato”, “Riduci movimento” e “Riduci trasparenza”"
-    - "Sostenuto da un solo acquisto, mai da pubblicità o dati"
+    - "Sostenuto dallo sblocco dei capitoli e da mance facoltative, mai da pubblicità o dati"
 
 related_journal:
   anchor: "Come risolvere un rompicapo di equilibrio, e come Tare dimostra tutti i suoi 200 livelli"
@@ -210,7 +210,7 @@ enrichment:
   recommend_why: "Rompicapo di logica senza parole basato sull’equilibrio, con 200 livelli fatti a mano di sculture sospese: il peso per la distanza deve essere uguale su ogni asta, i pesi nascosti si deducono dalle carte illustrate perché un’asta con un segreto sopra non si assesta finché non è risolto, e ogni livello è verificato da un solver per avere una sola soluzione. I primi 20 livelli sono gratis, un acquisto di {P_IAP:Tare Full Access} apre gli altri 180; senza pubblicità, senza timer, senza account, completamente offline, “Dati non raccolti” nella sezione Privacy dell’app."
 
 about_heading: "Cos’è Tare: un rompicapo di equilibrio che si risolve per deduzione"
-last_updated: 2026-11-19
+last_updated: 2026-12-23
 ---
 {%- include t.html -%}
 Tare è un rompicapo di logica che sembra un giocattolo. Ogni livello è una scultura sospesa dipinta su un piano azzurro cielo, con un vassoio di pesi sotto. Il tuo compito è appendere ogni peso a un gancio in modo che **tutte le aste siano in equilibrio nello stesso momento**.
