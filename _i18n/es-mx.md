@@ -8,7 +8,7 @@ Mexico is its own market: these pages are written from the ENGLISH pages, never 
 
 | Item | Status |
 |---|---|
-| Setup (config default, locales.yml block, `_data/i18n/es-mx.yml`, sitemap and feed stubs) | done 2026-12-23 (es-mx.yml written by a Sonnet agent, reviewed and copy-edited by another model: 23 of 371 values changed; rendered once with two throwaway app pages: peso prices, dates, strings and `noindex` correct) |
+| Setup (config default, locales.yml block, `_data/i18n/es-mx.yml`, sitemap and feed stubs) | done 2026-12-23 (es-mx.yml written by a Sonnet agent, reviewed and copy-edited by another model: 26 of 371 values changed; rendered once with two throwaway app pages: peso prices, dates, strings and `noindex` correct) |
 | Keyword research (Tier 1) | 2026-12-23: Google suggest and "People also ask" (Mexico), Bing, App Store hints (storefront 143468), iTunes Search (country=mx). Search Console filtered to Mexico NOT read: Claude in Chrome was not connected |
 | Tier 1 pages | not started |
 | Live | no (`live: false`) |
