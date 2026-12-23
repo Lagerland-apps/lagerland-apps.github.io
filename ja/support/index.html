@@ -1,0 +1,70 @@
+---
+layout: default
+ref: /support/
+permalink: /ja/support/
+translated_from: 2026-10-30
+title: "iPhoneのサブスク解約とアプリのサポート"
+quick_answer: "iPhoneやiPadのサブスクリプションは、「設定」＞「[自分の名前]」＞「サブスクリプション」で管理や解約ができます。解約するものをタップし、「サブスクリプションをキャンセル」をタップします。MacではApp Storeアプリを使います。App Storeで購入したものの返金はAppleが受け付けています。reportaproblem.apple.comにサインインし、「返金をリクエストする」を選択します。Lagerlandのアプリの不具合の報告、質問、ご意見は、support@lagerland.appにメールでお送りください。アプリを作っている開発者本人が読んで返信します。"
+seo:
+  title: "iPhoneのサブスク解約｜Lagerland Apps"
+  description: "iPhoneのサブスク解約とApp Storeの返金手続きを案内します。Lagerlandのアプリの問い合わせ先、各アプリのサポートとプライバシーポリシーもこのページから。"
+  keywords:
+    - サブスク 解約 iphone
+    - iphone サブスク 確認
+    - app store 返金
+    - apple.com/bill とは
+    - アプリ 課金 キャンセル
+    - lagerland apps サポート
+last_updated: 2026-12-24
+---
+{%- include t.html -%}
+<section class="section">
+  <h1 class="h1">iPhoneのサブスク解約とアプリのサポート</h1>
+  <p class="lead">アプリのことでお困りのときは、メールでご連絡ください。アプリを作っている本人が読んで返信します。</p>
+
+  {% include quick-answer.html %}
+
+  <div class="grid grid-2">
+    <div class="card">
+      <div class="card-title">サポートへの問い合わせ</div>
+      <div class="card-text">
+        不具合の報告、質問、ご意見の送り先：
+      </div>
+      <p>
+        <a href="mailto:support@lagerland.app">
+          support@lagerland.app
+        </a>
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="card-title">メールに書いてほしいこと</div>
+      <div class="card-text">
+        次の情報があると、より早くお答えできます。
+        <ul class="bullets">
+          <li>アプリ名</li>
+          <li>デバイスの機種</li>
+          <li>iOS、iPadOS、macOSのバージョン</li>
+          <li>期待した動作と、実際に起きたこと</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <h2 class="h2">アプリ別サポート</h2>
+  <p class="lead">各アプリには、よくある質問をまとめたサポートページとプライバシーポリシーがあります。</p>
+  <ul class="bullets">
+  {%- assign support_apps = site.apps | where: "status", "live" | sort: "name" -%}
+  {%- for a in support_apps -%}
+    {%- include tx-app.html app=a -%}
+    {%- unless tx_en -%}
+    {%- capture a_support %}{{ a.url }}support/{% endcapture -%}
+    {%- capture a_privacy %}{{ a.url }}privacy/{% endcapture %}
+    <li><a href="{% include l.html url=a_support %}"{% if l_en %} hreflang="en"{% endif %}>{{ a.name }}のサポート{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>・<a href="{% include l.html url=a_privacy %}"{% if l_en %} hreflang="en"{% endif %}>プライバシーポリシー{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>{% if tx_app.tagline %}：{{ tx_app.tagline }}{% endif %}</li>
+    {%- endunless -%}
+  {%- endfor %}
+  </ul>
+  <p class="small" style="margin-top:16px;">{{ t.support_tip_subscriptions }}{{ t.support_tip_refunds }}各アプリのデータの扱いは<a href="{% include l.html url="/transparency/" %}"{% if l_en %} hreflang="en"{% endif %}>透明性レポート{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>をご覧ください。</p>
+</section>
