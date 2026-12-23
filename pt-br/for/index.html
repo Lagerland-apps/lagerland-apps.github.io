@@ -1,0 +1,82 @@
+---
+layout: default
+ref: /for/
+permalink: /pt-br/for/
+translated_from: 2026-12-08
+title: "Para quem"
+quick_answer: "A Lagerland Apps reúne seus apps por perfil de uso. Em português há quatro páginas: uma para quem trabalha à noite ou em turnos, outra para quem explora a fundo o Apple Watch e o app Saúde da Apple, outra para organizar o dia sem a pressão de manter a sequência e outra para quem quer jogos offline sem anúncios. Cada página recomenda de três a seis apps, diz o que cada um faz para aquele perfil e por qual começar."
+seo:
+  title: "Para quem: apps de iPhone para turnos, saúde e jogos"
+  description: "Nossos apps para quatro perfis: trabalho à noite ou em turnos, Apple Watch e app Saúde, produtividade sem pressão e jogos offline sem anúncios."
+  keywords:
+    - rotina de quem trabalha à noite
+    - melhor app de saúde apple watch
+    - apps de produtividade iphone
+    - jogos offline iphone
+    - app para enfermeiros
+    - app minimalista para iphone
+last_updated: 2026-12-23
+---
+{%- include t.html -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "@id": "{{ site.url }}/pt-br/for/#webpage",
+  "url": "{{ site.url }}/pt-br/for/",
+  "name": {{ page.seo.title | jsonify }},
+  "description": {{ page.seo.description | jsonify }},
+  "inLanguage": "pt-BR",
+  "datePublished": "2026-12-23",
+  "isPartOf": { "@id": "{{ site.url }}/pt-br/#website" },
+  "breadcrumb": {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Lagerland Apps", "item": "{{ site.url }}/pt-br/" },
+      { "@type": "ListItem", "position": 2, "name": "Para quem", "item": "{{ site.url }}/pt-br/for/" }
+    ]
+  },
+  "mainEntity": {
+    "@type": "ItemList",
+    "numberOfItems": 4,
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Rotina de quem trabalha à noite: apps de iPhone para o trabalho em turnos", "url": "{{ site.url }}{% include l.html url="/for/shift-workers/" %}" },
+      { "@type": "ListItem", "position": 2, "name": "Os melhores apps de saúde para Apple Watch", "url": "{{ site.url }}{% include l.html url="/for/apple-health-power-users/" %}" },
+      { "@type": "ListItem", "position": 3, "name": "Apps de produtividade para iPhone sem a pressão de manter a sequência", "url": "{{ site.url }}{% include l.html url="/for/calm-productivity/" %}" },
+      { "@type": "ListItem", "position": 4, "name": "Jogos offline para iPhone sem anúncios", "url": "{{ site.url }}{% include l.html url="/for/offline-games/" %}" }
+    ]
+  }
+}
+</script>
+
+<section class="hero hero--home">
+  <div class="hero-left reveal">
+    <p class="overline">Perfil → apps</p>
+    <h1 class="h1">Apps para o seu jeito<br><span class="gradient-text">de viver e trabalhar.</span></h1>
+    <p class="lead">Quatro páginas curtas: cada uma junta alguns dos nossos apps em torno de um tipo de rotina ou de interesse e indica por qual começar.</p>
+  </div>
+</section>
+
+{% include quick-answer.html %}
+
+<section class="section--lg reveal">
+  <div class="grid grid-2 stagger">
+    <a class="card card-app" href="{% include l.html url="/for/shift-workers/" %}">
+      <div class="card-title">Para quem trabalha à noite ou em turnos</div>
+      <div class="card-text">AfterShift, Observa, Taskful Day e AllPaid: o sono medido de um turno ao outro, uma pontuação de prontidão diária, o planejamento do dia e lembretes de contas a pagar sem login no banco.</div>
+    </a>
+    <a class="card card-app" href="{% include l.html url="/for/apple-health-power-users/" %}">
+      <div class="card-title">Para quem explora a fundo o Apple Watch e o app Saúde</div>
+      <div class="card-text">O Observa transforma sono, VFC (SDNN), frequência cardíaca em repouso e carga de treino em uma pontuação de prontidão diária e mostra o motivo, com a análise feita no seu dispositivo. O GymLogger X acrescenta os treinos de força, e o AfterShift, o sono de quem trabalha em turnos.</div>
+    </a>
+    <a class="card card-app" href="{% include l.html url="/for/calm-productivity/" %}">
+      <div class="card-title">Para organizar o dia sem a pressão de manter a sequência</div>
+      <div class="card-text">Taskful Day para planejar o dia, Soon. para contagens regressivas, Whileback para as tarefas de casa sem data fixa e, se você usa um Apple Watch, Observa para uma leitura diária do sono e da recuperação.</div>
+    </a>
+    <a class="card card-app" href="{% include l.html url="/for/offline-games/" %}">
+      <div class="card-title">Para jogar offline, sem anúncios</div>
+      <div class="card-text">Seis jogos de estratégia e lógica para iPhone e iPad, sem conta: Sabres &amp; Rails, Chessful, Shogiful, Xiangqiful, Tare e Millrace.</div>
+    </a>
+  </div>
+  <p class="card-text">Há mais uma página, que ainda não está em português: <a href="{% include l.html url="/for/indie-ios-developers/" %}"{% if l_en %} hreflang="en"{% endif %}>para desenvolvedores iOS independentes{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>.</p>
+</section>

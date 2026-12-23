@@ -207,4 +207,4 @@ Se você assaltar um trem do ouro ou invadir um forte, o jogo passa para uma cen
 
 O Sabres & Rails é um download grátis, e toda guerra é grátis nos três primeiros meses do calendário do jogo, contra o computador ou contra um amigo. Quando chega abril, a guerra é salva e espera. Uma compra, “A guerra inteira”, permite que ela siga até o fim, junto com todas as guerras que vierem depois. Funciona com o Compartilhamento Familiar e não há anúncios. O jogo roda offline, não pede conta e não coleta dados; a [política de privacidade](/pt-br/apps/sabres-and-rails/privacy/) traz os detalhes.
 
-Se você prefere pensar em lances a comandar cargas de cavalaria, [Chessful](/pt-br/apps/chessful/) e [Xiangqiful](/pt-br/apps/xiangqiful/) são jogos de estratégia do mesmo estúdio.
+Se você prefere pensar em lances a comandar cargas de cavalaria, [Chessful](/pt-br/apps/chessful/) e [Xiangqiful](/pt-br/apps/xiangqiful/) são jogos de estratégia do mesmo estúdio. A página de [jogos offline sem anúncios](/pt-br/for/offline-games/) reúne esses e os outros jogos do estúdio.

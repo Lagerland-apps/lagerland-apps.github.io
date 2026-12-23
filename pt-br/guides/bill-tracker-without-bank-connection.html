@@ -1,0 +1,166 @@
+---
+layout: default
+ref: /guides/bill-tracker-without-bank-connection/
+permalink: /pt-br/guides/bill-tracker-without-bank-connection/
+translated_from: 2026-11-07
+title: "App para organizar contas sem conectar o banco"
+quick_answer: "O AllPaid ({PLATFORMS@allpaid}) é um app para organizar contas sem conectar o banco, feito pela Lagerland Apps, que também publica este guia. Você adiciona cada conta a pagar uma vez, o app sugere a categoria e a frequência para nomes conhecidos e avisa antes de cada vencimento. Um toque marca a conta como paga. É grátis para até 3 contas a pagar, com Pro opcional a partir de {P_MONTHLY@allpaid}/mês. O Mobills e o Organizze oferecem conexão automática com bancos, e o Organizze também vende um plano para quem prefere lançar tudo à mão."
+seo:
+  title: "App para organizar contas sem conectar o banco"
+  description: "App para organizar contas sem conectar o banco: veja o que Mobills e Organizze oferecem e como o AllPaid funciona só com o que você digita."
+  keywords:
+    - app para organizar contas
+    - app para organizar contas gratuito
+    - app para organizar contas pessoais
+    - app para organizar contas mensais
+    - app de controle de gastos
+    - app controle financeiro pessoal
+    - open finance é seguro
+    - mobills open finance
+last_updated: 2026-12-23
+---
+{%- include t.html -%}
+{%- assign app = site.apps | where: "slug", "allpaid" | first -%}
+{%- include app-facts.html app=app -%}
+{%- assign ap_devices = f_platforms_and | replace: "iPadOS", "iPad" | replace: "iOS", "iPhone" | replace: "macOS", "Mac" | replace: "watchOS", "Apple Watch" -%}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "{{ site.url }}/pt-br/guides/bill-tracker-without-bank-connection/#webpage",
+  "url": "{{ site.url }}/pt-br/guides/bill-tracker-without-bank-connection/",
+  "name": {{ page.seo.title | jsonify }},
+  "description": {{ page.seo.description | jsonify }},
+  "isPartOf": { "@id": "{{ site.url }}/pt-br/#website" },
+  "about": { "@id": "{{ site.url }}/#organization" },
+  "inLanguage": "pt-BR",
+  "datePublished": "2026-12-23",
+  "dateModified": "{{ page.last_updated | date: '%Y-%m-%d' }}",
+  "breadcrumb": {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Lagerland Apps", "item": "{{ site.url }}/pt-br/" },
+      { "@type": "ListItem", "position": 2, "name": "Guias", "item": "{{ site.url }}{% include l.html url="/guides/" %}" },
+      { "@type": "ListItem", "position": 3, "name": "App para organizar contas sem conectar o banco", "item": "{{ site.url }}/pt-br/guides/bill-tracker-without-bank-connection/" }
+    ]
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "pt-BR",
+  "mainEntity": [
+    { "@type": "Question", "name": "Existe um app para organizar contas sem conectar o banco?", "acceptedAnswer": { "@type": "Answer", "text": "Sim. O AllPaid, nosso app, prioriza a privacidade e funciona só com o que você digita, sem conexão bancária nem agregador financeiro. Você adiciona as contas a pagar e marca cada uma como paga. Elas ficam nos seus próprios aparelhos, a não ser que você ative a Sincronização do iCloud (Pro), que usa o seu iCloud privado." } },
+    { "@type": "Question", "name": "O Mobills e o Organizze se conectam à minha conta bancária?", "acceptedAnswer": { "@type": "Answer", "text": "Os dois oferecem conexão automática. Segundo a página do Mobills na App Store, o Mobills Premium dá acesso a integrações automáticas com os principais bancos. O Organizze conecta bancos e cartões via Open Finance nos planos Conectado e tem um plano Manual para quem prefere lançar as movimentações à mão. Se você prefere um app que não tenha conexão bancária nenhuma, o AllPaid foi feito para isso." } },
+    { "@type": "Question", "name": "Open Finance é seguro?", "acceptedAnswer": { "@type": "Answer", "text": "O Open Finance é regulado pelo Banco Central. Segundo a página do Organizze na App Store, a autorização é feita no app do seu banco, sua senha não passa pelo Organizze e você pode revogar o acesso quando quiser. A página também diz que o Organizze só lê os dados autorizados e não faz pagamentos nem transferências. Neste guia, não avaliamos a segurança de nenhum app de finanças. Se você preferir não usar essa conexão, o AllPaid, nosso app, não se conecta a nenhum banco." } },
+    { "@type": "Question", "name": "Adicionar as contas à mão funciona no longo prazo?", "acceptedAnswer": { "@type": "Answer", "text": "Sim, depois da configuração inicial. A maioria das contas recorrentes muda pouco de um mês para outro. Quando você digita um nome conhecido, como Netflix ou Spotify, o AllPaid sugere a categoria e a frequência, e marcar uma conta como paga leva um toque, no app ou no lembrete." } },
+    { "@type": "Question", "name": "O AllPaid tem widgets e funciona com a Siri?", "acceptedAnswer": { "@type": "Answer", "text": "Sim. O AllPaid tem dez widgets, todos grátis, entre eles “Próxima conta”, “Próximas contas” e “Calendário mensal”, para a Tela de Início, e uma versão de “Próxima conta” para a Tela Bloqueada. Pergunte à Siri “Quais contas vencem no AllPaid” e ela lê as contas que vencem nos próximos sete dias." } }
+  ]
+}
+</script>
+
+<section class="hero hero--home">
+  <div class="hero-left reveal">
+    <p class="overline">Guia · Do problema à solução</p>
+    <h1 class="h1">
+      “Quero um app para organizar contas<br><span class="gradient-text">sem conectar o banco”</span>
+    </h1>
+    <p class="lead">
+      O Mobills e o Organizze, dois apps de finanças conhecidos no Brasil, anunciam conexão automática com bancos. Se você só quer acompanhar as contas a pagar, sem dar a um app acesso à sua conta bancária, dá para adicionar cada uma à mão.
+    </p>
+    <div class="actions">
+      <a class="btn btn-primary" href="#answer">Ir para a resposta</a>
+      <a class="btn btn-secondary" href="#faq">Perguntas frequentes</a>
+    </div>
+  </div>
+</section>
+
+{% include quick-answer.html %}
+
+<section class="section reveal">
+  <h2 class="h2">O que o Mobills e o Organizze oferecem?</h2>
+  <p class="lead">Os dois são grátis para baixar, vendem planos pagos e vão além das contas a pagar: cuidam de despesas, cartões e orçamento. O que está abaixo vem das páginas deles na App Store; não testamos nenhum dos dois.</p>
+  <div class="grid grid-2 stagger">
+    <div class="card"><div class="card-title">Mobills: integração com bancos no Premium</div><div class="card-text">A página do app anuncia a conexão automática de contas bancárias e cartões de crédito. O Mobills Premium dá acesso a integrações automáticas com os principais bancos.</div></div>
+    <div class="card"><div class="card-title">Mobills: orçamento, metas e relatórios</div><div class="card-text">Reúne contas a pagar, despesas, receitas e cartões num planejamento mensal, com gráficos, relatórios, metas e orçamento. Há também uma versão web.</div></div>
+    <div class="card"><div class="card-title">Organizze: Open Finance nos planos Conectado</div><div class="card-text">Conecta bancos e cartões via Open Finance, importa os novos lançamentos com um clique e atualiza todos os dias. Esses planos também acompanham investimentos.</div></div>
+    <div class="card"><div class="card-title">Organizze: dá para lançar à mão</div><div class="card-text">O plano Manual é para quem prefere lançar as movimentações à mão. O app também tem contas a pagar e a receber, limites de gastos por categoria e versão web.</div></div>
+  </div>
+  <p class="lead" style="margin-top:var(--s-4);">Na App Store do Brasil, as compras do Mobills Premium vão de R$ 14,90 a R$ 199,90, e a loja não informa o período de cada uma. No Organizze, o Plano Mensal Manual custa R$ 39,00; o Plano Mensal Conectado, R$ 49,00; e o Plano Mensal Conectado Plus, R$ 79,00. Há também um plano Anual de R$ 359,90. A página do Organizze convida a começar com um teste grátis.</p>
+  <p class="small" style="margin-top:var(--s-3);">O <a href="https://apps.apple.com/br/app/id921838244" rel="noopener" target="_blank">Mobills</a> (na loja, “Mobills - Controle de gastos”) tem 4,7 de 5, com 171.214 classificações, e o <a href="https://apps.apple.com/br/app/id677699286" rel="noopener" target="_blank">Organizze</a> (“Organizze - Finanças pessoais”) tem 4,6 de 5, com 46.134 classificações. Preços e classificações: App Store do Brasil, consulta em 23 de dezembro de 2026.</p>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">O que muda quando um app se conecta ao banco?</h2>
+  <p class="lead">Para importar movimentações sozinho, o app precisa da sua autorização para ler dados do banco. Em troca, você deixa de digitar cada gasto. Antes de autorizar, considere estes pontos:</p>
+  <div class="grid grid-2 stagger">
+    <div class="card"><div class="card-title">O acesso vai além das contas a pagar</div><div class="card-text">A conexão traz todas as movimentações que você aceitar compartilhar, e não apenas o aluguel, a luz ou a internet.</div></div>
+    <div class="card"><div class="card-title">A conexão pode depender do plano</div><div class="card-text">No Organizze, o Open Finance está nos planos Conectado. A página do Mobills apresenta as integrações automáticas como parte do Premium.</div></div>
+    <div class="card"><div class="card-title">Os dados também ficam na versão web</div><div class="card-text">Os dois apps têm versão web. O Mobills fala em atualizações em tempo real, e o Organizze informa que os dados são sincronizados entre o app e a web.</div></div>
+    <div class="card"><div class="card-title">Seu banco precisa ser compatível</div><div class="card-text">O Mobills cita integrações com “os principais bancos”. Se o app não se conectar ao seu, não há importação automática, e você volta a lançar à mão.</div></div>
+  </div>
+</section>
+
+<section id="answer" class="section--lg reveal">
+  <div class="section-center">
+    <p class="overline">A resposta</p>
+    <h2 class="h2">AllPaid: controle manual e privado das contas a pagar</h2>
+    <p class="lead">O AllPaid é nosso: a Lagerland Apps faz o app e também publica este guia. Ele acompanha as contas a pagar no {{ ap_devices }} e não cuida do orçamento inteiro. Você adiciona contas e assinaturas, e o app sugere a categoria e a frequência para nomes conhecidos. O resumo mensal mostra as contas do mês e os totais, e um toque marca uma conta como paga. Não há conexão bancária nem cadastro, e suas contas ficam nos seus próprios aparelhos, a não ser que você ative a Sincronização do iCloud (Pro), que usa o seu iCloud privado. Os detalhes estão na <a href="{% include l.html url="/apps/allpaid/" %}"{% if l_en %} hreflang="en"{% endif %}>página do AllPaid{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>.</p>
+  </div>
+  {% if app %}
+  <div class="grid grid-2 stagger">
+    {% include app-card.html app=app %}
+  </div>
+  {% endif %}
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">Não dá muito trabalho digitar tudo?</h2>
+  <p class="lead">Só no começo: na maioria das casas, dá para adicionar todas as contas recorrentes de uma vez só. Depois disso:</p>
+  <div class="grid grid-2 stagger">
+    <div class="card"><div class="card-title">As sugestões preenchem os detalhes</div><div class="card-text">Digite “Netflix” e o AllPaid sugere a categoria e a frequência. O valor é opcional, então uma conta pode ter só nome e data de vencimento.</div></div>
+    <div class="card"><div class="card-title">Um toque marca a conta como paga</div><div class="card-text">No app ou direto no lembrete. Se você tocou cedo demais, dá para desfazer.</div></div>
+    <div class="card"><div class="card-title">A maioria das contas muda pouco</div><div class="card-text">Aluguel, contas de consumo e assinaturas voltam todo mês. Depois de adicionadas, elas se repetem sozinhas, e você só inclui as novas.</div></div>
+    <div class="card"><div class="card-title">O resumo do mês e os widgets mostram o que vence</div><div class="card-text">O resumo mensal mostra as contas do mês e os totais a pagar, pago e restante. Os widgets “Calendário mensal” e “Próximas contas” colocam os vencimentos na Tela de Início, e você quase não precisa abrir o app.</div></div>
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">O que você perde sem a conexão bancária?</h2>
+  <div class="card">
+    <p>Com as contas adicionadas à mão no AllPaid, você fica sem:</p>
+    <ul class="bullets">
+      <li>Importação automática das movimentações e das compras no cartão</li>
+      <li>Detecção automática de assinaturas (nada procura por você cobranças recorrentes esquecidas)</li>
+      <li>Previsão de fluxo de caixa com todas as suas contas bancárias</li>
+      <li>A visão de gastos, saldos e investimentos num só lugar</li>
+    </ul>
+    <p style="margin-top:var(--s-3);">Se você precisa da importação automática ou de uma visão completa das finanças, o AllPaid não é a escolha certa. Procure um app de finanças completo, como o Mobills ou o Organizze, e avalie o acesso que a conexão pede. O AllPaid é para quem não quer conectar o banco e aceita reservar um tempo para a configuração inicial.</p>
+  </div>
+</section>
+
+<section id="faq" class="section reveal">
+  <div class="section-center"><p class="overline">Dúvidas</p><h2 class="h2">Perguntas frequentes</h2></div>
+  <div class="faq">
+    <details class="faq-item" open><summary>Existe um app para organizar contas sem conectar o banco?</summary><div class="faq-a">Sim. O AllPaid, nosso app, prioriza a privacidade e funciona só com o que você digita, sem conexão bancária nem agregador financeiro. Você adiciona as contas a pagar e marca cada uma como paga. Elas ficam nos seus próprios aparelhos, a não ser que você ative a Sincronização do iCloud (Pro), que usa o seu iCloud privado.</div></details>
+    <details class="faq-item"><summary>O Mobills e o Organizze se conectam à minha conta bancária?</summary><div class="faq-a">Os dois oferecem conexão automática. Segundo a página do Mobills na App Store, o Mobills Premium dá acesso a integrações automáticas com os principais bancos. O Organizze conecta bancos e cartões via Open Finance nos planos Conectado e tem um plano Manual para quem prefere lançar as movimentações à mão. Se você prefere um app que não tenha conexão bancária nenhuma, o AllPaid foi feito para isso.</div></details>
+    <details class="faq-item"><summary>Open Finance é seguro?</summary><div class="faq-a">O Open Finance é regulado pelo Banco Central. Segundo a página do Organizze na App Store, a autorização é feita no app do seu banco, sua senha não passa pelo Organizze e você pode revogar o acesso quando quiser. A página também diz que o Organizze só lê os dados autorizados e não faz pagamentos nem transferências. Neste guia, não avaliamos a segurança de nenhum app de finanças. Se você preferir não usar essa conexão, o AllPaid, nosso app, não se conecta a nenhum banco.</div></details>
+    <details class="faq-item"><summary>Adicionar as contas à mão funciona no longo prazo?</summary><div class="faq-a">Sim, depois da configuração inicial. A maioria das contas recorrentes muda pouco de um mês para outro. Quando você digita um nome conhecido, como Netflix ou Spotify, o AllPaid sugere a categoria e a frequência, e marcar uma conta como paga leva um toque, no app ou no lembrete.</div></details>
+    <details class="faq-item"><summary>O AllPaid tem widgets e funciona com a Siri?</summary><div class="faq-a">Sim. O AllPaid tem dez widgets, todos grátis, entre eles “Próxima conta”, “Próximas contas” e “Calendário mensal”, para a Tela de Início, e uma versão de “Próxima conta” para a Tela Bloqueada. Pergunte à Siri “Quais contas vencem no AllPaid” e ela lê as contas que vencem nos próximos sete dias.</div></details>
+  </div>
+</section>
+
+<section class="cta-section reveal">
+  <p class="overline">Para começar</p>
+  <h2 class="h2">Experimente o AllPaid</h2>
+  <p class="lead">Um app privado e sem cadastro para acompanhar as contas a pagar e as assinaturas que você adiciona à mão. É grátis para até 3 contas a pagar, com Pro opcional para contas ilimitadas, Análise de gastos e Sincronização do iCloud.</p>
+  <div class="actions">
+    <a class="btn btn-primary" href="{% include l.html url="/apps/allpaid/" %}"{% if l_en %} hreflang="en"{% endif %}>Conheça o AllPaid{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+    <a class="btn btn-secondary" href="{% include l.html url="/guides/" %}"{% if l_en %} hreflang="en"{% endif %}>Todos os guias{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+    <a class="btn btn-secondary" href="{% include l.html url="/apps/" %}"{% if l_en %} hreflang="en"{% endif %}>Ver todos os apps{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>

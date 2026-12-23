@@ -1,0 +1,147 @@
+---
+layout: default
+ref: /for/shift-workers/
+permalink: /pt-br/for/shift-workers/
+translated_from: 2026-11-19
+title: "Rotina de quem trabalha à noite: apps de iPhone para o trabalho em turnos"
+quick_answer: "Para organizar a rotina de quem trabalha à noite ou em turnos no iPhone, comece pelo AfterShift: ele mede o sono do fim de um turno ao começo do próximo, com os cochilos incluídos, preenche sua escala com 8 semanas de antecedência a partir de um ciclo que se repete e ajusta o limite de cafeína e os lembretes de cochilo ao próximo turno. Acrescente o Observa para ter uma pontuação de prontidão diária feita com o sono, a variabilidade da frequência cardíaca (VFC) e a frequência cardíaca em repouso do app Saúde; o Taskful Day, um planner diário que passa para hoje as tarefas não concluídas; e o AllPaid, que lembra das contas a pagar sem login no banco. Nenhum dos quatro exige cadastro, e nenhum envia seus dados para a Lagerland Apps."
+seo:
+  title: "Rotina de quem trabalha à noite: apps para iPhone"
+  description: "Rotina de quem trabalha à noite ou em turnos: apps de iPhone que medem o sono de um turno ao outro, calculam sua prontidão diária e não exigem cadastro."
+  keywords:
+    - rotina de quem trabalha à noite
+    - sono de quem trabalha à noite
+    - trabalho noturno saúde
+    - app para enfermeiros
+    - trabalho em turnos
+last_updated: 2026-12-23
+---
+{%- include t.html -%}
+{%- assign shift_apps_slugs = "aftershift,observa,taskful-day,allpaid" | split: "," -%}
+{%- assign shift_apps = '' | split: '' -%}
+{%- for slug in shift_apps_slugs -%}
+  {%- assign match = site.apps | where: "slug", slug | first -%}
+  {%- if match and match.status == "live" -%}{%- assign shift_apps = shift_apps | push: match -%}{%- endif -%}
+{%- endfor -%}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "{{ site.url }}/pt-br/for/shift-workers/#webpage",
+  "url": "{{ site.url }}/pt-br/for/shift-workers/",
+  "name": {{ page.seo.title | jsonify }},
+  "description": {{ page.seo.description | jsonify }},
+  "isPartOf": { "@id": "{{ site.url }}/pt-br/#website" },
+  "about": { "@id": "{{ site.url }}/#organization" },
+  "inLanguage": "pt-BR",
+  "datePublished": "2026-12-23",
+  "dateModified": "{{ page.last_updated | date: '%Y-%m-%d' }}",
+  "audience": {
+    "@type": "PeopleAudience",
+    "audienceType": "Quem trabalha em turnos, profissionais de enfermagem, socorristas, bombeiros e qualquer pessoa com turnos rotativos"
+  },
+  "breadcrumb": {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Lagerland Apps", "item": "{{ site.url }}/pt-br/" },
+      { "@type": "ListItem", "position": 2, "name": "Para quem trabalha em turnos", "item": "{{ site.url }}/pt-br/for/shift-workers/" }
+    ]
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "pt-BR",
+  "mainEntity": [
+    { "@type": "Question", "name": "Qual é o melhor app de sono no iPhone para quem trabalha em turnos?", "acceptedAnswer": { "@type": "Answer", "text": "O AfterShift é o que criamos para isso. A maioria dos apps de sono conta o seu dia de meia-noite a meia-noite, o que divide em dois o sono de quem trabalha à noite. O AfterShift mede o sono do fim de um turno ao começo do próximo, conta os cochilos dentro dessa janela e ajusta o limite de cafeína e os lembretes de cochilo ao próximo turno. A escala, a importação do sono e os lembretes são grátis; a prontidão, a Pontuação de sono, a Pontuação de recuperação por turnos e as Tendências fazem parte do AfterShift Premium." } },
+    { "@type": "Question", "name": "Sou da enfermagem e trabalho à noite: como acompanho minha recuperação?", "acceptedAnswer": { "@type": "Answer", "text": "Mantenha sua escala no AfterShift e deixe o sono ser importado do app Saúde, com os cochilos incluídos. Registre lá também a cafeína e os cochilos extras. Depois, adicione o Observa se quiser uma leitura diária do seu corpo: ele calcula a prontidão a partir do sono, da VFC (SDNN), da frequência cardíaca em repouso e da carga de treino, em relação à sua própria linha de base, e “Por que esta pontuação?” mostra o que mexeu nela. Você precisa de um Apple Watch ou de um app de sono que salve o sono no app Saúde." } },
+    { "@type": "Question", "name": "Esses apps são grátis?", "acceptedAnswer": { "@type": "Answer", "text": "Os quatro podem ser baixados de graça, e cada um tem uma versão grátis que você pode continuar usando. No AfterShift, a escala, a importação do sono e os lembretes ajustados aos turnos são grátis, e o Premium acrescenta as pontuações de recuperação e as Tendências. No Observa, a prontidão diária, a Pontuação de sono e a leitura do estresse são grátis, e o Premium acrescenta as tendências de longo prazo, a Idade funcional, o histórico de ECG e a análise dos treinos. O Taskful Day é grátis para até 50 tarefas no total, e o AllPaid, para até 3 contas a pagar. Nenhum dos quatro exige cadastro." } },
+    { "@type": "Question", "name": "Os apps continuam funcionando se minha escala mudar?", "acceptedAnswer": { "@type": "Answer", "text": "Sim. No AfterShift você escolhe um de sete ciclos prontos, como 4x4 ou Panamá (2-2-3), ou monta seu próprio ciclo de até 28 dias, e o app preenche a escala com 8 semanas de antecedência. Você dá nome aos seus tipos de turno e de folga, então cabem turnos longos, turnos da noite e plantões. Toque e segure um turno para estender, mover ou trocar quando a escala mudar. O Taskful Day planeja um dia por vez, e as tarefas que você não concluiu passam para hoje na próxima vez que você abrir o app." } },
+    { "@type": "Question", "name": "Esses apps funcionam com o Apple Watch?", "acceptedAnswer": { "@type": "Answer", "text": "O Observa e o AfterShift leem os dados do app Saúde, então o que o seu Apple Watch registra lá chega até eles sem nenhum emparelhamento extra. O AfterShift lê o seu sono. O Observa lê sono, frequência cardíaca, VFC (SDNN) e treinos, e também tem um app próprio para Apple Watch, com a prontidão e a recomendação de treino. O Taskful Day também tem um app para Apple Watch, que funciona junto com o do iPhone. O AfterShift e o AllPaid não têm app para Apple Watch." } }
+  ]
+}
+</script>
+
+<section class="hero hero--home">
+  <div class="hero-left reveal">
+    <p class="overline">Enfermagem · socorristas · bombeiros · turnos rotativos</p>
+    <h1 class="h1">Rotina de quem trabalha à noite:<br><span class="gradient-text">apps de iPhone para o trabalho em turnos.</span></h1>
+    <p class="lead">
+      A maioria dos apps de sono avalia você como se o seu trabalho fosse em horário comercial. Se os seus turnos são rotativos, se você trabalha à noite ou dorme em pedaços, eles contam o sono na janela errada e cobram metas que não cabem na sua semana. O AfterShift parte da sua escala, e outros três apps completam o conjunto.
+    </p>
+    <div class="actions">
+      <a class="btn btn-primary" href="#stack">Ver os apps</a>
+      <a class="btn btn-secondary" href="#faq">Perguntas frequentes</a>
+    </div>
+  </div>
+</section>
+
+{% include quick-answer.html %}
+
+<section class="section reveal">
+  <h2 class="h2">Qual é o problema da maioria dos apps de sono para quem trabalha em turnos?</h2>
+  <p class="lead">Eles partem do princípio de que o sono acontece uma vez por dia, à noite, em um bloco só, e contam esse sono de meia-noite a meia-noite. Você cochila antes de um turno da noite, dorme em duas partes depois dele, e o seu “dia” começa quando o último turno termina. Um app feito para o horário comercial divide esse sono entre duas datas, e um único sono bom pode parecer duas noites curtas.</p>
+  <p class="lead">O AfterShift mede a janela entre os seus turnos, e os outros três apps cuidam do que escapa quando seus horários mudam: ler sua recuperação, planejar as horas fora da cama e lembrar das contas a pagar.</p>
+</section>
+
+<section id="stack" class="section--lg reveal">
+  <div class="section-center">
+    <p class="overline">Os apps</p>
+    <h2 class="h2">Quatro apps que funcionam juntos e respeitam sua privacidade</h2>
+    <p class="lead">Use os quatro juntos ou cada um separadamente. Todos são da Lagerland Apps, um estúdio de uma só pessoa na Finlândia que coloca a privacidade em primeiro lugar. Nenhum pede que você crie uma conta, e nenhum envia seus dados para nós.</p>
+  </div>
+  <div class="grid grid-2 stagger">
+    {%- for app in shift_apps -%}{% include app-card.html app=app %}{%- endfor -%}
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">Como esses apps se completam na rotina de turnos?</h2>
+  <div class="grid grid-2 stagger">
+    <div class="card">
+      <div class="card-title">1. AfterShift: a escala</div>
+      <div class="card-text">Configure seu ciclo uma vez e o AfterShift preenche a escala com 8 semanas de antecedência. Dê nome a quantos tipos de turno e de folga o seu trabalho usar, incluindo turnos longos de dia e de noite. O sono é importado do app Saúde, com os cochilos marcados como cochilos, e os lembretes de relaxamento, limite de cafeína e cochilo se ajustam ao próximo turno. O Premium acrescenta a prontidão para o próximo turno, a Pontuação de sono e a Pontuação de recuperação por turnos. Se você ainda procura onde anotar a escala, veja o nosso <a href="/pt-br/guides/app-escala-de-trabalho/">guia de apps de escala de trabalho</a>.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">2. Observa: a leitura dos dados</div>
+      <div class="card-text">O Observa lê o sono, a VFC (SDNN), a frequência cardíaca em repouso e os treinos que o seu Apple Watch salva no app Saúde e transforma tudo em uma pontuação de prontidão diária, uma Pontuação de sono e uma leitura do estresse, com a prontidão e o estresse medidos em relação à sua própria linha de base. Toque em “Por que esta pontuação?” para ver o que mexeu na sua prontidão. As pontuações diárias são grátis.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">3. Taskful Day: o planejamento</div>
+      <div class="card-text">O Taskful Day planeja um dia por vez e não presume a que horas esse dia começa. As tarefas que não deu tempo de fazer antes de uma sequência de noites passam para hoje quando você abre o app, então a lista nunca vira uma pilha vermelha de atrasos. Adicione uma tarefa digitando uma frase, falando ou pedindo à Siri.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">4. AllPaid: as contas a pagar</div>
+      <div class="card-text">Quando o horário do seu sono muda toda semana, é fácil perder um vencimento. Adicione uma vez o aluguel, as contas de consumo e as assinaturas, e o AllPaid avisa antes de cada vencimento e passa a conta para a próxima data quando você marca o pagamento. Ele nunca pede o login do seu banco e é grátis para até 3 contas a pagar.</div>
+    </div>
+  </div>
+  <p class="small" style="margin-top:var(--s-3);">Isto não é aconselhamento médico.</p>
+</section>
+
+<section id="faq" class="section reveal">
+  <div class="section-center">
+    <p class="overline">Dúvidas</p>
+    <h2 class="h2">Perguntas frequentes</h2>
+  </div>
+  <div class="faq">
+    <details class="faq-item" open><summary>Qual é o melhor app de sono no iPhone para quem trabalha em turnos?</summary><div class="faq-a">O AfterShift é o que criamos para isso. A maioria dos apps de sono conta o seu dia de meia-noite a meia-noite, o que divide em dois o sono de quem trabalha à noite. O AfterShift mede o sono do fim de um turno ao começo do próximo, conta os cochilos dentro dessa janela e ajusta o limite de cafeína e os lembretes de cochilo ao próximo turno. A escala, a importação do sono e os lembretes são grátis; a prontidão, a Pontuação de sono, a Pontuação de recuperação por turnos e as Tendências fazem parte do AfterShift Premium.</div></details>
+    <details class="faq-item"><summary>Sou da enfermagem e trabalho à noite: como acompanho minha recuperação?</summary><div class="faq-a">Mantenha sua escala no AfterShift e deixe o sono ser importado do app Saúde, com os cochilos incluídos. Registre lá também a cafeína e os cochilos extras. Depois, adicione o Observa se quiser uma leitura diária do seu corpo: ele calcula a prontidão a partir do sono, da VFC (SDNN), da frequência cardíaca em repouso e da carga de treino, em relação à sua própria linha de base, e “Por que esta pontuação?” mostra o que mexeu nela. Você precisa de um Apple Watch ou de um app de sono que salve o sono no app Saúde.</div></details>
+    <details class="faq-item"><summary>Esses apps são grátis?</summary><div class="faq-a">Os quatro podem ser baixados de graça, e cada um tem uma versão grátis que você pode continuar usando. No AfterShift, a escala, a importação do sono e os lembretes ajustados aos turnos são grátis, e o Premium acrescenta as pontuações de recuperação e as Tendências. No Observa, a prontidão diária, a Pontuação de sono e a leitura do estresse são grátis, e o Premium acrescenta as tendências de longo prazo, a Idade funcional, o histórico de ECG e a análise dos treinos. O Taskful Day é grátis para até 50 tarefas no total, e o AllPaid, para até 3 contas a pagar. Nenhum dos quatro exige cadastro.</div></details>
+    <details class="faq-item"><summary>Os apps continuam funcionando se minha escala mudar?</summary><div class="faq-a">Sim. No AfterShift você escolhe um de sete ciclos prontos, como 4x4 ou Panamá (2-2-3), ou monta seu próprio ciclo de até 28 dias, e o app preenche a escala com 8 semanas de antecedência. Você dá nome aos seus tipos de turno e de folga, então cabem turnos longos, turnos da noite e plantões. Toque e segure um turno para estender, mover ou trocar quando a escala mudar. O Taskful Day planeja um dia por vez, e as tarefas que você não concluiu passam para hoje na próxima vez que você abrir o app.</div></details>
+    <details class="faq-item"><summary>Esses apps funcionam com o Apple Watch?</summary><div class="faq-a">O Observa e o AfterShift leem os dados do app Saúde, então o que o seu Apple Watch registra lá chega até eles sem nenhum emparelhamento extra. O AfterShift lê o seu sono. O Observa lê sono, frequência cardíaca, VFC (SDNN) e treinos, e também tem um app próprio para Apple Watch, com a prontidão e a recomendação de treino. O Taskful Day também tem um app para Apple Watch, que funciona junto com o do iPhone. O AfterShift e o AllPaid não têm app para Apple Watch.</div></details>
+  </div>
+</section>
+
+<section class="cta-section reveal">
+  <p class="overline">Vamos começar?</p>
+  <h2 class="h2">Comece pelo AfterShift</h2>
+  <p class="lead">Configure seu ciclo uma vez e o AfterShift preenche as próximas 8 semanas. Adicione os outros apps quando quiser.</p>
+  <div class="actions">
+    <a class="btn btn-primary" href="{% include l.html url="/apps/aftershift/" %}"{% if l_en %} hreflang="en"{% endif %}>Conheça o AfterShift{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+    <a class="btn btn-secondary" href="{% include l.html url="/apps/" %}"{% if l_en %} hreflang="en"{% endif %}>Ver todos os apps{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>

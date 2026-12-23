@@ -1394,7 +1394,8 @@
     "fr": "/fr/for/",
     "it": "/it/for/",
     "nl": "/nl/for/",
-    "pt": "/pt/for/"
+    "pt": "/pt/for/",
+    "pt-br": "/pt-br/for/"
   },
   "/for/apple-health-power-users/": {
     "de": "/de/for/apple-health-power-users/",
@@ -1403,7 +1404,8 @@
     "fr": "/fr/for/apple-health-power-users/",
     "it": "/it/for/apple-health-power-users/",
     "nl": "/nl/for/apple-health-power-users/",
-    "pt": "/pt/for/apple-health-power-users/"
+    "pt": "/pt/for/apple-health-power-users/",
+    "pt-br": "/pt-br/for/apple-health-power-users/"
   },
   "/for/calm-productivity/": {
     "de": "/de/for/calm-productivity/",
@@ -1412,7 +1414,8 @@
     "fr": "/fr/for/calm-productivity/",
     "it": "/it/for/calm-productivity/",
     "nl": "/nl/for/calm-productivity/",
-    "pt": "/pt/for/calm-productivity/"
+    "pt": "/pt/for/calm-productivity/",
+    "pt-br": "/pt-br/for/calm-productivity/"
   },
   "/for/offline-games/": {
     "de": "/de/for/offline-games/",
@@ -1421,7 +1424,8 @@
     "fr": "/fr/for/offline-games/",
     "it": "/it/for/offline-games/",
     "nl": "/nl/for/offline-games/",
-    "pt": "/pt/for/offline-games/"
+    "pt": "/pt/for/offline-games/",
+    "pt-br": "/pt-br/for/offline-games/"
   },
   "/for/shift-workers/": {
     "de": "/de/for/shift-workers/",
@@ -1430,7 +1434,8 @@
     "fr": "/fr/for/shift-workers/",
     "it": "/it/for/shift-workers/",
     "nl": "/nl/for/shift-workers/",
-    "pt": "/pt/for/shift-workers/"
+    "pt": "/pt/for/shift-workers/",
+    "pt-br": "/pt-br/for/shift-workers/"
   },
   "/guides/": {
     "de": "/de/guides/",
@@ -1439,7 +1444,8 @@
     "fr": "/fr/guides/",
     "it": "/it/guides/",
     "nl": "/nl/guides/",
-    "pt": "/pt/guides/"
+    "pt": "/pt/guides/",
+    "pt-br": "/pt-br/guides/"
   },
   "/guides/best-chess-apps-iphone/": {
     "de": "/de/guides/best-chess-apps-iphone/",
@@ -1448,7 +1454,8 @@
     "fr": "/fr/guides/best-chess-apps-iphone/",
     "it": "/it/guides/best-chess-apps-iphone/",
     "nl": "/nl/guides/best-chess-apps-iphone/",
-    "pt": "/pt/guides/best-chess-apps-iphone/"
+    "pt": "/pt/guides/best-chess-apps-iphone/",
+    "pt-br": "/pt-br/guides/best-chess-apps-iphone/"
   },
   "/guides/best-logic-puzzle-games-iphone/": {
     "de": "/de/guides/best-logic-puzzle-games-iphone/",
@@ -1457,7 +1464,8 @@
     "fr": "/fr/guides/best-logic-puzzle-games-iphone/",
     "it": "/it/guides/best-logic-puzzle-games-iphone/",
     "nl": "/nl/guides/best-logic-puzzle-games-iphone/",
-    "pt": "/pt/guides/best-logic-puzzle-games-iphone/"
+    "pt": "/pt/guides/best-logic-puzzle-games-iphone/",
+    "pt-br": "/pt-br/guides/best-logic-puzzle-games-iphone/"
   },
   "/guides/best-shogi-apps-iphone/": {
     "de": "/de/guides/best-shogi-apps-iphone/",
@@ -1466,7 +1474,8 @@
     "fr": "/fr/guides/best-shogi-apps-iphone/",
     "it": "/it/guides/best-shogi-apps-iphone/",
     "nl": "/nl/guides/best-shogi-apps-iphone/",
-    "pt": "/pt/guides/best-shogi-apps-iphone/"
+    "pt": "/pt/guides/best-shogi-apps-iphone/",
+    "pt-br": "/pt-br/guides/best-shogi-apps-iphone/"
   },
   "/guides/best-xiangqi-apps-iphone/": {
     "de": "/de/guides/best-xiangqi-apps-iphone/",
@@ -1475,7 +1484,8 @@
     "fr": "/fr/guides/best-xiangqi-apps-iphone/",
     "it": "/it/guides/best-xiangqi-apps-iphone/",
     "nl": "/nl/guides/best-xiangqi-apps-iphone/",
-    "pt": "/pt/guides/best-xiangqi-apps-iphone/"
+    "pt": "/pt/guides/best-xiangqi-apps-iphone/",
+    "pt-br": "/pt-br/guides/best-xiangqi-apps-iphone/"
   },
   "/guides/bill-tracker-without-bank-connection/": {
     "de": "/de/guides/bill-tracker-without-bank-connection/",
@@ -1484,7 +1494,8 @@
     "fr": "/fr/guides/bill-tracker-without-bank-connection/",
     "it": "/it/guides/bill-tracker-without-bank-connection/",
     "nl": "/nl/guides/bill-tracker-without-bank-connection/",
-    "pt": "/pt/guides/bill-tracker-without-bank-connection/"
+    "pt": "/pt/guides/bill-tracker-without-bank-connection/",
+    "pt-br": "/pt-br/guides/bill-tracker-without-bank-connection/"
   },
   "/guides/workout-app-without-subscription/": {
     "de": "/de/guides/workout-app-without-subscription/",
@@ -1493,7 +1504,8 @@
     "fr": "/fr/guides/workout-app-without-subscription/",
     "it": "/it/guides/workout-app-without-subscription/",
     "nl": "/nl/guides/workout-app-without-subscription/",
-    "pt": "/pt/guides/workout-app-without-subscription/"
+    "pt": "/pt/guides/workout-app-without-subscription/",
+    "pt-br": "/pt-br/guides/workout-app-without-subscription/"
   },
   "/journal/": {
     "de": "/de/journal/",

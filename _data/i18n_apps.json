@@ -11215,7 +11215,7 @@
      "q": "O AfterShift ajuda no transtorno do trabalho em turnos (SWSD)?"
     },
     {
-     "a": "Qualquer padrão que você consiga configurar como um ciclo que se repete ou adicionar à mão. Uma escala 12x36, por exemplo, pode entrar como um ciclo próprio de 2 dias: um turno de 12 horas e uma folga. Os modelos prontos são Três turnos, 4x4, 4x3, 2 dias / 2 noites, Panamá (2-2-3), Noites fixas e Dias fixos. Você também pode montar seu próprio ciclo de 1 a 28 dias, longo o bastante para um DuPont completo (4 noites / 3 folgas / 3 dias / 1 folga / 3 noites / 3 folgas / 4 dias / 7 folgas). O AfterShift preenche as próximas 8 semanas e continua completando. Os tipos de turno aceitam seus próprios nomes e horários, então turnos de 12 horas de dia e de noite e turnos intermediários também cabem. A importação do calendário também pode detectar turnos no calendário do trabalho: a versão grátis lê 1 calendário, para os próximos 14 dias; o Premium sincroniza vários calendários automaticamente quando você abre o app.",
+     "a": "Qualquer padrão que você consiga configurar como um ciclo que se repete ou adicionar à mão. Uma escala 12x36, por exemplo, pode entrar como um ciclo próprio de 2 dias: um turno de 12 horas e uma folga. Os modelos prontos são Três turnos, 4x4, 4x3, 2 dias / 2 noites, Panamá (2-2-3), Noites fixas e Dias fixos. Você também pode montar seu próprio ciclo de 1 a 28 dias, longo o bastante para um DuPont completo (4 noites / 3 folgas / 3 dias / 1 folga / 3 noites / 3 folgas / 4 dias / 7 folgas). O AfterShift preenche as próximas 8 semanas e continua completando. Os tipos de turno aceitam seus próprios nomes e horários, então turnos de 12 horas de dia e de noite e turnos intermediários também cabem. A importação do calendário também pode detectar turnos no calendário do trabalho: a versão grátis lê 1 calendário, para os próximos 14 dias; o Premium sincroniza vários calendários automaticamente quando você abre o app. Se você precisa somar o que tem a receber ou trocar plantões com a equipe, veja <a href=\"/pt-br/guides/app-escala-de-trabalho/\">o guia de apps de escala de trabalho</a>.",
      "q": "Quais escalas o AfterShift aceita? Funciona com 12x36?"
     },
     {
@@ -11292,7 +11292,7 @@
      "q": "O AllPaid preenche as contas automaticamente?"
     },
     {
-     "a": "O Rocket Money se conecta ao seu banco, detecta assinaturas no histórico de transações e oferece um serviço pago de negociação que fica com uma porcentagem da economia que conseguir. O AllPaid não faz nada disso. Quem adiciona as contas é você, nada sai do seu aparelho a não ser que você ative a Sincronização do iCloud, e o AllPaid é grátis para 3 contas, com opção vitalícia de pagamento único para o Pro. Se a detecção automática pelas transações pesa mais para você do que a privacidade, o Rocket Money atende melhor. Se você prefere não entregar o login do banco a um app de terceiros, o AllPaid é a melhor escolha. A <a href=\"/alternatives/rocket-money/\" hreflang=\"en\">comparação completa com o Rocket Money</a> (em inglês) analisa ponto por ponto.",
+     "a": "O Rocket Money se conecta ao seu banco, detecta assinaturas no histórico de transações e oferece um serviço pago de negociação que fica com uma porcentagem da economia que conseguir. O AllPaid não faz nada disso. Quem adiciona as contas é você, nada sai do seu aparelho a não ser que você ative a Sincronização do iCloud, e o AllPaid é grátis para 3 contas, com opção vitalícia de pagamento único para o Pro. Se a detecção automática pelas transações pesa mais para você do que a privacidade, o Rocket Money atende melhor. Se você prefere não entregar o login do banco a um app de terceiros, o AllPaid é a melhor escolha. A <a href=\"/alternatives/rocket-money/\" hreflang=\"en\">comparação completa com o Rocket Money</a> (em inglês) analisa ponto por ponto. O Rocket Money não está na App Store do Brasil; nosso guia de <a href=\"/pt-br/guides/bill-tracker-without-bank-connection/\">apps para organizar contas sem conectar o banco</a> compara o AllPaid com o Mobills e o Organizze.",
      "q": "Qual é a diferença entre o AllPaid e o Rocket Money?"
     },
     {
@@ -11726,7 +11726,7 @@
      "q": "O que é o EarnLock?"
     },
     {
-     "a": "Esses apps colocam uma pausa, um cronômetro ou um toque entre você e o app. O EarnLock coloca ali uma meta diária de atividade, medida pelo app Saúde da Apple: na metade do caminho, alguns dos seus apps abrem por cerca de uma hora, uma vez por dia, e a meta completa abre todos até a meia-noite. Ele também começa com uma semana sombra, que não bloqueia nada e conta quantas vezes você teria perdido o acesso, para o primeiro bloqueio de verdade combinar com o seu hábito. Não precisa de conta, bloquear um app é grátis para sempre e o Premium pode ser mensal, anual ou uma compra única de {P_LIFETIME}.",
+     "a": "Esses apps colocam uma pausa, um cronômetro ou um toque entre você e o app. O EarnLock coloca ali uma meta diária de atividade, medida pelo app Saúde da Apple: na metade do caminho, alguns dos seus apps abrem por cerca de uma hora, uma vez por dia, e a meta completa abre todos até a meia-noite. Ele também começa com uma semana sombra, que não bloqueia nada e conta quantas vezes você teria perdido o acesso, para o primeiro bloqueio de verdade combinar com o seu hábito. Não precisa de conta, bloquear um app é grátis para sempre e o Premium pode ser mensal, anual ou uma compra única de {P_LIFETIME}. O guia sobre <a href=\"/pt-br/guides/limitar-tempo-de-uso-iphone/\">como limitar o tempo de uso no iPhone</a> mostra o que o próprio iPhone já faz e compara esses apps um a um.",
      "q": "Qual é a diferença entre o EarnLock e o Opal, o one sec, o ScreenZen ou o Forest?"
     },
     {
@@ -11929,7 +11929,7 @@
      "q": "O que é o LiftLog?"
     },
     {
-     "a": "Não há assinatura. O LiftLog é grátis por 7 dias, sem cartão. Depois, é uma compra única no nível que você escolher: {P_IAP:Minimum} (Justo), {P_IAP:Suggested} (Bom), {P_IAP:Supporter} (Generoso) ou {P_IAP:Patron} (Mecenas). Todos os níveis desbloqueiam o mesmo app, nada é renovado, as atualizações futuras estão incluídas e o Compartilhamento Familiar fica ativado, então uma compra cobre seu grupo familiar.",
+     "a": "Não há assinatura. O LiftLog é grátis por 7 dias, sem cartão. Depois, é uma compra única no nível que você escolher: {P_IAP:Minimum} (Justo), {P_IAP:Suggested} (Bom), {P_IAP:Supporter} (Generoso) ou {P_IAP:Patron} (Mecenas). Todos os níveis desbloqueiam o mesmo app, nada é renovado, as atualizações futuras estão incluídas e o Compartilhamento Familiar fica ativado, então uma compra cobre seu grupo familiar. Para comparar com os preços do Hevy, do Strong e do Fitbod na App Store do Brasil, veja <a href=\"/pt-br/guides/workout-app-without-subscription/\">o guia de apps de treino sem mensalidade</a>.",
      "q": "Quanto custa o LiftLog? Tem assinatura?"
     },
     {
@@ -12185,11 +12185,11 @@
      "q": "Qual é a diferença entre o Observa e outros apps de saúde?"
     },
     {
-     "a": "A prontidão é uma pontuação de até 100, calculada todos os dias a partir de sono (35%), VFC (25%), frequência cardíaca de repouso (25%) e carga de treino (15%). Uma leitura incomum de frequência respiratória ou de oxigênio no sangue só pode baixar a nota. A classificação é Pronto, Moderado ou Baixo, e até haver cerca de cinco noites de dados aparece “Construindo sua linha de base” enquanto o Observa aprende o que é normal para você. “Por que esta pontuação?” mostra quais sinais mais pesaram.",
+     "a": "A prontidão é uma pontuação de até 100, calculada todos os dias a partir de sono (35%), VFC (25%), frequência cardíaca em repouso (25%) e carga de treino (15%). Uma leitura incomum de frequência respiratória ou de oxigênio no sangue só pode baixar a nota. A classificação é Pronto, Moderado ou Baixo, e até haver cerca de cinco noites de dados aparece “Construindo sua linha de base” enquanto o Observa aprende o que é normal para você. “Por que esta pontuação?” mostra quais sinais mais pesaram.",
      "q": "Como funciona a pontuação de prontidão?"
     },
     {
-     "a": "Sim, de duas formas. Ele lê o que o Apple Watch salva no app Saúde, como fases do sono, frequência cardíaca, VFC, frequência cardíaca de repouso, oxigênio no sangue e treinos. E tem um app próprio para Apple Watch, no watchOS 10 ou posterior, com prontidão, recomendação de treino, “Por que esta pontuação?”, check-in matinal, registro de água e gravação de treinos, além de complicações para o mostrador. O app do Watch funciona sozinho.",
+     "a": "Sim, de duas formas. Ele lê o que o Apple Watch salva no app Saúde, como fases do sono, frequência cardíaca, VFC, frequência cardíaca em repouso, oxigênio no sangue e treinos. E tem um app próprio para Apple Watch, no watchOS 10 ou posterior, com prontidão, recomendação de treino, “Por que esta pontuação?”, check-in matinal, registro de água e gravação de treinos, além de complicações para o mostrador. O app do Watch funciona sozinho.",
      "q": "O Observa funciona com o Apple Watch?"
     },
     {
@@ -12229,7 +12229,7 @@
      "q": "O Observa sincroniza entre dispositivos ou exporta meus dados?"
     },
     {
-     "a": "Tudo vem do app Saúde. Sono: duração, eficiência, despertares, consistência, fases, frequência cardíaca durante a noite e sua queda, e dívida de sono em relação à sua meta. Recuperação: prontidão, VFC (SDNN), frequência cardíaca de repouso e estresse. Coração: frequência cardíaca ao caminhar, VO2 máximo, zonas de frequência cardíaca e recuperação e registros de ECG. Atividade e treinos: passos, minutos ativos, distância, lances de escada, carga de treino e Pontuação de esforço. Respiração: frequência respiratória e oxigênio no sangue. Corpo e energia: peso, gordura corporal, massa magra e energia ativa e em repouso. O contexto do ciclo, opcional, mostra a fase do ciclo ao lado da recuperação e do sono, sem mudar as pontuações. Os sinais de recuperação e do coração são lidos em relação à sua própria faixa típica.",
+     "a": "Tudo vem do app Saúde. Sono: duração, eficiência, despertares, consistência, fases, frequência cardíaca durante a noite e sua queda, e dívida de sono em relação à sua meta. Recuperação: prontidão, VFC (SDNN), frequência cardíaca em repouso e estresse. Coração: frequência cardíaca ao caminhar, VO2 máximo, zonas de frequência cardíaca e recuperação e registros de ECG. Atividade e treinos: passos, minutos ativos, distância, lances de escada, carga de treino e Pontuação de esforço. Respiração: frequência respiratória e oxigênio no sangue. Corpo e energia: peso, gordura corporal, massa magra e energia ativa e em repouso. O contexto do ciclo, opcional, mostra a fase do ciclo ao lado da recuperação e do sono, sem mudar as pontuações. Os sinais de recuperação e do coração são lidos em relação à sua própria faixa típica.",
      "q": "O que o Observa mede?"
     },
     {

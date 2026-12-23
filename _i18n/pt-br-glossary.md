@@ -680,7 +680,7 @@ Source: `scratchpad/strings/<slug>.tsv` and `.stats.txt`, read 2026-12-23. UI st
 | Advanced HRV | VFC avançada | RMSSD and pNN50 live here |
 | ECG-derived RMSSD & pNN50 | RMSSD e pNN50 derivados do ECG | ECG path only |
 | SDNN | O desvio padrão dos intervalos NN (SDNN)… | |
-| Resting heart rate | Frequência cardíaca de repouso | widget title: "…em repouso"; both forms used |
+| Resting heart rate | Frequência cardíaca de repouso | widget title: "…em repouso"; both forms used. On the site: «em repouso» (Apple Brazil), decided 2026-12-23 |
 | Cardio fitness / VO₂ max | Condicionamento cardio / VO₂ Max | also "Condição cardiovascular", "VO₂ máx" |
 | Sleep stages | Fases do sono (widget) / Estágios do sono (app) | two names |
 | Deep / REM / Core / Awake | Profundo (Sono profundo) / REM (Sono REM) / Essencial / Acordado | |

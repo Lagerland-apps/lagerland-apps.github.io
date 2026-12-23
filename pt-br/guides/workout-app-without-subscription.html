@@ -1,0 +1,162 @@
+---
+layout: default
+ref: /guides/workout-app-without-subscription/
+permalink: /pt-br/guides/workout-app-without-subscription/
+translated_from: 2026-10-29
+title: "App de treino grátis ou sem mensalidade"
+quick_answer: "Se você procura um app de treino grátis, o GymLogger X registra seus treinos de graça no iPhone e no Apple Watch. O Pro (os 44 programas, o histórico completo e os Insights de platô e fadiga) é opcional: {P_MONTHLY@gymlogger-x} por mês ou {P_YEARLY@gymlogger-x} por ano na assinatura, ou {P_LIFETIME@gymlogger-x} uma única vez na opção vitalícia. Se a ideia é não ter assinatura nenhuma, o LiftLog é um diário de treino para iPhone que você paga uma vez só: 7 dias grátis sem cartão e depois uma compra única de {P_IAP:Minimum@liftlog} a {P_IAP:Patron@liftlog}. Fitbod e Caliber vendem os planos pagos só por assinatura, enquanto Strong e Hevy vendem o Pro por assinatura ou como compra vitalícia. O LiftLog e o GymLogger X são da Lagerland Apps, que publica este guia."
+seo:
+  title: "App de treino grátis ou sem mensalidade para iPhone"
+  description: "App de treino grátis: como anotar séries, seguir um programa e ver sua evolução sem pagar todo mês, com os preços de Strong, Hevy e Fitbod."
+  keywords:
+    - app de treino grátis
+    - app de treino sem mensalidade
+    - melhor app de treino grátis
+    - app de musculação grátis
+    - app ficha de treino grátis
+    - app para registrar treino academia gratuito
+    - hevy ou strong
+last_updated: 2026-12-23
+---
+{%- include t.html -%}
+{%- assign app = site.apps | where: "slug", "gymlogger-x" | first -%}
+{%- assign liftlog = site.apps | where: "slug", "liftlog" | first -%}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "{{ site.url }}/pt-br/guides/workout-app-without-subscription/#webpage",
+  "url": "{{ site.url }}/pt-br/guides/workout-app-without-subscription/",
+  "name": {{ page.seo.title | jsonify }},
+  "description": {{ page.seo.description | jsonify }},
+  "isPartOf": { "@id": "{{ site.url }}/pt-br/#website" },
+  "about": { "@id": "{{ site.url }}/#organization" },
+  "inLanguage": "pt-BR",
+  "datePublished": "2026-12-23",
+  "dateModified": "{{ page.last_updated | date: '%Y-%m-%d' }}",
+  "breadcrumb": {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Lagerland Apps", "item": "{{ site.url }}/pt-br/" },
+      { "@type": "ListItem", "position": 2, "name": "Guias", "item": "{{ site.url }}/pt-br/guides/" },
+      { "@type": "ListItem", "position": 3, "name": "App de treino grátis ou sem mensalidade", "item": "{{ site.url }}/pt-br/guides/workout-app-without-subscription/" }
+    ]
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "pt-BR",
+  "mainEntity": [
+    { "@type": "Question", "name": "Existe um bom app de treino sem mensalidade?", "acceptedAnswer": { "@type": "Answer", "text": "Sim. O LiftLog (nosso app) não tem assinatura nenhuma: 7 dias grátis sem cartão e depois um único pagamento, no nível que você escolher, de {P_IAP:Minimum@liftlog} a {P_IAP:Patron@liftlog}. O GymLogger X (também nosso) tem um plano grátis para anotar treinos no iPhone e no Apple Watch, e o Pro pode ser uma assinatura ou uma compra única vitalícia de {P_LIFETIME@gymlogger-x}. No Fitbod e no Caliber, os recursos pagos só vêm com assinatura. Strong e Hevy vendem o Pro por assinatura ou como compra vitalícia." } },
+    { "@type": "Question", "name": "Qual é o jeito mais barato de registrar treinos no iPhone?", "acceptedAnswer": { "@type": "Answer", "text": "Um app de treino grátis com um upgrade opcional de pagamento único. O plano grátis do GymLogger X inclui registro ilimitado no iPhone e no Apple Watch, a biblioteca de 1.500 exercícios, um programa por vez e os últimos 30 dias de histórico. O Pro acrescenta os 44 programas, o histórico completo e os Insights, que apontam platôs, fadiga e desequilíbrios musculares, por {P_MONTHLY@gymlogger-x} por mês, {P_YEARLY@gymlogger-x} por ano ou {P_LIFETIME@gymlogger-x} uma única vez. Se você prefere pagar uma vez por tudo desde o começo, o LiftLog é uma compra única a partir de {P_IAP:Minimum@liftlog}, depois de um teste grátis de 7 dias." } },
+    { "@type": "Question", "name": "Dá para anotar o treino no Apple Watch sem pagar assinatura?", "acceptedAnswer": { "@type": "Answer", "text": "Sim. O app para Apple Watch do GymLogger X faz parte do plano grátis. Você começa o treino no iPhone e depois anota no pulso as repetições e a carga de cada série, usa o temporizador de descanso e vê a frequência cardíaca ao vivo, enquanto o celular fica na mochila." } },
+    { "@type": "Question", "name": "Por que a maioria dos apps de treino é só por assinatura?", "acceptedAnswer": { "@type": "Answer", "text": "A assinatura dá a quem publica o app uma receita recorrente e previsível, mas frustra quem quer pagar uma vez só por uma ferramenta que vai usar todo dia. Alguns desenvolvedores independentes ainda vendem apps por um preço único, entre eles o LiftLog (nosso app). Strong e Hevy também vendem um Pro vitalício ao lado das assinaturas." } }
+  ]
+}
+</script>
+
+<section class="hero hero--home">
+  <div class="hero-left reveal">
+    <p class="overline">Guia · Do problema à solução</p>
+    <h1 class="h1">
+      “Quero um app de treino grátis<br><span class="gradient-text">ou que não cobre mensalidade para sempre”</span>
+    </h1>
+    <p class="lead">
+      Na App Store do Brasil, o Strong PRO custa a partir de R$ 15,90 por mês e o Fitbod a partir de R$ 29,90 por mês (consulta em 23 de dezembro de 2026). Em um app que você vai abrir de 3 a 5 vezes por semana enquanto continuar treinando, a mensalidade passa de mil reais em dez anos, só para salvar séries e repetições. Strong e Hevy também vendem acesso vitalício, e os apps abaixo mostram outras formas de pagar uma vez só.
+    </p>
+    <div class="actions">
+      <a class="btn btn-primary" href="#answer">Ir para a resposta</a>
+      <a class="btn btn-secondary" href="#faq">Perguntas frequentes</a>
+    </div>
+  </div>
+</section>
+
+{% include quick-answer.html %}
+
+<section class="section reveal">
+  <h2 class="h2">Qual é o problema de um app de treino só por assinatura?</h2>
+  <p class="lead">Registrar treinos combina com compra única: a função é simples, o app recebe poucas atualizações e o uso se concentra em sessões de 45 a 90 minutos. Salvar alguns números não exige pagar servidor todo mês.</p>
+  <p class="lead">Mesmo assim, os maiores apps de registro de treino deixam os recursos principais em um plano pago, e a maioria cobra por mês ou por ano. Estes são os preços da App Store do Brasil na mesma consulta:</p>
+  <div class="grid grid-2 stagger">
+    <div class="card">
+      <div class="card-title">Strong</div>
+      <div class="card-text">Grátis, com uma versão paga. O Strong PRO custa R$ 15,90 ou R$ 18,90 por mês, ou de R$ 77,90 a R$ 117,90 por ano, e o Strong PRO Forever é uma compra vitalícia (aparecem R$ 499,90 e R$ 599,90). Segundo a página do app na App Store, a versão grátis salva treinos sem limite, mas só três rotinas personalizadas; o PRO tira esse limite e libera os outros recursos pagos. Muita gente que treina força usa o Strong como referência, e muita gente também acha caro pelo que ele faz.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">Hevy</div>
+      <div class="card-text">O plano grátis cobre bastante coisa no começo. Segundo a página do app na App Store, ficam no Hevy Pro o Hevy Trainer, que monta um programa para você, as rotinas e os exercícios personalizados sem limite e o histórico completo. O Pro custa R$ 12,90 ou R$ 20,90 por mês, R$ 99,90 por ano ou R$ 429,90 como compra vitalícia.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">Fitbod</div>
+      <div class="card-text">Treinos gerados por IA, só com assinatura: de R$ 29,90 a R$ 69,90 no plano mensal ou a partir de R$ 199,90 por ano, sem opção vitalícia. Funciona, mas custa mais por mês que o Strong ou o Hevy.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">Caliber</div>
+      <div class="card-text">Um app na linha de um personal trainer, com programas personalizados. O Caliber Plus só existe como plano mensal ou anual, sem opção vitalícia.</div>
+    </div>
+  </div>
+</section>
+
+<section id="answer" class="section--lg reveal">
+  <div class="section-center">
+    <p class="overline">A resposta</p>
+    <h2 class="h2">LiftLog ou GymLogger X: pagar uma vez ou começar de graça</h2>
+    <p class="lead">Os dois apps são nossos. O <a href="{% include l.html url="/apps/liftlog/" %}"{% if l_en %} hreflang="en"{% endif %}>LiftLog{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a> não tem assinatura nenhuma: são 7 dias grátis sem cartão e depois um único pagamento, no nível que você escolher, de {P_IAP:Minimum@liftlog} a {P_IAP:Patron@liftlog}. O <a href="{% include l.html url="/apps/gymlogger-x/" %}"{% if l_en %} hreflang="en"{% endif %}>GymLogger X{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a> é um app de treino de força para iPhone e Apple Watch, e o plano grátis cobre o registro dos treinos. O Pro pode ser uma assinatura ou uma compra única vitalícia de {P_LIFETIME@gymlogger-x}, no lugar de uma cobrança mensal sem data para acabar.</p>
+  </div>
+  {% if app %}
+  <div class="grid grid-2 stagger">
+    {% if liftlog %}{% include app-card.html app=liftlog %}{% endif %}
+    {% include app-card.html app=app %}
+  </div>
+  {% endif %}
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">O que vem no plano grátis do GymLogger X?</h2>
+  <div class="grid grid-2 stagger">
+    <div class="card"><div class="card-title">Registro rápido das séries</div><div class="card-text">Série, repetições e carga com o mínimo de toques. Superséries e séries gigantes já vêm incluídas.</div></div>
+    <div class="card"><div class="card-title">1.500 exercícios</div><div class="card-text">A biblioteca completa, com busca e filtros, e um histórico e um gráfico para cada exercício. Exercícios personalizados e demonstrações animadas vêm com o Pro.</div></div>
+    <div class="card"><div class="card-title">Registro no Apple Watch</div><div class="card-text">Anote no pulso as repetições e a carga de cada série, use o temporizador de descanso e veja a frequência cardíaca ao vivo. O treino começa no iPhone, que pode ficar na mochila.</div></div>
+    <div class="card"><div class="card-title">Recordes pessoais</div><div class="card-text">A tela Treino concluído destaca cada novo recorde. O histórico grátis cobre os últimos 30 dias; o Pro libera o resto, todos os recordes pessoais em um só lugar e as tendências de força.</div></div>
+  </div>
+  <p class="lead" style="margin-top:var(--s-4);">No Pro ficam os 44 programas, quantos programas ativos você quiser, o histórico completo, os Insights que apontam platôs, fadiga e desequilíbrios musculares, as demonstrações animadas dos exercícios e os exercícios personalizados. O plano grátis aceita um programa por vez: um dos 6 programas grátis, o seu ou um do Smart Program Creator. Tudo isso é útil se você quiser usar, mas dá para registrar bem os treinos sem nenhum desses recursos.</p>
+  <p class="lead">Com o LiftLog é o contrário. Depois do teste de 7 dias não há plano grátis, mas um único pagamento libera o app inteiro: 1.500 exercícios com demonstrações animadas, 40 programas prontos que podem sugerir sua próxima carga e 10 widgets para a Tela de Início e a Tela Bloqueada.</p>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">Na ponta do lápis: assinatura ou compra vitalícia</h2>
+  <div class="card">
+    <p><strong>Strong PRO:</strong> R$ 15,90 por mês × 120 meses = <strong>R$ 1.908</strong>, ou uma única vez pelo Strong PRO Forever (R$ 499,90 ou R$ 599,90)</p>
+    <p><strong>Hevy Pro:</strong> R$ 12,90 por mês × 120 meses = <strong>R$ 1.548</strong>, ou uma única vez pelo Hevy Pro vitalício (R$ 429,90)</p>
+    <p><strong>Fitbod:</strong> R$ 29,90 por mês × 120 meses = <strong>R$ 3.588</strong>, sem opção vitalícia</p>
+    <p><strong>LiftLog:</strong> <strong>de {P_IAP:Minimum@liftlog} a {P_IAP:Patron@liftlog}</strong>, uma única vez, no nível que você escolher</p>
+    <p><strong>GymLogger X vitalício:</strong> <strong>{P_LIFETIME@gymlogger-x}</strong>, uma única vez, sem renovação</p>
+    <p class="small" style="margin-top:var(--s-3);">Preços dos outros apps tirados da lista de compras dentro do app de cada um na App Store do Brasil, consultada em 23 de dezembro de 2026. A conta considera dez anos (120 meses) no menor preço mensal da lista. Alguns apps mostram mais de um preço para o mesmo plano, e os preços mudam.</p>
+  </div>
+</section>
+
+<section id="faq" class="section reveal">
+  <div class="section-center"><p class="overline">Dúvidas</p><h2 class="h2">Perguntas frequentes</h2></div>
+  <div class="faq">
+    <details class="faq-item" open><summary>Existe um bom app de treino sem mensalidade?</summary><div class="faq-a">Sim. O LiftLog (nosso app) não tem assinatura nenhuma: 7 dias grátis sem cartão e depois um único pagamento, no nível que você escolher, de {P_IAP:Minimum@liftlog} a {P_IAP:Patron@liftlog}. O GymLogger X (também nosso) tem um plano grátis para anotar treinos no iPhone e no Apple Watch, e o Pro pode ser uma assinatura ou uma compra única vitalícia de {P_LIFETIME@gymlogger-x}. No Fitbod e no Caliber, os recursos pagos só vêm com assinatura. Strong e Hevy vendem o Pro por assinatura ou como compra vitalícia.</div></details>
+    <details class="faq-item"><summary>Qual é o jeito mais barato de registrar treinos no iPhone?</summary><div class="faq-a">Um app de treino grátis com um upgrade opcional de pagamento único. O plano grátis do GymLogger X inclui registro ilimitado no iPhone e no Apple Watch, a biblioteca de 1.500 exercícios, um programa por vez e os últimos 30 dias de histórico. O Pro acrescenta os 44 programas, o histórico completo e os Insights, que apontam platôs, fadiga e desequilíbrios musculares, por {P_MONTHLY@gymlogger-x} por mês, {P_YEARLY@gymlogger-x} por ano ou {P_LIFETIME@gymlogger-x} uma única vez. Se você prefere pagar uma vez por tudo desde o começo, o LiftLog é uma compra única a partir de {P_IAP:Minimum@liftlog}, depois de um teste grátis de 7 dias.</div></details>
+    <details class="faq-item"><summary>Dá para anotar o treino no Apple Watch sem pagar assinatura?</summary><div class="faq-a">Sim. O app para Apple Watch do GymLogger X faz parte do plano grátis. Você começa o treino no iPhone e depois anota no pulso as repetições e a carga de cada série, usa o temporizador de descanso e vê a frequência cardíaca ao vivo, enquanto o celular fica na mochila.</div></details>
+    <details class="faq-item"><summary>Por que a maioria dos apps de treino é só por assinatura?</summary><div class="faq-a">A assinatura dá a quem publica o app uma receita recorrente e previsível, mas frustra quem quer pagar uma vez só por uma ferramenta que vai usar todo dia. Alguns desenvolvedores independentes ainda vendem apps por um preço único, entre eles o LiftLog (nosso app). Strong e Hevy também vendem um Pro vitalício ao lado das assinaturas.</div></details>
+  </div>
+</section>
+
+<section class="cta-section reveal">
+  <p class="overline">Experimente</p>
+  <h2 class="h2">Escolha o que combina com você.</h2>
+  <p class="lead">O LiftLog tem 7 dias de teste grátis e depois um único pagamento, sem assinatura. O plano grátis do GymLogger X registra todos os seus treinos no iPhone e no Apple Watch, e você só paga o Pro se quiser os 44 programas, o histórico completo ou os Insights de platô e fadiga.</p>
+  <div class="actions">
+    <a class="btn btn-primary" href="{% include l.html url="/apps/liftlog/" %}"{% if l_en %} hreflang="en"{% endif %}>Conheça o LiftLog{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+    <a class="btn btn-secondary" href="{% include l.html url="/apps/gymlogger-x/" %}"{% if l_en %} hreflang="en"{% endif %}>Conheça o GymLogger X{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+    <a class="btn btn-secondary" href="{% include l.html url="/alternatives/strong-workout-app/" %}"{% if l_en %} hreflang="en"{% endif %}>Comparativo com o Strong{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>

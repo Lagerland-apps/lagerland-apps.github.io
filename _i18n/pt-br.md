@@ -11,7 +11,8 @@ Brazil is its own market: these pages are written from the ENGLISH pages, never 
 | Setup (config default, locales.yml block, `_data/i18n/pt-br.yml`, sitemap and feed stubs) | done 2026-12-23 (pt-br.yml written by one agent, reviewed and copy-edited by another: 45 of 371 values changed) |
 | Keyword research (Tier 1) | 2026-12-23: Google suggest (hl=pt-BR, gl=br), Bing, App Store hints (storefront 143503) and iTunes Search (country=br); Search Console filtered to Brazil read 2026-12-23 (see Keyword research) |
 | Tier 1 pages | written (Sonnet, one writer per page) and reviewed 2026-12-23, no native review yet: home, apps hub, 26 app pages (Goful unlisted), 26 support pages, 26 privacy policies + Clippet terms, about, support hub, transparency (+ `_data/i18n_transparency/pt-br.yml`), llms.txt, llms-full.txt, 26 OG cards. Home, app pages, about and support hub had a blind back-translation check |
-| Live | yes, `live: true` since 2026-12-23 (Tier 1; 81 indexable URLs) |
+| Tier 2 pages | written (Sonnet, one writer per page) and reviewed 2026-12-23, no native review yet: 6 guides, 3 local-only guides (limitar-tempo-de-uso-iphone, como-colocar-contagem-regressiva-no-iphone, app-escala-de-trabalho), 4 audience pages, both hubs, 13 llms.txt lines. for/indie-ios-developers English-only by choice. Tier 2 complete |
+| Live | yes, `live: true` since 2026-12-23 (Tier 1; 81 indexable URLs; 96 with Tier 2) |
 | Native review | none (NATIVE REVIEWER: none). Every page is logged as "no native review yet" |
 | Build time | 269 s of CPU with the setup in place (1,614 audited pages, 2026-12-23); 786 s on the clock because the Mac was overloaded by other jobs |
 
@@ -168,6 +169,34 @@ impressions, habitnow, shogi pieces, chessis, screenzen, bevel); the few Portugu
 («qual aplicativo», «e para ios?», HEIC price questions). Nothing there changes a Tier 1 primary. For Tier 3 they point at
 Wikiwand, HabitNow, Chessis, ScreenZen, Bevel and Jefit («alternativa jefit», 7 impressions).
 
+## Tier 2 keywords (2026-12-23)
+
+Research and Brazilian store data: `~/Downloads/githubcode/pt-br-tier2-research-2026-12-23.md`. Guides own the «melhor / melhores»
+list queries; app pages keep the app queries.
+
+| Page | Primary query | Secondary queries |
+|---|---|---|
+| guides/best-chess-apps-iphone | `melhor app de xadrez` | `melhor app de xadrez para iphone`, `chess.com ou lichess` |
+| guides/best-logic-puzzle-games-iphone | `melhores jogos de raciocínio` | `melhores jogos de raciocínio lógico`, `jogos para pensar` |
+| guides/workout-app-without-subscription | `app de treino grátis` | `app de treino sem mensalidade`, `hevy ou strong` |
+| guides/bill-tracker-without-bank-connection | `app para organizar contas` | `app controle financeiro pessoal`, `open finance é seguro` |
+| guides/best-xiangqi-apps-iphone | `xadrez chinês online` | `xiangqi online`, `jogar xadrez chinês` |
+| guides/best-shogi-apps-iphone | `jogar shogi online` | `shogi online português` |
+| for/shift-workers | `rotina de quem trabalha à noite` | `sono de quem trabalha à noite`, `app para enfermeiros` |
+| for/apple-health-power-users | `melhor app de saúde apple watch` | `apps para apple watch` (from the home page), `app para monitorar saúde` |
+| for/calm-productivity | `apps de produtividade iphone` | `apps para organizar a vida` |
+| for/offline-games | `jogos offline iphone` | `jogos offline sem anúncios`, `jogos para jogar no avião` |
+| guides/limitar-tempo-de-uso-iphone (local) | `como limitar tempo de uso iphone` | `como limitar tempo no instagram iphone`, `app para diminuir tempo de tela` |
+| guides/como-colocar-contagem-regressiva-no-iphone (local) | `como colocar contagem regressiva no iphone` | `… na tela de bloqueio`, `como fazer contagem regressiva no iphone` |
+| guides/app-escala-de-trabalho (local) | `app escala de trabalho` | `app escala de trabalho 12x36`, `app de plantão enfermagem`, `app escala de plantão` (from AfterShift) |
+
+Moved: AfterShift gave up `app escala 12x36` and `app escala de plantão`, the apps hub `melhores apps para apple watch`, the home page
+`apps para apple watch` (now `aplicativos sem anúncios`).
+
+Bill tracker: Rocket Money, Monarch and Copilot aren't sold in Brazil; the guide compares AllPaid with Mobills and Organizze from their own
+listings. Candidates for Tier 3 from the same research: Hevy, Mobills and Organizze (local-only), Splitwise, tricount, Opal, Forest,
+ScreenZen, one sec, AppBlock (local-only), Plantãozinho and Supershift (local-only), Countdown Star, WHOOP, Welltory, Chess.com.
+
 ## Screenshots
 
 pt-BR sets are already in the repo for 23 apps. MediaKit, Mockly and OneHander show the English set.
@@ -216,6 +245,14 @@ From the utility app reviews: «à vista» near prices (cash payment); «lado a 
 chave».
 From the puzzle and AI-file review: «turbinadores» for boosters (doubtful); «quedas» for "drops" on a map («barrancos»); a possessive before a
 token that prints a price («compra do {P_IAP…}»: «compra de»); reasons in llms.txt that don't name their app.
+From the Tier 2 reviews (2026-12-23): «sem cobrança de sequências» for "no streak pressure" (reads as free of charge: «sem a pressão de manter
+a sequência»); «Some o Observa» as "add" (reads as disappear: «Acrescente»); «levar adiante» for "carry forward" («passa para hoje»); «usar a
+fundo» («explorar a fundo»); «pede conta» («exige cadastro»); «apps privados»; «frequência cardíaca de repouso» («em repouso», Apple Brazil);
+«se paga uma vez só» (reads as pays for itself); «registro de treino» for the app («app de treino», «diário de treino»); «A conta» for "the math"
+(«Na ponta do lápis»); «conta de servidor»; «em solitário» (Spanish); «currículo assinado» (subscribed); «associação paga» for membership;
+«a parte funda da piscina», «A versão curta»; «quebra-cabeças de imagem» (jigsaw); «grátis por inteiro»; «contas a pagar à mão»;
+`{PLATFORMS}` in the middle of a sentence (prints iOS, iPadOS: put it in brackets); «o que há a receber» («o que você tem a receber»); «A página
+registra» with the page as the subject of what the app does. «ser lembrado» (gendered); «Fechar o app» for blocking one. English "streak", "roster" and "membership" are the words to watch.
 Privacy pages: the binding term list is `_i18n/pt-br-privacy-terms.md`.
 
 ## For a native reader
@@ -224,3 +261,5 @@ Privacy pages: the binding term list is `_i18n/pt-br-privacy-terms.md`.
 - «Código QR» or «QR Code» (both are used in Brazil; the site writes «Código QR»).
 - «Para treinadores» or «Para personal trainers» (footer link for coaches).
 - «folha de selos» in the home lede; «um deslize por vez» (OneHander, WanderWiki); the question-style H1 on the apps hub.
+- Tier 2: «explora a fundo o app Saúde» (power user); «sem a pressão de manter a sequência»; the workout guide's H1; «na 12x36» without
+  «escala»; «skins opcionais»; «sem valer ranking»; «uma parte gratuita de verdade».
