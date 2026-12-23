@@ -52,6 +52,10 @@ defaults:
     values:
       lang: nl
   - scope:
+      path: "pt-br"
+    values:
+      lang: pt-br
+  - scope:
       path: ""
       type: apps
     values:

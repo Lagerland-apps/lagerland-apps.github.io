@@ -1,0 +1,193 @@
+# Language sheet: Portuguese (pt-br), Brazil
+
+Never published (`_i18n` is excluded from the build). Rulebook: TRANSLATION.md. Read this sheet before writing or
+reviewing any Brazilian page. Every decision a translator would otherwise make differently per page lives here.
+Brazil is its own market: these pages are written from the ENGLISH pages, never converted from `/pt/` (Portugal).
+
+## Status
+
+| Item | Status |
+|---|---|
+| Setup (config default, locales.yml block, `_data/i18n/pt-br.yml`, sitemap and feed stubs) | done 2026-12-23 (pt-br.yml written by one agent, reviewed and copy-edited by another: 45 of 371 values changed) |
+| Keyword research (Tier 1) | 2026-12-23: Google suggest (hl=pt-BR, gl=br), Bing, App Store hints (storefront 143503) and iTunes Search (country=br); Search Console filtered to Brazil read 2026-12-23 (see Keyword research) |
+| Tier 1 pages | not started |
+| Live | no (`live: false`) |
+| Native review | none (NATIVE REVIEWER: none). Every page is logged as "no native review yet" |
+| Build time | 269 s of CPU with the setup in place (1,614 audited pages, 2026-12-23); 786 s on the clock because the Mac was overloaded by other jobs |
+
+## Market and register
+
+- Market: Brazil. Folder `/pt-br/`, `<html lang="pt-BR">`, hreflang `pt-BR` plus the bare `pt` (TRANSLATION.md 2),
+  og:locale `pt_BR`, territory BRA, currency BRL. The go-live commit adds `pt` here AND removes it from the `pt`
+  (Portugal) block in `_data/locales.yml` in the same commit; until then Portugal keeps it. No URL changes.
+- Engines (TRANSLATION.md 7.4): Google first, then Bing. Tools: Search Console, Bing Webmaster Tools.
+- **Formality: você** (rulebook default, confirmed by our own apps: all 26 pt-BR catalogs and the Brazilian store texts
+  write você / seu, 0 use tu). Imperatives in the você form («Toque», «Abra», «Escolha», «Veja»), possessives «seu /
+  sua». Drop the pronoun where the verb is enough; never open three sentences in a row with «Você». Never «tu», «te»,
+  «teu»; never «o senhor / a senhora»; never the impersonal register of the `/pt/` pages.
+- Brazilian Portuguese only: tela, celular, usuário, arquivo, compartilhar, baixar, senha, Ajustes, equipe, registrar,
+  gerenciar, salvar, excluir / apagar, contato, cadastro, aplicativo / app, academia, treino, trem, ônibus,
+  «está fazendo». Never the European forms: ecrã, telemóvel, utilizador, ficheiro, partilhar, descarregar,
+  palavra-passe, Definições, equipa, registar, gerir, guardar (for "save"), contacto, receção, subscrição, ginásio,
+  sesta (nap: «soneca» / «cochilo»), contagem decrescente, «estar a fazer», «connosco», «facto».
+- Brazilian spelling under AO90: econômico, fenômeno, oxigênio, gênero, ideia, frequência, recepção, fato, contato.
+- No gerundismo («vamos estar enviando»). The plain progressive «está fazendo» is correct.
+- Clitics: proclisis is natural in Brazil («se você quiser», «me ajuda» only in quoted speech). Never open a written
+  sentence with an unstressed pronoun; rephrase instead of writing a stiff «ajuda-me», and never use mesoclisis.
+
+## Typography and punctuation
+
+- Quotes: “…” (curly double, the Brazilian standard), inner ‘…’. Never «…» and never straight quotes in visible text.
+  A one-word UI label is written bare; a multi-word label goes in “…”. Full stop after the closing quote.
+- Menu paths: Ajustes > [seu nome] > Assinaturas (spaces around >; Apple's exact labels).
+- Headings and labels in sentence case: only the first word and proper names take a capital.
+- No em or en dashes (TRANSLATION.md 8.3). Ranges «de 3 a 5 kg», «entre 3 e 5». Lists «A, B e C» (no comma before e/ou).
+- Numbers: decimal comma (4,8), thousands with a dot (12.500, 6.005). Percent with no space: «30%». No-break space
+  U+00A0 between a number and its unit (35 °C, 8 h, 5 GB) and after `R$`. Metric units only.
+- Times: 24-hour, «22h30» in prose (Brazilian press style), «22:30» when quoting an app's screen. Dates in prose
+  «26 de outubro de 2026», months lowercase, first of the month «1º de novembro». Templates use date.html.
+- «app» is MASCULINE in Brazil: «o app», «os apps», «este app». «aplicativo» only in a title, H1 or keyword where the
+  search phrase uses it, or once for variety.
+- Gender: «a App Store», «a Mac App Store», «o Apple Watch», «o iPhone», «o iPad», «o Mac», «a Apple», «o iCloud».
+- App names take the masculine article («o Observa», «do Pawza», «no MediaKit», «o Soon.»), on every page and in every
+  interface string that prints {name}.
+- «Lagerland Apps»: feminine when an article is needed («a Lagerland Apps»), as on the other Portuguese site.
+
+## Formats (checked 2026-12-23 against the Brazilian App Store)
+
+Source: iTunes lookup API (`country=br&lang=pt_br`) and the apps.apple.com/br product pages (raw bytes read).
+
+| What | Format seen | Where | In the site |
+|---|---|---|---|
+| Price | `R$ 39,90` (U+00A0 after `R$`), `R$ 6,90`, `R$ 129,90` | Mockly, OneHander, Observa rows, Things 3 `R$ 59,90` | locales.yml `BRL: position before_space, space U+00A0, decimal ",", group "."` |
+| Free app | `Grátis` | every free app of ours | `strings.free: "Grátis"` |
+| In-app purchases | «Compras dentro do app» | Observa page | glossary |
+| Privacy label | «Dados não coletados» | Mockly, Observa pages | glossary |
+| Family Sharing | «Compartilhamento Familiar» | Mockly page | `strings.family_sharing` |
+| Ratings / reviews | «classificações» / «avaliações» | page meta text | glossary |
+
+Price line pattern: `Grátis, Premium a partir de R$ 9,90/mês, … /ano ou … vitalício`. Zero price: `{P_ZERO}` → `R$ 0`.
+Note: the App Store shows the developer's personal name and address. That never goes on the site: "Lagerland Apps".
+
+## Glossary
+
+Companion files: `_i18n/pt-br-glossary.md` (per app: verbatim pt-BR strings, App Store name, subtitle and keyword field) and
+`_i18n/pt-br-apple-terms.md` (Apple Brazil's own names with sources). A feature name is written exactly as the app's
+pt-BR interface shows it unless the glossary flags it as defective; an Apple name exactly as Apple Brazil writes it,
+with Apple's capitals (Tempo de Uso, Tela Bloqueada) even though our own headings are sentence case.
+
+**Language claims.** All 26 apps have a complete or near-complete pt-BR catalog in their source (99 to 100 % of keys). The
+exception is what is RELEASED: OneHander's live version (1.2.3, checked 2026-12-23) is still English only, so its page
+says so, as in English, until the localized build ships. Siri phrases are English only in AppMeta Pulse, LiftLog,
+MediaKit and Whileback: never print a Portuguese Siri command for them. Mockly may be described as available in
+Brazilian Portuguese (its Portuguese is pt-BR).
+
+The terms that matter most across the site:
+
+| English | Brazilian Portuguese on the site | Source |
+|---|---|---|
+| (address) you | você / seu, imperatives «Toque», «Abra» | this sheet |
+| Download on the App Store (badge) | Baixar na / App Store (Mac: Baixar na / Mac App Store) | Apple badge artwork pt-br, read 2026-12-23 |
+| Free / In-App Purchases | Grátis / Compras dentro do app | Brazilian App Store |
+| subscription / cancel | assinatura / «Cancelar assinatura»: Ajustes > [seu nome] > Assinaturas | support.apple.com/pt-br/118428 |
+| request a refund | «Solicitar um reembolso» (reportaproblem.apple.com: «Eu gostaria de» > «Solicitar um reembolso») | support.apple.com/pt-br/118223 |
+| lifetime (purchase) | vitalício; «compra única» in prose | app catalogs (Does It Fit? labels it «Único») |
+| free trial | teste grátis (never «avaliação gratuita»: «avaliação» is a review) | most catalogs; AppMeta, Pulse and EarnLock differ |
+| Family Sharing | Compartilhamento Familiar | Apple Brazil |
+| Settings (iPhone / Mac) | Ajustes / Ajustes do Sistema; an app's own screen by its label (GymLogger X, WanderWiki, Xiangqiful: «Configurações») | Apple Brazil, catalogs |
+| Apple Account | Conta Apple (capital C) | Apple Brazil |
+| Health app / Apple Health | app Saúde; «app Saúde da Apple» where the brand is needed (Apple Brazil has no «Apple Health» name) | Apple Brazil |
+| HRV | VFC in the app and body text; «VFC (HRV)» at first mention because people search HRV; always SDNN for Apple Health | Observa catalog (VFC 235, HRV 0), Apple Brazil, keywords |
+| Sleep stages | Acordado, REM, Essencial, Profundo; «Fases do sono» for Observa's own screen, «estágios do sono» for Apple's | Apple Brazil, Observa |
+| Screen Time | Tempo de Uso for Apple's feature; «tempo de tela» for the general idea (the searched phrase) | Apple Brazil, keywords |
+| Focus / Sleep Focus | Foco / Foco Sono | Apple Brazil |
+| Home Screen / Lock Screen | Tela de Início / Tela Bloqueada | Apple Brazil |
+| Live Activities / Smart Stack / StandBy | Atividades ao Vivo / Conjunto Inteligente / Em Espera | Apple Brazil |
+| iCloud Sync (feature) | Sincronização do iCloud; prose «sincronização pelo iCloud» | app catalogs |
+| VO2 max / Cardio Fitness | VO2 máximo / preparo cardiovascular | Apple Brazil |
+| Activity rings | círculos de Atividade (never «anéis») | Apple Brazil |
+| readiness (Observa, AfterShift, GymLogger X) | prontidão | app catalogs |
+| workout / set / rep | treino / série / repetição | GymLogger X, LiftLog |
+| roster, shift schedule | escala (de plantão, de turnos); «Turnos» only for the widget | AfterShift |
+| nap | cochilo; «soneca» where the AfterShift screen says so | keywords, store listing |
+| vaccination record | carteira de vacinação; «carteirinha» in titles and queries | Pawza, keywords |
+| countdown | contagem regressiva | Soon., keywords |
+| split the bill | dividir a conta; «rachar» in informal lines | RightSplit, keywords |
+| puzzle | quebra-cabeça(s); chess, shogi and xiangqi exercises: «problemas» or the app's label | catalogs |
+| Civil War | Guerra Civil Americana in titles (searched); «Guerra de Secessão» as in the app | keywords, Sabres & Rails |
+| tracking / on device | rastreamento, «sem rastreamento» / no próprio aparelho, no dispositivo | catalogs, Apple Brazil |
+| Data Not Collected / App Privacy | Dados não coletados / Privacidade do App | Brazilian App Store |
+| clipboard | área de transferência; Universal Clipboard «Área de Transferência Universal» | Clippet, Apple Brazil |
+| ratings / reviews | classificações / avaliações | Brazilian App Store |
+| Journal (section) | Blog; URLs stay `/pt-br/journal/` | as for es and pt |
+| stamp sheet (design metaphor) | folha (de selos), «Folha 2025-{year} · Emitida na Finlândia» | as for pt |
+| developer | desenvolvedor («desenvolvedor independente») | keywords |
+
+## Keyword research
+
+Full notes per page: `_i18n/pt-br-keywords.md`. This table is final and overrides that file. Strength is a judgment from
+suggestion counts and competitor ratings: there are no search volumes.
+
+| Page | Primary query | Secondary queries | Strength |
+|---|---|---|---|
+| Home (/pt-br/) | `apps sem anúncios` | `aplicativos úteis para o dia a dia`, `apps para apple watch`, `apps para mac` | weak |
+| Apps hub (/pt-br/apps/) | `melhores apps para iphone` | `apps úteis iphone`, `aplicativos para iphone` | medium |
+| About | `desenvolvedor independente` (brand page) | `apps indie` | weak |
+| Support hub | `como cancelar assinatura no iphone` | `como pedir reembolso app store`, `como ver assinaturas no iphone` | strong |
+| Transparency | `como saber se um app é seguro` | `relatório de privacidade dos apps iphone`, `rastreamento de apps iphone` | weak |
+| AfterShift | `como dormir de dia quem trabalha à noite` | `app escala 12x36`, `trabalho noturno e sono`, `app escala de plantão` | medium |
+| AllPaid | `lembrete de contas a pagar` | `app para controlar contas a pagar`, `controle de contas`, `lembrete de vencimento` | strong |
+| AppMeta | `app store connect mac` | `app store connect api`, `aso app store` | medium |
+| AppMeta Pulse | `app store connect iphone` | `app store connect dashboard`, `o que é mrr` | weak |
+| Chessful | `analisar partida de xadrez` | `treinar xadrez`, `app para aprender xadrez`, `problemas de xadrez` | strong |
+| Clippet | `área de transferência iphone` | `histórico de copiar e colar`, `gerenciador de área de transferência mac` | strong |
+| Does It Fit? | `aplicativo para medir móveis` | `medir com iphone`, `trena digital`, `app de medidas` | weak |
+| EarnLock | `app para bloquear instagram` | `bloqueador de apps`, `app para ficar menos no celular`, `como diminuir o tempo de tela` | medium |
+| GymLogger X | `app treino apple watch` | `treino de força apple watch`, `app de musculação para apple watch` | medium |
+| LiftLog | `app de treino academia` | `ficha de treino academia`, `diário de treino` | strong |
+| MediaKit | `comprimir vídeo iphone` | `app para comprimir vídeo`, `juntar pdf`, `converter vídeo em mp3` | strong |
+| Millrace (never the number title) | `jogos de lógica para iphone` | `jogo de raciocínio lógico para adultos`, `jogos sem internet iphone` | medium |
+| Mockly | `mockup de app` | `mockup iphone`, `gerador de mockup`, `screenshots app store` | weak |
+| Observa | `app hrv apple watch` | `variabilidade da frequência cardíaca`, `app de sono apple watch` | medium |
+| OneHander | `navegador de vídeo` | `como usar iphone com uma mão`, `navegador para iphone` | weak |
+| Pawza | `carteirinha de vacinação pet` | `carteira de vacinação cachorro digital`, `carteira de vacinação gato` | medium |
+| RightSplit | `app para dividir contas` | `rachar a conta`, `dividir despesas de viagem` | strong |
+| Sabres & Rails | `jogo de guerra civil americana` | `jogo de estratégia offline`, `jogos de estratégia para iphone` | weak |
+| Shogiful | `xadrez japonês` | `shogi`, `como jogar shogi` | medium |
+| Soon. | `app contagem regressiva` | `widget contagem regressiva iphone`, `contagem regressiva casamento` | strong |
+| Tare | `quebra-cabeça de lógica` | `jogo de equilíbrio`, `jogo de dedução lógica` | medium |
+| Taskful Day | `app para organizar rotina` | `planner diário`, `lista de tarefas diárias` | strong |
+| WanderWiki | `app de curiosidades` | `wikipedia aleatória`, `curiosidades aleatórias` | weak |
+| Whileback | `app organizador de tarefas domésticas` (the researcher's `quando foi a última vez` returns sports trivia; keep that phrase as the copy hook) | `app para organizar limpeza da casa`, `cronograma de limpeza da casa` | weak |
+| Xiangqiful | `xadrez chinês` | `xiangqi`, `como jogar xadrez chinês` | medium |
+| Goful (unreleased, unlisted) | `jogo de tabuleiro go` | `como jogar go`, `baduk` | medium |
+
+Search Console, country Brazil (read 2026-12-23): lagerland.app had 1 click and 773 impressions (29.10 to 21.12), the old
+github.io property 38 clicks and 12.7k impressions (22.6 to 21.12). Of its 269 queries almost all are English (wikiwand 8k+
+impressions, habitnow, shogi pieces, chessis, screenzen, bevel); the few Portuguese ones read like AI chat prompts
+(«qual aplicativo», «e para ios?», HEIC price questions). Nothing there changes a Tier 1 primary. For Tier 3 they point at
+Wikiwand, HabitNow, Chessis, ScreenZen, Bevel and Jefit («alternativa jefit», 7 impressions).
+
+## Screenshots
+
+pt-BR sets are already in the repo for 23 apps. MediaKit, Mockly and OneHander show the English set.
+
+## Tells to cut in Brazilian Portuguese (TRANSLATION.md 8.2, plus what reviews find)
+
+Stock phrasing: «No mundo acelerado de hoje», «Na era digital», «Vamos mergulhar», «É importante ressaltar que», «Vale
+ressaltar», «desempenha um papel crucial», «não apenas … mas também», «Em suma», «Em resumo», «Seja você … ou …»,
+«descubra como», «leve seu … para o próximo nível», «potencialize», «otimize sua rotina», «solução completa»,
+«experiência fluida», «sem complicações», «de forma eficiente», «na palma da mão», «diga adeus a», «robusto».
+Translationese: gerundismo; trailing gerunds copied from English -ing («permitindo que», «garantindo»); «fazer sentido»
+overuse; «através de» for "by / with" («por», «com»); «realizar» for «fazer»; «possuir» for «ter»; «o mesmo» as a pronoun;
+«aplicação» for app; any European form from the list above.
+Found in the interface-strings review (2026-12-23): «se compara» without an object («se sai na comparação»); «tratado por»
+for "handled by" («quem cuida é»); «Obter suporte» («pedir ajuda»); «desbloqueio vitalício» («acesso vitalício»);
+«economia dos dados» for the data trade (reads as data saver: «mercado de dados pessoais»); «na íntegra» for "verbatim"
+(«palavra por palavra»); object clitics before a verb at a sentence start («O recria», «A rastreia»); «o URL» («a URL»).
+
+## For a native reader
+
+- «Apps tranquilos» for "calm apps"; «A folha» as the breadcrumb for the stamp sheet.
+- «Código QR» or «QR Code» (both are used in Brazil; the site writes «Código QR»).
+- «Para treinadores» or «Para personal trainers» (footer link for coaches).

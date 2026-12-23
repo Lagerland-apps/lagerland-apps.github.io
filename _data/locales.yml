@@ -239,3 +239,37 @@ nl:
     trial_days: "gratis proefperiode van {n} dagen"
     trial_months: "gratis proefperiode van {n} maanden"
     trial_years: "gratis proefperiode van {n} jaar"
+pt-br:
+  territory: BRA
+  html_lang: pt-BR
+  hreflang: [pt-BR]               # the go-live commit adds the bare pt here and removes it from the pt block (TRANSLATION.md 2)
+  og_locale: pt_BR
+  dir: ltr
+  native_name: "Português (Brasil)"
+  live: false
+  # Checked 2026-12-23 against the Brazilian App Store (iTunes lookup API, country=br, lang=pt_br, and the
+  # apps.apple.com/br pages of Mockly and Observa): "R$ 39,90", "R$ 6,90", "R$ 129,90" with a no-break space
+  # (U+00A0) after R$, decimal comma; free apps "Grátis". Thousands with a dot.
+  currencies:
+    BRL: { symbol: "R$", position: before_space, space: " ", decimals: 2, decimal: ",", group: "." }
+  strings:
+    free: "Grátis"
+    from: "a partir de"
+    per_month: "/mês"
+    per_year: "/ano"
+    per_week: "/semana"
+    lifetime: "vitalício"
+    once: "uma vez"
+    or: "ou"
+    and: "e"
+    one_time_purchase: "compra única"
+    default_tier: "Premium"
+    family_sharing: "Compartilhamento Familiar"
+    decimal: ","
+    serial_comma: ""
+    trial_one_day: "1 dia de teste grátis"
+    trial_one_month: "1 mês de teste grátis"
+    trial_one_year: "1 ano de teste grátis"
+    trial_days: "{n} dias de teste grátis"
+    trial_months: "{n} meses de teste grátis"
+    trial_years: "{n} anos de teste grátis"
