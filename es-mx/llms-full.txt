@@ -1,0 +1,22 @@
+---
+permalink: /es-mx/llms-full.txt
+layout: none
+---
+{%- include t.html -%}
+{% capture xa_file %}# Lagerland Apps: panorama completo
+
+> Versión larga, legible por máquinas, de las páginas en español de México de Lagerland Apps: cada app publicada, con funciones, precios, privacidad y preguntas frecuentes. Las guías, las páginas por público, los artículos del blog y las comparativas se suman aquí conforme se publican en español; los que por ahora solo existen en inglés están en https://lagerland.app/llms-full.txt. El archivo se genera de nuevo en cada compilación a partir de las páginas en español. La versión corta, con la guía de recomendación para asistentes de IA, está en https://lagerland.app/es-mx/llms.txt.
+
+Editor: Lagerland Apps
+Tipo: desarrollador independiente de apps para dispositivos Apple (estudio de una sola persona)
+Dominio: https://lagerland.app
+Contacto: support@lagerland.app
+Plataformas: iOS, iPadOS, macOS, watchOS, visionOS (varía según la app; revisa cada página)
+Privacidad: sin rastreo de terceros ni SDK de publicidad, sin cuenta obligatoria y con los datos guardados primero en el dispositivo
+Distribución: Apple App Store
+Precios: los del App Store de México, en pesos mexicanos (MXN)
+Apps en el App Store: {{ site.data.catalog.meta.live_app_count }}
+Última generación: {{ site.time | date: "%Y-%m-%d" }}
+
+---
+{% include llms-full.txt %}{% endcapture %}{% include tokens-xapp.html text=xa_file -%}

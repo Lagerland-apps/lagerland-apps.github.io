@@ -9,11 +9,12 @@ Mexico is its own market: these pages are written from the ENGLISH pages, never 
 | Item | Status |
 |---|---|
 | Setup (config default, locales.yml block, `_data/i18n/es-mx.yml`, sitemap and feed stubs) | done 2026-12-23 (es-mx.yml written by a Sonnet agent, reviewed and copy-edited by another model: 26 of 371 values changed; rendered once with two throwaway app pages: peso prices, dates, strings and `noindex` correct) |
-| Keyword research (Tier 1) | 2026-12-23: Google suggest and "People also ask" (Mexico), Bing, App Store hints (storefront 143468), iTunes Search (country=mx). Search Console filtered to Mexico NOT read: Claude in Chrome was not connected |
-| Tier 1 pages | not started |
+| Keyword research (Tier 1) | 2026-12-23: Google suggest and "People also ask" (Mexico), Bing, App Store hints (storefront 143468), iTunes Search (country=mx). Search Console filtered to Mexico read 2026-12-23, second pass (see Keyword research) |
+| Tier 1 pages | written (Sonnet, one writer per app page) and reviewed 2026-12-23, no native review yet: home, apps hub, 26 app pages (Goful unlisted), 26 support pages, 26 privacy policies + Clippet terms, about, support hub, transparency (+ `_data/i18n_transparency/es-mx.yml`), llms.txt, llms-full.txt, 26 OG cards. Home, hub, app pages, about and support hub had a blind back-translation check |
+| Tiers 2 to 4 | not started: guides, audience pages, comparisons and blog link to English |
 | Live | no (`live: false`) |
 | Native review | none (NATIVE REVIEWER: none). Every page is logged as "no native review yet" |
-| Build time | 389 s for the full site with the setup in place (1,892 audited pages, 2026-12-23, Mac busy with six agents); a look build without the other languages takes 15 s |
+| Build time | 345 s for the full site with Tier 1 live (1,976 audited pages, 2026-12-23); a look build without the other languages, the journal and the comparisons takes 15 s |
 
 ## Market and register
 
@@ -83,7 +84,8 @@ Companion files: `_i18n/es-mx-glossary.md` (per app: verbatim es-MX strings, App
 interface shows it unless the glossary flags it as defective; an Apple name exactly as Apple Mexico writes it.
 
 **Language claims.** 25 of our 26 apps have a complete or near-complete es-MX catalog in their source (98 to 100% of keys).
-LiftLog has no es-MX catalog: a Mexican iPhone shows its plain Spanish (`es`, 99.7% of keys), so its page may say the app is in
+Clippet, Sabres & Rails and Whileback carry it
+under the code `es-419` (Latin America), which a Mexican iPhone uses. LiftLog has no es-MX catalog: a Mexican iPhone shows its plain Spanish (`es`, 99.7% of keys), so its page may say the app is in
 Spanish, and its labels are quoted from the `es` strings. OneHander's live version (1.2.3, checked 2026-12-23) is English only,
 so its page says so until the localized build ships. Siri phrases are English only in AppMeta Pulse, LiftLog, MediaKit,
 RightSplit and Whileback: never print a Spanish Siri command for them, even where the app's own help text shows one (Whileback).
@@ -104,7 +106,7 @@ The terms that matter most across the site:
 | lifetime (purchase) | «de por vida»; «compra única» in prose and where the store product is called that | app catalogs, Mexican purchase rows |
 | free trial | prueba gratis everywhere on the site («gratuita» only inside a quoted app string) | catalogs (split 36 to 29), Mexican usage |
 | Family Sharing | Compartir en familia | Apple Mexico |
-| Settings (iPhone / Mac) | Configuración / Configuración del Sistema, never «Ajustes» for Apple's app; an app's own screen by its label: «Ajustes» in AfterShift, Chessful, Does It Fit?, EarnLock, LiftLog, MediaKit, Observa, Pawza, Soon., Taskful Day and Xiangqiful, «Configuración» in the others | Apple Mexico, catalogs |
+| Settings (iPhone / Mac) | Configuración / Configuración del Sistema, never «Ajustes» for Apple's app; an app's own screen by its label: «Ajustes» in AfterShift, Chessful, Does It Fit?, EarnLock, LiftLog, MediaKit, Mockly, Observa, Pawza, Soon., Taskful Day and Xiangqiful, «Configuración» in the others | Apple Mexico, catalogs |
 | Apple Account | cuenta de Apple | Apple Mexico |
 | Health app / Apple Health | la app Salud; «Salud de Apple» where the brand is needed (www.apple.com/mx/health). «Apple Health» only in a keyword or a quoted app string | Apple Mexico |
 | HRV | VFC in the app and body text; «VFC (HRV)» at first mention because people search HRV; always SDNN for Apple Health | Observa catalog (VFC 235, HRV 0), Apple Mexico, keywords |
@@ -132,6 +134,7 @@ The terms that matter most across the site:
 | to-dos | pendientes, tareas | keywords |
 | puzzle | rompecabezas; chess exercises «problemas» (not «puzzles»), shogi and xiangqi exercises by the app's label | catalogs |
 | Civil War | Guerra Civil estadounidense in prose; «guerra civil americana» in the title and once in the text (searched) | keywords, Sabres & Rails |
+| transparency report | reporte de transparencia (page name; Apple Mexico writes «informe», we keep one word for "report") | strings review |
 | tracking / on device | rastreo, «sin rastreo» / en tu dispositivo; iOS setting “Permitir solicitar rastreo”, button “Solicitar a la app no rastrear” | support.apple.com/es-mx/102420, catalogs |
 | Data Not Collected / App Privacy | No se recopilan datos / Privacidad de la app | Mexican App Store |
 | clipboard | portapapeles; Universal Clipboard «portapapeles universal» | Clippet, Apple Mexico |
@@ -182,6 +185,12 @@ depth, intent fit and App Store hints: there are no search volumes.
 | Xiangqiful | `ajedrez chino` | `xiangqi`, `xiangqi cómo se juega` | medium |
 | Goful (unreleased, unlisted) | `go juego de mesa` | `baduk`, `cómo jugar go` | medium |
 
+Search Console, country Mexico (read 2026-12-23): lagerland.app had 1 click and 72 impressions (29.10 to 21.12), the old github.io
+property 11 clicks and 4.53k impressions (14.4 to 21.12, 144 queries). Almost all of it is English: wikiwand (about 2,900
+impressions, «wikiwand vs wikipedia» 1,989), appmeta domains, shogi pieces, habitnow, bevel, welltory. The few Spanish ones are
+`mejor juego de ajedrez` (1 click), `app para recordar pagos` and fragments of AI chat prompts («y que significa?», «no jalo»).
+Nothing changes a Tier 1 primary. For Tier 3 they point at Wikiwand, HabitNow, Bevel, Welltory, WHOOP and Lichess.
+
 ## Screenshots
 
 es-MX sets are already in the repo for 23 apps. MediaKit, Mockly and OneHander show the English set.
@@ -197,8 +206,32 @@ Translationese: chains of gerunds from English -ing («permitiendo», «ofrecien
 «realizar» for «hacer»; «poseer» for «tener»; «el mismo» as a pronoun; «aplicar» for "apply" in "does not apply"; «eventualmente»
 for "eventually"; «removido» for "removed" («eliminado»); «accesar»; any Spain form from the list above.
 
+From the home, hub, about, support and transparency review (2026-12-23): «hacer su trabajo» for "for their job" («para lo que hacen»);
+«cubren» for "cover" («hay apps de…»); «una X a la vez»; «recibos» alone in a list reads as receipts («control de pagos»); «análisis»
+for analytics SDKs («analítica»; «análisis» is for app features); «se pagan desde el principio» for paid up front («antes de
+descargarlas»); «pasa solo» («pasa automáticamente»); a title that answers "best apps?" with our own name (a claim the English lacks).
+From the privacy review: «únicamente» («solo»); «como» for "including" («incluidos»).
+From the utility and developer app reviews: «vivir en» for "live, sit in"; «trae de vuelta»; «cambia de punto» for seek; «a un atajo de
+distancia»; «lado por lado» for "for each side" («medida por medida»); «sale» for "expires" («se borra»); «localizaciones» for
+localizations («versiones de idioma»; AppMeta and Mockly keep it as Apple's developer term); «lleva X a tu iPhone».
+From the puzzle and strategy reviews: «sobre el tablero» for "above" («arriba del tablero»); «te gana» for "earns you"; «pesos» for hung
+weights (reads as money: «pesas»); «calculado por ti» (reads "calculated by you"); «cuarto» near a number or «móvil».
+From the health reviews: «medir contra» («comparar con»); «llamadas de red propias» («no se conecta a internet por su cuenta»); «con 14
+días por delante» («los próximos 14 días»); «capaces» for "capable"; «se importa solo» («automáticamente»); «plataforma» (airport ramp).
+From the everyday, money and board-game reviews: «cada pocas semanas» («cada tantas semanas»); «dónde viven tus datos»; «equipo» for
+device; «Soon.:» and «Soon.,» (rebuild the sentence); «claves del banco» (sounds like CLABE: «contraseña»); «mazo» for a card deck;
+«Sabe por qué perdiste» («Entiende»); «muy fuerte» for "strong" engine («potente»); «apenas» (in Mexico also "only just").
+
+**Shared sentences, one form on every app page:** one-time price on a plan card «{P_LIFETIME} una vez» (longer labels push the last card past the page margin) · «Precios del App Store de México, en pesos mexicanos; en otros países, el App
+Store muestra tu moneda local al pagar.» (no «MXN» on a page: `i18n.py check` treats a currency code as a typed price; the label «Precio (MXN)» carries it) · «Apple gestiona los reembolsos con el proceso habitual del App Store.» · «modo de vuelo» ·
+«sin internet» · «versión gratis» · App Store labels «No se recopilan datos», «Datos usados para rastrearte», «Datos no asociados con tu
+identidad» · App Store Connect: «Usuarios y acceso», «Integraciones» (English in parentheses at first mention).
+
 ## For a native reader
 
+- «API con motivo obligatorio»; «Reporte de transparencia, con pruebas» (for "Receipts"); «software tranquilo».
 - «hoja de estampillas» for the stamp sheet, and whether «timbre» (the everyday Mexican word) reads better than «estampilla».
+- «jalón» for pull, «colocación» for a shogi drop, «sets» of board and stones, «Acoplar» for Flatten, «directriz 2.3.3», «exigirte» for push,
+  «despintado», «se te antoja», «folios», «Dale seguimiento», «próximo vencimiento», Observa's eight «(en inglés)» in a row.
 - «preparación» for readiness; «rol de turnos» versus «calendario de turnos».
 - Whether «Precio (MXN)» in the details table looks natural next to «Gratis».

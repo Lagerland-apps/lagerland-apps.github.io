@@ -4,7 +4,7 @@ Part of the language sheet `_i18n/es-mx.md`, whose keyword table is final and ov
 2026-12-23. Sources: **G** Google suggest (hl=es-MX, gl=mx), **B** Bing (mkt=es-MX), **A** App Store hints (storefront 143468),
 **S** iTunes Search (country=mx; names with rating counts, for competitors only), **PAA** «Más preguntas» read on google.com with
 gl=mx, hl=es-419 for 16 queries. 166 seeds, no failed source apart from one seed. No search volumes exist here; strength is a judgment.
-Search Console filtered to Mexico was not read (Claude in Chrome not connected): read it before Tier 2 and correct the table if needed.
+Search Console filtered to Mexico was read the same day; the summary is in the sheet and changed no Tier 1 primary.
 
 Google returns most queries without accents; the pages write the accented form. «app» beats «aplicación» almost everywhere.
 
