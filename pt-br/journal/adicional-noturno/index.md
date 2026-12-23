@@ -112,7 +112,7 @@ Os turnos longos também mexem com o descanso: veja o que diz a lei sobre o [int
 
 ## Onde o AfterShift entra
 
-O [AfterShift](/pt-br/apps/aftershift/) é nosso app de iPhone para quem trabalha em turnos. Você configura o ciclo uma vez, e ele preenche as próximas 8 semanas da escala, importa o sono do app Saúde com os cochilos e ajusta os lembretes ao próximo turno. No Premium, há controle de horas extras ao sincronizar calendários.
+O [AfterShift](/pt-br/apps/aftershift/) é nosso app para iPhone e Apple Watch, feito para quem trabalha em turnos. Você configura o ciclo uma vez, e ele preenche as próximas 8 semanas da escala, importa o sono do app Saúde com os cochilos e ajusta os lembretes ao próximo turno. No Premium, há controle de horas extras ao sincronizar calendários.
 
 Ele **não calcula adicional noturno nem pagamento**. Para ver apps que somam o que você tem a receber, consulte o [guia de apps de escala de trabalho](/pt-br/guides/app-escala-de-trabalho/).
 

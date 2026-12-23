@@ -13,8 +13,8 @@
 # I nomi di SDK e API e i codici motivo (CA92.1 …) restano invariati.
 apps:
   aftershift:
-    network_calls: "Nessuna. Solo HealthKit e EventKit (framework locali) e nessuna sincronizzazione cloud."
-    data_leaves_device: "Niente, a meno che non sia tu a esportare un report."
+    network_calls: "Nessuna. Solo HealthKit e EventKit (framework locali) e nessuna sincronizzazione cloud. L’app per Apple Watch comunica solo con il tuo iPhone."
+    data_leaves_device: "Niente lascia il tuo iPhone e il tuo Apple Watch, a meno che non sia tu a esportare un report o a inviarci un’email di feedback."
     analytics: "Nessuna."
     collected_data:
       - "Salute e fitness (finalità: funzionalità delle app; dati non collegati a te, non usati per il tracciamento)"
@@ -23,7 +23,7 @@ apps:
     permissions:
       - "Calendario (sola lettura): rilevare i turni di lavoro"
       - "HealthKit (lettura del sonno): calcolare il recupero tra un turno e l’altro"
-    notes: "I dati di Calendario e di Salute non lasciano mai il dispositivo."
+    notes: "I dati di Calendario e di Salute non vengono mai inviati a un server."
   allpaid:
     network_calls: "Nessuna per il monitoraggio delle bollette. La sincronizzazione con iCloud, facoltativa, usa il tuo iCloud."
     data_leaves_device: "Solo il tuo iCloud, se la attivi."
@@ -55,8 +55,8 @@ apps:
       - "Spazio su disco (E174.1)"
     notes: "I privacy manifest sono inclusi nell’app e nel suo widget. Nessun controllo su build, prezzi o metadati: le uniche scritture su App Store Connect sono le risposte alle recensioni che invii e le richieste di report di analisi."
   chessful:
-    network_calls: "Nessuna. Il motore Stockfish 18 gira in locale sul dispositivo."
-    data_leaves_device: "No."
+    network_calls: "Il tuo database iCloud privato per la sincronizzazione (attiva quando hai effettuato l’accesso a iCloud; puoi disattivarla nelle impostazioni di iCloud). Se inserisci un nome utente Chess.com o Lichess, l’app chiede a quel sito le tue partite pubbliche. Il motore Stockfish 18 gira in locale sul dispositivo."
+    data_leaves_device: "Verso il tuo iCloud, per la sincronizzazione. Il nome utente che inserisci viene inviato solo a Chess.com o Lichess."
     analytics: "Nessuna."
     required_reason_apis:
       - "UserDefaults (CA92.1)"

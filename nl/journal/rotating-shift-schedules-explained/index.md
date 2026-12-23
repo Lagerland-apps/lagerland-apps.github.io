@@ -3,8 +3,8 @@ layout: journal
 slug: rotating-shift-schedules-explained
 ref: /journal/rotating-shift-schedules-explained/
 permalink: /nl/journal/rotating-shift-schedules-explained/
-translated_from: 2026-11-08
-last_updated: 2026-11-19
+translated_from: 2026-12-23
+last_updated: 2026-12-23
 date: 2026-11-19
 title: "Ploegendienstroosters uitgelegd: DuPont, Pitman, 4-on-4-off, Continental en welke rotatie de meeste slaap kost"
 seo:
@@ -133,7 +133,7 @@ NIOSH schrijft ook dat verpleegkundigen zich beter aanpassen als ze enige invloe
 
 ## Waar AfterShift bij past
 
-Ik heb [AfterShift](/nl/apps/aftershift/) gemaakt voor mensen met zulke roosters, en de app hoeft niet te weten hoe jouw patroon heet. De rotatiebouwer heeft onder ‘Veelvoorkomende cycli’ voorinstellingen voor Drieploegendienst, 4 op / 4 af, 4 op / 3 af, 2 dag / 2 nacht, Panama (2-2-3), Vaste nachtdienst en Vaste dagdienst. DuPont, Continental en Southern swing bouw je als eigen cyclus van 1 tot 28 dagen uit je eigen diensttypes. Stel de startdag één keer in en de app vult de komende 8 weken van je rooster en vult die steeds aan. Je kunt diensten ook met de hand toevoegen of importeren uit je werkagenda (één agenda voor de komende 14 dagen in de gratis versie, meerdere agenda’s met automatische synchronisatie in Premium). De import leest de titel en de begintijd van elke afspraak en stelt op basis daarvan een dag-, avond-, nacht- of oproepdienst voor. Daarna meet de app elk venster van het einde van de ene dienst tot het begin van de volgende, niet van middernacht tot middernacht.
+Ik heb [AfterShift](/nl/apps/aftershift/) gemaakt voor mensen met zulke roosters, en de app hoeft niet te weten hoe jouw patroon heet. De rotatiebouwer heeft onder ‘Veelvoorkomende cycli’ voorinstellingen voor Drieploegendienst, 4 op / 4 af, 4 op / 3 af, 2 dag / 2 nacht, Panama (2-2-3), Vaste nachtdienst en Vaste dagdienst. DuPont, Continental en Southern swing bouw je als eigen cyclus van maximaal 12 weken uit je eigen diensttypes. Stel de startdag één keer in en de app vult de komende 8 weken van je rooster en vult die steeds aan. Je kunt diensten ook met de hand toevoegen of importeren uit je werkagenda (één agenda voor de komende 14 dagen in de gratis versie, meerdere agenda’s met automatische synchronisatie in Premium). De import leest de titel en de begintijd van elke afspraak en stelt op basis daarvan een dag-, avond-, nacht- of oproepdienst voor. Daarna meet de app elk venster van het einde van de ene dienst tot het begin van de volgende, niet van middernacht tot middernacht.
 
 In dat venster zie je de wissels van hierboven terug. Het tabblad Vandaag plant het slaapvenster vóór je volgende dienst, met een optioneel of voorgesteld dutje, en de ‘Hersteltijdlijn’ zet je laatste dienst, je slaap, je dutjes en je volgende dienst op één lijn. De slaapschuldtrend toont je schuld per cyclus in een grafiek, met het label ‘Schuld neemt toe’, ‘Stabiel’ of ‘Herstellend’, zodat je ziet na welke stukken van een rotatie je de grootste achterstand had. Met Premium laat Paraatheid zien hoe hersteld je bent voor de volgende dienst. De herstelscore na dienst, ook Premium, gaat niet hoger dan 79 als de tijd tussen twee diensten korter is dan je slaapdoel, zoals bij de krapste quick returns, dus een slaap die in een korte wissel is geperst, scoort nooit ‘Uitstekend’. Op de [methodepagina](/apps/aftershift/methodology/){: hreflang="en"} (in het Engels) staat hoe de scores zijn opgebouwd.
 

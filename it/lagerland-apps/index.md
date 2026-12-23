@@ -2,7 +2,7 @@
 layout: default
 ref: /lagerland-apps/
 permalink: /it/lagerland-apps/
-translated_from: 2026-12-20
+translated_from: 2026-12-23
 title: "Lagerland Apps, sviluppatore indipendente in Finlandia"
 quick_answer: "Lagerland Apps è uno studio indipendente di app Apple in Finlandia, fatto da una sola persona. Un solo sviluppatore progetta, programma, collauda e assiste tutte le {APP_COUNT} app, per iPhone, iPad, Apple Watch e Mac. Nessuna app contiene SDK pubblicitari o di analisi, richiede l’IDFA o ti chiede di creare un account, e nessuna invia i tuoi dati a un server gestito dallo studio. Lo studio è finanziato da chi paga le app."
 seo:
@@ -28,7 +28,7 @@ faq:
     a: "Nessuna app contiene SDK di analisi o pubblicitari di terze parti, nessuna richiede un account e nessuna invia i tuoi dati a un server gestito dallo studio. I tuoi dati restano sul dispositivo; le app che sincronizzano usano il tuo iCloud. Le app che per il loro compito hanno bisogno di internet, come WanderWiki per Wikipedia o gli strumenti per sviluppatori per App Store Connect, si collegano direttamente a quel servizio."
   - q: "Per quali piattaforme sviluppa Lagerland Apps?"
     a: "Lagerland Apps sviluppa app native per iPhone, iPad, Apple Watch e Mac con i framework di Apple, senza wrapper multipiattaforma né Electron. La pagina di ogni app indica su quali dispositivi funziona."
-last_updated: 2026-12-20
+last_updated: 2026-12-23
 ---
 {%- include t.html -%}
 
@@ -122,7 +122,7 @@ last_updated: 2026-12-20
   <div class="grid grid-4 stagger">
     <div class="card"><div class="card-title">iPhone</div><div class="card-text">Quasi tutte le app, da salute e pianificazione a bollette, lettura e giochi.</div></div>
     <div class="card"><div class="card-title">iPad</div><div class="card-text">I giochi da tavolo, entrambi i rompicapo, MediaKit, Observa, Pawza, Taskful Day e WanderWiki.</div></div>
-    <div class="card"><div class="card-title">Apple Watch</div><div class="card-text">GymLogger X, Observa e Taskful Day, più l’app per Apple Watch di EarnLock con Premium.</div></div>
+    <div class="card"><div class="card-title">Apple Watch</div><div class="card-text">AfterShift, GymLogger X, Observa e Taskful Day, più l’app per Apple Watch di EarnLock con Premium.</div></div>
     <div class="card"><div class="card-title">Mac</div><div class="card-text">AppMeta e Mockly per chi sviluppa su App Store, MediaKit, Taskful Day e i tre giochi da tavolo.</div></div>
   </div>
 </section>

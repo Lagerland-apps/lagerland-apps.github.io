@@ -3,8 +3,8 @@ layout: journal
 slug: how-to-sleep-after-a-night-shift
 ref: /journal/how-to-sleep-after-a-night-shift/
 permalink: /nl/journal/how-to-sleep-after-a-night-shift/
-translated_from: 2026-10-29
-last_updated: 2026-11-19
+translated_from: 2026-12-23
+last_updated: 2026-12-23
 date: 2026-11-19
 title: "Slapen rond een nachtdienst: de rit naar huis, de donkere kamer, het dutje en de vrije dagen"
 seo:
@@ -109,7 +109,7 @@ Aanhoudende slaapproblemen moet je volgens NIOSH niet negeren, en een [slaapstoo
 
 ## Waar AfterShift bij past
 
-[AfterShift](/nl/apps/aftershift/) is een iPhone-app voor mensen met nacht-, wisselende en oproepdiensten. De app is een informatieve tracker: je ziet wat je slaap doet rond je diensten, maar de app stelt niets vast en behandelt niets. Geen van de adviezen hierboven hangt van de app af. Waar de app het advies raakt:
+[AfterShift](/nl/apps/aftershift/) is een app voor iPhone en Apple Watch, voor mensen met nacht-, wisselende en oproepdiensten. De app is een informatieve tracker: je ziet wat je slaap doet rond je diensten, maar de app stelt niets vast en behandelt niets. Geen van de adviezen hierboven hangt van de app af. Waar de app het advies raakt:
 
 - **De app leest je slaap en plaatst die.** AfterShift leest slaap uit de Gezondheid-app, dutjes inbegrepen, en schrijft of deelt die gegevens nooit. De ‘Hersteltijdlijn’ op het tabblad Vandaag zet je laatste dienst, je slaap, je dutjes en je volgende dienst op één lijn, zodat je ziet waar elke slaap viel.
 - **De app laat zien of aanpassingen in de slaapkamer werkten.** Per slaap zie je slaaptijd tegenover tijd in bed, de slaapefficiëntie, het middelpunt van de slaap en of je binnen het geplande venster sliep. Helpen nieuwe verduisterende gordijnen, dan zie je dat hier.
@@ -117,6 +117,6 @@ Aanhoudende slaapproblemen moet je volgens NIOSH niet negeren, en een [slaapstoo
 - **De app timet cafeïne tegen je volgende dienst, niet tegen de klok.** Bij het instellen vraagt de app hoe lang je enkele reis naar je werk duurt en hoe gevoelig je bent voor cafeïne. De herinnering voor de cafeïnestop is afgestemd op je volgende dienst, en de stoptijd houdt rekening met wat je dronk en hoe gevoelig je bent. Je logt cafeïne met één tik op het tabblad Vandaag; de statistieken over cafeïne horen bij Premium.
 - **Het tabblad Coach** heeft korte uitleg over licht, dutjes, de timing van cafeïne en de slaapomgeving overdag.
 
-Met Premium krijgt elke slaap ook een ‘Herstelscore na dienst’, opgebouwd uit slaapduur, continuïteit en slaapfasen. Net als al het andere op het scherm is die er om je te informeren; de score oordeelt niet over je slaap. Je hebt geen account nodig en je gegevens blijven op je iPhone; op de [privacypagina](/nl/apps/aftershift/privacy/) staan de details, en [het ontwerpverhaal](/journal/building-a-sleep-app-for-night-shifts/){: hreflang="en"} (in het Engels) legt uit waarom de app slapen overdag als normaal behandelt.
+Met Premium krijgt elke slaap ook een ‘Herstelscore na dienst’, opgebouwd uit slaapduur, continuïteit en slaapfasen. Net als al het andere op het scherm is die er om je te informeren; de score oordeelt niet over je slaap. Je hebt geen account nodig en je gegevens blijven op je eigen apparaten; op de [privacypagina](/nl/apps/aftershift/privacy/) staan de details, en [het ontwerpverhaal](/journal/building-a-sleep-app-for-night-shifts/){: hreflang="en"} (in het Engels) legt uit waarom de app slapen overdag als normaal behandelt.
 
 Het advies zelf is gratis en ouder dan elke app: een donkere kamer, vroege cafeïne, een dutje voor de volgende nacht en een arts als de slaap dan nog niet komt.

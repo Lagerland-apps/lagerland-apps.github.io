@@ -93,7 +93,7 @@ Sonolência frequente de dia ou a necessidade de cochilos longos todos os dias m
 
 ## Como o nosso app trata o cochilo
 
-O [AfterShift](/pt-br/apps/aftershift/) é nosso app de iPhone para quem trabalha em turnos. Ele lê os cochilos do app Saúde e lembra você da janela de cochilo conforme o próximo turno. Também dá para registrar um cochilo à mão ou iniciar na Tela Bloqueada um cronômetro de 25 minutos. Sem Apple Watch ou outro app que grave o sono no app Saúde, ele só conhece os cochilos que você registrar.
+O [AfterShift](/pt-br/apps/aftershift/) é nosso app para iPhone e Apple Watch, feito para quem trabalha em turnos. Ele lê os cochilos do app Saúde e lembra você da janela de cochilo conforme o próximo turno. Também dá para registrar um cochilo à mão ou iniciar na Tela Bloqueada um cronômetro de 25 minutos. Sem Apple Watch ou outro app que grave o sono no app Saúde, ele só conhece os cochilos que você registrar.
 
 ## Fontes
 

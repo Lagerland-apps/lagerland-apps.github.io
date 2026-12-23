@@ -13,8 +13,8 @@
 # De namen van SDK’s en API’s en de redencodes (CA92.1 …) blijven ongewijzigd.
 apps:
   aftershift:
-    network_calls: "Geen. Alleen HealthKit en EventKit (lokale frameworks) en geen cloudsynchronisatie."
-    data_leaves_device: "Niets, tenzij je zelf een rapport exporteert."
+    network_calls: "Geen. Alleen HealthKit en EventKit (lokale frameworks) en geen cloudsynchronisatie. De Apple Watch-app communiceert alleen met je iPhone."
+    data_leaves_device: "Niets verlaat je iPhone en Apple Watch, tenzij je zelf een rapport exporteert of ons een feedbackmail stuurt."
     analytics: "Geen."
     collected_data:
       - "Gezondheid en fitness (doel: App-functionaliteit; niet aan jou gekoppeld, niet gebruikt om je te volgen)"
@@ -23,7 +23,7 @@ apps:
     permissions:
       - "Agenda (alleen lezen): werkdiensten herkennen"
       - "HealthKit (slaap lezen): het herstel tussen diensten berekenen"
-    notes: "Gegevens uit Agenda en de Gezondheid-app verlaten je apparaat nooit."
+    notes: "Gegevens uit Agenda en de Gezondheid-app gaan nooit naar een server."
   allpaid:
     network_calls: "Geen voor het bijhouden van rekeningen. Optionele iCloud-synchronisatie gebruikt je eigen iCloud."
     data_leaves_device: "Alleen je iCloud, als je synchronisatie aanzet."
@@ -55,8 +55,8 @@ apps:
       - "Schijfruimte (E174.1)"
     notes: "Privacymanifesten zitten in de app en in de widget. Geen opties voor builds, prijzen of metadata: het enige wat naar App Store Connect wordt geschreven, zijn antwoorden op recensies die je verstuurt en aanvragen voor analyserapporten."
   chessful:
-    network_calls: "Geen. De Stockfish 18-engine draait lokaal op je apparaat."
-    data_leaves_device: "Nee."
+    network_calls: "Je eigen privédatabase in iCloud voor synchronisatie (aan als je bij iCloud bent ingelogd; uit te zetten in de iCloud-instellingen). Voer je een Chess.com- of Lichess-gebruikersnaam in, dan vraagt de app die site om je openbare partijen. De Stockfish 18-engine draait lokaal op je apparaat."
+    data_leaves_device: "Naar je eigen iCloud, voor synchronisatie. Een gebruikersnaam die je invoert, gaat alleen naar Chess.com of Lichess."
     analytics: "Geen."
     required_reason_apis:
       - "UserDefaults (CA92.1)"

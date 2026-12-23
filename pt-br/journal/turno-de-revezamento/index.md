@@ -96,7 +96,7 @@ Para as noites, veja [quanto tempo deve durar um cochilo](/pt-br/journal/quanto-
 
 ## Onde o AfterShift entra
 
-O [AfterShift](/pt-br/apps/aftershift/), nosso app, preenche as próximas 8 semanas a partir de um ciclo que se repete. Há modelos prontos como Três turnos e 4x4, e você monta um 4x2 ou 6x2 como ciclo próprio de até 28 dias. Os lembretes de relaxamento, cafeína e cochilo seguem o próximo turno, e o sono é medido de um turno ao outro. O app não calcula pagamento nem confere se a escala cumpre a lei. Para outras opções, veja o [guia de apps de escala](/pt-br/guides/app-escala-de-trabalho/).
+O [AfterShift](/pt-br/apps/aftershift/), nosso app, preenche as próximas 8 semanas a partir de um ciclo que se repete. Há modelos prontos como Três turnos e 4x4, e você monta um 4x2 ou 6x2 como ciclo próprio de até 12 semanas. Os lembretes de relaxamento, cafeína e cochilo seguem o próximo turno, e o sono é medido de um turno ao outro. O app não calcula pagamento nem confere se a escala cumpre a lei. Para outras opções, veja o [guia de apps de escala](/pt-br/guides/app-escala-de-trabalho/).
 
 ## Fontes
 

@@ -138,7 +138,7 @@ O rei não entra na conta. Os pontos também não decidem a partida: no exemplo 
 
 ## Da notação à análise no Chessful
 
-O [Chessful](/pt-br/apps/chessful/), nosso app, lê partidas em PGN: exporte o arquivo do Chess.com ou do Lichess, ou cole o texto. O Stockfish confere cada lance no próprio aparelho, e cada erro ganha uma explicação em linguagem simples. A importação é ilimitada, e o plano grátis analisa 2 partidas por dia. O app não se conecta às suas contas nesses sites. As 156 lições, do tabuleiro à estratégia, são grátis. Se você está aprendendo agora, as [regras do xadrez](/pt-br/journal/regras-do-xadrez/) vêm antes.
+O [Chessful](/pt-br/apps/chessful/), nosso app, busca suas partidas públicas pelo nome de usuário do Chess.com ou do Lichess, sem pedir senha, e também lê arquivos PGN ou texto colado. O Stockfish confere cada lance no próprio aparelho, e cada erro ganha uma explicação em linguagem simples. A importação é ilimitada, e o plano grátis analisa 2 partidas por dia. As 156 lições, do tabuleiro à estratégia, são grátis. Se você está aprendendo agora, as [regras do xadrez](/pt-br/journal/regras-do-xadrez/) vêm antes.
 
 ## Fontes
 

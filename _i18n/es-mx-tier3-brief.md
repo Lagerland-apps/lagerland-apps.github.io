@@ -56,7 +56,7 @@ recopilan datos, “Best for” → Ideal para, “None” → Ninguno / Ninguna
 - Every hedge exactly as strong as in English («may» = puede, «about» = alrededor de). No added claim, benefit, definition, verdict or closer. No dropped fact.
 - Quotes “…”, never straight quotes or apostrophes, never «…». No em or en dashes. 1,500 · 4.9 · 30% (no space). «10:30 p.m.». ¿ and ¡ always. «A, B y C».
 - «sin suscripción» and «sin mensualidad» about our app only for LiftLog, Millrace, Mockly and Tare. For the others: «suscripción opcional», «opción de por vida», «no necesitas suscripción»,
-  where true. Observa: VFC (SDNN), never RMSSD; no iCloud sync. Millrace never mentions the number game it replaced. Sabres & Rails never names the 1989 game. AfterShift: see the issues file. OneHander's live
+  where true. Observa: VFC (SDNN), never RMSSD; no iCloud sync. Millrace never mentions the number game it replaced. Sabres & Rails never names the 1989 game. AfterShift: it has an Apple Watch app (watchOS 26 or later; free: the Shift Dial, a nap timer with silent taps, the Next Shift and Nap complications; Premium: Readiness on the watch face, a caffeine nap, a breathing coach; it records only the naps you time, no other sleep) and your own cycle runs up to 12 weeks. OneHander's live
   version is in English only. No roadmaps. Never a person's name. «Soon.» is never followed by a comma or colon.
 - Health caveats stay as strong as in English. No cognitive or medical benefit for any app.
 

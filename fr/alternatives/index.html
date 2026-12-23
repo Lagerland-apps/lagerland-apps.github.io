@@ -17,7 +17,7 @@ seo:
     - alternative bankin
     - alternative strong
     - alternative oura
-last_updated: 2026-12-20
+last_updated: 2026-12-23
 ---
 {%- include t.html -%}
 {%- assign fr_alt_count = site.pages | where: "lang", "fr" | where_exp: "p", "p.url contains '/fr/alternatives/'" | size | minus: 1 -%}
@@ -342,7 +342,7 @@ last_updated: 2026-12-20
       <a class="card card-compared" href="/fr/alternatives/chess-com/">
         <span class="pill">Jeux de société</span>
         <h3 class="card-compared-title">Chessful <span class="card-compared-vs">{{ t.alt_vs }}</span> Chess.com</h3>
-        <p class="card-text">Importez vos parties Chess.com en PGN : Stockfish vérifie chaque coup sur votre appareil, hors ligne et sans compte, et chaque erreur est expliquée en langage clair. Chessful n’a pas de jeu en ligne : gardez Chess.com pour jouer contre d’autres joueurs.</p>
+        <p class="card-text">Importez vos parties Chess.com par nom d’utilisateur ou en PGN : Stockfish vérifie chaque coup sur votre appareil, hors ligne et sans compte, et chaque erreur est expliquée en langage clair. Chessful n’a pas de jeu en ligne : gardez Chess.com pour jouer contre d’autres joueurs.</p>
         <span class="card-compared-cta">{{ t.alt_read }}</span>
       </a>
       <a class="card card-compared" href="/fr/alternatives/lichess/">

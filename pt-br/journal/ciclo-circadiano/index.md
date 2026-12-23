@@ -103,7 +103,7 @@ Procure um médico se o problema de sono persistir por várias semanas ou atrapa
 
 ## Onde o nosso app ajuda
 
-O [AfterShift](/pt-br/apps/aftershift/) é nosso app de iPhone para quem trabalha em turnos. Ele ajusta os lembretes de relaxamento, limite de cafeína e cochilo ao seu próximo turno e mostra o sono que o app Saúde registrou entre um turno e outro. Ele não mede o seu relógio biológico nem diagnostica distúrbios do sono. Veja também os [apps para a rotina de quem trabalha à noite](/pt-br/for/shift-workers/).
+O [AfterShift](/pt-br/apps/aftershift/) é nosso app para iPhone e Apple Watch, feito para quem trabalha em turnos. Ele ajusta os lembretes de relaxamento, limite de cafeína e cochilo ao seu próximo turno e mostra o sono que o app Saúde registrou entre um turno e outro. Ele não mede o seu relógio biológico nem diagnostica distúrbios do sono. Veja também os [apps para a rotina de quem trabalha à noite](/pt-br/for/shift-workers/).
 
 ## Fontes
 

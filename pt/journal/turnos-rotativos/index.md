@@ -3,7 +3,7 @@ layout: journal
 slug: turnos-rotativos
 permalink: /pt/journal/turnos-rotativos/
 local_only: true
-last_updated: 2026-11-19
+last_updated: 2026-12-23
 date: 2026-11-19
 title: "Turnos rotativos: o que são, como funcionam e o que diz o Código do Trabalho"
 seo:
@@ -156,7 +156,7 @@ Se o sono continuar mau depois de várias semanas em rotação, a página da Ame
 
 ## Onde entra o AfterShift
 
-A Lagerland Apps criou o [AfterShift](/pt/apps/aftershift/) para quem trabalha nestes ciclos, seja qual for o nome que tenham. Os modelos são «Três turnos», «4 x 4», «4 x 3», «2 dias / 2 noites», «Panamá (2-2-3)», «Noites fixas» e «Dias fixos». Um DuPont ou outro ciclo configura-se como ciclo próprio de 1 a 28 dias, com os tipos de turno do local de trabalho. Basta indicar o dia de início uma vez: a app preenche as 8 semanas seguintes da escala e vai-as completando. Os turnos também se podem importar do calendário de trabalho (1 calendário, para os próximos 14 dias, na versão grátis; vários, com sincronização automática, no Premium). A app mede depois cada janela desde o fim de um turno até ao início do seguinte, em vez de um dia da meia-noite à meia-noite.
+A Lagerland Apps criou o [AfterShift](/pt/apps/aftershift/) para quem trabalha nestes ciclos, seja qual for o nome que tenham. Os modelos são «Três turnos», «4 x 4», «4 x 3», «2 dias / 2 noites», «Panamá (2-2-3)», «Noites fixas» e «Dias fixos». Um DuPont ou outro ciclo configura-se como ciclo próprio de até 12 semanas, com os tipos de turno do local de trabalho. Basta indicar o dia de início uma vez: a app preenche as 8 semanas seguintes da escala e vai-as completando. Os turnos também se podem importar do calendário de trabalho (1 calendário, para os próximos 14 dias, na versão grátis; vários, com sincronização automática, no Premium). A app mede depois cada janela desde o fim de um turno até ao início do seguinte, em vez de um dia da meia-noite à meia-noite.
 
 O ecrã Hoje planeia a janela de sono antes do turno seguinte, com uma sesta opcional ou sugerida. O gráfico de dívida de sono mostra a dívida média por noite nos últimos 12 ciclos, com a etiqueta «Dívida a aumentar», «Estável» ou «A recuperar». Assim vê-se em que partes da rotação a dívida mais cresceu. O «Estado de prontidão», do Premium, classifica em «Baixo», «OK» ou «Bom» o sono desde o último turno face ao objetivo de sono. A «Pontuação de recuperação por turnos», também do Premium, fica limitada a 79 quando o intervalo entre dois turnos é mais curto do que o objetivo de sono (exceto em dias de folga), como nos retornos rápidos mais apertados. A [página da metodologia](/apps/aftershift/methodology/){: hreflang="en"} (em inglês) explica como se calculam as pontuações.
 

@@ -2,7 +2,7 @@
 layout: default
 ref: /lagerland-apps/
 permalink: /es-mx/lagerland-apps/
-translated_from: 2026-12-20
+translated_from: 2026-12-23
 title: "Acerca de Lagerland Apps, estudio de un desarrollador independiente"
 quick_answer: "Lagerland Apps es un estudio de una sola persona en Finlandia que crea apps para dispositivos Apple. Un solo desarrollador independiente diseña, programa, prueba y da soporte a sus {APP_COUNT} apps para iPhone, iPad, Apple Watch y Mac. Ninguna app incluye SDK de publicidad o de analítica, solicita el IDFA ni te pide crear una cuenta, y ninguna envía tus datos a un servidor del estudio. El estudio se sostiene con lo que pagan quienes usan las apps."
 seo:
@@ -121,7 +121,7 @@ last_updated: 2026-12-23
   <div class="grid grid-4 stagger">
     <div class="card"><div class="card-title">iPhone</div><div class="card-text">Casi todas las apps, desde salud y planeación hasta pagos, lectura y juegos.</div></div>
     <div class="card"><div class="card-title">iPad</div><div class="card-text">Los juegos de mesa, los dos rompecabezas de lógica, MediaKit, Observa, Pawza, Taskful Day y WanderWiki.</div></div>
-    <div class="card"><div class="card-title">Apple Watch</div><div class="card-text">GymLogger X, Observa y Taskful Day, además de la app de EarnLock para el reloj con Premium.</div></div>
+    <div class="card"><div class="card-title">Apple Watch</div><div class="card-text">AfterShift, GymLogger X, Observa y Taskful Day, además de la app de EarnLock para el reloj con Premium.</div></div>
     <div class="card"><div class="card-title">Mac</div><div class="card-text">AppMeta y Mockly, para desarrolladores del App Store; además, MediaKit, Taskful Day y los tres juegos de mesa.</div></div>
   </div>
 </section>

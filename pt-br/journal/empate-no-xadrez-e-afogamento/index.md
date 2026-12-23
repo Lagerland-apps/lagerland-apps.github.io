@@ -131,7 +131,7 @@ Se o tempo do adversário acabar, você só vence se alguma sequência de lances
 
 ## Como o Chessful ajuda com finais
 
-O [Chessful](/pt-br/apps/chessful/), nosso app, tem 96 posições de final em 7 categorias, a começar pelos mates básicos, para você jogar contra o Stockfish com força total. É um bom treino para dar mate sem afogar o rei. O primeiro final de cada categoria é grátis, e os demais fazem parte do Pro. O app também analisa as suas partidas do Chess.com ou do Lichess, que entram como arquivo ou texto PGN: ele não se conecta às suas contas nesses sites. Para ler os lances, veja a [notação do xadrez](/pt-br/journal/notacao-do-xadrez/).
+O [Chessful](/pt-br/apps/chessful/), nosso app, tem 96 posições de final em 7 categorias, a começar pelos mates básicos, para você jogar contra o Stockfish com força total. É um bom treino para dar mate sem afogar o rei. O primeiro final de cada categoria é grátis, e os demais fazem parte do Pro. O app também analisa as suas partidas do Chess.com ou do Lichess, que entram pelo seu nome de usuário ou como arquivo ou texto PGN, sem que o app peça sua senha. Para ler os lances, veja a [notação do xadrez](/pt-br/journal/notacao-do-xadrez/).
 
 ## Fontes
 

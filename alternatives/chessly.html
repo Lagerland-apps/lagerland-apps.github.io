@@ -15,7 +15,7 @@ seo:
     - chess training from your own games
     - Stockfish iPhone offline
     - chess training app no account
-last_updated: 2026-11-08
+last_updated: 2026-12-23
 ---
 
 {%- assign app = site.apps | where: "slug", "chessful" | first -%}
@@ -50,7 +50,7 @@ last_updated: 2026-11-08
     { "@type": "Question", "name": "What is the best Chessly alternative for iPhone?", "acceptedAnswer": { "@type": "Answer", "text": "Chessful suits a player who already has an opening and wants to see how it goes in real games. Chessly sells opening-repertoire video courses by Levy Rozman (GothamChess) and other titled players. Chessful analyses your games with Stockfish on your iPhone, iPad, or Mac, shows where you leave the book in Opening Repertoire, explains each mistake in plain language, and builds your daily training from those mistakes. They work well together: Chessly for the opening curriculum, Chessful for what happens once the game leaves it." } },
     { "@type": "Question", "name": "Does Chessful have video opening courses like Chessly?", "acceptedAnswer": { "@type": "Answer", "text": "No. Chessful has no video courses and no coach-presented curriculum. It has 156 interactive lessons, free, that start with the board itself and include sections on openings, endgames, and strategy. Its training comes from the mistakes in your own games, each tagged with one of 10 types such as Missed Fork, Poor King Safety, or Opening Inaccuracy." } },
     { "@type": "Question", "name": "How much does Chessful cost compared to Chessly?", "acceptedAnswer": { "@type": "Answer", "text": "Chessful is free with daily limits: 2 analyses, 3 puzzles, and 2 coach hints a day, the first 10 opponents, and all 156 lessons. Pro removes the limits for {P_MONTHLY@chessful}/month or {P_YEARLY@chessful}/year, each with a {TRIAL@chessful}, or {P_LIFETIME@chessful} once. Chessly sells video courses with a paid membership; check Chessly for current prices." } },
-    { "@type": "Question", "name": "Can I use both Chessly and Chessful?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Chessly is an opening curriculum: you work through a structured repertoire with a strong coach. Chessful covers the rest of the game you actually played, from hanging pieces and missed forks to king safety and endgame errors. Import your games from Chess.com or Lichess as PGN, and Chessful turns their mistakes into training." } },
+    { "@type": "Question", "name": "Can I use both Chessly and Chessful?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Chessly is an opening curriculum: you work through a structured repertoire with a strong coach. Chessful covers the rest of the game you actually played, from hanging pieces and missed forks to king safety and endgame errors. Import your games from Chess.com or Lichess by username or as PGN, and Chessful turns their mistakes into training." } },
     { "@type": "Question", "name": "Does Chessful check the openings I play?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Opening Repertoire reads your analysed games and shows the openings you play most, how you score in each, and where you leave the book. Pro adds the full move tree, engine corrections, and drills for the lines you keep getting wrong. Chessful tracks the repertoire you actually play, while Chessly teaches you a recommended repertoire from scratch." } }
   ]
 }
@@ -94,7 +94,7 @@ last_updated: 2026-11-08
     </div>
     <div class="card">
       <div class="card-title">Offline support</div>
-      <div class="card-text"><strong>Chessful:</strong> Playing, analysis, lessons, puzzles, and endgames work offline. Purchases and Game Center need a connection.<br><br><strong>Chessly:</strong> Video courses stream, or download for offline use. It is account-based.</div>
+      <div class="card-text"><strong>Chessful:</strong> Playing, analysis, lessons, puzzles, and endgames work offline. Purchases, Game Center, iCloud Sync, and fetching games by username need a connection.<br><br><strong>Chessly:</strong> Video courses stream, or download for offline use. It is account-based.</div>
     </div>
     <div class="card">
       <div class="card-title">Account requirement</div>
@@ -112,7 +112,7 @@ last_updated: 2026-11-08
         <li>A check on the openings you already play, with your score in each and where you leave the book</li>
         <li>Training built from the mistakes you actually make</li>
         <li>Each mistake explained in plain language, worded for your level</li>
-        <li>Your Chess.com or Lichess games reviewed from a PGN export</li>
+        <li>Your Chess.com or Lichess games reviewed, fetched by username or from a PGN export</li>
         <li>40 opponents to play in the app, from 400 to 2400 Elo</li>
       </ul>
     </div>
@@ -143,7 +143,7 @@ last_updated: 2026-11-08
     <details class="faq-item" open><summary>What is the best Chessly alternative for iPhone?</summary><div class="faq-a">Chessful suits a player who already has an opening and wants to see how it goes in real games. Chessly sells opening-repertoire video courses by Levy Rozman (GothamChess) and other titled players. Chessful analyses your games with Stockfish on your iPhone, iPad, or Mac, shows where you leave the book in Opening Repertoire, explains each mistake in plain language, and builds your daily training from those mistakes. They work well together: Chessly for the opening curriculum, Chessful for what happens once the game leaves it.</div></details>
     <details class="faq-item"><summary>Does Chessful have video opening courses like Chessly?</summary><div class="faq-a">No. Chessful has no video courses and no coach-presented curriculum. It has 156 interactive lessons, free, that start with the board itself and include sections on openings, endgames, and strategy. Its training comes from the mistakes in your own games, each tagged with one of 10 types such as Missed Fork, Poor King Safety, or Opening Inaccuracy.</div></details>
     <details class="faq-item"><summary>How much does Chessful cost compared to Chessly?</summary><div class="faq-a">Chessful is free with daily limits: 2 analyses, 3 puzzles, and 2 coach hints a day, the first 10 opponents, and all 156 lessons. Pro removes the limits for {P_MONTHLY@chessful}/month or {P_YEARLY@chessful}/year, each with a {TRIAL@chessful}, or {P_LIFETIME@chessful} once. Chessly sells video courses with a paid membership; check Chessly for current prices.</div></details>
-    <details class="faq-item"><summary>Can I use both Chessly and Chessful?</summary><div class="faq-a">Yes. Chessly is an opening curriculum: you work through a structured repertoire with a strong coach. Chessful covers the rest of the game you actually played, from hanging pieces and missed forks to king safety and endgame errors. Import your games from Chess.com or Lichess as PGN, and Chessful turns their mistakes into training.</div></details>
+    <details class="faq-item"><summary>Can I use both Chessly and Chessful?</summary><div class="faq-a">Yes. Chessly is an opening curriculum: you work through a structured repertoire with a strong coach. Chessful covers the rest of the game you actually played, from hanging pieces and missed forks to king safety and endgame errors. Import your games from Chess.com or Lichess by username or as PGN, and Chessful turns their mistakes into training.</div></details>
     <details class="faq-item"><summary>Does Chessful check the openings I play?</summary><div class="faq-a">Yes. Opening Repertoire reads your analysed games and shows the openings you play most, how you score in each, and where you leave the book. Pro adds the full move tree, engine corrections, and drills for the lines you keep getting wrong. Chessful tracks the repertoire you actually play, while Chessly teaches you a recommended repertoire from scratch.</div></details>
   </div>
 </section>

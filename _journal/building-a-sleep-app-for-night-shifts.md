@@ -13,9 +13,9 @@ seo:
     - "sleep app nurses"
     - "aftershift"
 date: 2026-01-24
-last_updated: 2026-10-29
+last_updated: 2026-12-23
 lede: "Most sleep apps assume an 11pm bedtime and a 7am alarm. The people who keep hospitals, airports, and emergency rooms running don't live that way. AfterShift is the app I built after hearing the same complaint from too many friends in scrubs."
-quick_answer: "AfterShift is an iPhone sleep app for rotating-shift workers such as nurses, paramedics, and firefighters, whose schedules break the 9-to-5 assumptions built into generic sleep trackers. It measures sleep shift to shift instead of midnight to midnight, with naps included, reads your sleep from Apple Health, fills your roster from a repeating rotation, and times wind-down, caffeine cut-off, and nap reminders to your next shift. A Readiness rating for the next shift is part of Premium."
+quick_answer: "AfterShift is a sleep app for iPhone and Apple Watch, made for rotating-shift workers such as nurses, paramedics, and firefighters, whose schedules break the 9-to-5 assumptions built into generic sleep trackers. It measures sleep shift to shift instead of midnight to midnight, with naps included, reads your sleep from Apple Health, fills your roster from a repeating rotation, and times wind-down, caffeine cut-off, and nap reminders to your next shift. A Readiness rating for the next shift is part of Premium."
 faq:
   - q: "What is the best sleep app for night shift nurses?"
     a: "AfterShift is made for rotating-shift workers, including ICU and ER nurses. It measures your sleep in the window between one shift and the next, so a daytime sleep block or a pre-shift nap counts toward the sleep between your shifts instead of being judged against a night you didn't have. With Premium, a Readiness rating tells you how recovered you are for the next shift. Its scores are informational, not clinically validated."

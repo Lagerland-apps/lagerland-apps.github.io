@@ -16,7 +16,7 @@ seo:
     - alternativa a pdf expert
     - comparativa apps iphone
     - alternativa a opal
-last_updated: 2026-12-20
+last_updated: 2026-12-23
 ---
 {%- include t.html -%}
 {%- assign es_alt_count = site.pages | where: "lang", "es" | where_exp: "p", "p.url contains '/es/alternatives/'" | size | minus: 1 -%}
@@ -157,7 +157,7 @@ last_updated: 2026-12-20
       <a class="card card-compared" href="/es/alternatives/chess-com/">
         <span class="pill">Juegos de mesa</span>
         <h3 class="card-compared-title">Chessful <span class="card-compared-vs">{{ t.alt_vs }}</span> Chess.com</h3>
-        <p class="card-text">Importa tus partidas de Chess.com como PGN y Chessful las analiza en tu dispositivo, sin cuenta. Para jugar en línea contra otros jugadores, Chess.com sigue siendo la opción.</p>
+        <p class="card-text">Importa tus partidas de Chess.com por nombre de usuario o en PGN: Chessful las analiza en tu dispositivo, sin conexión y sin cuenta, y explica cada error. Para jugar en línea contra otros jugadores, Chess.com sigue siendo la opción.</p>
         <span class="card-compared-cta">{{ t.alt_read }}</span>
       </a>
       <a class="card card-compared" href="/es/alternatives/lichess/">

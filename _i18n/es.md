@@ -453,7 +453,7 @@ es-keywords.md per page.
 - Two counts from two sources (Two Dots: «más de 5000 niveles» in the Spanish listing, 7600 in its help centre per the English check):
   both stay, each attributed.
 - Apple's «Editors' Choice» has no sourced Apple Spain label in es-apple-terms.md: describe it («elegido por los editores del App Store»).
-- AfterShift has no Apple Watch app: a verdict may name the competitor's Watch app as a reason to pick it.
+- AfterShift has an Apple Watch app since 3.1.0 (watchOS 26 or later): never name a competitor's Watch app as a reason to pick it. It saves the naps you time but doesn't record other sleep. There is no iPad app.
 - Comparison pages never take an app page's own keyword (Millrace `juegos de lógica sin anuncios`, `juegos sin internet iphone`; Tare
   `juegos de ingenio iphone`; Observa `hrv apple watch`).
 - Taskful Day's Spanish parser knows «mañana» and «a las» (TaskfulDayKit/Parsing/KeywordPacks.swift): «Estirar mañana a las 7:00».

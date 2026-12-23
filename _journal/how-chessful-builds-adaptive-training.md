@@ -30,7 +30,7 @@ mentioned_apps:
   - chessful
 read_time: "7 min read"
 excerpt: "The design note for Chessful's adaptive training: how an on-device Stockfish review becomes 10 types of explained mistakes, how those mistakes feed five skill bars, and how they come back as daily training and spaced review built from your own games instead of a generic puzzle pool."
-last_updated: 2026-11-08
+last_updated: 2026-12-23
 ---
 
 When a chess app says "adaptive training," it usually means one of two things: "we have a difficulty slider," or "we have a recommendation algorithm over a fixed puzzle library." Chessful does neither.
@@ -45,7 +45,7 @@ When a game ends, Game Review runs Stockfish on the same device. There is no clo
 
 This part looks like every other chess analyser, and it's a commodity. In Chessful the engine output is the **input** to the next step and not the thing you're left with. A centipawn graph on its own tells you where a game turned, and it doesn't tell you what to practise.
 
-Free players get 2 analyses a day; Pro removes the limit. Games you play against Chessful's opponents count, and so do games you import as a PGN file from Chess.com or Lichess.
+Free players get 2 analyses a day; Pro removes the limit. Games you play against Chessful's opponents count, and so do games you import from Chess.com or Lichess, by username or as a PGN file.
 
 ## Step 2: Every mistake explained, with a type
 
@@ -101,7 +101,7 @@ This part takes longest to pay off. It only says something once you've played an
 ## What adaptive training in Chessful doesn't do
 
 - **It doesn't replace studying.** Drilling your own mistakes closes specific gaps, but structured study still matters. Chessful's 156 lessons cover the basics through to strategy, and a good endgame book or opening course adds to that. Structured study and drilling your real losses add up.
-- **It doesn't replace playing.** The training needs your games to work with. Chessful has 40 opponents from 400 to 2400 Elo (the first 10 are free), and you can import your own games as PGN, but the training only knows what you've played.
+- **It doesn't replace playing.** The training needs your games to work with. Chessful has 40 opponents from 400 to 2400 Elo (the first 10 are free), and you can import your own games by username or as PGN, but the training only knows what you've played.
 - **It doesn't replace live human play.** Chessful has no online play, matchmaking, or clocks; every game is against its built-in opponents. Chess.com and Lichess cover live play well, and the two complement each other.
 - **It isn't a black box.** The 10 mistake types and five skill bars are visible in the app, and spaced repetition on SM-2 is a well-known schedule. You can see what the trainer is doing and why, and argue with it.
 
@@ -113,4 +113,4 @@ We try to explain how our apps reach their answers. [Observa](/apps/observa/) li
 
 ---
 
-[Chessful is available on the App Store.](https://apps.apple.com/app/id6761336870) The free version includes all 156 lessons, the first 10 of the 40 opponents, the first endgame in each category, every mistake explanation, PGN import, and progress tracking, with 2 game analyses, 3 puzzles, and 2 coach hints a day. Pro removes the daily limits and unlocks all 40 opponents, all 96 endgames, the full opening repertoire with line drills, and Weekly Comparison and Weakness Trends. It costs {P_MONTHLY@chessful}/month or {P_YEARLY@chessful}/year, each with a {TRIAL@chessful}, or {P_LIFETIME@chessful} once for lifetime access. The companion design note on the forty opponents is [Forty chess opponents, and none of them are me](/journal/forty-chess-opponents/).
+[Chessful is available on the App Store.](https://apps.apple.com/app/id6761336870) The free version includes all 156 lessons, the first 10 of the 40 opponents, the first endgame in each category, every mistake explanation, game import, iCloud Sync, and progress tracking, with 2 game analyses, 3 puzzles, and 2 coach hints a day. Pro removes the daily limits and unlocks all 40 opponents, all 96 endgames, the full opening repertoire with line drills, and Weekly Comparison and Weakness Trends. It costs {P_MONTHLY@chessful}/month or {P_YEARLY@chessful}/year, each with a {TRIAL@chessful}, or {P_LIFETIME@chessful} once for lifetime access. The companion design note on the forty opponents is [Forty chess opponents, and none of them are me](/journal/forty-chess-opponents/).

@@ -3,8 +3,8 @@ layout: journal
 slug: how-to-sleep-after-a-night-shift
 ref: /journal/how-to-sleep-after-a-night-shift/
 permalink: /fr/journal/how-to-sleep-after-a-night-shift/
-translated_from: 2026-10-29
-last_updated: 2026-11-08
+translated_from: 2026-12-23
+last_updated: 2026-12-23
 date: 2026-11-08
 title: "Bien dormir après une nuit de travail : trajet du retour, chambre sombre, sieste et jours de repos"
 seo:
@@ -112,7 +112,7 @@ Les problèmes de sommeil persistants ne doivent pas être ignorés, dit le NIOS
 
 ## Où AfterShift trouve sa place
 
-[AfterShift](/fr/apps/aftershift/) est une app iPhone pour les personnes en travail de nuit, en rotation ou d’astreinte. C’est un outil de suivi à visée informative : il montre ce que fait votre sommeil autour de vos postes, mais il ne diagnostique ni ne traite rien, et aucun des conseils ci-dessus n’en dépend. Là où il rejoint ces conseils :
+[AfterShift](/fr/apps/aftershift/) est une app pour iPhone et Apple Watch destinée aux personnes en travail de nuit, en rotation ou d’astreinte. C’est un outil de suivi à visée informative : il montre ce que fait votre sommeil autour de vos postes, mais il ne diagnostique ni ne traite rien, et aucun des conseils ci-dessus n’en dépend. Là où il rejoint ces conseils :
 
 - **Il lit votre sommeil et le situe.** AfterShift lit le sommeil dans Apple Santé, siestes comprises, et n’y écrit ni ne partage jamais rien. La chronologie de récupération de l’onglet Aujourd’hui place sur une même ligne votre dernier poste, votre sommeil, vos siestes et votre prochain poste : vous voyez où chaque sommeil est tombé.
 - **Il montre si les changements dans la chambre ont servi.** Pour chaque sommeil, vous voyez le temps de sommeil par rapport au temps au lit, l’efficacité du sommeil, le point médian du sommeil et si vous avez dormi dans la plage prévue. Si de nouveaux stores occultants aident, c’est là que cela se voit.
@@ -120,6 +120,6 @@ Les problèmes de sommeil persistants ne doivent pas être ignorés, dit le NIOS
 - **Il cale la caféine sur votre prochain poste, pas sur l’horloge.** La configuration demande la durée de votre trajet aller et votre sensibilité à la caféine. Un rappel de limite de caféine est calé sur votre prochain poste, et cette limite s’adapte à ce que vous avez bu et à votre sensibilité. Vous enregistrez la caféine depuis l’onglet Aujourd’hui d’un seul toucher ; les statistiques de caféine font partie de Premium.
 - **L’onglet Conseils** propose de courts textes sur la lumière, les siestes, le moment de la caféine et l’environnement de sommeil de jour.
 
-Avec Premium, chaque sommeil reçoit aussi un score de récupération par postes, construit à partir de la durée, de la continuité et des phases du sommeil. Comme tout le reste à l’écran, il est là pour vous informer ; il ne juge pas votre sommeil. Il n’y a pas de compte et vos données restent sur votre iPhone ; la [page de confidentialité](/fr/apps/aftershift/privacy/) en donne le détail, et [l’article sur la conception de l’app](/journal/building-a-sleep-app-for-night-shifts/){: hreflang="en"} (en anglais) explique pourquoi elle traite le sommeil de jour comme normal.
+Avec Premium, chaque sommeil reçoit aussi un score de récupération par postes, construit à partir de la durée, de la continuité et des phases du sommeil. Comme tout le reste à l’écran, il est là pour vous informer ; il ne juge pas votre sommeil. Il n’y a pas de compte et vos données restent sur vos appareils ; la [page de confidentialité](/fr/apps/aftershift/privacy/) en donne le détail, et [l’article sur la conception de l’app](/journal/building-a-sleep-app-for-night-shifts/){: hreflang="en"} (en anglais) explique pourquoi elle traite le sommeil de jour comme normal.
 
 Les conseils eux-mêmes sont gratuits et plus anciens que n’importe quelle app : une chambre noire, de la caféine en début de poste, une sieste avant la nuit suivante, et un médecin si le sommeil ne vient toujours pas.

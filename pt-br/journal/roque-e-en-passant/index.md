@@ -96,7 +96,7 @@ O roque tira o rei do centro, deixa-o atrás dos próprios peões e coloca a tor
 
 ## O roque e o en passant no Chessful
 
-No [Chessful](/pt-br/apps/chessful/), nosso app, as 156 lições grátis partem do próprio tabuleiro e do movimento das peças, e cada erro das suas partidas ganha um cartão com o lance que você fez, o melhor e o motivo. Também dá para importar partidas do Chess.com ou do Lichess em PGN e revê-las com o Stockfish no aparelho. O plano grátis limita a análise a 2 partidas por dia.
+No [Chessful](/pt-br/apps/chessful/), nosso app, as 156 lições grátis partem do próprio tabuleiro e do movimento das peças, e cada erro das suas partidas ganha um cartão com o lance que você fez, o melhor e o motivo. Também dá para importar partidas do Chess.com ou do Lichess pelo nome de usuário ou em PGN e revê-las com o Stockfish no aparelho. O plano grátis limita a análise a 2 partidas por dia.
 
 ## Fontes
 

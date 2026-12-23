@@ -21,14 +21,14 @@ faq:
   - q: "Does Chessful explain my mistakes in plain language?"
     a: "Yes. After a game, Stockfish checks every move on your device. Each mistake shows what you played, what was best, why the better move works, and the line that punishes your move, worded for the coaching level you choose. Each one is tagged with one of 10 mistake types, such as Hanging Piece, Missed Fork, or Endgame Error."
   - q: "Does Chessful require an internet connection or account?"
-    a: "No account, and no connection for the chess itself. All 40 opponents, the Stockfish analysis, lessons, and puzzles run on your device, so you can play on a flight. Buying or restoring Pro and the optional Game Center need a connection."
+    a: "No account, and no connection for the chess itself. All 40 opponents, the Stockfish analysis, lessons, and puzzles run on your device, so you can play on a flight. Buying or restoring Pro, the optional Game Center, iCloud Sync, and fetching games by username need a connection."
   - q: "Is Chessful a replacement for chess.com or lichess?"
-    a: "No. Chessful has no online play, matchmaking, or clocks; every game is against its built-in opponents. Game Center leaderboards are optional. For rated games against people, chess.com and lichess remain the right tools, and you can import those games into Chessful as PGN to review them."
+    a: "No. Chessful has no online play, matchmaking, or clocks; every game is against its built-in opponents. Game Center leaderboards are optional. For rated games against people, chess.com and lichess remain the right tools, and you can import those games into Chessful by username or as PGN to review them."
 mentioned_apps:
   - chessful
 read_time: "4 min read"
 excerpt: "Why playing 'the engine at level 7' is unsatisfying, how Chessful gives each of its 40 opponents a name, a style, strengths, and weaknesses, and why the post-game explanations matter as much as the opponents."
-last_updated: 2026-11-08
+last_updated: 2026-12-23
 ---
 
 I learned chess from my grandfather and never got past competent. The reason I built [Chessful](/apps/chessful/) is that gap: I wanted an app that explained what I'd done wrong the way my grandfather would have, in plain language, instead of pointing at an evaluation graph and expecting me to read it.
@@ -67,7 +67,7 @@ Those mistakes then become the puzzles in your daily training, and spaced repeti
 
 Chessful is not a chess.com replacement. It has no online play, matchmaking, or clocks. Those products exist and are excellent at competitive play. Game Center leaderboards and achievements are there if you want them, and they are optional.
 
-Chessful is for the player who wants to improve on their own against varied opponents, with explanations they can actually read, on a flight, in a kitchen, or between meetings. It needs no account, and the chess itself works offline. If you also play online, export your games as PGN and import them, so the same analysis covers those games too.
+Chessful is for the player who wants to improve on their own against varied opponents, with explanations they can actually read, on a flight, in a kitchen, or between meetings. It needs no account, and the chess itself works offline. If you also play online, import those games by username or as PGN, so the same analysis covers those games too.
 
 ## A small, personal note
 

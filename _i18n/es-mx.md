@@ -216,7 +216,6 @@ Research, store data and raw suggestions: `~/Downloads/githubcode/es-mx-tier2-re
 Queue for Tier 4 (strong how-to queries): comprimir un video para WhatsApp, dónde está el portapapeles en iPhone, dividir gastos en pareja, cuánto se deja de propina en
 México, fecha de corte y fecha de pago, cada cuánto se desparasita un perro, jornada acumulada IMSS, presupuesto quincenal.
 Competitor prices on guides: typed as in the Mexican store (`$1,499.00`), read 2026-12-23; a period only where the purchase row names it.
-AfterShift: until I-0554 is decided, no page of ours says it has or lacks a Watch app, or gives a maximum cycle length (the Tier 1 app page still does).
 
 ## Tier 3 keywords (2026-12-23)
 

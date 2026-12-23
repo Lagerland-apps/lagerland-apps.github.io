@@ -112,7 +112,7 @@ Entenda a ideia antes de decorar: quando o adversário joga algo inesperado, ela
 
 ## Como o Chessful acompanha suas aberturas
 
-O [Chessful](/pt-br/apps/chessful/), nosso app, monta o “Repertório de aberturas” com as suas partidas analisadas: o que você mais joga, seu aproveitamento e onde você sai da teoria. No plano grátis, são 2 análises por dia e uma parte do repertório. O repertório completo, com a árvore de lances, as correções do motor e os treinos das linhas que você continua errando, faz parte do Pro. As 156 lições, que também tratam de aberturas, são grátis. Partidas do Chess.com ou do Lichess entram como arquivo ou texto PGN, porque o app não se conecta às suas contas nesses sites.
+O [Chessful](/pt-br/apps/chessful/), nosso app, monta o “Repertório de aberturas” com as suas partidas analisadas: o que você mais joga, seu aproveitamento e onde você sai da teoria. No plano grátis, são 2 análises por dia e uma parte do repertório. O repertório completo, com a árvore de lances, as correções do motor e os treinos das linhas que você continua errando, faz parte do Pro. As 156 lições, que também tratam de aberturas, são grátis. Partidas do Chess.com ou do Lichess entram pelo seu nome de usuário ou como arquivo ou texto PGN, e o app nunca pede sua senha.
 
 ## Fontes
 

@@ -2,7 +2,7 @@
 layout: default
 ref: /lagerland-apps/
 permalink: /pt-br/lagerland-apps/
-translated_from: 2026-12-20
+translated_from: 2026-12-23
 title: "Sobre a Lagerland Apps, estúdio de um desenvolvedor independente"
 quick_answer: "A Lagerland Apps é um estúdio de uma só pessoa na Finlândia que cria apps para aparelhos da Apple. Um único desenvolvedor independente cuida do design, do código, dos testes e do suporte de todos os {APP_COUNT} apps, para iPhone, iPad, Apple Watch e Mac. Nenhum app traz SDK de publicidade ou de análise, solicita o IDFA, pede para você criar uma conta ou envia seus dados para um servidor do estúdio. Quem sustenta o estúdio são as pessoas que pagam pelos apps."
 seo:
@@ -121,7 +121,7 @@ last_updated: 2026-12-23
   <div class="grid grid-4 stagger">
     <div class="card"><div class="card-title">iPhone</div><div class="card-text">Quase todos os apps, de saúde e planejamento a contas a pagar, leitura e jogos.</div></div>
     <div class="card"><div class="card-title">iPad</div><div class="card-text">Os jogos de tabuleiro, os dois quebra-cabeças de lógica, o MediaKit, o Observa, o Pawza, o Taskful Day e o WanderWiki.</div></div>
-    <div class="card"><div class="card-title">Apple Watch</div><div class="card-text">O GymLogger X, o Observa e o Taskful Day, além do app do EarnLock para o relógio, com o Premium.</div></div>
+    <div class="card"><div class="card-title">Apple Watch</div><div class="card-text">O AfterShift, o GymLogger X, o Observa e o Taskful Day, além do app do EarnLock para o relógio, com o Premium.</div></div>
     <div class="card"><div class="card-title">Mac</div><div class="card-text">O AppMeta e o Mockly, para quem publica na App Store, o MediaKit, o Taskful Day e os três jogos de tabuleiro.</div></div>
   </div>
 </section>

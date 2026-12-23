@@ -3,7 +3,7 @@ layout: journal
 slug: caffeina-quanto-dura-effetto
 permalink: /it/journal/caffeina-quanto-dura-effetto/
 local_only: true
-last_updated: 2026-11-19
+last_updated: 2026-12-23
 date: 2026-11-19
 title: "Quanto dura l’effetto della caffeina di un caffè e quanta ne resta nel corpo"
 seo:
@@ -113,7 +113,7 @@ Per i turni e la legge sul riposo c’è l’articolo [Come funzionano i turni a
 
 ## Gli orari della caffeina in AfterShift
 
-[AfterShift](/it/apps/aftershift/) è un’app per iPhone per il sonno e il recupero di chi lavora a turni. È uno strumento informativo, non una diagnosi né una cura, e nessun numero di questa pagina viene dall’app.
+[AfterShift](/it/apps/aftershift/) è un’app per iPhone e Apple Watch dedicata al sonno e al recupero di chi lavora a turni. È uno strumento informativo, non una diagnosi né una cura, e nessun numero di questa pagina viene dall’app.
 
 Per la caffeina l’app ti manda un promemoria di stop alla caffeina regolato sul tuo prossimo turno, così lo stop si sposta quando si spostano i tuoi turni. Registri un caffè con un tocco, oppure con una pressione prolungata un espresso, una bevanda energetica, un tè o altro, e il promemoria si adatta alla quantità di caffeina che hai assunto e alla sensibilità che hai impostato. Premium aggiunge il dettaglio sulla caffeina a ogni sonno nel dettaglio del recupero. Prezzi e prova gratuita sono sulla [pagina dell’app](/it/apps/aftershift/).
 

@@ -101,7 +101,7 @@ Uma [revisão sistemática de 22 estudos](https://pubmed.ncbi.nlm.nih.gov/260726
 
 ## Onde o AfterShift entra
 
-O [AfterShift](/pt-br/apps/aftershift/) é nosso app de iPhone para quem trabalha em turnos. Você configura o ciclo uma vez, e ele preenche as próximas 8 semanas da escala, importa o sono do app Saúde e ajusta os lembretes ao próximo turno. No Premium, a Pontuação de recuperação por turnos fica limitada quando o intervalo entre dois turnos é menor que a sua meta de sono, exceto em folgas.
+O [AfterShift](/pt-br/apps/aftershift/) é nosso app para iPhone e Apple Watch, feito para quem trabalha em turnos. Você configura o ciclo uma vez, e ele preenche as próximas 8 semanas da escala, importa o sono do app Saúde e ajusta os lembretes ao próximo turno. No Premium, a Pontuação de recuperação por turnos fica limitada quando o intervalo entre dois turnos é menor que a sua meta de sono, exceto em folgas.
 
 Ele não calcula pagamento nem fiscaliza a lei: a conferência das 11 horas é sua. Para comparar apps de escala, veja o [guia de apps de escala de trabalho](/pt-br/guides/app-escala-de-trabalho/).
 

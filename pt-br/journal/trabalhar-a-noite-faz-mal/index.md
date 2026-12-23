@@ -103,7 +103,7 @@ O NIOSH também lembra que insônia, apneia e outros distúrbios do sono podem [
 
 ## Onde o nosso app ajuda
 
-O [AfterShift](/pt-br/apps/aftershift/) é nosso app de iPhone para quem trabalha em turnos. Ele mede o sono entre um turno e outro, com os cochilos lidos do app Saúde, e ajusta os lembretes de relaxamento, limite de cafeína e cochilo ao próximo turno. O app não diagnostica nada nem calcula o risco de doenças, e depende de um Apple Watch ou de outro app que grave o sono no app Saúde.
+O [AfterShift](/pt-br/apps/aftershift/) é nosso app para iPhone e Apple Watch, feito para quem trabalha em turnos. Ele mede o sono entre um turno e outro, com os cochilos lidos do app Saúde, e ajusta os lembretes de relaxamento, limite de cafeína e cochilo ao próximo turno. O app não diagnostica nada nem calcula o risco de doenças, e depende de um Apple Watch ou de outro app que grave o sono no app Saúde.
 
 ## Fontes
 

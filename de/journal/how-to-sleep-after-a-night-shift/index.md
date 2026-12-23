@@ -3,8 +3,8 @@ layout: journal
 slug: how-to-sleep-after-a-night-shift
 ref: /journal/how-to-sleep-after-a-night-shift/
 permalink: /de/journal/how-to-sleep-after-a-night-shift/
-translated_from: 2026-10-29
-last_updated: 2026-11-08
+translated_from: 2026-12-23
+last_updated: 2026-12-23
 date: 2026-10-29
 title: "Schlafen nach der Nachtschicht: Heimweg, dunkles Zimmer, Nickerchen und freie Tage"
 seo:
@@ -110,7 +110,7 @@ Anhaltende Schlafprobleme sollte man nicht ignorieren, sagt das NIOSH, und eine 
 
 ## Wo AfterShift dazu passt
 
-[AfterShift](/de/apps/aftershift/) ist eine iPhone-App für Menschen mit Nacht-, Wechsel- und Bereitschaftsdienst. Die App dient der Information und zeigt dir, was dein Schlaf rund um deine Schichten macht. Eine Diagnose stellt AfterShift nicht, die App behandelt nichts, und keiner der Ratschläge oben hängt von ihr ab. Hier trifft sie auf diese Ratschläge:
+[AfterShift](/de/apps/aftershift/) ist eine App für iPhone und Apple Watch, gemacht für Menschen mit Nacht-, Wechsel- und Bereitschaftsdienst. Die App dient der Information und zeigt dir, was dein Schlaf rund um deine Schichten macht. Eine Diagnose stellt AfterShift nicht, die App behandelt nichts, und keiner der Ratschläge oben hängt von ihr ab. Hier trifft sie auf diese Ratschläge:
 
 - **AfterShift liest deinen Schlaf und ordnet ihn ein.** Die App übernimmt den Schlaf aus Apple Health, Nickerchen eingeschlossen, und schreibt oder teilt diese Daten nie. Der Erholungsverlauf auf dem Tab „Heute“ zeigt deine letzte Schicht, deinen Schlaf, deine Nickerchen und deine nächste Schicht auf einer Linie, sodass du siehst, wo jeder Schlaf lag.
 - **Du siehst, ob Änderungen im Schlafzimmer gewirkt haben.** Zu jedem Schlaf siehst du die Schlafzeit im Vergleich zur Zeit im Bett, die Schlafeffizienz, den Schlafmittelpunkt und ob du im geplanten Fenster geschlafen hast. Helfen die neuen Verdunkelungsrollos, siehst du es dort.
@@ -118,6 +118,6 @@ Anhaltende Schlafprobleme sollte man nicht ignorieren, sagt das NIOSH, und eine 
 - **Koffein richtet sich nach deiner nächsten Schicht, nicht nach der Uhr.** Bei der Einrichtung fragt AfterShift nach der Dauer deines Arbeitswegs (einfache Strecke) und nach deiner Koffeinempfindlichkeit. Die Erinnerung zum Koffein-Stopp ist auf deine nächste Schicht abgestimmt und passt sich daran an, was du getrunken hast und wie empfindlich du bist. Koffein erfasst du auf dem Tab „Heute“ mit einem Tipp; die Koffein-Statistiken gehören zu Premium.
 - **Der Tab „Ratgeber“** hat kurze Erklärungen zu Licht, Nickerchen, dem richtigen Zeitpunkt für Koffein und der Schlafumgebung am Tag.
 
-Mit Premium bekommt jeder Schlaf außerdem einen Schichterholungswert aus Schlafdauer, Kontinuität und Schlafphasen. Wie alles andere auf dem Bildschirm soll er dich informieren und deinen Schlaf nicht bewerten. Du brauchst kein Konto, und deine Daten bleiben auf deinem iPhone; die Einzelheiten stehen in der [Datenschutzerklärung](/de/apps/aftershift/privacy/), und [der Artikel über die Entstehung der App](/journal/building-a-sleep-app-for-night-shifts/){: hreflang="en"} (auf Englisch) erklärt, warum AfterShift Schlaf am Tag als normal behandelt. Weitere Apps und Hilfen rund um Schichtarbeit findest du auf der Seite [für Schichtarbeitende](/de/for/shift-workers/).
+Mit Premium bekommt jeder Schlaf außerdem einen Schichterholungswert aus Schlafdauer, Kontinuität und Schlafphasen. Wie alles andere auf dem Bildschirm soll er dich informieren und deinen Schlaf nicht bewerten. Du brauchst kein Konto, und deine Daten bleiben auf deinen eigenen Geräten; die Einzelheiten stehen in der [Datenschutzerklärung](/de/apps/aftershift/privacy/), und [der Artikel über die Entstehung der App](/journal/building-a-sleep-app-for-night-shifts/){: hreflang="en"} (auf Englisch) erklärt, warum AfterShift Schlaf am Tag als normal behandelt. Weitere Apps und Hilfen rund um Schichtarbeit findest du auf der Seite [für Schichtarbeitende](/de/for/shift-workers/).
 
 Die Ratschläge selbst sind kostenlos und älter als jede App: ein dunkles Zimmer, Koffein früh, ein Nickerchen vor der nächsten Nacht und ein Arztbesuch, wenn der Schlaf trotzdem nicht kommt.

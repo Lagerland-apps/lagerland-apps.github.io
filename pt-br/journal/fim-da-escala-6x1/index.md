@@ -117,7 +117,7 @@ A 12x36 continua permitida, com regras próprias de compensação: veja [escala 
 
 ## Onde o nosso app ajuda
 
-O [AfterShift](/pt-br/apps/aftershift/), nosso app, não verifica se a sua escala cumpre a lei nem calcula pagamento. Ele ajuda a ver a nova rotina: você monta um ciclo próprio, de 1 a 28 dias (cinco turnos e duas folgas, por exemplo), e o app preenche as próximas 8 semanas da escala. Também importa turnos de um calendário e, para quem trabalha à noite, ajusta os lembretes de sono ao próximo turno. Para comparar opções, veja o [guia de apps de escala](/pt-br/guides/app-escala-de-trabalho/).
+O [AfterShift](/pt-br/apps/aftershift/), nosso app, não verifica se a sua escala cumpre a lei nem calcula pagamento. Ele ajuda a ver a nova rotina: você monta um ciclo próprio, de até 12 semanas (cinco turnos e duas folgas, por exemplo), e o app preenche as próximas 8 semanas da escala. Também importa turnos de um calendário e, para quem trabalha à noite, ajusta os lembretes de sono ao próximo turno. Para comparar opções, veja o [guia de apps de escala](/pt-br/guides/app-escala-de-trabalho/).
 
 ## Fontes
 

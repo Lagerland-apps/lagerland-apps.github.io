@@ -2,7 +2,7 @@
 layout: default
 ref: /lagerland-apps/
 permalink: /nl/lagerland-apps/
-translated_from: 2026-12-20
+translated_from: 2026-12-23
 title: "Lagerland Apps, indie appontwikkelaar in Finland"
 quick_answer: "Lagerland Apps is een Apple-studio van één persoon in Finland. Eén onafhankelijke ontwikkelaar ontwerpt, programmeert, test en ondersteunt alle {APP_COUNT} apps, voor iPhone, iPad, Apple Watch en Mac. Geen enkele app bevat reclame- of analyse-SDK’s, vraagt om de reclame-ID (IDFA) of wil dat je een account aanmaakt, en geen enkele stuurt je gegevens naar een server van de studio. De studio wordt gefinancierd door de mensen die voor de apps betalen."
 seo:
@@ -27,7 +27,7 @@ faq:
     a: "Geen enkele app bevat een analyse- of reclame-SDK van derden of vraagt om een account, en geen enkele stuurt je gegevens naar een server van de studio. Je gegevens blijven op je apparaat, en apps die synchroniseren gebruiken je eigen iCloud. Apps die voor hun taak internet nodig hebben, zoals WanderWiki voor Wikipedia of de ontwikkelaarstools voor App Store Connect, maken rechtstreeks verbinding met die dienst."
   - q: "Voor welke platforms maakt Lagerland Apps apps?"
     a: "Lagerland Apps maakt native apps voor iPhone, iPad, Apple Watch en Mac met de eigen frameworks van Apple, zonder platformoverschrijdende wrappers of Electron. Op de pagina van elke app staat op welke apparaten die app draait."
-last_updated: 2026-12-20
+last_updated: 2026-12-23
 ---
 {%- include t.html -%}
 
@@ -121,7 +121,7 @@ last_updated: 2026-12-20
   <div class="grid grid-4 stagger">
     <div class="card"><div class="card-title">iPhone</div><div class="card-text">Bijna elke app, van gezondheid en planning tot rekeningen, lezen en games.</div></div>
     <div class="card"><div class="card-title">iPad</div><div class="card-text">De bordspellen, beide logische puzzels, MediaKit, Observa, Pawza, Taskful Day en WanderWiki.</div></div>
-    <div class="card"><div class="card-title">Apple Watch</div><div class="card-text">GymLogger X, Observa en Taskful Day, plus de Apple Watch-app van EarnLock met Premium.</div></div>
+    <div class="card"><div class="card-title">Apple Watch</div><div class="card-text">AfterShift, GymLogger X, Observa en Taskful Day, plus de Apple Watch-app van EarnLock met Premium.</div></div>
     <div class="card"><div class="card-title">Mac</div><div class="card-text">AppMeta en Mockly voor App Store-ontwikkelaars, MediaKit, Taskful Day en de drie bordspellen.</div></div>
   </div>
 </section>

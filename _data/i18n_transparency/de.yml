@@ -9,8 +9,8 @@
 # purposes „App-Funktionalität“, „Analyse“; „nicht mit dir verknüpft“, „nicht zum Tracking verwendet“.
 apps:
   aftershift:
-    network_calls: "Keine. Nur HealthKit und EventKit (lokale Frameworks), keine Cloud-Synchronisierung."
-    data_leaves_device: "Nichts, außer du exportierst selbst einen Bericht."
+    network_calls: "Keine. Nur HealthKit und EventKit (lokale Frameworks), keine Cloud-Synchronisierung. Die Apple-Watch-App tauscht Daten nur mit deinem iPhone aus."
+    data_leaves_device: "Nichts verlässt dein iPhone und deine Apple Watch, außer du exportierst selbst einen Bericht oder schickst uns eine Feedback-Mail."
     analytics: "Keine."
     collected_data:
       - "Gesundheit und Fitness (Zweck: App-Funktionalität; nicht mit dir verknüpft, nicht zum Tracking verwendet)"
@@ -19,7 +19,7 @@ apps:
     permissions:
       - "Kalender (nur lesen): Schichten erkennen"
       - "HealthKit (Schlaf lesen): Erholung zwischen den Schichten berechnen"
-    notes: "Kalender- und Gesundheitsdaten verlassen nie das Gerät."
+    notes: "Kalender- und Gesundheitsdaten gehen nie an einen Server."
   allpaid:
     network_calls: "Für das Verwalten der Rechnungen keine. Die optionale iCloud-Synchronisation läuft über dein eigenes iCloud."
     data_leaves_device: "Nur in dein iCloud, wenn du es einschaltest."
@@ -51,8 +51,8 @@ apps:
       - "Speicherplatz (E174.1)"
     notes: "Datenschutzmanifeste liegen in der App und in ihrem Widget. Builds, Preise und Metadaten lassen sich nicht steuern: In App Store Connect schreibt die App nur Antworten auf Rezensionen, die du sendest, und Anfragen nach Analyseberichten."
   chessful:
-    network_calls: "Keine. Die Engine Stockfish 18 läuft lokal auf dem Gerät."
-    data_leaves_device: "Nein."
+    network_calls: "Deine eigene private iCloud-Datenbank für die Synchronisierung (aktiv, wenn du bei iCloud angemeldet bist; abschaltbar in den iCloud-Einstellungen). Gibst du einen Chess.com- oder Lichess-Benutzernamen ein, fragt die App diese Seite nach deinen öffentlichen Partien. Die Engine Stockfish 18 läuft lokal auf dem Gerät."
+    data_leaves_device: "Zur Synchronisierung in deine eigene iCloud. Ein Benutzername, den du eingibst, geht nur an Chess.com oder Lichess."
     analytics: "Keine."
     required_reason_apis:
       - "UserDefaults (CA92.1)"

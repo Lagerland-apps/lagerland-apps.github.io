@@ -3,7 +3,7 @@ layout: journal
 slug: powernap
 permalink: /nl/journal/powernap/
 local_only: true
-last_updated: 2026-11-20
+last_updated: 2026-12-23
 date: 2026-11-20
 title: "Powernap: hoe lang duurt een goed dutje overdag?"
 seo:
@@ -115,7 +115,7 @@ Volgens de Sleep Foundation kunnen dutjes vooral nuttig zijn voor mensen in ploe
 
 ## Dutjes bijhouden met AfterShift
 
-[AfterShift](/nl/apps/aftershift/) is een iPhone-app van Lagerland Apps voor slaap en herstel bij ploegendienst. De app importeert slaap uit de Gezondheid-app en markeert dutjes als dutje. Daarvoor heb je een Apple Watch nodig, of een slaapapp die slaap in de Gezondheid-app opslaat. Je kunt een dutje ook zelf vastleggen met ‘Dutje loggen’, of op je toegangsscherm een dutjestimer van 25 minuten starten die het dutje logt zodra je hem stopt. Die vaste 25 minuten zijn langer dan de 10 tot 20 minuten van Zilveren Kruis en Je Leefstijl als Medicijn, en korter dan de 30 minuten die de Sleep Foundation als bovengrens noemt.
+[AfterShift](/nl/apps/aftershift/) is een app van Lagerland Apps voor iPhone en Apple Watch, voor slaap en herstel bij ploegendienst. De app importeert slaap uit de Gezondheid-app en markeert dutjes als dutje. Daarvoor heb je een Apple Watch nodig, of een slaapapp die slaap in de Gezondheid-app opslaat. Je kunt een dutje ook zelf vastleggen met ‘Dutje loggen’, of op je toegangsscherm een dutjestimer van 25 minuten starten die het dutje logt zodra je hem stopt. Die vaste 25 minuten zijn langer dan de 10 tot 20 minuten van Zilveren Kruis en Je Leefstijl als Medicijn, en korter dan de 30 minuten die de Sleep Foundation als bovengrens noemt.
 
 Dutjes tellen mee voor de slaap tussen twee diensten, en herinneringen voor ontspannen, de cafeïnestop en dutjes zijn afgestemd op je volgende dienst. De dutjestimer en de import van dutjes zitten in de gratis versie. Premium voegt een kaart Dutjes toe aan Hersteldetails; wat Premium kost, staat op [de pagina van de app](/nl/apps/aftershift/).
 

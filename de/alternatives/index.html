@@ -32,7 +32,7 @@ seo:
     - spiele wie risiko
     - tody alternative
     - sweepy alternative
-last_updated: 2026-12-20
+last_updated: 2026-12-23
 ---
 {%- include t.html -%}
 {%- assign de_alt_count = site.pages | where: "lang", "de" | where_exp: "p", "p.url contains '/de/alternatives/'" | size | minus: 1 -%}
@@ -417,7 +417,7 @@ last_updated: 2026-12-20
       <a class="card card-compared" href="/de/alternatives/chess-com/">
         <span class="pill">Spiele</span>
         <h3 class="card-compared-title">Chessful <span class="card-compared-vs">{{ t.alt_vs }}</span> Chess.com</h3>
-        <p class="card-text">Spiel weiter auf Chess.com und lass Chessful deine Partien prüfen: Stockfish rechnet auf deinem Gerät, und jeder Fehler wird in Worten erklärt. Ein Konto brauchst du nicht.</p>
+        <p class="card-text">Spiel weiter auf Chess.com und lass Chessful deine Partien prüfen: Stockfish rechnet auf deinem Gerät, und jeder Fehler wird in Worten erklärt. Deine Partien importierst du per Benutzername oder als PGN-Datei. Ein Konto brauchst du nicht.</p>
         <span class="card-compared-cta">{{ t.alt_read }}</span>
       </a>
       <a class="card card-compared" href="/de/alternatives/chessable/">

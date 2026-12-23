@@ -128,7 +128,7 @@ Nos Estados Unidos, a FDA cita de 54 a 328 mg em 473 mL. A Academia Americana 
 
 ## Café e turnos no nosso app
 
-O [AfterShift](/pt-br/apps/aftershift/) é nosso app de iPhone para quem trabalha em turnos. Você registra um café com um toque, ou um espresso, um energético ou um chá tocando e segurando. O lembrete do limite se adapta ao que você tomou, à sua sensibilidade e ao próximo turno. Ele não mede a cafeína no seu sangue nem diz quanto é seguro para você.
+O [AfterShift](/pt-br/apps/aftershift/) é nosso app para iPhone e Apple Watch, feito para quem trabalha em turnos. Você registra um café com um toque, ou um espresso, um energético ou um chá tocando e segurando. O lembrete do limite se adapta ao que você tomou, à sua sensibilidade e ao próximo turno. Ele não mede a cafeína no seu sangue nem diz quanto é seguro para você.
 
 ## Fontes
 

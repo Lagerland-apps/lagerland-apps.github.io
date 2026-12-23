@@ -3,7 +3,7 @@ layout: journal
 slug: turnos-rotativos
 permalink: /es/journal/turnos-rotativos/
 local_only: true
-last_updated: 2026-11-19
+last_updated: 2026-12-23
 date: 2026-11-19
 title: "Turnos rotativos: qué son, ejemplos, descanso y sueño"
 seo:
@@ -154,7 +154,7 @@ Si el sueño sigue mal después de varias semanas de rotación, la página de la
 
 ## Dónde encaja AfterShift
 
-Lagerland Apps ha creado [AfterShift](/es/apps/aftershift/) para quienes trabajan con estos cuadrantes, y la app no necesita saber cómo se llama el tuyo. Sus modelos de rotación son Tres turnos, 4 y 4, 4 y 3, 2 días / 2 noches, Panamá (2-2-3), Noches fijas y Días fijos. Un Continental o un Southern swing se configura como un ciclo propio de 1 a 28 días, con tus propios tipos de turno. Indica el día de inicio una vez: la app rellena las 8 semanas siguientes de tu cuadrante y las va completando. También puedes añadir turnos a mano o importarlos de tu calendario de trabajo (1 calendario, para los próximos 14 días, en la versión gratuita; varios calendarios con sincronización automática en Premium). La importación lee el título y la hora de inicio de cada evento para proponer un turno de día, de tarde, de noche o de guardia. Después, la app mide cada ventana desde el final de un turno hasta el principio del siguiente, no un día de medianoche a medianoche.
+Lagerland Apps ha creado [AfterShift](/es/apps/aftershift/) para quienes trabajan con estos cuadrantes, y la app no necesita saber cómo se llama el tuyo. Sus modelos de rotación son Tres turnos, 4 y 4, 4 y 3, 2 días / 2 noches, Panamá (2-2-3), Noches fijas y Días fijos. Un Continental o un Southern swing se configura como un ciclo propio de hasta 12 semanas, con tus propios tipos de turno. Indica el día de inicio una vez: la app rellena las 8 semanas siguientes de tu cuadrante y las va completando. También puedes añadir turnos a mano o importarlos de tu calendario de trabajo (1 calendario, para los próximos 14 días, en la versión gratuita; varios calendarios con sincronización automática en Premium). La importación lee el título y la hora de inicio de cada evento para proponer un turno de día, de tarde, de noche o de guardia. Después, la app mide cada ventana desde el final de un turno hasta el principio del siguiente, no un día de medianoche a medianoche.
 
 En esa ventana se notan los cambios de turno. La pantalla Hoy planifica la ventana de sueño antes de tu próximo turno, con una siesta opcional o sugerida, y la Línea de recuperación muestra juntos tu último turno, tu sueño, tus siestas y el turno siguiente. El gráfico de deuda de sueño muestra tu deuda media por noche en tus últimos 12 ciclos, con la etiqueta «Deuda en aumento», Estable o Recuperando, y así ves qué tramos de la rotación te han dejado más atrás. Con Premium, el estado de preparación te dice cuánto te has recuperado para el próximo turno. La puntuación de recuperación por turnos, también de Premium, se limita a 79 cuando el hueco entre dos turnos es más corto que tu objetivo de sueño, como en los retornos rápidos más ajustados, así que un sueño encajado en un cambio corto nunca llega a Excelente. La [página de metodología](/apps/aftershift/methodology/){: hreflang="en"} (en inglés) explica cómo se calculan las puntuaciones.
 

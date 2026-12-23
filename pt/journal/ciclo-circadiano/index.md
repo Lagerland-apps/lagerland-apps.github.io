@@ -3,7 +3,7 @@ layout: journal
 slug: ciclo-circadiano
 permalink: /pt/journal/ciclo-circadiano/
 local_only: true
-last_updated: 2026-11-19
+last_updated: 2026-12-23
 date: 2026-11-19
 title: "Ciclo circadiano: o que é, o que o regula e o que o desregula"
 seo:
@@ -37,7 +37,7 @@ faq:
   - q: "Quando se deve falar com um médico?"
     a: "A Associação Portuguesa do Sono aconselha procurar um especialista do sono quando o desalinhamento provoca sonolência ou insónia. A AASM diz que muita gente tem dificuldade em adaptar-se a um turno novo no início e que, se passadas várias semanas ainda for difícil adormecer ou manter o sono, ou se o cansaço continuar mesmo depois de 7 a 8 horas de sono, pode tratar-se de uma perturbação do sono por trabalho por turnos. Este texto não é um conselho médico."
   - q: "Para quem trabalha por turnos, o que faz o AfterShift?"
-    a: "O AfterShift é uma app de iPhone de sono e recuperação para quem trabalha por turnos: mede o sono de um turno ao seguinte, importa o sono da app Saúde com as sestas incluídas e ajusta os lembretes ao turno seguinte. Não diagnostica nem trata nenhuma perturbação do sono."
+    a: "O AfterShift é uma app de sono e recuperação para iPhone e Apple Watch, feita para quem trabalha por turnos: mede o sono de um turno ao seguinte, importa o sono da app Saúde com as sestas incluídas e ajusta os lembretes ao turno seguinte. Não diagnostica nem trata nenhuma perturbação do sono."
 mentioned_apps:
   - aftershift
 read_time: "9 min de leitura"
@@ -127,7 +127,7 @@ O sentido da rotação e o Código do Trabalho estão em [Turnos rotativos](/pt/
 
 ## Onde entra o AfterShift
 
-O [AfterShift](/pt/apps/aftershift/), criado pela Lagerland Apps, é uma app de iPhone de sono e recuperação para quem trabalha por turnos. Mede o sono de um turno ao seguinte, e não da meia-noite à meia-noite, importa o sono da app Saúde com as sestas incluídas e preenche a escala com 8 semanas de antecedência a partir de um ciclo que se repete. Os lembretes de relaxamento, de limite de cafeína e de sesta ajustam-se ao turno seguinte. O separador Guia tem uma pequena leitura sobre a luz, «Noções básicas de exposição à luz».
+O [AfterShift](/pt/apps/aftershift/), criado pela Lagerland Apps, é uma app de sono e recuperação para iPhone e Apple Watch, feita para quem trabalha por turnos. Mede o sono de um turno ao seguinte, e não da meia-noite à meia-noite, importa o sono da app Saúde com as sestas incluídas e preenche a escala com 8 semanas de antecedência a partir de um ciclo que se repete. Os lembretes de relaxamento, de limite de cafeína e de sesta ajustam-se ao turno seguinte. O separador Guia tem uma pequena leitura sobre a luz, «Noções básicas de exposição à luz».
 
 A app não diagnostica nem trata nenhuma perturbação do sono por trabalho por turnos. Os preços e o período experimental estão na [página da app](/pt/apps/aftershift/). Há mais apps para quem trabalha por turnos na página [Trabalho por turnos e saúde](/pt/for/shift-workers/).
 

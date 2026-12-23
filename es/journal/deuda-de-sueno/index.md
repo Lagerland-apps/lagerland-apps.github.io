@@ -3,7 +3,7 @@ layout: journal
 slug: deuda-de-sueno
 permalink: /es/journal/deuda-de-sueno/
 local_only: true
-last_updated: 2026-11-19
+last_updated: 2026-12-23
 date: 2026-11-19
 title: "Deuda de sueño: qué es, síntomas y cómo recuperar el sueño perdido"
 seo:
@@ -136,7 +136,7 @@ Si vas a conducir, ten en cuenta que, según los estudios que cita el NHLBI, la 
 
 ## Seguir tu deuda de sueño con AfterShift
 
-[AfterShift](/es/apps/aftershift/) es una app de iPhone de Lagerland Apps, el estudio que publica esta web. Está pensada para turnos de noche, rotativos y de guardia. Lee el sueño de Salud de Apple, siestas incluidas, y lo mide en la ventana que va del final de un turno al principio del siguiente, no de medianoche a medianoche. Las siestas entre turnos cuentan para la deuda de sueño.
+[AfterShift](/es/apps/aftershift/) es una app de Lagerland Apps, el estudio que publica esta web, para iPhone y Apple Watch. Está pensada para turnos de noche, rotativos y de guardia. Lee el sueño de Salud de Apple, siestas incluidas, y lo mide en la ventana que va del final de un turno al principio del siguiente, no de medianoche a medianoche. Las siestas entre turnos cuentan para la deuda de sueño.
 
 Su tendencia de la deuda de sueño es un gráfico de tu deuda media por noche en tus últimos 12 ciclos, con la etiqueta «Deuda en aumento», Estable o Recuperando. Es gratis. Mientras no hay datos suficientes, la app muestra «Aún no hay suficientes datos para mostrar la tendencia». El widget Deuda de sueño es de Premium. La [página de metodología](/apps/aftershift/methodology/){: hreflang="en"} (en inglés) explica cómo se calculan las puntuaciones de la app.
 

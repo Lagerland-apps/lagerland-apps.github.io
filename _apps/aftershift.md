@@ -3,7 +3,7 @@ layout: app
 slug: aftershift
 name: "AfterShift"
 tagline: "Sleep and recovery tracking built around your shift roster."
-quick_answer: "AfterShift is an iPhone sleep and recovery app for shift workers: nurses, paramedics, firefighters, factory and logistics crews, and anyone on nights, rotating shifts, or on-call. It measures sleep shift to shift instead of midnight to midnight, imports sleep from Apple Health with naps included, fills your roster 8 weeks ahead from a repeating rotation, and times wind-down, caffeine cut-off, and nap reminders to your next shift. All of that is free, and Premium ({P_MONTHLY}/mo or {P_YEARLY}/yr, each starting with a {TRIAL}, or {P_LIFETIME} once) adds Readiness, the Sleep Score, the Shift Recovery Score, and trends. There is no account and no ads, and your data is never sent to a server."
+quick_answer: "AfterShift is a sleep and recovery app for iPhone and Apple Watch, made for shift workers: nurses, paramedics, firefighters, factory and logistics crews, and anyone on nights, rotating shifts, or on-call. It measures sleep shift to shift instead of midnight to midnight, imports sleep from Apple Health with naps included, fills your roster 8 weeks ahead from a repeating rotation, and times wind-down, caffeine cut-off, and nap reminders to your next shift. All of that is free, and Premium ({P_MONTHLY}/mo or {P_YEARLY}/yr, each starting with a {TRIAL}, or {P_LIFETIME} once) adds Readiness, the Sleep Score, the Shift Recovery Score, and trends. There is no account and no ads, and your data is never sent to a server."
 category: health
 status: live
 
@@ -25,6 +25,7 @@ plans:
       - "\"Do this now\" steps and 21 techniques with timers"
       - "Shift-timed reminders, a Lock Screen countdown, and 3 widgets"
       - "Calendar import from 1 calendar, 14 days ahead"
+      - "Apple Watch app with the Shift Dial, a nap timer, and 2 complications"
   - name: "Premium · Monthly"
     price: "{P_MONTHLY}/mo"
     kind: monthly
@@ -35,6 +36,7 @@ plans:
       - "Automatic sync from several calendars, with overtime tracking"
       - "A preview of what a shift change does to your readiness"
       - "Explanations written on-device by Apple Intelligence (iOS 26+ on a supported iPhone)"
+      - "On Apple Watch: Readiness on your watch face, a caffeine nap, and a breathing coach"
       - "A PDF report for your clinician and all 14 color themes"
       - "Cancel anytime"
   - name: "Premium · Annual"
@@ -96,7 +98,7 @@ who_for:
   - "You're a nurse, paramedic, or firefighter, or you work a factory, warehouse, airport ground crew, or overnight hospitality shift"
   - "Your sleep comes in pieces, a main sleep plus naps, and you want all of it counted between shifts"
   - "You want wind-down and caffeine cut-off reminders that move when your shifts move"
-  - "Your roster repeats (4 on / 4 off, Panama 2-2-3, 2 days / 2 nights, or your own cycle up to 28 days) and you'd rather enter it once"
+  - "Your roster repeats (4 on / 4 off, Panama 2-2-3, 2 days / 2 nights, or your own cycle of up to 12 weeks) and you'd rather enter it once"
   - "You won't hand your health data to an account, a server, or an analytics SDK"
 
 who_not_for:
@@ -121,17 +123,17 @@ value_points:
   - title: "Measured shift to shift"
     description: "A shift worker's day runs from the end of one shift to the start of the next, so that is the window AfterShift measures. Readiness and sleep debt look at how much you slept inside it, whether that sleep happened at 10 a.m. or 10 p.m."
   - title: "A roster that fills itself"
-    description: "Pick a preset or build your own cycle of 1 to 28 days. AfterShift fills the next 8 weeks and keeps topping them up. Long-press any shift to extend, move, or swap it."
+    description: "Pick a preset or build your own cycle of up to 12 weeks. AfterShift fills the next 8 weeks and keeps topping them up. Long-press any shift to extend, move, or swap it."
   - title: "What to do with the hours you have"
     description: "\"Do this now\" reads the time before your next shift and gives you three steps from 21 techniques, each with a timer. Wind-down, caffeine cut-off, and nap-window reminders are timed to the same shift."
   - title: "Private by construction"
-    description: "You never create an account, and the app makes no network calls of its own, so your shifts and sleep stay on your iPhone. It carries no analytics or third-party SDKs. With Premium, Apple Intelligence writes the explanations on the device (iOS 26+ on a supported iPhone)."
+    description: "You never create an account, and the app makes no network calls of its own, so your shifts and sleep stay on your own devices. It carries no analytics or third-party SDKs. With Premium, Apple Intelligence writes the explanations on the device (iOS 26+ on a supported iPhone)."
 
 features:
   - title: "Readiness for your next shift"
     description: "A Premium rating of Low, OK, or Good, from the sleep you got since your last shift against the sleep target you set, with the reason in one line. It sits on the Today screen and in a widget, and Siri answers \"Am I ready for my shift?\""
   - title: "Repeating rotations"
-    description: "Seven presets: Three-shift rotation, 4 on / 4 off, 4 on / 3 off, 2 days / 2 nights, Panama (2-2-3), Fixed nights, and Fixed days. Or build your own cycle of up to 28 days, long enough for a DuPont. Name as many shift types and rest days as your workplace uses."
+    description: "Seven presets: Three-shift rotation, 4 on / 4 off, 4 on / 3 off, 2 days / 2 nights, Panama (2-2-3), Fixed nights, and Fixed days. Or build your own cycle of up to 12 weeks, so a 28-day DuPont or a 6-week roster fits in one rotation. Name as many shift types and rest days as your workplace uses."
   - title: "Sleep from Apple Health, naps included"
     description: "Last night's sleep imports itself, even in the background, and naps are tagged as naps. Log a nap yourself, or start a 25-minute nap timer on the Lock Screen that logs the nap when you end it. Long-press any sleep you logged yourself to edit or delete it. Needs an Apple Watch or a sleep app that saves sleep to Apple Health."
   - title: "Sleep Timing, stages, and debt trend"
@@ -144,6 +146,8 @@ features:
     description: "Connect your work calendar and AfterShift detects the shifts in it, with a review list before anything is added. Free reads 1 calendar, 14 days ahead, when you import. Premium syncs several calendars each time you open the app and tracks overtime."
   - title: "Widgets, Lock Screen, and Siri"
     description: "Seven widgets, three of them free: Next Shift, Shift Plan, and Roster. Readiness, Sleep Graph, Rhythm, and Sleep Debt come with Premium. A Lock Screen and Dynamic Island countdown to your next shift shows the top \"Do this now\" step. Ask Siri when your next shift is or when to sleep."
+  - title: "On your Apple Watch"
+    description: "The Shift Dial shows the shift ahead, a nap timer wakes you with silent taps on your wrist, and the Next Shift and Nap complications go on your watch face. All of that is free. Premium adds Readiness on your watch face, a caffeine nap, and a breathing coach. Needs watchOS 26 or later."
 
 screenshots:
   - src: "/assets/screenshots/aftershift/1.webp"
@@ -173,19 +177,19 @@ privacy:
   notes:
     - "No account, no ads, and no analytics or third-party SDKs"
     - "Sleep is read from Apple Health, read-only, and never written back"
-    - "Shifts, sleep, and calendar data stay on your iPhone and are never sent to a server"
+    - "Shifts, sleep, and calendar data stay on your iPhone, and on your Apple Watch if you use the Watch app, and are never sent to a server"
     - "Premium explanations come from Apple Intelligence on the device"
-    - "Data leaves your iPhone only when you export a report or send us a feedback email yourself"
+    - "Data leaves your devices only when you export a report or send us a feedback email yourself"
 
 faq:
   - q: "What is AfterShift?"
-    a: "AfterShift is an iPhone sleep and recovery app for shift workers. It measures your sleep over the window between shifts instead of midnight to midnight, builds your roster from a repeating rotation, imports sleep from Apple Health with naps included, and times wind-down, caffeine cut-off, and nap reminders to your next shift. Premium adds Readiness for your next shift, the Sleep Score, the Shift Recovery Score, and trends."
+    a: "AfterShift is a sleep and recovery app for shift workers, on iPhone and Apple Watch. It measures your sleep over the window between shifts instead of midnight to midnight, builds your roster from a repeating rotation, imports sleep from Apple Health with naps included, and times wind-down, caffeine cut-off, and nap reminders to your next shift. Premium adds Readiness for your next shift, the Sleep Score, the Shift Recovery Score, and trends."
 
   - q: "Who is AfterShift for?"
-    a: "Nurses and hospital staff, paramedics, firefighters, factory, logistics, and airport ground crews, hospitality and overnight staff, on-call workers, and anyone whose sleep window moves from week to week. If your roster repeats, from 4 on / 4 off to a DuPont-length 28-day cycle, AfterShift can hold it. Setup asks whether you work rotating shifts, a fixed schedule, or irregular and on-call hours."
+    a: "Nurses and hospital staff, paramedics, firefighters, factory, logistics, and airport ground crews, hospitality and overnight staff, on-call workers, and anyone whose sleep window moves from week to week. If your roster repeats, from 4 on / 4 off to a cycle of 12 weeks, AfterShift can hold it. Setup asks whether you work rotating shifts, a fixed schedule, or irregular and on-call hours."
 
   - q: "How is AfterShift different from OffShift, ShiftSleep, Timeshifter, or generic sleep apps?"
-    a: "Generic sleep apps measure you against a night that starts at 11 p.m. AfterShift measures recovery shift to shift, fills your roster from a repeating rotation, and times its reminders and its \"Do this now\" steps to your next shift. There is no account, and your data stays on your iPhone. The comparison pages go app by app: <a href=\"/alternatives/offshift/\">OffShift</a>, <a href=\"/alternatives/shiftsleep/\">ShiftSleep</a>, and <a href=\"/alternatives/timeshifter/\">Timeshifter</a>."
+    a: "Generic sleep apps measure you against a night that starts at 11 p.m. AfterShift measures recovery shift to shift, fills your roster from a repeating rotation, and times its reminders and its \"Do this now\" steps to your next shift. There is no account, and your data is never sent to a server. The comparison pages go app by app: <a href=\"/alternatives/offshift/\">OffShift</a>, <a href=\"/alternatives/shiftsleep/\">ShiftSleep</a>, and <a href=\"/alternatives/timeshifter/\">Timeshifter</a>."
 
   - q: "What is the Shift Recovery Score, and how is it calculated?"
     a: "The Shift Recovery Score is a 0 to 100 score for one sleep, shown in Recovery details with Premium. It weighs sleep duration (50%), continuity, meaning how unbroken the sleep was (30%), and the balance of sleep stages (20%). It is capped at 79 when the gap between two shifts is shorter than your sleep target (days off excepted) and at 75 when the window includes an on-call shift, so those sleeps top out at Good. Readiness is the separate rating for your next shift: Low, OK, or Good, from the sleep you got between shifts against your sleep target. Both are custom heuristics, not medical assessments and not a diagnosis of Shift Work Disorder. <a href=\"/apps/aftershift/methodology/\">The methodology page</a> lists every input and weight."
@@ -197,7 +201,7 @@ faq:
     a: "AfterShift is an informational recovery tracker, not a treatment for Shift Work Disorder. SWSD is a circadian rhythm sleep-wake disorder classified in the <a href=\"https://aasm.org/clinical-resources/international-classification-sleep-disorders/\" rel=\"noopener\">ICSD-3</a>, and a sleep specialist should diagnose and treat it. AfterShift can help you see your own patterns, such as sleep debt building across cycles or caffeine late in the day, but if your schedule is badly affecting your sleep, talk to a clinician. The U.S. <a href=\"https://www.cdc.gov/niosh/work-hour-training-for-nurses/longhours/mod7/06.html\" rel=\"noopener\">NIOSH shift work resources</a> are a reasonable starting point."
 
   - q: "Which shift patterns does AfterShift support?"
-    a: "Any pattern you can set up as a repeating rotation or add by hand. The presets are Three-shift rotation, 4 on / 4 off, 4 on / 3 off, 2 days / 2 nights, Panama (2-2-3), Fixed nights, and Fixed days. You can also build your own cycle of 1 to 28 days, which is long enough for a full DuPont (4 nights / 3 off / 3 days / 1 off / 3 nights / 3 off / 4 days / 7 off). AfterShift fills the next 8 weeks and keeps topping them up. Shift types take your own names and times, so 12-hour days and nights and swing shifts fit too. Calendar import can also detect shifts from your work calendar: free reads 1 calendar, 14 days ahead; Premium syncs several calendars automatically when you open the app."
+    a: "Any pattern you can set up as a repeating rotation or add by hand. The presets are Three-shift rotation, 4 on / 4 off, 4 on / 3 off, 2 days / 2 nights, Panama (2-2-3), Fixed nights, and Fixed days. You can also build your own cycle of up to 12 weeks, so a full 28-day DuPont (4 nights / 3 off / 3 days / 1 off / 3 nights / 3 off / 4 days / 7 off) fits in one rotation. AfterShift fills the next 8 weeks and keeps topping them up. Shift types take your own names and times, so 12-hour days and nights and swing shifts fit too. Calendar import can also detect shifts from your work calendar: free reads 1 calendar, 14 days ahead; Premium syncs several calendars automatically when you open the app."
 
   - q: "How does AfterShift handle on-call shifts?"
     a: "On-call is one of the shift types AfterShift starts with, and calendar import recognizes on-call events by their titles. Before or during an on-call shift, the sleep plan becomes a flexible rest window, \"Do this now\" usually picks its on-call routine, and Readiness (Premium) adds an on-call note. Three or more on-call shifts in 7 days count as an on-call week: the sleep-debt trend gets a badge, the Coach tab shows an on-call recovery card, and Premium adds a daily on-call tip. When on-call time falls in the window, the Shift Recovery Score is capped at 75 and the Sleep Score at 84. The <a href=\"/journal/how-to-sleep-on-call/\">on-call sleep guide</a> covers what the research says about sleeping on call."
@@ -209,16 +213,16 @@ faq:
     a: "No. AfterShift is a tool for tracking and planning recovery. It gives plain insights, not medical diagnoses or treatment recommendations, and its suggestions are labelled as suggestions, not prescriptions. If you suspect Shift Work Disorder, chronic insomnia, sleep apnea, or any other clinical sleep condition, see a sleep specialist."
 
   - q: "Is AfterShift free?"
-    a: "Yes. Free covers repeating rotations and the roster, sleep import from Apple Health with naps included, Sleep Timing and Sleep Stages, the sleep-debt trend, the recovery plan, \"Do this now\" steps and 21 techniques, shift-timed reminders, the Lock Screen countdown and nap timer, the Siri shortcuts Next Shift, Next Sleep Window, and Log Sleep, three of the seven widgets, and calendar import from 1 calendar, 14 days ahead. Premium adds Readiness (on Today, in its widget, and through Siri), the Sleep Score and Shift Recovery Score, Sleep Continuity, Trends, automatic sync from several calendars with overtime tracking, a preview of what a shift change does to your readiness, a PDF report, and explanations written on-device by Apple Intelligence (iOS 26 or later on a supported iPhone). It costs {P_MONTHLY}/month, {P_YEARLY}/year, or {P_LIFETIME} once, and the subscriptions start with a {TRIAL}. All three plans support Family Sharing. Prices in USD; the App Store shows your local currency at checkout."
+    a: "Yes. Free covers repeating rotations and the roster, sleep import from Apple Health with naps included, Sleep Timing and Sleep Stages, the sleep-debt trend, the recovery plan, \"Do this now\" steps and 21 techniques, shift-timed reminders, the Lock Screen countdown and nap timer, the Siri shortcuts Next Shift, Next Sleep Window, and Log Sleep, three of the seven widgets, calendar import from 1 calendar, 14 days ahead, and the Apple Watch app with the Shift Dial, the nap timer, and two complications. Premium adds Readiness (on Today, in its widget, and through Siri), the Sleep Score and Shift Recovery Score, Sleep Continuity, Trends, automatic sync from several calendars with overtime tracking, a preview of what a shift change does to your readiness, a PDF report, explanations written on-device by Apple Intelligence (iOS 26 or later on a supported iPhone), and, on Apple Watch, Readiness on your watch face, a caffeine nap, and a breathing coach. It costs {P_MONTHLY}/month, {P_YEARLY}/year, or {P_LIFETIME} once, and the subscriptions start with a {TRIAL}. All three plans support Family Sharing. Prices in USD; the App Store shows your local currency at checkout."
 
   - q: "Does AfterShift sell my health data?"
-    a: "No. AfterShift has no ads, no third-party trackers, no analytics SDKs, and no servers to send data to. Your sleep, nap, and shift data stay on your iPhone, because there is no account and no cloud sync. Data leaves the device only if you export a report or send us a feedback email yourself."
+    a: "No. AfterShift has no ads, no third-party trackers, no analytics SDKs, and no servers to send data to. Your sleep, nap, and shift data stay on your iPhone, and on your Apple Watch if you use the Watch app, because there is no account and no cloud sync. Data leaves your devices only if you export a report or send us a feedback email yourself."
 
   - q: "Does AfterShift sync between devices or work on iPad?"
-    a: "No. AfterShift runs on iPhone only, and there is no account and no iCloud sync, so your data lives on one iPhone. Deleting the app deletes that data. A Premium purchase restores on any iPhone signed in with the same Apple ID."
+    a: "No. AfterShift runs on iPhone, and its Apple Watch app works with that iPhone. There is no iPad app, no account, and no iCloud sync between iPhones, so your data lives on one iPhone. Deleting the app deletes that data. A Premium purchase restores on any iPhone signed in with the same Apple ID."
 
   - q: "Do I need an Apple Watch?"
-    a: "No. AfterShift has no Apple Watch app and does not need one, but it does need sleep in Apple Health, and an iPhone on its own records none. An Apple Watch or any sleep app that saves to Apple Health will do. You can also log naps in the app and log sleep by asking Siri. A source that records sleep stages adds the stage detail; without it, the stage part of the scores uses neutral defaults."
+    a: "No. AfterShift works without one, but it does need sleep in Apple Health, and an iPhone on its own records none. An Apple Watch or any sleep app that saves to Apple Health will do. You can also log naps in the app and log sleep by asking Siri. A source that records sleep stages adds the stage detail; without it, the stage part of the scores uses neutral defaults. If you wear an Apple Watch with watchOS 26 or later, AfterShift's Watch app shows the shift ahead and wakes you from naps with silent taps. It saves the naps you time but doesn't record your other sleep."
 
   - q: "Should I get morning light after a night shift, or block it?"
     a: "Both, at different times and for different goals. If you are staying on a night-shift schedule, block bright morning light on the commute home (dark sunglasses help, but only if someone else is driving) and sleep in a dark room, because bright light tells your circadian clock it is daytime and makes it harder to fall asleep. If you are switching back to day life, do the opposite and get bright light in the morning to phase-advance your clock. AfterShift's Coach tab has a short \"Light exposure basics\" reading. For the circadian science in full, sleep specialists and the U.S. <a href=\"https://www.cdc.gov/niosh/work-hour-training-for-nurses/longhours/mod7/06.html\" rel=\"noopener\">NIOSH shift work resources</a> cover light exposure timing in detail."
@@ -244,7 +248,7 @@ support:
 
 release:
   first_release: "2026-01-05"
-  last_updated: "2026-10-23"
+  last_updated: "2026-12-18"
 
 ratings:
   value: "3.5"
@@ -273,7 +277,7 @@ founder:
   external_link:
     href: "/apps/aftershift/methodology/"
     label: "Read the AfterShift methodology →"
-last_updated: 2026-11-08
+last_updated: 2026-12-23
 ---
 
 Most sleep apps were designed for someone who goes to bed at 11 p.m. and wakes at 7 a.m. Go through the onboarding of any major one and the questions assume a fixed bedtime, a steady wake time, and free weekends. The people who keep hospitals, fire stations, factories, and warehouses running through the night have to use those same apps. A nurse logs five hours of daytime sleep after a string of night shifts, and the app politely tells her she had a *poor night* and should go to bed earlier. The app was built around someone who isn't her.

@@ -3,7 +3,7 @@ layout: journal
 slug: turni-a-ciclo-continuo
 permalink: /it/journal/turni-a-ciclo-continuo/
 local_only: true
-last_updated: 2026-11-19
+last_updated: 2026-12-23
 date: 2026-11-19
 title: "Come funzionano i turni a ciclo continuo e che riposo prevede la legge tra un turno e l’altro"
 seo:
@@ -38,7 +38,7 @@ faq:
   - q: "I turni a ciclo continuo fanno male alla salute?"
     a: "Il dossier del 2011 sulle linee guida SIMLII scrive che il lavoro a turni, soprattutto con le notti, è una condizione di stress per l’organismo che può avere ripercussioni significative sulla salute, in particolare sul sonno e sulla digestione. Aggiunge che una turnazione organizzata secondo criteri ergonomici può consentire a quasi tutti i lavoratori di fare i turni senza alterazioni significative della salute. Per i lavoratori notturni il decreto prevede controlli preventivi e periodici, almeno ogni due anni, a cura e a spese del datore di lavoro. Questa pagina non è un consiglio medico."
   - q: "AfterShift funziona con i turni a ciclo continuo?"
-    a: "AfterShift non ha bisogno di sapere come si chiama il tuo schema: scegli uno dei sette cicli già pronti o costruisci il tuo, da 1 a 28 giorni, con i tuoi tipi di turno, e l’app riempie la turnazione per 8 settimane. Poi misura il sonno nella finestra tra la fine di un turno e l’inizio del successivo. Non cambia la turnazione che ti assegna il datore di lavoro e non dà consigli medici."
+    a: "AfterShift non ha bisogno di sapere come si chiama il tuo schema: scegli uno dei sette cicli già pronti o costruisci il tuo, fino a 12 settimane, con i tuoi tipi di turno, e l’app riempie la turnazione per 8 settimane. Poi misura il sonno nella finestra tra la fine di un turno e l’inizio del successivo. Non cambia la turnazione che ti assegna il datore di lavoro e non dà consigli medici."
 mentioned_apps:
   - aftershift
 read_time: "16 min di lettura"
@@ -140,7 +140,7 @@ Il NIOSH nota che il personale infermieristico si adatta meglio quando ha un po�
 
 ## Dove entra AfterShift
 
-Lagerland Apps, lo studio che pubblica questo sito, ha creato [AfterShift](/it/apps/aftershift/) per chi lavora su turni come questi, e l’app non ha bisogno di sapere come si chiama il tuo schema. I cicli già pronti sono Tre turni, 4 in turno / 4 di riposo, 4 in turno / 3 di riposo, 2 giorni / 2 notti, Panama (2-2-3), Notti fisse e Giorni fissi; in alternativa costruisci un ciclo da 1 a 28 giorni con i tuoi tipi di turno, con i nomi e gli orari che scegli tu, anche da 12 ore. Indichi il giorno di inizio una sola volta e AfterShift riempie le prossime 8 settimane della turnazione e continua a completarle. Puoi anche aggiungere i turni a mano o importarli dal calendario di lavoro (1 calendario, 14 giorni in avanti, nella versione gratis; più calendari con sincronizzazione automatica in Premium).
+Lagerland Apps, lo studio che pubblica questo sito, ha creato [AfterShift](/it/apps/aftershift/) per chi lavora su turni come questi, e l’app non ha bisogno di sapere come si chiama il tuo schema. I cicli già pronti sono Tre turni, 4 in turno / 4 di riposo, 4 in turno / 3 di riposo, 2 giorni / 2 notti, Panama (2-2-3), Notti fisse e Giorni fissi; in alternativa costruisci un ciclo fino a 12 settimane con i tuoi tipi di turno, con i nomi e gli orari che scegli tu, anche da 12 ore. Indichi il giorno di inizio una sola volta e AfterShift riempie le prossime 8 settimane della turnazione e continua a completarle. Puoi anche aggiungere i turni a mano o importarli dal calendario di lavoro (1 calendario, 14 giorni in avanti, nella versione gratis; più calendari con sincronizzazione automatica in Premium).
 
 Poi l’app misura ogni finestra dalla fine di un turno all’inizio del successivo, invece di una giornata da mezzanotte a mezzanotte. Il grafico del debito di sonno mostra il debito medio per notte negli ultimi 12 cicli, con l’etichetta “Debito in aumento”, Stabile o “In recupero”, così vedi quali tratti della rotazione ti hanno lasciato più indietro. Con Premium, lo stato di recupero ti dice quanto hai recuperato in vista del prossimo turno. Il punteggio recupero turno, anch’esso di Premium, si ferma a 79 quando tra due turni c’è meno tempo del tuo obiettivo di sonno (ma non nei giorni di riposo), quindi un sonno stretto in un cambio breve arriva al massimo a Buono.
 

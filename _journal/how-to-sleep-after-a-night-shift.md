@@ -3,7 +3,7 @@ layout: journal
 slug: how-to-sleep-after-a-night-shift
 title: "How to sleep after a night shift: the drive home, the dark room, the nap and the days off"
 date: 2026-03-21
-last_updated: 2026-10-29
+last_updated: 2026-12-23
 seo:
   title: "How to Sleep After a Night Shift: A Step-by-Step Plan"
   description: "How to sleep after a night shift, from NIOSH guidance: bed soon after you get home, a dark, quiet room, caffeine early, and a nap before the next night."
@@ -107,7 +107,7 @@ Persistent sleep problems should not be ignored, NIOSH says, and a [sleep disord
 
 ## Where AfterShift fits
 
-[AfterShift](/apps/aftershift/) is an iPhone app for people on night, rotating, and on-call schedules. It is an informational tracker: it shows what your sleep is doing around your shifts, but it does not diagnose or treat anything, and none of the advice above depends on it. Where it meets that advice:
+[AfterShift](/apps/aftershift/) is an app for iPhone and Apple Watch, made for people on night, rotating, and on-call schedules. It is an informational tracker: it shows what your sleep is doing around your shifts, but it does not diagnose or treat anything, and none of the advice above depends on it. Where it meets that advice:
 
 - **It reads your sleep and places it.** AfterShift reads sleep from Apple Health, naps included, and never writes or shares that data. The Recovery Timeline on the Today tab draws your last shift, your sleep, your naps, and your next shift on one line, so you can see where each sleep fell.
 - **It shows whether bedroom changes worked.** For each sleep you see time asleep against time in bed, sleep efficiency, the sleep midpoint, and whether you slept inside the planned window. If new blackout shades help, that is where it shows.
@@ -115,6 +115,6 @@ Persistent sleep problems should not be ignored, NIOSH says, and a [sleep disord
 - **It times caffeine against your next shift, not the clock.** Setup asks for your one-way commute and your caffeine sensitivity. A caffeine cut-off reminder is timed to your next shift, and the cut-off adapts to what you drank and how sensitive you are. You log caffeine from the Today tab in one tap; the caffeine statistics are part of Premium.
 - **The Coach tab** has short explainers on light, naps, caffeine timing, and the daytime sleep environment.
 
-With Premium, each sleep also gets a Shift Recovery Score built from sleep length, continuity, and sleep stages. Like everything else on the screen it is there to inform you; it doesn't judge your sleep. There is no account, and your data stays on your iPhone; the [privacy page](/apps/aftershift/privacy/) has the details, and [the design post](/journal/building-a-sleep-app-for-night-shifts/) explains why the app treats daytime sleep as normal.
+With Premium, each sleep also gets a Shift Recovery Score built from sleep length, continuity, and sleep stages. Like everything else on the screen it is there to inform you; it doesn't judge your sleep. There is no account, and your data stays on your own devices; the [privacy page](/apps/aftershift/privacy/) has the details, and [the design post](/journal/building-a-sleep-app-for-night-shifts/) explains why the app treats daytime sleep as normal.
 
 The advice itself is free and older than any app: a dark room, early caffeine, a nap before the next night, and a doctor if the sleep still won't come.

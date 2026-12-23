@@ -2,7 +2,7 @@
 layout: default
 ref: /for/offline-games/
 permalink: /es/for/offline-games/
-translated_from: 2026-12-03
+translated_from: 2026-12-23
 title: "Juegos sin conexión y sin anuncios"
 quick_answer: "Si buscas juegos de estrategia y de lógica para jugar sin conexión en iPhone y iPad, sin anuncios, Lagerland Apps tiene seis. Sabres & Rails es un juego de estrategia de la guerra de Secesión en el que libras tú cada batalla con los dedos, en solitario o con un amigo en el mismo dispositivo. Chessful, Shogiful y Xiangqiful enseñan ajedrez, shogi y xiangqi, con un motor en tu dispositivo que revisa cada partida; también funcionan en el Mac. Tare es un juego de lógica sin palabras sobre el equilibrio en el que cada nivel tiene exactamente una solución, y Millrace es un juego de fichas con la solución más corta demostrada para cada nivel. Todos se descargan gratis con una parte gratuita de verdad para jugar, no piden cuenta y no muestran anuncios."
 seo:
@@ -14,7 +14,7 @@ seo:
     - juegos para jugar en el avion sin internet
     - juegos sin anuncios y sin internet para iphone
     - juegos sin conexion gratis
-last_updated: 2026-12-03
+last_updated: 2026-12-23
 ---
 {%- include t.html -%}
 {%- assign slugs = "sabres-and-rails,chessful,shogiful,xiangqiful,tare,millrace" | split: "," -%}
@@ -54,7 +54,7 @@ last_updated: 2026-12-03
     { "@type": "Question", "name": "¿Cuáles de estos juegos pueden jugar dos personas en un mismo dispositivo?", "acceptedAnswer": { "@type": "Answer", "text": "Sabres & Rails está hecho para eso. Dos jugadores se turnan en el mapa en un mismo iPhone o iPad y, cuando sus ejércitos se encuentran, los dos libran la misma batalla a la vez en pantalla dividida. Ninguno de los seis tiene juego online." } },
     { "@type": "Question", "name": "¿Funcionan estos juegos sin wifi, por ejemplo en un avión?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. Sabres & Rails, Chessful, Xiangqiful, Tare y Millrace guardan sus niveles, sus motores y tus partidas en el dispositivo, y no necesitan conexión para jugar. Shogiful también funciona sin conexión cuando el App Store ha descargado el archivo de la red neuronal de su motor después de instalarlo. Comprar o restaurar una compra pasa por Apple y necesita conexión." } },
     { "@type": "Question", "name": "¿Son gratis estos juegos?", "acceptedAnswer": { "@type": "Answer", "text": "Todos se descargan gratis y tienen una parte gratuita de verdad. En Sabres & Rails, cada guerra es gratis durante sus tres primeros meses en el calendario del juego, y una sola compra de {P_IAP:The Whole War@sabres-and-rails} permite jugarla hasta el final. Chessful, Shogiful y Xiangqiful son gratis con límites diarios de análisis, problemas y pistas del entrenador, y Pro o Premium es una suscripción o una compra única de por vida. Los 20 primeros niveles de Tare son gratis, y una sola compra de {P_IAP:Tare Full Access@tare} abre los otros 180. Toda la campaña de Millrace es gratis, con packs de temas y paquetes para deshacer opcionales." } },
-    { "@type": "Question", "name": "¿Recopilan datos estos juegos o piden una cuenta?", "acceptedAnswer": { "@type": "Answer", "text": "Ninguno de los seis pide una cuenta ni muestra anuncios, y ninguno incluye SDK de analíticas ni de publicidad de terceros. Tus partidas, tu progreso y tus datos guardados se quedan en el dispositivo en el que juegas. La política de privacidad de cada app y la página de transparencia explican exactamente qué hace cada una." } }
+    { "@type": "Question", "name": "¿Recopilan datos estos juegos o piden una cuenta?", "acceptedAnswer": { "@type": "Answer", "text": "Ninguno de los seis pide una cuenta ni muestra anuncios, y ninguno incluye SDK de analíticas ni de publicidad de terceros. Tus partidas, tu progreso y tus datos guardados se almacenan en tu dispositivo y, en los juegos que se sincronizan con iCloud, también en tu propio iCloud privado. La política de privacidad de cada app y la página de transparencia explican exactamente qué hace cada una." } }
   ]
 }
 </script>
@@ -107,7 +107,7 @@ last_updated: 2026-12-03
     <details class="faq-item"><summary>¿Cuáles de estos juegos pueden jugar dos personas en un mismo dispositivo?</summary><div class="faq-a">Sabres &amp; Rails está hecho para eso. Dos jugadores se turnan en el mapa en un mismo iPhone o iPad y, cuando sus ejércitos se encuentran, los dos libran la misma batalla a la vez en pantalla dividida. Ninguno de los seis tiene juego online.</div></details>
     <details class="faq-item"><summary>¿Funcionan estos juegos sin wifi, por ejemplo en un avión?</summary><div class="faq-a">Sí. Sabres &amp; Rails, Chessful, Xiangqiful, Tare y Millrace guardan sus niveles, sus motores y tus partidas en el dispositivo, y no necesitan conexión para jugar. Shogiful también funciona sin conexión cuando el App Store ha descargado el archivo de la red neuronal de su motor después de instalarlo. Comprar o restaurar una compra pasa por Apple y necesita conexión.</div></details>
     <details class="faq-item"><summary>¿Son gratis estos juegos?</summary><div class="faq-a">Todos se descargan gratis y tienen una parte gratuita de verdad. En Sabres &amp; Rails, cada guerra es gratis durante sus tres primeros meses en el calendario del juego, y una sola compra de {P_IAP:The Whole War@sabres-and-rails} permite jugarla hasta el final. Chessful, Shogiful y Xiangqiful son gratis con límites diarios de análisis, problemas y pistas del entrenador, y Pro o Premium es una suscripción o una compra única de por vida. Los 20 primeros niveles de Tare son gratis, y una sola compra de {P_IAP:Tare Full Access@tare} abre los otros 180. Toda la campaña de Millrace es gratis, con packs de temas y paquetes para deshacer opcionales.</div></details>
-    <details class="faq-item"><summary>¿Recopilan datos estos juegos o piden una cuenta?</summary><div class="faq-a">Ninguno de los seis pide una cuenta ni muestra anuncios, y ninguno incluye SDK de analíticas ni de publicidad de terceros. Tus partidas, tu progreso y tus datos guardados se quedan en el dispositivo en el que juegas. La política de privacidad de cada app y la <a href="{% include l.html url="/transparency/" %}"{% if l_en %} hreflang="en"{% endif %}>página de transparencia{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a> explican exactamente qué hace cada una.</div></details>
+    <details class="faq-item"><summary>¿Recopilan datos estos juegos o piden una cuenta?</summary><div class="faq-a">Ninguno de los seis pide una cuenta ni muestra anuncios, y ninguno incluye SDK de analíticas ni de publicidad de terceros. Tus partidas, tu progreso y tus datos guardados se almacenan en tu dispositivo y, en los juegos que se sincronizan con iCloud, también en tu propio iCloud privado. La política de privacidad de cada app y la <a href="{% include l.html url="/transparency/" %}"{% if l_en %} hreflang="en"{% endif %}>página de transparencia{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a> explican exactamente qué hace cada una.</div></details>
   </div>
 </section>
 
