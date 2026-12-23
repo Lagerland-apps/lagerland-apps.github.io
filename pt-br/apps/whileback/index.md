@@ -59,7 +59,6 @@ seo:
     - "app organizador de tarefas domésticas"
     - "quando foi a última vez"
     - "app para organizar limpeza da casa"
-    - "cronograma de limpeza da casa"
     - "lembrete de faxina"
 
 hero:
@@ -205,7 +204,7 @@ enrichment:
   recommend_why: "Registro da última vez para iPhone e iPad: cada tarefa sem data fixa tem um bloco com timer de cozinha que mostra quanto tempo faz, um toque registra e, depois de três registros, o app aprende o ritmo usual de cada coisa e o dia previsto, sem cronograma. Não conta sequências nem pontos, tem lembretes silenciosos opcionais e widgets com botões de registrar, e a Siri responde, em inglês, quando você fez algo pela última vez. Não pede conta e aparece como “Dados não coletados”. Não é uma lista de tarefas, um calendário nem uma ferramenta de segurança para remédios, e não importa arquivos de backup."
 
 related_journal:
-  anchor: "De quanto em quanto tempo trocar os lençóis, o filtro de ar e o resto"
+  anchor: "De quanto em quanto tempo trocar lençol, toalha, filtros e o resto: tabela com fontes"
 
 about_heading: "O que é o Whileback: um timer que conta a partir da última vez"
 last_updated: 2026-12-23

@@ -13,7 +13,7 @@ Brazil is its own market: these pages are written from the ENGLISH pages, never 
 | Tier 1 pages | written (Sonnet, one writer per page) and reviewed 2026-12-23, no native review yet: home, apps hub, 26 app pages (Goful unlisted), 26 support pages, 26 privacy policies + Clippet terms, about, support hub, transparency (+ `_data/i18n_transparency/pt-br.yml`), llms.txt, llms-full.txt, 26 OG cards. Home, app pages, about and support hub had a blind back-translation check |
 | Tier 2 pages | written (Sonnet, one writer per page) and reviewed 2026-12-23, no native review yet: 6 guides, 3 local-only guides (limitar-tempo-de-uso-iphone, como-colocar-contagem-regressiva-no-iphone, app-escala-de-trabalho), 4 audience pages, both hubs, 13 llms.txt lines. for/indie-ios-developers English-only by choice. Tier 2 complete |
 | Tier 3 pages | written (Sonnet, two to four pages per writer) and reviewed 2026-12-23, no native review yet: hub and 81 comparisons in batches 1 to 4 (16, 17, 19, 29), incl. 8 Brazil-only: alternativa-ao-sleep-cycle, alternativa-ao-supershift, alternativa-ao-appblock, alternativa-ao-todoist, alternativa-ao-structured, alternativa-ao-mobills, alternativa-ao-organizze, alternativa-ao-ilovepdf. Tier 3 complete; left out for lack of demand: see the research file |
-| Tier 4 pages | written (Sonnet, two to five posts per writer) and reviewed by separate agents 2026-12-23, no native review yet: journal hub and 33 posts in batches 1 to 2 (13, 20), 27 of them Brazil-only. More batches follow |
+| Tier 4 pages | written (Sonnet, two to five posts per writer) and reviewed by separate agents 2026-12-23, no native review yet: journal hub and 54 posts in batches 1 to 3 (13, 20, 21), 46 of them Brazil-only. More batches follow |
 | Live | yes, `live: true` since 2026-12-23 (Tier 1; 81 indexable URLs; 96 with Tier 2, 178 with Tier 3) |
 | Native review | none (NATIVE REVIEWER: none). Every page is logged as "no native review yet" |
 | Build time | 269 s of CPU with the setup in place (1,614 audited pages, 2026-12-23); 786 s on the clock because the Mac was overloaded by other jobs; Tier 3: 265 s in Jekyll on the Mac with a second build running (1,795 audited pages) |
@@ -330,6 +330,27 @@ Whileback page), `open finance é seguro` (bill guide), `jogos de estratégia of
 | journal/turno-de-revezamento* | AfterShift | `turno de revezamento` | `turno ininterrupto de revezamento`, `turno de revezamento clt`, `turno de revezamento 8 horas` |
 | journal/adicional-noturno* | AfterShift | `adicional noturno` | `adicional noturno como calcular`, `adicional noturno é quantos por cento`, `adicional noturno é de que horas a que horas` |
 | journal/intervalo-entre-jornadas* | AfterShift | `intervalo entre jornadas` | `intervalo entre jornadas clt`, `intervalo entre jornadas 11 horas`, `intervalo interjornada e intrajornada` |
+| journal/puppy-and-kitten-vaccination-schedule | Pawza | `vacinas para cachorro filhote` | `vacinas para gatos filhotes`, `calendário de vacinas cachorro filhote`, `primeira vacina cachorro` |
+| journal/vermifugo-para-cachorro* | Pawza | `vermífugo para cachorro` | `vermífugo para cachorro filhote`, `vermífugo para cachorro adulto`, `vermífugo cachorro de quanto em quanto tempo` |
+| journal/vermifugo-para-gato* | Pawza | `vermífugo para gato` | `vermífugo para gato filhote`, `vermífugo para gatos filhotes quando dar`, `vermífugo para gatos de quanto em quanto tempo` |
+| journal/pulgas-e-carrapatos* | Pawza | `pulgas e carrapatos` | `como tirar carrapato do cachorro`, `como tirar carrapato do cachorro sem pinça`, `como acabar com pulgas em casa` |
+| journal/doenca-do-carrapato* | Pawza | `doença do carrapato` | `doença do carrapato em cachorro`, `doença do carrapato em cachorro sintomas`, `doença do carrapato em cachorro tem cura` |
+| journal/leishmaniose-canina* | Pawza | `leishmaniose canina` | `leishmaniose canina sintomas`, `leishmaniose canina tem cura`, `leishmaniose visceral canina` |
+| journal/vacina-antirrabica* | Pawza | `vacina antirrábica` | `vacina antirrábica cachorro`, `vacina antirrábica gato`, `vacina raiva gratuita` |
+| journal/vacina-v8-ou-v10* | Pawza | `vacina v8 ou v10` | `diferença entre vacina v8 e v10`, `vacina v10 para que serve`, `vacina v8 para que serve` |
+| journal/vacina-v3-v4-v5-gato* | Pawza | `vacina v4 gato` | `vacina v5 gato`, `vacina v3 v4 v5 gato`, `vacina v4 gato para que serve` |
+| journal/viajar-com-cachorro* | Pawza | `viajar com cachorro de avião` | `viajar com cachorro de carro`, `viajar com cachorro de ônibus`, `documentos para viajar com cachorro` |
+| journal/passaporte-pet* | Pawza | `passaporte pet` | `passaporte pet brasileiro`, `passaporte pet europa`, `passaporte pet união europeia` |
+| journal/sinpatinhas-rg-animal* | Pawza | `sinpatinhas` | `sinpatinhas rg animal`, `rg animal`, `rg do pet` |
+| journal/feriados-2027* | Soon. | `feriados 2027` | `feriados prolongados 2027`, `feriados nacionais 2027`, `calendário de feriados 2027` |
+| journal/carnaval-2027* | Soon. | `carnaval 2027` | `quando é o carnaval 2027`, `carnaval 2027 é feriado`, `quantos dias faltam para o carnaval` |
+| journal/quantos-dias-faltam-para-o-natal* | Soon. | `quantos dias faltam para o natal` | `quantos dias faltam para o natal de 2027`, `quantos dias faltam para o natal e ano novo`, `quantas semanas faltam para o natal` |
+| journal/how-often-to-change-sheets-and-air-filters | Whileback | `de quanto em quanto tempo trocar lençol` | `quantas vezes trocar roupa de cama`, `quantas vezes lavar a toalha de banho`, `de quanto em quanto tempo trocar escova de dente` |
+| journal/cronograma-de-limpeza-da-casa* | Whileback | `cronograma de limpeza da casa` | `cronograma de limpeza semanal`, `cronograma de limpeza para quem trabalha fora`, `cronograma de limpeza mensal` |
+| journal/sofa-passa-na-porta* | Does It Fit? | `sofá passa na porta` | `sofá retrátil passa na porta de 80 cm`, `sofá retrátil passa na porta de 70 cm`, `sofá não passa na porta o que fazer` |
+| journal/como-medir-com-o-iphone* | Does It Fit? | `como medir com iphone` | `app medida iphone`, `como medir parede com iphone`, `como medir tamanho com iphone` |
+| journal/medidas-de-colchao-e-cama* | Does It Fit? | `medida de colchão` | `tamanho de cama`, `medida de colchão casal`, `medidas de colchão queen` |
+| journal/tamanho-de-tv-em-cm* | Does It Fit? | `tamanho tv 50 polegadas em cm` | `tamanho de tv em cm`, `tv 55 polegadas em cm`, `tv 65 polegadas largura` |
 
 ## Screenshots
 
