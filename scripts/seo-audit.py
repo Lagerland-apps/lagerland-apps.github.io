@@ -612,6 +612,17 @@ def main():
                         own = f"{float(amt.replace(',', '')):.2f}" in usd
                         warn("USD amount on a translated app page (untranslated own price or competitor price?)", u,
                              "$" + amt + (" (equals this app's own USD price)" if own else ""))
+                elif cur != "USD":
+                    # The territory writes its own currency with $ too (MXN), so look for this app's USD amounts, and for
+                    # cents: Mexican App Store prices always end in .00.
+                    pg = pages.get(SITE + u)
+                    vis = " ".join(pg.text) if pg else ""
+                    for amt in sorted(set(re.findall(r"\$\s?(\d[\d,]*\.\d\d)\b", vis))):
+                        if "$" + amt in ok: continue
+                        own = f"{float(amt.replace(',', '')):.2f}" in usd
+                        if own or not amt.endswith(".00"):
+                            warn(f"USD amount on an app page whose prices are in {cur}?", u,
+                                 "$" + amt + (" (equals this app's own USD price)" if own else ""))
         # Sale prices (_data/sale.json, e.g. Black Friday 2026): every price shown as a sale price (.bf-now,
         # .bf-plan__now, the sticky line) must be that app's offer price for the page's territory, and the struck
         # regular price (.bf-was) must be its catalog price there.

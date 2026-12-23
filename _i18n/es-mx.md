@@ -1,0 +1,204 @@
+# Language sheet: Spanish (es-mx), Mexico
+
+Never published (`_i18n` is excluded from the build). Rulebook: TRANSLATION.md. Read this sheet before writing or
+reviewing any Mexican page. Every decision a translator would otherwise make differently per page lives here.
+Mexico is its own market: these pages are written from the ENGLISH pages, never converted from `/es/` (Spain).
+
+## Status
+
+| Item | Status |
+|---|---|
+| Setup (config default, locales.yml block, `_data/i18n/es-mx.yml`, sitemap and feed stubs) | done 2026-12-23 (es-mx.yml written by a Sonnet agent, reviewed and copy-edited by another model: 23 of 371 values changed; rendered once with two throwaway app pages: peso prices, dates, strings and `noindex` correct) |
+| Keyword research (Tier 1) | 2026-12-23: Google suggest and "People also ask" (Mexico), Bing, App Store hints (storefront 143468), iTunes Search (country=mx). Search Console filtered to Mexico NOT read: Claude in Chrome was not connected |
+| Tier 1 pages | not started |
+| Live | no (`live: false`) |
+| Native review | none (NATIVE REVIEWER: none). Every page is logged as "no native review yet" |
+| Build time | 389 s for the full site with the setup in place (1,892 audited pages, 2026-12-23, Mac busy with six agents); a look build without the other languages takes 15 s |
+
+## Market and register
+
+- Market: Mexico. Folder `/es-mx/`, `<html lang="es-MX">`, hreflang `es-MX` plus the bare `es` (TRANSLATION.md 2), og:locale
+  `es_MX`, territory MEX, currency MXN. The go-live commit adds `es` here AND removes it from the `es` (Spain) block in
+  `_data/locales.yml` in the same commit; until then Spain keeps it. No URL changes.
+- With the bare `es`, readers from the rest of Latin America and Spanish speakers in the US land here too. So: Mexican
+  vocabulary, but no slang that only works in Mexico City, and the currency is named once per price block (see Formats).
+- Engines (TRANSLATION.md 7.4): Google first, then Bing. Tools: Search Console, Bing Webmaster Tools.
+- **Formality: tú**, «ustedes» for the plural, never vosotros, never usted. Reasons: the rulebook default; Apple Mexico
+  writes tú (122 support and marketing pages read 2026-12-23: tu/tus about 6,000 hits, usted practically 0); every es-MX catalog of our
+  26 apps writes tú (tu/tus about 4,400, usted 0) and so do our Mexican store texts, so app strings can be quoted as they are.
+- Imperatives in the tú form: «Toca», «Abre», «Elige», «Haz clic». Drop the pronoun «tú» except for contrast.
+- Mexican vocabulary: celular (or simply «iPhone»), computadora, video, agregar, compartir, descargar, ingresar, reporte,
+  respaldo, contraseña, correo, renta, departamento, boleto, auto, manejar, costo, gym, entrenamiento, roomies, mesero, platicar.
+  Never the Spain forms: móvil, ordenador, vídeo, añadir, copia de seguridad, informe (for "report"), alquiler, piso, billete,
+  coche, conducir, coste, entreno, «cuenta atrás», «pagar a escote», «vale», «coger», vosotros and its forms (podéis, vuestro).
+- **Bills are «recibos», «pagos» or «servicios» (luz, agua, internet), never «facturas»**: in Mexico a «factura» is a tax
+  invoice (CFDI). Restaurant receipt: «ticket» or «cuenta»; RightSplit's own label is «Recibo».
+- Past tense: simple past where Mexico uses it («ya pagaste», «dormiste»), not Spain's «has pagado», «has dormido hoy».
+- Diminutives, «ahorita», «padre», «chido» and similar: never.
+
+## Typography and punctuation
+
+- ¿…? and ¡…! always, also in headings, FAQ questions and short labels.
+- Quotes: “…” (curly double, as Apple Mexico and the Mexican press), inner ‘…’. Never «…» and never straight quotes in visible
+  text (some app strings use «»: change them to “…” when quoting). A one-word UI label is written bare; a multi-word label goes in “…”.
+  Full stop after the closing quote.
+- Menu paths: Configuración > [tu nombre] > Suscripciones (spaces around >; Apple's exact labels).
+- Headings and labels in sentence case: only the first word and proper names take a capital.
+- No em or en dashes (TRANSLATION.md 8.3). Ranges «de 3 a 5 kg», «entre 3 y 5». Lists «A, B y C» (no comma before y/o;
+  «e» before i-/hi-, «u» before o-/ho-).
+- Numbers: decimal POINT (4.8), thousands with a comma (12,500; Apple Mexico writes 5,000 and 100,000). Percent with no space:
+  «30%». No-break space U+00A0 between a number and its unit (35 °C, 8 h, 5 GB). Nothing between `$` and the number.
+  Metric units only.
+- Times: 12-hour with «a.m.» and «p.m.» («10:30 p.m.», no-break space before), as Apple Mexico writes them in prose.
+  Dates in prose «26 de octubre de 2026», months lowercase, «1 de noviembre». Templates use date.html.
+- «app» is feminine: «la app», «una app». «aplicación» almost never (Apple Mexico: app 4,500 hits, aplicación 12); only in a keyword.
+- Articles: «el App Store» (as on Apple's badge; Apple's guides often drop the article: «en App Store»), «la Mac» and «tu Mac» (feminine in Mexico: Apple 335 to 0), «el iPhone», «el iPad», «el Apple Watch»,
+  «la Dynamic Island», «el widget», «iCloud» without an article.
+- App names without an article («Observa lee tus datos», «con Pawza»); agreement is feminine, for «la app» («Soon. es gratuita»).
+  «Lagerland Apps» without an article.
+
+## Formats (checked 2026-12-23 against the Mexican App Store)
+
+Source: iTunes lookup API (`country=mx&lang=es_mx`) for all 25 live apps and Things 3, and their apps.apple.com/mx product pages.
+
+| What | Format seen | Where | In the site |
+|---|---|---|---|
+| Price | `$129.00`, `$19.00`, `$199.00`: `$` first, no space, always two decimals, no «MXN» anywhere on the page | Mockly, OneHander, Things 3; every purchase row (AfterShift Premium mensual `$39.00`) | locales.yml `MXN: position before, decimals 2, decimal ".", group ","` |
+| Currency name | the App Store never shows it, and `$39.00` reads as US dollars to a reader in the US | decision of this sheet | `tech_price: "Precio (MXN)"` in the details table, and «en pesos mexicanos (MXN)» in the pricing notes and the llms.txt preamble; price lines stay in the App Store format |
+| Free app | `Gratis` | every free app of ours | `strings.free: "Gratis"` |
+| In-app purchases | «Compras dentro de la app» | Observa page | glossary |
+| Privacy label | «No se recopilan datos», section «Privacidad de la app» | Mockly, Observa pages | glossary |
+| Family Sharing | «Compartir en familia» | Mockly, Observa pages | `strings.family_sharing` |
+| Ratings / reviews | «calificaciones» / «reseñas» | Observa page | glossary |
+| Dates on the store | «14 dic» | version rows | date.html prints the long form |
+
+Price line pattern: `Gratis, Premium desde $39.00/mes, $179.00/año o $399.00 de por vida`. Trial label `7 días de prueba gratis`.
+Zero price: `{P_ZERO}` prints `$0`.
+Note: the App Store shows the developer's personal name and address. That never goes on the site: "Lagerland Apps".
+
+## Glossary
+
+Companion files: `_i18n/es-mx-glossary.md` (per app: verbatim es-MX strings, App Store name, subtitle and keyword field) and
+`_i18n/es-mx-apple-terms.md` (Apple Mexico's own names with sources). A feature name is written exactly as the app's es-MX
+interface shows it unless the glossary flags it as defective; an Apple name exactly as Apple Mexico writes it.
+
+**Language claims.** 25 of our 26 apps have a complete or near-complete es-MX catalog in their source (98 to 100% of keys).
+LiftLog has no es-MX catalog: a Mexican iPhone shows its plain Spanish (`es`, 99.7% of keys), so its page may say the app is in
+Spanish, and its labels are quoted from the `es` strings. OneHander's live version (1.2.3, checked 2026-12-23) is English only,
+so its page says so until the localized build ships. Siri phrases are English only in AppMeta Pulse, LiftLog, MediaKit,
+RightSplit and Whileback: never print a Spanish Siri command for them, even where the app's own help text shows one (Whileback).
+
+**Spain forms inside our es-MX catalogs.** Several apps still show «añadir», «copia de seguridad», «informe», «entreno», «ID de Apple»
+or «cuenta atrás» (flags per app in the glossary, ISSUES.md I-0548). The site writes the Mexican word in prose and quotes such a label
+only when a reader must find that exact button.
+
+The terms that matter most across the site:
+
+| English | Mexican Spanish on the site | Source |
+|---|---|---|
+| (address) you | tú, imperatives «Toca», «Abre»; plural ustedes | this sheet |
+| Download on the App Store (badge) | Descárgalo en el / App Store (Mac: Descárgalo en el / Mac App Store) | Apple badge artwork es-mx, read 2026-12-23 |
+| Free / In-App Purchases | Gratis / Compras dentro de la app | Mexican App Store |
+| subscription / cancel | suscripción / “Cancelar suscripción”: Configuración > [tu nombre] > Suscripciones | support.apple.com/es-mx/118428 |
+| request a refund | reportaproblem.apple.com: “Me gustaría” > “Solicitar un reembolso” | support.apple.com/es-mx/118223 |
+| lifetime (purchase) | «de por vida»; «compra única» in prose and where the store product is called that | app catalogs, Mexican purchase rows |
+| free trial | prueba gratis everywhere on the site («gratuita» only inside a quoted app string) | catalogs (split 36 to 29), Mexican usage |
+| Family Sharing | Compartir en familia | Apple Mexico |
+| Settings (iPhone / Mac) | Configuración / Configuración del Sistema, never «Ajustes» for Apple's app; an app's own screen by its label: «Ajustes» in AfterShift, Chessful, Does It Fit?, EarnLock, LiftLog, MediaKit, Observa, Pawza, Soon., Taskful Day and Xiangqiful, «Configuración» in the others | Apple Mexico, catalogs |
+| Apple Account | cuenta de Apple | Apple Mexico |
+| Health app / Apple Health | la app Salud; «Salud de Apple» where the brand is needed (www.apple.com/mx/health). «Apple Health» only in a keyword or a quoted app string | Apple Mexico |
+| HRV | VFC in the app and body text; «VFC (HRV)» at first mention because people search HRV; always SDNN for Apple Health | Observa catalog (VFC 235, HRV 0), Apple Mexico, keywords |
+| heart rate | frecuencia cardiaca, without the accent (Apple Mexico 212 to 0); app labels that write «cardíaca» are quoted as they are | Apple Mexico |
+| Screen Time | Tiempo en pantalla for Apple's feature; «tiempo de pantalla» only as the searched phrase | Apple Mexico, keywords |
+| Focus / Sleep Focus | enfoque («un enfoque») / enfoque Sueño | Apple Mexico |
+| Home Screen / Lock Screen | pantalla de inicio / pantalla bloqueada (lowercase) | Apple Mexico |
+| Live Activities / Smart Stack | actividades en vivo / pila inteligente | Apple Mexico |
+| iCloud sync | sincronización con iCloud | catalogs, Apple Mexico |
+| Shortcuts / Wallet | Atajos / Wallet | Apple Mexico |
+| backup | respaldo | Apple Mexico |
+| VO2 max / Cardio Fitness | VO2 máx. in labels, «VO2 máximo» in sentences (Apple uses both) / capacidad aeróbica | Apple Mexico |
+| Sleep stages | Despierto, REM, Ligero, Profundo (Core is «Ligero», never «Esencial» as in Spain); «etapas de sueño» | support.apple.com/es-mx, Observa, AfterShift |
+| Activity rings | círculos de Actividad, never «anillos» | Apple Mexico |
+| readiness (Observa, AfterShift, GymLogger X) | preparación; Apple's own Watch app is «Disposición»: use that only when Apple's app is meant | app catalogs, Apple Mexico |
+| score | puntuación, never «puntaje» | app catalogs (163 to 0), Apple Mexico |
+| workout / set / rep | entrenamiento / serie / repetición | GymLogger X, LiftLog |
+| gym | gym in titles, keywords and body; «gimnasio» for variety | keywords |
+| shift / roster / on call | turno / rol de turnos, calendario de turnos / guardia | AfterShift store listing, keywords |
+| nap | siesta | AfterShift |
+| vaccination record | cartilla de vacunación | Pawza, keywords |
+| countdown | cuenta regresiva, never «cuenta atrás» | Soon., keywords |
+| bill (AllPaid) | recibo; «pagos» and «servicios» in prose | AllPaid catalog (es-MX «Recibo», es «Factura») |
+| split the bill | dividir la cuenta | RightSplit, keywords |
+| to-dos | pendientes, tareas | keywords |
+| puzzle | rompecabezas; chess exercises «problemas» (not «puzzles»), shogi and xiangqi exercises by the app's label | catalogs |
+| Civil War | Guerra Civil estadounidense in prose; «guerra civil americana» in the title and once in the text (searched) | keywords, Sabres & Rails |
+| tracking / on device | rastreo, «sin rastreo» / en tu dispositivo; iOS setting “Permitir solicitar rastreo”, button “Solicitar a la app no rastrear” | support.apple.com/es-mx/102420, catalogs |
+| Data Not Collected / App Privacy | No se recopilan datos / Privacidad de la app | Mexican App Store |
+| clipboard | portapapeles; Universal Clipboard «portapapeles universal» | Clippet, Apple Mexico |
+| ratings / reviews | calificaciones / reseñas | Mexican App Store |
+| Journal (section) | Blog; URLs stay `/es-mx/journal/` | as for es and pt-br |
+| stamp sheet (design metaphor) | hoja (de estampillas), «Hoja 2025-{year} · Emitida en Finlandia»; a stamp is a «estampilla» or «timbre», never «sello» or «pliego» | this sheet; for a native reader |
+| developer | desarrollador («desarrollador independiente») | keywords |
+| independent Apple developer / Apple studio | desarrollador independiente de apps para dispositivos Apple; never «desarrollador Apple» or «apps para Apple» (reads as working for Apple) | strings review 2026-12-23 |
+| privacy-first | «que cuida tu privacidad»; as a label «respetuosa de la privacidad» (Mexican «respetuoso de», not «con»); never «que pone la privacidad primero» | strings review 2026-12-23 |
+| comparison pages | comparativas (navigation); a table heading «{name} frente a otras apps», never «cómo se compara» | strings review 2026-12-23 |
+
+## Keyword research
+
+Raw suggestions and the reasoning per page: `_i18n/es-mx-keywords.md`. This table is final. Strength is a judgment from suggestion
+depth, intent fit and App Store hints: there are no search volumes.
+
+| Page | Primary query | Secondary queries | Strength |
+|---|---|---|---|
+| Home (/es-mx/) | `apps sin anuncios` | `apps para mac`, `apps para apple watch`, `apps útiles para iphone` | weak |
+| Apps hub (/es-mx/apps/) | `mejores apps para iphone` | `apps más útiles para iphone`, `mejores apps para apple watch` | medium |
+| About | `desarrollador independiente` (brand page) | `desarrollador de software independiente` | weak |
+| Support hub | `cómo cancelar una suscripción en iphone` | `reembolso app store`, `cómo ver mis suscripciones en iphone`, `apple.com/bill qué es` | strong |
+| Transparency | `cómo saber si una app es segura` | `rastreo de apps iphone`, `app tracking transparency`, `qué es un sdk` | medium |
+| AfterShift | `app para turnos de trabajo` | `dormir de día y trabajar de noche`, `rol de turnos`, `calendario de turnos`, `deuda de sueño` | strong |
+| AllPaid | `recordatorio de pagos` | `app para recordar pagos`, `control de pagos`, `recordatorio de pago de servicios` | strong |
+| AppMeta | `app store connect mac` | `app store connect api`, `aso app store` | medium |
+| AppMeta Pulse | `app store connect iphone` | `app store connect`, `qué es mrr` | weak |
+| Chessful | `analizar partidas de ajedrez` | `app de ajedrez`, `tácticas de ajedrez`, `problemas de ajedrez` | strong |
+| Clippet | `portapapeles iphone` | `historial del portapapeles iphone`, `historial de copiar y pegar`, `historial del portapapeles mac` | strong |
+| Does It Fit? | `app para medir muebles` | `cinta métrica digital`, `medir con el iphone`, `regla digital` | weak |
+| EarnLock | `app para bloquear apps` | `bloquear apps iphone`, `bloquear instagram`, `app para dejar de usar el celular` | strong |
+| GymLogger X | `app gym apple watch` | `app entrenamiento apple watch`, `registro de entrenamiento gym` | medium |
+| LiftLog | `app para rutinas de gym` | `app para el gym`, `diario de entrenamiento gym`, `app de pesas` | strong |
+| MediaKit | `comprimir video iphone` | `app para comprimir videos`, `unir pdf`, `convertir video a mp4` (MediaKit writes no MP3) | strong |
+| Millrace (never the number title) | `juegos de lógica` | `juegos de lógica para adultos`, `juegos mentales para adultos`, `juegos sin internet` | strong |
+| Mockly | `mockup iphone` | `mockup app store`, `generador de mockups`, `mockup app` | weak |
+| Observa | `hrv apple watch` | `app de sueño para apple watch`, `variabilidad de la frecuencia cardiaca`, `qué es vfc` | medium |
+| OneHander | `navegador de videos` | `navegador para iphone`, `usar iphone con una mano` | weak |
+| Pawza | `cartilla de vacunación para perros` | `cartilla de vacunación digital`, `app para mascotas`, `carnet de vacunación mascotas` | medium |
+| RightSplit | `app para dividir cuentas` | `app para dividir gastos`, `dividir gastos entre amigos`, `calculadora de propinas` | strong |
+| Sabres & Rails | `juego guerra civil americana` | `juegos de estrategia por turnos`, `juegos de estrategia sin internet` | weak |
+| Shogiful | `ajedrez japonés` | `shogi`, `cómo jugar shogi` | medium |
+| Soon. | `app cuenta regresiva` | `widget cuenta regresiva iphone`, `contador de días`, `cuenta regresiva para boda` | strong |
+| Tare | `rompecabezas de lógica` | `juegos de ingenio`, `acertijos mentales`, `juego de balanza` | medium |
+| Taskful Day | `app para organizar el día` | `agenda diaria`, `lista de pendientes`, `app lista de tareas` | strong |
+| WanderWiki | `app datos curiosos` | `datos curiosos`, `wikipedia aleatoria`, `app de cultura general` | weak |
+| Whileback | `app tareas del hogar` (`cuándo fue la última vez` returns football and earthquake news; keep the phrase as the copy hook) | `app para organizar la limpieza del hogar`, `recordatorio cambio de aceite` | medium |
+| Xiangqiful | `ajedrez chino` | `xiangqi`, `xiangqi cómo se juega` | medium |
+| Goful (unreleased, unlisted) | `go juego de mesa` | `baduk`, `cómo jugar go` | medium |
+
+## Screenshots
+
+es-MX sets are already in the repo for 23 apps. MediaKit, Mockly and OneHander show the English set.
+
+## Tells to cut in Mexican Spanish (TRANSLATION.md 8.2, plus what reviews find)
+
+Stock phrasing: «En el mundo actual», «En la era digital», «Sumérgete», «Adentrémonos», «Es importante destacar que», «Cabe
+mencionar», «juega un papel fundamental», «sin lugar a dudas», «En resumen», «no solo … sino también», «Ya sea que … o …»,
+«Descubre cómo», «lleva tu … al siguiente nivel», «potencia tu», «optimiza tu rutina», «solución integral», «experiencia fluida»,
+«sin complicaciones», «de manera eficiente», «al alcance de tu mano», «dile adiós a», «robusto», «todo en un solo lugar».
+Translationese: chains of gerunds from English -ing («permitiendo», «ofreciendo»); «hacer sentido» (popular in Mexico, avoid:
+«tener sentido»); «tu/tus» before every noun where Spanish uses the article; passive «es sincronizado» for «se sincroniza»;
+«realizar» for «hacer»; «poseer» for «tener»; «el mismo» as a pronoun; «aplicar» for "apply" in "does not apply"; «eventualmente»
+for "eventually"; «removido» for "removed" («eliminado»); «accesar»; any Spain form from the list above.
+
+## For a native reader
+
+- «hoja de estampillas» for the stamp sheet, and whether «timbre» (the everyday Mexican word) reads better than «estampilla».
+- «preparación» for readiness; «rol de turnos» versus «calendario de turnos».
+- Whether «Precio (MXN)» in the details table looks natural next to «Gratis».

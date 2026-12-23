@@ -1,0 +1,5 @@
+---
+permalink: /es-mx/feed.xml
+layout: none
+---
+{% include feed.xml lang="es-mx" %}

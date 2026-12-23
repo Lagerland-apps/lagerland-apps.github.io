@@ -273,3 +273,37 @@ pt-br:
     trial_days: "{n} dias de teste grátis"
     trial_months: "{n} meses de teste grátis"
     trial_years: "{n} anos de teste grátis"
+es-mx:
+  territory: MEX
+  html_lang: es-MX
+  hreflang: [es-MX]               # the go-live commit adds the bare es here and removes it from the es block (TRANSLATION.md 2)
+  og_locale: es_MX
+  dir: ltr
+  native_name: "Español (México)"
+  live: false
+  # Checked 2026-12-23 against the Mexican App Store (iTunes lookup API, country=mx, lang=es_mx, and the
+  # apps.apple.com/mx pages of all 25 live apps): "$129.00", "$19.00", "$39.00" with no space after $, decimal point,
+  # always two decimals, no "MXN"; free apps "Gratis". Thousands with a comma, as Apple Mexico writes "100,000".
+  currencies:
+    MXN: { symbol: "$", position: before, decimals: 2, decimal: ".", group: "," }
+  strings:
+    free: "Gratis"
+    from: "desde"
+    per_month: "/mes"
+    per_year: "/año"
+    per_week: "/semana"
+    lifetime: "de por vida"
+    once: "una vez"
+    or: "o"
+    and: "y"
+    one_time_purchase: "compra única"
+    default_tier: "Premium"
+    family_sharing: "Compartir en familia"
+    decimal: "."
+    serial_comma: ""
+    trial_one_day: "1 día de prueba gratis"
+    trial_one_month: "1 mes de prueba gratis"
+    trial_one_year: "1 año de prueba gratis"
+    trial_days: "{n} días de prueba gratis"
+    trial_months: "{n} meses de prueba gratis"
+    trial_years: "{n} años de prueba gratis"
