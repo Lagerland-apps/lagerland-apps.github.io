@@ -1,0 +1,165 @@
+---
+layout: default
+ref: /guides/bill-tracker-without-bank-connection/
+permalink: /es-mx/guides/bill-tracker-without-bank-connection/
+translated_from: 2026-11-07
+title: "App para organizar pagos sin conectar tu banco"
+quick_answer: "AllPaid es una app para organizar pagos en iPhone, iPad y Mac sin conectar tu banco. Agregas cada recibo una sola vez y, si la app reconoce el nombre, te sugiere la categoría y cada cuánto se repite. Te avisa antes de cada vencimiento, y con un toque marcas el recibo como pagado. Es gratis con hasta 3 recibos, y Pro es opcional, desde {P_MONTHLY@allpaid}/mes. Wallet (de BudgetBakers) y Spendee, en cambio, anuncian conexión con tu banco. AllPaid es de Lagerland Apps, que publica esta guía."
+seo:
+  title: "App para organizar pagos sin conectar tu banco"
+  description: "App para organizar pagos sin conectar tu banco: cómo llevar tus recibos a mano con AllPaid y qué ofrecen Wallet y Spendee, con conexión bancaria."
+  keywords:
+    - app para organizar pagos
+    - app para organizar pagos mensuales
+    - app para organizar gastos y pagos
+    - app para controlar gastos
+    - app para registrar gastos
+    - app para llevar mis finanzas
+    - mejor app para controlar gastos
+last_updated: 2026-12-23
+---
+{%- include t.html -%}
+{%- assign app = site.apps | where: "slug", "allpaid" | first -%}
+{%- include app-facts.html app=app -%}
+{%- assign ap_devices = f_platforms_and | replace: "iPadOS", "iPad" | replace: "iOS", "iPhone" | replace: "macOS", "Mac" | replace: "watchOS", "Apple Watch" -%}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "{{ site.url }}/es-mx/guides/bill-tracker-without-bank-connection/#webpage",
+  "url": "{{ site.url }}/es-mx/guides/bill-tracker-without-bank-connection/",
+  "name": {{ page.seo.title | jsonify }},
+  "description": {{ page.seo.description | jsonify }},
+  "isPartOf": { "@id": "{{ site.url }}/es-mx/#website" },
+  "about": { "@id": "{{ site.url }}/#organization" },
+  "inLanguage": "es-MX",
+  "datePublished": "2026-12-23",
+  "dateModified": "{{ page.last_updated | date: '%Y-%m-%d' }}",
+  "breadcrumb": {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Lagerland Apps", "item": "{{ site.url }}/es-mx/" },
+      { "@type": "ListItem", "position": 2, "name": "Guías", "item": "{{ site.url }}{% include l.html url="/guides/" %}" },
+      { "@type": "ListItem", "position": 3, "name": "App para organizar pagos sin conectar tu banco", "item": "{{ site.url }}/es-mx/guides/bill-tracker-without-bank-connection/" }
+    ]
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "es-MX",
+  "mainEntity": [
+    { "@type": "Question", "name": "¿Hay una app para organizar pagos sin conectar mi banco?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. AllPaid, nuestra app, cuida tu privacidad y funciona solo con lo que tú escribes, sin conexión bancaria ni agregadores de cuentas. Tú agregas los recibos y los marcas como pagados, y se quedan en tus propios dispositivos, a menos que actives la sincronización con iCloud (Pro), que usa tu propio iCloud privado." } },
+    { "@type": "Question", "name": "¿Wallet y Spendee se conectan a mi banco?", "acceptedAnswer": { "@type": "Answer", "text": "Pueden hacerlo: las dos anuncian esa conexión en su página del App Store. Wallet (de BudgetBakers) la incluye entre sus funciones Premium y habla de 4,000 bancos de todo el mundo. Spendee se conecta con tu banca en línea y también con billeteras electrónicas, como PayPal. Revisa en la app si tu banco aparece. Si prefieres una app sin ninguna conexión bancaria, AllPaid está hecha para eso." } },
+    { "@type": "Question", "name": "¿Cuál es la mejor app para controlar gastos?", "acceptedAnswer": { "@type": "Answer", "text": "Depende de lo que quieras controlar. Si quieres llevar todos tus gastos y armar presupuestos, con la opción de conectar tu banco, revisa Wallet o Spendee. Si lo que te preocupa son los recibos y sus vencimientos, y no quieres conectar tu banco, está AllPaid, nuestra app, que no maneja presupuestos ni ingresos." } },
+    { "@type": "Question", "name": "¿De verdad funciona llevar los recibos a mano mes tras mes?", "acceptedAnswer": { "@type": "Answer", "text": "Sí, una vez que haces la captura inicial. La mayoría de los recibos que se repiten cambia poco de un mes a otro. Cuando escribes un nombre conocido, como Netflix o Spotify, AllPaid sugiere la categoría y cada cuánto se repite. Para marcar un recibo como pagado basta un toque, en la app o en el recordatorio." } },
+    { "@type": "Question", "name": "¿AllPaid tiene widgets y funciona con Siri?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. AllPaid tiene diez widgets, todos gratis, entre ellos “Próximo recibo”, “Próximos recibos” y “Calendario mensual” para la pantalla de inicio, y una versión de “Próximo recibo” para la pantalla bloqueada. Dile a Siri “Qué recibos vencen en AllPaid” y te lee los recibos que vencen en los próximos siete días." } }
+  ]
+}
+</script>
+
+<section class="hero hero--home">
+  <div class="hero-left reveal">
+    <p class="overline">Guía · Del problema a la solución</p>
+    <h1 class="h1">
+      App para organizar pagos<br><span class="gradient-text">sin conectar tu banco</span>
+    </h1>
+    <p class="lead">
+      La luz, el agua, el internet, la renta, la tarjeta, la colegiatura: cada pago tiene su fecha. Algunas apps de finanzas, como Wallet y Spendee, anuncian conexión con tu banco. Si solo quieres saber qué toca pagar y cuándo, sin darle a una app acceso a tu cuenta, puedes agregar cada pago a mano.
+    </p>
+    <div class="actions">
+      <a class="btn btn-primary" href="#answer">Ir a la respuesta</a>
+      <a class="btn btn-secondary" href="#faq">Preguntas frecuentes</a>
+    </div>
+  </div>
+</section>
+
+{% include quick-answer.html %}
+
+<section class="section reveal">
+  <h2 class="h2">¿Qué ofrecen Wallet y Spendee?</h2>
+  <p class="lead">Las dos se descargan gratis, tienen compras dentro de la app y van más allá de los recibos: sirven para llevar tus gastos y armar presupuestos. Lo que sigue viene de sus páginas del App Store; no probamos ninguna.</p>
+  <div class="grid grid-2 stagger">
+    <div class="card"><div class="card-title">Wallet: conexión con tu banco en Premium</div><div class="card-text">Según su página del App Store, los movimientos de tu banco se sincronizan automáticamente y quedan clasificados por categoría. Es una función Premium, y la página habla de 4,000 bancos de todo el mundo.</div></div>
+    <div class="card"><div class="card-title">Wallet: ingresos, gastos y más</div><div class="card-text">Lleva tus ingresos y gastos con categorías, tablas y notificaciones. Entre las funciones Premium, su página menciona también un panorama con tarjetas, deudas y efectivo, y el seguimiento de acciones.</div></div>
+    <div class="card"><div class="card-title">Spendee: banco y billeteras</div><div class="card-text">Según su página del App Store, puedes conectarla con tu banca en línea, con una billetera electrónica, como PayPal, o con una de criptomonedas, como Coinbase.</div></div>
+    <div class="card"><div class="card-title">Spendee: presupuestos</div><div class="card-text">Organiza tus gastos por categoría, te ayuda a crear presupuestos y te avisa cómo vas. También anuncia finanzas compartidas, versión web y un escáner de recibos con IA.</div></div>
+  </div>
+  <p class="lead" style="margin-top:var(--s-4);">Precios del App Store de México, en pesos mexicanos. En Wallet, las compras Premium empiezan en $129.00 (la lista no indica el periodo); la de por vida cuesta $599.00 y la de 3 años, $999.00. En Spendee, el plan Plus mensual cuesta $49.00; Premium cuesta desde $99.00 al mes, $799.00 al año o $999.00 de por vida.</p>
+  <p class="small" style="margin-top:var(--s-3);">En el App Store de México, <a href="https://apps.apple.com/mx/app/id1032467659" rel="noopener" target="_blank">Wallet de BudgetBakers</a> (aparece como “Wallet - Money Management”) tiene 4.6 de 5, con 3,063 calificaciones, y <a href="https://apps.apple.com/mx/app/id635861140" rel="noopener" target="_blank">Spendee</a> (“Spendee Money Gestor de gastos”) tiene 4.7 de 5, con 2,807 calificaciones. Precios y calificaciones: consulta del 23 de diciembre de 2026.</p>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">¿Qué implica conectar una app a tu banco?</h2>
+  <p class="lead">Para importar tus movimientos, la app necesita que la autorices a leer los datos de tu cuenta. A cambio, te ahorras anotar cada gasto. Antes de aceptar, toma en cuenta esto:</p>
+  <div class="grid grid-2 stagger">
+    <div class="card"><div class="card-title">El acceso va más allá de tus recibos</div><div class="card-text">La app importa los movimientos de tu cuenta, no solo el pago de la luz, el agua o la renta.</div></div>
+    <div class="card"><div class="card-title">La conexión puede depender del plan</div><div class="card-text">Wallet la incluye en Premium. La página de Spendee no dice en qué plan viene, así que revísalo antes de pagar.</div></div>
+    <div class="card"><div class="card-title">Tus datos no se quedan en un solo dispositivo</div><div class="card-text">Wallet anuncia sincronización entre todos tus dispositivos. Spendee anuncia sincronización segura de datos y una versión web.</div></div>
+    <div class="card"><div class="card-title">Tu banco tiene que estar en la lista</div><div class="card-text">Antes de contar con la importación automática, revisa en la app si tu banco aparece. Si no aparece, de todos modos te toca anotar a mano.</div></div>
+  </div>
+</section>
+
+<section id="answer" class="section--lg reveal">
+  <div class="section-center">
+    <p class="overline">La respuesta</p>
+    <h2 class="h2">AllPaid: tus pagos, a mano y en privado</h2>
+    <p class="lead">AllPaid es nuestra app para llevar tus recibos en {{ ap_devices }}. Tú los agregas, y si AllPaid reconoce el nombre, sugiere la categoría y cada cuánto se repite. En el resumen mensual ves los recibos del mes con sus totales, y con un toque marcas uno como pagado. No se conecta a ningún banco ni pide crear una cuenta, y tus recibos se quedan en tus propios dispositivos, a menos que actives la sincronización con iCloud (Pro), que usa tu propio iCloud privado. AllPaid no paga nada por ti. Hay más detalles en la <a href="{% include l.html url="/apps/allpaid/" %}"{% if l_en %} hreflang="en"{% endif %}>página de AllPaid{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>.</p>
+  </div>
+  {% if app %}
+  <div class="grid grid-2 stagger">
+    {% include app-card.html app=app %}
+  </div>
+  {% endif %}
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">¿No es pesado capturar todo a mano?</h2>
+  <p class="lead">Solo al principio. En la mayoría de las casas, los recibos que se repiten se pueden capturar todos de una sentada. Después:</p>
+  <div class="grid grid-2 stagger">
+    <div class="card"><div class="card-title">Las sugerencias completan los datos</div><div class="card-text">Escribe “Netflix” y AllPaid sugiere la categoría y cada cuánto se repite. El monto es opcional: para agregar un recibo bastan el nombre y la fecha de vencimiento.</div></div>
+    <div class="card"><div class="card-title">Un toque lo marca como pagado</div><div class="card-text">Hazlo en la app o desde el propio recordatorio. Si te adelantaste, puedes deshacerlo.</div></div>
+    <div class="card"><div class="card-title">La mayoría de los recibos no cambia</div><div class="card-text">La renta, los servicios y las suscripciones son los mismos de siempre. Una vez que los agregas, se repiten automáticamente y solo capturas los nuevos.</div></div>
+    <div class="card"><div class="card-title">El mes siempre a la vista</div><div class="card-text">El resumen mensual muestra los recibos del mes con el total por pagar, lo que ya pagaste y lo que falta. Los widgets “Calendario mensual” y “Próximos recibos” ponen los vencimientos en tu pantalla de inicio, así que casi no tienes que abrir la app.</div></div>
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">¿A qué renuncias sin conexión bancaria?</h2>
+  <div class="card">
+    <p>Si llevas tus recibos a mano, te quedas sin:</p>
+    <ul class="bullets">
+      <li>La importación automática de tus movimientos</li>
+      <li>La detección automática de suscripciones (la app no busca cargos recurrentes que hayas olvidado)</li>
+      <li>El pronóstico de flujo de efectivo con todas tus cuentas</li>
+      <li>La sensación de que “la app sabe todo de mi dinero”</li>
+    </ul>
+    <p style="margin-top:var(--s-3);">Si necesitas esas funciones, AllPaid no es para ti. Te conviene una app que se conecte a tu banco, con lo que eso implica para tu privacidad. AllPaid es para quien prefiere dedicarle un rato a capturar sus recibos y no conectar su banco.</p>
+  </div>
+</section>
+
+<section id="faq" class="section reveal">
+  <div class="section-center"><p class="overline">Dudas</p><h2 class="h2">Preguntas frecuentes</h2></div>
+  <div class="faq">
+    <details class="faq-item" open><summary>¿Hay una app para organizar pagos sin conectar mi banco?</summary><div class="faq-a">Sí. AllPaid, nuestra app, cuida tu privacidad y funciona solo con lo que tú escribes, sin conexión bancaria ni agregadores de cuentas. Tú agregas los recibos y los marcas como pagados, y se quedan en tus propios dispositivos, a menos que actives la sincronización con iCloud (Pro), que usa tu propio iCloud privado.</div></details>
+    <details class="faq-item"><summary>¿Wallet y Spendee se conectan a mi banco?</summary><div class="faq-a">Pueden hacerlo: las dos anuncian esa conexión en su página del App Store. Wallet (de BudgetBakers) la incluye entre sus funciones Premium y habla de 4,000 bancos de todo el mundo. Spendee se conecta con tu banca en línea y también con billeteras electrónicas, como PayPal. Revisa en la app si tu banco aparece. Si prefieres una app sin ninguna conexión bancaria, AllPaid está hecha para eso.</div></details>
+    <details class="faq-item"><summary>¿Cuál es la mejor app para controlar gastos?</summary><div class="faq-a">Depende de lo que quieras controlar. Si quieres llevar todos tus gastos y armar presupuestos, con la opción de conectar tu banco, revisa Wallet o Spendee. Si lo que te preocupa son los recibos y sus vencimientos, y no quieres conectar tu banco, está AllPaid, nuestra app, que no maneja presupuestos ni ingresos.</div></details>
+    <details class="faq-item"><summary>¿De verdad funciona llevar los recibos a mano mes tras mes?</summary><div class="faq-a">Sí, una vez que haces la captura inicial. La mayoría de los recibos que se repiten cambia poco de un mes a otro. Cuando escribes un nombre conocido, como Netflix o Spotify, AllPaid sugiere la categoría y cada cuánto se repite. Para marcar un recibo como pagado basta un toque, en la app o en el recordatorio.</div></details>
+    <details class="faq-item"><summary>¿AllPaid tiene widgets y funciona con Siri?</summary><div class="faq-a">Sí. AllPaid tiene diez widgets, todos gratis, entre ellos “Próximo recibo”, “Próximos recibos” y “Calendario mensual” para la pantalla de inicio, y una versión de “Próximo recibo” para la pantalla bloqueada. Dile a Siri “Qué recibos vencen en AllPaid” y te lee los recibos que vencen en los próximos siete días.</div></details>
+  </div>
+</section>
+
+<section class="cta-section reveal">
+  <p class="overline">Para empezar</p>
+  <h2 class="h2">Prueba AllPaid</h2>
+  <p class="lead">Es una app privada para llevar tus recibos a mano, sin crear una cuenta. Es gratis con hasta 3 recibos. Pro es opcional y agrega recibos ilimitados, Análisis de gastos y sincronización con iCloud.</p>
+  <div class="actions">
+    <a class="btn btn-primary" href="{% include l.html url="/apps/allpaid/" %}"{% if l_en %} hreflang="en"{% endif %}>Conoce AllPaid{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+    <a class="btn btn-secondary" href="{% include l.html url="/guides/" %}"{% if l_en %} hreflang="en"{% endif %}>Todas las guías{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+    <a class="btn btn-secondary" href="{% include l.html url="/apps/" %}"{% if l_en %} hreflang="en"{% endif %}>Ver todas las apps{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>

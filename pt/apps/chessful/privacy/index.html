@@ -3,12 +3,12 @@ layout: privacy
 slug: chessful
 ref: /apps/chessful/privacy/
 permalink: /pt/apps/chessful/privacy/
-translated_from: 2026-11-07
-last_updated: 2026-11-07
+translated_from: 2026-12-23
+last_updated: 2026-12-23
 title: "Política de privacidade"
 seo:
   title: "Privacidade do Chessful: sem seguimento nem conta"
-  description: "Política de privacidade do Chessful: sem seguimento de terceiros, anúncios nem conta. Os dados ficam no dispositivo. O que a app trata e que escolhas há."
+  description: "Política de privacidade do Chessful: sem seguimento, anúncios ou conta. As partidas ficam nos dispositivos e no iCloud do utilizador; nunca as recebemos."
   keywords:
     - "chessful política de privacidade"
     - "chessful privacidade"
@@ -19,34 +19,57 @@ seo:
 
 overview: >
   O Chessful foi concebido para ajudar o utilizador a melhorar no xadrez: analisa as
-  partidas e oferece treino personalizado, tudo no próprio dispositivo.
-  As partidas, as conclusões e o progresso pertencem ao utilizador.
-  Esta política explica que informações o Chessful trata, como são utilizadas
-  e que escolhas existem.
+  partidas e oferece treino personalizado. A análise decorre inteiramente no dispositivo. As
+  partidas, as conclusões e o progresso pertencem ao utilizador. Esta política explica que
+  informações o Chessful trata, onde são guardadas e que escolhas existem.
 
 data_collection: >
-  O Chessful trata os dados gerados pela utilização da app, incluindo partidas
-  de xadrez, lances, resultados de análise, erros, sessões de treino e métricas
-  de progresso, como pontuações de competências e rating estimado.
-  Estes dados são usados exclusivamente para assegurar as funcionalidades
-  essenciais da app, como a análise de partidas, as explicações dos erros,
-  o treino adaptativo e o acompanhamento do progresso.
+  O Chessful trata os dados gerados pela utilização da app, incluindo partidas de xadrez,
+  lances, resultados de análise, erros, sessões de treino e métricas de progresso, como
+  pontuações de competências e rating estimado. Se o utilizador introduzir um nome de
+  utilizador do Chess.com ou do Lichess, o Chessful guarda também esse nome de utilizador e
+  as partidas públicas que obtém com ele. Estes dados são usados exclusivamente para
+  assegurar as funcionalidades essenciais da app, como a análise de partidas, as explicações
+  dos erros, o treino adaptativo e o acompanhamento do progresso. Não recebemos nenhum
+  destes dados.
 
 data_storage: >
-  Todos os dados são guardados localmente no dispositivo, através de
-  frameworks de sistema da Apple.
-  O Chessful não opera servidores e não envia os dados para o exterior.
-  Se o utilizador ativar funcionalidades do sistema, como as cópias de
-  segurança do iCloud, os dados podem ser incluídos, de acordo com as
-  definições Apple do utilizador.
+  Os dados são guardados no dispositivo, através de frameworks de sistema da Apple. Se o
+  dispositivo tiver sessão iniciada no iCloud, as partidas e os dados de treino são também
+  guardados na base de dados privada do iCloud do próprio utilizador, conforme descrito mais
+  abaixo em «Sincronização com o iCloud». O Chessful não opera servidores e nós não podemos
+  ler os dados. Se o utilizador fizer uma cópia de segurança do dispositivo no iCloud, os
+  dados do Chessful podem ser incluídos nessa cópia, de acordo com as definições Apple do
+  utilizador.
+
+icloud_sync:
+  - >
+    A sincronização com o iCloud está ativa sempre que o dispositivo tem sessão iniciada no
+    iCloud, a não ser que o utilizador desative o iCloud para o Chessful. Guarda as partidas
+    e a respetiva análise, os puzzles e o respetivo calendário de revisão, as lições, o
+    progresso no treino, o perfil de competências e a posição na escada de adversários na
+    base de dados privada do iCloud da conta Apple do utilizador, e leva-os aos outros
+    iPhone, iPad e Mac com sessão iniciada na mesma conta.
+  - >
+    O nível de coaching, os nomes de utilizador de xadrez introduzidos e a contagem do
+    «Caçador de erros» também são sincronizados através da conta iCloud do utilizador. As
+    restantes definições e os limites diários do plano gratuito ficam em cada dispositivo. A
+    Apple guarda os dados sincronizados ao abrigo da sua própria política de privacidade e a
+    Lagerland Apps não tem acesso a eles.
 
 third_parties: >
-  O Chessful não utiliza serviços de análise, publicidade ou seguimento de
-  terceiros.
-  A app utiliza frameworks fornecidas pela Apple, como o StoreKit (para
-  compras) e o Game Center (para tabelas de classificação e conquistas).
-  A Apple pode tratar dados limitados no âmbito destes serviços, de acordo
-  com as definições do dispositivo e da conta.
+  O Chessful não utiliza serviços de análise, publicidade ou seguimento de terceiros. A app
+  utiliza serviços fornecidos pela Apple: o StoreKit (para compras), o Game Center (para
+  tabelas de classificação e conquistas) e o iCloud (para a sincronização). A Apple pode
+  tratar dados limitados no âmbito destes serviços, de acordo com as definições do
+  dispositivo e da conta. Se o utilizador introduzir um nome de utilizador do Chess.com ou
+  do Lichess, o Chessful envia-o apenas para esse site, para obter as partidas públicas do
+  utilizador. Enquanto houver um nome de utilizador guardado, o Chessful procura novas
+  partidas quando o utilizador abre a app ou regressa a ela, e quando o utilizador o pede. O
+  site recebe também os dados técnicos que acompanham qualquer pedido web, como o endereço
+  IP do utilizador e o nome e o número de compilação da app, e aplica-se a política de
+  privacidade do próprio site. O Chessful nunca pede a palavra-passe de nenhum dos dois
+  sites.
 
 refund_requests:
   intro: >
@@ -59,9 +82,25 @@ refund_requests:
     - "se estava disponível uma versão gratuita da app antes de o utilizador a comprar"
     - "se preferimos que a Apple aprove ou recuse o reembolso"
   closing: >
-    Não enviamos as partidas, o histórico de treino nem quaisquer outros dados
-    pessoais do utilizador, porque o Chessful mantém esses dados no dispositivo e nós não os
-    temos. A Apple toma a decisão final sobre cada reembolso.
+    Não enviamos as partidas, o histórico de treino nem quaisquer outros dados pessoais do
+    utilizador, porque o Chessful mantém esses dados no dispositivo (e no iCloud do próprio
+    utilizador, se usar a sincronização com o iCloud) e nós não os temos. A Apple toma a
+    decisão final sobre cada reembolso.
+
+your_choices:
+  - >
+    A sincronização com o iCloud, o Game Center e a importação por nome de utilizador são
+    todos opcionais. É possível desativar o iCloud para o Chessful nas definições do iCloud
+    do dispositivo. Isso interrompe a sincronização nesse dispositivo. Para deixar de obter
+    partidas do Chess.com ou do Lichess, elimine o nome de utilizador nas definições do
+    Chessful.
+  - >
+    «Redefinir todos os dados», nas definições do Chessful, apaga todas as partidas e todos
+    os dados de treino em todos os dispositivos com sessão iniciada na conta iCloud do
+    utilizador, bem como as preferências do dispositivo em que a opção é usada. Depois, o
+    nível de coaching e os nomes de utilizador podem voltar a partir do iCloud. Se um nome
+    de utilizador voltar, o Chessful obtém novamente as respetivas partidas públicas. Se não
+    quiser que isso aconteça, elimine primeiro o nome de utilizador.
 
 children: >
   O Chessful destina-se ao público em geral e não se dirige especificamente a

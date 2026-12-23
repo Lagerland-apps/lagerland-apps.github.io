@@ -201,7 +201,7 @@ plateau_disclosure:
   notes:
     - "¿Quieres detección automática a partir de tus movimientos? Prueba Rocket Money o Truebill, que para eso necesitan la contraseña de tu banco."
     - "¿Quieres un servicio que negocie tus recibos? Rocket Money lo ofrece a cambio de un porcentaje de lo ahorrado."
-    - "¿Buscas llevar un presupuesto completo, con sobres, etiquetas en los movimientos y patrimonio neto? YNAB, Monarch Money o Copilot te convienen más."
+    - "¿Buscas llevar un presupuesto completo, con tus gastos por categoría y tu patrimonio neto? Te convienen más YNAB, Wallet (de BudgetBakers) o Spendee."
     - "¿Quieres la privacidad más estricta y gratis? Una hoja de cálculo sigue sirviendo. AllPaid es para quienes quieren el recordatorio que una hoja de cálculo no puede mandar."
 
 training_vocabulary:
@@ -261,7 +261,7 @@ faq:
   - q: "¿AllPaid muestra mis recibos en un calendario?"
     a: "Sí. El widget Calendario mensual muestra todos los recibos del mes en tu pantalla de inicio, y el resumen mensual de la app enlista los recibos y totales del mes. La versión gratis muestra el mes actual; con Pro puedes recorrer meses pasados y futuros."
   - q: "¿AllPaid es una app para hacer presupuestos?"
-    a: "No. AllPaid lleva el control de tus recibos, suscripciones y contratos, y te recuerda los pagos. No arma un presupuesto completo, no registra ingresos ni clasifica movimientos. Si buscas un presupuesto completo, YNAB, Monarch Money o Copilot te van mejor."
+    a: "No. AllPaid lleva el control de tus recibos, suscripciones y contratos, y te recuerda los pagos. No arma un presupuesto completo, no registra ingresos ni clasifica movimientos. Si buscas un presupuesto completo, te convienen más YNAB, Wallet (de BudgetBakers) o Spendee. La guía para <a href=\"/es-mx/guides/bill-tracker-without-bank-connection/\">organizar tus pagos sin conectar tu banco</a> explica qué ofrecen las dos últimas y a qué renuncias si llevas tus recibos a mano."
   - q: "¿AllPaid es gratis?"
     a: "Sí. La versión gratis lleva hasta 3 recibos con un recordatorio un día antes de cada uno, fechas de fin de contrato, el Resumen de gastos, los diez widgets, Siri y Bloqueo de app. Al guardar un cuarto recibo se abre la pantalla de Pro. Pro desbloquea recibos ilimitados, varios recordatorios por recibo más recordatorios el día del vencimiento, Análisis de gastos, historial completo de pagos, hasta 50 adjuntos por recibo y sincronización con iCloud por {P_MONTHLY}/mes, {P_YEARLY}/año o {P_LIFETIME} una sola vez. Si tu cuenta de Apple cumple los requisitos, el plan mensual empieza con {TRIAL} y el anual con 7 días de prueba gratis. Una compra de Pro cubre hasta 5 miembros de la familia con Compartir en familia. Precios del App Store de México, en pesos mexicanos."
   - q: "¿AllPaid funciona con Siri y widgets?"

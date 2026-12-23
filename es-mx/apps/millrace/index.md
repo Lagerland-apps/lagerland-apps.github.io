@@ -16,7 +16,6 @@ seo:
     - juegos de lógica para adultos
     - juegos de lógica para iphone
     - juegos mentales para adultos
-    - juegos sin internet
     - juegos de lógica gratis
 
 price_override: "Gratis, con paquetes de temas y de deshacer opcionales"
@@ -303,4 +302,4 @@ No hay cuenta. La app no tiene rastreo ni SDK de analítica, de publicidad o de 
 
 Millrace funciona en iPhone y iPad, requiere iOS o iPadOS 18 y está disponible en 40 versiones de idioma.
 
-Si te gustan los rompecabezas que terminan en una respuesta comprobable, [Tare](/es-mx/apps/tare/) es del mismo estudio: un rompecabezas de equilibrio sin palabras en el que cuelgas pesas en un móvil colgante y deduces las ocultas con tarjetas ilustradas. Está comprobado que cada nivel tiene exactamente una respuesta. Para ver cómo se comparan los dos con Threes, Flow Free, Baba Is You y los demás, consulta [los mejores juegos de lógica para iPhone](/guides/best-logic-puzzle-games-iphone/){: hreflang="en"} (en inglés).
+Si te gustan los rompecabezas que terminan en una respuesta comprobable, [Tare](/es-mx/apps/tare/) es del mismo estudio: un rompecabezas de equilibrio sin palabras en el que cuelgas pesas en un móvil colgante y deduces las ocultas con tarjetas ilustradas. Está comprobado que cada nivel tiene exactamente una respuesta. Para ver cómo se comparan los dos con Threes, Flow Free, Baba Is You y los demás, consulta [los mejores juegos de lógica para iPhone](/es-mx/guides/best-logic-puzzle-games-iphone/).

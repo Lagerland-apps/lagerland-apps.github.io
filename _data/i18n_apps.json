@@ -3771,7 +3771,7 @@
      "q": "¿AfterShift ayuda con el trastorno del sueño por trabajo en turnos (SWSD)?"
     },
     {
-     "a": "Cualquier patrón que puedas configurar como un ciclo que se repite o agregar a mano. Los ciclos predefinidos son Tres turnos, 4 y 4, 4 y 3, 2 días / 2 noches, Panamá (2-2-3), Noches fijas y Días fijos. También puedes armar tu propio ciclo de 1 a 28 días, suficiente para un DuPont completo (4 noches / 3 libres / 3 días / 1 libre / 3 noches / 3 libres / 4 días / 7 libres). AfterShift llena las próximas 8 semanas y va agregando más conforme pasan. Los tipos de turno aceptan tus propios nombres y horas, así que también caben los turnos de 12 horas de día y de noche y los turnos intermedios. La importación del calendario puede además detectar turnos en tu calendario de trabajo: la versión gratis lee los próximos 14 días de 1 calendario; Premium sincroniza varios calendarios automáticamente cuando abres la app.",
+     "a": "Cualquier patrón que puedas configurar como un ciclo que se repite o agregar a mano. Los ciclos predefinidos son Tres turnos, 4 y 4, 4 y 3, 2 días / 2 noches, Panamá (2-2-3), Noches fijas y Días fijos. También puedes armar tu propio ciclo de 1 a 28 días, suficiente para un DuPont completo (4 noches / 3 libres / 3 días / 1 libre / 3 noches / 3 libres / 4 días / 7 libres). AfterShift llena las próximas 8 semanas y va agregando más conforme pasan. Los tipos de turno aceptan tus propios nombres y horas, así que también caben los turnos de 12 horas de día y de noche y los turnos intermedios. La importación del calendario puede además detectar turnos en tu calendario de trabajo: la versión gratis lee los próximos 14 días de 1 calendario; Premium sincroniza varios calendarios automáticamente cuando abres la app. Para comparar AfterShift con otras siete apps, consulta la guía de <a href=\"/es-mx/guides/app-calendario-de-turnos/\">apps de calendario de turnos</a>.",
      "q": "¿Qué roles de turnos admite AfterShift?"
     },
     {
@@ -3864,7 +3864,7 @@
      "q": "¿AllPaid muestra mis recibos en un calendario?"
     },
     {
-     "a": "No. AllPaid lleva el control de tus recibos, suscripciones y contratos, y te recuerda los pagos. No arma un presupuesto completo, no registra ingresos ni clasifica movimientos. Si buscas un presupuesto completo, YNAB, Monarch Money o Copilot te van mejor.",
+     "a": "No. AllPaid lleva el control de tus recibos, suscripciones y contratos, y te recuerda los pagos. No arma un presupuesto completo, no registra ingresos ni clasifica movimientos. Si buscas un presupuesto completo, te convienen más YNAB, Wallet (de BudgetBakers) o Spendee. La guía para <a href=\"/es-mx/guides/bill-tracker-without-bank-connection/\">organizar tus pagos sin conectar tu banco</a> explica qué ofrecen las dos últimas y a qué renuncias si llevas tus recibos a mano.",
      "q": "¿AllPaid es una app para hacer presupuestos?"
     },
     {
@@ -4282,7 +4282,7 @@
      "q": "¿Qué es EarnLock?"
     },
     {
-     "a": "Esas apps ponen una pausa, un temporizador o un toque entre tú y la app. EarnLock pone ahí una meta diaria de actividad, medida por Salud de Apple: a la mitad del camino, algunas de tus apps se abren alrededor de una hora, una vez al día, y la meta completa las abre todas hasta la medianoche. Además empieza con una semana sombra que no bloquea nada y cuenta cuántas veces te habrías topado con el bloqueo, para que el primero de verdad se ajuste a tu hábito. No necesita cuenta, bloquear una app es gratis para siempre y Premium se puede pagar por mes, por año o una sola vez por {P_LIFETIME}.",
+     "a": "Esas apps ponen una pausa, un temporizador o un toque entre tú y la app. EarnLock pone ahí una meta diaria de actividad, medida por Salud de Apple: a la mitad del camino, algunas de tus apps se abren alrededor de una hora, una vez al día, y la meta completa las abre todas hasta la medianoche. Además empieza con una semana sombra que no bloquea nada y cuenta cuántas veces te habrías topado con el bloqueo, para que el primero de verdad se ajuste a tu hábito. No necesita cuenta, bloquear una app es gratis para siempre y Premium se puede pagar por mes, por año o una sola vez por {P_LIFETIME}. La guía para <a href=\"/es-mx/guides/limitar-tiempo-de-pantalla-iphone/\">limitar el tiempo de pantalla en el iPhone</a> compara EarnLock con otras siete apps y explica los límites que ya trae tu iPhone.",
      "q": "¿En qué se diferencia EarnLock de Opal, one sec, ScreenZen o Forest?"
     },
     {
@@ -4489,7 +4489,7 @@
      "q": "¿Qué es LiftLog?"
     },
     {
-     "a": "No hay suscripción. LiftLog es gratis durante 7 días sin pedir tarjeta. Después la compras una sola vez en el nivel que elijas: {P_IAP:Minimum} (Justo), {P_IAP:Suggested} (Bueno), {P_IAP:Supporter} (Generoso) o {P_IAP:Patron} (Mecenas). Todos los niveles desbloquean la misma app, nada se renueva, las actualizaciones futuras están incluidas y Compartir en familia está activado, así que una compra cubre a tu grupo familiar.",
+     "a": "No hay suscripción. LiftLog es gratis durante 7 días sin pedir tarjeta. Después la compras una sola vez en el nivel que elijas: {P_IAP:Minimum} (Justo), {P_IAP:Suggested} (Bueno), {P_IAP:Supporter} (Generoso) o {P_IAP:Patron} (Mecenas). Todos los niveles desbloquean la misma app, nada se renueva, las actualizaciones futuras están incluidas y Compartir en familia está activado, así que una compra cubre a tu grupo familiar. Para ver los precios de Hevy, Strong y Fitbod en el App Store de México, consulta la guía de <a href=\"/es-mx/guides/workout-app-without-subscription/\">apps para el gym gratis o sin suscripción</a>.",
      "q": "¿Cuánto cuesta LiftLog? ¿Tiene suscripción?"
     },
     {
@@ -4757,7 +4757,7 @@
      "q": "¿Observa funciona con Apple Watch?"
     },
     {
-     "a": "Observa lee la app Salud, sin importar qué dispositivo o app guardó los datos ahí. Se recomienda un Apple Watch, porque las etapas de sueño, la VFC, el oxígeno en sangre, el ECG y el VO2 máximo solo aparecen cuando algún dispositivo los registra.",
+     "a": "Observa lee la app Salud, sin importar qué dispositivo o app guardó los datos ahí. Se recomienda un Apple Watch, porque las etapas de sueño, la VFC, el oxígeno en sangre, el ECG y el VO2 máximo solo aparecen cuando algún dispositivo los registra. La página de <a href=\"/es-mx/for/apple-health-power-users/\">apps de salud para Apple Watch</a> presenta otras dos apps nuestras que complementan a Observa.",
      "q": "¿Necesito un Apple Watch?"
     },
     {
@@ -5345,7 +5345,7 @@
      "q": "¿Taskful Day funciona en Apple Watch?"
     },
     {
-     "a": "La mayoría de las apps de pendientes acumulan una lista que crece y marcan lo que no hiciste. Con Taskful Day planeas un día a la vez: las tareas sin terminar pasan solas a hoy y no hay ninguna marca de atraso en la lista de Hoy. También puedes ver el día como reloj, línea de tiempo o mapa, y usar la app en iPhone, iPad, Mac y Apple Watch sin crear una cuenta.",
+     "a": "La mayoría de las apps de pendientes acumulan una lista que crece y marcan lo que no hiciste. Con Taskful Day planeas un día a la vez: las tareas sin terminar pasan solas a hoy y no hay ninguna marca de atraso en la lista de Hoy. También puedes ver el día como reloj, línea de tiempo o mapa, y usar la app en iPhone, iPad, Mac y Apple Watch sin crear una cuenta. La página de <a href=\"/es-mx/for/calm-productivity/\">apps de productividad sin el estrés de las rachas</a> presenta otras tres apps nuestras que se complementan con Taskful Day.",
      "q": "¿En qué se diferencia Taskful Day de otras apps de pendientes?"
     },
     {

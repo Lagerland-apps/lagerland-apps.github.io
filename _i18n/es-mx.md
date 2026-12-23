@@ -11,10 +11,11 @@ Mexico is its own market: these pages are written from the ENGLISH pages, never 
 | Setup (config default, locales.yml block, `_data/i18n/es-mx.yml`, sitemap and feed stubs) | done 2026-12-23 (es-mx.yml written by a Sonnet agent, reviewed and copy-edited by another model: 26 of 371 values changed; rendered once with two throwaway app pages: peso prices, dates, strings and `noindex` correct) |
 | Keyword research (Tier 1) | 2026-12-23: Google suggest and "People also ask" (Mexico), Bing, App Store hints (storefront 143468), iTunes Search (country=mx). Search Console filtered to Mexico read 2026-12-23, second pass (see Keyword research) |
 | Tier 1 pages | written (Sonnet, one writer per app page) and reviewed 2026-12-23, no native review yet: home, apps hub, 26 app pages (Goful unlisted), 26 support pages, 26 privacy policies + Clippet terms, about, support hub, transparency (+ `_data/i18n_transparency/es-mx.yml`), llms.txt, llms-full.txt, 26 OG cards. Home, hub, app pages, about and support hub had a blind back-translation check |
-| Tiers 2 to 4 | not started: guides, audience pages, comparisons and blog link to English |
-| Live | yes, `live: true` since 2026-12-23 (Tier 1; 81 indexable URLs, Goful's 3 pages unlisted) |
+| Tier 2 pages | written (Sonnet, one writer per page) and reviewed 2026-12-23, no native review yet: 6 guides, 3 local-only guides (limitar-tiempo-de-pantalla-iphone, como-poner-cuenta-regresiva-en-iphone, app-calendario-de-turnos), 4 audience pages, both hubs, 13 llms.txt lines. for/indie-ios-developers English-only by choice. Tier 2 complete |
+| Tiers 3 and 4 | not started: comparisons and blog link to English |
+| Live | yes, `live: true` since 2026-12-23 (Tier 1; 81 indexable URLs, 96 with Tier 2, Goful's 3 pages unlisted) |
 | Native review | none (NATIVE REVIEWER: none). Every page is logged as "no native review yet" |
-| Build time | 345 s for the full site with Tier 1 live (1,976 audited pages, 2026-12-23); a look build without the other languages, the journal and the comparisons takes 15 s |
+| Build time | 321 s for the full site with Tier 2 (1,991 audited pages, 2026-12-23); a look build without the other languages, the journal and the comparisons takes 15 s |
 
 ## Market and register
 
@@ -153,12 +154,12 @@ depth, intent fit and App Store hints: there are no search volumes.
 
 | Page | Primary query | Secondary queries | Strength |
 |---|---|---|---|
-| Home (/es-mx/) | `apps sin anuncios` | `apps para mac`, `apps para apple watch`, `apps útiles para iphone` | weak |
-| Apps hub (/es-mx/apps/) | `mejores apps para iphone` | `apps más útiles para iphone`, `mejores apps para apple watch` | medium |
+| Home (/es-mx/) | `apps sin anuncios` | `apps para mac`, `apps sin publicidad`, `apps útiles para iphone` | weak |
+| Apps hub (/es-mx/apps/) | `mejores apps para iphone` | `apps más útiles para iphone`, `mejores apps para ipad` | medium |
 | About | `desarrollador independiente` (brand page) | `desarrollador de software independiente` | weak |
 | Support hub | `cómo cancelar una suscripción en iphone` | `reembolso app store`, `cómo ver mis suscripciones en iphone`, `apple.com/bill qué es` | strong |
 | Transparency | `cómo saber si una app es segura` | `rastreo de apps iphone`, `app tracking transparency`, `qué es un sdk` | medium |
-| AfterShift | `app para turnos de trabajo` | `dormir de día y trabajar de noche`, `rol de turnos`, `calendario de turnos`, `deuda de sueño` | strong |
+| AfterShift | `app para turnos de trabajo` | `dormir de día y trabajar de noche`, `rol de turnos`, `deuda de sueño` | strong |
 | AllPaid | `recordatorio de pagos` | `app para recordar pagos`, `control de pagos`, `recordatorio de pago de servicios` | strong |
 | AppMeta | `app store connect mac` | `app store connect api`, `aso app store` | medium |
 | AppMeta Pulse | `app store connect iphone` | `app store connect`, `qué es mrr` | weak |
@@ -169,7 +170,7 @@ depth, intent fit and App Store hints: there are no search volumes.
 | GymLogger X | `app gym apple watch` | `app entrenamiento apple watch`, `registro de entrenamiento gym` | medium |
 | LiftLog | `app para rutinas de gym` | `app para el gym`, `diario de entrenamiento gym`, `app de pesas` | strong |
 | MediaKit | `comprimir video iphone` | `app para comprimir videos`, `unir pdf`, `convertir video a mp4` (MediaKit writes no MP3) | strong |
-| Millrace (never the number title) | `juegos de lógica` | `juegos de lógica para adultos`, `juegos mentales para adultos`, `juegos sin internet` | strong |
+| Millrace (never the number title) | `juegos de lógica` | `juegos de lógica para adultos`, `juegos mentales para adultos` | strong |
 | Mockly | `mockup iphone` | `mockup app store`, `generador de mockups`, `mockup app` | weak |
 | Observa | `hrv apple watch` | `app de sueño para apple watch`, `variabilidad de la frecuencia cardiaca`, `qué es vfc` | medium |
 | OneHander | `navegador de videos` | `navegador para iphone`, `usar iphone con una mano` | weak |
@@ -190,6 +191,31 @@ property 11 clicks and 4.53k impressions (14.4 to 21.12, 144 queries). Almost al
 impressions, «wikiwand vs wikipedia» 1,989), appmeta domains, shogi pieces, habitnow, bevel, welltory. The few Spanish ones are
 `mejor juego de ajedrez` (1 click), `app para recordar pagos` and fragments of AI chat prompts («y que significa?», «no jalo»).
 Nothing changes a Tier 1 primary. For Tier 3 they point at Wikiwand, HabitNow, Bevel, Welltory, WHOOP and Lichess.
+
+## Tier 2 keywords (2026-12-23)
+
+Research, store data and raw suggestions: `~/Downloads/githubcode/es-mx-tier2-research-2026-12-23.md`. Briefs: `_i18n/es-mx-tier2-brief.md`, `-review-brief.md`.
+
+| Page | Primary query | Notes |
+|---|---|---|
+| guides/best-chess-apps-iphone | `mejor app de ajedrez` | Chess.com ★54,828 in Mexico |
+| guides/best-logic-puzzle-games-iphone | `mejores juegos de lógica` | |
+| guides/workout-app-without-subscription | `app para el gym gratis` | LiftLog is never «gratis» beyond the 7 days |
+| guides/bill-tracker-without-bank-connection | `app para organizar pagos` | compares AllPaid with Wallet and Spendee: Rocket Money, Monarch, Copilot and Fintonic aren't sold in Mexico |
+| guides/best-xiangqi-apps-iphone | `ajedrez chino online` | |
+| guides/best-shogi-apps-iphone | `shogi online` | |
+| guides/limitar-tiempo-de-pantalla-iphone (local-only) | `cómo limitar el tiempo de pantalla en iphone` | Apple's feature is «Tiempo en pantalla» |
+| guides/como-poner-cuenta-regresiva-en-iphone (local-only) | `cómo poner cuenta regresiva en iphone` | |
+| guides/app-calendario-de-turnos (local-only) | `app calendario de turnos` | Mexican patterns 24x48, 24x72, 12x12, 4x3, 4x4 |
+| for/shift-workers | `trabajar de noche` | no labour-law statements |
+| for/apple-health-power-users | `mejores apps de salud para apple watch` | |
+| for/calm-productivity | `mejores apps de productividad` | the page shows only our apps, so title and H1 don't say «mejores» |
+| for/offline-games | `juegos sin internet para iphone` | |
+
+Queue for Tier 4 (strong how-to queries): comprimir un video para WhatsApp, dónde está el portapapeles en iPhone, dividir gastos en pareja, cuánto se deja de propina en
+México, fecha de corte y fecha de pago, cada cuánto se desparasita un perro, jornada acumulada IMSS, presupuesto quincenal.
+Competitor prices on guides: typed as in the Mexican store (`$1,499.00`), read 2026-12-23; a period only where the purchase row names it.
+AfterShift: until I-0554 is decided, no page of ours says it has or lacks a Watch app, or gives a maximum cycle length (the Tier 1 app page still does).
 
 ## Screenshots
 
@@ -222,6 +248,12 @@ From the everyday, money and board-game reviews: «cada pocas semanas» («cada 
 device; «Soon.:» and «Soon.,» (rebuild the sentence); «claves del banco» (sounds like CLABE: «contraseña»); «mazo» for a card deck;
 «Sabe por qué perdiste» («Entiende»); «muy fuerte» for "strong" engine («potente»); «apenas» (in Mexico also "only just").
 
+From the Tier 2 reviews (2026-12-23): «lo toma» for an app (feminine); «ir con atraso»; «el conjunto» for "the stack"; «cómo te sienta» (Spain); «suma X» for "adds X"
+(«agrega»); «frente a tu línea base» («comparado con»); «una vez que lo permites»; «adivinanzas» for guessing («adivinar»: adivinanzas are riddles); «cada pocos minutos»; «la versión corta»;
+«zona sin cobertura»; «el mejor de sudoku» («para»); «Soon.,» and «Soon.:» («Soon. (nuestra app)»); «durante los tiempos que definas» («en los horarios»); «citan» («mencionan»);
+«app configurada» («que configuraste»); «avanzan solos» («automáticamente»).
+«lado a lado»; «uno a uno»; «cuesta menos» for "easier"; «como invitado» («en modo invitado»); «tiene problemas sin conexión» for puzzles (reads "has faults offline").
+
 **Shared sentences, one form on every app page:** one-time price on a plan card «{P_LIFETIME} una vez» (longer labels push the last card past the page margin) · «Precios del App Store de México, en pesos mexicanos; en otros países, el App
 Store muestra tu moneda local al pagar.» (no «MXN» on a page: `i18n.py check` treats a currency code as a typed price; the label «Precio (MXN)» carries it) · «Apple gestiona los reembolsos con el proceso habitual del App Store.» · «modo de vuelo» ·
 «sin internet» · «versión gratis» · App Store labels «No se recopilan datos», «Datos usados para rastrearte», «Datos no asociados con tu
@@ -235,3 +267,6 @@ identidad» · App Store Connect: «Usuarios y acceso», «Integraciones» (Engl
   «despintado», «se te antoja», «folios», «Dale seguimiento», «próximo vencimiento», Observa's eight «(en inglés)» in a row.
 - «preparación» for readiness; «rol de turnos» versus «calendario de turnos».
 - Whether «Precio (MXN)» in the details table looks natural next to «Gratis».
+- Tier 2: «cuando algo rebasa su tiempo habitual», «cuando traes muchas cosas encima», «captura inicial», «se te va», «dar seguimiento a mi recuperación», «enlazar» for pairing,
+  «rompecabezas de fichas» (could suggest a jigsaw), «despejar la caja», «El detalle es que…», «ganarte tus apps», «saltártelo», «regulador» (Apple's word).
+- Tier 2 board games: «última fila débil», «horquillas de colocación», «partidas clasificatorias», «se brinca»; «La edición para México», «Para sacarle provecho a la app Salud».

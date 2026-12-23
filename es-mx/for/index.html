@@ -1,0 +1,82 @@
+---
+layout: default
+ref: /for/
+permalink: /es-mx/for/
+translated_from: 2026-12-08
+title: "Para quién es"
+quick_answer: "Lagerland Apps agrupa sus apps según quién las usa. La edición para México tiene cuatro páginas: para quienes trabajan de noche o por turnos, para quienes aprovechan al máximo el Apple Watch y la app Salud, para planear el día sin la presión de las rachas y para jugar sin internet y sin anuncios. Cada una recomienda de tres a seis apps de Lagerland, explica para qué sirve cada una en ese caso y dice por cuál empezar."
+seo:
+  title: "Apps según tu rutina: turnos, salud, agenda y juegos"
+  description: "Nuestras apps para quienes trabajan de noche o por turnos, usan Apple Watch, quieren productividad sin presión o buscan juegos sin internet y sin anuncios."
+  keywords:
+    - apps para trabajar de noche
+    - apps de salud para apple watch
+    - apps de productividad para iphone
+    - juegos sin internet para iphone
+    - apps para enfermeros
+    - apps sin anuncios
+last_updated: 2026-12-23
+---
+{%- include t.html -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "@id": "{{ site.url }}/es-mx/for/#webpage",
+  "url": "{{ site.url }}/es-mx/for/",
+  "name": {{ page.seo.title | jsonify }},
+  "description": {{ page.seo.description | jsonify }},
+  "inLanguage": "es-MX",
+  "datePublished": "2026-12-23",
+  "isPartOf": { "@id": "{{ site.url }}/es-mx/#website" },
+  "breadcrumb": {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Lagerland Apps", "item": "{{ site.url }}/es-mx/" },
+      { "@type": "ListItem", "position": 2, "name": "Para quién es", "item": "{{ site.url }}/es-mx/for/" }
+    ]
+  },
+  "mainEntity": {
+    "@type": "ItemList",
+    "numberOfItems": 4,
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Trabajar de noche: apps de iPhone para turnos y guardias", "url": "{{ site.url }}{% include l.html url="/for/shift-workers/" %}" },
+      { "@type": "ListItem", "position": 2, "name": "Apps de salud para Apple Watch que explican tus datos", "url": "{{ site.url }}{% include l.html url="/for/apple-health-power-users/" %}" },
+      { "@type": "ListItem", "position": 3, "name": "Apps de productividad para iPhone sin el estrés de las rachas", "url": "{{ site.url }}{% include l.html url="/for/calm-productivity/" %}" },
+      { "@type": "ListItem", "position": 4, "name": "Juegos sin internet para iPhone, sin anuncios", "url": "{{ site.url }}{% include l.html url="/for/offline-games/" %}" }
+    ]
+  }
+}
+</script>
+
+<section class="hero hero--home">
+  <div class="hero-left reveal">
+    <p class="overline">Perfil → apps</p>
+    <h1 class="h1">Apps para tu forma<br><span class="gradient-text">de vivir y trabajar.</span></h1>
+    <p class="lead">Cuatro páginas cortas. Cada una reúne las apps nuestras que le sirven a un tipo de persona y te dice con cuál empezar.</p>
+  </div>
+</section>
+
+{% include quick-answer.html %}
+
+<section class="section--lg reveal">
+  <div class="grid grid-2 stagger">
+    <a class="card card-app" href="{% include l.html url="/for/shift-workers/" %}">
+      <div class="card-title">Si trabajas de noche o por turnos</div>
+      <div class="card-text">Para personal de enfermería, paramédicos y cualquiera con guardias o turnos rotativos: el sueño medido de un turno al siguiente, una puntuación diaria de preparación, y tus pendientes y recibos en orden aunque cambie tu horario.</div>
+    </a>
+    <a class="card card-app" href="{% include l.html url="/for/apple-health-power-users/" %}">
+      <div class="card-title">Para sacarle provecho a la app Salud</div>
+      <div class="card-text">Tu Apple Watch ya registra sueño, VFC (SDNN) y datos del corazón. Observa los convierte en una puntuación diaria de preparación, con el motivo, y hace el análisis en tu dispositivo.</div>
+    </a>
+    <a class="card card-app" href="{% include l.html url="/for/calm-productivity/" %}">
+      <div class="card-title">Productividad sin la presión de las rachas</div>
+      <div class="card-text">Una agenda que pasa a hoy lo que quedó pendiente, sin una lista roja de atrasos; cuentas regresivas para las fechas que te importan, y un registro de cuándo hiciste por última vez las tareas de casa sin fecha.</div>
+    </a>
+    <a class="card card-app" href="{% include l.html url="/for/offline-games/" %}">
+      <div class="card-title">Juegos para el avión, sin anuncios</div>
+      <div class="card-text">Seis juegos de estrategia y de lógica que funcionan sin internet: uno de la Guerra Civil estadounidense con batallas que peleas con los dedos, tres apps para entrenar ajedrez, shogi y xiangqi, y dos rompecabezas con solución comprobada.</div>
+    </a>
+  </div>
+  <p class="card-text">También hay una página <a href="{% include l.html url="/for/indie-ios-developers/" %}"{% if l_en %} hreflang="en"{% endif %}>para desarrolladores independientes de iOS{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>.</p>
+</section>

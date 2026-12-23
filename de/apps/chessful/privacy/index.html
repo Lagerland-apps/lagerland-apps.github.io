@@ -3,12 +3,12 @@ layout: privacy
 slug: chessful
 ref: /apps/chessful/privacy/
 permalink: /de/apps/chessful/privacy/
-translated_from: 2026-11-08
-last_updated: 2026-11-07
+translated_from: 2026-12-23
+last_updated: 2026-12-23
 title: "Datenschutzerklärung"
 seo:
   title: "Chessful: Datenschutzerklärung, kein Tracking"
-  description: "Datenschutz bei Chessful: kein Tracking, keine Werbung, ohne Anmeldung. Deine Partien bleiben auf deinem Gerät. Was die App verarbeitet und deine Optionen."
+  description: "Datenschutz bei Chessful: kein Tracking, keine Werbung, kein Konto. Deine Partien bleiben auf deinen Geräten und in deiner iCloud; wir erhalten sie nie."
   keywords:
     - "chessful datenschutz"
     - "chessful datenschutzerklärung"
@@ -19,31 +19,55 @@ seo:
 
 overview: >
   Chessful soll dir helfen, im Schach besser zu werden: Die App analysiert deine Partien
-  und stellt dir ein persönliches Training zusammen, vollständig auf deinem Gerät.
+  und stellt dir ein persönliches Training zusammen. Die Analyse läuft vollständig auf deinem Gerät.
   Deine Partien, Erkenntnisse und Fortschritte gehören dir.
   Diese Datenschutzerklärung beschreibt, welche Informationen Chessful verarbeitet,
-  wofür sie verwendet werden und welche Möglichkeiten du hast.
+  wo sie gespeichert werden und welche Möglichkeiten du hast.
 
 data_collection: >
   Chessful verarbeitet Daten, die bei der Nutzung der App entstehen,
   darunter Partien, Züge, Analyseergebnisse, Fehler,
   Trainingseinheiten und Fortschrittsdaten wie deine Werte in den einzelnen Fähigkeiten und deine geschätzte Wertung.
+  Wenn du einen Chess.com- oder Lichess-Benutzernamen eingibst, speichert Chessful auch diesen Benutzernamen
+  und die öffentlichen Partien, die die App dafür abruft.
   Diese Daten werden ausschließlich für die Kernfunktionen der App verwendet,
   also für die Partieanalyse, die Erklärung von Fehlern, das adaptive Training
-  und die Verfolgung deines Fortschritts.
+  und die Verfolgung deines Fortschritts. Wir erhalten nichts davon.
 
 data_storage: >
-  Alle Daten werden mit System-Frameworks von Apple lokal auf deinem Gerät gespeichert.
-  Chessful betreibt keine Server und lädt deine Daten nirgendwohin hoch.
-  Wenn du Systemfunktionen wie iCloud-Backups aktivierst,
-  können deine Daten je nach deinen Apple-Einstellungen darin enthalten sein.
+  Deine Daten werden mit System-Frameworks von Apple auf deinem Gerät gespeichert.
+  Wenn dein Gerät bei iCloud angemeldet ist, werden deine Partien und Trainingsdaten außerdem
+  in deiner eigenen privaten iCloud-Datenbank gespeichert, wie unten unter „iCloud-Synchronisierung“ beschrieben.
+  Chessful betreibt keine Server, und wir können deine Daten nicht lesen.
+  Wenn du dein Gerät in iCloud sicherst, können deine Chessful-Daten
+  je nach deinen Apple-Einstellungen in diesem Backup enthalten sein.
+
+icloud_sync:
+  - >
+    Die iCloud-Synchronisierung ist immer aktiv, wenn dein Gerät bei iCloud angemeldet ist, es sei denn,
+    du schaltest iCloud für Chessful aus. Sie speichert deine Partien
+    und deren Analyse, deine Aufgaben und ihren Wiederholungsplan, deine Lektionen,
+    deinen Trainingsfortschritt, dein Fähigkeitsprofil und deine Position in der Rangliste der Gegner
+    in der privaten iCloud-Datenbank deines Apple Accounts und bringt sie auf deine anderen iPhones, iPads
+    und Macs, die mit demselben Account angemeldet sind.
+  - >
+    Dein Coaching-Level, die Schach-Benutzernamen, die du eingibst, und dein Zählerstand beim Fehlerjäger
+    werden ebenfalls über deinen iCloud-Account synchronisiert. Deine anderen Einstellungen und die Tageslimits
+    der kostenlosen Version bleiben auf dem jeweiligen Gerät. Apple speichert die synchronisierten Daten nach seiner
+    eigenen Datenschutzrichtlinie, und Lagerland Apps hat keinen Zugriff darauf.
 
 third_parties: >
   Chessful nutzt keine Analyse-, Werbe- oder Tracking-Dienste von Drittanbietern.
-  Die App verwendet von Apple bereitgestellte Frameworks wie StoreKit (für Käufe)
-  und Game Center (für Bestenlisten und Erfolge).
+  Die App verwendet von Apple bereitgestellte Dienste: StoreKit (für Käufe),
+  Game Center (für Bestenlisten und Erfolge) und iCloud (für die Synchronisierung).
   Apple kann im Rahmen dieser Dienste je nach deinen Geräte- und Account-Einstellungen
   begrenzte Daten verarbeiten.
+  Wenn du einen Chess.com- oder Lichess-Benutzernamen eingibst, sendet Chessful ihn nur an die jeweilige Seite,
+  um deine öffentlichen Partien abzurufen. Solange ein Benutzername gespeichert ist, sucht Chessful nach neuen Partien,
+  wenn du die App öffnest oder zu ihr zurückkehrst, und wenn du die Suche selbst startest.
+  Die Seite erhält außerdem die technischen Daten, die bei jeder Webanfrage übertragen werden,
+  etwa deine IP-Adresse sowie den Namen und die Build-Nummer der App, und es gilt ihre eigene
+  Datenschutzrichtlinie. Chessful fragt dich nie nach deinem Passwort für eine der beiden Seiten.
 
 refund_requests:
   intro: >
@@ -56,8 +80,23 @@ refund_requests:
     - "ob wir Apple eher raten, die Erstattung zu genehmigen oder abzulehnen"
   closing: >
     Deine Partien, deinen Trainingsverlauf und andere personenbezogene Daten senden wir nicht,
-    denn Chessful speichert diese Daten auf deinem Gerät und wir haben sie nicht.
+    denn Chessful speichert diese Daten auf deinem Gerät (und in deiner eigenen iCloud, wenn du die iCloud-Synchronisierung nutzt) und wir haben sie nicht.
     Die endgültige Entscheidung über jede Erstattung trifft Apple.
+
+your_choices:
+  - >
+    Die iCloud-Synchronisierung, Game Center und der Import per Benutzername sind alle optional.
+    Du kannst iCloud für Chessful in den iCloud-Einstellungen deines Geräts ausschalten.
+    Damit wird die Synchronisierung auf diesem Gerät beendet.
+    Wenn Chessful keine Partien mehr von Chess.com oder Lichess abrufen soll, lösche den Benutzernamen
+    in den Einstellungen von Chessful.
+  - >
+    „Alle Daten zurücksetzen“ in den Einstellungen von Chessful löscht alle Partien und Trainingsdaten
+    auf jedem Gerät, das mit deinem iCloud-Account angemeldet ist, sowie die Einstellungen auf dem Gerät,
+    auf dem du die Funktion verwendest.
+    Dein Coaching-Level und deine Benutzernamen können danach aus iCloud zurückkehren.
+    Kehrt ein Benutzername zurück, ruft Chessful die zugehörigen öffentlichen Partien erneut ab.
+    Lösche den Benutzernamen vorher, wenn du das nicht möchtest.
 
 children: >
   Chessful richtet sich an ein allgemeines Publikum und nicht speziell
