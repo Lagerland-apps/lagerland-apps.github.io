@@ -1,0 +1,153 @@
+---
+layout: default
+ref: /alternatives/bevel/
+permalink: /pt-br/alternatives/bevel/
+translated_from: 2026-11-08
+title: "App Bevel no Apple Watch e uma alternativa"
+quick_answer: "O app Bevel funciona no iPhone e também no Apple Watch. Se você quer entender os dados do app Saúde sem coach na nuvem e sem conta, o Observa é uma alternativa ao Bevel. O Bevel reúne wearables, exames de sangue e dados de estilo de vida, com orientação de um coach de IA opcional que roda na nuvem. O Observa lê o app Saúde no iPhone, no iPad e no Apple Watch e dá todo dia uma pontuação de prontidão calculada com sono, VFC (SDNN), frequência cardíaca em repouso e carga de treino, com “Por que esta pontuação?” e a recomendação Intenso, Manter, Recupere ou Descanso. O app não faz chamadas de rede próprias, então a análise fica no seu dispositivo. As pontuações diárias são grátis; o Premium custa {P_MONTHLY@observa}/mês, {P_YEARLY@observa}/ano ou {P_LIFETIME@observa} uma única vez."
+seo:
+  title: "App Bevel no Apple Watch e uma alternativa sem conta"
+  description: "Alternativa ao app Bevel no Apple Watch: o Observa explica prontidão, sono e VFC a partir do app Saúde, no seu dispositivo, sem conta nem coach."
+  keywords:
+    - "bevel app apple watch"
+    - "alternativa ao bevel"
+    - "bevel app"
+    - "bevel app iphone"
+    - "bevel health app apple watch"
+    - "bevel app vs apple health"
+last_updated: 2026-12-23
+---
+{%- include t.html -%}
+{%- assign app = site.apps | where: "slug", "observa" | first -%}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "{{ site.url }}/pt-br/alternatives/bevel/#webpage",
+  "url": "{{ site.url }}/pt-br/alternatives/bevel/",
+  "name": {{ page.seo.title | jsonify }},
+  "description": {{ page.seo.description | jsonify }},
+  "isPartOf": { "@id": "{{ site.url }}/pt-br/#website" },
+  "about": { "@id": "{{ site.url }}/#organization" },
+  "inLanguage": "pt-BR",
+  "breadcrumb": {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Lagerland Apps", "item": "{{ site.url }}/pt-br/" },
+      { "@type": "ListItem", "position": 2, "name": "Comparativos", "item": "{{ site.url }}/pt-br/alternatives/" },
+      { "@type": "ListItem", "position": 3, "name": "Alternativa ao Bevel", "item": "{{ site.url }}/pt-br/alternatives/bevel/" }
+    ]
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "pt-BR",
+  "mainEntity": [
+    { "@type": "Question", "name": "Qual é a melhor alternativa ao Bevel?", "acceptedAnswer": { "@type": "Answer", "text": "Se você quer entender os dados do app Saúde sem um coach de IA na nuvem, o Observa é uma alternativa próxima. Ele dá todo dia uma pontuação de prontidão calculada com sono (35%), VFC (25%), frequência cardíaca em repouso (25%) e carga de treino (15%), medida em relação à sua própria linha de base, além de uma Pontuação de sono e uma leitura do estresse. “Por que esta pontuação?” aponta os sinais por trás da prontidão, e “Devo treinar hoje?” responde Intenso, Manter, Recupere ou Descanso. O Observa não exige conta, e a análise roda no seu dispositivo." } },
+    { "@type": "Question", "name": "O Observa é um coach de saúde conectado como o Bevel?", "acceptedAnswer": { "@type": "Answer", "text": "Não. O Bevel junta wearables, exames de sangue e dados de estilo de vida a um coach de IA opcional, o Bevel Intelligence, que roda na nuvem. O Observa trabalha só com os dados do app Saúde, e as notas diárias e explicações dele são geradas por regras, no seu dispositivo. São menos fontes de dados, e seus dados ficam só com você." } },
+    { "@type": "Question", "name": "O Observa é mais barato que o Bevel?", "acceptedAnswer": { "@type": "Answer", "text": "As pontuações diárias do Observa são grátis, e todos os recursos Premium ficam liberados nos primeiros 7 dias, sem cadastro nem cartão. O Premium custa {P_MONTHLY@observa}/mês, {P_YEARLY@observa}/ano ou {P_LIFETIME@observa} uma única vez, e a opção vitalícia não tem renovação. Baixar o Bevel é grátis; o Bevel Pro custa R$ 99,90 por mês ou R$ 599,90 por ano na App Store do Brasil, e há pacotes pagos de créditos para o coach de IA." } },
+    { "@type": "Question", "name": "Por que escolher a análise no dispositivo em vez de um coach na nuvem?", "acceptedAnswer": { "@type": "Answer", "text": "Um coach na nuvem precisa enviar seus dados de saúde a um servidor para funcionar. Em troca, consegue combinar mais fontes, como exames de sangue e registros de laboratório. O Observa cobre só o app Saúde. Não tem conta nem SDKs de análise, e o app não faz chamadas de rede próprias, então seus dados de saúde são processados e armazenados no seu dispositivo." } }
+  ]
+}
+</script>
+
+<section class="hero hero--home">
+  <div class="hero-left reveal">
+    <p class="overline">Dados do app Saúde · Privado · No dispositivo</p>
+    <h1 class="h1">Bevel no Apple Watch<br><span class="gradient-text">e uma alternativa sem conta.</span></h1>
+    <p class="lead">O Bevel é um coach de saúde conectado, que combina wearables, exames de sangue e orientação de um coach de IA opcional que roda na nuvem. O Observa trabalha com os dados do app Saúde que você já tem e faz todos os cálculos no seu próprio dispositivo. Toda manhã, você recebe uma pontuação de prontidão, o motivo dela e uma resposta direta para “Devo treinar hoje?”. O alcance é menor que o do Bevel, e não é preciso ter conta.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="{% include l.html url="/apps/observa/" %}"{% if l_en %} hreflang="en"{% endif %}>Conhecer o Observa{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+      <a class="btn btn-secondary" href="#compare">Comparar</a>
+    </div>
+  </div>
+</section>
+
+{% include quick-answer.html %}
+
+<section id="compare" class="section reveal">
+  <h2 class="h2">Como o Observa se sai na comparação com o Bevel?</h2>
+  <p class="lead">O Bevel cobre mais fontes de dados e oferece um coach de IA na nuvem; o Observa cobre só o app Saúde e mantém tudo no seu dispositivo.</p>
+  <div class="grid grid-2 stagger">
+    <div class="card"><div class="card-title">O que cobre</div><div class="card-text"><strong>Observa:</strong> Só o app Saúde: sono, VFC (SDNN), frequência cardíaca em repouso, treinos, atividade, respiração e dados corporais, com registros de ECG no Premium.<br><br><strong>Bevel:</strong> Wearables, integrações com exames de sangue, registros de saúde e diário de estilo de vida, um conjunto de dados muito mais amplo que passa pelo coach de IA.</div></div>
+    <div class="card"><div class="card-title">Onde os cálculos são feitos</div><div class="card-text"><strong>Observa:</strong> No seu iPhone, iPad ou Apple Watch. O app não faz chamadas de rede próprias. <a href="{% include l.html url="/transparency/#observa" %}"{% if l_en %} hreflang="en"{% endif %}>Manifesto de privacidade.{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a><br><br><strong>Bevel:</strong> Os dados de saúde são processados no dispositivo por padrão. O coach opcional Bevel Intelligence envia parte deles a provedores de IA na nuvem (segundo a política de privacidade do Bevel, consultada em 8 de novembro de 2026).</div></div>
+    <div class="card"><div class="card-title">O que você recebe</div><div class="card-text"><strong>Observa:</strong> Prontidão com “Por que esta pontuação?”, além da Pontuação de sono, do Estresse e da recomendação Intenso, Manter, Recupere ou Descanso. O Premium acrescenta até quatro Padrões ranqueados, com nível de confiança, e a Idade funcional, uma estimativa de condicionamento baseada em valores de referência, sem caráter clínico.<br><br><strong>Bevel:</strong> Orientação do coach de IA, pontuação de idade biológica, painéis integrados e uma conversa de perguntas e respostas sobre os seus dados.</div></div>
+    <div class="card"><div class="card-title">Conta e preço</div><div class="card-text"><strong>Observa:</strong> Sem conta. As pontuações diárias são grátis; o Premium custa {P_MONTHLY@observa}/mês, {P_YEARLY@observa}/ano ou {P_LIFETIME@observa} uma única vez, com Compartilhamento Familiar em todos os planos pagos.<br><br><strong>Bevel:</strong> App grátis com cadastro (nome e e-mail, segundo a política de privacidade). Na App Store do Brasil, o Bevel Pro custa R$ 99,90 por mês ou R$ 599,90 por ano, e há pacotes pagos de créditos para o coach de IA, de R$ 29,90 a R$ 299,90.</div></div>
+  </div>
+  <p class="testimonials-footnote" style="margin-top:var(--s-3);">Na App Store do Brasil, o app aparece como “Bevel: Coach de Saúde IA” e tem nota 4,9, com 662 classificações (preços e nota: consulta em 23 de dezembro de 2026).</p>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">Quando escolher o Observa em vez do Bevel</h2>
+  <ul class="bullets">
+    <li>Você prefere que nenhuma parte do app envie seus dados de saúde a um servidor, nem mesmo um coach de IA opcional</li>
+    <li>O app Saúde é sua principal fonte, e você não tem exames de laboratório para alimentar um coach</li>
+    <li>Um motivo curto e específico para a sua prontidão ajuda mais do que parágrafos de um coach</li>
+    <li>A resposta para “Devo treinar hoje?” tem que vir pela Siri, em um widget ou em uma complicação do relógio</li>
+    <li>Você prefere pagar {P_LIFETIME@observa} uma única vez a assinar um coach por tempo indeterminado</li>
+  </ul>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">Quando continuar com o Bevel</h2>
+  <ul class="bullets">
+    <li>Você quer um coach conectado, que integre exames de sangue, dados de laboratório e wearables</li>
+    <li>Conversar com uma IA sobre os dados agrada mais do que ler explicações fixas</li>
+    <li>Você usa a idade biológica e os painéis integrados de estilo de vida do Bevel</li>
+  </ul>
+</section>
+
+{% if app %}
+<section class="section reveal">
+  <h2 class="h2">Sobre o Observa</h2>
+  <div class="grid grid-2 stagger">
+    {% include app-card.html app=app %}
+  </div>
+</section>
+{% endif %}
+
+<section id="faq" class="section reveal">
+  <div class="section-center"><p class="overline">Perguntas</p><h2 class="h2">Perguntas frequentes</h2></div>
+  <div class="faq">
+    <details class="faq-item" open><summary>Qual é a melhor alternativa ao Bevel?</summary><div class="faq-a">Se você quer entender os dados do app Saúde sem um coach de IA na nuvem, o Observa é uma alternativa próxima. Ele dá todo dia uma pontuação de prontidão calculada com sono, VFC, frequência cardíaca em repouso e carga de treino, medida em relação à sua própria linha de base, com “Por que esta pontuação?” e a recomendação Intenso, Manter, Recupere ou Descanso. Não exige conta, e a análise roda no seu dispositivo.</div></details>
+    <details class="faq-item"><summary>O Observa é um coach de saúde conectado como o Bevel?</summary><div class="faq-a">Não. O Bevel junta wearables, exames de sangue e dados de estilo de vida a um coach de IA na nuvem. O Observa trabalha só com o app Saúde, e as notas e explicações dele são geradas por regras, no seu dispositivo.</div></details>
+    <details class="faq-item"><summary>O Observa é mais barato que o Bevel?</summary><div class="faq-a">As pontuações diárias do Observa são grátis, e os primeiros 7 dias incluem todos os recursos Premium, sem cadastro. O Premium custa {P_MONTHLY@observa}/mês, {P_YEARLY@observa}/ano ou {P_LIFETIME@observa} uma única vez. Baixar o Bevel é grátis; o Bevel Pro custa R$ 99,90 por mês ou R$ 599,90 por ano na App Store do Brasil, e há créditos pagos para o coach de IA.</div></details>
+    <details class="faq-item"><summary>Por que escolher a análise no dispositivo em vez de um coach na nuvem?</summary><div class="faq-a">Um coach na nuvem precisa enviar seus dados de saúde a um servidor para funcionar e, em troca, consegue combinar mais fontes, como exames de sangue. O Observa cobre só o app Saúde, não exige conta e não faz chamadas de rede próprias, então seus dados de saúde ficam no seu dispositivo.</div></details>
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">Outros comparativos</h2>
+  <div class="grid grid-3 stagger">
+    <a class="card" href="/pt-br/alternatives/autosleep/">
+      <div class="card-title">Alternativa ao AutoSleep</div>
+      <div class="card-text">Interpreta os dados de sono do app Saúde e não tenta substituir um monitor de sono. O AutoSleep basta para quem só acompanha o sono.</div>
+    </a>
+    <a class="card" href="/pt-br/alternatives/welltory/">
+      <div class="card-title">Alternativa ao Welltory</div>
+      <div class="card-text">Lê a VFC que o Apple Watch já salva, sem medição pela câmera, e não exige conta, enquanto o Welltory sincroniza os dados com os próprios servidores. O Welltory é melhor para quem quer medir a VFC pela câmera.</div>
+    </a>
+    <a class="card" href="/pt-br/alternatives/gentler-streak/">
+      <div class="card-title">Alternativa ao Gentler Streak</div>
+      <div class="card-text">O Observa dá uma prontidão diária com sono, VFC (SDNN), frequência cardíaca em repouso e carga de treino. O Gentler Streak é a melhor escolha para quem quer orientação diária de atividade.</div>
+    </a>
+  </div>
+  <div class="actions" style="margin-top:var(--s-4);justify-content:center;">
+    <a class="btn btn-secondary" href="{% include l.html url="/alternatives/" %}"{% if l_en %} hreflang="en"{% endif %}>{{ t.alt_all_comparisons }}{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>
+
+<section class="cta-section reveal">
+  <p class="overline">Que tal testar?</p>
+  <h2 class="h2">Experimente o Observa hoje.</h2>
+  <p class="lead">Prontidão, sono e VFC a partir do app Saúde, explicados no seu dispositivo, sem conta. Grátis, com Premium a partir de {P_MONTHLY@observa}/mês.</p>
+  <div class="actions">
+    <a class="btn btn-primary" href="{{ app.app_store_url }}" rel="noopener">Baixar o Observa</a>
+    <a class="btn btn-secondary" href="{% include l.html url="/apps/observa/" %}"{% if l_en %} hreflang="en"{% endif %}>Ver a página completa{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>

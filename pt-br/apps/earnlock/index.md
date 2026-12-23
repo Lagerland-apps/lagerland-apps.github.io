@@ -174,9 +174,9 @@ comparison_table:
   competitors: ["EarnLock", "Opal", "one sec", "ScreenZen", "Tempo de Uso da Apple"]
   rows:
     - feature: "Como os apps bloqueados são liberados"
-      values: ["Meta diária de atividade (passos; minutos ativos ou calorias com o Premium)", "Tocar em “Use” na tela de bloqueio ou encerrar a sessão (a sessão Deep Focus não pode ser encerrada antes)", "Uma pausa para respirar e depois continuar; bloqueios rígidos opcionais", "Uma pausa de espera; bloqueios estritos opcionais", "Digitar o código parental ou do Tempo de Uso"]
+      values: ["Meta diária de atividade (passos; minutos ativos ou calorias com o Premium)", "Tocar em “Use” na tela de bloqueio ou encerrar a sessão (a sessão Foco Profundo não pode ser encerrada antes)", "Uma pausa para respirar e depois continuar; bloqueios rígidos opcionais", "Uma pausa de espera; bloqueios estritos opcionais", "Digitar o código parental ou do Tempo de Uso"]
     - feature: "Compra única ou vitalícia mais barata"
-      values: ["{P_LIFETIME} vitalício", "Nenhuma na App Store (o site da Opal vende uma)", "Plano vitalício disponível", "Grátis (gorjetas opcionais)", "Grátis (app do sistema)"]
+      values: ["{P_LIFETIME} vitalício", "Não aparece entre as compras listadas na App Store do Brasil (o site do Opal vende uma)", "Plano vitalício disponível", "Grátis (gorjetas opcionais)", "Grátis (app do sistema)"]
     - feature: "Plano pago"
       values: ["{P_MONTHLY}/mês ou Vitalício", "Assinatura", "Assinatura ou vitalício", "Grátis (gorjetas opcionais)", "Grátis"]
     - feature: "O app bloqueado mostra quanto falta para liberar"
@@ -189,7 +189,7 @@ comparison_table:
       values: ["Dados não coletados", "Dados usados para rastrear você (identificadores)", "Dados de uso, não vinculados a você", "Dados de uso e de diagnóstico, não vinculados a você", "Integrado ao iOS"]
     - feature: "Desbloqueio de emergência diário"
       values: ["Sim, uma vez por dia, após uma conta com números de dois dígitos", "Emergency Pass: uma hora, uma vez por semana", "Seguir adiante após a pausa", "Seguir adiante após a pausa", "Exige o código"]
-  footnote: "Opal, one sec e ScreenZen foram conferidos de novo em 8 de novembro de 2026, na página de cada app na App Store dos Estados Unidos, no rótulo de privacidade e no site e nas páginas de ajuda do desenvolvedor. As descrições dos mecanismos se baseiam na documentação publicada por cada app. A coluna do Tempo de Uso da Apple foi conferida pela última vez em 22 de maio de 2026. As ofertas dos concorrentes mudam com frequência, então confira de novo antes de trocar de app."
+  footnote: "Opal, one sec e ScreenZen foram conferidos de novo em 8 de novembro de 2026, na página de cada app na App Store dos Estados Unidos, no rótulo de privacidade e no site e nas páginas de ajuda do desenvolvedor; as compras do Opal, na App Store do Brasil em 23 de dezembro de 2026. As descrições dos mecanismos se baseiam na documentação publicada por cada app. A coluna do Tempo de Uso da Apple foi conferida pela última vez em 22 de maio de 2026. As ofertas dos concorrentes mudam com frequência, então confira de novo antes de trocar de app."
 
 screenshot_captions:
   - alt: "Tela inicial do EarnLock no iPhone com um anel de passos e apps bloqueados que são liberados conforme você anda"

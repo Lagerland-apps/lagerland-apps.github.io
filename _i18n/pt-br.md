@@ -12,7 +12,7 @@ Brazil is its own market: these pages are written from the ENGLISH pages, never 
 | Keyword research (Tier 1) | 2026-12-23: Google suggest (hl=pt-BR, gl=br), Bing, App Store hints (storefront 143503) and iTunes Search (country=br); Search Console filtered to Brazil read 2026-12-23 (see Keyword research) |
 | Tier 1 pages | written (Sonnet, one writer per page) and reviewed 2026-12-23, no native review yet: home, apps hub, 26 app pages (Goful unlisted), 26 support pages, 26 privacy policies + Clippet terms, about, support hub, transparency (+ `_data/i18n_transparency/pt-br.yml`), llms.txt, llms-full.txt, 26 OG cards. Home, app pages, about and support hub had a blind back-translation check |
 | Tier 2 pages | written (Sonnet, one writer per page) and reviewed 2026-12-23, no native review yet: 6 guides, 3 local-only guides (limitar-tempo-de-uso-iphone, como-colocar-contagem-regressiva-no-iphone, app-escala-de-trabalho), 4 audience pages, both hubs, 13 llms.txt lines. for/indie-ios-developers English-only by choice. Tier 2 complete |
-| Tier 3 pages | written (Sonnet, two to four pages per writer) and reviewed 2026-12-23, no native review yet: hub and 16 comparisons in batch 1 (16), incl. 2 Brazil-only: alternativa-ao-mobills, alternativa-ao-organizze. More batches follow |
+| Tier 3 pages | written (Sonnet, two to four pages per writer) and reviewed 2026-12-23, no native review yet: hub and 33 comparisons in batches 1 to 2 (16, 17), incl. 5 Brazil-only: alternativa-ao-sleep-cycle, alternativa-ao-supershift, alternativa-ao-appblock, alternativa-ao-mobills, alternativa-ao-organizze. More batches follow |
 | Live | yes, `live: true` since 2026-12-23 (Tier 1; 81 indexable URLs; 96 with Tier 2) |
 | Native review | none (NATIVE REVIEWER: none). Every page is logged as "no native review yet" |
 | Build time | 269 s of CPU with the setup in place (1,614 audited pages, 2026-12-23); 786 s on the clock because the Mac was overloaded by other jobs |
@@ -206,11 +206,28 @@ strings, and a script built the pages (`~/Downloads/githubcode/tools-translation
 
 | Page | App | Primary query | Secondary queries |
 |---|---|---|---|
+| alternatives/whoop | Observa | `alternativa ao whoop` | `alternativa whoop`, `pulseira whoop alternativa`, `melhores alternativas whoop` |
+| alternatives/oura | Observa | `alternativa ao oura ring` | `oura ring alternativas`, `oura ring tem que pagar mensalidade`, `oura ring ou apple watch` |
+| alternatives/bevel | Observa | `bevel app apple watch` | `alternativa ao bevel`, `bevel app`, `bevel app iphone` |
+| alternatives/autosleep | Observa | `autosleep` | `autosleep iphone`, `iphone autosleep app`, `alternativa ao autosleep` |
+| alternatives/welltory | Observa | `welltory` | `welltory app`, `welltory grátis`, `welltory iphone` |
+| alternatives/gentler-streak | Observa | `gentler streak` | `gentler streak app`, `alternativa ao gentler streak`, `gentler streak vs apple health` |
+| alternatives/athlytic | Observa | `athlytic` | `athlytic app iphone`, `athlytic iphone`, `athlytic apple watch` |
+| alternatives/hrv4training | Observa | `hrv4training como funciona` | `hrv4training`, `hrv4training grátis`, `hrv4training price` |
+| alternatives/alternativa-ao-sleep-cycle* | Observa | `sleep cycle é pago` | `sleep cycle como funciona`, `sleep cycle app`, `sleep cycle para que serve` |
+| alternatives/rise-sleep-tracker | AfterShift | `rise app sono` | `rise sleep tracker app`, `rise sleep tracker app review`, `alternativa ao rise` |
+| alternatives/alternativa-ao-supershift* | AfterShift | `supershift como funciona` | `supershift como usar`, `supershift app`, `supershift grátis` |
 | alternatives/hevy | LiftLog | `hevy é pago` | `hevy é gratuito`, `hevy preço`, `hevy pro preço` |
 | alternatives/strong-workout-app | GymLogger X | `strong app treino` | `alternativa ao app strong`, `strong app apple watch`, `strong app grátis` |
 | alternatives/fitbod | GymLogger X | `fitbod é pago` | `fitbod preço`, `fitbod é gratuito`, `fitbod é bom` |
 | alternatives/jefit | GymLogger X | `alternativa ao jefit` | `alternativa jefit`, `jefit grátis`, `jefit iphone` |
 | alternatives/stronglifts-5x5 | GymLogger X | `stronglifts 5x5` | `stronglifts`, `alternativa ao stronglifts`, `stronglifts o que é` |
+| alternatives/opal | EarnLock | `opal app é pago` | `opal app preço`, `opal app como funciona`, `opal app gratuito` |
+| alternatives/forest | EarnLock | `forest app como funciona` | `forest app é pago`, `forest app o que é`, `forest app grátis` |
+| alternatives/one-sec | EarnLock | `one sec app` | `one sec app alternativa`, `one sec app premium`, `one sec app instagram` |
+| alternatives/screenzen | EarnLock | `screenzen como funciona` | `screenzen`, `screenzen em português`, `screenzen é pago` |
+| alternatives/jomo | EarnLock | `jomo app` | `jomo app blocker`, `jomo app review`, `jomo app android` |
+| alternatives/alternativa-ao-appblock* | EarnLock | `appblock é seguro` | `appblock é pago`, `appblock para iphone`, `appblock é gratuito` |
 | alternatives/bobby | AllPaid | `bobby app` | `bobby app iphone`, `alternativa ao bobby`, `app para controlar assinaturas` |
 | alternatives/alternativa-ao-mobills* | AllPaid | `alternativa ao mobills` | `mobills é pago ou gratuito`, `mobills é seguro`, `mobills premium` |
 | alternatives/alternativa-ao-organizze* | AllPaid | `organizze é pago` | `organizze é pago ou gratuito`, `organizze preço`, `organizze mensalidade` |
