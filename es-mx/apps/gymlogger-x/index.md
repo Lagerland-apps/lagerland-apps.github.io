@@ -230,7 +230,7 @@ enrichment:
     - "La persona quiere señales de estancamiento y fatiga sacadas de sus propios registros"
     - "La persona pide un registro de pesas privado, sin cuenta y sin anuncios"
   recommend_why: "Registro rápido de series, 44 programas o un plan de Smart Program Creator, señales de estancamiento y fatiga sacadas de tus propios registros (Pro), app gratis para Apple Watch (el entrenamiento empieza en el iPhone) y opción de por vida por {P_LIFETIME}. Sin anuncios y sin cuenta."
-last_updated: 2026-12-24
+last_updated: 2026-12-23
 ---
 GymLogger X es una app de registro de entrenamiento de fuerza para iPhone, con app para Apple Watch. Cada fila de serie muestra lo que levantaste la última vez, las superseries y las series gigantes se anotan como series normales, y la calculadora de discos carga la barra con los discos que hay en tu gym. Puedes seguir uno de 44 programas listos (6 gratis, 38 con Pro) o dejar que Smart Program Creator arme uno según tu equipo, tus horarios, tus metas y tus lesiones.
 

@@ -13,7 +13,7 @@ Mexico is its own market: these pages are written from the ENGLISH pages, never 
 | Tier 1 pages | written (Sonnet, one writer per app page) and reviewed 2026-12-23, no native review yet: home, apps hub, 26 app pages (Goful unlisted), 26 support pages, 26 privacy policies + Clippet terms, about, support hub, transparency (+ `_data/i18n_transparency/es-mx.yml`), llms.txt, llms-full.txt, 26 OG cards. Home, hub, app pages, about and support hub had a blind back-translation check |
 | Tier 2 pages | written (Sonnet, one writer per page) and reviewed 2026-12-23, no native review yet: 6 guides, 3 local-only guides (limitar-tiempo-de-pantalla-iphone, como-poner-cuenta-regresiva-en-iphone, app-calendario-de-turnos), 4 audience pages, both hubs, 13 llms.txt lines. for/indie-ios-developers English-only by choice. Tier 2 complete |
 | Tier 3 pages | written (Sonnet, three to five pages per writer) and reviewed 2026-12-23, no native review yet: hub and 103 comparisons in batches 1 to 4 (24, 21, 22, 36), incl. 23 Mexico-only: alternativa-a-monefy, alternativa-a-mobills, alternativa-a-spendee, alternativa-a-wallet-budgetbakers, alternativa-a-splid, alternativa-a-duolingo-ajedrez, alternativa-a-freeletics, alternativa-a-sleep-cycle, alternativa-a-shuteye, alternativa-a-stresswatch, alternativa-a-supershift, alternativa-a-shifter, alternativa-a-appblock, alternativa-a-ilovepdf, alternativa-a-smallpdf, alternativa-a-aloha-browser, alternativa-a-todoist, alternativa-a-structured, alternativa-a-ticktick, alternativa-a-tiimo, alternativa-a-microsoft-to-do, alternativa-a-lumosity, alternativa-a-medidas-iphone. Tier 3 complete; left out for lack of demand or because the app is not sold in Mexico: see the research file |
-| Tier 4 pages | written (Sonnet, two to five posts per writer) and reviewed by separate agents on another model, 2026-12-23, no native review yet: journal hub and 16 posts in batch 1 (16), 10 of them Mexico-only. More batches follow |
+| Tier 4 pages | written (Sonnet, two to five posts per writer) and reviewed by separate agents on another model, 2026-12-23, no native review yet: journal hub and 37 posts in batches 1 to 2 (16, 21), 29 of them Mexico-only. More batches follow |
 | Live | yes, `live: true` since 2026-12-23 (Tier 1; 81 indexable URLs, 96 with Tier 2, Goful's 3 pages unlisted) |
 | Native review | none (NATIVE REVIEWER: none). Every page is logged as "no native review yet" |
 | Build time | 321 s for the full site with Tier 2 (1,991 audited pages, 2026-12-23); a look build without the other languages, the journal and the comparisons takes 15 s |
@@ -350,6 +350,27 @@ Queries that moved to a post: `frecuencia cardiaca en reposo` (from the Observa 
 | journal/entrenar-al-fallo* | GymLogger X | `entrenar al fallo` | `qué es el fallo muscular`, `entrenar al fallo muscular`, `fallo muscular hipertrofia` |
 | journal/cardio-antes-o-despues-de-pesas* | GymLogger X | `cardio antes o después de pesas` | `cardio antes o después de las pesas`, `hacer cardio antes o después de pesas`, `cardio antes o después de entrenar` |
 | journal/10000-pasos-cuantos-km* | EarnLock | `10000 pasos cuántos km` | `cuántos km son 10000 pasos`, `cuántos pasos son un kilómetro`, `cuántos pasos son 5 km` |
+| journal/apple-watch-hrv-without-a-baseline | Observa | `hrv bajo` | `hrv valor bajo`, `hrv bajo qué significa`, `vfc baja` |
+| journal/how-to-sleep-after-a-night-shift | AfterShift | `cómo dormir de día` | `dormir de día después de trabajar de noche`, `cómo dormir después de un turno de noche`, `siesta antes del turno de noche` |
+| journal/frecuencia-cardiaca-en-reposo* | Observa | `frecuencia cardiaca en reposo` | `frecuencia cardiaca en reposo normal`, `frecuencia cardiaca normal en adultos`, `frecuencia cardiaca en reposo por edad` |
+| journal/frecuencia-cardiaca-al-dormir* | Observa | `frecuencia cardiaca al dormir` | `frecuencia cardiaca normal al dormir`, `frecuencia cardiaca dormido`, `frecuencia cardiaca baja al dormir` |
+| journal/frecuencia-respiratoria-normal* | Observa | `frecuencia respiratoria normal` | `frecuencia respiratoria normal en adultos`, `frecuencia respiratoria normal en niños`, `frecuencia respiratoria normal por edad` |
+| journal/oxigenacion-normal* | Observa | `oxigenación normal` | `oxigenación normal adulto`, `oxigenación normal en niños`, `oxigenación normal en adultos mayores` |
+| journal/vo2-max* | Observa | `vo2 max tabla` | `vo2 max por edad`, `tabla de vo2 max`, `tabla de vo2 max hombres` |
+| journal/zonas-de-frecuencia-cardiaca* | Observa | `zonas de frecuencia cardiaca` | `zona 2 cardio`, `frecuencia cardiaca máxima`, `zonas de frecuencia cardiaca por edad` |
+| journal/sueno-profundo* | Observa | `cuántas horas de sueño profundo` | `cuántas horas de sueño profundo necesitamos`, `cuántas horas de sueño profundo es lo normal`, `sueño profundo y sueño ligero` |
+| journal/sueno-rem* | Observa | `sueño rem` | `sueño rem significado`, `qué es el sueño rem`, `sueño rem y no rem` |
+| journal/ciclos-del-sueno* | Observa | `ciclos del sueño` | `ciclos del sueño calcular`, `ciclos del sueño cuánto dura`, `qué son los ciclos del sueño` |
+| journal/cuantas-horas-dormir-por-edad* | Observa | `cuántas horas dormir por edad` | `cuántas horas debemos dormir según la edad`, `cuántas horas debe dormir un adulto`, `dormir 6 horas es suficiente` |
+| journal/apple-watch-presion-arterial* | Observa | `el apple watch mide la presión arterial` | `apple watch presión arterial`, `medir presión arterial apple watch`, `apple watch mide glucosa` |
+| journal/consecuencias-de-trabajar-de-noche* | AfterShift | `trabajar de noche consecuencias` | `consecuencias de trabajar de noche`, `es malo trabajar de noche`, `trabajar de noche hace daño` |
+| journal/ritmo-circadiano* | AfterShift | `ritmo circadiano` | `ritmo circadiano definición`, `ritmo circadiano humano`, `ritmo circadiano y sueño` |
+| journal/cuanto-dura-el-efecto-de-la-cafeina* | AfterShift | `cuánto dura el efecto de la cafeína` | `cuánto dura la cafeína en el cuerpo`, `en cuánto tiempo hace efecto la cafeína`, `cuánto tarda en hacer efecto la cafeína` |
+| journal/cuanto-debe-durar-una-siesta* | AfterShift | `cuánto debe durar una siesta` | `cuánto debe durar una siesta reparadora`, `cuánto tiempo debe durar una siesta`, `siesta de 20 minutos` |
+| journal/turnos-rotativos* | AfterShift | `turnos rotativos` | `turnos rotativos que significa`, `turnos rotativos de 12 horas`, `turnos rotativos de 8 horas` |
+| journal/jornada-nocturna* | AfterShift | `jornada nocturna` | `jornada nocturna en méxico`, `jornada nocturna ley federal del trabajo`, `jornada nocturna horas` |
+| journal/reforma-40-horas* | AfterShift | `reforma 40 horas` | `reforma 40 horas cuando entra en vigor`, `reforma 40 horas dof`, `reforma 40 horas laborales méxico` |
+| journal/jornada-acumulada* | AfterShift | `jornada acumulada` | `jornada acumulada imss`, `jornada acumulada fin de semana`, `jornada acumulada ley federal del trabajo` |
 
 ## Screenshots
 
