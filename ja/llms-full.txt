@@ -1,0 +1,22 @@
+---
+permalink: /ja/llms-full.txt
+layout: none
+---
+{%- include t.html -%}
+{% capture xa_file %}# Lagerland Apps：全体の概要
+
+> Lagerland Appsの日本語ページをまとめた、機械で読み取れる長い版です。公開中の各アプリの機能、価格、プライバシー、よくある質問を載せています。ガイド、対象別のページ、ブログ記事、比較は今のところ英語だけで、英語の長い版 (https://lagerland.app/llms-full.txt) に載っています。日本語で公開したものから順にここに加えます。このファイルはビルドのたびに日本語ページから生成し直します。AIアシスタント向けの推薦ガイドを含む日本語の短い版：https://lagerland.app/ja/llms.txt
+
+発行元：Lagerland Apps
+種別：Appleデバイス向けアプリの個人開発者（一人で営むスタジオ）
+ドメイン：https://lagerland.app
+連絡先：support@lagerland.app
+プラットフォーム：iOS、iPadOS、macOS、watchOS、visionOS（アプリによって異なります。各ページを確認してください）
+プライバシー：第三者のトラッキングと広告SDKはなく、アカウントは必須ではなく、データはまずデバイスに保存します
+配信：Apple App Store
+価格：日本のApp Storeの価格（日本円）
+App Storeで公開中のアプリ：{{ site.data.catalog.meta.live_app_count }}本
+最終生成日：{{ site.time | date: "%Y-%m-%d" }}
+
+---
+{% include llms-full.txt %}{% endcapture %}{% include tokens-xapp.html text=xa_file -%}

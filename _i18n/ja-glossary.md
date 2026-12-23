@@ -164,7 +164,7 @@ Flags:
 
 ## appmeta-pulse
 Store: AppMeta Pulse：アプリ売上・収益・レビュー返信 · subtitle: AIで返答を下書き｜サブスク・解約率・ダウンロード数を分析 · keywords: 個人開発,開発者,デベロッパー,売り上げ,統計,アナリティクス,ダッシュボード,利益,収入,課金額,推移,集計,グラフ,ウィジェット,レポート,評価,口コミ,指標,前年比,DL数,インディー,売れ行き
-Coverage: app 1424/1424, widget 256/256. AppShortcuts: NOT in Japanese (0/3). Print no Japanese Siri phrase.
+Coverage: app 1424/1424, widget 256/256. AppShortcuts in Japanese: yes (3/3), e.g. 「AppMeta Pulseで今日の売上を表示」.
 
 | English | Japanese in the app (verbatim) | Note |
 |---|---|---|
@@ -194,7 +194,7 @@ Coverage: app 1424/1424, widget 256/256. AppShortcuts: NOT in Japanese (0/3). Pr
 | Menu bar panel | メニューバーパネル | |
 | Recent activity, Sparkline | not in the catalog | |
 
-Flags: widget "Shape" shows カレンダー in one place, 日別推移 in another (AppMetaPulseWidget/metabuilder_phone Localizable.xcstrings, keys Shape, SHAPE). Monthly/Yearly = 月間/年間. Siri phrases untranslated (metabuilder_phone/AppShortcuts.xcstrings).
+Flags: widget "Shape" shows カレンダー in one place, 日別推移 in another (AppMetaPulseWidget/metabuilder_phone Localizable.xcstrings, keys Shape, SHAPE). Monthly/Yearly = 月間/年間.
 
 ## chessful
 Store: チェスフル：初心者のチェス練習と棋譜分析・AI対局 · subtitle: 戦術パズル・ミス解説・弱点克服・オフライン対応 · keywords: ブランダー,エンジン,序盤,中盤,終盤,レーティング,上達,復習,チェックメイト,評価,戦略,棋力,フォーク,ピン,中級者,盤面,駒,チェック,診断,オープニング,エンドゲーム,最善手,悪手,好手
@@ -427,7 +427,7 @@ Flags:
 
 ## liftlog
 Store: LiftLog: 筋トレ 記録・ジム ワークアウト · subtitle: トレーニング・フィットネス・タイマー · keywords: メモ,筋肉,メニュー,日記,ダンベル,バーベル,ベンチプレス,スクワット,デッドリフト,初心者,プログラム,重量,増量,自重,宅トレ,ウェイト,プレート,分割法,ボディビル,5x5,ppl,1RM
-Coverage: app 1026/1029, widgets 137/137. AppShortcuts: NOT in Japanese (0/6). Print no Japanese Siri phrase.
+Coverage: app 1026/1029, widgets 137/137. AppShortcuts in Japanese: yes (6/6), e.g. 「LiftLogで次のワークアウトを始めて」.
 
 | English | Japanese in the app (verbatim) | Note |
 |---|---|---|
@@ -461,12 +461,11 @@ Coverage: app 1026/1029, widgets 137/137. AppShortcuts: NOT in Japanese (0/6). P
 
 Flags:
 - "Body Weight"/"Bodyweight" → 自重 (CoreLift/Resources/Localizable.xcstrings); wrong if either labels the measured body weight (should be 体重). Usage not verified.
-- AppShortcuts untranslated (AppShortcuts.xcstrings 0/6).
 - Reps 回 (key reps) vs レップ (key Reps).
 
 ## mediakit
 Store: MediaKit: 動画・写真・PDFの圧縮と変換 · subtitle: 容量削減・音声・ZIP解凍・一括処理 · keywords: 画像,リサイズ,縮小,軽量化,結合,トリミング,切り取り,文字認識,OCR,文字起こし,字幕,HEIC,JPG,PNG,GIF,WebP,MP4,MP3,MOV,MKV,RAR,ファイル,コンバーター
-Coverage: app 2609/2609, share extension 13/13, InfoPlist 23/26. AppShortcuts: NOT in Japanese (0/6). Print no Japanese Siri phrase. No ja screenshots.
+Coverage: app 2609/2609, share extension 13/13, InfoPlist 23/26. AppShortcuts in Japanese: yes (6/6), e.g. 「MediaKitで動画を圧縮」. No ja screenshots.
 
 | English | Japanese in the app (verbatim) | Note |
 |---|---|---|
@@ -501,7 +500,7 @@ Coverage: app 2609/2609, share extension 13/13, InfoPlist 23/26. AppShortcuts: N
 
 Flags:
 - Trim → トリミング (key Trim, MediaKit/Localizable.xcstrings): トリミング usually means cropping, and the app uses クロップ for Crop; users can confuse the two.
-- AppShortcuts untranslated (0/6); InfoPlist 23/26.
+- InfoPlist 23/26.
 - Lifetime 買い切り vs 永久アクセス.
 
 ## millrace
@@ -1032,7 +1031,7 @@ Flags:
 
 Store name: いつぶり：最後にやった日の記録 · Subtitle: 家事・植物・ペット・車のお手入れ · Keywords: 前回,いつだっけ,経過日数,間隔,履歴,ルーティン,リマインダー,水やり,散髪,美容院,オイル交換,ノミ,エアフィルター,掃除,洗車,メンテナンス,ADHD,ウィジェット,習慣,日記,カレンダー,管理
 
-Coverage: App 355 keys (4 = English), widgets 74/74 ja. AppShortcuts has NO ja (2 phrases). Home Screen and store name: いつぶり.
+Coverage: App 355 keys (4 = English), widgets 74/74 ja. AppShortcuts 2/2 ja, e.g. 「（アプリ名）で最後に水やりをしたのはいつ」. Home Screen and store name: いつぶり.
 
 | English | Japanese in the app (verbatim) | Note |
 |---|---|---|
@@ -1070,7 +1069,6 @@ Coverage: App 355 keys (4 = English), widgets 74/74 ja. AppShortcuts has NO ja (
 | Color | not in the catalog |  |
 
 Flags:
-- Siri phrases not localized: "Log ${event} in ${applicationName}" and "When did I last ${event} in ${applicationName}" have no ja (sincewhen/AppShortcuts.xcstrings), yet the in-app tip tells Japanese users to say 「Whilebackで植物の水やりを記録」/「Whilebackで最後に植物の水やりをしたのはいつ？」. Those phrases likely will not work. Page must not print Japanese Siri commands.
 - Name: CFBundleDisplayName is いつぶり, but Japanese UI strings say Whileback (InfoPlist vs sincewhen/Localizable.xcstrings).
 
 ## xiangqiful

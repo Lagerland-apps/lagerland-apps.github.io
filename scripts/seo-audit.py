@@ -330,6 +330,8 @@ def main():
                 if not meta.get(k): err("social tag missing", url, k)
             if meta.get("og:image") and not resolve(meta["og:image"]): err("og:image 404", url, meta["og:image"])
             words = len(" ".join(p.text).split())
+            if lang in ("ja", "zh"):  # no spaces between words: about two characters to a word
+                words += len(re.findall(r"[\u3040-\u30ff\u3400-\u9fff]", " ".join(p.text))) // 2
             if words < 250 and not is_noindex: warn("thin page (< 250 words)", url, str(words))
             text = norm(" ".join(p.text))
             for blk in p.jsonld:

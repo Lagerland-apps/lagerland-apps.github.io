@@ -24,7 +24,8 @@ Usage:
 `assets/screenshots/<slug>/<code>/` when that folder holds every file the master `screenshots:` list names
 (otherwise the English shot). Apps without a translated page are skipped. Languages whose script the
 bundled Latin-1 Inter/Newsreader subsets do not cover need a font file in scripts/og-assets/fonts/ (see
-SCRIPT_FONTS); the script stops with the missing file's name rather than render tofu.
+SCRIPT_FONTS) or a macOS font named in SYSTEM_FONTS; otherwise the script stops with the missing file's name
+rather than render tofu.
 Without --lang the output is exactly what it was before the option existed.
 """
 
@@ -147,6 +148,9 @@ SCRIPT_FONTS = {
     "ar": "noto-sans-arabic.woff2",
     "zh": "noto-sans-sc.woff2", "ja": "noto-sans-jp.woff2", "ko": "noto-sans-kr.woff2",
 }
+# Languages drawn with a font that comes with macOS when their SCRIPT_FONTS file is not in the repo (cards are rendered on
+# the Mac anyway), so nothing has to be downloaded.
+SYSTEM_FONTS = {"ja": "Hiragino Sans"}
 RTL_LANGS = {"ar"}
 LANG_CODES = ("de", "fr", "it", "es", "pt", "zh", "ja", "ko", "id", "es-mx", "pt-br", "pl", "tr", "nl", "ru", "ar")
 # Signs outside Latin-1 that the bundled Inter subset carries (dashes, quotes, ellipsis, euro, bullet).
@@ -356,6 +360,10 @@ def lang_font_css(code, texts):
                      f"Add a covering font to {FONTS_DIR} and to SCRIPT_FONTS for {code!r}.")
         return ""
     path = FONTS_DIR / font
+    if not path.is_file() and code in SYSTEM_FONTS and sys.platform == "darwin":
+        fam = SYSTEM_FONTS[code]
+        return (f".card,.tag,.meta,.name{{font-family:'Inter','{fam}',sans-serif}}\n"
+                f".tag,.meta{{letter-spacing:0;word-break:auto-phrase;line-break:strict}}\n")
     if not path.is_file():
         sys.exit(f"--lang {code}: missing font file {path} (an OFL face covering this script; "
                  f"not downloaded automatically). Add it, then run again.")

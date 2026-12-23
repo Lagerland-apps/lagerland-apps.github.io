@@ -10,7 +10,7 @@ Pages are written from the ENGLISH pages, never from another translation.
 |---|---|
 | Setup (config default, locales.yml block, `_data/i18n/ja.yml`, sitemap and feed stubs) | done 2026-12-24 (ja.yml written by a Sonnet agent, reviewed and copy-edited by another model: 103 of 371 values changed; rendered with throwaway app, support and privacy pages at 1280 and 320 px) |
 | Keyword research (Tier 1) | 2026-12-24: Google suggest (hl=ja, gl=jp), Bing (ja-JP), App Store hints (storefront 143462), "People also ask" for 10 queries, Search Console filtered to Japan. Raw data: `_i18n/ja-keywords.md` |
-| Tier 1 pages | not started: waits for the owner's OK on this sheet |
+| Tier 1 pages | written (Sonnet, one writer per app page) and reviewed by separate agents on another model 2026-12-24, no native review yet: home, apps hub, 26 app pages (Goful unlisted), 26 support pages, 26 privacy policies + Clippet terms, about, support hub, transparency (+ `_data/i18n_transparency/ja.yml`), llms.txt, llms-full.txt, 26 OG cards. Home, hub, about and every app page had a blind back-translation check |
 | Tier 2, 3, 4 | not started |
 | Live | no (`live: false`) |
 | Native review | none (NATIVE REVIEWER: none). Every page is logged as "no native review yet" |
@@ -74,13 +74,14 @@ interface shows it unless the glossary flags it as defective; an Apple name exac
 
 **Language claims.** All 26 apps have a Japanese catalog (99 to 100% of keys), and the Japanese storefront lists Japanese for all 25 live
 apps (read 2026-12-24), OneHander included since 1.3.7. So every page may say the app is in Japanese.
-Siri phrases have no Japanese in AppMeta Pulse, LiftLog, MediaKit, RightSplit and Whileback: never print a Japanese Siri command for them.
+Siri phrases are in Japanese in every app that has them except RightSplit (English only: never print a Japanese command for it). On a Japanese iPhone Whileback answers to 「いつぶり」.
 
 **Paid tier names** per app: table at the top of `_i18n/ja-glossary.md` (from the Japanese store's purchase rows). Monthly and yearly are 月額 and 年額.
 
 **App names in Japan.** Names stay in Latin script (TRANSLATION.md 8.3). Two apps carry a Japanese name in the store: Chessful is
-「チェスフル」 there (its Home Screen name stays Chessful), and Whileback is 「いつぶり」 in the store AND under the icon. Proposal, waiting for the
-owner: write Chessful and Whileback everywhere, and name the Japanese form once near the top of those app pages and in their FAQ, so readers find the app.
+「チェスフル」 there (its Home Screen name stays Chessful), and Whileback is 「いつぶり」 in the store AND under the icon. Decided
+2026-12-24: write Chessful and Whileback everywhere, and name the Japanese form once near the top of those app pages and in their FAQ, so readers find the app.
+Competitors that are Japanese apps keep their real Japanese names, not the transliteration: 将棋ウォーズ, ぴよ将棋, 将棋クエスト; the engine is やねうら王（YaneuraOu） at first mention.
 
 The terms that matter most across the site:
 
@@ -91,7 +92,7 @@ The terms that matter most across the site:
 | Free / In-App Purchases | 無料 / アプリ内購入 | Japanese App Store |
 | subscription / cancel | サブスクリプション (サブスク in titles, keywords and light prose) / 解約; the button is 「サブスクリプションをキャンセル」 | support.apple.com/ja-jp/118428, keywords |
 | request a refund | reportaproblem.apple.com: 「返金をリクエストする」 | support.apple.com/ja-jp/118223 |
-| lifetime (purchase) | 買い切り everywhere on the site (apps show 買い切り, 永久, 永久版 or ライフタイム: flagged in the glossary) | store purchase rows, keywords |
+| lifetime (purchase) | 買い切り everywhere on the site (a plan card named 買い切り shows the bare price, no suffix) (apps show 買い切り, 永久, 永久版 or ライフタイム: flagged in the glossary) | store purchase rows, keywords |
 | free trial | 無料トライアル | Apple Japan, app catalogs |
 | Family Sharing | ファミリー共有 | Apple Japan |
 | Settings / System Settings | 「設定」 / 「システム設定」 | Apple Japan |
@@ -201,14 +202,54 @@ shogi pieces, habitnow, fastlane frameit. The Japanese ones are about shogi (`�
 - 「〜だけでなく、〜も」 and 「〜ではなく、〜です」 as a reveal; 「〜なし、〜なし、〜なし」 triads; 「まさに」, 「ぜひ」, 「手軽に」, 「簡単に」 as filler; 「あなたの」.
 - From the strings review (2026-12-24): 「プライバシーを第一にした」 (write プライバシー重視), 「個人のApple開発者」 (Appleプラットフォームの個人開発者), 「データ経済」, 「未編集」 (原文のまま), 「〜を支える方法」 (〜の仕組み), 「5点中N」 (5点満点中N点).
 - Katakana buzzwords: シームレス, ソリューション, パワフル, スマートに, サポートします for every verb, 実現, 体験.
+- From the Tier 1 reviews (2026-12-24): 平易な, 区間, 印が付く, 前へ戻る, 構文の色分け (シンタックスハイライト), 44のプログラム (44種類の), 見せかけ for "simulated", {TRIAL}で始まります (から始まります／付き), 既成プログラム, 盤石 for a board set, 段 for a ladder rung,
+  計画 for "plan", 限定的 (制限あり), 習慣トラッカー (習慣化アプリ), デイプランナー (デイリープランナー), 表計算シート (表計算ソフト), つくる (作る), 出資者 (投資家), 先へ送る (繰り越す), 申告 for "declare" (宣言), その旨, 「はい、…」 in table cells (use （）).
+- Lead with what Japanese readers come for. The English shogi and xiangqi pages sell "no need to read the kanji": true abroad, meaningless in Japan.
 - Translationese: それは/これは at the start of every sentence, plural 〜たち for things, long noun chains with の three times in a row, passive where Japanese uses an active verb, 「〜を提供します」.
 
 ## Review log
 
 | Page | Written | Reviewed | Back-translation | Native review |
 |---|---|---|---|---|
+| home, apps hub, about | 2026-12-24 | 2026-12-24 | 2026-12-24 | no native review yet |
+| support hub, transparency | 2026-12-24 | 2026-12-24 | not required | no native review yet |
+| apps/aftershift | 2026-12-24 | 2026-12-24 | 2026-12-24 | no native review yet |
+| apps/allpaid | 2026-12-24 | 2026-12-24 | 2026-12-24 | no native review yet |
+| apps/appmeta | 2026-12-24 | 2026-12-24 | 2026-12-24 | no native review yet |
+| apps/appmeta-pulse | 2026-12-24 | 2026-12-24 | 2026-12-24 | no native review yet |
+| apps/chessful | 2026-12-24 | 2026-12-24 | 2026-12-24 | no native review yet |
+| apps/clippet | 2026-12-24 | 2026-12-24 | 2026-12-24 | no native review yet |
+| apps/doesitfit | 2026-12-24 | 2026-12-24 | 2026-12-24 | no native review yet |
+| apps/earnlock | 2026-12-24 | 2026-12-24 | 2026-12-24 | no native review yet |
+| apps/goful | 2026-12-24 | 2026-12-24 | 2026-12-24 | no native review yet |
+| apps/gymlogger-x | 2026-12-24 | 2026-12-24 | 2026-12-24 | no native review yet |
+| apps/liftlog | 2026-12-24 | 2026-12-24 | 2026-12-24 | no native review yet |
+| apps/mediakit | 2026-12-24 | 2026-12-24 | 2026-12-24 | no native review yet |
+| apps/millrace | 2026-12-24 | 2026-12-24 | 2026-12-24 | no native review yet |
+| apps/mockly | 2026-12-24 | 2026-12-24 | 2026-12-24 | no native review yet |
+| apps/observa | 2026-12-24 | 2026-12-24 | 2026-12-24 | no native review yet |
+| apps/onehander | 2026-12-24 | 2026-12-24 | 2026-12-24 | no native review yet |
+| apps/pawza | 2026-12-24 | 2026-12-24 | 2026-12-24 | no native review yet |
+| apps/rightsplit | 2026-12-24 | 2026-12-24 | 2026-12-24 | no native review yet |
+| apps/sabres-and-rails | 2026-12-24 | 2026-12-24 | 2026-12-24 | no native review yet |
+| apps/shogiful | 2026-12-24 | 2026-12-24 | 2026-12-24 | no native review yet |
+| apps/soon | 2026-12-24 | 2026-12-24 | 2026-12-24 | no native review yet |
+| apps/tare | 2026-12-24 | 2026-12-24 | 2026-12-24 | no native review yet |
+| apps/taskful-day | 2026-12-24 | 2026-12-24 | 2026-12-24 | no native review yet |
+| apps/wanderwiki | 2026-12-24 | 2026-12-24 | 2026-12-24 | no native review yet |
+| apps/whileback | 2026-12-24 | 2026-12-24 | 2026-12-24 | no native review yet |
+| apps/xiangqiful | 2026-12-24 | 2026-12-24 | 2026-12-24 | no native review yet |
+| 26 support pages | 2026-12-24 | 2026-12-24 | not required | no native review yet |
+| 26 privacy policies, Clippet terms | 2026-12-24 | 2026-12-24, sentence by sentence | not required | no native review yet |
+| llms.txt, llms-full.txt, interface strings | 2026-12-24 | 2026-12-24 | not required | no native review yet |
 
 ## For a native reader
 
 - 「切手シート」 as the breadcrumb and 「シート2025-2026・フィンランドで発行」 in the header: does the stamp metaphor land?
 - 「機微なデータ」 as a privacy heading; 「一人で営む」 for the one-person studio.
+- Home H1 「広告も追跡もないアプリを、一人で25本。」 (追跡 against トラッキング); About H1 「…が恋しい人へ」; 「GDPRを基準に」.
+- 中番 (swing shift), レディネス, ハードセット, 回復債務, 反映 (push), モノ, 傾斜 for every uneven split, 馬龍消し, 砲架のない砲, 絵で描かれたモビール, 「いつぶりで最後に…をしたのはいつ」 as a spoken phrase.
+
+## For a Japanese lawyer, if one ever reads the legal pages
+
+Clippet terms §6 現状有姿, §7 liability cap (消費者契約法 limits such clauses), §9 Finnish law; 「同意したことになります」 in every refund clause; 機微な個人情報; データ保護機関; AppMeta Pulse's 責任を負います for the controller role.
