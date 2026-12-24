@@ -13,7 +13,7 @@ Pages are written from the ENGLISH pages, never from another translation.
 | Tier 1 pages | written (Sonnet, one writer per app page) and reviewed by separate agents on another model 2026-12-24, no native review yet: home, apps hub, 26 app pages (Goful unlisted), 26 support pages, 26 privacy policies + Clippet terms, about, support hub, transparency (+ `_data/i18n_transparency/ja.yml`), llms.txt, llms-full.txt, 26 OG cards. Home, hub, about and every app page had a blind back-translation check |
 | Tier 2 pages | written (Sonnet, one writer per page) and reviewed by five separate agents on another model 2026-12-24, no native review yet: 6 guides, 5 local-only guides (iphone-screen-time-limits, shift-calendar-apps, iphone-countdown-widget, one-time-purchase-iphone-apps, bill-splitting-apps), 5 audience pages (for/indie-ios-developers included: Japan is the only language that has it), both hubs, 16 llms.txt lines. Tier 2 complete |
 | Tier 3 pages | written (Sonnet, three to five pages per writer) and reviewed by separate agents on another model 2026-12-24, no native review yet: hub and 151 comparisons in batches 1 to 4 (22, 27, 41, 61), incl. 71 Japan-only: shoko, minna-no-tsumeshogi, hyakutan-shogi, kento-shogi, kifumi-ai, duolingo-chess, minna-no-chess, age-of-history, stresswatch, sleep-cycle, jukusui-alarm, sleep-meister, stress-scan, otterlife, ringconn, supershift, nasukare, shift-work-calendar, shifter, kintore-memo, burnfit, gymwork, nike-training-club, smayame, blockin, sutarokku, shuchu, appblock, oazuke, todoist, ticktick, structured, microsoft-to-do, google-tasks, tiimo, lifebear, jorte, keizoku-suru-gijutsu, minchalle, my-routine, thedaybefore, ato-nannichi, koishite, cajico, petnote-plus, pet-techo, dokonoko, ilovepdf, smallpdf, kantan-douga-asshuku, the-unarchiver, clipy, copipe-cho, clibor, aloha-browser, sleipnir, firefox-focus, duckduckgo, moneyforward-me, zaim, moneytree, walica, paypay-warikan, recopay, iphone-measure-app, madori-touch, magicplan, block-blast, mainichi-noutore, peak, lumosity. Tier 3 complete; what was left out and why: see the research file |
-| Tier 4 pages | written (Sonnet, two to five posts per writer) and reviewed by separate agents on another model, 2026-12-24, no native review yet: journal hub and 139 posts in batches 1 to 9 (15, 22, 12, 12, 16, 14, 15, 20, 13), 115 of them Japan-only. More batches follow |
+| Tier 4 pages | written (Sonnet, two to five posts per writer) and reviewed by separate agents on another model, 2026-12-24, no native review yet: journal hub and 156 posts in batches 1 to 10 (15, 22, 12, 12, 16, 14, 15, 20, 13, 17), 127 of them Japan-only. More batches follow |
 | Live | yes, `live: true` since 2026-12-24 (Tier 1; 81 indexable URLs, 99 with Tier 2, Goful's 3 pages unlisted) |
 | Native review | none (NATIVE REVIEWER: none). Every page is logged as "no native review yet" |
 | Build time | 219 s for the full site before Japanese (2026-12-24) |
@@ -518,6 +518,23 @@ Queries that moved to a post: `夜勤明け 過ごし方` (from for/shift-worker
 | journal/how-to-improve-at-shogi* | Shogiful | `将棋 上達法` | `将棋 上達法 初心者`, `将棋 上達法 初段`, `将棋 勝てない` |
 | journal/climbing-silver* | Shogiful | `棒銀` | `棒銀 攻め方`, `棒銀 受け方`, `棒銀対策` |
 | journal/fourth-file-rook* | Shogiful | `四間飛車` | `四間飛車 定跡`, `四間飛車 攻め方`, `四間飛車 対策` |
+| journal/30-chess-mistake-motifs | Chessful | `チェス 戦術` | `チェス 戦術 一覧`, `チェス 戦術 名前`, `チェス 戦術 序盤` |
+| journal/chess-rules* | Chessful | `チェス ルール` | `チェス ルール 簡単`, `チェス ルール 子供向け`, `チェス ルール 一覧` |
+| journal/castling-en-passant-and-promotion* | Chessful | `アンパッサン` | `アンパッサンとは`, `アンパッサン なぜ`, `アンパッサン ポーン以外` |
+| journal/stalemate-and-draws* | Chessful | `ステイルメイト` | `ステイルメイト 条件`, `ステイルメイト なぜ`, `ステイルメイト チェックメイト 違い` |
+| journal/chess-openings-for-beginners* | Chessful | `チェス オープニング` | `チェス オープニング 初心者`, `チェス オープニング 一覧`, `チェス 定石` |
+| journal/how-to-win-at-chess* | Chessful | `チェス 勝ち方` | `チェス 勝ち方 初心者`, `チェス 勝ち方 コツ`, `チェス 最短 チェックメイト` |
+| journal/chess-rating* | Chessful | `チェス レーティング` | `チェス レーティング 目安`, `チェス レーティング 日本`, `チェス レーティング 平均` |
+| journal/chess-and-shogi-differences* | Chessful | `チェス 将棋 違い` | `チェスと将棋の違い`, `将棋 チェス ルール 違い`, `チェス 将棋 どっちが難しい` |
+| journal/xiangqi-rules-for-chess-players | Xiangqiful | `シャンチー ルール` | `シャンチー 駒 動き`, `シャンチー 将棋 違い`, `シャンチー チェス 違い` |
+| journal/balance-scale-puzzles* | Tare | `天秤 問題` | `天秤 問題 9個 2回`, `天秤 問題 解き方`, `天秤 問題 12 個` |
+| journal/logic-quiz* | Tare | `論理クイズ` | `論理クイズ 難問`, `論理クイズ 面白い`, `論理クイズ 嘘つき` |
+| journal/river-crossing-puzzles* | Tare | `川渡り 問題` | `川渡り 問題羊狼`, `川渡り問題 答え`, `川渡り問題 解き方` |
+| journal/puzzle-games-without-ads-or-lives | Millrace | `ゲーム 広告なし` | `ゲーム 広告なし 無料`, `ゲーム 広告 消す iphone`, `ゲーム 広告 うざい` |
+| journal/offline-strategy-games-iphone-no-ads | Sabres & Rails | `ターン制 ゲーム` | `ターン制 ゲーム スマホ`, `ターン制ゲーム おすすめ`, `戦略ゲーム オフライン` |
+| journal/american-civil-war* | Sabres & Rails | `南北戦争 わかりやすく` | `南北戦争 原因`, `南北戦争 きっかけ`, `南北戦争 いつ` |
+| journal/battle-of-gettysburg* | Sabres & Rails | `ゲティスバーグの戦い` | `ゲティスバーグの戦い いつ`, `ゲティスバーグの戦い どこ`, `ゲティスバーグの戦い 何戦争` |
+| journal/how-to-find-interesting-wikipedia-articles | WanderWiki | `ウィキペディア 面白い記事` | `ウィキペディア おまかせ表示`, `ウィキペディア 秀逸な記事`, `ウィキペディア 面白い記事 事件` |
 
 ## Content that needs care in Japan
 
