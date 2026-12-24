@@ -13,7 +13,7 @@ Pages are written from the ENGLISH pages, never from another translation.
 | Tier 1 pages | written (Sonnet, one writer per app page) and reviewed by separate agents on another model 2026-12-24, no native review yet: home, apps hub, 26 app pages (Goful unlisted), 26 support pages, 26 privacy policies + Clippet terms, about, support hub, transparency (+ `_data/i18n_transparency/ja.yml`), llms.txt, llms-full.txt, 26 OG cards. Home, hub, about and every app page had a blind back-translation check |
 | Tier 2 pages | written (Sonnet, one writer per page) and reviewed by five separate agents on another model 2026-12-24, no native review yet: 6 guides, 5 local-only guides (iphone-screen-time-limits, shift-calendar-apps, iphone-countdown-widget, one-time-purchase-iphone-apps, bill-splitting-apps), 5 audience pages (for/indie-ios-developers included: Japan is the only language that has it), both hubs, 16 llms.txt lines. Tier 2 complete |
 | Tier 3 pages | written (Sonnet, three to five pages per writer) and reviewed by separate agents on another model 2026-12-24, no native review yet: hub and 151 comparisons in batches 1 to 4 (22, 27, 41, 61), incl. 71 Japan-only: shoko, minna-no-tsumeshogi, hyakutan-shogi, kento-shogi, kifumi-ai, duolingo-chess, minna-no-chess, age-of-history, stresswatch, sleep-cycle, jukusui-alarm, sleep-meister, stress-scan, otterlife, ringconn, supershift, nasukare, shift-work-calendar, shifter, kintore-memo, burnfit, gymwork, nike-training-club, smayame, blockin, sutarokku, shuchu, appblock, oazuke, todoist, ticktick, structured, microsoft-to-do, google-tasks, tiimo, lifebear, jorte, keizoku-suru-gijutsu, minchalle, my-routine, thedaybefore, ato-nannichi, koishite, cajico, petnote-plus, pet-techo, dokonoko, ilovepdf, smallpdf, kantan-douga-asshuku, the-unarchiver, clipy, copipe-cho, clibor, aloha-browser, sleipnir, firefox-focus, duckduckgo, moneyforward-me, zaim, moneytree, walica, paypay-warikan, recopay, iphone-measure-app, madori-touch, magicplan, block-blast, mainichi-noutore, peak, lumosity. Tier 3 complete; what was left out and why: see the research file |
-| Tier 4 pages | written (Sonnet, two to five posts per writer) and reviewed by separate agents on another model, 2026-12-24, no native review yet: journal hub and 61 posts in batches 1 to 4 (15, 22, 12, 12), 49 of them Japan-only. More batches follow |
+| Tier 4 pages | written (Sonnet, two to five posts per writer) and reviewed by separate agents on another model, 2026-12-24, no native review yet: journal hub and 77 posts in batches 1 to 5 (15, 22, 12, 12, 16), 65 of them Japan-only. More batches follow |
 | Live | yes, `live: true` since 2026-12-24 (Tier 1; 81 indexable URLs, 99 with Tier 2, Goful's 3 pages unlisted) |
 | Native review | none (NATIVE REVIEWER: none). Every page is logged as "no native review yet" |
 | Build time | 219 s for the full site before Japanese (2026-12-24) |
@@ -440,6 +440,22 @@ Queries that moved to a post: `夜勤明け 過ごし方` (from for/shift-worker
 | journal/appliance-lifespan* | Whileback | `家電 寿命` | `家電 寿命 一覧`, `エアコン 寿命`, `冷蔵庫 寿命` |
 | journal/smoke-alarm-and-extinguisher-replacement* | Whileback | `火災報知器 交換` | `火災報知器 交換時期`, `火災報知器 交換 自分で`, `火災報知器 交換 しない と どうなる` |
 | journal/engine-oil-change-interval* | Whileback | `オイル交換 時期` | `オイル交換 時期 目安`, `オイル交換 何キロ`, `オイル交換 頻度 軽自動車` |
+| journal/public-holidays-2027* | Soon. | `祝日 2027` | `2027年 祝日一覧`, `2027年 連休`, `ゴールデンウィーク 2027` |
+| journal/common-test-2027* | Soon. | `共通テスト 2027` | `共通テスト 2027 日程`, `共通テスト 2027 時間割`, `共通テスト あと何日` |
+| journal/how-to-count-anniversaries* | Soon. | `記念日 数え方` | `付き合って100日`, `何日目 計算`, `記念日 数え方 1ヶ月` |
+| journal/wedding-anniversary-names* | Soon. | `結婚記念日 一覧` | `結婚記念日 一覧表`, `結婚記念日 何婚式`, `結婚記念日 名前 一覧` |
+| journal/baby-milestones-in-japan* | Soon. | `お宮参り いつ` | `お宮参り いつ 計算`, `お食い初め いつ`, `生後100日 計算` |
+| journal/moving-checklist* | Soon. | `引っ越し やることリスト` | `引っ越し やることリスト 手続き`, `引っ越し やることリスト 一人暮らし`, `引っ越し やることリスト 役所` |
+| journal/travel-packing-list* | Soon. | `旅行 持ち物リスト` | `国内旅行 持ち物`, `海外旅行 持ち物リスト`, `旅行 持ち物リスト 一泊二日` |
+| journal/car-inspection-dates* | Soon. | `車検 いつから` | `車検 いつから受けられる`, `車検 いつからいつまで`, `車検 いつから受けられる 軽自動車` |
+| journal/fridge-delivery-measurements* | Does It Fit? | `冷蔵庫 搬入` | `冷蔵庫 搬入経路`, `冷蔵庫 搬入幅 ギリギリ`, `冷蔵庫 搬入できない` |
+| journal/washing-machine-size-and-pan* | Does It Fit? | `洗濯機 サイズ` | `洗濯機 サイズ 測り方`, `洗濯機 防水パン サイズ`, `ドラム式洗濯機 サイズ` |
+| journal/sofa-delivery-measurements* | Does It Fit? | `ソファ 搬入` | `ソファ 搬入 75cm`, `ソファ 搬入経路`, `ソファ 搬入 計算` |
+| journal/door-corridor-and-elevator-widths* | Does It Fit? | `室内ドア 幅` | `室内ドア 幅 規格`, `室内ドア 幅 最小`, `廊下 幅` |
+| journal/bed-and-mattress-sizes* | Does It Fit? | `ベッド サイズ 一覧` | `マットレス サイズ`, `ベッド サイズ シングル`, `ベッド サイズ セミダブル` |
+| journal/futon-and-duvet-cover-sizes* | Does It Fit? | `布団 サイズ` | `布団 サイズ 一覧`, `布団 サイズ 規格`, `布団 サイズ シングルロング` |
+| journal/tv-sizes-and-viewing-distance* | Does It Fit? | `テレビ サイズ 一覧` | `テレビ サイズ インチ`, `テレビ サイズ表`, `テレビ サイズ 距離` |
+| journal/tatami-sizes* | Does It Fit? | `畳 サイズ` | `1畳 サイズ`, `6畳 サイズ`, `畳 平米 換算` |
 
 ## Content that needs care in Japan
 
