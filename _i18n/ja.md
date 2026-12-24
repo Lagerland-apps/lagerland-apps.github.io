@@ -13,7 +13,7 @@ Pages are written from the ENGLISH pages, never from another translation.
 | Tier 1 pages | written (Sonnet, one writer per app page) and reviewed by separate agents on another model 2026-12-24, no native review yet: home, apps hub, 26 app pages (Goful unlisted), 26 support pages, 26 privacy policies + Clippet terms, about, support hub, transparency (+ `_data/i18n_transparency/ja.yml`), llms.txt, llms-full.txt, 26 OG cards. Home, hub, about and every app page had a blind back-translation check |
 | Tier 2 pages | written (Sonnet, one writer per page) and reviewed by five separate agents on another model 2026-12-24, no native review yet: 6 guides, 5 local-only guides (iphone-screen-time-limits, shift-calendar-apps, iphone-countdown-widget, one-time-purchase-iphone-apps, bill-splitting-apps), 5 audience pages (for/indie-ios-developers included: Japan is the only language that has it), both hubs, 16 llms.txt lines. Tier 2 complete |
 | Tier 3 pages | written (Sonnet, three to five pages per writer) and reviewed by separate agents on another model 2026-12-24, no native review yet: hub and 151 comparisons in batches 1 to 4 (22, 27, 41, 61), incl. 71 Japan-only: shoko, minna-no-tsumeshogi, hyakutan-shogi, kento-shogi, kifumi-ai, duolingo-chess, minna-no-chess, age-of-history, stresswatch, sleep-cycle, jukusui-alarm, sleep-meister, stress-scan, otterlife, ringconn, supershift, nasukare, shift-work-calendar, shifter, kintore-memo, burnfit, gymwork, nike-training-club, smayame, blockin, sutarokku, shuchu, appblock, oazuke, todoist, ticktick, structured, microsoft-to-do, google-tasks, tiimo, lifebear, jorte, keizoku-suru-gijutsu, minchalle, my-routine, thedaybefore, ato-nannichi, koishite, cajico, petnote-plus, pet-techo, dokonoko, ilovepdf, smallpdf, kantan-douga-asshuku, the-unarchiver, clipy, copipe-cho, clibor, aloha-browser, sleipnir, firefox-focus, duckduckgo, moneyforward-me, zaim, moneytree, walica, paypay-warikan, recopay, iphone-measure-app, madori-touch, magicplan, block-blast, mainichi-noutore, peak, lumosity. Tier 3 complete; what was left out and why: see the research file |
-| Tier 4 pages | written (Sonnet, two to five posts per writer) and reviewed by separate agents on another model, 2026-12-24, no native review yet: journal hub and 126 posts in batches 1 to 8 (15, 22, 12, 12, 16, 14, 15, 20), 104 of them Japan-only. More batches follow |
+| Tier 4 pages | written (Sonnet, two to five posts per writer) and reviewed by separate agents on another model, 2026-12-24, no native review yet: journal hub and 139 posts in batches 1 to 9 (15, 22, 12, 12, 16, 14, 15, 20, 13), 115 of them Japan-only. More batches follow |
 | Live | yes, `live: true` since 2026-12-24 (Tier 1; 81 indexable URLs, 99 with Tier 2, Goful's 3 pages unlisted) |
 | Native review | none (NATIVE REVIEWER: none). Every page is logged as "no native review yet" |
 | Build time | 219 s for the full site before Japanese (2026-12-24) |
@@ -505,6 +505,19 @@ Queries that moved to a post: `夜勤明け 過ごし方` (from for/shift-worker
 | journal/garbled-zip-file-names* | MediaKit | `zip 文字化け mac` | `mac zip windows 文字化け`, `mac zip 解凍 文字化け`, `mac で作成した zip 文字化け` |
 | journal/open-rar-files* | MediaKit | `rar 解凍 mac` | `rar 解凍 mac フリー`, `rar 解凍 mac コマンド`, `rar 解凍 iphone` |
 | journal/universal-clipboard* | Clippet | `ユニバーサルクリップボード` | `ユニバーサルクリップボード できない`, `ユニバーサルクリップボード 設定`, `iphone mac コピペ` |
+| journal/reading-a-shogi-engine-evaluation | Shogiful | `将棋 評価値` | `将棋 評価値 目安`, `将棋 評価値 勝率`, `将棋 評価値 見方` |
+| journal/shogi-openings-for-beginners | Shogiful | `将棋 戦法 初心者` | `将棋 戦法 初心者 おすすめ`, `将棋 戦法 種類`, `居飛車 振り飛車` |
+| journal/shogi-rules* | Shogiful | `将棋 ルール` | `将棋 ルール 簡単`, `将棋 ルール 初心者`, `将棋 ルール 子供向け` |
+| journal/shogi-castles* | Shogiful | `将棋 囲い` | `将棋 囲い 一覧`, `将棋 囲い 初心者`, `美濃囲い 手順` |
+| journal/shogi-fouls* | Shogiful | `将棋 反則` | `将棋 反則 一覧`, `将棋 反則負け`, `二歩とは` |
+| journal/repetition-and-entering-king* | Shogiful | `千日手` | `千日手とは`, `千日手 わざと`, `千日手 ルール` |
+| journal/shogi-tesuji* | Shogiful | `将棋 手筋` | `将棋 手筋 一覧`, `将棋 手筋 基本`, `将棋 手筋 覚え 方` |
+| journal/how-to-solve-tsume-shogi* | Shogiful | `詰将棋 解き方` | `詰将棋 解き方 コツ`, `詰将棋 3手詰め`, `詰将棋 1手詰め` |
+| journal/shogi-handicap-games* | Shogiful | `将棋 駒落ち` | `将棋 駒落ち 目安`, `将棋 駒落ち 種類`, `将棋 駒落ち 棋力 差` |
+| journal/shogi-time-controls* | Shogiful | `将棋 持ち時間` | `将棋 持ち時間 一覧`, `将棋 持ち時間 ルール`, `将棋 持ち時間 なくなったら` |
+| journal/how-to-improve-at-shogi* | Shogiful | `将棋 上達法` | `将棋 上達法 初心者`, `将棋 上達法 初段`, `将棋 勝てない` |
+| journal/climbing-silver* | Shogiful | `棒銀` | `棒銀 攻め方`, `棒銀 受け方`, `棒銀対策` |
+| journal/fourth-file-rook* | Shogiful | `四間飛車` | `四間飛車 定跡`, `四間飛車 攻め方`, `四間飛車 対策` |
 
 ## Content that needs care in Japan
 

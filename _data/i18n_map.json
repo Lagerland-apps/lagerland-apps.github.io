@@ -2327,6 +2327,10 @@
     "pt": "/pt/journal/puzzle-games-without-ads-or-lives/",
     "pt-br": "/pt-br/journal/puzzle-games-without-ads-or-lives/"
   },
+  "/journal/reading-a-shogi-engine-evaluation/": {
+    "en": "/journal/reading-a-shogi-engine-evaluation/",
+    "ja": "/ja/journal/reading-a-shogi-engine-evaluation/"
+  },
   "/journal/resolutions-and-the-fitness-app-trap/": {
     "de": "/de/journal/resolutions-and-the-fitness-app-trap/",
     "en": "/journal/resolutions-and-the-fitness-app-trap/",
@@ -2351,7 +2355,8 @@
   },
   "/journal/shogi-openings-for-beginners/": {
     "de": "/de/journal/shogi-openings-for-beginners/",
-    "en": "/journal/shogi-openings-for-beginners/"
+    "en": "/journal/shogi-openings-for-beginners/",
+    "ja": "/ja/journal/shogi-openings-for-beginners/"
   },
   "/journal/unlock-cost-outside-the-app/": {
     "en": "/journal/unlock-cost-outside-the-app/",
