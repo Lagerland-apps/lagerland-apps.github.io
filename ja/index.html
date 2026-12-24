@@ -318,10 +318,10 @@ last_updated: 2026-12-24
 
 <!-- ============================
      COMPARED-TO: surface /alternatives/ pages from the home page
-     (Japanese comparisons do not exist yet: the count is the English one and the links fall back to English)
+     (the count is the number of Japanese comparisons; a comparison without a translation falls back to English)
      ============================ -->
 <section class="section reveal" aria-labelledby="compare-title">
-  {%- assign comparison_count = site.pages | where: "lang", "en" | where_exp: "p", "p.url contains '/alternatives/'" | size | minus: 1 -%}
+  {%- assign comparison_count = site.pages | where: "lang", "ja" | where_exp: "p", "p.url contains '/alternatives/'" | size | minus: 1 -%}
   <h2 class="h2" id="compare-title">よく知られたアプリとの比較</h2>
   <p class="lead">乗り換える人の多いアプリと並べて比べた記事が{{ comparison_count }}本あります。相手のアプリのほうが向いている場合も、そう書いています。ここで紹介するのは4本で、残りは比較ページで読めます。</p>
   <div class="pairs stagger">

@@ -209,8 +209,8 @@ founder:
     - "APIキーはiPhoneのキーチェーンに保管し、リクエストはHTTPSでAppleに直接送信"
     - "運営費はアプリの売上でまかない、広告も投資家もなし"
   external_link:
-    href: "/alternatives/"
-    label: "AppMeta PulseとAppStats、App Sales、Appfiguresの比較を見る（英語）"
+    href: "/ja/alternatives/"
+    label: "Lagerland Appsのアプリとほかのアプリの比較を見る"
 
 enrichment:
   use_cases:

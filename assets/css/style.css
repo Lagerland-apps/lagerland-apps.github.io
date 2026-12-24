@@ -2248,6 +2248,7 @@ span.lang-switch__item { font-weight: 700; border-left-color: var(--ink); }
 :lang(ja) .hero--leaflet h1 { font-size: clamp(1.75rem, 3.3vw, 2.9rem); max-width: 14em; }
 :lang(ja) .issue-selvedge h1 { font-size: clamp(1.75rem, 2.65vw, 2.4rem); max-width: none; }
 :lang(ja) .about-strip--split > .h2 { max-width: 14em; }
+:lang(ja) .card :is(h3, .card-title) { overflow-wrap: anywhere; } /* a phrase longer than a phone card breaks instead of stretching the grid */
 :lang(ja) .plan-price { white-space: normal; word-break: auto-phrase; }
 /* Table cells may break after any Japanese character, so narrow screens squeezed columns to one character per line: keep a readable width, the table scrolls */
 :lang(ja) :is(.compare-matrix, .compare-table) :is(th, td) { min-width: 7.5em; word-break: auto-phrase; }

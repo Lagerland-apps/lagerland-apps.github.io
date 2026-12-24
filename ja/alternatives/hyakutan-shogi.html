@@ -1,0 +1,206 @@
+---
+layout: default
+local_only: true
+permalink: /ja/alternatives/hyakutan-shogi/
+title: "百鍛将棋のレベルと、勝てないときの見直し方"
+quick_answer: "百鍛将棋のレベルは、ルールを覚えたての人向けのAIから上級者向けのAIまで幅があり、駒落ちと組み合わせて対局の条件を変えられます。段級位との対応は、App Storeの説明では示されていません。負けた対局は、感想戦機能で途中から指し直せます。どの手が悪かったのかを言葉で知りたいなら、当スタジオのShogifulで棋譜を解析できます。オンライン対戦や3,000問以上の詰将棋を求めるなら、百鍛将棋が向いています。"
+seo:
+  title: "百鍛将棋のレベルに勝てないときの見直し方｜Shogiful"
+  description: "百鍛将棋のレベルと駒落ち、感想戦、3,000問以上の詰将棋、課金と解約の方法を整理。悪手を一手ずつ解説するShogifulで敗因を調べる方法も紹介します。"
+  keywords:
+    - "百鍛将棋 レベル"
+    - "百鍛将棋 レベル4 勝てない"
+    - "百鍛将棋 課金"
+    - "百鍛将棋 解約"
+    - "百鍛将棋 無料"
+    - "百鍛将棋 5手詰め"
+    - "百鍛将棋アプリ"
+last_updated: 2026-12-24
+---
+{%- include t.html -%}
+{%- assign app = site.apps | where: "slug", "shogiful" | first -%}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "{{ site.url }}/ja/alternatives/hyakutan-shogi/#webpage",
+  "url": "{{ site.url }}/ja/alternatives/hyakutan-shogi/",
+  "name": {{ page.seo.title | jsonify }},
+  "description": {{ page.seo.description | jsonify }},
+  "isPartOf": { "@id": "{{ site.url }}/ja/#website" },
+  "about": { "@id": "{{ site.url }}/#organization" },
+  "inLanguage": "ja",
+  "breadcrumb": {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Lagerland Apps", "item": "{{ site.url }}/ja/" },
+      { "@type": "ListItem", "position": 2, "name": "比較", "item": "{{ site.url }}/ja/alternatives/" },
+      { "@type": "ListItem", "position": 3, "name": "百鍛将棋との比較", "item": "{{ site.url }}/ja/alternatives/hyakutan-shogi/" }
+    ]
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "ja",
+  "mainEntity": [
+    { "@type": "Question", "name": "百鍛将棋のレベルは何級、何段くらいですか？", "acceptedAnswer": { "@type": "Answer", "text": "レベルと段級位の対応は示されていません。わかるのは、ルールを覚えたての人向けから上級者向けまで幅があることです。Shogifulでは、12問の棋力診断を受けると15級から五段までの段級位が出ます（アプリ内の目安です）。" } },
+    { "@type": "Question", "name": "百鍛将棋で同じレベルに勝てないときは？", "acceptedAnswer": { "@type": "Answer", "text": "駒を落としてもらうか、感想戦で負けた対局の分かれ目から指し直します。分かれ目がどの手かわからないときは、棋譜をKIFで書き出してShogifulに取り込むと、悪手と最善手を確かめられます。無料版の解析は1日2局までです。" } },
+    { "@type": "Question", "name": "百鍛将棋の3手詰めや5手詰めの答えは見られますか？", "acceptedAnswer": { "@type": "Answer", "text": "「毎日詰将棋」なら、解けなくても1分で答えを確認できます。手数は1手、3手、5手詰から選べます。" } },
+    { "@type": "Question", "name": "百鍛将棋の課金には何がありますか？", "acceptedAnswer": { "@type": "Answer", "text": "プレミアム会員（¥500）、待った無制限パス（¥300）、小判のパック（¥160から）などです。ダウンロードは無料です。プレミアム会員は1か月ごとに自動で更新されます。" } },
+    { "@type": "Question", "name": "百鍛将棋のプレミアム会員を解約するには？", "acceptedAnswer": { "@type": "Answer", "text": "App Storeで登録した分は、「設定」＞自分の名前＞「サブスクリプション」から解約します。百鍛将棋のアプリ内では手続きできません。次の更新を止めるには、会員期間が終わる24時間以上前に済ませます。詳しい手順はサポートページにあります。" } }
+  ]
+}
+</script>
+
+<section class="hero hero--home">
+  <div class="hero-left reveal">
+    <p class="overline">レベルと駒落ち・感想戦・課金と解約</p>
+    <h1 class="h1">百鍛将棋のレベルに<br><span class="gradient-text">勝てなくなったら</span></h1>
+    <p class="lead">百鍛将棋は、AIとの対局、詰将棋、オンライン対戦が1本に入った将棋アプリです。同じレベルで負けが続くときにできることと、課金や解約の方法をまとめました。</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="{% include l.html url="/apps/shogiful/" %}"{% if l_en %} hreflang="en"{% endif %}>Shogifulを見る{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+      <a class="btn btn-secondary" href="#compare">違いを見る</a>
+    </div>
+  </div>
+</section>
+
+{% include quick-answer.html %}
+
+<section id="compare" class="section reveal">
+  <h2 class="h2">負けが続くときにできること</h2>
+  <p class="lead">百鍛将棋の機能は、App Storeの説明と購入欄をもとにしています。</p>
+  <div class="grid grid-2 stagger">
+    <div class="card">
+      <div class="card-title">負けた対局の振り返り</div>
+      <div class="card-text"><strong>Shogiful：</strong>終局後に、やねうら王が一手ずつ評価します。悪手には最善手と、歩に換算した損失、上達のヒントが付きます。<br><br><strong>百鍛将棋：</strong>感想戦機能で、終わった対局の好きな手に戻り、そこからCPUと指し直せます。オンライン対局のあとにも使えます。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">駒落ち</div>
+      <div class="card-text"><strong>Shogiful：</strong>香落ちから八枚落ちまで8種類の手合割で、40本のシナリオがあります。詰みや駒得などの目標も付いています。<br><br><strong>百鍛将棋：</strong>AIのレベルと駒落ちを組み合わせて、対局の条件を決めます。先手になるのは、駒を落とす上手です。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">詰将棋</div>
+      <div class="card-text"><strong>Shogiful：</strong>1手詰から9手詰まで501問です。5手詰までの381問は無料、7手詰と9手詰はプレミアムです。<br><br><strong>百鍛将棋：</strong>3,000問以上あります。「毎日詰将棋」では、1手、3手、5手詰から手数を選び、少しずつ難しくなる10問を解きます。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">棋譜の保存</div>
+      <div class="card-text"><strong>Shogiful：</strong>KIFの取り込みと書き出しができます。ほかのアプリで指した対局も検討できます。<br><br><strong>百鍛将棋：</strong>KIFとCSAで書き出せます。オンライン対戦の棋譜には、盤面ごとにコメントを書いた付箋を残せます。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">人との対局</div>
+      <div class="card-text"><strong>Shogiful：</strong>対局相手はすべてコンピュータです。<br><br><strong>百鍛将棋：</strong>オンライン対戦では、自動マッチングで同じくらいの強さの人と指せます。1台を将棋盤の代わりにして、2人で指すこともできます。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">料金</div>
+      <div class="card-text"><strong>Shogiful：</strong>ダウンロードは無料です。プレミアムは月額{P_MONTHLY@shogiful}か年額{P_YEARLY@shogiful}（どちらも{TRIAL@shogiful}付き）、または{P_LIFETIME@shogiful}の買い切りです。<br><br><strong>百鍛将棋：</strong>ダウンロードは無料です。アプリ内購入には、プレミアム会員¥500、待った無制限パス¥300、小判のパックなどがあります。</div>
+    </div>
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">対局、詰将棋、棋譜の比較</h2>
+  <p class="lead">負けたあとの見直しと、練習の量に関わる項目です。</p>
+  <div class="card" style="overflow-x:auto;padding:0;">
+    <table class="compare-matrix" style="width:100%;border-collapse:collapse;font-size:var(--text-sm);">
+      <thead>
+        <tr style="text-align:left;">
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">機能</th>
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">Shogiful</th>
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">百鍛将棋</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>相手の強さ</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">8段階40人</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">初心者から上級者向け</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>駒落ち</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">40シナリオ</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">AIのレベルと組み合わせ</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>対局のあと</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">悪手ごとの解説</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">途中から指し直す感想戦</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>詰将棋</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">501問（無料は381問）</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">3,000問以上</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>棋譜</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">KIFの読み書き</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">KIF・CSAの書き出し</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>オンライン対戦</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">なし</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">あり</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>広告とトラッキング</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">なし</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">どちらも申告あり</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>対応端末</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">iPhone・iPad・Mac</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">iPhone・iPad</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);"><strong>向いている人</strong></td><td style="padding:var(--s-3) var(--s-4);">負けた原因を知りたい人</td><td style="padding:var(--s-3) var(--s-4);">人とも指したい人</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="testimonials-footnote" style="margin-top:var(--s-3);">価格と評価は日本のApp Storeの掲載内容です（2026年12月24日に確認）。評価は5点満点中3.6（3,464件）。価格と機能は変わることがあります。</p>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">百鍛将棋を続けるか、Shogifulを足すか</h2>
+  <div class="grid grid-2 stagger">
+    <div class="card">
+      <div class="card-title">Shogifulが向いている人</div>
+      <ul class="bullets">
+        <li>勝てない原因を一手ごとに知りたい人</li>
+        <li>通信のない場所でも解析したい人</li>
+        <li>自分の弱点に合う問題を解きたい人</li>
+        <li>広告のない画面で練習したい人</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="card-title">百鍛将棋が向いている人</div>
+      <ul class="bullets">
+        <li>オンラインで人と指したい人</li>
+        <li>3,000問以上の詰将棋を解きたい人</li>
+        <li>1台の端末を囲んで2人で指したい人</li>
+        <li>駒の動きやルールから覚えたい人</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+{% if app %}
+<section class="section reveal">
+  <h2 class="h2">Shogifulについて</h2>
+  <div class="grid grid-2 stagger">
+    {% include app-card.html app=app %}
+  </div>
+</section>
+{% endif %}
+
+<section id="faq" class="section reveal">
+  <div class="section-center"><p class="overline">質問</p><h2 class="h2">よくある質問</h2></div>
+  <div class="faq">
+    <details class="faq-item" open><summary>百鍛将棋のレベルは何級、何段くらいですか？</summary><div class="faq-a">レベルと段級位の対応は示されていません。わかるのは、ルールを覚えたての人向けから上級者向けまで幅があることです。Shogifulでは、12問の棋力診断を受けると15級から五段までの段級位が出ます（アプリ内の目安です）。</div></details>
+    <details class="faq-item"><summary>百鍛将棋で同じレベルに勝てないときは？</summary><div class="faq-a">駒を落としてもらうか、感想戦で負けた対局の分かれ目から指し直します。分かれ目がどの手かわからないときは、棋譜をKIFで書き出して<a href="{% include l.html url="/apps/shogiful/" %}"{% if l_en %} hreflang="en"{% endif %}>Shogiful{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>に取り込むと、悪手と最善手を確かめられます。無料版の解析は1日2局までです。</div></details>
+    <details class="faq-item"><summary>百鍛将棋の3手詰めや5手詰めの答えは見られますか？</summary><div class="faq-a">「毎日詰将棋」なら、解けなくても1分で答えを確認できます。手数は1手、3手、5手詰から選べます。</div></details>
+    <details class="faq-item"><summary>百鍛将棋の課金には何がありますか？</summary><div class="faq-a">プレミアム会員（¥500）、待った無制限パス（¥300）、小判のパック（¥160から）などです。ダウンロードは無料です。プレミアム会員は1か月ごとに自動で更新されます。</div></details>
+    <details class="faq-item"><summary>百鍛将棋のプレミアム会員を解約するには？</summary><div class="faq-a">App Storeで登録した分は、「設定」＞自分の名前＞「サブスクリプション」から解約します。百鍛将棋のアプリ内では手続きできません。次の更新を止めるには、会員期間が終わる24時間以上前に済ませます。詳しい手順は<a href="{% include l.html url="/support/" %}"{% if l_en %} hreflang="en"{% endif %}>サポートページ{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>にあります。</div></details>
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">ほかの将棋アプリとの比較</h2>
+  <p class="lead">棋譜を解析するサービスや、人と指すアプリを選ぶときの参考になります。</p>
+  <div class="grid grid-3 stagger">
+    <a class="card" href="/ja/alternatives/kento-shogi/">
+      <div class="card-title">将棋研究盤KENTOの使い方と棋譜の読み込み</div>
+      <div class="card-text">ブラウザで局面を研究するならKENTO。Shogifulはオフラインで棋譜を解析し、悪手の解説から弱点の練習まで続けられます。</div>
+    </a>
+    <a class="card" href="/ja/alternatives/kifumi-ai/">
+      <div class="card-title">きふみAIの料金と無料で使える範囲</div>
+      <div class="card-text">どちらもやねうら王で棋譜を解析します。きふみAIには局面研究と詰み検索、Shogifulには対局と弱点の練習があります。</div>
+    </a>
+    <a class="card" href="/ja/alternatives/shogi-wars/">
+      <div class="card-title">将棋ウォーズの代わりになる練習アプリ</div>
+      <div class="card-text">Shogifulは、指した将棋の解析と弱点の練習を一人で進めるアプリです。人と指して段級位を競うなら将棋ウォーズが向いています。</div>
+    </a>
+  </div>
+  <div class="actions" style="margin-top:var(--s-4);justify-content:center;">
+    <a class="btn btn-secondary" href="{% include l.html url="/alternatives/" %}"{% if l_en %} hreflang="en"{% endif %}>{{ t.alt_all_comparisons }}{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>
+
+<section class="cta-section reveal">
+  <p class="overline">使ってみる</p>
+  <h2 class="h2">負けた一局から弱点を見つける</h2>
+  <p class="lead">ダウンロードは無料で、解析は1日2局まで試せます。ほかの候補は<a href="{% include l.html url="/guides/best-shogi-apps-iphone/" %}"{% if l_en %} hreflang="en"{% endif %}>将棋アプリのおすすめガイド{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>で比べられます。</p>
+  <div class="actions">
+    <a class="btn btn-primary" href="{% include l.html url="/apps/shogiful/" %}"{% if l_en %} hreflang="en"{% endif %}>Shogifulを詳しく見る{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>

@@ -18,6 +18,7 @@
     "es-mx": "/es-mx/alternatives/",
     "fr": "/fr/alternatives/",
     "it": "/it/alternatives/",
+    "ja": "/ja/alternatives/",
     "nl": "/nl/alternatives/",
     "pt": "/pt/alternatives/",
     "pt-br": "/pt-br/alternatives/"
@@ -25,6 +26,10 @@
   "/alternatives/11pets/": {
     "en": "/alternatives/11pets/",
     "es-mx": "/es-mx/alternatives/11pets/"
+  },
+  "/alternatives/81dojo/": {
+    "en": "/alternatives/81dojo/",
+    "ja": "/ja/alternatives/81dojo/"
   },
   "/alternatives/alpha-progression/": {
     "de": "/de/alternatives/alpha-progression/",
@@ -118,6 +123,7 @@
     "es-mx": "/es-mx/alternatives/chess-com/",
     "fr": "/fr/alternatives/chess-com/",
     "it": "/it/alternatives/chess-com/",
+    "ja": "/ja/alternatives/chess-com/",
     "nl": "/nl/alternatives/chess-com/",
     "pt": "/pt/alternatives/chess-com/",
     "pt-br": "/pt-br/alternatives/chess-com/"
@@ -128,6 +134,7 @@
     "es": "/es/alternatives/chessable/",
     "es-mx": "/es-mx/alternatives/chessable/",
     "fr": "/fr/alternatives/chessable/",
+    "ja": "/ja/alternatives/chessable/",
     "nl": "/nl/alternatives/chessable/",
     "pt": "/pt/alternatives/chessable/",
     "pt-br": "/pt-br/alternatives/chessable/"
@@ -141,6 +148,10 @@
     "en": "/alternatives/chessly/",
     "es-mx": "/es-mx/alternatives/chessly/"
   },
+  "/alternatives/chinese-chess-best-xiangqi/": {
+    "en": "/alternatives/chinese-chess-best-xiangqi/",
+    "ja": "/ja/alternatives/chinese-chess-best-xiangqi/"
+  },
   "/alternatives/civil-war-1863/": {
     "de": "/de/alternatives/civil-war-1863/",
     "en": "/alternatives/civil-war-1863/",
@@ -148,6 +159,7 @@
     "es-mx": "/es-mx/alternatives/civil-war-1863/",
     "fr": "/fr/alternatives/civil-war-1863/",
     "it": "/it/alternatives/civil-war-1863/",
+    "ja": "/ja/alternatives/civil-war-1863/",
     "nl": "/nl/alternatives/civil-war-1863/",
     "pt": "/pt/alternatives/civil-war-1863/",
     "pt-br": "/pt-br/alternatives/civil-war-1863/"
@@ -350,6 +362,10 @@
     "pt": "/pt/alternatives/kami-2/",
     "pt-br": "/pt-br/alternatives/kami-2/"
   },
+  "/alternatives/kanazawa-shogi/": {
+    "en": "/alternatives/kanazawa-shogi/",
+    "ja": "/ja/alternatives/kanazawa-shogi/"
+  },
   "/alternatives/kiwix/": {
     "en": "/alternatives/kiwix/",
     "es": "/es/alternatives/kiwix/",
@@ -384,9 +400,14 @@
     "es-mx": "/es-mx/alternatives/lichess/",
     "fr": "/fr/alternatives/lichess/",
     "it": "/it/alternatives/lichess/",
+    "ja": "/ja/alternatives/lichess/",
     "nl": "/nl/alternatives/lichess/",
     "pt": "/pt/alternatives/lichess/",
     "pt-br": "/pt-br/alternatives/lichess/"
+  },
+  "/alternatives/lishogi/": {
+    "en": "/alternatives/lishogi/",
+    "ja": "/ja/alternatives/lishogi/"
   },
   "/alternatives/maccy/": {
     "de": "/de/alternatives/maccy/",
@@ -487,6 +508,10 @@
     "pt": "/pt/alternatives/pdf-expert/",
     "pt-br": "/pt-br/alternatives/pdf-expert/"
   },
+  "/alternatives/piyoshogi/": {
+    "en": "/alternatives/piyoshogi/",
+    "ja": "/ja/alternatives/piyoshogi/"
+  },
   "/alternatives/polytopia/": {
     "de": "/de/alternatives/polytopia/",
     "en": "/alternatives/polytopia/",
@@ -494,6 +519,7 @@
     "es-mx": "/es-mx/alternatives/polytopia/",
     "fr": "/fr/alternatives/polytopia/",
     "it": "/it/alternatives/polytopia/",
+    "ja": "/ja/alternatives/polytopia/",
     "nl": "/nl/alternatives/polytopia/",
     "pt": "/pt/alternatives/polytopia/",
     "pt-br": "/pt-br/alternatives/polytopia/"
@@ -539,6 +565,7 @@
     "es": "/es/alternatives/risk-global-domination/",
     "es-mx": "/es-mx/alternatives/risk-global-domination/",
     "fr": "/fr/alternatives/risk-global-domination/",
+    "ja": "/ja/alternatives/risk-global-domination/",
     "nl": "/nl/alternatives/risk-global-domination/",
     "pt": "/pt/alternatives/risk-global-domination/",
     "pt-br": "/pt-br/alternatives/risk-global-domination/"
@@ -573,6 +600,14 @@
     "nl": "/nl/alternatives/settle-up/",
     "pt": "/pt/alternatives/settle-up/",
     "pt-br": "/pt-br/alternatives/settle-up/"
+  },
+  "/alternatives/shogi-quest/": {
+    "en": "/alternatives/shogi-quest/",
+    "ja": "/ja/alternatives/shogi-quest/"
+  },
+  "/alternatives/shogi-wars/": {
+    "en": "/alternatives/shogi-wars/",
+    "ja": "/ja/alternatives/shogi-wars/"
   },
   "/alternatives/splitwise/": {
     "de": "/de/alternatives/splitwise/",
@@ -690,6 +725,7 @@
     "es-mx": "/es-mx/alternatives/war-and-peace-civil-war/",
     "fr": "/fr/alternatives/war-and-peace-civil-war/",
     "it": "/it/alternatives/war-and-peace-civil-war/",
+    "ja": "/ja/alternatives/war-and-peace-civil-war/",
     "nl": "/nl/alternatives/war-and-peace-civil-war/",
     "pt": "/pt/alternatives/war-and-peace-civil-war/",
     "pt-br": "/pt-br/alternatives/war-and-peace-civil-war/"

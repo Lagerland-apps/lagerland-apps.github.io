@@ -1,0 +1,208 @@
+---
+layout: default
+local_only: true
+permalink: /ja/alternatives/shoko/
+title: "将皇の強さの選び方と、強すぎるときの「入門編」"
+quick_answer: "将皇の強さは、対局を始めるときに手番や手合と一緒に選べます。それでも強すぎると感じる人には、ハンデ付きの対局から始まる別アプリ「将皇（入門編）」があります。どちらもダウンロードは無料です。負けた将棋を見直したいなら、当スタジオのShogifulが使えます。入門から達人まで40人の相手と指せて、対局後はやねうら王がデバイス上で全手を調べ、悪手を一つずつ解説します。毎日更新される問題を解きながら気楽に指すなら、将皇で足ります。"
+seo:
+  title: "将皇が強すぎる？強さの選び方と入門編｜Shogiful"
+  description: "将皇の強さは対局を始めるときに選べます。難しいと感じる人向けの入門編、毎日更新の実戦詰将棋、広告の有無、悪手を解説するShogifulとの違いをまとめました。"
+  keywords:
+    - "将皇 強さ"
+    - "将皇 強すぎ"
+    - "将皇 無料"
+    - "将皇 レベル"
+    - "将皇 アプリ"
+    - "将皇 将棋"
+    - "将皇"
+last_updated: 2026-12-24
+---
+{%- include t.html -%}
+{%- assign app = site.apps | where: "slug", "shogiful" | first -%}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "{{ site.url }}/ja/alternatives/shoko/#webpage",
+  "url": "{{ site.url }}/ja/alternatives/shoko/",
+  "name": {{ page.seo.title | jsonify }},
+  "description": {{ page.seo.description | jsonify }},
+  "isPartOf": { "@id": "{{ site.url }}/ja/#website" },
+  "about": { "@id": "{{ site.url }}/#organization" },
+  "inLanguage": "ja",
+  "breadcrumb": {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Lagerland Apps", "item": "{{ site.url }}/ja/" },
+      { "@type": "ListItem", "position": 2, "name": "比較", "item": "{{ site.url }}/ja/alternatives/" },
+      { "@type": "ListItem", "position": 3, "name": "将皇との比較", "item": "{{ site.url }}/ja/alternatives/shoko/" }
+    ]
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "ja",
+  "mainEntity": [
+    { "@type": "Question", "name": "将皇の強さはどのくらいですか？", "acceptedAnswer": { "@type": "Answer", "text": "コンピュータの強さは対局ごとに選ぶので、一定ではありません。レベルごとの段級位の目安は、App Storeの説明には書かれていません。強すぎると感じた人には、開発者が「将皇（入門編）」をすすめています。" } },
+    { "@type": "Question", "name": "将皇と入門編は何が違いますか？", "acceptedAnswer": { "@type": "Answer", "text": "入門編は、将皇を難しく感じた人に向けた別のアプリです。ルールと基本の攻め方、守り方の解説、ハンデ付きの実戦練習、手筋と詰将棋の問題集が入っています。問題集の実戦詰将棋は、将皇で過去に出た問題から正解率の高いものを選んでいます。" } },
+    { "@type": "Question", "name": "将皇は無料で使えますか？", "acceptedAnswer": { "@type": "Answer", "text": "無料でダウンロードでき、入門編も同じです。どちらのストアページにもアプリ内購入の表示はなく、プライバシー欄には第三者広告の項目があります。" } },
+    { "@type": "Question", "name": "Shogifulも無料で指せますか？", "acceptedAnswer": { "@type": "Answer", "text": "指せます。勝つと解放される40人の相手とは、無料版でも何局でも対局できます。1日の上限があるのは、棋譜解析（2局）、練習問題（3問）、コーチのヒント（2回）です。" } },
+    { "@type": "Question", "name": "将皇のほかに、コンピュータと指せる将棋アプリはありますか？", "acceptedAnswer": { "@type": "Answer", "text": "百鍛将棋やぴよ将棋があります。人と指すアプリも含めた選び方は、将棋アプリのおすすめガイドにまとめました。" } }
+  ]
+}
+</script>
+
+<section class="hero hero--home">
+  <div class="hero-left reveal">
+    <p class="overline">将皇は無料・入門編あり・対局後の検討</p>
+    <h1 class="h1">将皇の強さは選べる<br><span class="gradient-text">勝てないときの次の一手</span></h1>
+    <p class="lead">将皇は、コンピュータを相手に指す無料の将棋アプリです。強さの選び方、入門編、毎日の問題を確かめたうえで、負けた将棋を見直せるShogifulと比べます。</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="{% include l.html url="/apps/shogiful/" %}"{% if l_en %} hreflang="en"{% endif %}>Shogifulを見る{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+      <a class="btn btn-secondary" href="#compare">違いを見る</a>
+    </div>
+  </div>
+</section>
+
+{% include quick-answer.html %}
+
+<section id="compare" class="section reveal">
+  <h2 class="h2">強さ、問題、終盤の練習</h2>
+  <p class="lead">将皇と入門編の内容は、App Storeの説明からまとめました。</p>
+  <div class="grid grid-2 stagger">
+    <div class="card">
+      <div class="card-title">相手の強さ</div>
+      <div class="card-text"><strong>Shogiful：</strong>Koishi（小石）からMeijin（名人）まで、8段階40人の相手がいます。1人に2回勝つと次の相手が解放されます。<br><br><strong>将皇：</strong>手番、手合、コンピュータの強さを選んで対局を始めます。「待った」で2手戻すこともできます。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">強すぎると感じたら</div>
+      <div class="card-text"><strong>Shogiful：</strong>12問の棋力診断を受けると、レッスンと毎日のトレーニングのレベルが決まります。「基礎」コースのレッスンはすべて無料です。<br><br><strong>将皇：</strong>入門編の実戦練習は、ハンデ付きで始まります。ハンデは段階的に減り、最後は互角の条件で指します。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">詰将棋</div>
+      <div class="card-text"><strong>Shogiful：</strong>1手詰から9手詰まで501問あります。実際に詰む手なら、作意と違っていても正解です。<br><br><strong>将皇：</strong>「実戦詰将棋」は、難易度と出題日を選んで解きます。一般の詰将棋とはルールが違い、持ち駒が余る問題や、詰み手順が複数ある問題もあります。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">終盤の練習</div>
+      <div class="card-text"><strong>Shogiful：</strong>寄せトレーナーに、終盤の寄せ合い62問があります。攻める、受ける、駒を交換する、手を待つのどれが必要かを決めてから、指し手を選びます。<br><br><strong>将皇：</strong>「勝ち切れ将棋」では、プロの対局の投了図を引き継ぎ、有利な側を持って最後まで勝ち切ります。相手の強さも選べます。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">負けた将棋の見直し</div>
+      <div class="card-text"><strong>Shogiful：</strong>やねうら王が全手を調べ、悪手ごとにカードを作ります。カードには、指した手、最善手、上達のヒントが並びます。<br><br><strong>将皇：</strong>入門編に、将皇との対局の棋譜を使って1局を通して解説するモードがあります。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">料金と広告</div>
+      <div class="card-text"><strong>Shogiful：</strong>広告はありません。無料版は1日に解析2局、練習問題3問までです。プレミアムは月額{P_MONTHLY@shogiful}、年額{P_YEARLY@shogiful}、または{P_LIFETIME@shogiful}の買い切りです。<br><br><strong>将皇：</strong>将皇も入門編も、ダウンロードは無料です。プライバシー欄では、トラッキングと第三者広告へのデータ利用が申告されています。</div>
+    </div>
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">将皇とShogifulの違い</h2>
+  <p class="lead">将皇の列には、入門編の内容も入れています。</p>
+  <div class="card" style="overflow-x:auto;padding:0;">
+    <table class="compare-matrix" style="width:100%;border-collapse:collapse;font-size:var(--text-sm);">
+      <thead>
+        <tr style="text-align:left;">
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">機能</th>
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">Shogiful</th>
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">将皇</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>料金</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">無料（プレミアムあり）</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">無料</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>強さの選び方</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">40人に順に挑戦</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">対局開始時に選択</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>手合</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">駒落ちは専用の40シナリオ</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">対局開始時に選択</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>待った</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">なし</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">2手戻す</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>詰将棋</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">501問（無料は381問）</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">実戦詰将棋（毎日更新）</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>終盤の練習</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">寄せ合い62問</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">勝ち切れ将棋</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>入門向け</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">「基礎」コースと棋力診断</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">別アプリの入門編</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>対応端末</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">iPhone・iPad・Mac</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">iPhone・iPad</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>広告</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">なし</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">第三者広告の申告あり</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);"><strong>向いている人</strong></td><td style="padding:var(--s-3) var(--s-4);">悪手を直したい人</td><td style="padding:var(--s-3) var(--s-4);">無料で気楽に指したい人</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="testimonials-footnote" style="margin-top:var(--s-3);">価格と評価は日本のApp Storeの掲載内容です（2026年12月24日に確認）。評価は将皇が5点満点中4.3（172,489件）、入門編が5点満点中4.4（31,527件）です。価格と機能は変わることがあります。</p>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">将皇で指すか、Shogifulで見直すか</h2>
+  <div class="grid grid-2 stagger">
+    <div class="card">
+      <div class="card-title">Shogifulが向いている人</div>
+      <ul class="bullets">
+        <li>負けた将棋の悪手を言葉で知りたい人</li>
+        <li>弱点に合わせた練習を毎日続けたい人</li>
+        <li>広告のないアプリがよい人</li>
+        <li>Macでも指したい人</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="card-title">将皇が向いている人</div>
+      <ul class="bullets">
+        <li>料金をかけずにコンピュータと指したい人</li>
+        <li>対局ごとに手合や強さを変えたい人</li>
+        <li>「待った」を使いながら指したい人</li>
+        <li>毎日更新される問題を解きたい人</li>
+        <li>日本将棋連盟後援のアプリがよい人</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+{% if app %}
+<section class="section reveal">
+  <h2 class="h2">Shogifulについて</h2>
+  <div class="grid grid-2 stagger">
+    {% include app-card.html app=app %}
+  </div>
+</section>
+{% endif %}
+
+<section id="faq" class="section reveal">
+  <div class="section-center"><p class="overline">質問</p><h2 class="h2">よくある質問</h2></div>
+  <div class="faq">
+    <details class="faq-item" open><summary>将皇の強さはどのくらいですか？</summary><div class="faq-a">コンピュータの強さは対局ごとに選ぶので、一定ではありません。レベルごとの段級位の目安は、App Storeの説明には書かれていません。強すぎると感じた人には、開発者が「将皇（入門編）」をすすめています。</div></details>
+    <details class="faq-item"><summary>将皇と入門編は何が違いますか？</summary><div class="faq-a">入門編は、将皇を難しく感じた人に向けた別のアプリです。ルールと基本の攻め方、守り方の解説、ハンデ付きの実戦練習、手筋と詰将棋の問題集が入っています。問題集の実戦詰将棋は、将皇で過去に出た問題から正解率の高いものを選んでいます。</div></details>
+    <details class="faq-item"><summary>将皇は無料で使えますか？</summary><div class="faq-a">無料でダウンロードでき、入門編も同じです。どちらのストアページにもアプリ内購入の表示はなく、プライバシー欄には第三者広告の項目があります。</div></details>
+    <details class="faq-item"><summary>Shogifulも無料で指せますか？</summary><div class="faq-a">指せます。勝つと解放される40人の相手とは、無料版でも何局でも対局できます。1日の上限があるのは、棋譜解析（2局）、練習問題（3問）、コーチのヒント（2回）です。</div></details>
+    <details class="faq-item"><summary>将皇のほかに、コンピュータと指せる将棋アプリはありますか？</summary><div class="faq-a"><a href="/ja/alternatives/hyakutan-shogi/">百鍛将棋</a>やぴよ将棋があります。人と指すアプリも含めた選び方は、<a href="{% include l.html url="/guides/best-shogi-apps-iphone/" %}"{% if l_en %} hreflang="en"{% endif %}>将棋アプリのおすすめガイド{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>にまとめました。</div></details>
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">ほかの将棋アプリも比べる</h2>
+  <p class="lead">詰将棋だけを数多く解きたい人には、<a href="/ja/alternatives/minna-no-tsumeshogi/">みんなの詰将棋との比較</a>があります。</p>
+  <div class="grid grid-3 stagger">
+    <a class="card" href="/ja/alternatives/minna-no-tsumeshogi/">
+      <div class="card-title">みんなの詰将棋アプリの無料版とプレミアム会員の違い</div>
+      <div class="card-text">みんなの詰将棋は11手詰まで1,200問。Shogifulの詰将棋は501問ですが、対局と棋譜解析もできます。</div>
+    </a>
+    <a class="card" href="/ja/alternatives/hyakutan-shogi/">
+      <div class="card-title">百鍛将棋のレベルと、勝てないときの見直し方</div>
+      <div class="card-text">勝てない原因を一手ずつ解説するのがShogifulです。オンライン対戦と3,000問以上の詰将棋なら百鍛将棋が向いています。</div>
+    </a>
+    <a class="card" href="/ja/alternatives/kento-shogi/">
+      <div class="card-title">将棋研究盤KENTOの使い方と棋譜の読み込み</div>
+      <div class="card-text">ブラウザで局面を研究するならKENTO。Shogifulはオフラインで棋譜を解析し、悪手の解説から弱点の練習まで続けられます。</div>
+    </a>
+  </div>
+  <div class="actions" style="margin-top:var(--s-4);justify-content:center;">
+    <a class="btn btn-secondary" href="{% include l.html url="/alternatives/" %}"{% if l_en %} hreflang="en"{% endif %}>{{ t.alt_all_comparisons }}{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>
+
+<section class="cta-section reveal">
+  <p class="overline">使ってみる</p>
+  <h2 class="h2">指した一局を見直す</h2>
+  <p class="lead">ダウンロードは無料です。最初の相手Koishi（小石）は、初心者にやさしい強さです。</p>
+  <div class="actions">
+    <a class="btn btn-primary" href="{% include l.html url="/apps/shogiful/" %}"{% if l_en %} hreflang="en"{% endif %}>Shogifulを詳しく見る{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>

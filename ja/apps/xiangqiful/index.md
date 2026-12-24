@@ -191,7 +191,7 @@ example_insights:
 
 comparison_table:
   intro: "シャンチーに興味を持った人が、アプリを入れる前に気になる点を、1行に1つずつ並べました。Xiangqi.comは英語のオンライン対局サービス、PyChessは無料でオープンソースのWebサービス、Club Xiangqiは英語とベトナム語のオンラインクラブ、Chinese Chess - Best XiangQiはオフラインで対戦できる人気の無料アプリです。Xiangqifulは1人用の練習アプリです。内容は、各アプリの公開情報を2026年10月1日にまとめたものです。"
-  competitors: ["Xiangqiful", "Xiangqi.com", "PyChess", "Club Xiangqi", "Chinese Chess - Best XiangQi"]
+  competitors: ["Xiangqiful", "Xiangqi.com", "PyChess", "Club Xiangqi", "中国のチェス - 象棋（Best XiangQi）"]
   rows:
     - feature: "完全オフライン（通信不要）"
       values: ["可能。Pikafishがデバイス上で動作", "コンピュータ戦はオフライン可。オンライン機能は通信が必要", "不可。Webサービス", "不可。Webのクラブ", "可能"]

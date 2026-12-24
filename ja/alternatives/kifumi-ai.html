@@ -1,0 +1,212 @@
+---
+layout: default
+local_only: true
+permalink: /ja/alternatives/kifumi-ai/
+title: "きふみAIの料金と無料で使える範囲"
+quick_answer: "きふみAIの料金は、ダウンロードが無料、解析が回数無制限になるProが¥3,500の買い切りです。無料版でも、インストール直後の無料回数を使い切ったあと、毎日1局を解析できます。当スタジオのShogifulは、棋譜解析に加えて40人の相手との対局、詰将棋501問、弱点の練習ができ、無料版の解析は1日2局までです。ほかのアプリで指した将棋の解析が中心なら、きふみAIが向いています。"
+seo:
+  title: "きふみAIの料金と無料の範囲｜Shogiful"
+  description: "きふみAIのProは買い切りで、無料版でも毎日1局を解析できます。対応する棋譜形式、エンジン、Proだけの機能と、対局や練習もできるShogifulとの違いを紹介します。"
+  keywords:
+    - "きふみai 料金"
+    - "きふみai 使い方"
+    - "きふみai 無料"
+    - "きふみai 将棋ウォーズ"
+    - "きふみai 強さ"
+    - "きふみai 将棋"
+    - "きふみai"
+last_updated: 2026-12-24
+---
+{%- include t.html -%}
+{%- assign app = site.apps | where: "slug", "shogiful" | first -%}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "{{ site.url }}/ja/alternatives/kifumi-ai/#webpage",
+  "url": "{{ site.url }}/ja/alternatives/kifumi-ai/",
+  "name": {{ page.seo.title | jsonify }},
+  "description": {{ page.seo.description | jsonify }},
+  "isPartOf": { "@id": "{{ site.url }}/ja/#website" },
+  "about": { "@id": "{{ site.url }}/#organization" },
+  "inLanguage": "ja",
+  "breadcrumb": {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Lagerland Apps", "item": "{{ site.url }}/ja/" },
+      { "@type": "ListItem", "position": 2, "name": "比較", "item": "{{ site.url }}/ja/alternatives/" },
+      { "@type": "ListItem", "position": 3, "name": "きふみAIとの比較", "item": "{{ site.url }}/ja/alternatives/kifumi-ai/" }
+    ]
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "ja",
+  "mainEntity": [
+    { "@type": "Question", "name": "きふみAIの料金はいくらですか？", "acceptedAnswer": { "@type": "Answer", "text": "ダウンロードは無料で、Proは¥3,500です。Proは買い切りなので、一度購入すれば追加の支払いはありません。" } },
+    { "@type": "Question", "name": "きふみAIは無料でどこまで使えますか？", "acceptedAnswer": { "@type": "Answer", "text": "毎日1局の解析と、200件までの棋譜の保存ができます。インストール直後には、これとは別に無料回数が付きます。解析と研究の無制限利用、詰み手順の全表示、復習機能はProの内容です。" } },
+    { "@type": "Question", "name": "きふみAIの使い方は？", "acceptedAnswer": { "@type": "Answer", "text": "対局アプリの共有メニューから棋譜を取り込み、解析します。評価値グラフで形勢を損ねた場面を探し、その局面の最善手を調べる、という流れです。保存してある棋譜ファイルも取り込めます。" } },
+    { "@type": "Question", "name": "きふみAIで将棋ウォーズの棋譜を解析できますか？", "acceptedAnswer": { "@type": "Answer", "text": "できます。将棋ウォーズのアプリから出力したファイルを取り込みます。ユーザーIDを使って過去の対局を自動で取得する機能はありません。" } },
+    { "@type": "Question", "name": "きふみAIの強さは無料版とProで違いますか？", "acceptedAnswer": { "@type": "Answer", "text": "同じです。どちらもやねうら王と水匠5で解析し、無料版にも棋力の制限はないとApp Storeの説明にあります。Proで変わるのは、解析できる回数や候補手の数です。" } }
+  ]
+}
+</script>
+
+<section class="hero hero--home">
+  <div class="hero-left reveal">
+    <p class="overline">Proは買い切り・無料は毎日1局・やねうら王</p>
+    <h1 class="h1">きふみAIの料金<br><span class="gradient-text">毎日1局は無料で解析</span></h1>
+    <p class="lead">きふみAIは、将棋ウォーズや将棋クエストなどの棋譜を取り込み、悪手や最善手を調べるアプリです。無料版とProの違いを確かめてから、Shogifulと比べます。</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="{% include l.html url="/apps/shogiful/" %}"{% if l_en %} hreflang="en"{% endif %}>Shogifulを見る{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+      <a class="btn btn-secondary" href="#compare">違いを見る</a>
+    </div>
+  </div>
+</section>
+
+{% include quick-answer.html %}
+
+<section id="compare" class="section reveal">
+  <h2 class="h2">Proでできること、無料でできること</h2>
+  <p class="lead">きふみAIの機能はApp Storeの説明、料金は購入欄によります。</p>
+  <div class="grid grid-2 stagger">
+    <div class="card">
+      <div class="card-title">有料版の中身</div>
+      <div class="card-text"><strong>Shogiful：</strong>プレミアムは月額{P_MONTHLY@shogiful}か年額{P_YEARLY@shogiful}（どちらも{TRIAL@shogiful}付き）、または{P_LIFETIME@shogiful}の買い切りです。棋譜解析と練習問題が無制限になります。<br><br><strong>きふみAI：</strong>Pro（¥3,500）は買い切りです。解析と研究が回数無制限になり、候補手は4手に増え、棋譜は50,000件まで保存できます。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">無料で使える範囲</div>
+      <div class="card-text"><strong>Shogiful：</strong>1日に解析2局、練習問題3問、コーチのヒント2回まで使えます。対局は無制限です。<br><br><strong>きふみAI：</strong>インストール直後の無料回数があり、その後は毎日1局を解析できます。棋譜は200件まで保存できます。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">エンジン</div>
+      <div class="card-text"><strong>Shogiful：</strong>やねうら王とNNUE評価ファイルをアプリに内蔵し、デバイス上で解析します。<br><br><strong>きふみAI：</strong>やねうら王に評価関数の水匠5を組み合わせ、スマホの中だけで処理します。無料版でも棋力に制限はありません。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">棋譜の取り込み</div>
+      <div class="card-text"><strong>Shogiful：</strong>KIFを、ファイル、クリップボード、貼り付けたテキストから取り込めます。<br><br><strong>きふみAI：</strong>他アプリの共有メニューから直接取り込めます。将棋ウォーズ、将棋クエスト、ぴよ将棋などの出力ファイルに対応し、形式はKIF、CSA、KI2です。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">局面の研究</div>
+      <div class="card-text"><strong>Shogiful：</strong>プレミアムの「詳細な読み筋」で、どの局面でも上位3つの読み筋を見られます。<br><br><strong>きふみAI：</strong>盤に好きな局面を作り、最善手や詰みの有無を調べられます。詰み手順をすべて表示できるのはProです。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">悪手のあと</div>
+      <div class="card-text"><strong>Shogiful：</strong>悪手ごとに、最善手とヒントの付いたカードができます。見つかった弱点は、駒打ち、囲い、詰将棋などの問題で練習します。<br><br><strong>きふみAI：</strong>悪手を自動で検出し、見直す局面を5つ示します。Proの復習機能では、過去の悪手を振り返れます。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">成績の分析</div>
+      <div class="card-text"><strong>Shogiful：</strong>推定レーティング、勝敗、正確度の推移は無料です。「棋力プロフィール」と「弱点の推移」はプレミアムです。<br><br><strong>きふみAI：</strong>自分と相手の戦型や囲い別の勝率と、期間ごとの勝ち負けの推移がわかります。</div>
+    </div>
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">料金と機能の比較表</h2>
+  <p class="lead">有料版だけの機能には、Proかプレミアムと書き添えました。</p>
+  <div class="card" style="overflow-x:auto;padding:0;">
+    <table class="compare-matrix" style="width:100%;border-collapse:collapse;font-size:var(--text-sm);">
+      <thead>
+        <tr style="text-align:left;">
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">機能</th>
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">Shogiful</th>
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">きふみAI</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>有料版</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">月額・年額・買い切り</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Pro ¥3,500（買い切り）</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>無料の解析</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">1日2局</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">初回分のあと毎日1局</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>エンジン</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">やねうら王</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">やねうら王と水匠5</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>棋譜形式</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">KIF</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">KIF・CSA・KI2</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>候補手</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">3手（プレミアム）</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">4手（Pro）</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>詰み</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">詰将棋501問</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">作った局面の詰み検索</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>悪手の復習</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">弱点に合わせた出題</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">復習機能（Pro）</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>対応端末</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">iPhone・iPad・Mac</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">iPhone・iPad</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>データの収集</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">なし</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">なし（開発者の申告）</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>ファミリー共有</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">対応</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">対応</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);"><strong>向いている人</strong></td><td style="padding:var(--s-3) var(--s-4);">対局と練習もしたい人</td><td style="padding:var(--s-3) var(--s-4);">実戦の棋譜を解析したい人</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="testimonials-footnote" style="margin-top:var(--s-3);">価格と評価は日本のApp Storeの掲載内容です（2026年12月24日に確認）。評価は5点満点中4.6（233件）。価格と機能は変わることがあります。</p>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">解析に絞るか、練習まで進むか</h2>
+  <div class="grid grid-2 stagger">
+    <div class="card">
+      <div class="card-title">Shogifulが向いている人</div>
+      <ul class="bullets">
+        <li>解析で見つかった弱点を練習したい人</li>
+        <li>コンピュータとも指したい人</li>
+        <li>詰将棋やレッスンも1本で済ませたい人</li>
+        <li>Mac用のアプリがほしい人</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="card-title">きふみAIが向いている人</div>
+      <ul class="bullets">
+        <li>対局アプリで指した将棋の解析が中心の人</li>
+        <li>CSAやKI2の棋譜も読み込みたい人</li>
+        <li>自分で作った局面の詰みを調べたい人</li>
+        <li>戦型や囲い別の勝率を知りたい人</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+{% if app %}
+<section class="section reveal">
+  <h2 class="h2">Shogifulについて</h2>
+  <div class="grid grid-2 stagger">
+    {% include app-card.html app=app %}
+  </div>
+</section>
+{% endif %}
+
+<section id="faq" class="section reveal">
+  <div class="section-center"><p class="overline">質問</p><h2 class="h2">よくある質問</h2></div>
+  <div class="faq">
+    <details class="faq-item" open><summary>きふみAIの料金はいくらですか？</summary><div class="faq-a">ダウンロードは無料で、Proは¥3,500です。Proは買い切りなので、一度購入すれば追加の支払いはありません。</div></details>
+    <details class="faq-item"><summary>きふみAIは無料でどこまで使えますか？</summary><div class="faq-a">毎日1局の解析と、200件までの棋譜の保存ができます。インストール直後には、これとは別に無料回数が付きます。解析と研究の無制限利用、詰み手順の全表示、復習機能はProの内容です。</div></details>
+    <details class="faq-item"><summary>きふみAIの使い方は？</summary><div class="faq-a">対局アプリの共有メニューから棋譜を取り込み、解析します。評価値グラフで形勢を損ねた場面を探し、その局面の最善手を調べる、という流れです。保存してある棋譜ファイルも取り込めます。</div></details>
+    <details class="faq-item"><summary>きふみAIで将棋ウォーズの棋譜を解析できますか？</summary><div class="faq-a">できます。将棋ウォーズのアプリから出力したファイルを取り込みます。ユーザーIDを使って過去の対局を自動で取得する機能はありません。</div></details>
+    <details class="faq-item"><summary>きふみAIの強さは無料版とProで違いますか？</summary><div class="faq-a">同じです。どちらもやねうら王と水匠5で解析し、無料版にも棋力の制限はないとApp Storeの説明にあります。Proで変わるのは、解析できる回数や候補手の数です。</div></details>
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">対局アプリとの比較</h2>
+  <p class="lead">解析する棋譜の元になる対局アプリを、Shogifulと比べています。</p>
+  <div class="grid grid-3 stagger">
+    <a class="card" href="/ja/alternatives/shogi-wars/">
+      <div class="card-title">将棋ウォーズの代わりになる練習アプリ</div>
+      <div class="card-text">Shogifulは、指した将棋の解析と弱点の練習を一人で進めるアプリです。人と指して段級位を競うなら将棋ウォーズが向いています。</div>
+    </a>
+    <a class="card" href="/ja/alternatives/piyoshogi/">
+      <div class="card-title">ぴよ将棋の強さと、悪手を解説する練習アプリ</div>
+      <div class="card-text">Shogifulは悪手の理由を言葉で解説し、繰り返す弱点を鍛えます。無料で40段階のAIと指すなら、ぴよ将棋です。</div>
+    </a>
+    <a class="card" href="/ja/alternatives/shogi-quest/">
+      <div class="card-title">将棋クエストは無料？負けた将棋を見直すShogifulとの違い</div>
+      <div class="card-text">負けた理由の解説を読み、弱点を一人で鍛えるならShogiful。人とすぐに指すなら、無料の将棋クエストが向いています。</div>
+    </a>
+  </div>
+  <div class="actions" style="margin-top:var(--s-4);justify-content:center;">
+    <a class="btn btn-secondary" href="{% include l.html url="/alternatives/" %}"{% if l_en %} hreflang="en"{% endif %}>{{ t.alt_all_comparisons }}{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>
+
+<section class="cta-section reveal">
+  <p class="overline">使ってみる</p>
+  <h2 class="h2">解析で見つけた弱点を鍛える</h2>
+  <p class="lead">Shogifulは無料でダウンロードできます。ほかの将棋アプリは<a href="{% include l.html url="/guides/best-shogi-apps-iphone/" %}"{% if l_en %} hreflang="en"{% endif %}>将棋アプリのおすすめガイド{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>で紹介しています。</p>
+  <div class="actions">
+    <a class="btn btn-primary" href="{% include l.html url="/apps/shogiful/" %}"{% if l_en %} hreflang="en"{% endif %}>Shogifulを詳しく見る{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>

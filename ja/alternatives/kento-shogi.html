@@ -1,0 +1,199 @@
+---
+layout: default
+local_only: true
+permalink: /ja/alternatives/kento-shogi/
+title: "将棋研究盤KENTOの使い方と棋譜の読み込み"
+quick_answer: "将棋の研究盤KENTOの使い方は、ブラウザで開いて棋譜を読み込み、候補手を見ながら局面を調べる、という流れです。公式noteの2020年の記事によると、将棋クエストの対局はIDを登録して一覧に出し、将棋倶楽部24や81道場の棋譜は「棋譜読み込み」に貼り付けます。通信なしで解析したいなら、当スタジオのShogifulがあります。やねうら王を内蔵したiPhone、iPad、Mac向けのアプリで、悪手を一つずつ解説します。ブラウザで研究したい人には、KENTOが向いています。"
+seo:
+  title: "KENTO将棋の使い方と棋譜の読み込み｜Shogiful"
+  description: "将棋の研究盤KENTOに、将棋クエスト、将棋ウォーズ、81道場などの棋譜を読み込む方法を、2020年の公式noteから整理。オフラインで解析するアプリとも比べます。"
+  keywords:
+    - "kento 将棋 使い方"
+    - "kento 将棋"
+    - "kento 将棋 無料"
+    - "kento 将棋ウォーズ"
+    - "kento 将棋 登録"
+    - "kento 将棋ai"
+    - "将棋棋譜解析 kento"
+last_updated: 2026-12-24
+---
+{%- include t.html -%}
+{%- assign app = site.apps | where: "slug", "shogiful" | first -%}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "{{ site.url }}/ja/alternatives/kento-shogi/#webpage",
+  "url": "{{ site.url }}/ja/alternatives/kento-shogi/",
+  "name": {{ page.seo.title | jsonify }},
+  "description": {{ page.seo.description | jsonify }},
+  "isPartOf": { "@id": "{{ site.url }}/ja/#website" },
+  "about": { "@id": "{{ site.url }}/#organization" },
+  "inLanguage": "ja",
+  "breadcrumb": {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Lagerland Apps", "item": "{{ site.url }}/ja/" },
+      { "@type": "ListItem", "position": 2, "name": "比較", "item": "{{ site.url }}/ja/alternatives/" },
+      { "@type": "ListItem", "position": 3, "name": "KENTOとの比較", "item": "{{ site.url }}/ja/alternatives/kento-shogi/" }
+    ]
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "ja",
+  "mainEntity": [
+    { "@type": "Question", "name": "KENTOの将棋の使い方は？", "acceptedAnswer": { "@type": "Answer", "text": "ブラウザでKENTOを開き、棋譜を読み込んで候補手を調べます。読み込み方は棋譜の出どころで変わります。将棋クエストはIDの登録、将棋倶楽部24と81道場は貼り付け、一部のタイトル戦の中継は.kifのURLです。" } },
+    { "@type": "Question", "name": "KENTOに将棋ウォーズの棋譜を読み込めますか？", "acceptedAnswer": { "@type": "Answer", "text": "2020年の公式noteでは、外部サイトの「将棋ウォーズ棋譜検索」を使う方法が案内されています。今も同じように使えるかは確認していないので、先にサイトの案内を見てください。" } },
+    { "@type": "Question", "name": "KENTOは無料ですか？", "acceptedAnswer": { "@type": "Answer", "text": "料金と無料で使える範囲は、KENTOの公式サイトで確かめてください。当スタジオでは料金表を確認できなかったため、このページに金額は載せていません。Shogifulは無料でダウンロードでき、1日2局まで解析できます。" } },
+    { "@type": "Question", "name": "KENTOのアプリはありますか？", "acceptedAnswer": { "@type": "Answer", "text": "日本のApp Storeを検索した範囲では、KENTOという名前のアプリは見つかりませんでした。アプリで棋譜を解析するなら、ShogifulやきふみAIがあります。" } },
+    { "@type": "Question", "name": "Shogifulではどんな棋譜を解析できますか？", "acceptedAnswer": { "@type": "Answer", "text": "アプリで指した対局と、KIF形式で取り込んだ棋譜です。無料版の解析は、取り込んだ対局を含めて1日2局までで、プレミアムは無制限です。" } }
+  ]
+}
+</script>
+
+<section class="hero hero--home">
+  <div class="hero-left reveal">
+    <p class="overline">ブラウザの研究盤・棋譜の読み込み・オフライン解析</p>
+    <h1 class="h1">KENTO将棋の使い方<br><span class="gradient-text">棋譜の読み込みから</span></h1>
+    <p class="lead">KENTOは、盤面、指し手の一覧、候補手を並べて見られるWebの将棋研究盤です。対局サイトごとの読み込み方を確かめてから、アプリで解析するShogifulとの違いを見ていきます。</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="{% include l.html url="/apps/shogiful/" %}"{% if l_en %} hreflang="en"{% endif %}>Shogifulを見る{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+      <a class="btn btn-secondary" href="#compare">違いを見る</a>
+    </div>
+  </div>
+</section>
+
+{% include quick-answer.html %}
+
+<section id="compare" class="section reveal">
+  <h2 class="h2">棋譜の読み込み方と解析</h2>
+  <p class="lead">KENTOの読み込み方は2020年2月の公式noteによるもので、今は変わっているかもしれません。</p>
+  <div class="grid grid-2 stagger">
+    <div class="card">
+      <div class="card-title">将棋クエストの対局</div>
+      <div class="card-text"><strong>Shogiful：</strong>KIF形式の棋譜を、ファイル、クリップボード、貼り付けたテキストから取り込みます。<br><br><strong>KENTO：</strong>設定ページで将棋クエストのIDを登録すると、直近の対局が棋譜一覧に並びます。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">将棋ウォーズの対局</div>
+      <div class="card-text"><strong>Shogiful：</strong>将棋ウォーズの対局も、KIF形式の棋譜があれば検討できます。<br><br><strong>KENTO：</strong>外部サイトの「将棋ウォーズ棋譜検索」を使います。このサイトで出したURLを「API追加」で登録すると、KENTOの中に棋譜一覧が出ます。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">道場の対局とタイトル戦</div>
+      <div class="card-text"><strong>Shogiful：</strong>文字コードはUTF-8とShift-JISに対応しています。取り込む前に、対局者、手合割、手数を確かめられます。<br><br><strong>KENTO：</strong>将棋倶楽部24と81道場の棋譜は、コピーして「棋譜読み込み」に貼り付けます。一部のタイトル戦の中継は、.kifで終わるURLを貼り付けます。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">使う場所</div>
+      <div class="card-text"><strong>Shogiful：</strong>iPhone、iPad、Macのアプリです。やねうら王がデバイス上で動くので、オフラインで解析できます。<br><br><strong>KENTO：</strong>ブラウザで開くWebサービスです。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">解析のあと</div>
+      <div class="card-text"><strong>Shogiful：</strong>悪手ごとに解説のカードができ、弱点に合わせた毎日のトレーニングに進めます。<br><br><strong>KENTO：</strong>候補手を見ながら局面を調べる研究盤です。開発者向けに、自作の棋譜リストをつなぐAPIもあります。</div>
+    </div>
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">ブラウザの研究盤と解析アプリ</h2>
+  <p class="lead">棋譜をどこから持ってくるかで、読み込み方が変わります。</p>
+  <div class="card" style="overflow-x:auto;padding:0;">
+    <table class="compare-matrix" style="width:100%;border-collapse:collapse;font-size:var(--text-sm);">
+      <thead>
+        <tr style="text-align:left;">
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">機能</th>
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">Shogiful</th>
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">KENTO</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>使う場所</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">iPhone・iPad・Mac</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Webブラウザ</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>対局サイトの棋譜</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">KIFで取り込み</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">ID登録・貼り付けなど</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>棋譜中継</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">KIFファイルを取り込み</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">一部は.kifのURL</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>棋譜の形式</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">KIF</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">KIF・CSA（棋譜リストAPI）</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>候補手</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">上位3つ（プレミアム）</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">盤面と並べて表示</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);"><strong>向いている人</strong></td><td style="padding:var(--s-3) var(--s-4);">悪手の解説がほしい人</td><td style="padding:var(--s-3) var(--s-4);">ブラウザで研究したい人</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="testimonials-footnote" style="margin-top:var(--s-3);">KENTOの内容は、公式サイトと公式noteの記事「KENTO棋譜読み込み方法まとめ」（2020年2月9日公開、2月28日更新）によります（2026年12月24日に確認）。機能は変わることがあります。</p>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">ブラウザか、アプリか</h2>
+  <div class="grid grid-2 stagger">
+    <div class="card">
+      <div class="card-title">Shogifulが向いている人</div>
+      <ul class="bullets">
+        <li>電車や飛行機でも棋譜を解析したい人</li>
+        <li>悪手の理由を文章で読みたい人</li>
+        <li>解析のあと、弱点の練習まで進みたい人</li>
+        <li>コンピュータとの対局もしたい人</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="card-title">KENTOが向いている人</div>
+      <ul class="bullets">
+        <li>パソコンのブラウザで研究したい人</li>
+        <li>将棋クエストの対局をID登録で一覧にしたい人</li>
+        <li>タイトル戦の中継棋譜を調べたい人</li>
+        <li>棋譜リストのAPIを自作したい開発者</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+{% if app %}
+<section class="section reveal">
+  <h2 class="h2">Shogifulについて</h2>
+  <div class="grid grid-2 stagger">
+    {% include app-card.html app=app %}
+  </div>
+</section>
+{% endif %}
+
+<section id="faq" class="section reveal">
+  <div class="section-center"><p class="overline">質問</p><h2 class="h2">よくある質問</h2></div>
+  <div class="faq">
+    <details class="faq-item" open><summary>KENTOの将棋の使い方は？</summary><div class="faq-a">ブラウザでKENTOを開き、棋譜を読み込んで候補手を調べます。読み込み方は棋譜の出どころで変わります。将棋クエストはIDの登録、将棋倶楽部24と81道場は貼り付け、一部のタイトル戦の中継は.kifのURLです。</div></details>
+    <details class="faq-item"><summary>KENTOに将棋ウォーズの棋譜を読み込めますか？</summary><div class="faq-a">2020年の公式noteでは、外部サイトの「将棋ウォーズ棋譜検索」を使う方法が案内されています。今も同じように使えるかは確認していないので、先にサイトの案内を見てください。</div></details>
+    <details class="faq-item"><summary>KENTOは無料ですか？</summary><div class="faq-a">料金と無料で使える範囲は、KENTOの公式サイトで確かめてください。当スタジオでは料金表を確認できなかったため、このページに金額は載せていません。Shogifulは無料でダウンロードでき、1日2局まで解析できます。</div></details>
+    <details class="faq-item"><summary>KENTOのアプリはありますか？</summary><div class="faq-a">日本のApp Storeを検索した範囲では、KENTOという名前のアプリは見つかりませんでした。アプリで棋譜を解析するなら、<a href="{% include l.html url="/apps/shogiful/" %}"{% if l_en %} hreflang="en"{% endif %}>Shogiful{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>や<a href="/ja/alternatives/kifumi-ai/">きふみAI</a>があります。</div></details>
+    <details class="faq-item"><summary>Shogifulではどんな棋譜を解析できますか？</summary><div class="faq-a">アプリで指した対局と、KIF形式で取り込んだ棋譜です。無料版の解析は、取り込んだ対局を含めて1日2局までで、プレミアムは無制限です。</div></details>
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">棋譜解析と対局のアプリ</h2>
+  <p class="lead">スマホで解析するアプリと、人やコンピュータと指すアプリです。</p>
+  <div class="grid grid-3 stagger">
+    <a class="card" href="/ja/alternatives/kifumi-ai/">
+      <div class="card-title">きふみAIの料金と無料で使える範囲</div>
+      <div class="card-text">どちらもやねうら王で棋譜を解析します。きふみAIには局面研究と詰み検索、Shogifulには対局と弱点の練習があります。</div>
+    </a>
+    <a class="card" href="/ja/alternatives/shogi-wars/">
+      <div class="card-title">将棋ウォーズの代わりになる練習アプリ</div>
+      <div class="card-text">Shogifulは、指した将棋の解析と弱点の練習を一人で進めるアプリです。人と指して段級位を競うなら将棋ウォーズが向いています。</div>
+    </a>
+    <a class="card" href="/ja/alternatives/piyoshogi/">
+      <div class="card-title">ぴよ将棋の強さと、悪手を解説する練習アプリ</div>
+      <div class="card-text">Shogifulは悪手の理由を言葉で解説し、繰り返す弱点を鍛えます。無料で40段階のAIと指すなら、ぴよ将棋です。</div>
+    </a>
+  </div>
+  <div class="actions" style="margin-top:var(--s-4);justify-content:center;">
+    <a class="btn btn-secondary" href="{% include l.html url="/alternatives/" %}"{% if l_en %} hreflang="en"{% endif %}>{{ t.alt_all_comparisons }}{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>
+
+<section class="cta-section reveal">
+  <p class="overline">使ってみる</p>
+  <h2 class="h2">通信なしで棋譜を解析する</h2>
+  <p class="lead">Shogifulは無料でダウンロードできます。プレミアムは月額{P_MONTHLY@shogiful}か年額{P_YEARLY@shogiful}（どちらも{TRIAL@shogiful}付き）、または{P_LIFETIME@shogiful}の買い切りです。</p>
+  <div class="actions">
+    <a class="btn btn-primary" href="{% include l.html url="/apps/shogiful/" %}"{% if l_en %} hreflang="en"{% endif %}>Shogifulを詳しく見る{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>

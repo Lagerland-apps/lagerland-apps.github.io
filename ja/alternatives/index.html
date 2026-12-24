@@ -1,0 +1,236 @@
+---
+layout: default
+ref: /alternatives/
+permalink: /ja/alternatives/
+translated_from: 2026-12-23
+title: "比較"
+quick_answer: "Lagerland Appsの比較ページでは、当スタジオのアプリをよく知られたアプリと1本ずつ比べ、何が違うか、どんな人にはほかのアプリのほうが合うかを説明しています。テーマは将棋とシャンチー、チェス、戦略ゲームです。ほかのアプリの価格と評価は日本のApp Storeの掲載内容で、App Storeにないものは公式サイトで確認しています。"
+seo:
+  title: "定番アプリの代わりになるiPhone・Macアプリを比較"
+  description: "将棋、睡眠、筋トレ、家計簿、PDFなどの定番アプリとLagerland Appsのアプリを1本ずつ比較。違いと日本のApp Storeでの価格、どちらがどんな人に向くかを載せています。"
+  keywords:
+    - "将棋ウォーズ 代わり"
+last_updated: 2026-12-24
+---
+{%- include t.html -%}
+{%- assign ja_alt_count = site.pages | where: "lang", "ja" | where_exp: "p", "p.url contains '/ja/alternatives/'" | size | minus: 1 -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "@id": "{{ site.url }}/ja/alternatives/#webpage",
+  "url": "{{ site.url }}/ja/alternatives/",
+  "name": {{ page.seo.title | jsonify }},
+  "description": {{ page.seo.description | jsonify }},
+  "inLanguage": "ja",
+  "datePublished": "2026-12-24",
+  "isPartOf": { "@id": "{{ site.url }}/ja/#website" },
+  "breadcrumb": {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Lagerland Apps", "item": "{{ site.url }}/ja/" },
+      { "@type": "ListItem", "position": 2, "name": "比較", "item": "{{ site.url }}/ja/alternatives/" }
+    ]
+  },
+  "mainEntity": {
+    "@type": "ItemList",
+    "name": "日本語の比較ページ",
+    "numberOfItems": {{ ja_alt_count }},
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "url": "{{ site.url }}/ja/alternatives/shogi-wars/", "name": "将棋ウォーズの代わりになる練習アプリ" },
+      { "@type": "ListItem", "position": 2, "url": "{{ site.url }}/ja/alternatives/piyoshogi/", "name": "ぴよ将棋の強さと、悪手を解説する練習アプリ" },
+      { "@type": "ListItem", "position": 3, "url": "{{ site.url }}/ja/alternatives/shogi-quest/", "name": "将棋クエストは無料？負けた将棋を見直すShogifulとの違い" },
+      { "@type": "ListItem", "position": 4, "url": "{{ site.url }}/ja/alternatives/81dojo/", "name": "81道場の使い方と、一人で練習するアプリ" },
+      { "@type": "ListItem", "position": 5, "url": "{{ site.url }}/ja/alternatives/lishogi/", "name": "Lishogiの解析とアプリの有無、Shogifulとの違い" },
+      { "@type": "ListItem", "position": 6, "url": "{{ site.url }}/ja/alternatives/kanazawa-shogi/", "name": "金沢将棋レベル300の料金と棋力の目安、代わりのアプリ" },
+      { "@type": "ListItem", "position": 7, "url": "{{ site.url }}/ja/alternatives/shoko/", "name": "将皇の強さの選び方と、強すぎるときの「入門編」" },
+      { "@type": "ListItem", "position": 8, "url": "{{ site.url }}/ja/alternatives/minna-no-tsumeshogi/", "name": "みんなの詰将棋アプリの無料版とプレミアム会員の違い" },
+      { "@type": "ListItem", "position": 9, "url": "{{ site.url }}/ja/alternatives/hyakutan-shogi/", "name": "百鍛将棋のレベルと、勝てないときの見直し方" },
+      { "@type": "ListItem", "position": 10, "url": "{{ site.url }}/ja/alternatives/kento-shogi/", "name": "将棋研究盤KENTOの使い方と棋譜の読み込み" },
+      { "@type": "ListItem", "position": 11, "url": "{{ site.url }}/ja/alternatives/kifumi-ai/", "name": "きふみAIの料金と無料で使える範囲" },
+      { "@type": "ListItem", "position": 12, "url": "{{ site.url }}/ja/alternatives/chinese-chess-best-xiangqi/", "name": "「中国のチェス - 象棋」の代わりになるシャンチーアプリ" },
+      { "@type": "ListItem", "position": 13, "url": "{{ site.url }}/ja/alternatives/chess-com/", "name": "Chess.comの料金と、対局後の解析に使える別のアプリ" },
+      { "@type": "ListItem", "position": 14, "url": "{{ site.url }}/ja/alternatives/lichess/", "name": "Lichessの使い方：対局と解析、オフラインの練習" },
+      { "@type": "ListItem", "position": 15, "url": "{{ site.url }}/ja/alternatives/chessable/", "name": "Chessableはおすすめ？自分のミスで練習するChessfulと比較" },
+      { "@type": "ListItem", "position": 16, "url": "{{ site.url }}/ja/alternatives/duolingo-chess/", "name": "Duolingoのチェスの評判は？レベル、対戦、振り返り機能" },
+      { "@type": "ListItem", "position": 17, "url": "{{ site.url }}/ja/alternatives/minna-no-chess/", "name": "みんなのチェスのレベルは100段階：Chessfulとの違い" },
+      { "@type": "ListItem", "position": 18, "url": "{{ site.url }}/ja/alternatives/polytopia/", "name": "Polytopiaの日本語化は必要？似た戦略ゲームとの比較" },
+      { "@type": "ListItem", "position": 19, "url": "{{ site.url }}/ja/alternatives/risk-global-domination/", "name": "RISKのゲームアプリは日本語で遊べる？" },
+      { "@type": "ListItem", "position": 20, "url": "{{ site.url }}/ja/alternatives/war-and-peace-civil-war/", "name": "War and Peace: Civil Warの代わりになるアプリ" },
+      { "@type": "ListItem", "position": 21, "url": "{{ site.url }}/ja/alternatives/civil-war-1863/", "name": "Civil War: 1863に似た南北戦争ゲーム" },
+      { "@type": "ListItem", "position": 22, "url": "{{ site.url }}/ja/alternatives/age-of-history/", "name": "Age of History 3の日本語対応とIIとの違い" }
+    ]
+  }
+}
+</script>
+
+<section class="hero hero--home">
+  <div class="hero-left reveal">
+    <p class="overline">日本語の比較ページ・{{ ja_alt_count }}本</p>
+    <h1 class="h1">使っているアプリと<br><span class="gradient-text">1本ずつ比べる</span></h1>
+    <p class="lead">Lagerland Appsのアプリを、よく知られたアプリと比べたページです。何が違うかに加えて、今のアプリのままでよいのはどんな人かも書いています。</p>
+  </div>
+</section>
+
+{% include quick-answer.html %}
+
+<section class="section--lg">
+  <div class="section-center">
+    <p class="overline">テーマ別</p>
+    <h2 class="h2">日本語の比較ページ一覧</h2>
+  </div>
+
+  <div class="section reveal">
+    <h3 class="h2" style="margin-bottom:var(--s-2);">将棋とシャンチー</h3>
+    <div class="grid grid-2 stagger">
+      <a class="card card-compared" href="/ja/alternatives/shogi-wars/">
+        <span class="pill">ゲーム</span>
+        <h3 class="card-compared-title">将棋ウォーズの代わりになる練習アプリ</h3>
+        <p class="card-text">Shogifulは、指した将棋の解析と弱点の練習を一人で進めるアプリです。人と指して段級位を競うなら将棋ウォーズが向いています。</p>
+        <span class="card-compared-cta">{{ t.alt_read }}</span>
+      </a>
+      <a class="card card-compared" href="/ja/alternatives/piyoshogi/">
+        <span class="pill">ゲーム</span>
+        <h3 class="card-compared-title">ぴよ将棋の強さと、悪手を解説する練習アプリ</h3>
+        <p class="card-text">Shogifulは悪手の理由を言葉で解説し、繰り返す弱点を鍛えます。無料で40段階のAIと指すなら、ぴよ将棋です。</p>
+        <span class="card-compared-cta">{{ t.alt_read }}</span>
+      </a>
+      <a class="card card-compared" href="/ja/alternatives/shogi-quest/">
+        <span class="pill">ゲーム</span>
+        <h3 class="card-compared-title">将棋クエストは無料？負けた将棋を見直すShogifulとの違い</h3>
+        <p class="card-text">負けた理由の解説を読み、弱点を一人で鍛えるならShogiful。人とすぐに指すなら、無料の将棋クエストが向いています。</p>
+        <span class="card-compared-cta">{{ t.alt_read }}</span>
+      </a>
+      <a class="card card-compared" href="/ja/alternatives/81dojo/">
+        <span class="pill">ゲーム</span>
+        <h3 class="card-compared-title">81道場の使い方と、一人で練習するアプリ</h3>
+        <p class="card-text">道場で指す合間の解析、詰将棋、弱点の練習は、Shogifulで一人でも進められます。人と指すなら、無料の81道場が合います。</p>
+        <span class="card-compared-cta">{{ t.alt_read }}</span>
+      </a>
+      <a class="card card-compared" href="/ja/alternatives/lishogi/">
+        <span class="pill">ゲーム</span>
+        <h3 class="card-compared-title">Lishogiの解析とアプリの有無、Shogifulとの違い</h3>
+        <p class="card-text">Shogifulはオフラインで動き、悪手を言葉で解説するiPhone・iPad・Macアプリです。人と指すなら無料のLishogiが向いています。</p>
+        <span class="card-compared-cta">{{ t.alt_read }}</span>
+      </a>
+      <a class="card card-compared" href="/ja/alternatives/kanazawa-shogi/">
+        <span class="pill">ゲーム</span>
+        <h3 class="card-compared-title">金沢将棋レベル300の料金と棋力の目安、代わりのアプリ</h3>
+        <p class="card-text">300段階のレベルを勝ち抜くなら金沢将棋。Shogifulは、指した将棋の悪手を解説し、練習につなげます。</p>
+        <span class="card-compared-cta">{{ t.alt_read }}</span>
+      </a>
+      <a class="card card-compared" href="/ja/alternatives/shoko/">
+        <span class="pill">ゲーム</span>
+        <h3 class="card-compared-title">将皇の強さの選び方と、強すぎるときの「入門編」</h3>
+        <p class="card-text">負けた将棋の悪手を、Shogifulは言葉で解説します。強さを選んで無料で気楽に指したい人には、将皇が合います。</p>
+        <span class="card-compared-cta">{{ t.alt_read }}</span>
+      </a>
+      <a class="card card-compared" href="/ja/alternatives/minna-no-tsumeshogi/">
+        <span class="pill">ゲーム</span>
+        <h3 class="card-compared-title">みんなの詰将棋アプリの無料版とプレミアム会員の違い</h3>
+        <p class="card-text">みんなの詰将棋は11手詰まで1,200問。Shogifulの詰将棋は501問ですが、対局と棋譜解析もできます。</p>
+        <span class="card-compared-cta">{{ t.alt_read }}</span>
+      </a>
+      <a class="card card-compared" href="/ja/alternatives/hyakutan-shogi/">
+        <span class="pill">ゲーム</span>
+        <h3 class="card-compared-title">百鍛将棋のレベルと、勝てないときの見直し方</h3>
+        <p class="card-text">勝てない原因を一手ずつ解説するのがShogifulです。オンライン対戦と3,000問以上の詰将棋なら百鍛将棋が向いています。</p>
+        <span class="card-compared-cta">{{ t.alt_read }}</span>
+      </a>
+      <a class="card card-compared" href="/ja/alternatives/kento-shogi/">
+        <span class="pill">ゲーム</span>
+        <h3 class="card-compared-title">将棋研究盤KENTOの使い方と棋譜の読み込み</h3>
+        <p class="card-text">ブラウザで局面を研究するならKENTO。Shogifulはオフラインで棋譜を解析し、悪手の解説から弱点の練習まで続けられます。</p>
+        <span class="card-compared-cta">{{ t.alt_read }}</span>
+      </a>
+      <a class="card card-compared" href="/ja/alternatives/kifumi-ai/">
+        <span class="pill">ゲーム</span>
+        <h3 class="card-compared-title">きふみAIの料金と無料で使える範囲</h3>
+        <p class="card-text">どちらもやねうら王で棋譜を解析します。きふみAIには局面研究と詰み検索、Shogifulには対局と弱点の練習があります。</p>
+        <span class="card-compared-cta">{{ t.alt_read }}</span>
+      </a>
+      <a class="card card-compared" href="/ja/alternatives/chinese-chess-best-xiangqi/">
+        <span class="pill">ゲーム</span>
+        <h3 class="card-compared-title">「中国のチェス - 象棋」の代わりになるシャンチーアプリ</h3>
+        <p class="card-text">Xiangqifulは指した対局を解説し、データを収集しません。無料で終盤問題を数多く解くなら「中国のチェス - 象棋」です。</p>
+        <span class="card-compared-cta">{{ t.alt_read }}</span>
+      </a>
+    </div>
+  </div>
+
+  <div class="section reveal">
+    <h3 class="h2" style="margin-bottom:var(--s-2);">チェス</h3>
+    <div class="grid grid-2 stagger">
+      <a class="card card-compared" href="/ja/alternatives/chess-com/">
+        <span class="pill">ゲーム</span>
+        <h3 class="card-compared-title">Chess.comの料金と、対局後の解析に使える別のアプリ</h3>
+        <p class="card-text">Chessfulは、Chess.comの対局を取り込んでデバイス上で解析し、ミスを言葉で説明します。人と指すならChess.comが向いています。</p>
+        <span class="card-compared-cta">{{ t.alt_read }}</span>
+      </a>
+      <a class="card card-compared" href="/ja/alternatives/lichess/">
+        <span class="pill">ゲーム</span>
+        <h3 class="card-compared-title">Lichessの使い方：対局と解析、オフラインの練習</h3>
+        <p class="card-text">人との対局や無制限の解析ならLichess。Chessfulは、取り込んだLichessの対局をミスの解説と毎日の練習に変えます。</p>
+        <span class="card-compared-cta">{{ t.alt_read }}</span>
+      </a>
+      <a class="card card-compared" href="/ja/alternatives/chessable/">
+        <span class="pill">ゲーム</span>
+        <h3 class="card-compared-title">Chessableはおすすめ？自分のミスで練習するChessfulと比較</h3>
+        <p class="card-text">自分の対局のミスを間隔反復で復習するのがChessfulです。グランドマスターのコースでオープニングを覚えるならChessableが向いています。</p>
+        <span class="card-compared-cta">{{ t.alt_read }}</span>
+      </a>
+      <a class="card card-compared" href="/ja/alternatives/duolingo-chess/">
+        <span class="pill">ゲーム</span>
+        <h3 class="card-compared-title">Duolingoのチェスの評判は？レベル、対戦、振り返り機能</h3>
+        <p class="card-text">駒の動かし方から学び、人とも対戦するならDuolingo、指した対局のミスを掘り下げて練習するならChessfulが向いています。</p>
+        <span class="card-compared-cta">{{ t.alt_read }}</span>
+      </a>
+      <a class="card card-compared" href="/ja/alternatives/minna-no-chess/">
+        <span class="pill">ゲーム</span>
+        <h3 class="card-compared-title">みんなのチェスのレベルは100段階：Chessfulとの違い</h3>
+        <p class="card-text">100段階のレベルやオンライン対局ならみんなのチェス。負けた理由を言葉で知りたい人には、Chessfulが合います。</p>
+        <span class="card-compared-cta">{{ t.alt_read }}</span>
+      </a>
+    </div>
+  </div>
+
+  <div class="section reveal">
+    <h3 class="h2" style="margin-bottom:var(--s-2);">戦略ゲーム</h3>
+    <div class="grid grid-2 stagger">
+      <a class="card card-compared" href="/ja/alternatives/polytopia/">
+        <span class="pill">ゲーム</span>
+        <h3 class="card-compared-title">Polytopiaの日本語化は必要？似た戦略ゲームとの比較</h3>
+        <p class="card-text">Sabres & Railsは、作戦をターン制の地図で進め、戦闘は自分の指で戦う南北戦争ゲームです。探索と文明づくりが目当てならPolytopiaが向いています。</p>
+        <span class="card-compared-cta">{{ t.alt_read }}</span>
+      </a>
+      <a class="card card-compared" href="/ja/alternatives/risk-global-domination/">
+        <span class="pill">ゲーム</span>
+        <h3 class="card-compared-title">RISKのゲームアプリは日本語で遊べる？</h3>
+        <p class="card-text">Sabres & Railsは、サイコロを使わず、戦闘を自分の指で操作する南北戦争の戦略ゲームです。日本語で遊べます。オンライン対戦ならRISKです。</p>
+        <span class="card-compared-cta">{{ t.alt_read }}</span>
+      </a>
+      <a class="card card-compared" href="/ja/alternatives/war-and-peace-civil-war/">
+        <span class="pill">ゲーム</span>
+        <h3 class="card-compared-title">War and Peace: Civil Warの代わりになるアプリ</h3>
+        <p class="card-text">南北戦争をオフラインで最後まで戦うならSabres & Rails。相手はコンピュータか友だちです。オンラインで拠点を育てるならWar and Peaceが合います。</p>
+        <span class="card-compared-cta">{{ t.alt_read }}</span>
+      </a>
+      <a class="card card-compared" href="/ja/alternatives/civil-war-1863/">
+        <span class="pill">ゲーム</span>
+        <h3 class="card-compared-title">Civil War: 1863に似た南北戦争ゲーム</h3>
+        <p class="card-text">Sabres & Railsは、戦争全体を1枚の地図で進め、戦闘はリアルタイムです。史実のミッションをターン制で戦うなら、Civil War: 1863です。</p>
+        <span class="card-compared-cta">{{ t.alt_read }}</span>
+      </a>
+      <a class="card card-compared" href="/ja/alternatives/age-of-history/">
+        <span class="pill">ゲーム</span>
+        <h3 class="card-compared-title">Age of History 3の日本語対応とIIとの違い</h3>
+        <p class="card-text">Sabres & Railsは、日本語で遊べる南北戦争の戦略ゲームです。太古から未来まで国を育てるなら、Age of Historyが合います。</p>
+        <span class="card-compared-cta">{{ t.alt_read }}</span>
+      </a>
+    </div>
+  </div>
+
+  <div class="section reveal">
+    <p class="card-text">日本語版のない比較は英語で読めます（例：<a href="/alternatives/timeshifter/" hreflang="en">Timeshifter</a><span class="en-marker">{{ t.english_marker }}</span>、<a href="/alternatives/threes/" hreflang="en">Threes!</a><span class="en-marker">{{ t.english_marker }}</span>）。アプリの種類から選びたいときは<a href="{% include l.html url="/guides/" %}"{% if l_en %} hreflang="en"{% endif %}>ガイド</a>をどうぞ。</p>
+  </div>
+</section>

@@ -12,7 +12,8 @@ Pages are written from the ENGLISH pages, never from another translation.
 | Keyword research (Tier 1) | 2026-12-24: Google suggest (hl=ja, gl=jp), Bing (ja-JP), App Store hints (storefront 143462), "People also ask" for 10 queries, Search Console filtered to Japan. Raw data: `_i18n/ja-keywords.md` |
 | Tier 1 pages | written (Sonnet, one writer per app page) and reviewed by separate agents on another model 2026-12-24, no native review yet: home, apps hub, 26 app pages (Goful unlisted), 26 support pages, 26 privacy policies + Clippet terms, about, support hub, transparency (+ `_data/i18n_transparency/ja.yml`), llms.txt, llms-full.txt, 26 OG cards. Home, hub, about and every app page had a blind back-translation check |
 | Tier 2 pages | written (Sonnet, one writer per page) and reviewed by five separate agents on another model 2026-12-24, no native review yet: 6 guides, 5 local-only guides (iphone-screen-time-limits, shift-calendar-apps, iphone-countdown-widget, one-time-purchase-iphone-apps, bill-splitting-apps), 5 audience pages (for/indie-ios-developers included: Japan is the only language that has it), both hubs, 16 llms.txt lines. Tier 2 complete |
-| Tier 3, 4 | not started: comparisons and blog link to English |
+| Tier 3 pages | written (Sonnet, three to five pages per writer) and reviewed by separate agents on another model 2026-12-24, no native review yet: hub and 22 comparisons in batch 1 (22), incl. 8 Japan-only: shoko, minna-no-tsumeshogi, hyakutan-shogi, kento-shogi, kifumi-ai, duolingo-chess, minna-no-chess, age-of-history. More batches follow |
+| Tier 4 | not started: the blog links to English |
 | Live | yes, `live: true` since 2026-12-24 (Tier 1; 81 indexable URLs, 99 with Tier 2, Goful's 3 pages unlisted) |
 | Native review | none (NATIVE REVIEWER: none). Every page is logged as "no native review yet" |
 | Build time | 219 s for the full site before Japanese (2026-12-24) |
@@ -212,6 +213,37 @@ Queue for Tier 4 (how-to queries): iphone 動画 圧縮 方法, heic jpg 変換 
 Competitor prices on guides: typed as in the Japanese store (`¥1,000`), read 2026-12-24; a period only where the purchase row names it. Ratings: 「5点満点中4.6（54,212件）」.
 Section names: ガイド (/ja/guides/), 対象別 (/ja/for/; the footer link says こんな人に). Our apps on guides: 「当スタジオの…」.
 
+## Tier 3 keywords (2026-12-24)
+
+Research and Japanese store data: `~/Downloads/githubcode/ja-tier3-research-2026-12-24.md`. Briefs: `_i18n/ja-tier3-brief.md`, `-review-brief.md`. Comparisons own the queries with another app's name;
+app pages and guides keep theirs. `*` = Japan-only page. Method: the English pages' text was extracted to string files, writers and reviewers edited only the strings, and a script built the
+pages (`~/Downloads/githubcode/tools-translation/ja/tier3/`).
+
+| Page | App | Primary query | Secondary queries |
+|---|---|---|---|
+| alternatives/shogi-wars | Shogiful | `将棋ウォーズ 代わり` | `将棋ウォーズ 料金`, `将棋ウォーズ 無料 回数`, `将棋ウォーズ 棋譜 解析 無料` |
+| alternatives/piyoshogi | Shogiful | `ぴよ将棋 強さ` | `ぴよ将棋 料金`, `ぴよ将棋 評判`, `ぴよ将棋 解析 使い方` |
+| alternatives/shogi-quest | Shogiful | `将棋クエスト 無料` | `将棋クエスト 料金`, `将棋クエスト 評判`, `将棋クエストは無料ですか` |
+| alternatives/81dojo | Shogiful | `81道場 使い方` | `81道場 料金`, `81道場 登録`, `81道場 アカウント作成` |
+| alternatives/lishogi | Shogiful | `lishogi 解析` | `lishogi アプリ`, `lishogi app`, `lishogi 使い方` |
+| alternatives/kanazawa-shogi | Shogiful | `金沢将棋 レベル300` | `金沢将棋 無料`, `金沢将棋レベル300 棋力`, `金沢将棋` |
+| alternatives/shoko* | Shogiful | `将皇 強さ` | `将皇 強すぎ`, `将皇 無料`, `将皇 レベル` |
+| alternatives/minna-no-tsumeshogi* | Shogiful | `みんなの詰将棋 アプリ` | `みんなの詰将棋 広告なし`, `みんなの詰将棋 無料`, `みんなの詰将棋` |
+| alternatives/hyakutan-shogi* | Shogiful | `百鍛将棋 レベル` | `百鍛将棋 レベル4 勝てない`, `百鍛将棋 課金`, `百鍛将棋 解約` |
+| alternatives/kento-shogi* | Shogiful | `kento 将棋 使い方` | `kento 将棋`, `kento 将棋 無料`, `kento 将棋ウォーズ` |
+| alternatives/kifumi-ai* | Shogiful | `きふみai 料金` | `きふみai 使い方`, `きふみai 無料`, `きふみai 将棋ウォーズ` |
+| alternatives/chess-com | Chessful | `chess.com 料金` | `chess.com 日本語`, `chess.com 解約`, `chess.com 課金` |
+| alternatives/lichess | Chessful | `lichess 使い方` | `lichess 日本語`, `lichess 無料`, `lichess アプリ` |
+| alternatives/chessable | Chessful | `chessable おすすめ` | `chessable`, `chessable pro`, `chessable app` |
+| alternatives/duolingo-chess* | Chessful | `duolingo チェス 評判` | `duolingo チェス 無料`, `duolingo チェス レベル`, `duolingo チェス 対戦` |
+| alternatives/minna-no-chess* | Chessful | `みんなのチェス レベル` | `みんなのチェス レーティング`, `みんなのチェス`, `みんなのチェス - 100段階のレベルでチェスが遊び放題` |
+| alternatives/chinese-chess-best-xiangqi | Xiangqiful | `中国のチェス 象棋` | `中国のチェス`, `中国のチェス アプリ`, `中国のチェス オフライン` |
+| alternatives/polytopia | Sabres & Rails | `polytopia 日本語化` | `polytopia 日本語`, `polytopia 無料`, `polytopia 課金` |
+| alternatives/risk-global-domination | Sabres & Rails | `risk ゲームアプリ 日本語` | `risk game app free`, `risk game app download free`, `risk game free play` |
+| alternatives/war-and-peace-civil-war | Sabres & Rails | `war and peace civil war` | `war and peace civil war game`, `war and peace civil war app`, `war and peace civil war review` |
+| alternatives/civil-war-1863 | Sabres & Rails | `civil war 1863` | `civil war 1863 game`, `civil war 1863 battles`, `civil war 1863 map` |
+| alternatives/age-of-history* | Sabres & Rails | `age of history 3 日本語` | `age of history 3 スマホ`, `age of history 3 初心者`, `age of history 2 3 違い` |
+
 ## Content that needs care in Japan
 
 - Shogiful, Goful: Japanese readers know shogi and go. Don't explain the game as the English page does for newcomers; keep every fact about the app.
@@ -237,6 +269,12 @@ Section names: ガイド (/ja/guides/), 対象別 (/ja/for/; the footer link say
 - H1 and H2 at 320 px: long katakana compounds break inside a word. Put <wbr> between the words (チェスアプリ<wbr>おすすめ) and keep 買い切り whole with a nowrap span.
 - Lead with what Japanese readers come for. The English shogi and xiangqi pages sell "no need to read the kanji": true abroad, meaningless in Japan.
 - Translationese: それは/これは at the start of every sentence, plural 〜たち for things, long noun chains with の three times in a row, passive where Japanese uses an active verb, 「〜を提供します」.
+- From the Tier 3 reviews (2026-12-24), wrong word: 解析 for "analytics" on a chess, shogi or go page (アナリティクス, 利用状況の分析); 申告 for an App Store privacy section (「プライバシー欄によると」, 「書かれています」); ロック画面 for an app's own shield (ロック中のアプリ); 端末 beside デバイス; 時計 for Apple Watch; 鎖 for a streak (連続記録);
+  周期 for the time between two shifts (サイクル; 周期 is the rotation); 開放 for 解放; 縮小 for PDFs (圧縮); 送信 for an upload to App Store Connect (アップロード); 定期契約, 定期支払い, 購読 (サブスク, サブスクリプション); 一度払い, 1回払い (買い切り); 自社の (当スタジオの); 数 beside 「1200」 without a comma (1,200).
+- Tier 3, "alternative" done badly: 「Xの代わり」 after a verb or a noun of action reads as "instead of X" (「解析の代わり」, 「夜勤の代わり」, 「買い切りの代わり」): name what replaces what. Also 「代わりの案」, 「もう一案」, 「代案」, 「代わり候補」, 「…派の代わり」, 「実力のあるアプリ」, 「これが正解です」.
+- Tier 3, listing talk: 「記載がありません」 as the point of a row, 「説明されています」 at the end of every sentence, 「購入欄」, 「〜の行があります」, 「判断の材料にします」, 「判定しません」, 「画面で確かめてください」. The page helps someone choose; it is no report about a listing.
+- Tier 3, roles and closers: 「〜が担当です」, 「受け持ちません」, 「役目」, 「守備範囲」, 「〜という位置づけです」, 「〜することが出発点です」, 「種類の違うアプリです」, 「それが役割です。」, 「〜する形です」, 「〜流れです」 as the predicate of 「使い方は」.
+- Tier 3, names: an app named with a common noun takes 「」 in running text (「集中」, 「おあずけ」, 「計測」); 「Soon.」 needs は, で or を after it, never 。 or 、; 「マネーフォワード ME」 keeps its space (the only exception to the no-space rule).
 
 ## Review log
 
@@ -284,6 +322,9 @@ Section names: ガイド (/ja/guides/), 対象別 (/ja/for/; the footer link say
 - Tier 2: 「タブ疲れ」, 「気負わない」, 「ゲーム感覚の仕事術」; 「家計簿アプリの銀行連携なしで」 as a heading, 「買い切り課金」; 「日勤、準夜勤、夜勤」 for 三交代 (nurses may expect 深夜勤), 歯止め; 夜のくつろぎに, 息の長いゲーム; 割り打ちの銀のような両取り, 研究機能（スタディ）.
 - Home H1 「広告も追跡もないアプリを、一人で25本。」 (追跡 against トラッキング); About H1 「…が恋しい人へ」; 「GDPRを基準に」.
 - 中番 (swing shift), レディネス, ハードセット, 回復債務, 反映 (push), モノ, 傾斜 for every uneven split, 馬龍消し, 砲架のない砲, 絵で描かれたモビール, 「いつぶりで最後に…をしたのはいつ」 as a spoken phrase.
+- Tier 3 (comparisons): H1 lines 「歩いて解くアプリ制限」, 「AI任せにしない鍛え方」, 「買い切り派の選択肢」, 「2本目のバンドは不要」, 「指で測るか、腕で読むか」, 「支払い管理だけ残す」, 「日本語化のいらないPolytopia」; 「歩数ロック」 as a short noun; 準夜勤 and 深夜勤 against 準夜 and 深夜; 「重量の自動アップ」; 「駒を落としてもらう」; 稽古 for solo shogi practice;
+  デバイスフレーム against ベゼル; エンタイトルメント without a gloss; 「固定品質」 (constant quality); 「展開」 beside 「解凍」; 神経多様性 without a gloss; 「交換レート」 for steps per minute; the tone of the Moneytree and DuckDuckGo safety answers.
+- Tier 3, facts that rest on the English page alone (no Japanese source): Opal's Emergency Pass and website lifetime plan, Jomo's unlock tasks, one sec's Strict Block, Oura's コンディションスコア behind a membership, RISE's help-centre claims, PDF Expert's Mac licence, iZip's ads, Way of Life's skip option, Brave's Playlist, 81Dojo's AI analysis, PiyoShogi's Android and web versions.
 
 ## For a Japanese lawyer, if one ever reads the legal pages
 
