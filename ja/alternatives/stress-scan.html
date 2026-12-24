@@ -1,0 +1,204 @@
+---
+layout: default
+local_only: true
+permalink: /ja/alternatives/stress-scan/
+title: "ストレススキャンアプリの測り方とObservaとの違い"
+quick_answer: "ストレススキャンは、スマホのカメラに指先をあてて60秒待つと、今のストレスを1〜100の数値で示すアプリです。指先の脈拍から心拍変動（HRV）を解析する仕組みで、Apple Watchは要りません。Lagerland AppsのObservaは自分では測らず、Apple Watchなどがヘルスケアに保存したデータから、毎日のストレスとレディネスを読み取ります。その場で測りたいなら、ストレススキャンが合います。"
+seo:
+  title: "ストレススキャンアプリの仕組み｜Observa"
+  description: "ストレススキャンアプリの測り方と仕組み、無料で使えるか、信憑性について開発元がどう説明しているかをまとめました。Apple Watchのデータを読むObservaとの違いもわかります。"
+  keywords:
+    - "ストレススキャン アプリ"
+    - "ストレススキャン 無料"
+    - "ストレススキャン 仕組み"
+    - "ストレススキャン"
+    - "ストレススキャン 信憑 性"
+    - "疲労ストレススキャン"
+last_updated: 2026-12-24
+---
+{%- include t.html -%}
+{%- assign app = site.apps | where: "slug", "observa" | first -%}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "{{ site.url }}/ja/alternatives/stress-scan/#webpage",
+  "url": "{{ site.url }}/ja/alternatives/stress-scan/",
+  "name": {{ page.seo.title | jsonify }},
+  "description": {{ page.seo.description | jsonify }},
+  "isPartOf": { "@id": "{{ site.url }}/ja/#website" },
+  "about": { "@id": "{{ site.url }}/#organization" },
+  "inLanguage": "ja",
+  "breadcrumb": {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Lagerland Apps", "item": "{{ site.url }}/ja/" },
+      { "@type": "ListItem", "position": 2, "name": "比較", "item": "{{ site.url }}/ja/alternatives/" },
+      { "@type": "ListItem", "position": 3, "name": "ストレススキャンとの比較", "item": "{{ site.url }}/ja/alternatives/stress-scan/" }
+    ]
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "ja",
+  "mainEntity": [
+    { "@type": "Question", "name": "ストレススキャンアプリの仕組みは？", "acceptedAnswer": { "@type": "Answer", "text": "スマホのカメラで指先の血流の変化を読み取り、心拍変動（HRV）を解析してストレス指数を出します。心拍数が高く変動が少ないと指数は高くなり、心拍数が落ち着いて変動が大きいと低くなります。" } },
+    { "@type": "Question", "name": "ストレススキャンは無料ですか？", "acceptedAnswer": { "@type": "Answer", "text": "無料でダウンロードできます。App Storeの掲載に、アプリ内購入の表示はありません。アカウントを登録しなくても使い始められます。" } },
+    { "@type": "Question", "name": "ストレススキャンに信憑性はありますか？", "acceptedAnswer": { "@type": "Answer", "text": "開発元は、心拍変動（HRV）の解析にもとづくと説明しています。結果は情報提供が目的で、専門的な診断や治療の代わりにはならないとも明記しています。当スタジオでは精度を確かめていません。" } },
+    { "@type": "Question", "name": "ストレススキャンはサービス終了したのですか？", "acceptedAnswer": { "@type": "Answer", "text": "いいえ、今もダウンロードできます。一度は終了を予定していましたが、利用者の要望を受けてデザインと機能を新しくし、公開を続けています。" } },
+    { "@type": "Question", "name": "ObservaもカメラでHRVを測れますか？", "acceptedAnswer": { "@type": "Answer", "text": "測れません。Observaが読み取るのは、Appleのヘルスケアにあるデータです。HRVはデバイスが記録した場合にだけ表示されるため、Apple Watchの利用をおすすめします。表示する内容は医療上の助言ではありません。カメラで測るほかのアプリは、Welltoryのページで取り上げています。" } }
+  ]
+}
+</script>
+
+<section class="hero hero--home">
+  <div class="hero-left reveal">
+    <p class="overline">カメラで60秒・1〜100の数値・Apple Watch不要</p>
+    <h1 class="h1">ストレススキャンアプリ<br><span class="gradient-text">指で測るか、腕で読むか</span></h1>
+    <p class="lead">ストレススキャンは、その場で指先から測るアプリです。<a href="{% include l.html url="/apps/observa/" %}"{% if l_en %} hreflang="en"{% endif %}>Observa{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>は自分では測らず、ヘルスケアにたまったデータを読みます。Apple Watchをふだん着けているかどうかで、合うほうが変わります。</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="{% include l.html url="/apps/observa/" %}"{% if l_en %} hreflang="en"{% endif %}>Observaを見る{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+      <a class="btn btn-secondary" href="#compare">違いを見る</a>
+    </div>
+  </div>
+</section>
+
+{% include quick-answer.html %}
+
+<section id="compare" class="section reveal">
+  <h2 class="h2">測るタイミングと仕組みの違い</h2>
+  <p class="lead">ストレススキャンについては、App Storeの説明をもとにまとめました。</p>
+  <div class="grid grid-2 stagger">
+    <div class="card">
+      <div class="card-title">数値が出るまで</div>
+      <div class="card-text"><strong>Observa：</strong>Apple Watchを着けて過ごすと、もとになるデータがヘルスケアにたまります。アプリを開けば、今日のストレスとレディネスが出ています。<br><br><strong>ストレススキャン：</strong>カメラとライトに指先を置いて60秒待ちます。ストレス指数と一緒に脈拍もわかります。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">数値のもと</div>
+      <div class="card-text"><strong>Observa：</strong>ストレスの状態を自分のふだんの範囲と比べ、低いHRVや高めの安静時心拍数、短い睡眠といった要因を挙げます。HRVはヘルスケアに記録されるSDNNです。<br><br><strong>ストレススキャン：</strong>指先の血流の変化から心拍を読み取り、HRVを解析します。開発元は、これで自律神経のバランスを見ると説明しています。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">測るときの注意</div>
+      <div class="card-text"><strong>Observa：</strong>レディネスが出るまでに、約5晩分のデータが必要です。HRVや睡眠ステージは、Apple Watchなどが記録した場合だけ表示されます。<br><br><strong>ストレススキャン：</strong>食後や運動の直後は数値が高く出やすいため、安静にして測るよう案内しています。加齢とともに指数が高くなる傾向もあるとしています。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">習慣や場面との関係</div>
+      <div class="card-text"><strong>Observa：</strong>プレミアムの「パターン」が、回復、睡眠、HRVと関連しやすい習慣を順位付きで示します。関連を示すもので、原因を示すものではありません。<br><br><strong>ストレススキャン：</strong>測ったときに仕事中、休日、運動後などのタグを付けると、場面ごとの平均指数を比べられます。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">機種変更</div>
+      <div class="card-text"><strong>Observa：</strong>アカウントもiCloud同期もなく、データはデバイスの中に残ります。<br><br><strong>ストレススキャン：</strong>登録なしで始められます。アカウントを作れば、測定記録を新しい端末へ移せます。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">広告とデータ</div>
+      <div class="card-text"><strong>Observa：</strong>広告はなく、健康データの処理も保存もデバイスの中だけです。<br><br><strong>ストレススキャン：</strong>プライバシー欄には、第三者の広告のために、おおよその位置情報やデバイスIDなどを使う場合があると書かれています。</div>
+    </div>
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">ストレススキャンとObservaの比較表</h2>
+  <p class="lead">いちばんの違いは、自分で測るか、たまったデータを読むかです。</p>
+  <div class="card" style="overflow-x:auto;padding:0;">
+    <table class="compare-matrix" style="width:100%;border-collapse:collapse;font-size:var(--text-sm);">
+      <thead>
+        <tr style="text-align:left;">
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">機能</th>
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">Observa</th>
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">ストレススキャン</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>測り方</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">ヘルスケアから読み取り</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">カメラに指先を60秒</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>Apple Watch</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">推奨（専用アプリあり）</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">不要</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>ストレスの表し方</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">低い・中程度・高い</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">1〜100の数値</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>一緒にわかるもの</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">レディネスと睡眠スコア</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">脈拍</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>リマインダー</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">就寝の時刻</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">測定の時刻</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>料金</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">無料、長期の傾向などはプレミアム</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">ダウンロード無料</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>アカウント</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">不要</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">任意（記録の引き継ぎ用）</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>対応デバイス</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">iPhone、iPad、Apple Watch</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">iPhone</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);"><strong>向いている人</strong></td><td style="padding:var(--s-3) var(--s-4);">Apple Watchを毎日着ける人</td><td style="padding:var(--s-3) var(--s-4);">スマホだけで測りたい人</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="testimonials-footnote" style="margin-top:var(--s-3);">掲載内容と評価は日本のApp Storeのものです（2026年12月24日に確認）。ストレススキャンの評価は5点満点中3.8（2,673件）。価格と機能は変わることがあります。</p>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">その場で測るか、毎日の記録から見るか</h2>
+  <div class="grid grid-2 stagger">
+    <div class="card">
+      <div class="card-title">Observaが向いている人</div>
+      <ul class="bullets">
+        <li>Apple Watchを着けていて、測る手間を省きたい人</li>
+        <li>睡眠やトレーニング負荷も一緒に見たい人</li>
+        <li>広告のないアプリを使いたい人</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="card-title">ストレススキャンが向いている人</div>
+      <ul class="bullets">
+        <li>Apple Watchを持っていない人</li>
+        <li>大事な場面の前に、緊張の度合いを測りたい人</li>
+        <li>仕事中と休日など、場面ごとの数値を比べたい人</li>
+        <li>結果をSNSで共有したい人</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+{% if app %}
+<section class="section reveal">
+  <h2 class="h2">Observaについて</h2>
+  <div class="grid grid-2 stagger">
+    {% include app-card.html app=app %}
+  </div>
+</section>
+{% endif %}
+
+<section id="faq" class="section reveal">
+  <div class="section-center"><p class="overline">質問</p><h2 class="h2">よくある質問</h2></div>
+  <div class="faq">
+    <details class="faq-item" open><summary>ストレススキャンアプリの仕組みは？</summary><div class="faq-a">スマホのカメラで指先の血流の変化を読み取り、心拍変動（HRV）を解析してストレス指数を出します。心拍数が高く変動が少ないと指数は高くなり、心拍数が落ち着いて変動が大きいと低くなります。</div></details>
+    <details class="faq-item"><summary>ストレススキャンは無料ですか？</summary><div class="faq-a">無料でダウンロードできます。App Storeの掲載に、アプリ内購入の表示はありません。アカウントを登録しなくても使い始められます。</div></details>
+    <details class="faq-item"><summary>ストレススキャンに信憑性はありますか？</summary><div class="faq-a">開発元は、心拍変動（HRV）の解析にもとづくと説明しています。結果は情報提供が目的で、専門的な診断や治療の代わりにはならないとも明記しています。当スタジオでは精度を確かめていません。</div></details>
+    <details class="faq-item"><summary>ストレススキャンはサービス終了したのですか？</summary><div class="faq-a">いいえ、今もダウンロードできます。一度は終了を予定していましたが、利用者の要望を受けてデザインと機能を新しくし、公開を続けています。</div></details>
+    <details class="faq-item"><summary>ObservaもカメラでHRVを測れますか？</summary><div class="faq-a">測れません。Observaが読み取るのは、Appleのヘルスケアにあるデータです。HRVはデバイスが記録した場合にだけ表示されるため、Apple Watchの利用をおすすめします。表示する内容は医療上の助言ではありません。カメラで測るほかのアプリは、<a href="{% include l.html url="/alternatives/welltory/" %}"{% if l_en %} hreflang="en"{% endif %}>Welltoryのページ{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>で取り上げています。</div></details>
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">習慣アプリとウェアラブル</h2>
+  <p class="lead">カメラを使わずに毎日の状態を記録するアプリや機器も取り上げています。</p>
+  <div class="grid grid-3 stagger">
+    <a class="card" href="/ja/alternatives/otterlife/">
+      <div class="card-title">カワウソと続けるOtterLifeの使い方と料金</div>
+      <div class="card-text">OtterLifeはカワウソとタスクで健康習慣を続けるアプリ。Observaは睡眠、HRV、ストレスの数値を読み解きます。</div>
+    </a>
+    <a class="card" href="/ja/alternatives/ringconn/">
+      <div class="card-title">RingConnの評判と購入前に知りたいこと</div>
+      <div class="card-text">睡眠や活動を指輪で記録するのがRingConn。Apple Watchを使っていて、指輪を買い足したくないならObservaです。</div>
+    </a>
+    <a class="card" href="/ja/alternatives/whoop/">
+      <div class="card-title">WHOOPの料金と、専用バンドのいらない代わりのアプリ</div>
+      <div class="card-text">Observaなら、手元のApple Watchのデータから毎朝のレディネスがわかり、バンドを買う必要はありません。専用バンドの高頻度な計測がほしい人にはWHOOPが合います。</div>
+    </a>
+  </div>
+  <div class="actions" style="margin-top:var(--s-4);justify-content:center;">
+    <a class="btn btn-secondary" href="{% include l.html url="/alternatives/" %}"{% if l_en %} hreflang="en"{% endif %}>{{ t.alt_all_comparisons }}{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>
+
+<section class="cta-section reveal">
+  <p class="overline">使ってみる</p>
+  <h2 class="h2">Apple Watchのデータからストレスを見る</h2>
+  <p class="lead">ふだんApple Watchを着けているなら、測る時間を取らなくても今日の状態がわかります。ストレスの表示は無料です。</p>
+  <div class="actions">
+    <a class="btn btn-primary" href="{% include l.html url="/apps/observa/" %}"{% if l_en %} hreflang="en"{% endif %}>Observaを詳しく見る{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>

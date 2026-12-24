@@ -1,0 +1,202 @@
+---
+layout: default
+local_only: true
+permalink: /ja/alternatives/shifter/
+title: "シフターアプリの使い方と給料計算、有料版でできること"
+quick_answer: "シフターアプリ（SHIFTAR）の使い方は、早番や夜勤などのボタンをタップしてカレンダーにシフトを書き込み、次の給料の金額を確かめるのが基本です。当スタジオのアプリAfterShiftに給料計算はなく、扱うのは夜勤や交代勤務の睡眠と回復です。シフターのダウンロードは無料で、プレミアム（月額¥200、年額¥980）にすると、ウィジェット、自動バックアップ、広告の非表示が加わります。給料の管理が目的ならシフターを選んでください。"
+seo:
+  title: "シフターアプリの使い方・無料と有料の違い"
+  description: "シフターアプリ（SHIFTAR）の基本の使い方と、給料計算、プレミアムの料金、機種変更での引き継ぎをまとめました。夜勤の睡眠を見たい人向けにAfterShiftも紹介しています。"
+  keywords:
+    - "シフター アプリ 使い方"
+    - "シフター アプリ 無料"
+    - "シフター アプリ 有料"
+    - "シフター アプリ 引き継ぎ"
+    - "シフター アプリ"
+last_updated: 2026-12-24
+---
+{%- include t.html -%}
+{%- assign app = site.apps | where: "slug", "aftershift" | first -%}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "{{ site.url }}/ja/alternatives/shifter/#webpage",
+  "url": "{{ site.url }}/ja/alternatives/shifter/",
+  "name": {{ page.seo.title | jsonify }},
+  "description": {{ page.seo.description | jsonify }},
+  "isPartOf": { "@id": "{{ site.url }}/ja/#website" },
+  "about": { "@id": "{{ site.url }}/#organization" },
+  "inLanguage": "ja",
+  "breadcrumb": {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Lagerland Apps", "item": "{{ site.url }}/ja/" },
+      { "@type": "ListItem", "position": 2, "name": "比較", "item": "{{ site.url }}/ja/alternatives/" },
+      { "@type": "ListItem", "position": 3, "name": "シフターとの比較", "item": "{{ site.url }}/ja/alternatives/shifter/" }
+    ]
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "ja",
+  "mainEntity": [
+    { "@type": "Question", "name": "シフターアプリの使い方は？", "acceptedAnswer": { "@type": "Answer", "text": "早番や夜勤などのボタンをタップし、カレンダーにシフトを書き込みます。書き込んだ分をもとに、次の給料日の金額と、今日まで働いた分の給料が表示されます。" } },
+    { "@type": "Question", "name": "シフターは無料と有料で何が違いますか？", "acceptedAnswer": { "@type": "Answer", "text": "プレミアムだけの機能は、ウィジェット、iCloud Driveへの自動バックアップ、追加の色、広告の非表示です。シフトの書き込みと給料計算は、プレミアムだけの機能には入っていません。" } },
+    { "@type": "Question", "name": "シフターのデータは機種変更で引き継げますか？", "acceptedAnswer": { "@type": "Answer", "text": "プレミアムなら引き継げます。データがiCloud Driveに自動でバックアップされ、新しいスマホで最後に使っていた状態に戻せます。" } },
+    { "@type": "Question", "name": "シフタープレミアムを解約するには？", "acceptedAnswer": { "@type": "Answer", "text": "iPhoneの「設定」＞自分の名前＞「サブスクリプション」で手続きします。更新日の24時間以上前に解約しないと、自動で更新されます。App Storeの返金の手順はサポートページにまとめています。" } },
+    { "@type": "Question", "name": "シフターのほかに給料計算ができるアプリは？", "acceptedAnswer": { "@type": "Answer", "text": "シフトボードとシフト手帳があります。どちらも入力したシフトから給料を計算するアプリで、シフトカレンダーアプリのガイドで比べています。当スタジオのAfterShiftに給料計算の機能はありません。" } }
+  ]
+}
+</script>
+
+<section class="hero hero--home">
+  <div class="hero-left reveal">
+    <p class="overline">給料計算・プレミアム・機種変更</p>
+    <h1 class="h1">シフターアプリの<br><span class="gradient-text">使い方と給料計算</span></h1>
+    <p class="lead">シフターは、シフトを書き込むと給料の金額もわかるカレンダーです。AfterShiftは夜勤や交代勤務の睡眠を記録するアプリで、給料計算には使えません。</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="{% include l.html url="/apps/aftershift/" %}"{% if l_en %} hreflang="en"{% endif %}>AfterShiftを見る{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+      <a class="btn btn-secondary" href="#compare">違いを見る</a>
+    </div>
+  </div>
+</section>
+
+{% include quick-answer.html %}
+
+<section id="compare" class="section reveal">
+  <h2 class="h2">給料を見るシフター、睡眠を見るAfterShift</h2>
+  <p class="lead">シフターの機能と料金は、日本のApp Storeで確認した内容です。</p>
+  <div class="grid grid-2 stagger">
+    <div class="card">
+      <div class="card-title">給料の計算</div>
+      <div class="card-text"><strong>AfterShift：</strong>給料は計算しません。代わりに、勤務と勤務の間に眠った時間と、睡眠負債の推移を確認できます。<br><br><strong>シフター：</strong>次の給料日にもらえる金額と、今日まで働いた分の金額を表示します。今日までの分は毎日更新されます。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">シフトの書き込み</div>
+      <div class="card-text"><strong>AfterShift：</strong>日勤と夜勤が決まった順で回る勤務なら、周期を一度登録するだけです。続きは自動で入ります。<br><br><strong>シフター：</strong>早番、遅番、日勤、夜勤などのボタンにタッチして、日付に書き込みます。私用の予定も同じカレンダーに入れます。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">iPhoneのカレンダー</div>
+      <div class="card-text"><strong>AfterShift：</strong>予定の中からシフトを検出して取り込みます。無料版は1つのカレンダーから14日先まで、Premiumは複数のカレンダーを自動で同期します。<br><br><strong>シフター：</strong>標準のカレンダーに対応しています。すでに入れてある予定は、設定なしで引き継げます。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">機種変更と故障</div>
+      <div class="card-text"><strong>AfterShift：</strong>記録は1台のiPhoneの中にあり、iCloud同期はありません。アプリを削除すると記録も消えます。<br><br><strong>シフター：</strong>プレミアムでは、データがiCloud Driveに自動で保存されます。新しいスマホでも、最後に使ったときの状態に戻せます。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">ウィジェット</div>
+      <div class="card-text"><strong>AfterShift：</strong>「次のシフト」「シフトプラン」「シフト表」の3種類を無料で使えます。<br><br><strong>シフター：</strong>今日の予定と1週間の予定を表示します。プレミアムの機能です。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">料金と広告</div>
+      <div class="card-text"><strong>AfterShift：</strong>無料版にも広告はありません。準備度やシフト回復スコアを使うPremiumは、月額{P_MONTHLY@aftershift}、年額{P_YEARLY@aftershift}、買い切り{P_LIFETIME@aftershift}から選べます。月額と年額には{TRIAL@aftershift}があります。<br><br><strong>シフター：</strong>プレミアムは月額¥200か年額¥980で、初回は無料お試しがあります。広告を消すだけなら、<wbr>¥500の「広告を非表示」もあります。</div>
+    </div>
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">給料計算と睡眠の記録を並べて比較</h2>
+  <p class="lead">知りたいのが給料か睡眠かで、選ぶアプリが変わります。</p>
+  <div class="card" style="overflow-x:auto;padding:0;">
+    <table class="compare-matrix" style="width:100%;border-collapse:collapse;font-size:var(--text-sm);">
+      <thead>
+        <tr style="text-align:left;">
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">機能</th>
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">AfterShift</th>
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">シフター</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>給料計算</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">なし</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">あり</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>シフトの入力</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">周期で自動入力</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">ボタンで書き込み</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>ウィジェット</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">3種類は無料</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">プレミアム</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>バックアップ</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">iCloud同期なし</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">プレミアム（iCloud）</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>広告</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">なし</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">あり、有料で非表示</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>対応端末</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">iPhone、Apple Watch</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">iPhone</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>iPhoneのカレンダー</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">予定からシフトを検出</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">標準カレンダーに対応</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);"><strong>向いている人</strong></td><td style="padding:var(--s-3) var(--s-4);">勤務の間の睡眠を見たい人</td><td style="padding:var(--s-3) var(--s-4);">次の給料を知りたい人</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="testimonials-footnote" style="margin-top:var(--s-3);">価格と評価は日本のApp Storeの掲載内容です（2026年12月24日に確認）。シフターの評価は5点満点中4.4（7,471件）です。価格と機能は変わることがあります。AfterShiftの記録と通知は医療上の助言ではありません。</p>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">どんな人に合うか</h2>
+  <div class="grid grid-2 stagger">
+    <div class="card">
+      <div class="card-title">AfterShiftが向いている人</div>
+      <ul class="bullets">
+        <li>日勤と夜勤が入れ替わり、眠る時間帯が変わる人</li>
+        <li>夜勤前の仮眠も含めて睡眠時間を確かめたい人</li>
+        <li>次の勤務までの残り時間をロック画面で見たい人</li>
+        <li>無料でも広告のないアプリを使いたい人</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="card-title">シフターが向いている人</div>
+      <ul class="bullets">
+        <li>バイトや介護の仕事の給料を先に知りたい人</li>
+        <li>紙のカレンダーに書く感覚で予定を入れたい人</li>
+        <li>シフトと私用の予定を1つにまとめたい人</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+{% if app %}
+<section class="section reveal">
+  <h2 class="h2">AfterShiftについて</h2>
+  <div class="grid grid-2 stagger">
+    {% include app-card.html app=app %}
+  </div>
+</section>
+{% endif %}
+
+<section id="faq" class="section reveal">
+  <div class="section-center"><p class="overline">質問</p><h2 class="h2">よくある質問</h2></div>
+  <div class="faq">
+    <details class="faq-item" open><summary>シフターアプリの使い方は？</summary><div class="faq-a">早番や夜勤などのボタンをタップし、カレンダーにシフトを書き込みます。書き込んだ分をもとに、次の給料日の金額と、今日まで働いた分の給料が表示されます。</div></details>
+    <details class="faq-item"><summary>シフターは無料と有料で何が違いますか？</summary><div class="faq-a">プレミアムだけの機能は、ウィジェット、iCloud Driveへの自動バックアップ、追加の色、広告の非表示です。シフトの書き込みと給料計算は、プレミアムだけの機能には入っていません。</div></details>
+    <details class="faq-item"><summary>シフターのデータは機種変更で引き継げますか？</summary><div class="faq-a">プレミアムなら引き継げます。データがiCloud Driveに自動でバックアップされ、新しいスマホで最後に使っていた状態に戻せます。</div></details>
+    <details class="faq-item"><summary>シフタープレミアムを解約するには？</summary><div class="faq-a">iPhoneの「設定」＞自分の名前＞「サブスクリプション」で手続きします。更新日の24時間以上前に解約しないと、自動で更新されます。App Storeの返金の手順は<a href="{% include l.html url="/support/" %}"{% if l_en %} hreflang="en"{% endif %}>サポートページ{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>にまとめています。</div></details>
+    <details class="faq-item"><summary>シフターのほかに給料計算ができるアプリは？</summary><div class="faq-a">シフトボードとシフト手帳があります。どちらも入力したシフトから給料を計算するアプリで、<a href="/ja/guides/shift-calendar-apps/">シフトカレンダーアプリのガイド</a>で比べています。当スタジオのAfterShiftに給料計算の機能はありません。</div></details>
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">シフト共有と睡眠のアプリ</h2>
+  <p class="lead">看護師向けの共有カレンダーや、睡眠負債を表示するアプリを取り上げています。</p>
+  <div class="grid grid-3 stagger">
+    <a class="card" href="/ja/alternatives/rise-sleep-tracker/">
+      <div class="card-title">睡眠アプリRISEの代わりになる夜勤向けアプリ</div>
+      <div class="card-text">昼間の睡眠や仮眠も含めて、勤務から次の勤務までの回復を測るのがAfterShiftです。生活時間が一定で、エネルギーの予測がほしいならRISEが向いています。</div>
+    </a>
+    <a class="card" href="/ja/alternatives/supershift/">
+      <div class="card-title">Supershiftの使い方とPro版の料金</div>
+      <div class="card-text">シフト表と睡眠を一緒に記録するならAfterShiftです。給与の集計、シフトの共有、起床アラームが必要ならSupershiftが向いています。</div>
+    </a>
+    <a class="card" href="/ja/alternatives/nasukare/">
+      <div class="card-title">ナスカレに似たアプリ3本と夜勤の睡眠記録</div>
+      <div class="card-text">友達とのシフト共有ならナスカレです。AfterShiftに共有機能はなく、準夜勤や深夜勤の前後の睡眠と回復を記録します。</div>
+    </a>
+  </div>
+  <div class="actions" style="margin-top:var(--s-4);justify-content:center;">
+    <a class="btn btn-secondary" href="{% include l.html url="/alternatives/" %}"{% if l_en %} hreflang="en"{% endif %}>{{ t.alt_all_comparisons }}{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>
+
+<section class="cta-section reveal">
+  <p class="overline">使ってみる</p>
+  <h2 class="h2">次の勤務までの睡眠を確かめる</h2>
+  <p class="lead">AfterShiftの無料版で、シフトの登録、睡眠の読み込み、次の勤務に合わせた通知を使えます。</p>
+  <div class="actions">
+    <a class="btn btn-primary" href="{% include l.html url="/apps/aftershift/" %}"{% if l_en %} hreflang="en"{% endif %}>AfterShiftを詳しく見る{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>

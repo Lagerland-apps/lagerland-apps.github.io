@@ -1,0 +1,204 @@
+---
+layout: default
+local_only: true
+permalink: /ja/alternatives/shift-work-calendar/
+title: "シフト勤務カレンダーの使い方：無料の範囲と共有"
+quick_answer: "シフト勤務カレンダー（シフカレ）の使い方は、早番や夜勤などのシフトパターンを用意し、ボタンを順にタップして日付に登録するのが基本です。勤務表を書き込むシフカレに対し、当スタジオのアプリAfterShiftが記録するのは交代勤務の合間の睡眠と回復で、シフトの共有や給料計算はできません。シフカレは、登録、家族への共有、アラーム、有給休暇の管理まで無料です。プレミアムプランでは、広告の非表示、iOSカレンダー連携、iCloud同期などが加わります。"
+seo:
+  title: "シフト勤務カレンダーの使い方：無料でできること"
+  description: "シフト勤務カレンダー（シフカレ）の使い方と、無料の機能、プレミアムプランの料金、家族への共有方法を紹介。夜勤の睡眠を記録するAfterShiftとの違いもわかります。"
+  keywords:
+    - "シフト勤務カレンダー 使い方"
+    - "シフト勤務カレンダー 無料"
+    - "シフト勤務カレンダー 共有"
+    - "シフト勤務カレンダー アプリ"
+    - "シフト勤務カレンダー シフカレ"
+    - "シフト勤務カレンダーパソコン"
+last_updated: 2026-12-24
+---
+{%- include t.html -%}
+{%- assign app = site.apps | where: "slug", "aftershift" | first -%}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "{{ site.url }}/ja/alternatives/shift-work-calendar/#webpage",
+  "url": "{{ site.url }}/ja/alternatives/shift-work-calendar/",
+  "name": {{ page.seo.title | jsonify }},
+  "description": {{ page.seo.description | jsonify }},
+  "isPartOf": { "@id": "{{ site.url }}/ja/#website" },
+  "about": { "@id": "{{ site.url }}/#organization" },
+  "inLanguage": "ja",
+  "breadcrumb": {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Lagerland Apps", "item": "{{ site.url }}/ja/" },
+      { "@type": "ListItem", "position": 2, "name": "比較", "item": "{{ site.url }}/ja/alternatives/" },
+      { "@type": "ListItem", "position": 3, "name": "シフト勤務カレンダーとの比較", "item": "{{ site.url }}/ja/alternatives/shift-work-calendar/" }
+    ]
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "ja",
+  "mainEntity": [
+    { "@type": "Question", "name": "シフト勤務カレンダーの使い方は？", "acceptedAnswer": { "@type": "Answer", "text": "最初に、早番や夜勤などのシフトパターンを自分の職場に合わせて編集します。次に、ボタンを順にタップして日付に登録します。決まった並びの勤務はテンプレートから登録できます。アラーム、メモ、ウィジェットも設定できます。" } },
+    { "@type": "Question", "name": "シフト勤務カレンダーは無料でどこまで使えますか？", "acceptedAnswer": { "@type": "Answer", "text": "シフトの登録、メモ、アラーム、家族や友人への共有、ローテーション、ウィジェット、有給休暇の管理が無料です。広告の非表示、iOSカレンダー連携、同僚も含めたシフト表、検索、iCloud同期は、プレミアムプランで使えます。" } },
+    { "@type": "Question", "name": "シフカレのシフトを家族に共有するには？", "acceptedAnswer": { "@type": "Answer", "text": "カレンダーの画像かテキストを、メールやメッセージアプリで送ります。icsファイルで送れば、家族のカレンダーにシフトを追加できます。" } },
+    { "@type": "Question", "name": "シフト勤務カレンダーのシフトをパソコンで見るには？", "acceptedAnswer": { "@type": "Answer", "text": "シフトをicsファイルで送り、パソコンのカレンダーアプリに取り込む方法があります。プレミアムプランならiOSカレンダーと同期でき、ほかの会社のカレンダーサービスとも連動します。" } },
+    { "@type": "Question", "name": "シフト勤務カレンダーとAfterShiftの違いは？", "acceptedAnswer": { "@type": "Answer", "text": "シフト勤務カレンダーは、勤務と予定を書き込んで人に見せるためのアプリです。AfterShiftは、勤務と勤務の間の睡眠を測るアプリです。AfterShiftにはiPad版がなく、勤務表の共有も有給休暇の日数管理もできません。ほかのカレンダーも見たい場合は、目的別のシフトカレンダー比較を参考にしてください。" } }
+  ]
+}
+</script>
+
+<section class="hero hero--home">
+  <div class="hero-left reveal">
+    <p class="overline">シフカレの登録・共有・有料プラン</p>
+    <h1 class="h1">シフト勤務<wbr>カレンダーの<br><span class="gradient-text">使い方と無料の範囲</span></h1>
+    <p class="lead">シフカレは、シフトも予定も有給休暇もまとめて書き込むカレンダーです。AfterShiftは睡眠と回復を記録するアプリで、勤務表を家族や同僚に見せる用途には使えません。</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="{% include l.html url="/apps/aftershift/" %}"{% if l_en %} hreflang="en"{% endif %}>AfterShiftを見る{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+      <a class="btn btn-secondary" href="#compare">違いを見る</a>
+    </div>
+  </div>
+</section>
+
+{% include quick-answer.html %}
+
+<section id="compare" class="section reveal">
+  <h2 class="h2">シフカレの機能とAfterShiftの違い</h2>
+  <p class="lead">シフカレの機能は、App Storeの説明から無料と有料に分けて整理しました。</p>
+  <div class="grid grid-2 stagger">
+    <div class="card">
+      <div class="card-title">シフトパターンの準備</div>
+      <div class="card-text"><strong>AfterShift：</strong>用意された7つの周期から選びます。どれも合わなければ、最長12週間の周期を自分で組みます。<br><br><strong>シフト勤務カレンダー：</strong>早番、遅番、夜勤などの名前、色、勤務時間、休憩時間を、職場に合わせて編集します。準備ができたら、ボタンを順にタップして日付に入れます。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">3組2交代などの繰り返し</div>
+      <div class="card-text"><strong>AfterShift：</strong>周期を登録すると、8週間先まで自動で入力されます。勤務が変わったら、シフトを長押しして移動や入れ替えをします。<br><br><strong>シフト勤務カレンダー：</strong>勤務の並びをテンプレートにして、繰り返し登録します。テンプレートは自由に作れます。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">有給休暇とメモ</div>
+      <div class="card-text"><strong>AfterShift：</strong>休みの日に「有給休暇」などの名前を付けられます。取得日数や残りは集計しません。<br><br><strong>シフト勤務カレンダー：</strong>有給休暇を何日取り、あと何日残っているかを確認できます。日ごとのメモには、絵文字や背景色を付けられます。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">家族や同僚への共有</div>
+      <div class="card-text"><strong>AfterShift：</strong>勤務の予定を人に送る機能はありません。<br><br><strong>シフト勤務カレンダー：</strong>カレンダーを画像にして送れるほか、テキストやicsファイルでも渡せます。プレミアムプランでは同僚の分も並べたシフト表を作り、PDF出力や印刷ができます。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">勤務前後のお知らせ</div>
+      <div class="card-text"><strong>AfterShift：</strong>眠る準備のための通知です。リラックスタイム、仮眠の時間帯、カフェインカットオフを、次の勤務から逆算して知らせます。<br><br><strong>シフト勤務カレンダー：</strong>出勤のためのアラームです。早番や夜勤の時間に合わせて鳴ります。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">有料プランの料金</div>
+      <div class="card-text"><strong>AfterShift：</strong>睡眠の記録と通知は無料です。Premiumには、{TRIAL@aftershift}付きの月額{P_MONTHLY@aftershift}と年額{P_YEARLY@aftershift}、買い切りの{P_LIFETIME@aftershift}があります。<br><br><strong>シフト勤務カレンダー：</strong>プレミアムプランは1ヶ月¥240、1年¥1,920です。広告無しプランは1ヶ月¥160、1年¥1,250で、どちらにも6ヶ月のプランがあります。</div>
+    </div>
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">機能ごとの比較：シフカレとAfterShift</h2>
+  <p class="lead">右の列の「プレミアム」は、シフト勤務カレンダーのプレミアムプランを指します。</p>
+  <div class="card" style="overflow-x:auto;padding:0;">
+    <table class="compare-matrix" style="width:100%;border-collapse:collapse;font-size:var(--text-sm);">
+      <thead>
+        <tr style="text-align:left;">
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">機能</th>
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">AfterShift</th>
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">シフト勤務カレンダー</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>シフトの入力</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">周期を自動入力</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">ボタンを順にタップ</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>繰り返しの勤務</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">最長12週間の周期</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">テンプレートを自作</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>家族への共有</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">なし</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">画像、テキスト、ics</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>同僚の分のシフト表</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">なし</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">プレミアム</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>有給休暇の残り</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">なし</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">無料で確認</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>広告</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">なし</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">有料プランで非表示</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>端末間の同期</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">なし</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">プレミアム（iCloud）</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>対応端末</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">iPhone、Apple Watch</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">iPhone、iPad</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);"><strong>向いている人</strong></td><td style="padding:var(--s-3) var(--s-4);">夜勤明けの睡眠を記録したい人</td><td style="padding:var(--s-3) var(--s-4);">勤務表を家族と共有したい人</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="testimonials-footnote" style="margin-top:var(--s-3);">価格と評価は日本のApp Storeの掲載内容です（2026年12月24日に確認）。シフト勤務カレンダーの評価は5点満点中4.4（47,033件）です。価格と機能は変わることがあります。AfterShiftが示す数値は医療上の助言ではありません。</p>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">勤務表はシフカレ、睡眠はAfterShift</h2>
+  <div class="grid grid-2 stagger">
+    <div class="card">
+      <div class="card-title">AfterShiftが向いている人</div>
+      <ul class="bullets">
+        <li>夜勤明けの睡眠と仮眠を合わせて見たい人</li>
+        <li>寝る準備を始める時刻を知らせてほしい人</li>
+        <li>手首で次のシフトを確認したい人</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="card-title">シフト勤務カレンダーが向いている人</div>
+      <ul class="bullets">
+        <li>家族に勤務予定を画像で送りたい人</li>
+        <li>有給休暇の残りも一緒に管理したい人</li>
+        <li>同僚の分も並べたシフト表を印刷したい人</li>
+        <li>iPadでも同じ予定を見たい人</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+{% if app %}
+<section class="section reveal">
+  <h2 class="h2">AfterShiftについて</h2>
+  <div class="grid grid-2 stagger">
+    {% include app-card.html app=app %}
+  </div>
+</section>
+{% endif %}
+
+<section id="faq" class="section reveal">
+  <div class="section-center"><p class="overline">質問</p><h2 class="h2">よくある質問</h2></div>
+  <div class="faq">
+    <details class="faq-item" open><summary>シフト勤務カレンダーの使い方は？</summary><div class="faq-a">最初に、早番や夜勤などのシフトパターンを自分の職場に合わせて編集します。次に、ボタンを順にタップして日付に登録します。決まった並びの勤務はテンプレートから登録できます。アラーム、メモ、ウィジェットも設定できます。</div></details>
+    <details class="faq-item"><summary>シフト勤務カレンダーは無料でどこまで使えますか？</summary><div class="faq-a">シフトの登録、メモ、アラーム、家族や友人への共有、ローテーション、ウィジェット、有給休暇の管理が無料です。広告の非表示、iOSカレンダー連携、同僚も含めたシフト表、検索、iCloud同期は、プレミアムプランで使えます。</div></details>
+    <details class="faq-item"><summary>シフカレのシフトを家族に共有するには？</summary><div class="faq-a">カレンダーの画像かテキストを、メールやメッセージアプリで送ります。icsファイルで送れば、家族のカレンダーにシフトを追加できます。</div></details>
+    <details class="faq-item"><summary>シフト勤務カレンダーのシフトをパソコンで見るには？</summary><div class="faq-a">シフトをicsファイルで送り、パソコンのカレンダーアプリに取り込む方法があります。プレミアムプランならiOSカレンダーと同期でき、ほかの会社のカレンダーサービスとも連動します。</div></details>
+    <details class="faq-item"><summary>シフト勤務カレンダーとAfterShiftの違いは？</summary><div class="faq-a">シフト勤務カレンダーは、勤務と予定を書き込んで人に見せるためのアプリです。AfterShiftは、勤務と勤務の間の睡眠を測るアプリです。AfterShiftにはiPad版がなく、勤務表の共有も有給休暇の日数管理もできません。ほかのカレンダーも見たい場合は、<a href="/ja/guides/shift-calendar-apps/">目的別のシフトカレンダー比較</a>を参考にしてください。</div></details>
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">シフト管理と睡眠のアプリ</h2>
+  <p class="lead">給料計算、同僚との予定の共有、睡眠負債の記録のどれを重視するかで選べます。</p>
+  <div class="grid grid-3 stagger">
+    <a class="card" href="/ja/alternatives/shifter/">
+      <div class="card-title">シフターアプリの使い方と給料計算、有料版でできること</div>
+      <div class="card-text">働いた分の給料を知りたいならシフターです。AfterShiftは給料を計算せず、夜勤の睡眠と回復を記録します。</div>
+    </a>
+    <a class="card" href="/ja/alternatives/rise-sleep-tracker/">
+      <div class="card-title">睡眠アプリRISEの代わりになる夜勤向けアプリ</div>
+      <div class="card-text">昼間の睡眠や仮眠も含めて、勤務から次の勤務までの回復を測るのがAfterShiftです。生活時間が一定で、エネルギーの予測がほしいならRISEが向いています。</div>
+    </a>
+    <a class="card" href="/ja/alternatives/supershift/">
+      <div class="card-title">Supershiftの使い方とPro版の料金</div>
+      <div class="card-text">シフト表と睡眠を一緒に記録するならAfterShiftです。給与の集計、シフトの共有、起床アラームが必要ならSupershiftが向いています。</div>
+    </a>
+  </div>
+  <div class="actions" style="margin-top:var(--s-4);justify-content:center;">
+    <a class="btn btn-secondary" href="{% include l.html url="/alternatives/" %}"{% if l_en %} hreflang="en"{% endif %}>{{ t.alt_all_comparisons }}{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>
+
+<section class="cta-section reveal">
+  <p class="overline">使ってみる</p>
+  <h2 class="h2">交代勤務の睡眠を記録する</h2>
+  <p class="lead">4勤2休も3組2交代も、周期として一度登録すれば続きが自動で入ります。昼間の睡眠や仮眠の読み込みも、無料版で使えます。</p>
+  <div class="actions">
+    <a class="btn btn-primary" href="{% include l.html url="/apps/aftershift/" %}"{% if l_en %} hreflang="en"{% endif %}>AfterShiftを詳しく見る{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>

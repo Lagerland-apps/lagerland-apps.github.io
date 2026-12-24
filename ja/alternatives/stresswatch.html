@@ -1,0 +1,200 @@
+---
+layout: default
+local_only: true
+permalink: /ja/alternatives/stresswatch/
+title: "StressWatchの使い方とProの料金、Observaとの違い"
+quick_answer: "StressWatchの使い方は、Apple Watchを着けて過ごし、心拍変動（HRV）や安静時心拍数から出たストレスの状態をアプリで確認する、という流れです。HRVの値は文字盤にも表示でき、ストレスが高いときは警告が届きます。ダウンロードは無料で、有料機能はStressWatch Proに含まれます。当スタジオのObservaは、ストレスを自分のベースラインと比べ、睡眠スコアやレディネスと並べて示します。ストレスを知らせる通知はないので、警告がほしいならStressWatchです。"
+seo:
+  title: "StressWatchの使い方とProの料金｜Observa"
+  description: "StressWatchの使い方と、週額、月額、年額に分かれるProの料金、プライバシー欄の内容をまとめました。ストレスを睡眠と並べて見るObservaとの違いも載せています。"
+  keywords:
+    - "stresswatch 使い方"
+    - "stresswatch 無料"
+    - "stresswatch 安全性"
+    - "stresswatch レビュー"
+    - "stresswatch アプリ"
+    - "stresswatch pro"
+last_updated: 2026-12-24
+---
+{%- include t.html -%}
+{%- assign app = site.apps | where: "slug", "observa" | first -%}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "{{ site.url }}/ja/alternatives/stresswatch/#webpage",
+  "url": "{{ site.url }}/ja/alternatives/stresswatch/",
+  "name": {{ page.seo.title | jsonify }},
+  "description": {{ page.seo.description | jsonify }},
+  "isPartOf": { "@id": "{{ site.url }}/ja/#website" },
+  "about": { "@id": "{{ site.url }}/#organization" },
+  "inLanguage": "ja",
+  "breadcrumb": {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Lagerland Apps", "item": "{{ site.url }}/ja/" },
+      { "@type": "ListItem", "position": 2, "name": "比較", "item": "{{ site.url }}/ja/alternatives/" },
+      { "@type": "ListItem", "position": 3, "name": "StressWatchとの比較", "item": "{{ site.url }}/ja/alternatives/stresswatch/" }
+    ]
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "ja",
+  "mainEntity": [
+    { "@type": "Question", "name": "StressWatchの使い方は？", "acceptedAnswer": { "@type": "Answer", "text": "Apple Watchを着けて過ごし、記録されたHRVや安静時心拍数から出たストレスの状態をアプリで見ます。HRVの値を文字盤に置けば、腕を上げて確認できます。変化は、週ごと、月ごとの統計で振り返ります。" } },
+    { "@type": "Question", "name": "StressWatchは無料で使えますか？", "acceptedAnswer": { "@type": "Answer", "text": "ダウンロードは無料ですが、有料機能を使うにはStressWatch Proが必要です。Proの料金は週額¥600、月額¥990、年額¥5,990または¥8,000です。" } },
+    { "@type": "Question", "name": "StressWatchの安全性は？", "acceptedAnswer": { "@type": "Answer", "text": "データの扱いは、App Storeのプライバシー欄で確認できます。購入に関するデータはトラッキングに使われる場合があり、使用状況データと診断はユーザーに関連付けられない扱いです。開発元が示した内容で、Appleは検証していません。Observaにはアカウントがなく、健康データをデバイスの外に送りません。" } },
+    { "@type": "Question", "name": "StressWatchでストレスの診断はできますか？", "acceptedAnswer": { "@type": "Answer", "text": "できません。StressWatch自身が、アプリの情報を医療上の助言や診断として扱わないよう案内しています。Observaのストレス表示もふだんの範囲との比較で、医療上の助言ではありません。" } },
+    { "@type": "Question", "name": "ObservaはStressWatchの代わりになりますか？", "acceptedAnswer": { "@type": "Answer", "text": "睡眠や回復と一緒にストレスを見たいなら、代わりになります。ただし警告の機能はないので、通知を頼りにしている人にはStressWatchのほうが合います。" } }
+  ]
+}
+</script>
+
+<section class="hero hero--home">
+  <div class="hero-left reveal">
+    <p class="overline">Apple Watch・心拍変動・ストレスの警告</p>
+    <h1 class="h1">StressWatchの使い方<br><span class="gradient-text">HRVで見るストレス</span></h1>
+    <p class="lead">StressWatchは、Apple Watchのデータからストレスの状態を見るアプリです。始め方、Proの料金、解約の手順を確かめてから、睡眠や回復と一緒に見る<a href="{% include l.html url="/apps/observa/" %}"{% if l_en %} hreflang="en"{% endif %}>Observa{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>と比べます。</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="{% include l.html url="/apps/observa/" %}"{% if l_en %} hreflang="en"{% endif %}>Observaを見る{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+      <a class="btn btn-secondary" href="#compare">違いを見る</a>
+    </div>
+  </div>
+</section>
+
+{% include quick-answer.html %}
+
+<section id="compare" class="section reveal">
+  <h2 class="h2">準備から毎日の確認まで</h2>
+  <p class="lead">StressWatchの機能は、App Storeの説明にもとづいています。</p>
+  <div class="grid grid-2 stagger">
+    <div class="card">
+      <div class="card-title">始めるのに必要なもの</div>
+      <div class="card-text"><strong>Observa：</strong>iPhoneかiPadで、Appleのヘルスケアへのアクセスを許可します。アカウントは作りません。レディネスが出るまでには、約5晩分のデータが必要です。<br><br><strong>StressWatch：</strong>watchOS 9.0以降のApple Watchを着けて過ごします。記録されたHRVや安静時心拍数などから、体の疲れと心理的なストレスを分析します。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">ストレスの見え方</div>
+      <div class="card-text"><strong>Observa：</strong>「低い」「中程度」「高い」の3段階です。自分のふだんの範囲と比べ、低いHRV、高めの安静時心拍数、短い睡眠といった要因も挙げます。<br><br><strong>StressWatch：</strong>「ストレスバブル」というキャラクターの色が、ストレスの状態に合わせて変わります。数字だけを見せないために作られました。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">ストレスが高いとき</div>
+      <div class="card-text"><strong>Observa：</strong>ストレスを知らせる通知はありません。アプリを開くか、ウィジェット（データの表示はプレミアム）で確認します。<br><br><strong>StressWatch：</strong>警告で知らせます。HRVの値を文字盤に置き、腕を上げて確かめることもできます。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">あとから振り返る</div>
+      <div class="card-text"><strong>Observa：</strong>指標ごとの傾向は、7日間が無料、30日、90日、365日がプレミアムです。<br><br><strong>StressWatch：</strong>週ごと、月ごとの統計があり、前の月とストレスの値を比べられます。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">支払いと解約</div>
+      <div class="card-text"><strong>Observa：</strong>毎日のスコアは無料です。プレミアムには月額と年額のほか、買い切りもあります。<br><br><strong>StressWatch：</strong>Proは自動更新です。やめるときは期間が終わる前に、「設定」＞自分の名前＞「サブスクリプション」で解約します。詳しい手順は<a href="{% include l.html url="/support/" %}"{% if l_en %} hreflang="en"{% endif %}>サポートページ{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>にあります。</div>
+    </div>
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">料金と機能の一覧</h2>
+  <p class="lead">StressWatchの年額は、購入項目に2つの金額が並んでいます。</p>
+  <div class="card" style="overflow-x:auto;padding:0;">
+    <table class="compare-matrix" style="width:100%;border-collapse:collapse;font-size:var(--text-sm);">
+      <thead>
+        <tr style="text-align:left;">
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">機能</th>
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">Observa</th>
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">StressWatch</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>無料の範囲</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">毎日のスコアと7日間の傾向</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">ダウンロード（有料機能はPro）</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>週額</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">プランなし</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">¥600</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>月額</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">{P_MONTHLY@observa}</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">¥990</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>年額</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">{P_YEARLY@observa}</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">¥5,990または¥8,000</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>ストレスの警告</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">なし</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">あり</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>HRVの扱い</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">SDNNを自分のベースラインと比較</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">安静時心拍数と合わせて分析</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>文字盤に出せるもの</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">トレーニング判断など</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">HRVの値</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>睡眠</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">睡眠スコアと睡眠負債</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">睡眠と習慣の追跡</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>対応デバイス</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">iPhone、iPad、Apple Watch</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">iPhone、iPad、Apple Watch</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);"><strong>向いている人</strong></td><td style="padding:var(--s-3) var(--s-4);">睡眠や回復と一緒に見る人</td><td style="padding:var(--s-3) var(--s-4);">ストレスの警告がほしい人</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="testimonials-footnote" style="margin-top:var(--s-3);">価格と評価は日本のApp Storeの掲載内容です（2026年12月24日に確認）。StressWatchの評価は5点満点中4.5（6,914件）。価格と機能は変わることがあります。</p>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">警告がほしいか、睡眠も見たいか</h2>
+  <div class="grid grid-2 stagger">
+    <div class="card">
+      <div class="card-title">Observaが向いている人</div>
+      <ul class="bullets">
+        <li>ストレスを睡眠スコアやレディネスと並べて見たい人</li>
+        <li>今日トレーニングするかどうかの目安がほしい人</li>
+        <li>アカウントを作らず、健康データをデバイスの中だけで分析したい人</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="card-title">StressWatchが向いている人</div>
+      <ul class="bullets">
+        <li>ストレスが高いときに知らせてほしい人</li>
+        <li>文字盤でHRVの値を見たい人</li>
+        <li>数字よりキャラクターの色で状態をつかみたい人</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+{% if app %}
+<section class="section reveal">
+  <h2 class="h2">Observaについて</h2>
+  <div class="grid grid-2 stagger">
+    {% include app-card.html app=app %}
+  </div>
+</section>
+{% endif %}
+
+<section id="faq" class="section reveal">
+  <div class="section-center"><p class="overline">質問</p><h2 class="h2">よくある質問</h2></div>
+  <div class="faq">
+    <details class="faq-item" open><summary>StressWatchの使い方は？</summary><div class="faq-a">Apple Watchを着けて過ごし、記録されたHRVや安静時心拍数から出たストレスの状態をアプリで見ます。HRVの値を文字盤に置けば、腕を上げて確認できます。変化は、週ごと、月ごとの統計で振り返ります。</div></details>
+    <details class="faq-item"><summary>StressWatchは無料で使えますか？</summary><div class="faq-a">ダウンロードは無料ですが、有料機能を使うにはStressWatch Proが必要です。Proの料金は週額¥600、月額¥990、年額¥5,990または¥8,000です。</div></details>
+    <details class="faq-item"><summary>StressWatchの安全性は？</summary><div class="faq-a">データの扱いは、App Storeのプライバシー欄で確認できます。購入に関するデータはトラッキングに使われる場合があり、使用状況データと診断はユーザーに関連付けられない扱いです。開発元が示した内容で、Appleは検証していません。Observaにはアカウントがなく、健康データをデバイスの外に送りません。</div></details>
+    <details class="faq-item"><summary>StressWatchでストレスの診断はできますか？</summary><div class="faq-a">できません。StressWatch自身が、アプリの情報を医療上の助言や診断として扱わないよう案内しています。Observaのストレス表示もふだんの範囲との比較で、医療上の助言ではありません。</div></details>
+    <details class="faq-item"><summary>ObservaはStressWatchの代わりになりますか？</summary><div class="faq-a">睡眠や回復と一緒にストレスを見たいなら、代わりになります。ただし警告の機能はないので、通知を頼りにしている人にはStressWatchのほうが合います。</div></details>
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">目覚ましと睡眠のアプリ</h2>
+  <p class="lead">夜に使う目覚ましアプリも、Observaと比べています。</p>
+  <div class="grid grid-3 stagger">
+    <a class="card" href="/ja/alternatives/sleep-cycle/">
+      <div class="card-title">Sleep Cycleの無料と有料の違い、料金と解約方法</div>
+      <div class="card-text">眠りの浅い頃に起こすのはSleep Cycle。Observaに目覚ましはなく、起きたあとに睡眠スコアとレディネスを示します。</div>
+    </a>
+    <a class="card" href="/ja/alternatives/jukusui-alarm/">
+      <div class="card-title">熟睡アラームは有料で何が変わる？料金とObservaとの違い</div>
+      <div class="card-text">目覚ましといびきの計測なら熟睡アラーム。Observaはヘルスケアの睡眠やHRVから、朝の状態を説明します。</div>
+    </a>
+    <a class="card" href="/ja/alternatives/sleep-meister/">
+      <div class="card-title">Sleep Meisterの使い方と無料版・有料版の違い</div>
+      <div class="card-text">Sleep Meisterは眠りの浅い頃に鳴る目覚まし。Observaを足すと、起きたあとに睡眠と回復のデータを読み解けます。</div>
+    </a>
+  </div>
+  <div class="actions" style="margin-top:var(--s-4);justify-content:center;">
+    <a class="btn btn-secondary" href="{% include l.html url="/alternatives/" %}"{% if l_en %} hreflang="en"{% endif %}>{{ t.alt_all_comparisons }}{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>
+
+<section class="cta-section reveal">
+  <p class="overline">使ってみる</p>
+  <h2 class="h2">ストレスを睡眠と並べて見る</h2>
+  <p class="lead">毎日のストレス、睡眠スコア、レディネスは無料です。プレミアムの全機能も、最初の7日間は登録なしで使えます。</p>
+  <div class="actions">
+    <a class="btn btn-primary" href="{% include l.html url="/apps/observa/" %}"{% if l_en %} hreflang="en"{% endif %}>Observaを詳しく見る{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>

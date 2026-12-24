@@ -253,7 +253,7 @@ faq:
   - q: "同じアプリに4つのプランがあるのはなぜですか？"
     a: "納得できる金額を選べるようにするためです。4つのプランで使えるアプリはまったく同じで、多めに支払われた分は開発費の支えになります。考え方は<a href=\"/journal/liftlog-pay-what-you-can/\" hreflang=\"en\">公開時のブログ記事</a>（英語）で説明しています。"
   - q: "GymLogger Xとはどう違いますか？"
-    a: "どちらもLagerland Appsの筋トレ記録アプリです。LiftLogはiPhone専用で、7日間のトライアルのあとに買い切りで購入します。40種類のプログラム、スマート重量提案、10種類のウィジェットがあります。<a href=\"/ja/apps/gymlogger-x/\">GymLogger X</a>は別のアプリで、専用のApple Watchアプリがあります。手首でセットを記録したいなら、GymLogger Xを選んでください。機能と料金はそのページに載せています。ほかのアプリからの乗り換えを考えている場合は、<a href=\"/alternatives/hevy/\" hreflang=\"en\">Hevyとの比較</a>（英語）と<a href=\"/alternatives/ladder/\" hreflang=\"en\">Ladderとの比較</a>（英語）もあります。"
+    a: "どちらもLagerland Appsの筋トレ記録アプリです。LiftLogはiPhone専用で、7日間のトライアルのあとに買い切りで購入します。40種類のプログラム、スマート重量提案、10種類のウィジェットがあります。<a href=\"/ja/apps/gymlogger-x/\">GymLogger X</a>は別のアプリで、専用のApple Watchアプリがあります。手首でセットを記録したいなら、GymLogger Xを選んでください。機能と料金はそのページに載せています。ほかのアプリからの乗り換えを考えている場合は、<a href=\"/ja/alternatives/hevy/\">Hevyとの比較</a>と<a href=\"/alternatives/ladder/\" hreflang=\"en\">Ladderとの比較</a>（英語）もあります。ほかに、<a href=\"/ja/alternatives/kintore-memo/\">筋トレMEMO</a>、<a href=\"/ja/alternatives/burnfit/\">バーンフィット</a>、<a href=\"/ja/alternatives/nike-training-club/\">Nike Training Club</a>とも比べています。"
   - q: "Apple Watchで使えますか？"
     a: "使えません。LiftLogはiPhone専用で、Apple Watchアプリはありません。オンにすると、終えたワークアウトをAppleのヘルスケアに保存し、アクティビティリングに反映できます。"
   - q: "どんなプログラムが入っていますか？"

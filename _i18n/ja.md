@@ -12,7 +12,7 @@ Pages are written from the ENGLISH pages, never from another translation.
 | Keyword research (Tier 1) | 2026-12-24: Google suggest (hl=ja, gl=jp), Bing (ja-JP), App Store hints (storefront 143462), "People also ask" for 10 queries, Search Console filtered to Japan. Raw data: `_i18n/ja-keywords.md` |
 | Tier 1 pages | written (Sonnet, one writer per app page) and reviewed by separate agents on another model 2026-12-24, no native review yet: home, apps hub, 26 app pages (Goful unlisted), 26 support pages, 26 privacy policies + Clippet terms, about, support hub, transparency (+ `_data/i18n_transparency/ja.yml`), llms.txt, llms-full.txt, 26 OG cards. Home, hub, about and every app page had a blind back-translation check |
 | Tier 2 pages | written (Sonnet, one writer per page) and reviewed by five separate agents on another model 2026-12-24, no native review yet: 6 guides, 5 local-only guides (iphone-screen-time-limits, shift-calendar-apps, iphone-countdown-widget, one-time-purchase-iphone-apps, bill-splitting-apps), 5 audience pages (for/indie-ios-developers included: Japan is the only language that has it), both hubs, 16 llms.txt lines. Tier 2 complete |
-| Tier 3 pages | written (Sonnet, three to five pages per writer) and reviewed by separate agents on another model 2026-12-24, no native review yet: hub and 22 comparisons in batch 1 (22), incl. 8 Japan-only: shoko, minna-no-tsumeshogi, hyakutan-shogi, kento-shogi, kifumi-ai, duolingo-chess, minna-no-chess, age-of-history. More batches follow |
+| Tier 3 pages | written (Sonnet, three to five pages per writer) and reviewed by separate agents on another model 2026-12-24, no native review yet: hub and 49 comparisons in batches 1 to 2 (22, 27), incl. 23 Japan-only: shoko, minna-no-tsumeshogi, hyakutan-shogi, kento-shogi, kifumi-ai, duolingo-chess, minna-no-chess, age-of-history, stresswatch, sleep-cycle, jukusui-alarm, sleep-meister, stress-scan, otterlife, ringconn, supershift, nasukare, shift-work-calendar, shifter, kintore-memo, burnfit, gymwork, nike-training-club. More batches follow |
 | Tier 4 | not started: the blog links to English |
 | Live | yes, `live: true` since 2026-12-24 (Tier 1; 81 indexable URLs, 99 with Tier 2, Goful's 3 pages unlisted) |
 | Native review | none (NATIVE REVIEWER: none). Every page is logged as "no native review yet" |
@@ -243,6 +243,33 @@ pages (`~/Downloads/githubcode/tools-translation/ja/tier3/`).
 | alternatives/war-and-peace-civil-war | Sabres & Rails | `war and peace civil war` | `war and peace civil war game`, `war and peace civil war app`, `war and peace civil war review` |
 | alternatives/civil-war-1863 | Sabres & Rails | `civil war 1863` | `civil war 1863 game`, `civil war 1863 battles`, `civil war 1863 map` |
 | alternatives/age-of-history* | Sabres & Rails | `age of history 3 日本語` | `age of history 3 スマホ`, `age of history 3 初心者`, `age of history 2 3 違い` |
+| alternatives/whoop | Observa | `whoop 料金` | `whoop apple watch 比較`, `whoop 日本語対応`, `whoop 日本語` |
+| alternatives/oura | Observa | `オーラリング 代わり` | `オーラリング サブスク`, `オーラリング 料金`, `オーラリング アップルウォッチ 比較` |
+| alternatives/bevel | Observa | `bevel アプリ 使い方` | `bevel アプリ`, `bevel アプリ 評判`, `bevel アプリ 日本 語` |
+| alternatives/autosleep | Observa | `autosleep 使い方` | `autosleep ヘルスケア 比較`, `autosleep 買い切り`, `autosleep 純正 比較` |
+| alternatives/welltory | Observa | `welltory 日本語` | `welltory`, `welltory cost`, `welltory free vs paid` |
+| alternatives/athlytic | Observa | `athlytic 日本語` | `athlytic`, `athlytic アプリ`, `athlytic cost` |
+| alternatives/stresswatch* | Observa | `stresswatch 使い方` | `stresswatch 無料`, `stresswatch 安全性`, `stresswatch レビュー` |
+| alternatives/sleep-cycle* | Observa | `sleep cycle 無料 有料 違い` | `sleep cycle 料金`, `sleep cycle 解約方法`, `sleep cycle 無料` |
+| alternatives/jukusui-alarm* | Observa | `熟睡アラーム 無料 有料 違い` | `熟睡アラーム 料金`, `熟睡アラーム 解約`, `熟睡アラーム プレミアム` |
+| alternatives/sleep-meister* | Observa | `sleep meister 使い方` | `sleep meister 無料`, `sleep meister アラーム設定`, `sleep meister apple watch` |
+| alternatives/stress-scan* | Observa | `ストレススキャン アプリ` | `ストレススキャン 無料`, `ストレススキャン 仕組み`, `ストレススキャン` |
+| alternatives/otterlife* | Observa | `otterlife 使い方` | `otterlife 料金`, `otterlife 安全性`, `otterlife 評判` |
+| alternatives/ringconn* | Observa | `ringconn 評判` | `ringconn 日本語`, `ringconn 安全性`, `ringconn 比較` |
+| alternatives/rise-sleep-tracker | AfterShift | `rise 睡眠アプリ` | `rise 睡眠アプリ 料金`, `rise 夜勤`, `what is rise sleep app` |
+| alternatives/supershift* | AfterShift | `supershift 使い方` | `supershift`, `supershift pro`, `supershift app` |
+| alternatives/nasukare* | AfterShift | `ナスカレ 似たアプリ` | `ナスカレ 使い方`, `ナスカレ シフト共有`, `ナスカレ 無料` |
+| alternatives/shift-work-calendar* | AfterShift | `シフト勤務カレンダー 使い方` | `シフト勤務カレンダー 無料`, `シフト勤務カレンダー 共有`, `シフト勤務カレンダー アプリ` |
+| alternatives/shifter* | AfterShift | `シフター アプリ 使い方` | `シフター アプリ 無料`, `シフター アプリ 有料`, `シフター アプリ 引き継ぎ` |
+| alternatives/hevy | LiftLog | `hevy アプリ 使い方` | `hevy 使い方`, `hevy アプリ`, `hevy pro` |
+| alternatives/strong-workout-app | GymLogger X | `strong 筋トレ アプリ` | `strong 筋トレ`, `strong 筋トレアプリ`, `strong アプリ 料金` |
+| alternatives/fitbod | GymLogger X | `fitbod 使い方` | `fitbod 日本語`, `fitbod 無料`, `fitbod アプリ` |
+| alternatives/jefit | GymLogger X | `jefit 日本語` | `jefit`, `jefit app`, `jefit exercise database` |
+| alternatives/stronglifts-5x5 | GymLogger X | `stronglifts 5x5` | `筋トレ 5×5`, `stronglifts 5x5 app`, `stronglifts 5x5 app free` |
+| alternatives/kintore-memo* | LiftLog | `筋トレmemo 買い切り` | `筋トレmemo 買い切り 値段`, `筋トレmemo 料金`, `筋トレmemo 有料 違い` |
+| alternatives/burnfit* | LiftLog | `バーンフィット 料金` | `バーンフィット 無料`, `バーンフィット 解約`, `バーンフィット 有料` |
+| alternatives/gymwork* | GymLogger X | `gymwork 料金` | `gymwork アプリ 料金`, `gymwork 無料`, `gymwork pro` |
+| alternatives/nike-training-club* | LiftLog | `nike training club 使い方` | `nike training club とは`, `nike training club 料金`, `nike training club 無料` |
 
 ## Content that needs care in Japan
 

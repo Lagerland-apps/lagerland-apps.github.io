@@ -1,0 +1,210 @@
+---
+layout: default
+local_only: true
+permalink: /ja/alternatives/supershift/
+title: "Supershiftの使い方とPro版の料金"
+quick_answer: "Supershiftの使い方は、シフトの種類に色と絵文字を付けてカレンダーの日付に入れ、同じ並びが続く勤務はローテーションでまとめて登録するのが基本です。当スタジオのアプリAfterShiftは役割が違い、夜勤の睡眠と回復を記録するもので、給与の集計もシフトの共有もできません。SupershiftのProは月額¥600、年額¥1,500、買い切り¥6,000で、iOSカレンダーへの書き出しやPDF出力が加わります。勤務の予定はSupershift、睡眠はAfterShiftと、併用もできます。"
+seo:
+  title: "Supershiftの使い方とPro版の料金"
+  description: "Supershiftの使い方を、シフトの種類、ローテーション、起床アラーム、給与の集計の順に紹介。Pro版の料金と、夜勤の睡眠を記録するAfterShiftとの違いもまとめました。"
+  keywords:
+    - "supershift 使い方"
+    - "supershift"
+    - "supershift pro"
+    - "supershift app"
+    - "supershift シフト管理"
+last_updated: 2026-12-24
+---
+{%- include t.html -%}
+{%- assign app = site.apps | where: "slug", "aftershift" | first -%}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "{{ site.url }}/ja/alternatives/supershift/#webpage",
+  "url": "{{ site.url }}/ja/alternatives/supershift/",
+  "name": {{ page.seo.title | jsonify }},
+  "description": {{ page.seo.description | jsonify }},
+  "isPartOf": { "@id": "{{ site.url }}/ja/#website" },
+  "about": { "@id": "{{ site.url }}/#organization" },
+  "inLanguage": "ja",
+  "breadcrumb": {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Lagerland Apps", "item": "{{ site.url }}/ja/" },
+      { "@type": "ListItem", "position": 2, "name": "比較", "item": "{{ site.url }}/ja/alternatives/" },
+      { "@type": "ListItem", "position": 3, "name": "Supershiftとの比較", "item": "{{ site.url }}/ja/alternatives/supershift/" }
+    ]
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "ja",
+  "mainEntity": [
+    { "@type": "Question", "name": "Supershiftはどうやって使いますか？", "acceptedAnswer": { "@type": "Answer", "text": "シフトの種類を作り、カレンダーの日付に入れていきます。同じ並びを繰り返す勤務なら、ローテーションを組んでまとめて適用します。アカウント登録は不要で、オフラインでも予定を見られます。" } },
+    { "@type": "Question", "name": "Supershiftは日本語で使えますか？", "acceptedAnswer": { "@type": "Answer", "text": "使えます。App Storeの対応言語に日本語が入っています。iOS 18以降のiPhoneとiPad、watchOS 11以降のApple Watchに対応しています。" } },
+    { "@type": "Question", "name": "Supershift Proの料金はいくらですか？", "acceptedAnswer": { "@type": "Answer", "text": "月額¥600と年額¥1,500のほか、¥6,000の買い切り（永久）があります。Proにすると、シフトをAppleカレンダーやGoogleカレンダーに書き出し、月のカレンダーをPDFにし、外部カレンダーの予定をシフトと並べて表示できます。ファミリー共有にも対応しています。" } },
+    { "@type": "Question", "name": "AfterShiftはSupershiftの代わりになりますか？", "acceptedAnswer": { "@type": "Answer", "text": "シフト表を作って睡眠と一緒に見るだけなら、代わりになります。給与の集計、シフトの共有、iPadでの利用が必要なら、Supershiftを使い続けてください。" } },
+    { "@type": "Question", "name": "SupershiftとAfterShiftは併用できますか？", "acceptedAnswer": { "@type": "Answer", "text": "できます。Supershift Proでシフトをカレンダーに書き出し、AfterShiftでそのカレンダーを読み込む方法があります。検出されたシフトは、追加する前に一覧で確認してください。AfterShiftの無料版で読み込めるのは、1つのカレンダーから14日先までです。" } },
+    { "@type": "Question", "name": "夜勤の多い看護師にはどちらが合いますか？", "acceptedAnswer": { "@type": "Answer", "text": "勤務表とシフト手当の管理が目的ならSupershift、準夜勤や深夜勤の前後の睡眠を記録したいならAfterShiftです。友達との共有や給料計算で選ぶ場合は、シフトカレンダーアプリの比較でほかのアプリも紹介しています。" } }
+  ]
+}
+</script>
+
+<section class="hero hero--home">
+  <div class="hero-left reveal">
+    <p class="overline">シフト登録・ローテーション・Pro版</p>
+    <h1 class="h1">Supershiftの使い方と<br><span class="gradient-text">夜勤の睡眠記録</span></h1>
+    <p class="lead">Supershiftは、勤務の予定と給与をまとめて管理するシフトカレンダーです。AfterShiftは夜勤の睡眠と回復を記録するアプリで、給与の集計やシフトの共有はできません。</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="{% include l.html url="/apps/aftershift/" %}"{% if l_en %} hreflang="en"{% endif %}>AfterShiftを見る{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+      <a class="btn btn-secondary" href="#compare">違いを見る</a>
+    </div>
+  </div>
+</section>
+
+{% include quick-answer.html %}
+
+<section id="compare" class="section reveal">
+  <h2 class="h2">Supershiftを使う手順と、AfterShiftとの違い</h2>
+  <p class="lead">Supershiftの操作を、App Storeの説明をもとに順に並べました。</p>
+  <div class="grid grid-2 stagger">
+    <div class="card">
+      <div class="card-title">手順1：シフトの種類を作る</div>
+      <div class="card-text"><strong>AfterShift：</strong>「準夜勤」「深夜勤」のように、職場の呼び方で名前と時刻を付けられます。<br><br><strong>Supershift：</strong>シフトの種類ごとに色と絵文字を選びます。副業がある日は、同じ日に2つ以上のシフトを入れられます。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">手順2：ローテーションを組む</div>
+      <div class="card-text"><strong>AfterShift：</strong>三交代制、4勤4休、パナマ（2-2-3）などの周期から選ぶか、最長12週間の周期を自分で組みます。入力されるのは8週間先までで、その後も続きが足されます。<br><br><strong>Supershift：</strong>勤務の並びを一度決めれば、最大2年先まで適用できます。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">手順3：起床時刻を決める</div>
+      <div class="card-text"><strong>AfterShift：</strong>リラックスタイム、カフェインカットオフ、仮眠の時間帯を、次のシフトに合わせて通知します。起こすためのタイマーは仮眠用です。<br><br><strong>Supershift：</strong>早番、遅番、夜勤の起床時刻を決めておくと、予定に合ったアラームが自動でセットされます。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">手順4：月の集計を見る</div>
+      <div class="card-text"><strong>AfterShift：</strong>集計の対象は睡眠で、勤務のサイクルごとの睡眠負債の推移を表示します。給与は計算しません。<br><br><strong>Supershift：</strong>給与、シフト手当、労働時間、残業時間を集計できます。有給休暇、病欠、研修日の回数も数えられます。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">手順5：予定を見せる</div>
+      <div class="card-text"><strong>AfterShift：</strong>シフト表は自分専用で、ほかの人とは共有できません。<br><br><strong>Supershift：</strong>家族、友人、同僚と勤務の予定を共有できます。Proなら、月のカレンダーをPDFにして渡せます。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">Apple Watchで見る</div>
+      <div class="card-text"><strong>AfterShift：</strong>シフトダイヤルでこれからのシフトを確認できます。仮眠タイマーは、手首への静かなタップで起こします。<br><br><strong>Supershift：</strong>今のシフトと次のシフトを確認できます。シフト開始までのカウントダウンを出すコンプリケーションもあります。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">料金</div>
+      <div class="card-text"><strong>AfterShift：</strong>シフト周期、睡眠の読み込み、通知は無料です。準備度や睡眠スコアはPremiumの機能で、買い切りも選べます。<br><br><strong>Supershift：</strong>ダウンロードは無料です。Proには月額¥600、年額¥1,500、買い切り（永久）¥6,000があります。</div>
+    </div>
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">SupershiftとAfterShiftの比較表</h2>
+  <p class="lead">どちらも、無料版と有料版を合わせた機能です。</p>
+  <div class="card" style="overflow-x:auto;padding:0;">
+    <table class="compare-matrix" style="width:100%;border-collapse:collapse;font-size:var(--text-sm);">
+      <thead>
+        <tr style="text-align:left;">
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">機能</th>
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">AfterShift</th>
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">Supershift</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>主な役割</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">睡眠と回復の記録</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">勤務の予定と集計</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>ローテーション</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">8週間先まで</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">最大2年先まで</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>アラーム</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">仮眠タイマー</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">シフト別の起床アラーム</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>給与の集計</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">なし</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">給与、手当、残業</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>シフトの共有</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">なし</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">家族、友人、同僚</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>外部カレンダー</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">読み込んでシフトを検出</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Proで表示と書き出し</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>端末間の同期</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">なし</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">任意のクラウド同期</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>iPad</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">非対応</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">対応</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>Apple Watch</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">watchOS 26以降</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">watchOS 11以降</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);"><strong>向いている人</strong></td><td style="padding:var(--s-3) var(--s-4);">夜勤前後の睡眠を記録したい人</td><td style="padding:var(--s-3) var(--s-4);">予定と給与をまとめたい人</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="testimonials-footnote" style="margin-top:var(--s-3);">価格と評価は日本のApp Storeの掲載内容です（2026年12月24日に確認）。Supershiftの評価は5点満点中4.7（324件）。価格と機能は変わることがあります。AfterShiftの準備度やスコアは医療上の助言ではありません。</p>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">予定と給与か、睡眠の記録か</h2>
+  <div class="grid grid-2 stagger">
+    <div class="card">
+      <div class="card-title">AfterShiftが向いている人</div>
+      <ul class="bullets">
+        <li>昼間の睡眠や仮眠も数えて回復を見たい</li>
+        <li>カフェインを控える時刻を次の勤務に合わせたい</li>
+        <li>シフト表と睡眠を1つのアプリで見たい</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="card-title">Supershiftが向いている人</div>
+      <ul class="bullets">
+        <li>給与、手当、残業を集計したい</li>
+        <li>家族や同僚にシフトを見せたい</li>
+        <li>勤務ごとの起床アラームを自動でセットしたい</li>
+        <li>iPadでも勤務の予定を管理したい</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+{% if app %}
+<section class="section reveal">
+  <h2 class="h2">AfterShiftについて</h2>
+  <div class="grid grid-2 stagger">
+    {% include app-card.html app=app %}
+  </div>
+</section>
+{% endif %}
+
+<section id="faq" class="section reveal">
+  <div class="section-center"><p class="overline">質問</p><h2 class="h2">よくある質問</h2></div>
+  <div class="faq">
+    <details class="faq-item" open><summary>Supershiftはどうやって使いますか？</summary><div class="faq-a">シフトの種類を作り、カレンダーの日付に入れていきます。同じ並びを繰り返す勤務なら、ローテーションを組んでまとめて適用します。アカウント登録は不要で、オフラインでも予定を見られます。</div></details>
+    <details class="faq-item"><summary>Supershiftは日本語で使えますか？</summary><div class="faq-a">使えます。App Storeの対応言語に日本語が入っています。iOS 18以降のiPhoneとiPad、watchOS 11以降のApple Watchに対応しています。</div></details>
+    <details class="faq-item"><summary>Supershift Proの料金はいくらですか？</summary><div class="faq-a">月額¥600と年額¥1,500のほか、<wbr>¥6,000の買い切り（永久）があります。Proにすると、シフトをAppleカレンダーやGoogleカレンダーに書き出し、月のカレンダーをPDFにし、外部カレンダーの予定をシフトと並べて表示できます。ファミリー共有にも対応しています。</div></details>
+    <details class="faq-item"><summary>AfterShiftはSupershiftの代わりになりますか？</summary><div class="faq-a">シフト表を作って睡眠と一緒に見るだけなら、代わりになります。給与の集計、シフトの共有、iPadでの利用が必要なら、Supershiftを使い続けてください。</div></details>
+    <details class="faq-item"><summary>SupershiftとAfterShiftは併用できますか？</summary><div class="faq-a">できます。Supershift Proでシフトをカレンダーに書き出し、AfterShiftでそのカレンダーを読み込む方法があります。検出されたシフトは、追加する前に一覧で確認してください。AfterShiftの無料版で読み込めるのは、1つのカレンダーから14日先までです。</div></details>
+    <details class="faq-item"><summary>夜勤の多い看護師にはどちらが合いますか？</summary><div class="faq-a">勤務表とシフト手当の管理が目的ならSupershift、準夜勤や深夜勤の前後の睡眠を記録したいならAfterShiftです。友達との共有や給料計算で選ぶ場合は、<a href="/ja/guides/shift-calendar-apps/">シフトカレンダーアプリの比較</a>でほかのアプリも紹介しています。</div></details>
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">夜勤と交代勤務のアプリの比較</h2>
+  <p class="lead">看護師向けの共有カレンダーや、給料計算ができるカレンダーも取り上げています。</p>
+  <div class="grid grid-3 stagger">
+    <a class="card" href="/ja/alternatives/nasukare/">
+      <div class="card-title">ナスカレに似たアプリ3本と夜勤の睡眠記録</div>
+      <div class="card-text">友達とのシフト共有ならナスカレです。AfterShiftに共有機能はなく、準夜勤や深夜勤の前後の睡眠と回復を記録します。</div>
+    </a>
+    <a class="card" href="/ja/alternatives/shift-work-calendar/">
+      <div class="card-title">シフト勤務カレンダーの使い方：無料の範囲と共有</div>
+      <div class="card-text">家族との共有や有給休暇の管理もするなら、シフト勤務カレンダーです。AfterShiftは、交代勤務の合間の睡眠と回復を記録します。</div>
+    </a>
+    <a class="card" href="/ja/alternatives/shifter/">
+      <div class="card-title">シフターアプリの使い方と給料計算、有料版でできること</div>
+      <div class="card-text">働いた分の給料を知りたいならシフターです。AfterShiftは給料を計算せず、夜勤の睡眠と回復を記録します。</div>
+    </a>
+  </div>
+  <div class="actions" style="margin-top:var(--s-4);justify-content:center;">
+    <a class="btn btn-secondary" href="{% include l.html url="/alternatives/" %}"{% if l_en %} hreflang="en"{% endif %}>{{ t.alt_all_comparisons }}{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>
+
+<section class="cta-section reveal">
+  <p class="overline">使ってみる</p>
+  <h2 class="h2">シフト表と睡眠を1つのアプリで</h2>
+  <p class="lead">シフト周期を一度設定すると、8週間先までのシフト表ができ、次のシフトに合わせた通知が届きます。ここまで無料で使えます。</p>
+  <div class="actions">
+    <a class="btn btn-primary" href="{% include l.html url="/apps/aftershift/" %}"{% if l_en %} hreflang="en"{% endif %}>AfterShiftを詳しく見る{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>
