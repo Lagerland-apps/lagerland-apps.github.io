@@ -2288,7 +2288,8 @@
   "/journal/pet-medical-records-what-to-keep/": {
     "de": "/de/journal/pet-medical-records-what-to-keep/",
     "en": "/journal/pet-medical-records-what-to-keep/",
-    "fr": "/fr/journal/pet-medical-records-what-to-keep/"
+    "fr": "/fr/journal/pet-medical-records-what-to-keep/",
+    "ja": "/ja/journal/pet-medical-records-what-to-keep/"
   },
   "/journal/puppy-and-kitten-vaccination-schedule/": {
     "de": "/de/journal/puppy-and-kitten-vaccination-schedule/",
@@ -2297,6 +2298,7 @@
     "es-mx": "/es-mx/journal/puppy-and-kitten-vaccination-schedule/",
     "fr": "/fr/journal/puppy-and-kitten-vaccination-schedule/",
     "it": "/it/journal/puppy-and-kitten-vaccination-schedule/",
+    "ja": "/ja/journal/puppy-and-kitten-vaccination-schedule/",
     "nl": "/nl/journal/puppy-and-kitten-vaccination-schedule/",
     "pt": "/pt/journal/puppy-and-kitten-vaccination-schedule/",
     "pt-br": "/pt-br/journal/puppy-and-kitten-vaccination-schedule/"

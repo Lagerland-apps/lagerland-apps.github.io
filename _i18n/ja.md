@@ -13,7 +13,7 @@ Pages are written from the ENGLISH pages, never from another translation.
 | Tier 1 pages | written (Sonnet, one writer per app page) and reviewed by separate agents on another model 2026-12-24, no native review yet: home, apps hub, 26 app pages (Goful unlisted), 26 support pages, 26 privacy policies + Clippet terms, about, support hub, transparency (+ `_data/i18n_transparency/ja.yml`), llms.txt, llms-full.txt, 26 OG cards. Home, hub, about and every app page had a blind back-translation check |
 | Tier 2 pages | written (Sonnet, one writer per page) and reviewed by five separate agents on another model 2026-12-24, no native review yet: 6 guides, 5 local-only guides (iphone-screen-time-limits, shift-calendar-apps, iphone-countdown-widget, one-time-purchase-iphone-apps, bill-splitting-apps), 5 audience pages (for/indie-ios-developers included: Japan is the only language that has it), both hubs, 16 llms.txt lines. Tier 2 complete |
 | Tier 3 pages | written (Sonnet, three to five pages per writer) and reviewed by separate agents on another model 2026-12-24, no native review yet: hub and 151 comparisons in batches 1 to 4 (22, 27, 41, 61), incl. 71 Japan-only: shoko, minna-no-tsumeshogi, hyakutan-shogi, kento-shogi, kifumi-ai, duolingo-chess, minna-no-chess, age-of-history, stresswatch, sleep-cycle, jukusui-alarm, sleep-meister, stress-scan, otterlife, ringconn, supershift, nasukare, shift-work-calendar, shifter, kintore-memo, burnfit, gymwork, nike-training-club, smayame, blockin, sutarokku, shuchu, appblock, oazuke, todoist, ticktick, structured, microsoft-to-do, google-tasks, tiimo, lifebear, jorte, keizoku-suru-gijutsu, minchalle, my-routine, thedaybefore, ato-nannichi, koishite, cajico, petnote-plus, pet-techo, dokonoko, ilovepdf, smallpdf, kantan-douga-asshuku, the-unarchiver, clipy, copipe-cho, clibor, aloha-browser, sleipnir, firefox-focus, duckduckgo, moneyforward-me, zaim, moneytree, walica, paypay-warikan, recopay, iphone-measure-app, madori-touch, magicplan, block-blast, mainichi-noutore, peak, lumosity. Tier 3 complete; what was left out and why: see the research file |
-| Tier 4 pages | written (Sonnet, two to five posts per writer) and reviewed by separate agents on another model, 2026-12-24, no native review yet: journal hub and 37 posts in batches 1 to 2 (15, 22), 28 of them Japan-only. More batches follow |
+| Tier 4 pages | written (Sonnet, two to five posts per writer) and reviewed by separate agents on another model, 2026-12-24, no native review yet: journal hub and 49 posts in batches 1 to 3 (15, 22, 12), 38 of them Japan-only. More batches follow |
 | Live | yes, `live: true` since 2026-12-24 (Tier 1; 81 indexable URLs, 99 with Tier 2, Goful's 3 pages unlisted) |
 | Native review | none (NATIVE REVIEWER: none). Every page is logged as "no native review yet" |
 | Build time | 219 s for the full site before Japanese (2026-12-24) |
@@ -416,6 +416,18 @@ Queries that moved to a post: `夜勤明け 過ごし方` (from for/shift-worker
 | journal/shift-patterns-and-days-off* | AfterShift | `4勤2休` | `4勤2休 年間休日`, `4勤2休 きつい`, `3勤3休` |
 | journal/night-work-hours-and-pay* | AfterShift | `深夜手当 何時から` | `深夜手当 何時から 正社員`, `バイト 深夜手当 何時から何時まで`, `残業 深夜手当 何時から` |
 | journal/is-night-work-bad-for-you* | AfterShift | `夜勤 体に悪い` | `夜勤 体に悪い 嘘`, `看護師 夜勤 体に悪い`, `夜勤 寿命` |
+| journal/puppy-and-kitten-vaccination-schedule | Pawza | `子犬 ワクチン` | `子犬 ワクチン 何回`, `子犬 ワクチン スケジュール`, `子犬 ワクチン 2回目 散歩 いつから` |
+| journal/pet-medical-records-what-to-keep | Pawza | `犬 健康手帳` | `ペット 健康手帳`, `犬 健康手帳 ダウンロード`, `犬 健康手帳 手作り` |
+| journal/dog-combination-vaccine-types* | Pawza | `犬 混合ワクチン 種類` | `犬 混合ワクチン 何種`, `犬 混合ワクチン 種類と回数`, `犬 混合ワクチン 種類と副作用` |
+| journal/how-often-cats-need-vaccines* | Pawza | `猫 ワクチン 頻度` | `猫 ワクチン 毎年必要か`, `室内 猫 ワクチン 頻度`, `猫 三種 混合 ワクチン 頻度` |
+| journal/rabies-shots-for-dogs* | Pawza | `狂犬病 予防接種` | `狂犬病 予防接種 期間`, `狂犬病 予防接種 義務`, `狂犬病 予防接種証明書` |
+| journal/dog-registration-and-microchip* | Pawza | `マイクロチップ 犬 登録` | `マイクロチップ 犬 登録変更`, `マイクロチップ 犬 登録料`, `犬 登録 市役所` |
+| journal/heartworm-prevention* | Pawza | `犬 フィラリア` | `犬 フィラリア 薬 期間`, `犬 フィラリア予防`, `フィラリア 薬 いつからいつまで` |
+| journal/ticks-and-fleas-on-dogs* | Pawza | `犬 マダニ` | `犬 マダニ 取り方`, `犬 マダニ 薬`, `犬 マダニに噛まれたら` |
+| journal/dog-and-cat-health-checks* | Pawza | `犬 健康診断` | `犬 健康診断 頻度`, `犬 健康診断 何歳から`, `犬 健康診断 費用` |
+| journal/dog-and-cat-age-chart* | Pawza | `犬 人間 年齢` | `犬 人間 年齢 換算`, `犬 人間 年齢 計算`, `犬 人間 年齢 小型 犬` |
+| journal/dog-and-cat-breathing-rate* | Pawza | `犬 呼吸数` | `犬 呼吸数 正常値`, `犬 呼吸数 測り方`, `猫 呼吸数` |
+| journal/pet-disaster-kit* | Pawza | `ペット 防災` | `ペット 防災 必要なもの`, `ペット 防災 リスト`, `ペット 防災 グッズ` |
 
 ## Content that needs care in Japan
 
