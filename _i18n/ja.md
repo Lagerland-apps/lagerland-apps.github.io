@@ -13,7 +13,7 @@ Pages are written from the ENGLISH pages, never from another translation.
 | Tier 1 pages | written (Sonnet, one writer per app page) and reviewed by separate agents on another model 2026-12-24, no native review yet: home, apps hub, 26 app pages (Goful unlisted), 26 support pages, 26 privacy policies + Clippet terms, about, support hub, transparency (+ `_data/i18n_transparency/ja.yml`), llms.txt, llms-full.txt, 26 OG cards. Home, hub, about and every app page had a blind back-translation check |
 | Tier 2 pages | written (Sonnet, one writer per page) and reviewed by five separate agents on another model 2026-12-24, no native review yet: 6 guides, 5 local-only guides (iphone-screen-time-limits, shift-calendar-apps, iphone-countdown-widget, one-time-purchase-iphone-apps, bill-splitting-apps), 5 audience pages (for/indie-ios-developers included: Japan is the only language that has it), both hubs, 16 llms.txt lines. Tier 2 complete |
 | Tier 3 pages | written (Sonnet, three to five pages per writer) and reviewed by separate agents on another model 2026-12-24, no native review yet: hub and 151 comparisons in batches 1 to 4 (22, 27, 41, 61), incl. 71 Japan-only: shoko, minna-no-tsumeshogi, hyakutan-shogi, kento-shogi, kifumi-ai, duolingo-chess, minna-no-chess, age-of-history, stresswatch, sleep-cycle, jukusui-alarm, sleep-meister, stress-scan, otterlife, ringconn, supershift, nasukare, shift-work-calendar, shifter, kintore-memo, burnfit, gymwork, nike-training-club, smayame, blockin, sutarokku, shuchu, appblock, oazuke, todoist, ticktick, structured, microsoft-to-do, google-tasks, tiimo, lifebear, jorte, keizoku-suru-gijutsu, minchalle, my-routine, thedaybefore, ato-nannichi, koishite, cajico, petnote-plus, pet-techo, dokonoko, ilovepdf, smallpdf, kantan-douga-asshuku, the-unarchiver, clipy, copipe-cho, clibor, aloha-browser, sleipnir, firefox-focus, duckduckgo, moneyforward-me, zaim, moneytree, walica, paypay-warikan, recopay, iphone-measure-app, madori-touch, magicplan, block-blast, mainichi-noutore, peak, lumosity. Tier 3 complete; what was left out and why: see the research file |
-| Tier 4 | not started: the blog links to English |
+| Tier 4 pages | written (Sonnet, two to five posts per writer) and reviewed by separate agents on another model, 2026-12-24, no native review yet: journal hub and 15 posts in batch 1 (15), 9 of them Japan-only. More batches follow |
 | Live | yes, `live: true` since 2026-12-24 (Tier 1; 81 indexable URLs, 99 with Tier 2, Goful's 3 pages unlisted) |
 | Native review | none (NATIVE REVIEWER: none). Every page is logged as "no native review yet" |
 | Build time | 219 s for the full site before Japanese (2026-12-24) |
@@ -209,7 +209,6 @@ Research, store data and raw suggestions: `~/Downloads/githubcode/ja-tier2-resea
 | for/offline-games | `オフライン ゲーム iphone` | |
 | for/indie-ios-developers | `個人開発 ツール` | |
 
-Queue for Tier 4 (how-to queries): iphone 動画 圧縮 方法, heic jpg 変換 iphone, 割り勘 端数, チェス ルール, シャンチー ルール, 夜勤明け 過ごし方, 家事 分担.
 Competitor prices on guides: typed as in the Japanese store (`¥1,000`), read 2026-12-24; a period only where the purchase row names it. Ratings: 「5点満点中4.6（54,212件）」.
 Section names: ガイド (/ja/guides/), 対象別 (/ja/for/; the footer link says こんな人に). Our apps on guides: 「当スタジオの…」.
 
@@ -372,6 +371,29 @@ pages (`~/Downloads/githubcode/tools-translation/ja/tier3/`).
 | alternatives/app-store-connect-web | AppMeta | `app store connect 使い方` | `app store connect とは`, `app store connect 無料`, `app store connect 料金` |
 | alternatives/app-store-connect-app | AppMeta Pulse | `app store connect ダウンロード数 確認` | `app store connect ダウンロード数`, `app store connect レビュー 通知`, `app store connect 売上` |
 | alternatives/revenuecat | AppMeta Pulse | `revenuecat 使い方` | `revenuecat 料金`, `revenuecat とは`, `revenuecat 日本語` |
+
+## Tier 4 keywords (2026-12-24)
+
+Research: `~/Downloads/githubcode/ja-tier4-research-2026-12-24.md` (Google and Bing Japan, 1,300 queries). Briefs: `_i18n/ja-tier4-brief.md`, `-review-brief.md`, `-notes.md`. `*` = Japan-only post. Tools: `~/Downloads/githubcode/tools-translation/ja/tier4/`.
+Queries that moved to a post: `夜勤明け 過ごし方` (from for/shift-workers), `シャンチー ルール` (Xiangqiful page), `app store スクリーンショット サイズ` (Mockly page).
+
+| Post | App | Primary query | Secondary queries |
+|---|---|---|---|
+| journal/how-long-to-rest-between-sets | LiftLog | `筋トレ インターバル` | `筋トレ インターバル 何分`, `筋トレ インターバル 時間`, `筋トレ インターバル 長すぎ` |
+| journal/choosing-a-strength-program-you-will-finish | LiftLog | `筋トレ 分割法` | `筋トレ 分割法 週3`, `筋トレ 分割法 週4`, `筋トレ 分割法 週5` |
+| journal/when-to-deload | GymLogger X | `ディロード` | `ディロード 頻度`, `ディロード 期間`, `ディロード 重量` |
+| journal/rpe-and-rir-explained | GymLogger X | `rpe 筋トレ` | `rpe 筋トレ とは`, `rpe 筋トレ 表`, `rpe 筋トレ 読み方` |
+| journal/how-to-estimate-your-one-rep-max | GymLogger X | `1rm 計算` | `1rm 計算式`, `1rm 計算方法`, `1rm 計算 スクワット` |
+| journal/how-many-steps-a-day-to-aim-for | EarnLock | `1日 何歩` | `1日 何歩 健康`, `1日 何歩 痩せる`, `1日 何歩 歩きすぎ` |
+| journal/progressive-overload* | LiftLog | `漸進性過負荷` | `漸進性過負荷の原則`, `漸進性過負荷とは`, `漸進性過負荷の法則` |
+| journal/how-often-to-work-out* | LiftLog | `筋トレ 頻度` | `筋トレ 週何回`, `筋トレ 頻度 初心者`, `筋トレ 頻度 筋肥大` |
+| journal/full-body-workout-routine* | LiftLog | `全身法 メニュー` | `全身法 メニュー 週3`, `全身法 メニュー 週2`, `全身法 メニュー ダンベル` |
+| journal/reps-for-muscle-growth* | GymLogger X | `筋肥大 回数` | `筋肥大 回数 重量`, `筋肥大 回数 関係ない`, `筋肥大 回数 5回` |
+| journal/sets-per-muscle-per-week* | GymLogger X | `筋トレ セット数` | `筋肥大 セット数`, `筋肥大 セット数 週`, `筋トレ セット数 一日` |
+| journal/training-with-sore-muscles* | LiftLog | `筋肉痛 筋トレ` | `筋肉痛 筋トレしていい`, `筋肉痛 筋トレ 休む`, `筋肉痛 筋トレ 効いてる` |
+| journal/supercompensation-time* | GymLogger X | `超回復 時間` | `超回復 時間 部位`, `超回復 時間 年齢`, `筋トレ 超回復 時間` |
+| journal/cardio-before-or-after-weights* | GymLogger X | `筋トレ 有酸素 順番` | `筋トレ 有酸素 順番 ダイエット`, `筋トレ 有酸素 順番 筋肥大`, `筋トレ 有酸素 順番 時間` |
+| journal/10000-steps-distance-and-time* | EarnLock | `1万歩 何キロ` | `1万歩 時間`, `1万歩 カロリー`, `8000歩 何キロ` |
 
 ## Content that needs care in Japan
 

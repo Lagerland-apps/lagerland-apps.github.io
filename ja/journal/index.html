@@ -1,0 +1,149 @@
+---
+layout: default
+ref: /journal/
+permalink: /ja/journal/
+translated_from: 2026-10-26
+title: "ブログ"
+quick_answer: "Lagerland Appsのブログは、毎日の暮らしで出てくる疑問に、出典を示しながら1本の記事で1つずつ答えます。テーマは筋トレと歩数です。どの記事にも、当スタジオのアプリで役立つ点と、できないことを書いています。健康、ペット、法律、お金の記事は公的機関の資料や研究をもとにしていますが、医師、獣医師、弁護士、税理士の助言に代わるものではありません。"
+seo:
+  title: "筋トレと歩数の疑問に出典つきで答える"
+  description: "筋トレの頻度、回数、セット数、休憩時間、1日の歩数など、よくある疑問に研究と公的な資料をもとに1本ずつ答えるブログです。"
+  keywords:
+    - lagerland apps ブログ
+    - 筋トレ 毎日
+    - 筋トレ 停滞期
+    - 筋トレ 時間帯
+    - 筋トレ 何分
+last_updated: 2026-12-24
+---
+{%- include t.html -%}
+{%- assign posts = site.pages | where: "lang", "ja" | where: "layout", "journal" | sort: "title" -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Blog",
+  "@id": "{{ site.url }}/ja/journal/#blog",
+  "url": "{{ site.url }}/ja/journal/",
+  "name": "Lagerland Appsのブログ",
+  "description": {{ page.seo.description | jsonify }},
+  "inLanguage": "ja",
+  "publisher": { "@id": "{{ site.url }}/#organization" },
+  "isPartOf": { "@id": "{{ site.url }}/ja/#website" },
+  "blogPost": [
+    {%- for _p in posts -%}{%- assign post = _p -%}
+    {%- assign _img = '/assets/og/default.png' -%}
+    {%- if post.mentioned_apps and post.mentioned_apps.size > 0 -%}{%- assign _img = '/assets/og/ja/' | append: post.mentioned_apps[0] | append: '.png' -%}{%- endif %}
+    {
+      "@type": "BlogPosting",
+      "url": "{{ site.url }}{{ post.url }}",
+      "headline": {{ post.title | jsonify }},
+      "inLanguage": "ja",
+      "datePublished": "{{ post.date | date: '%Y-%m-%d' }}",
+      "dateModified": "{{ post.last_updated | default: post.date | date: '%Y-%m-%d' }}",
+      "image": "{{ site.url }}{{ _img }}",
+      "author": { "@id": "{{ site.url }}/#organization" }
+    }{%- unless forloop.last -%},{%- endunless -%}
+    {%- endfor %}
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "日本語のブログ記事",
+  "numberOfItems": {{ posts.size }},
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "url": "{{ site.url }}/ja/journal/how-long-to-rest-between-sets/", "name": "筋トレのインターバルは何分？種目と目的で変わる目安を研究から" },
+    { "@type": "ListItem", "position": 2, "url": "{{ site.url }}/ja/journal/choosing-a-strength-program-you-will-finish/", "name": "筋トレの分割法の選び方：全身法・2分割・PPLを続けやすさで比較" },
+    { "@type": "ListItem", "position": 3, "url": "{{ site.url }}/ja/journal/when-to-deload/", "name": "ディロードとは？頻度と期間、重量とセットの減らし方、研究の根拠" },
+    { "@type": "ListItem", "position": 4, "url": "{{ site.url }}/ja/journal/rpe-and-rir-explained/", "name": "筋トレのRPEとRIRとは？換算表の読み方と、ずれにくいつけ方" },
+    { "@type": "ListItem", "position": 5, "url": "{{ site.url }}/ja/journal/how-to-estimate-your-one-rep-max/", "name": "1RM計算の方法：RM換算表と7つの推定式の使い方" },
+    { "@type": "ListItem", "position": 6, "url": "{{ site.url }}/ja/journal/how-many-steps-a-day-to-aim-for/", "name": "1日何歩歩けばいい？厚労省の目安と大規模研究、続く目標の決め方" },
+    { "@type": "ListItem", "position": 7, "url": "{{ site.url }}/ja/journal/progressive-overload/", "name": "漸進性過負荷の原則とは？筋トレの重量の増やし方" },
+    { "@type": "ListItem", "position": 8, "url": "{{ site.url }}/ja/journal/how-often-to-work-out/", "name": "筋トレの頻度は週何回がいい？目的別の目安と休み方" },
+    { "@type": "ListItem", "position": 9, "url": "{{ site.url }}/ja/journal/full-body-workout-routine/", "name": "全身法のメニュー例：週2・週3の組み方とダンベル版" },
+    { "@type": "ListItem", "position": 10, "url": "{{ site.url }}/ja/journal/reps-for-muscle-growth/", "name": "筋肥大の回数は何回がいい？重量との関係を研究から整理" },
+    { "@type": "ListItem", "position": 11, "url": "{{ site.url }}/ja/journal/sets-per-muscle-per-week/", "name": "筋トレのセット数は週何セット？部位ごとの目安と数え方" },
+    { "@type": "ListItem", "position": 12, "url": "{{ site.url }}/ja/journal/training-with-sore-muscles/", "name": "筋肉痛でも筋トレしていい？休む目安と受診が必要なサイン" },
+    { "@type": "ListItem", "position": 13, "url": "{{ site.url }}/ja/journal/supercompensation-time/", "name": "超回復の時間は48〜72時間？部位と年齢を研究で確かめる" },
+    { "@type": "ListItem", "position": 14, "url": "{{ site.url }}/ja/journal/cardio-before-or-after-weights/", "name": "筋トレと有酸素運動の順番はどっちが先？目的別の答え" },
+    { "@type": "ListItem", "position": 15, "url": "{{ site.url }}/ja/journal/10000-steps-distance-and-time/", "name": "1万歩は何キロ？身長別の距離と時間、消費カロリーの目安" }
+  ]
+}
+</script>
+
+<section class="hero hero--home">
+  <div class="hero-left reveal">
+    <h1 class="h1">暮らしの疑問に、<br><span class="gradient-text">出典つきで答えるブログ</span></h1>
+    <p class="lead">1本の記事で答える疑問は1つです。数字や決まりの出典を示し、当スタジオのアプリで役立つ点と、できないことも書いています。</p>
+  </div>
+</section>
+
+{% include quick-answer.html %}
+
+<section class="section reveal" id="theme-1">
+  <h2 class="h2">筋トレと歩数</h2>
+  <div class="grid grid-2 stagger">
+    <a class="card card-app" href="/ja/journal/how-long-to-rest-between-sets/">
+      <div class="card-title">筋トレのインターバルは何分？種目と目的で変わる目安を研究から</div>
+      <div class="card-text">種目と目的で分けた休憩時間の表と、2009年のACSM指針から2026年の総説までの研究、休憩を短くするときのコツ。</div>
+    </a>
+    <a class="card card-app" href="/ja/journal/choosing-a-strength-program-you-will-finish/">
+      <div class="card-title">筋トレの分割法の選び方：全身法・2分割・PPLを続けやすさで比較</div>
+      <div class="card-text">全身法、上半身・下半身の2分割、PPL、5/3/1を、週の日数、1回の時間、重量の増やし方、続かなくなる理由で比べました。</div>
+    </a>
+    <a class="card card-app" href="/ja/journal/when-to-deload/">
+      <div class="card-title">ディロードとは？頻度と期間、重量とセットの減らし方、研究の根拠</div>
+      <div class="card-text">ディロードを入れるサイン、頻度と期間、セットと重量の減らし方、完全休養との違い、試験でわかっていることをまとめました。</div>
+    </a>
+    <a class="card card-app" href="/ja/journal/rpe-and-rir-explained/">
+      <div class="card-title">筋トレのRPEとRIRとは？換算表の読み方と、ずれにくいつけ方</div>
+      <div class="card-text">筋トレのRPEとRIRの換算表、残り回数の見積もりがどのくらい当たるか、ずれにくいつけ方、RPEで重量を決める方法をまとめました。</div>
+    </a>
+    <a class="card card-app" href="/ja/journal/how-to-estimate-your-one-rep-max/">
+      <div class="card-title">1RM計算の方法：RM換算表と7つの推定式の使い方</div>
+      <div class="card-text">重量別のRM換算表、主な7つの1RM推定式の比較、回数が多いと誤差が広がる理由、1RMを実測するタイミングをまとめました。</div>
+    </a>
+    <a class="card card-app" href="/ja/journal/how-many-steps-a-day-to-aim-for/">
+      <div class="card-title">1日何歩歩けばいい？厚労省の目安と大規模研究、続く目標の決め方</div>
+      <div class="card-text">厚生労働省の目安、4つの大規模研究の結果、1万歩の由来、歩く速さの影響、続けられる歩数目標の決め方。</div>
+    </a>
+    <a class="card card-app" href="/ja/journal/progressive-overload/">
+      <div class="card-title">漸進性過負荷の原則とは？筋トレの重量の増やし方</div>
+      <div class="card-text">漸進性過負荷の意味、回数と重量の増やし方、伸びが止まったときの見直し方を、kgの例で示します。</div>
+    </a>
+    <a class="card card-app" href="/ja/journal/how-often-to-work-out/">
+      <div class="card-title">筋トレの頻度は週何回がいい？目的別の目安と休み方</div>
+      <div class="card-text">目的と経験で分けた筋トレの頻度の表と、毎日やる場合、連日になる場合、筋肉痛が残る場合の考え方。</div>
+    </a>
+    <a class="card card-app" href="/ja/journal/full-body-workout-routine/">
+      <div class="card-title">全身法のメニュー例：週2・週3の組み方とダンベル版</div>
+      <div class="card-text">AとBの2日分を週2〜3日で回す全身法のメニュー例。ダンベル版の種目と、重量の増やし方も載せました。</div>
+    </a>
+    <a class="card card-app" href="/ja/journal/reps-for-muscle-growth/">
+      <div class="card-title">筋肥大の回数は何回がいい？重量との関係を研究から整理</div>
+      <div class="card-text">8〜12回が目安とされる理由と、重さや回数を変えたときの差を、2017年から2026年の研究で確かめました。</div>
+    </a>
+    <a class="card card-app" href="/ja/journal/sets-per-muscle-per-week/">
+      <div class="card-title">筋トレのセット数は週何セット？部位ごとの目安と数え方</div>
+      <div class="card-text">週10セット以上という目安の根拠、18〜20セットを超えたときの伸び、1日への分け方と数え方。</div>
+    </a>
+    <a class="card card-app" href="/ja/journal/training-with-sore-muscles/">
+      <div class="card-title">筋肉痛でも筋トレしていい？休む目安と受診が必要なサイン</div>
+      <div class="card-text">筋肉痛の日に鍛えてよいかの早見表、けがの痛みとの見分け方、すぐに受診したい横紋筋融解症のサイン。</div>
+    </a>
+    <a class="card card-app" href="/ja/journal/supercompensation-time/">
+      <div class="card-title">超回復の時間は48〜72時間？部位と年齢を研究で確かめる</div>
+      <div class="card-text">48〜72時間という目安の中身を、筋タンパク質の合成、筋力の回復、部位と年齢の研究から確かめました。</div>
+    </a>
+    <a class="card card-app" href="/ja/journal/cardio-before-or-after-weights/">
+      <div class="card-title">筋トレと有酸素運動の順番はどっちが先？目的別の答え</div>
+      <div class="card-text">脚の筋力を伸ばすなら筋トレが先。筋肥大、持久力、体脂肪率では差が出ないという研究と、目的別の組み方。</div>
+    </a>
+    <a class="card card-app" href="/ja/journal/10000-steps-distance-and-time/">
+      <div class="card-title">1万歩は何キロ？身長別の距離と時間、消費カロリーの目安</div>
+      <div class="card-text">1万歩と8,000歩の距離、かかる時間、消費カロリーの目安を、身長別、体重別の表で確認できます。</div>
+    </a>
+  </div>
+</section>
