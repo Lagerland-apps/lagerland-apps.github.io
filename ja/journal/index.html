@@ -4,7 +4,7 @@ ref: /journal/
 permalink: /ja/journal/
 translated_from: 2026-10-26
 title: "ブログ"
-quick_answer: "Lagerland Appsのブログは、毎日の暮らしで出てくる疑問に、出典を示しながら1本の記事で1つずつ答えます。テーマは筋トレと歩数、心拍数と血中酸素、睡眠、夜勤とシフト勤務、犬と猫の健康、掃除と家電の手入れ、2027年の祝日と記念日、家具と家電のサイズです。どの記事にも、当スタジオのアプリで役立つ点と、できないことを書いています。健康、ペット、法律、お金の記事は公的機関の資料や研究をもとにしていますが、医師、獣医師、弁護士、税理士の助言に代わるものではありません。"
+quick_answer: "Lagerland Appsのブログは、毎日の暮らしで出てくる疑問に、出典を示しながら1本の記事で1つずつ答えます。テーマは筋トレと歩数、心拍数と血中酸素、睡眠、夜勤とシフト勤務、犬と猫の健康、掃除と家電の手入れ、2027年の祝日と記念日、家具と家電のサイズ、支払いと税金、割り勘とチップです。どの記事にも、当スタジオのアプリで役立つ点と、できないことを書いています。健康、ペット、法律、お金の記事は公的機関の資料や研究をもとにしていますが、医師、獣医師、弁護士、税理士の助言に代わるものではありません。"
 seo:
   title: "出典つきで答える暮らしのQ&Aブログ"
   description: "筋トレや睡眠、夜勤など、暮らしの中で出てくる疑問に、公的機関の資料や研究を示しながら、1本の記事で1つずつ答えるブログです。"
@@ -15,6 +15,7 @@ seo:
     - 猫 健康診断
     - 家事 頻度
     - 2027年 連休
+    - チップ 国別
 last_updated: 2026-12-24
 ---
 {%- include t.html -%}
@@ -131,7 +132,21 @@ last_updated: 2026-12-24
     { "@type": "ListItem", "position": 74, "url": "{{ site.url }}/ja/journal/bed-and-mattress-sizes/", "name": "ベッドサイズ一覧：シングルからキングまでの寸法と置ける部屋" },
     { "@type": "ListItem", "position": 75, "url": "{{ site.url }}/ja/journal/futon-and-duvet-cover-sizes/", "name": "布団サイズ一覧：掛け・敷き・布団カバー・枕の寸法" },
     { "@type": "ListItem", "position": 76, "url": "{{ site.url }}/ja/journal/tv-sizes-and-viewing-distance/", "name": "テレビサイズ一覧：インチ別の横幅と視聴距離の目安" },
-    { "@type": "ListItem", "position": 77, "url": "{{ site.url }}/ja/journal/tatami-sizes/", "name": "畳サイズ一覧：1畳・6畳のcmと平米・坪の換算" }
+    { "@type": "ListItem", "position": 77, "url": "{{ site.url }}/ja/journal/tatami-sizes/", "name": "畳サイズ一覧：1畳・6畳のcmと平米・坪の換算" },
+    { "@type": "ListItem", "position": 78, "url": "{{ site.url }}/ja/journal/find-every-recurring-charge/", "name": "サブスクの確認方法：契約中の定期課金を全部洗い出す手順" },
+    { "@type": "ListItem", "position": 79, "url": "{{ site.url }}/ja/journal/how-to-organize-bills-each-month/", "name": "支払日の管理方法：給料日に合わせて支払い一覧表を作る" },
+    { "@type": "ListItem", "position": 80, "url": "{{ site.url }}/ja/journal/apple-com-bill-charge/", "name": "apple.com/billの請求は何？内訳の確認方法と身に覚えがないとき" },
+    { "@type": "ListItem", "position": 81, "url": "{{ site.url }}/ja/journal/credit-card-closing-and-payment-dates/", "name": "クレジットカードの締め日・支払日の一覧：土日祝の引き落としはいつ？" },
+    { "@type": "ListItem", "position": 82, "url": "{{ site.url }}/ja/journal/direct-debit-on-weekends/", "name": "引き落とし日が土日祝ならいつ？2027年の日付と入金期限" },
+    { "@type": "ListItem", "position": 83, "url": "{{ site.url }}/ja/journal/missed-electricity-or-gas-bill/", "name": "電気代を払い忘れたらいつ止まる？ガス・水道の期限と復旧" },
+    { "@type": "ListItem", "position": 84, "url": "{{ site.url }}/ja/journal/fixed-costs-list-and-average/", "name": "固定費の一覧と平均額：一人暮らしと4人家族の家計調査データ" },
+    { "@type": "ListItem", "position": 85, "url": "{{ site.url }}/ja/journal/tax-payment-calendar-2027/", "name": "税金の支払い時期一覧2027年（令和9年）：住民税・固定資産税はいつ" },
+    { "@type": "ListItem", "position": 86, "url": "{{ site.url }}/ja/journal/how-much-to-tip-in-the-us/", "name": "アメリカのチップの相場はいくら？場面別の金額と計算のしかた" },
+    { "@type": "ListItem", "position": 87, "url": "{{ site.url }}/ja/journal/tipping-in-hawaii/", "name": "ハワイのチップ相場と早見表：レストラン、ホテル、タクシー" },
+    { "@type": "ListItem", "position": 88, "url": "{{ site.url }}/ja/journal/rounding-a-split-bill/", "name": "割り勘の端数はどこまで切り上げる？7人で23,480円の分け方" },
+    { "@type": "ListItem", "position": 89, "url": "{{ site.url }}/ja/journal/splitting-a-nomikai-bill-by-share/", "name": "割り勘の傾斜の計算方法：上司・飲まない人・遅れてきた人" },
+    { "@type": "ListItem", "position": 90, "url": "{{ site.url }}/ja/journal/sharing-living-costs-as-a-couple/", "name": "同棲の生活費はどう分担する？平均額と3つの計算例" },
+    { "@type": "ListItem", "position": 91, "url": "{{ site.url }}/ja/journal/splitting-trip-costs/", "name": "旅行の割り勘の計算方法：立て替えとガソリン代の精算" }
   ]
 }
 </script>
@@ -146,7 +161,7 @@ last_updated: 2026-12-24
 {% include quick-answer.html %}
 
 <nav class="section" aria-label="テーマ">
-  <p class="small"><a href="#theme-1">筋トレと歩数</a>・<a href="#theme-2">心拍数とApple Watch</a>・<a href="#theme-3">睡眠と昼寝</a>・<a href="#theme-4">夜勤とシフト勤務</a>・<a href="#theme-5">犬と猫の健康</a>・<a href="#theme-6">掃除と家電、車の手入れ</a>・<a href="#theme-7">祝日と記念日、引っ越し、旅行</a>・<a href="#theme-8">家具と家電のサイズ</a></p>
+  <p class="small"><a href="#theme-1">筋トレと歩数</a>・<a href="#theme-2">心拍数とApple Watch</a>・<a href="#theme-3">睡眠と昼寝</a>・<a href="#theme-4">夜勤とシフト勤務</a>・<a href="#theme-5">犬と猫の健康</a>・<a href="#theme-6">掃除と家電、車の手入れ</a>・<a href="#theme-7">祝日と記念日、引っ越し、旅行</a>・<a href="#theme-8">家具と家電のサイズ</a>・<a href="#theme-9">支払いと税金、カード</a>・<a href="#theme-10">割り勘とチップ</a></p>
 </nav>
 
 <section class="section reveal" id="theme-1">
@@ -501,6 +516,74 @@ last_updated: 2026-12-24
     <a class="card card-app" href="/ja/journal/tatami-sizes/">
       <div class="card-title">畳サイズ一覧：1畳・6畳のcmと平米・坪の換算</div>
       <div class="card-text">京間、中京間、江戸間、団地間の寸法と、4.5畳・6畳・8畳の縦横、平米や坪への換算を表にしました。</div>
+    </a>
+  </div>
+</section>
+
+<section class="section reveal" id="theme-9">
+  <h2 class="h2">支払いと税金、カード</h2>
+  <div class="grid grid-2 stagger">
+    <a class="card card-app" href="/ja/journal/find-every-recurring-charge/">
+      <div class="card-title">サブスクの確認方法：契約中の定期課金を全部洗い出す手順</div>
+      <div class="card-text">定期課金の記録はApple、携帯料金、カード、メールに分かれています。どこから順に見れば漏れないかをまとめました。</div>
+    </a>
+    <a class="card card-app" href="/ja/journal/how-to-organize-bills-each-month/">
+      <div class="card-title">支払日の管理方法：給料日に合わせて支払い一覧表を作る</div>
+      <div class="card-text">給料日で区切った支払い一覧表の作り方を、25日が給料日の2027年の日付と、積立の計算例で示します。</div>
+    </a>
+    <a class="card card-app" href="/ja/journal/apple-com-bill-charge/">
+      <div class="card-title">apple.com/billの請求は何？内訳の確認方法と身に覚えがないとき</div>
+      <div class="card-text">明細のapple.com/billが何の請求かを購入履歴で調べる手順と、心当たりがないときの確認の順番です。</div>
+    </a>
+    <a class="card card-app" href="/ja/journal/credit-card-closing-and-payment-dates/">
+      <div class="card-title">クレジットカードの締め日・支払日の一覧：土日祝の引き落としはいつ？</div>
+      <div class="card-text">JCB、PayPay、dカード、セゾンなど10社の締め日と支払日の一覧と、2027年に土日祝で引き落としがずれる日です。</div>
+    </a>
+    <a class="card card-app" href="/ja/journal/direct-debit-on-weekends/">
+      <div class="card-title">引き落とし日が土日祝ならいつ？2027年の日付と入金期限</div>
+      <div class="card-text">土日祝にあたる引き落としの扱い、2027年にずれる日、銀行ごとの入金期限、給料日と重なるときの備え方をまとめました。</div>
+    </a>
+    <a class="card card-app" href="/ja/journal/missed-electricity-or-gas-bill/">
+      <div class="card-title">電気代を払い忘れたらいつ止まる？ガス・水道の期限と復旧</div>
+      <div class="card-text">電気、ガス、水道の払い忘れで止まるまでの日数、期限切れの払込書の払い方、止まった後の復旧の手順を会社別にまとめました。</div>
+    </a>
+    <a class="card card-app" href="/ja/journal/fixed-costs-list-and-average/">
+      <div class="card-title">固定費の一覧と平均額：一人暮らしと4人家族の家計調査データ</div>
+      <div class="card-text">固定費の一覧表と、2025年の家計調査による単身世帯と4人世帯の平均額、賃貸の人の読み替え方をまとめました。</div>
+    </a>
+    <a class="card card-app" href="/ja/journal/tax-payment-calendar-2027/">
+      <div class="card-title">税金の支払い時期一覧2027年（令和9年）：住民税・固定資産税はいつ</div>
+      <div class="card-text">住民税、自動車税、固定資産税、所得税の2027年の期限を、東京23区の例で日付順に並べました。</div>
+    </a>
+  </div>
+</section>
+
+<section class="section reveal" id="theme-10">
+  <h2 class="h2">割り勘とチップ</h2>
+  <div class="grid grid-2 stagger">
+    <a class="card card-app" href="/ja/journal/how-much-to-tip-in-the-us/">
+      <div class="card-title">アメリカのチップの相場はいくら？場面別の金額と計算のしかた</div>
+      <div class="card-text">レストラン、バー、配達、タクシー、ホテルのチップの目安を一覧にし、税抜きと税込みの差やサービス料の扱いを計算例で示します。</div>
+    </a>
+    <a class="card card-app" href="/ja/journal/tipping-in-hawaii/">
+      <div class="card-title">ハワイのチップ相場と早見表：レストラン、ホテル、タクシー</div>
+      <div class="card-text">レストランからホテル、タクシー、ツアーまで、ハワイのチップの相場と10〜200ドルの早見表です。</div>
+    </a>
+    <a class="card card-app" href="/ja/journal/rounding-a-split-bill/">
+      <div class="card-title">割り勘の端数はどこまで切り上げる？7人で23,480円の分け方</div>
+      <div class="card-text">23,480円を7人で分ける例で、1円、10円、100円、500円単位の丸め方と、余りを誰が持つかを比べます。</div>
+    </a>
+    <a class="card card-app" href="/ja/journal/splitting-a-nomikai-bill-by-share/">
+      <div class="card-title">割り勘の傾斜の計算方法：上司・飲まない人・遅れてきた人</div>
+      <div class="card-text">上司、一般、遅れてきた人の3段階で分ける計算と、飲まない人のために料理と飲み物を分ける式を、合計を確かめながら示します。</div>
+    </a>
+    <a class="card card-app" href="/ja/journal/sharing-living-costs-as-a-couple/">
+      <div class="card-title">同棲の生活費はどう分担する？平均額と3つの計算例</div>
+      <div class="card-text">2人暮らしの生活費の平均と、折半、収入比、項目別の3通りの分担を計算例で比べます。</div>
+    </a>
+    <a class="card card-app" href="/ja/journal/splitting-trip-costs/">
+      <div class="card-title">旅行の割り勘の計算方法：立て替えとガソリン代の精算</div>
+      <div class="card-text">4人旅行の立て替えを3回の送金で精算する例と、ガソリン代の割り勘に使う計算式。</div>
     </a>
   </div>
 </section>

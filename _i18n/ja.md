@@ -13,7 +13,7 @@ Pages are written from the ENGLISH pages, never from another translation.
 | Tier 1 pages | written (Sonnet, one writer per app page) and reviewed by separate agents on another model 2026-12-24, no native review yet: home, apps hub, 26 app pages (Goful unlisted), 26 support pages, 26 privacy policies + Clippet terms, about, support hub, transparency (+ `_data/i18n_transparency/ja.yml`), llms.txt, llms-full.txt, 26 OG cards. Home, hub, about and every app page had a blind back-translation check |
 | Tier 2 pages | written (Sonnet, one writer per page) and reviewed by five separate agents on another model 2026-12-24, no native review yet: 6 guides, 5 local-only guides (iphone-screen-time-limits, shift-calendar-apps, iphone-countdown-widget, one-time-purchase-iphone-apps, bill-splitting-apps), 5 audience pages (for/indie-ios-developers included: Japan is the only language that has it), both hubs, 16 llms.txt lines. Tier 2 complete |
 | Tier 3 pages | written (Sonnet, three to five pages per writer) and reviewed by separate agents on another model 2026-12-24, no native review yet: hub and 151 comparisons in batches 1 to 4 (22, 27, 41, 61), incl. 71 Japan-only: shoko, minna-no-tsumeshogi, hyakutan-shogi, kento-shogi, kifumi-ai, duolingo-chess, minna-no-chess, age-of-history, stresswatch, sleep-cycle, jukusui-alarm, sleep-meister, stress-scan, otterlife, ringconn, supershift, nasukare, shift-work-calendar, shifter, kintore-memo, burnfit, gymwork, nike-training-club, smayame, blockin, sutarokku, shuchu, appblock, oazuke, todoist, ticktick, structured, microsoft-to-do, google-tasks, tiimo, lifebear, jorte, keizoku-suru-gijutsu, minchalle, my-routine, thedaybefore, ato-nannichi, koishite, cajico, petnote-plus, pet-techo, dokonoko, ilovepdf, smallpdf, kantan-douga-asshuku, the-unarchiver, clipy, copipe-cho, clibor, aloha-browser, sleipnir, firefox-focus, duckduckgo, moneyforward-me, zaim, moneytree, walica, paypay-warikan, recopay, iphone-measure-app, madori-touch, magicplan, block-blast, mainichi-noutore, peak, lumosity. Tier 3 complete; what was left out and why: see the research file |
-| Tier 4 pages | written (Sonnet, two to five posts per writer) and reviewed by separate agents on another model, 2026-12-24, no native review yet: journal hub and 77 posts in batches 1 to 5 (15, 22, 12, 12, 16), 65 of them Japan-only. More batches follow |
+| Tier 4 pages | written (Sonnet, two to five posts per writer) and reviewed by separate agents on another model, 2026-12-24, no native review yet: journal hub and 91 posts in batches 1 to 6 (15, 22, 12, 12, 16, 14), 76 of them Japan-only. More batches follow |
 | Live | yes, `live: true` since 2026-12-24 (Tier 1; 81 indexable URLs, 99 with Tier 2, Goful's 3 pages unlisted) |
 | Native review | none (NATIVE REVIEWER: none). Every page is logged as "no native review yet" |
 | Build time | 219 s for the full site before Japanese (2026-12-24) |
@@ -456,6 +456,20 @@ Queries that moved to a post: `夜勤明け 過ごし方` (from for/shift-worker
 | journal/futon-and-duvet-cover-sizes* | Does It Fit? | `布団 サイズ` | `布団 サイズ 一覧`, `布団 サイズ 規格`, `布団 サイズ シングルロング` |
 | journal/tv-sizes-and-viewing-distance* | Does It Fit? | `テレビ サイズ 一覧` | `テレビ サイズ インチ`, `テレビ サイズ表`, `テレビ サイズ 距離` |
 | journal/tatami-sizes* | Does It Fit? | `畳 サイズ` | `1畳 サイズ`, `6畳 サイズ`, `畳 平米 換算` |
+| journal/find-every-recurring-charge | AllPaid | `サブスク 確認方法` | `サブスク 確認方法 クレカ`, `サブスク 確認方法 iphone`, `サブスク 一覧 確認` |
+| journal/how-to-organize-bills-each-month | AllPaid | `支払日 管理` | `支払日 管理 エクセル`, `支払い 一覧 表`, `支払い 管理 方法` |
+| journal/apple-com-bill-charge* | AllPaid | `apple.com/bill` | `apple.com/bill 確認方法`, `apple.com/bill 請求`, `apple.com/bill からの請求` |
+| journal/credit-card-closing-and-payment-dates* | AllPaid | `クレジットカード 締め日 支払日` | `クレジットカード 締め日 支払日 一覧`, `jcb クレジットカード 締め日 支払日`, `paypay クレジットカード 締め日 支払日` |
+| journal/direct-debit-on-weekends* | AllPaid | `引き落とし 土日` | `引き落とし 土日 前倒し`, `引き落とし 時間`, `給料日 土日` |
+| journal/missed-electricity-or-gas-bill* | AllPaid | `電気代 払い忘れ` | `電気代 払い忘れ いつ止まる`, `電気代 払い忘れ 復旧`, `ガス代 払い忘れ` |
+| journal/fixed-costs-list-and-average* | AllPaid | `固定費 一覧` | `固定費 平均`, `一人暮らし 固定費`, `固定費 平均 4人家族` |
+| journal/tax-payment-calendar-2027* | AllPaid | `税金 支払い 時期` | `税金 支払い 時期 一覧`, `住民税 いつ`, `自動車税 いつ` |
+| journal/how-much-to-tip-in-the-us | RightSplit | `アメリカ チップ` | `アメリカ チップ 相場`, `アメリカ チップ 払わなかったら`, `アメリカ チップ 計算` |
+| journal/tipping-in-hawaii* | RightSplit | `ハワイ チップ` | `ハワイ チップ 相場`, `ハワイ チップ 早見表`, `ハワイ チップ 払い方` |
+| journal/rounding-a-split-bill* | RightSplit | `割り勘 端数` | `割り勘 端数 どこまで`, `割り勘 端数 切り上げ`, `割り勘 端数 どうする` |
+| journal/splitting-a-nomikai-bill-by-share* | RightSplit | `割り勘 傾斜` | `割り勘 傾斜 計算`, `割り勘 傾斜 エクセル`, `割り勘 飲まない人` |
+| journal/sharing-living-costs-as-a-couple* | RightSplit | `同棲 生活費` | `同棲 生活費 平均`, `同棲 生活費 分担方法`, `同棲 生活費 折半 おかしい` |
+| journal/splitting-trip-costs* | RightSplit | `旅行 割り勘` | `旅行 割り勘 計算`, `旅行 割り勘 モヤモヤ`, `ガソリン代 割り勘` |
 
 ## Content that needs care in Japan
 
