@@ -21,7 +21,6 @@ seo:
     - モックアップ iphone
     - モックアップ 作成
     - app store スクリーンショット 作成
-    - app store スクリーンショット サイズ
     - app store connect スクリーンショット
     - スクリーンショット 多言語 mac
     - 3d モックアップ mac

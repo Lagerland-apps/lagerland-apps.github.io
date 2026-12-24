@@ -2019,10 +2019,22 @@
     "ja": "/ja/journal/30-chess-mistake-motifs/",
     "pt-br": "/pt-br/journal/30-chess-mistake-motifs/"
   },
+  "/journal/app-store-connect-api-key-setup/": {
+    "en": "/journal/app-store-connect-api-key-setup/",
+    "ja": "/ja/journal/app-store-connect-api-key-setup/"
+  },
   "/journal/app-store-connect-mcp-server/": {
     "de": "/de/journal/app-store-connect-mcp-server/",
     "en": "/journal/app-store-connect-mcp-server/",
     "fr": "/fr/journal/app-store-connect-mcp-server/"
+  },
+  "/journal/app-store-keyword-field-100-characters/": {
+    "en": "/journal/app-store-keyword-field-100-characters/",
+    "ja": "/ja/journal/app-store-keyword-field-100-characters/"
+  },
+  "/journal/app-store-screenshot-review-guidelines-explained/": {
+    "en": "/journal/app-store-screenshot-review-guidelines-explained/",
+    "ja": "/ja/journal/app-store-screenshot-review-guidelines-explained/"
   },
   "/journal/apple-health-metrics-worth-interpreting/": {
     "de": "/de/journal/apple-health-metrics-worth-interpreting/",
@@ -2202,6 +2214,10 @@
     "es": "/es/journal/how-plan-mode-builds-a-checklist/",
     "fr": "/fr/journal/how-plan-mode-builds-a-checklist/",
     "it": "/it/journal/how-plan-mode-builds-a-checklist/"
+  },
+  "/journal/how-to-calculate-mrr-for-app-store-subscriptions/": {
+    "en": "/journal/how-to-calculate-mrr-for-app-store-subscriptions/",
+    "ja": "/ja/journal/how-to-calculate-mrr-for-app-store-subscriptions/"
   },
   "/journal/how-to-estimate-your-one-rep-max/": {
     "de": "/de/journal/how-to-estimate-your-one-rep-max/",

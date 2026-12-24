@@ -9733,6 +9733,10 @@
      "q": "日本語に対応していますか？"
     }
    ],
+   "related_post": {
+    "lede": "ストアを見る人の目に触れないキーワード欄が、アプリの見つかりやすさを大きく左右します。Appleが公表している決まりと、通説でしかない助言を分ければ、100文字をどこに使うかが決まります。",
+    "title": "ASO対策はキーワード欄から：App Storeの100文字の使い方"
+   },
    "seo": {
     "description": "App Store ConnectをMacで管理するアプリ。全ロケールをまとめて編集し、反映前に差分を確認。キーワードの難易度も根拠つきで調べられます。"
    },
@@ -9758,7 +9762,7 @@
      "q": "Apple公式のApp Store Connectアプリとは何が違いますか？"
     },
     {
-     "a": "<em>売上</em>（Sales）は、Appleの手数料を引く前の、ユーザーが支払った総額です。<em>収益</em>（Proceeds）は、Appleの手数料15%（Small Business Program）または30%（標準）と、Appleが徴収するVATや売上税を差し引いた、Appleから受け取る額です。為替換算、源泉徴収税、銀行手数料があるため、実際に銀行口座に入る金額は収益と異なることがあります。AppMeta Pulseでは、「金額を表示」の設定で、すべての数字を収益と売上で切り替えられます。正式な定義は、Appleの<a href=\"https://developer.apple.com/jp/help/app-store-connect/view-sales-and-trends/view-units-proceeds-sales-and-pre-orders/\" rel=\"noopener\">ユニット数、収益、売上の解説</a>で確認できます。",
+     "a": "<em>売上</em>（Sales）は、Appleの手数料を引く前の、ユーザーが支払った総額です。<em>収益</em>（Proceeds）は、Appleの手数料（Small Business Programなら15%、標準は30%で、日本で配信するiOSアプリのアプリ内課金は標準26%）と、Appleが徴収するVATや売上税を差し引いた、Appleから受け取る額です。為替換算、源泉徴収税、銀行手数料があるため、実際に銀行口座に入る金額は収益と異なることがあります。AppMeta Pulseでは、「金額を表示」の設定で、すべての数字を収益と売上で切り替えられます。正式な定義は、Appleの<a href=\"https://developer.apple.com/jp/help/app-store-connect/view-sales-and-trends/view-units-proceeds-sales-and-pre-orders/\" rel=\"noopener\">ユニット数、収益、売上の解説</a>で確認できます。",
      "q": "App Store Connectの売上（Sales）と収益（Proceeds）の違いは何ですか？"
     },
     {

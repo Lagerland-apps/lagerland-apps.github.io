@@ -76,7 +76,7 @@ who_not_for:
   - "チーム用のシートや、ブラウザ、iPhone、Windowsで動くツールが必要な人（Web版のAppMetaHubか、シート制で対応プラットフォームの多いASO.devのほうが向いています）"
 
 related_journal:
-  anchor: "App Storeのキーワード欄の仕組み：100文字、カンマ、Appleがすでにインデックスしている語"
+  anchor: "ASO対策はキーワード欄から：App Storeの100文字の使い方"
 
 founder:
   role: "Appleプラットフォームの個人開発者・フィンランド・2025年から一人で営むスタジオ"

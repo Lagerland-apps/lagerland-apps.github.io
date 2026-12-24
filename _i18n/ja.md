@@ -13,7 +13,7 @@ Pages are written from the ENGLISH pages, never from another translation.
 | Tier 1 pages | written (Sonnet, one writer per app page) and reviewed by separate agents on another model 2026-12-24, no native review yet: home, apps hub, 26 app pages (Goful unlisted), 26 support pages, 26 privacy policies + Clippet terms, about, support hub, transparency (+ `_data/i18n_transparency/ja.yml`), llms.txt, llms-full.txt, 26 OG cards. Home, hub, about and every app page had a blind back-translation check |
 | Tier 2 pages | written (Sonnet, one writer per page) and reviewed by five separate agents on another model 2026-12-24, no native review yet: 6 guides, 5 local-only guides (iphone-screen-time-limits, shift-calendar-apps, iphone-countdown-widget, one-time-purchase-iphone-apps, bill-splitting-apps), 5 audience pages (for/indie-ios-developers included: Japan is the only language that has it), both hubs, 16 llms.txt lines. Tier 2 complete |
 | Tier 3 pages | written (Sonnet, three to five pages per writer) and reviewed by separate agents on another model 2026-12-24, no native review yet: hub and 151 comparisons in batches 1 to 4 (22, 27, 41, 61), incl. 71 Japan-only: shoko, minna-no-tsumeshogi, hyakutan-shogi, kento-shogi, kifumi-ai, duolingo-chess, minna-no-chess, age-of-history, stresswatch, sleep-cycle, jukusui-alarm, sleep-meister, stress-scan, otterlife, ringconn, supershift, nasukare, shift-work-calendar, shifter, kintore-memo, burnfit, gymwork, nike-training-club, smayame, blockin, sutarokku, shuchu, appblock, oazuke, todoist, ticktick, structured, microsoft-to-do, google-tasks, tiimo, lifebear, jorte, keizoku-suru-gijutsu, minchalle, my-routine, thedaybefore, ato-nannichi, koishite, cajico, petnote-plus, pet-techo, dokonoko, ilovepdf, smallpdf, kantan-douga-asshuku, the-unarchiver, clipy, copipe-cho, clibor, aloha-browser, sleipnir, firefox-focus, duckduckgo, moneyforward-me, zaim, moneytree, walica, paypay-warikan, recopay, iphone-measure-app, madori-touch, magicplan, block-blast, mainichi-noutore, peak, lumosity. Tier 3 complete; what was left out and why: see the research file |
-| Tier 4 pages | written (Sonnet, two to five posts per writer) and reviewed by separate agents on another model, 2026-12-24, no native review yet: journal hub and 156 posts in batches 1 to 10 (15, 22, 12, 12, 16, 14, 15, 20, 13, 17), 127 of them Japan-only. More batches follow |
+| Tier 4 pages | written (Sonnet, two to five posts per writer) and reviewed by separate agents on another model, 2026-12-24, no native review yet: journal hub and 161 posts in batches 1 to 11 (15, 22, 12, 12, 16, 14, 15, 20, 13, 17, 5), 128 of them Japan-only. The approved core list is complete; 77 more posts are in reserve in the research file |
 | Live | yes, `live: true` since 2026-12-24 (Tier 1; 81 indexable URLs, 99 with Tier 2, Goful's 3 pages unlisted) |
 | Native review | none (NATIVE REVIEWER: none). Every page is logged as "no native review yet" |
 | Build time | 219 s for the full site before Japanese (2026-12-24) |
@@ -535,6 +535,11 @@ Queries that moved to a post: `夜勤明け 過ごし方` (from for/shift-worker
 | journal/american-civil-war* | Sabres & Rails | `南北戦争 わかりやすく` | `南北戦争 原因`, `南北戦争 きっかけ`, `南北戦争 いつ` |
 | journal/battle-of-gettysburg* | Sabres & Rails | `ゲティスバーグの戦い` | `ゲティスバーグの戦い いつ`, `ゲティスバーグの戦い どこ`, `ゲティスバーグの戦い 何戦争` |
 | journal/how-to-find-interesting-wikipedia-articles | WanderWiki | `ウィキペディア 面白い記事` | `ウィキペディア おまかせ表示`, `ウィキペディア 秀逸な記事`, `ウィキペディア 面白い記事 事件` |
+| journal/app-store-connect-api-key-setup | AppMeta | `app store connect api キー` | `app store connect api p8`, `app store connect api 使い方`, `app store connect api 権限` |
+| journal/app-store-keyword-field-100-characters | AppMeta | `aso対策` | `aso対策 やり方`, `app store キーワード 100文字`, `app store キーワード 設定` |
+| journal/app-store-screenshot-review-guidelines-explained | Mockly | `app store スクリーンショット サイズ` | `app store connect スクリーンショット サイズ`, `app store スクリーンショット ガイドライン`, `app store スクリーンショット 6.9インチ` |
+| journal/how-to-calculate-mrr-for-app-store-subscriptions | AppMeta Pulse | `mrr 計算` | `mrr 計算式`, `mrr 計算方法`, `arr mrr 違い` |
+| journal/app-store-commission-in-japan* | AppMeta Pulse | `app store 手数料` | `app store 手数料 15%`, `app store small business program`, `app store small business program 申請方法` |
 
 ## Content that needs care in Japan
 
@@ -567,6 +572,58 @@ Queries that moved to a post: `夜勤明け 過ごし方` (from for/shift-worker
 - Tier 3, listing talk: 「記載がありません」 as the point of a row, 「説明されています」 at the end of every sentence, 「購入欄」, 「〜の行があります」, 「判断の材料にします」, 「判定しません」, 「画面で確かめてください」. The page helps someone choose; it is no report about a listing.
 - Tier 3, roles and closers: 「〜が担当です」, 「受け持ちません」, 「役目」, 「守備範囲」, 「〜という位置づけです」, 「〜することが出発点です」, 「種類の違うアプリです」, 「それが役割です。」, 「〜する形です」, 「〜流れです」 as the predicate of 「使い方は」.
 - Tier 3, names: an app named with a common noun takes 「」 in running text (「集中」, 「おあずけ」, 「計測」); 「Soon.」 needs は, で or を after it, never 。 or 、; 「マネーフォワード ME」 keeps its space (the only exception to the no-space rule).
+- From the Tier 4 reviews (blog posts), by topic (wrong → right):
+  - strength and steps: ポジションスタンド → 公式見解; 「研究は何と言っている？」 → 「…を比べた研究」; ACSM and 1RM without a gloss → explain once above the table; 「レイズ」 → サイドレイズ; 直線的、直線的プログラム、直線的な段階 (linear progression) → リニア、リニアプログレッション、毎回重量を増やすやり方;
+    基準重量 beside トレーニングマックス → トレーニングマックス only; 限界セット (AMRAP) → 最後のセット; ダンベルロー → ダンベルローイング; 崩れ方 as a column → 続かなくなる理由; リセット → 下げ直し、重量を下げて積み直す; 〜する形が多数派です / まねしやすい形です → 〜する人が多数派です / まねするなら、〜; 体がへとへと (for "beaten up") → 体がボロボロに感じる;
+    週の「回数」 for sessions is read as reps → 週のトレーニング回数; 正直なつけ方, 正直につける → ずれにくいつけ方; 余らせた回数 → 残した回数, 余裕を残す; 数字を正直に保つコツ → 推定のぶれを抑えるコツ; 他人の曲線を借りるようなもの (literal) → 別の種目に当てはめると、軽い重量ほどずれやすくなります;
+    アプリが開くのを待つような毎日 (from « waiting behind it ») → cut; 歩く速さの「対価」「壁」 metaphors → 低すぎれば意味がなく、高すぎれば壁になります; やや低活動 → 活動量が少なめ; 「回数の範囲」 for a rep range → 「回数の幅」;
+    声明 for an ACSM position stand → 指針 (2009), 総説 (2026), one name across the training posts; メタ分析 → メタ解析 (厚生労働省's own word and most of the sibling posts); 筋肉の太り方 → 筋肉の増え方; 声明 for a position stand → 公式見解; ブラッド・ショーンフェルド → Schoenfeldら;
+    高齢の方 → 高齢の人; 効いているサイン → 効いている証拠; 筋肉痛が引かない against 強まる: keep them apart; 損傷が仲立ちする過程 → 筋損傷が大きいほど筋肉が育つとは言えない; 筋のタンパク合成 → 筋タンパク質の合成; 臀部 → お尻; 「研究整理」 → 総説; 「筋線維の太り方」, 「筋肉の太り方」 → 筋肥大、筋線維の肥大;
+    歩くためだけに約2時間を確保する必要はありません → 散歩だけで1万歩を稼ぐ必要はありません.
+  - sleep, heart rate, shift work: 測り方が違う数値を「対応しない」 → 「比べません」; 「自分は壊れた」 (I'm broken) → 「体の不調と受け取る」; 「しるし」 for a good reading → 「サイン」; 夜勤明けの「最終日の翌日」 → 最後の夜勤が明けた日; 外は起きていて → 街は動きだし; 眠気の圧力 → 夜に強まる眠気; 運転が自分でないとき → 自分で運転しないとき;
+    起こしにくい for « less likely to cause » → 起こりにくい; 体内時計の底 → 体内時計の働きで眠気が最も強まる深夜から明け方; 呼び出しの取り逃し → 聞き逃し; 代償があります for « cost »; 「気にすべきものか見分けられます」 → 「見当がつきます」; 「〜が大事です」 closers cut; 「勤労者」 → 「働く人」; 「寝てる間の平均が毎晩」 → 「夜を通した平均」;
+    「示しているところ」 as a column title → 出典; 「1メッツ高いほど」 for a per-unit result → 「1メッツ高いと…10〜20%ほど低い」; ｜ in an H1 → 、; 「時計」 for a smartwatch → スマートウォッチ; 「当てにならない」 → 「目安にならない」; 「Watch」 alone → Apple Watch;
+    self-answered question 「昼寝はどう扱われるのでしょうか。」 → state it; 「手首の時計」 for Apple Watch → Apple Watch; steps and lists in plain form (「測る」) → です・ます; 「手元の時計」 for Apple Watch → Apple Watch; 1晩の割合に一喜一憂せず → 1晩の割合より数週間の傾向のほうが参考になります;
+    〜のとおりです／〜によると at every table → name the source once in the sentence; 深い睡眠を稼ぐ → 深い睡眠が増える; 間違いの行き先 → 外れるときは〜と判定される; 「長く寝るほど安心」とは言えません → state the figures; 「返せません」「寝床に5時間…を7晩」 → 「寝床にいる時間を…に制限して7日」;
+    decimals of an hour (7.37時間) → 7時間22分; 「仮眠明けの強いぼんやり感」 with 「安心です」 as advice → name the source and say what to plan for; 「夜22時以降におよび実働8時間を超える」 → 「実働8時間を超える夜勤」; 「飲んだものをコーヒーならワンタップ」 → 「コーヒーはワンタップ、エスプレッソやお茶などは長押しで記録」; ｜ in an H1;
+    正循環 explained as 開始時刻を遅くしていく; list of criteria → table; 時間の区切りを押さえます → 時間帯ごとに分けて見る; routing line 「示している」 → です・ます with the facts; 夜勤が常の人 → ふだんから夜勤をする人; 閉鎖コース → テストコース; 配置換え → 配置替え (wording of 第45条).
+  - pets: 非コア → ノンコア (one form on all four posts and pet-medical-records); 「医療上の助言ではありません」（ペットの記事） → 「獣医療の助言ではありません」; 「美容院」（犬の） → 「トリミングサロン」; 全て → すべて; 特例がない場合 → 特例に参加していない市区町村の場合; 予防薬をやめないことが肝心です → 理由を書いて終える;
+    食い込んだマダニの扱い方 → 取り方（検索語）; 「数値の良し悪しを判断するアプリではなく」 → 「検査の数値の見方は、獣医師に確認してください」; H1の途中の「。」 → 「：」; 60秒数えても構いません → 60秒数えれば、そのままの数で構いません; 「食べ慣れないものにも慣れておく」 → 「いつもと違うフードでも食べられるよう、日頃から慣らしておく」.
+  - home and car: 予定は、実際にいつやったかを知りません → 繰り返し予定は元の日付のまま進みます; 出どころ（表の見出し） → 示しているところ; パナソニックの案内に沿えます → 〜が一つの目安です; 「掃除のやり方は教えてくれません」 for an app → 「掃除のやり方を案内する機能はありません」;
+    heading 「超音波式は特に水の管理が大事？」 → the question people type (「超音波式の加湿器は毎日洗う？」); 修理の部品がない場合があります → 部品がなくて修理できないことがあります; 「車種の指定を確認」 in a table cell → 取扱説明書で確認.
+  - dates and sizes: 振替の休日 → 振替休日; 祝日2027年一覧 → 2027年の祝日一覧; 「今年度から」 → 「令和9年度の試験から」 (stays true next year); table header 「日目」 → 「何日目」; a CRD (レファレンス協同データベース) answer belongs to the library named under 提供館, not to 国立国会図書館;
+    「一言」 as a table column → 「メモ」; 受け付けの始まりを逃しません, 期限を損しない → 残りの期間を失わない; 「幅を稼ぐためにドアを外すのはやめてください」 left open which door → 「自分で冷蔵庫のドアを外すのは」; 「平均値で判断するのは危険です」 → say that no reliable average exists;
+    a room-fit claim computed in one direction only → test both directions of the room; 「〜の取り違え。」 fragments followed by です・ます in one list → full sentences.
+  - money: closing lists ending in fragments (「明細13か月分は年に一度、毎年同じ月に。」) → full sentences in です・ます; link text 「英語の記事」 followed by （英語） → 「ブログの記事」（英語）; closing line 「税務やお金の助言ではありません。」 → 「お金の助言ではありません。」 (no tax on the page);
+    端末 beside デバイス → デバイス; numbered steps in plain form with one です・ます item → all です・ます; H1 「締め日と支払日の一覧と土日の扱い」 (three と) → 「締め日・支払日の一覧：土日祝の引き落としはいつ？」; 「今年の12月27日」 in a post that stays online → 「2026年12月27日」;
+    numbered steps in plain form (「確認する」) → です・ます; 「チップ瓶」 → レジ横のチップ入れ; 「チップの選択」 → 端末に出るチップの選択画面; 「とても、またはかなり分かりやすい」 for "extremely or very easy" → 「非常に」または「とても」判断しやすい;
+    「金額を引けます」 for looking up a table reads as subtraction → 左の列が飲食代、右の3列が足すチップの額; 「意見書」 for a court opinion → 判決; 遅刻 for someone who joins a dinner late → 遅れてきた人, 途中参加; 清算 for settling a shared bill → 精算.
+  - screen time and planning: seo.title 「解除される抜け道」 → 「かけ方と仕組み、解除方法」; 「この取引を決めたのは」 (that trade) → name what was traded; 「輪に入れます」 (in the loop) → 「タッチする方式です」; 「欲求が値切ります」 → say who does it; 「払うもの」 in the ladder → 「失うもの」; 他の beside ほかの;
+    H1 or title promising 解除方法 while the page only covers a forgotten passcode → give the steps; 端末 and デバイス mixed → 端末 in our prose, デバイス only inside Apple's labels; 「寝つきが早くなる」 → 寝つくまでの時間が短くなる／寝つきが良くなる;
+    「守り通せた人」 for a compliance threshold → 「2週間のうち10日以上止められた人」; 「ハーバード大学系の解説」 → ハーバード大学医学部の健康情報サイト; 「整理されていない利用」 (unstructured use) → cut; 「短尺動画」 beside 「ショート動画」 → ショート動画; 「身体のイメージ」 → ボディイメージ;
+    「参考になります」 for a study's advice (書くと参考になります) → name what the study found; list items mixing 辞書形, 体言止め and です・ます → です・ます throughout;
+    「単なる緊急性効果」 as if it were an established Japanese term → mere urgency effect with an explanation in brackets; 「返信待ちの電話」 → 折り返しの電話; 「持ち越し」 for the app function → 繰り越し; 「枠の終わりで手を止めるルールを足せます」 → 「枠の終わりを上限と決めて、2つを組み合わせます」;
+    「次の見積もりの材料になります」 → 「翌日の枠の長さを決めやすくなります」; 「小さく改善しました」 for a small effect → 「差は小さめでした」; 「もし〜なら計画」 → 「〜したら、〜する」の形; 「対策は単純です。」 → cut; 「遅れを戻す日」 → 「予備日」.
+  - files, clipboard, video: 「同上」 in a table cell → write the value out; 本人の意思が必要 → 許可がいる; 〜することを妨げる2つの決まり → 2つの決まりがあり、…できません; コピーしたことにアプリが気づく → コピーしても気づけません; command＋C beside Command＋4 → one form, Command＋C (Apple's Mac guide);
+    検索欄 → 検索フィールド in Apple's steps; mixed 体言止め and です・ます in numbered steps → all です・ます; 動画の要素だけ → 動画そのものだけ (general readers); H1 with の three times → 「…iPhoneで動画が全画面になる理由も」; それぞれ操作を割り当てる → 別々の操作を割り当てる;
+    list ending 「…を下にする、の5つです」 → full sentences; 左手に効く設定 → 左手で使いやすくする設定; 手軽な方法の一つ → the step itself; 端末 → 機器 or デバイス;
+    English menu names of a program that has a Japanese version → its Japanese labels, from the maker's translation file; H1 「PDF結合をiPhoneで：プレビューアプリとMacでまとめる方法」 → 「iPhoneでPDFを結合する方法：…」; seo.title ending in 「無料で」 → 体言止め;
+    「重い」 for a PDF beside 「容量」 → one word per page: 容量が大きい; 「画素数と画質のどちらを下げるかを選べます」 → 減らせるのは画素数と画質の2つです; 書庫 for every archive → zip, 圧縮ファイル, RARファイル; 端末 → デバイス.
+  - shogi: クラブ級 for "club player" in prose → アマチュア (クラブ級 only as Shogiful's opponent tier); 「打ち込み」「空いた筋に歩を打って3手後に成る」 → 歩を垂らす; 「囲いの一枚を外す」 → 囲いの金銀をはがす; 「1手差で負けた」 → 一手差で負けた; 居飛車対振り飛車 → also 対抗形; 「玉を寄る」 for 5九→4八 → 上がる;
+    「歩を取る」 with ▲6四歩 → 取り込む; 囲いの名前 「美濃」 → 美濃囲い in tables and prose; seo.title 「初心者なら居飛車か振り飛車」 says nothing (every 戦法 is one of the two) → name the answer or the choice; 持ち駒 for a player's own 20 pieces → 駒;
+    「詰まされた側の負けです。」 is fine, 「負けを悟った側が投了して終わることもあります」 → 投了することもできます; ｜ in the H1 → ：; 「▲5八金（6九から）」 → 「▲5八金左」 (将棋の棋譜は左・右・寄・直・上・引で書く); 「版元の紹介文は」 → 本の名前か「〜の手筋集」と書く; 着手前の時計停止 → 着手完了前の時計操作; 先後の誤り → 先後誤り; 同じ条文に挙げられています → 負けになります;
+    間に駒を打つ → 合駒をする; まとめて解説 in an H1 → the facts themselves; 焦って宣言せず、…確認してください → cut; 基本の手筋は5つです (as a fact) → まず覚えたいのは〜の5つです; 「おすすめです」 as an opener → cut; 王手の手をすべて書き出す → 王手をすべて挙げる; 捨て駒を疑う (reads as « distrust ») → 捨て駒も候補に入れる;
+    上の町の資料 → おいらせ町の資料; tables of 段級差 and 落とす駒 merged into one; 毎回同じ形から始まるので… (padding) → cut; 棋戦のページに基づきます → 〜で確認した時間です; 王手を打つ → 王手をかける; 意図的な練習 (deliberate practice) → 上達を目的に組んだ練習; glosses of 居飛車 and 振り飛車 → cut, readers know them;
+    「〜は四間飛車の仲間」 → 「四間飛車の一種」.
+  - chess, puzzles, history: 「練習法は、〜ことです。」 in all 30 entries → 「練習：〜こと。」 label; 「〜状態です。」 for a mistake → 〜ミスです／形です／場合です; chess words: 前哨地 → アウトポスト; 捕獲 → 駒取り; キーマス → キースクエア; ハングピース → ハンギングピース; 逆側へのキャスリング → キャスリングする側の誤り;
+    「チェックは次にキングを取るという状態で」 → 「将棋の王手、詰みにあたります」 for readers who know shogi; route line ended in です・ます → plain form like the others; ステイルメイト written with 詰ませる／詰まれる → ステイルメイトにする／される;
+    キングス・インディアン, スカンディナビアン → キングズ・インディアン, スカンジナビアン (Chessful's own Japanese strings); ｜ in an H1 → a sentence with 、 or ？;
+    「1...e5」 in body text is turned into 「1…e5」 by kramdown → write 「1\...e5」 in the body (front matter stays 1...e5); 手詰まり for stalemate → ステイルメイト; はしご詰め is Chessful's own word for the ladder mate;
+    ratings with a comma (約1,570) beside 1400 and 2500 → no comma for ratings (約1570); インターナショナルマスター／候補マスター → 国際マスター／キャンディデート・マスター; 「数の大小は、そのまま〜を示すわけではありません」 → say what the number measures; ｜ in an H1 → ：;
+    「ビショップ（ゆるく）」 for "loosely" → 「ビショップ（斜めに動く点だけ）」; チェスと将棋の違いは[チェスと将棋の違い]で比べています (link text repeats the sentence) → describe the target; 枚 and 個 mixed for the same coins → 個 throughout, as in the query; 順位は何番目でしょうか → 順位を答えてください;
+    顔ぶれ for things on a bank → 残っているもの; 「課金の壁」 → 購入画面で止める; 「数千面」 beside ステージ → 数千ステージ; 「時計で区切られる遊び時間」 → 回復待ちで区切られる遊び時間; 「まとめます」 as the end of a lede → say what the page shows; 「黄金列車で届く金」 → 列車が運んでくる金; 「盤ゲーム」 → チェス、将棋;
+    「定額の代わりに」 → サブスクリプションの料金がかかる代わりに; 国立公文書館 for the US archives beside the Japanese one → アメリカ国立公文書記録管理局 / 日本の国立公文書館; ウィートフィールド, ピーチ・オーチャード left as names → 小麦畑, 桃の果樹園; 「秀逸な記事」か「良質な記事」を開く for a random draw → 〜だけから1本を選ぶ / 1本が出る.
+  - developers: 短命のトークン → 有効期間の短いトークン; 習慣トラッカー → 習慣化アプリ; 〜するのが安全です as own advice → state what Apple requires and stop; 登録者の基盤 → 登録者全体の増減; 収益通貨はさまざま → 行によって違う.
 
 ## Review log
 
@@ -617,6 +674,48 @@ Queries that moved to a post: `夜勤明け 過ごし方` (from for/shift-worker
 - Tier 3 (comparisons): H1 lines 「歩いて解くアプリ制限」, 「AI任せにしない鍛え方」, 「買い切り派の選択肢」, 「2本目のバンドは不要」, 「指で測るか、腕で読むか」, 「支払い管理だけ残す」, 「日本語化のいらないPolytopia」; 「歩数ロック」 as a short noun; 準夜勤 and 深夜勤 against 準夜 and 深夜; 「重量の自動アップ」; 「駒を落としてもらう」; 稽古 for solo shogi practice;
   デバイスフレーム against ベゼル; エンタイトルメント without a gloss; 「固定品質」 (constant quality); 「展開」 beside 「解凍」; 神経多様性 without a gloss; 「交換レート」 for steps per minute; the tone of the Moneytree and DuckDuckGo safety answers.
 - Tier 3, facts that rest on the English page alone (no Japanese source): Opal's Emergency Pass and website lifetime plan, Jomo's unlock tasks, one sec's Strict Block, Oura's コンディションスコア behind a membership, RISE's help-centre claims, PDF Expert's Mac licence, iZip's ads, Way of Life's skip option, Brave's Playlist, 81Dojo's AI analysis, PiyoShogi's Android and web versions.
+- Tier 4 (blog posts): choosing-a-strength-program-you-will-finish: 「2分割」 as the short name for upper/lower; 「下げ直し」 for a reset; rpe-and-rir-explained: 読み方「アールアイアール」 for RIR: is it what lifters say?;
+  how-often-to-work-out: 「経験が年単位」 for advanced lifters; full-body-workout-routine: ゴブレットスクワット and ブルガリアンスクワット stand without a gloss; sets-per-muscle-per-week: MEV, MAV, MRV stand without a gloss (labels as in the app);
+  supercompensation-time: 「前回と同じ重量と回数が挙がるか」 as the test for the next session: natural for gym-goers?; apple-watch-hrv-without-a-baseline: 「回復の良さ」, 「メゾサイクル」 beside 「トレーニングの周期」; how-to-sleep-on-call: 宅直, 副交感神経の働きを示す心拍変動, 邪魔されない仮眠の時間;
+  resting-heart-rate-by-age: 「C 要再検査・生活改善」 kept as the society writes it; heart-rate-while-sleeping: table header 「低いほうから 2.5%」 for a percentile; heart-rate-zones: 拍/分 beside 回 in the sibling posts;
+  apple-watch-sleep-score-explained: the five classes changed with watchOS 26.2 (older articles show 90 to 100 as the top class); Apple's page carries only the new ones, so the post doesn't mention it;
+  sleep-duration-by-age: 高齢者 row 「6時間以上（寝床にいる時間は8時間未満）」: clear at a glance?; catching-up-on-sleep: 「眠気の自覚はあまり強まらず」 and 「休日に長く寝ないともたない」: natural?; how-long-to-nap: 「目覚めるころに効いてくる計算です」; shift-patterns-and-days-off: 3勤3休や4勤2休 as 「勤務の形」;
+  4班3交代 against 4直3交替; puppy-and-kitten-vaccination-schedule: AAHA and AAFP facts rest on the English post only (aaha.org refuses automated requests); pet-medical-records-what-to-keep: 「夜中に慌てている自分」（表の「求める相手」の欄）の軽さが合うか;
+  how-often-cats-need-vaccines: 「汎白血球減少症」 and 「カリシ」 as short forms after the first full name; rabies-shots-for-dogs: 「3月2日以降に打ってあれば済み」 in the table: clear without a gloss?; dog-registration-and-microchip: 「マイクロチップを入れる」と「装着する」の混在は自然か;
+  heartworm-prevention: 「蚊から感染する時期が始まって1か月後から、終わって1か月後まで」は一読で分かるか; ticks-and-fleas-on-dogs: 「うつされる病気」という見出しは自然か; dog-and-cat-breathing-rate: 目安は英語の資料だけにもとづく。日本の獣医循環器の公的な目安は未確認; how-often-to-wash-a-futon: 「干せない家庭の布団の丸洗い」という表の項目名は自然か;
+  air-conditioner-filter-cleaning: 「冷房の夏も暖房の冬も、使っている間は同じ間隔で考えます」は三菱電機の「シーズン中」からの読み取り; appliance-lifespan: 「安全に使える期間」 for 設計上の標準使用期間 in running text;
+  wedding-anniversary-names: no reading printed for 革婚式, 草婚式, 書籍婚式, 花婚式, 磁器婚式: no dictionary entry found (大宮八幡宮 reads 草婚 そうこん); wedding-anniversary-names: 6, 8, 9, 11, 13 and 14 years are said to be missing from the two lists used;
+  鉄婚式, 青銅婚式, 陶器婚式 etc. appear only on wedding shops' sites and one confectioners' association page that did not open; baby-milestones-in-japan: 「100日目に参る土地もあります」 and 「お祝いの日を忘れないために」: natural?;
+  car-inspection-dates: 登録車 against 普通車 in running text; 仮ナンバー for 臨時運行許可番号標; washing-machine-size-and-pan: 縦型 is used throughout; 日立 and 東芝 write タテ型; sofa-delivery-measurements: 「短い辺」 as the word for the smallest dimension;
+  door-corridor-and-elevator-widths: 「枠の戸当たりの間」 for LIXIL's 有効開口寸法B; bed-and-mattress-sizes: 「1人（2人も可）」 for セミダブル; 「ダブルに準じる」 for ワイドダブル (France Bed treats both in one section);
+  tv-sizes-and-viewing-distance: 「テレビボード」 and 「テレビ台」 both used on purpose (search term and everyday word); tatami-sizes: 6畳 of 団地間 is 8.7㎡ and 中京間 9.9㎡ here (computed from the mat size); DAIKEN prints 8.6 and 10.0;
+  find-every-recurring-charge: 「マネーフォワード ME」 in the body carries a no-break space, because jlint --fix-read deletes a normal one;
+  apple-com-bill-charge: searches name 「150円」 and 「450円」: probably the older iCloud+ prices, but no Apple page we could open says so, so the post doesn't;
+  credit-card-closing-and-payment-dates: ビューカード's own FAQ (faq.viewcard.co.jp) opened normally, while jreast.co.jp is on the refused list: drop the row if the two count as one site;
+  direct-debit-on-weekends: 「前後どちらの営業日になるか」, 「月末の分は…に回ります」; missed-electricity-or-gas-bill: 「止まる目安」 cells ending in 「〜することがある」; fixed-costs-list-and-average: 「単身の勤労者世帯」 as a column title; 「読み替える」 for adjusting an average;
+  tax-payment-calendar-2027: 「第1期」 in table cells after a space (「住民税 第4期」); tipping-in-hawaii: 一般消費税 for the General Excise Tax (GET stands beside it); sharing-living-costs-as-a-couple: 「収入比」, 「項目別」 as names for the ways to split;
+  what-an-iphone-app-can-actually-block: 「解除の「値段」で制限アプリを選ぶ」 as an H2; average-screen-time: 「私用」 against 「プライベート」 for private use;
+  phone-before-bed: Chang 2015 rests on the abstract only (Europe PMC returned error 500 four times): sample size and device not given in the post; dopamine-detox: 「枯れたドーパミンが補充される」 as a rendering of « depleted stores replenish »;
+  youtube-tiktok-instagram-time-limits: 「ショート フィードの上限」 keeps the space inside the label as YouTube writes it;
+  how-long-to-form-a-habit: the abstract of Lally 2010 is linked at api.crossref.org, a raw data page: the publisher and UCL refuse automated requests;
+  how-to-make-a-to-do-list: Microsoft's Japanese page calls the field 「ソース」, Excel itself shows 「元の値」: the post avoids the label; time-blocking: 「枠を引き直す」 for redrawing blocks: natural beside 「組み直す」?;
+  how-to-stop-procrastinating: 「先延ばし癖を直す」 in prose beside the searched 「治し方」 in titles; how-to-plan-your-day: 用件 (main) against 用事 (small) as a pair: does the difference read naturally?;
+  fullscreen-web-video-on-iphone: 「ピクチャー イン ピクチャー」 with spaces is the label as Google writes it (jlint flags the space; justified);
+  send-long-videos-on-line: 「LINE MUSIC with LYPプレミアム エンジョイ」 is LINE's own name with its space (jlint line justified); iphone-video-file-size: the iPhone's own screen 「設定」＞「カメラ」＞「ビデオ撮影」 may show per-minute sizes, 4K/60fps included;
+  no Apple page confirms it, so the post doesn't mention it. A look at a Japanese iPhone would settle it; webp-to-jpg: 「動くWebP｜変換しない」 as a table cell;
+  extract-audio-from-video: many Japanese readers expect the 「ショートカット」 way on iPhone (query 「音声 抽出 iphone ショートカット」); left out, no Apple page found; compress-pdf: 「高圧縮PDF」 is Canon's name; other makers use similar names (not checked);
+  compress-images: 「Image Resizerでサイズ変更」 is the label on Microsoft's (machine-translated) page; the installed app may space it differently; reading-a-shogi-engine-evaluation: 「はっきり有利」 as the name of the 400 to 900 band;
+  Japanese players place 優勢 at different numbers; shogi-rules: src/shogi-rules/k01, k02, k03, k06 are empty files; 04, 05 (shogi-fouls) and 06 (shogi-handicap-games) are saved and were read. Piece moves rest on the 対局規則 PDF;
+  shogi-castles: 盤の表は「・」が空きマス: 見やすいか; repetition-and-entering-king: 「宣言勝ち」, 「無勝負で指し直し」 for amateur readers; how-to-solve-tsume-shogi: the 3手詰 was composed by search (an accidental match with a published one cannot be excluded);
+  the 1手詰 is the standard 頭金 pattern. Both checked with an own exhaustive search (all checks;
+  3手詰 to 9 plies) and with the engine (a black king added on 9九, because it exits without one): mate in 1 and in 3, first move, only reply and last move unique, every other first check refuted, nothing left in hand;
+  shogi-time-controls: 王将戦's own page came back empty: its 8時間 and 2日制 rest on faq/provisions alone, and the page says nothing about チェスクロック there; climbing-silver: 「早繰り銀の形に組み替える」「銀の立て直し」は自然か;
+  fourth-file-rook: Wikipediaの公式戦集計は脚注の出典を直接確認していない; 「斜め棒銀」を4六銀左戦法の意味で使っている（狭い意味では▲3五歩を先に突く形）; 30-chess-mistake-motifs: 「時間の使いどころの誤り」 and 「守り駒を外す手」 as names of a mistake;
+  chess-rating: 「キャンディデート・マスター」, 「女子国際マスター」: no Japanese federation page with these names was found; chess-and-shogi-differences: 「反則はチェスのほうが寛大」 as a heading; xiangqi-rules-for-chess-players: 手詰まり and 困斃 for stalemate (app wording);
+  「将の利きが縦の線に通り」; river-crossing-puzzles: 「虎の子渡し：日本の絵や庭にもある川渡り」 as a heading; offline-strategy-games-iphone-no-ads: 「その分を割り引いて読んでください」 as the disclosure line;
+  american-civil-war: 南部連合 as the running term, アメリカ連合国 only at first mention: is that what a 中学生 expects?;
+  battle-of-gettysburg: 「人民の、人民による、人民のための政治」 is given as the known Japanese wording without a source (americancenterjapan.com refuses automated requests);
+  how-to-find-interesting-wikipedia-articles: 「外れを引きたくないとき」, 「好きな棚から眺められます」: natural?; app-store-commission-in-japan: 「減額の対象」 as the column title for the 10% / 15% group.
 
 ## For a Japanese lawyer, if one ever reads the legal pages
 
