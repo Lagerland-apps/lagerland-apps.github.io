@@ -59,7 +59,7 @@ read_time: "約13分で読めます"
 
 PPLの各日に入れる種目は、Jim Wendlerが5/3/1の[補助種目を分けた一覧](https://www.jimwendler.com/blogs/jimwendler-com/101065094-5-3-1-for-a-beginner){: hreflang="en"}（英語）が参考になります。押す日はダンベルプレス（フラット、インクライン、ショルダー）、ディップス、腕立て伏せ、三頭筋の種目。引く日は懸垂、ローイング、ラットプルダウン、カール。残りの1日が脚です。
 
-部位ごとの頻度は、分割法を選ぶ決め手になりません。全身法は週3回、PPLは週2回ですが、筋肥大については、週の量が同じなら頻度による有意な差はないと[2019年のメタ解析](https://pubmed.ncbi.nlm.nih.gov/30558493/){: hreflang="en"}（英語）が結論づけています。筋力は少し違います。Greg Nuckolsの[頻度研究のまとめ](https://www.strongerbyscience.com/training-frequency/){: hreflang="en"}（英語）では、同じ量でも頻度が高いほうが、ベンチプレスなどの押す種目は速く伸びました。スクワットやレッグプレスでは、はっきりした差が出ていません。迷ったら各部位を週2回とし、あとは予定に合わせて動かしてかまいません。
+部位ごとの頻度は、分割法を選ぶ決め手になりません。全身法は週3回、PPLは週2回ですが、筋肥大については、週の量が同じなら頻度による有意な差はないと[2019年のメタ解析](https://pubmed.ncbi.nlm.nih.gov/30558493/){: hreflang="en"}（英語）が結論づけています。筋力については、22件の研究をまとめた[2018年のメタ解析](https://pubmed.ncbi.nlm.nih.gov/29470825/){: hreflang="en"}（英語）で、頻度が高いほど伸びが大きくなりました。ただし、主な理由は週の量が増えることで、量をそろえた研究だけを比べると有意な差はありません。頻度そのものに効果があるかどうかは、まだはっきりしていません。迷ったら各部位を週2回とし、あとは予定に合わせて動かしてかまいません。
 
 続かなくなる理由は、プログラムごとに違います。PPLは6日分の枠を固定するので、崩れる場所が1週間に6か所できます。量が多すぎるわけではありません。毎回重量を増やす初心者向けのプログラムは、いずれ終わる前提で作られているのに、そのあとの計画まで用意している人はほとんどいません。
 
@@ -110,7 +110,7 @@ Jim Wendlerが作った5/3/1は、1RMより低いトレーニングマックス�
 
 毎回重量を増やすリニアプログレッションは、Mark RippetoeのStarting Strengthがよく知られています。未経験者は2日ほどで回復し、次の回にはもう重量を上げられるほど速く伸びるので、このやり方が成り立ちます。ただし、いつまでもは続きません。年齢、食事、睡眠で差はありますが、バーベルを続けて3〜9か月で終わる人が多いです。
 
-伸びが止まったときは、同じ重量を繰り返し、2〜3回続けて失敗したら約10%下げて積み直すのが一般的です。[StrongLifts 5×5](https://stronglifts.com/stronglifts-5x5/failure/){: hreflang="en"}（英語）は、同じ重量で3回失敗したら約10%下げます。このやり方に懐疑的な人もいます。Greg Nuckolsは[別の記事](https://www.strongerbyscience.com/making-your-novice-strength-training-routine-more-effective-two-quick-tips/){: hreflang="en"}（英語）で、下げたあとは各種目を1セット増やして積み直すようすすめています。
+伸びが止まったときは、同じ重量を繰り返し、2〜3回続けて失敗したら約10%下げて積み直すのが一般的です。[StrongLifts 5×5](https://stronglifts.com/stronglifts-5x5/failure/){: hreflang="en"}（英語）は、同じ重量で3回失敗したら約10%下げます。
 
 何回まで下げ直すかは、こうしたルールには書かれていません。当スタジオの目安は、**同じ種目で2回下げ直しても、その間に自己ベストを更新できなければ、その種目のリニアは終わり**です。終わるのはその種目だけで、ほかの種目は続けられます。ショルダープレスはデッドリフトよりずっと早く止まるので、プレスだけダブルプログレッションに移し、スクワットはリニアのまま続けます。ある種目では初心者、別の種目では中級者という状態が、何か月も続くことがあります。「自分は初心者かどうか」を全種目まとめて決めてしまうと、同じ10%を4回も下げ直すことになります。
 
@@ -141,8 +141,7 @@ Jim Wendlerが作った5/3/1は、1RMより低いトレーニングマックス�
 
 - [厚生労働省「健康づくりのための身体活動・運動ガイド2023」](https://www.mhlw.go.jp/content/001194020.pdf)
 - [Schoenfeld、Grgic、Krieger：トレーニング頻度と筋肥大（2019年）](https://pubmed.ncbi.nlm.nih.gov/30558493/){: hreflang="en"}（英語）
-- [Greg Nuckols：筋力とトレーニング頻度](https://www.strongerbyscience.com/training-frequency/){: hreflang="en"}（英語）
+- [Grgicほか：トレーニング頻度と筋力（2018年）](https://pubmed.ncbi.nlm.nih.gov/29470825/){: hreflang="en"}（英語）
 - [Jim Wendlerのサイト：トレーニングマックスについて](https://www.jimwendler.com/blogs/jimwendler-com/101082310-the-training-max-what-you-need-to-know){: hreflang="en"}（英語）
 - [Jim Wendler：初心者のための5/3/1](https://www.jimwendler.com/blogs/jimwendler-com/101065094-5-3-1-for-a-beginner){: hreflang="en"}（英語）
 - [StrongLifts：回数に失敗したとき](https://stronglifts.com/stronglifts-5x5/failure/){: hreflang="en"}（英語）
-- [Greg Nuckols：初心者向けプログラムの改善](https://www.strongerbyscience.com/making-your-novice-strength-training-routine-more-effective-two-quick-tips/){: hreflang="en"}（英語）

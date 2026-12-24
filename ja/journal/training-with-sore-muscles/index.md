@@ -79,7 +79,7 @@ read_time: "約5分で読めます"
 
 激しい運動のあと、まれに横紋筋融解症が起こることがあります。壊れた筋肉の成分が血液に流れ出る病気で、重症になると急性腎障害につながります。[MSDマニュアル](https://www.msdmanuals.com/ja-jp/home/05-%E8%85%8E%E8%87%93%E3%81%A8%E5%B0%BF%E8%B7%AF%E3%81%AE%E7%97%85%E6%B0%97/%E8%85%8E%E4%B8%8D%E5%85%A8/%E6%A8%AA%E7%B4%8B%E7%AD%8B%E8%9E%8D%E8%A7%A3%E7%97%87)が挙げる典型的な症状は、筋肉痛、筋力低下、赤褐色（紅茶のような色）の尿の3つです。ただし、3つすべてがそろう人は全患者の10%未満で、筋肉の症状がまったくない人も多くいます。
 
-厚生労働省の[重篤副作用疾患別対応マニュアル](https://www.info.pmda.go.jp/juutoku/file/jfm2203036.pdf)は主に薬が原因の場合を扱っていますが、健康な人でも激しい運動で起こるとし、夏は脱水や熱中症で起こる場合もあるとしています。運動のあとに尿が赤褐色になったら、ほかの症状がなくてもすぐに医療機関を受診してください。筋肉痛に加えて、手足に力が入らない、しびれる、全身がだるいといった症状があるときも同じです。薬を飲んでいる人は、薬の種類と飲み始めた時期も医師に伝えます。
+厚生労働省の[重篤副作用疾患別対応マニュアル](https://www.mhlw.go.jp/topics/2006/11/dl/tp1122-1c09.pdf)は主に薬が原因の場合を扱っていますが、健康な人でも激しい運動で起こるとし、夏は脱水や熱中症で起こる場合もあるとしています。運動のあとに尿が赤褐色になったら、ほかの症状がなくてもすぐに医療機関を受診してください。筋肉痛に加えて、手足に力が入らない、しびれる、全身がだるいといった症状があるときも同じです。薬を飲んでいる人は、薬の種類と飲み始めた時期も医師に伝えます。
 
 医療上の助言ではありません。
 
@@ -94,5 +94,5 @@ read_time: "約5分で読めます"
 - [MSDマニュアル家庭版：安全に運動をする](https://www.msdmanuals.com/ja-jp/home/01-%E7%9F%A5%E3%81%A3%E3%81%A6%E3%81%8A%E3%81%8D%E3%81%9F%E3%81%84%E5%9F%BA%E7%A4%8E%E7%9F%A5%E8%AD%98/%E9%81%8B%E5%8B%95%E3%81%A8%E3%83%95%E3%82%A3%E3%83%83%E3%83%88%E3%83%8D%E3%82%B9/%E5%AE%89%E5%85%A8%E3%81%AB%E9%81%8B%E5%8B%95%E3%82%92%E3%81%99%E3%82%8B)、[横紋筋融解症](https://www.msdmanuals.com/ja-jp/home/05-%E8%85%8E%E8%87%93%E3%81%A8%E5%B0%BF%E8%B7%AF%E3%81%AE%E7%97%85%E6%B0%97/%E8%85%8E%E4%B8%8D%E5%85%A8/%E6%A8%AA%E7%B4%8B%E7%AD%8B%E8%9E%8D%E8%A7%A3%E7%97%87)
 - [健康長寿ネット：筋肉痛の予防と治す方法](https://www.tyojyu.or.jp/net/kenkou-tyoju/undou-shougai/kinnikutsu.html)
 - [厚生労働省e-ヘルスネット：レジスタンス運動](https://kennet.mhlw.go.jp/information/information/dictionary/exercise/ys-058.html)
-- [厚生労働省：重篤副作用疾患別対応マニュアル「横紋筋融解症」](https://www.info.pmda.go.jp/juutoku/file/jfm2203036.pdf)
+- [厚生労働省：重篤副作用疾患別対応マニュアル「横紋筋融解症」（2006年）](https://www.mhlw.go.jp/topics/2006/11/dl/tp1122-1c09.pdf)
 - 研究：[Cheungら2003](https://pubmed.ncbi.nlm.nih.gov/12617692/){: hreflang="en"}（英語）、[Hotfielら2018](https://pubmed.ncbi.nlm.nih.gov/30537791/){: hreflang="en"}（英語）、[Nosakaら2002](https://pubmed.ncbi.nlm.nih.gov/12453160/){: hreflang="en"}（英語）、[NosakaとNewton 2002](https://pubmed.ncbi.nlm.nih.gov/11834116/){: hreflang="en"}（英語）、[ChenとNosaka 2006](https://pubmed.ncbi.nlm.nih.gov/16503669/){: hreflang="en"}（英語）、[Damasら2016](https://pubmed.ncbi.nlm.nih.gov/27219125/){: hreflang="en"}（英語）、[Damasら2018](https://pubmed.ncbi.nlm.nih.gov/29282529/){: hreflang="en"}（英語）、[Dupuyら2018](https://pubmed.ncbi.nlm.nih.gov/29755363/){: hreflang="en"}（英語）、[Hodyら2019](https://pubmed.ncbi.nlm.nih.gov/31130877/){: hreflang="en"}（英語）

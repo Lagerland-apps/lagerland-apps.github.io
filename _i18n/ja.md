@@ -431,7 +431,7 @@ Queries that moved to a post: `夜勤明け 過ごし方` (from for/shift-worker
 | journal/how-often-to-change-sheets-and-air-filters | Whileback | `シーツ 洗濯 頻度` | `シーツ 洗う 頻度`, `シーツ 洗濯 頻度 平均`, `枕カバー 洗濯 頻度` |
 | journal/how-often-to-wash-a-futon* | Whileback | `布団 洗う 頻度` | `布団 洗う 頻度 コインランドリー`, `布団 洗う 頻度 一人暮らし`, `布団 洗う 頻度 冬` |
 | journal/air-conditioner-filter-cleaning* | Whileback | `エアコン フィルター 掃除 頻度` | `エアコン 掃除 頻度`, `エアコン フィルター 掃除 頻度 自動`, `エアコン フィルター 掃除 頻度 ダイキン` |
-| journal/washing-machine-drum-cleaning* | Whileback | `洗濯槽 掃除 頻度` | `ドラム式 洗濯槽 掃除 頻度`, `洗濯槽 掃除 頻度 日立`, `洗濯機 カビ 掃除 頻度` |
+| journal/washing-machine-drum-cleaning* | Whileback | `洗濯槽 掃除 頻度` | `ドラム式 洗濯槽 掃除 頻度`, `パナソニック 洗濯機 槽洗浄 何時間`, `洗濯機 カビ 掃除 頻度` |
 | journal/kitchen-fan-cleaning* | Whileback | `換気扇 掃除 頻度` | `換気扇 掃除 頻度 キッチン`, `レンジフード 掃除 頻度`, `お 風呂 換気扇 掃除 頻度` |
 | journal/humidifier-cleaning* | Whileback | `加湿器 掃除 頻度` | `加湿器 フィルター 掃除 頻度`, `加湿器 クエン酸 掃除 頻度`, `加湿器 スチーム式 掃除 頻度` |
 | journal/bathroom-toilet-and-drain-cleaning* | Whileback | `風呂 掃除 頻度` | `風呂 掃除 頻度 一人暮らし`, `風呂 掃除 頻度 シャワー のみ`, `風呂 掃除 頻度 平均` |

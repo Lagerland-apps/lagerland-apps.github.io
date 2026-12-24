@@ -32,7 +32,7 @@ faq:
     a: "会社の就業規則で決まります。土曜が給料日の場合、「前日に支払う」という定めなら金曜、「次の営業日に支払う」という定めなら週明けです。"
 mentioned_apps:
   - allpaid
-read_time: "約4分で読めます"
+read_time: "約5分で読めます"
 ---
 
 引き落とし日が土日祝にあたると、多くの支払いは翌営業日に引き落とされます。ただし、すべての支払いに共通する決まりはなく、扱いは支払先ごとに違います。早まる支払いがないか、通知や規約で確かめておくと安心です。
@@ -48,7 +48,7 @@ read_time: "約4分で読めます"
 
 ほかのカードの日付は、[クレジットカードの締め日と支払日の一覧](/ja/journal/credit-card-closing-and-payment-dates/)にあります。
 
-ゆうちょ銀行の口座からも、土日祝には引き落とされません。自動払込みの払込日には営業日を指定するよう、[法人向けの案内](https://www.jp-bank.japanpost.jp/hojin/smart/bizdirect/pdf/bizdirect_hsk_03.pdf)で支払先に求めています。前後どちらの営業日になるかは、支払先の案内で確かめてください。
+ゆうちょ銀行の口座から引き落とす場合も、扱いは支払先によって決まります。たとえば都税の口座振替はゆうちょ銀行の口座でも申し込め、納期限が土日祝にあたれば翌開庁日の引き落としです。ほかの支払いが前後どちらの営業日になるかは、支払先の案内で確かめてください。
 
 払込書で払う場合は、期限のほうがずれることがあります。東京ガスは、[支払期限](https://home.tokyo-gas.co.jp/gas_power/procedure/payment_plan/power_entai.html)の30日目が休日なら、その直後の休日でない日を期限としています。
 
@@ -78,7 +78,11 @@ read_time: "約4分で読めます"
 
 2026年12月27日は日曜なので、27日払いのPayPayカードは28日（月）の引き落としです。12月31日（木）から1月3日（日）までは銀行が休みで、月末の分は2027年1月4日（月）に回ります。
 
-1月の連休は、ゆうちょ銀行の口座に残高を移す人に影響があります。同行は2027年1月8日（金）15時から12日（火）8時30分まで[他行への振込を休止](https://www.jp-bank.japanpost.jp/news/2026/news_id002518.html)し、この間に他行からゆうちょ口座へ振り込んでも、入金は12日の8時30分以降です。自動払込みは休止しません。10日払いの分は12日に引き落とされるので、振込で備えるなら8日の15時より前に済ませてください。
+1月の連休は、ゆうちょ銀行と他行の間で残高を移す人に影響があります。[Impress Watchの記事](https://www.watch.impress.co.jp/docs/news/2162146.html)によると、ゆうちょ銀行は2027年1月8日（金）15時から12日（火）8時30分まで他行への振込を休止します。この間に手続きした振込は、ゆうちょ銀行から他行へも、他行からゆうちょ銀行へも、入金が12日の8時30分以降です。再開の時刻は前後することもあります。
+
+自動払込み（口座からの引き落とし）は休止中も行われます。10日払いの分は、翌営業日にずらす支払先なら12日、前営業日に早める支払先なら8日の引き落としです。振込で備えるなら、7日（木）までに済ませておくと安全です。8日の15時を過ぎて手続きした振込は、12日の引き落としに間に合わないことがあります。
+
+ゆうちょ口座への現金の預け入れや、ゆうちょ口座どうしの送金、ことら送金は、休止中も使えます。
 
 ## 引き落とし時間と入金の締め切り
 
@@ -118,7 +122,7 @@ read_time: "約4分で読めます"
 - [JCB：クレジットカードの引き落とし日と締め日](https://www.jcb.co.jp/ordercard/special/payment_date.html)、[PayPayカード：お支払いスケジュール](https://www.paypay-card.co.jp/service/000173.html)
 - [東京都主税局：都税Web口座振替申込受付サービス](https://www.tax.metro.tokyo.lg.jp/tozei_nouzei/web_kouzafurikae)
 - [東京ガス：ガス・電気料金を払い忘れた場合](https://home.tokyo-gas.co.jp/gas_power/procedure/payment_plan/power_entai.html)
-- [ゆうちょ銀行：データの送受信等に関するご注意事項](https://www.jp-bank.japanpost.jp/hojin/smart/bizdirect/pdf/bizdirect_hsk_03.pdf)、[振込の休止予定のお知らせ](https://www.jp-bank.japanpost.jp/news/2026/news_id002518.html)
+- [Impress Watch：ゆうちょ銀行、1月の3連休に他行への振込を休止](https://www.watch.impress.co.jp/docs/news/2162146.html)
 - [みずほ銀行：口座振替の入金期限](https://www.faq.mizuhobank.co.jp/faq/show/1525?site_domain=default)、[三井住友銀行：口座振替](https://www.smbc.co.jp/kojin/otetsuduki/sonota/koufuri/)、三菱UFJ銀行：[三菱UFJ-VISAの入金期限](https://faq01.bk.mufg.jp/faq/show/585?site_domain=default)、[口座振替処理未済のお知らせ](https://faq01.bk.mufg.jp/faq/show/141?site_domain=default)
 - [長野労働局：労働条件ハンドブック](https://jsite.mhlw.go.jp/nagano-roudoukyoku/content/contents/roudoujyouken_handbook202602-19.pdf)
 - e-Gov法令検索：[銀行法施行令](https://laws.e-gov.go.jp/law/357CO0000000040)、[労働基準法](https://laws.e-gov.go.jp/law/322AC0000000049)

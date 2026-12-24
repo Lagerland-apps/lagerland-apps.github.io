@@ -88,7 +88,7 @@ read_time: "約5分で読めます"
 同じ重量で3〜4週間、回数が増えないなら見直しどきです。複数の種目が同時に止まったときは、たいてい睡眠、食事、休みの日に原因があり、進め方を変えても解決しません。1種目だけなら、次のどれか1つを試します。
 
 - **重量を約10%下げて積み直す**：[StrongLifts 5×5](https://stronglifts.com/stronglifts-5x5/failure/){: hreflang="en"}（英語）は、同じ重量で3回失敗したら下げる方式です。
-- **1セット足す**：[Greg Nuckols](https://www.strongerbyscience.com/making-your-novice-strength-training-routine-more-effective-two-quick-tips/){: hreflang="en"}（英語）は、下げて元に戻すだけでは長い目で見た解決にならないとして、下げたあとに各種目を1セット増やして積み直すようすすめています。
+- **1セット足す**：下げて積み直しても同じ重量で止まり、回復に余裕があるなら、その種目を1セット増やします。部位ごとの週の目安は[筋トレのセット数](/ja/journal/sets-per-muscle-per-week/)で説明しています。
 - **回数の幅か種目を変える**：6〜10回を10〜15回にする、似た動きの別の種目に替えるなどです。
 - **ディロードを入れる**：セット数や重量を一時的に落とす週です。入れどきは[ディロードのタイミング](/ja/journal/when-to-deload/)で説明しています。
 
@@ -110,4 +110,3 @@ read_time: "約5分で読めます"
 - [Schoenfeldほか：軽重量と高重量の比較（2017年）](https://pubmed.ncbi.nlm.nih.gov/28834797/){: hreflang="en"}（英語）
 - [Plotkinほか：重量を増やす群と回数を増やす群の比較（2022年）](https://pmc.ncbi.nlm.nih.gov/articles/PMC9528903/){: hreflang="en"}（英語）
 - [StrongLifts：回数に失敗したとき](https://stronglifts.com/stronglifts-5x5/failure/){: hreflang="en"}（英語）
-- [Greg Nuckols：初心者向けプログラムの改善](https://www.strongerbyscience.com/making-your-novice-strength-training-routine-more-effective-two-quick-tips/){: hreflang="en"}（英語）

@@ -87,11 +87,12 @@ LIXILの室内ドア枠の[取付け説明書](https://assets.lixil.com/content/
 
 ## 搬入にはあと何cm必要？
 
-物の幅+10cmを最低ライン、+20cmを余裕のある幅と考えます。次の3社の目安は、どれもこの範囲に入ります。
+物の幅+10cmを最低ライン、+20cmを余裕のある幅と考えます。各社の目安は次のとおりです。
 
 - [大建工業](https://www.daiken.jp/buildingmaterials/door/columnrhc/001/)：玄関、廊下、階段、エレベーターの入口も含め、家具・家電の幅+10〜20cm
 - [パナソニックの冷蔵庫](https://panasonic.jp/store/guide/price/reizo.html)：手掛けを含む本体幅に左右5cmずつ、合わせて+10cm
-- [日立の冷蔵庫](https://kadenfan.hitachi.co.jp/support/rei/q_a/a150.html)：左右に10cm程度ずつ、合わせて+20cm
+- [東芝の冷蔵庫](https://shop.toshiba-lifestyle.com/jp/shop/pages/refrigerator_installation.aspx)：商品寸法+10cm以上
+- [三菱電機の冷蔵庫](https://kuratoku.lcx.mitsubishielectric.co.jp/professional/detail_633/)：玄関とエレベーターは縦横とも本体+10cm程度、階段と廊下は上下左右に10cm以上ずつ（幅は合わせて+20cm以上）
 
 +10cmに届かない場所が1か所でもあれば、注文前に販売店に寸法を伝えて相談します。品物ごとの測り方は、[冷蔵庫](/ja/journal/fridge-delivery-measurements/)、[洗濯機](/ja/journal/washing-machine-size-and-pan/)、[ソファ](/ja/journal/sofa-delivery-measurements/)の記事にあります。
 
@@ -144,4 +145,5 @@ LIXILの室内ドア枠の[取付け説明書](https://assets.lixil.com/content/
 - 東芝エレベータ「[住宅用エレベーターの寸法表](https://www.toshiba-elevator.co.jp/elv/new/support/cad/pdf/03_gr2_r_1.pdf)」
 - フジテック「[住宅用エレベータの計画編](https://www.fujitec.co.jp/common/fjhp/doc/top/document/dldocument/5514/R%E4%BD%8F%E5%AE%85%E7%94%A8.pdf)」
 - パナソニック「[冷蔵庫・冷凍庫の寸法・設置・搬入について](https://panasonic.jp/store/guide/price/reizo.html)」
-- 日立「[冷蔵庫の搬入に必要なスペース](https://kadenfan.hitachi.co.jp/support/rei/q_a/a150.html)」
+- 東芝ライフスタイル「[冷蔵庫の搬入・設置について](https://shop.toshiba-lifestyle.com/jp/shop/pages/refrigerator_installation.aspx)」
+- 三菱電機「[冷蔵庫の選び方5つのポイント](https://kuratoku.lcx.mitsubishielectric.co.jp/professional/detail_633/)」

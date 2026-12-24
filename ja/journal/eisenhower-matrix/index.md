@@ -22,7 +22,7 @@ quick_answer: "アイゼンハワーマトリクスは、やることを「緊�
 excerpt: "緊急度と重要度で4つに分ける方法を、仕事と暮らしの例の表と、名前の由来つきでまとめました。"
 faq:
   - q: "アイゼンハワーマトリクスの由来は？"
-    a: "米国のアイゼンハワー大統領にちなんだ名前です。1954年の演説で、ある元大学学長の言葉として、問題には緊急なものと重要なものの2種類があると紹介しました。演説に4領域の表は出てこず、本人がこの方法を使っていたかどうかもわかっていません。"
+    a: "米国のアイゼンハワー大統領にちなんだ名前です。1954年の演説で、ある元大学学長の言葉として、問題には緊急なものと重要なものの2種類があると紹介しました。この言葉に4領域の表は出てこず、本人がこの方法を使っていたかどうかもわかっていません。"
   - q: "第2領域とは何ですか？"
     a: "重要だが緊急ではない事柄の領域です。計画、勉強、運動、健康診断などが入ります。急かされないので後回しになりがちですが、フランクリン・コヴィー・ジャパンは、後々大きなリターンになって返ってくる活動だと説明しています。"
   - q: "仕事の優先順位はどう付ければいい？"
@@ -68,9 +68,11 @@ read_time: "約5分で読めます"
 
 ## 由来：アイゼンハワーの演説
 
-名前は、米国のドワイト・D・アイゼンハワー大統領にちなみます。1954年8月19日、イリノイ州エバンストンで開かれた世界教会協議会の第2回総会で、大統領はある元大学学長の言葉を引用しました。自分の抱える問題には緊急なものと重要なものの2種類があり、「The urgent are not important, and the important are never urgent.」（緊急なものは重要ではなく、重要なものは決して緊急ではない）という言葉です（[演説の全文](https://www.presidency.ucsb.edu/documents/address-the-second-assembly-the-world-council-churches-evanston-illinois){: hreflang="en"}（英語））。
+名前は、米国のドワイト・D・アイゼンハワー大統領にちなみます。1954年8月19日、イリノイ州エバンストンで開かれた世界教会協議会の第2回総会で、大統領はある元大学学長の言葉を引用しました。自分の抱える問題には緊急なものと重要なものの2種類があり、「The urgent are not important, and the important are never urgent.」（緊急なものは重要ではなく、重要なものは決して緊急ではない）という言葉です（[引用元を調べたQuote Investigatorの記事](https://quoteinvestigator.com/2014/05/09/urgent/){: hreflang="en"}（英語））。
 
-アイゼンハワー本人が考えた言葉ではなく、演説に4領域の表も出てきません。フランクフルト大学の資料によると、本人がこの方法を使っていたかどうかはわかっていません。
+アイゼンハワーは自分の言葉だとは言わず、元学長の名前も挙げていません。会場だったノースウェスタン大学のミラー学長の言葉とする解説もありますが、Quote Investigatorによると、ミラーは当時の現職で、元学長ではありません。
+
+引用にあるのは2種類の問題の区別だけで、4領域の表は出てきません。フランクフルト大学の資料によると、本人がこの方法を使っていたかどうかはわかっていません。
 
 ## 『7つの習慣』との関係
 
@@ -89,7 +91,7 @@ read_time: "約5分で読めます"
 2026年12月24日に確認。
 
 - [Setting Priorities with the Eisenhower Matrix](https://starkerstart.uni-frankfurt.de/153814846/setting-priorities-with-the-eisenhower-matrix-english.pdf){: hreflang="en"}（英語）（フランクフルト大学）
-- [Address at the Second Assembly of the World Council of Churches](https://www.presidency.ucsb.edu/documents/address-the-second-assembly-the-world-council-churches-evanston-illinois){: hreflang="en"}（英語）（The American Presidency Project）
+- [What Is Important Is Seldom Urgent and What Is Urgent Is Seldom Important](https://quoteinvestigator.com/2014/05/09/urgent/){: hreflang="en"}（英語）（Quote Investigator）
 - [The Mere Urgency Effectの要旨](https://www.ckgsb.edu.cn/uploads/professor/202207/21/1658385977996939.pdf){: hreflang="en"}（英語）（Journal of Consumer Research、2018年。共著者Hseeの業績一覧に掲載）
 - [第3の習慣：最優先事項を優先する](https://www.franklincovey.co.jp/habit-3/)（フランクリン・コヴィー・ジャパン）
 - [忙しさに酔いがちな「緊急中毒」に注意](https://www.franklincovey.co.jp/blog/archives/964)（FranklinCovey Blog）

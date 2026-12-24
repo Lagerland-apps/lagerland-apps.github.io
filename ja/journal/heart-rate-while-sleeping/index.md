@@ -96,7 +96,7 @@ read_time: "約5分で読めます"
 
 当スタジオのアプリ[Observa](/ja/apps/observa/)は、ヘルスケアアプリにある夜間の心拍数とその下がり方を、睡眠ステージなどと一緒に表示します。安静時心拍数は自分のベースラインと比べます。心臓の異常を検出するアプリではないので、気になる値は医師に相談してください。
 
-昼の値は[安静時心拍数の年齢別の平均](/ja/journal/resting-heart-rate-by-age/)、拍の間隔のゆらぎは[心拍変動の平均と読み方](/ja/journal/apple-watch-hrv-without-a-baseline/)で扱っています。
+昼の値は[安静時心拍数の年齢別の表](/ja/journal/resting-heart-rate-by-age/)、拍の間隔のゆらぎは[心拍変動の平均と読み方](/ja/journal/apple-watch-hrv-without-a-baseline/)で扱っています。
 
 医療上の助言ではありません。
 

@@ -36,12 +36,12 @@ read_time: "約4分で読めます"
 
 ## 場所別の大掃除リスト
 
-[パナソニックの大掃除の解説](https://panasonic.jp/life/housework/100062.html)をもとに、掃除する順に並べました。浴室の行は[LIXILの掃除ガイド](https://parts.lixil.co.jp/sumai/furosouji-hindo/)で補っています。
+[パナソニックの大掃除の解説](https://panasonic.jp/life/housework/100062.html)をもとに、掃除する順に並べました。浴室の行は、同社の[浴室お手入れ表](https://sumai.panasonic.jp/support/care/bath/pdf/schedule_parts.pdf)で補っています。
 
 | 順番 | 場所 | やること |
 |---|---|---|
 | 準備 | 家全体 | 不用品の整理と処分 |
-| 1 | 浴室 | 天井、壁、浴槽、鏡、蛇口、排水口、床 |
+| 1 | 浴室 | 換気扇、天井、壁、浴槽、鏡、蛇口、ドア、排水口、床 |
 | 1 | トイレ | タンク、便座、温水洗浄のノズル、便器、壁、床 |
 | 2 | キッチン | 換気扇、コンロ、シンク、冷蔵庫、食器棚、電子レンジ |
 | 3 | リビング、寝室 | 天井、照明器具、壁、家具 |
@@ -89,7 +89,7 @@ read_time: "約4分で読めます"
 2026年12月24日に確認。
 
 - [パナソニック：年末の大掃除の順番と場所別のコツ](https://panasonic.jp/life/housework/100062.html)
-- [LIXIL：風呂掃除の頻度](https://parts.lixil.co.jp/sumai/furosouji-hindo/)
+- [パナソニック：浴室のお手入れスケジュール](https://sumai.panasonic.jp/support/care/bath/pdf/schedule_parts.pdf)
 - [神社本庁：煤払い](https://www.jinjahoncho.or.jp/omatsuri/susuharai/)
 - [国立国会図書館：NDLイメージバンク「師走」](https://www.ndl.go.jp/imagebank/column/shiwasu)
 - [新宿区：年末年始の資源・ごみ収集](https://www.city.shinjuku.lg.jp/seikatsu/seiso01_001002_00005.html)

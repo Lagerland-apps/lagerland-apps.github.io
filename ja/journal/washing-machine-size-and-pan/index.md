@@ -29,7 +29,7 @@ faq:
   - q: "洗濯機の搬入には幅がどれくらい必要ですか？"
     a: "手掛けを含む本体幅+10cmが最低ラインです。パナソニックのドラム式は、自宅内が710mm以上、建物の共有部が751mm以上あれば、ほぼ搬入できるとしています。"
   - q: "壁との間はどれくらい空けますか？"
-    a: "日立の場合、ドラム式洗濯乾燥機は上30cm、左右と後ろ1cm以上、全自動洗濯機は左右と後ろ1.5cm以上で、排水ホースを出す側は9cm以上です。機種ごとの指定に従ってください。"
+    a: "ドラム式は、東芝もパナソニックも左右と後ろが1cm以上です。縦型の左右は、パナソニックが1.5cm以上、東芝が5cm以上としています。排水ホースを横に出す側は8〜10cm以上必要です。機種ごとの指定に従ってください。"
 mentioned_apps:
   - doesitfit
 read_time: "約5分で読めます"
@@ -66,10 +66,10 @@ read_time: "約5分で読めます"
 
 - [パナソニックのドラム式](https://panasonic.jp/wash/check/space.html)：内寸で幅590mm以上、奥行き540mm以上
 - [東芝のドラム式](https://www.toshiba-lifestyle.com/jp/laundries/lineup/choose/check/drum/)：内寸で幅580mm以上、奥行き540mm以上
-- [日立の縦型BW-DX120J](https://kadenfan.hitachi.co.jp/support/wash/q_a/a136.html)：平らなパンは内寸の幅640mm以上、四隅が高いパンは外寸の幅640mm以上
+- [パナソニックの縦型大容量モデル](https://panasonic.jp/wash/check/size12.html)：内寸で幅590mm以上、奥行き540mm以上。奥の壁からパンの前側の内壁までは600mm以上
 - パナソニックの全自動に乾燥機用の[「ユニット台」を床置き](https://panasonic.jp/store/guide/price/wash.html)する場合：内寸で幅740mm以上、奥行き600mm以上
 
-排水口が本体の真下に来る場合は、別の部品が要ることがあります。日立の縦型では[直下排水キット](https://kadenfan.hitachi.co.jp/support/wash/q_a/a219.html)を使い、パンの寸法によっては設置できません。
+排水口が本体の真下に来る場合は、別売の部品が要ることがあります。[東芝のドラム式](https://www.toshiba-lifestyle.com/jp/laundries/lineup/choose/check/drum/)は、排水口のエルボが本体の底に当たるなら高さ調整板やかさ上げ脚、エルボがなければ真下排水用パイプを使います。パナソニックには、本体と設置面の間を約2cm広げる[フロアーあて板](https://panasonic.jp/store/guide/price/wash.html)があります。
 
 ## ドラム式で見落としやすい寸法
 
@@ -83,7 +83,19 @@ read_time: "約5分で読めます"
 | パナソニックSX・SDシリーズ | 1,300mm以上 | 960mm以上1,300mm未満 | 960mm未満 |
 | [東芝のドラム式](https://www.toshiba-lifestyle.com/jp/laundries/lineup/choose/check/drum/)（床面から） | 1,220mm以上 | 1,040mm以上1,220mm未満 | 1,040mm未満 |
 
-壁とのすき間も必要です。[日立](https://kadenfan.hitachi.co.jp/support/wash/q_a/a33.html)の指定は、ドラム式洗濯乾燥機が上30cm、左右と後ろ1cm以上、縦型洗濯乾燥機が上50cm、左右と後ろ1.5cm以上です。縦型で排水ホースを出す側は9cm以上空けます。
+## 壁とのすき間は何cm必要？
+
+壁に近すぎると、異常な振動や音の原因になります。乾燥機能つきの機種には、消防法の基準による距離もあります。排水ホースを出す側は、反対側より広く空けます。
+
+| 機種 | 左右 | 後ろ | 排水ホースを出す側 |
+|---|---|---|---|
+| [東芝のドラム式](https://www.toshiba-lifestyle.com/jp/laundries/lineup/choose/check/drum/) | 1cm以上 | 1cm以上 | 10cm以上 |
+| [パナソニックのドラム式](https://panasonic.jp/wash/check/space.html) | 1cm以上 | 1cm以上 | 9cm以上 |
+| [東芝の縦型](https://www.toshiba-lifestyle.com/jp/laundries/lineup/choose/check/vertical) | 5cm以上 | 機種により1cmか5cm以上 | 10cm以上 |
+| [パナソニックの縦型](https://panasonic.jp/wash/check/size12.html) | 1.5cm以上 | 1.5cm以上 | 横9cm以上、後ろ5cm以上 |
+| [アクアの縦型](https://aqua-has.com/support/faq/)（AQW-V10Aなど） | 1.5cm以上 | 1.5cm以上 | 8cm以上 |
+
+上の空間は、東芝のドラム式が20cm以上、パナソニックのNA-LX129Fが30cm以上、東芝の縦型が50cm以上です。アクアの縦型で真下排水パイプを使うときは、排水ホース側を15cm以上空けます。
 
 ## 搬入経路の幅は本体+10cmから
 
@@ -107,8 +119,8 @@ read_time: "約5分で読めます"
 - [パナソニック：洗濯機の適正容量の選び方](https://panasonic.jp/wash/select/capacity.html)
 - [パナソニック：ドラム式洗濯機を購入する前に確認すべき4つのこと](https://panasonic.jp/life/housework/100068.html)
 - [テクノテック：防水パン](https://www.technotech.co.jp/pages/28/)
-- [日立：洗濯機の設置方法や搬入・移動](https://kadenfan.hitachi.co.jp/support/wash/q_a/a33.html)
-- [日立：洗濯機が設置できる防水パン](https://kadenfan.hitachi.co.jp/support/wash/q_a/a136.html)
-- [日立：本体真下への排水（タテ型）](https://kadenfan.hitachi.co.jp/support/wash/q_a/a219.html)
+- [パナソニック：縦型大容量モデルの設置について](https://panasonic.jp/wash/check/size12.html)
+- [アクア：よくあるご質問（設置方法）](https://aqua-has.com/support/faq/)
+- [東芝：搬入経路、設置場所をチェック（縦型）](https://www.toshiba-lifestyle.com/jp/laundries/lineup/choose/check/vertical)
 - [東芝：搬入経路、設置場所をチェック（ドラム式）](https://www.toshiba-lifestyle.com/jp/laundries/lineup/choose/check/drum/)
 - [東芝：4人家族に合う洗濯機の容量](https://www.toshiba-lifestyle.com/jp/laundries/contents-list/laundries-size-for-family-of-four)

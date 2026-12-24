@@ -18,24 +18,24 @@ seo:
     - "冷蔵庫 搬入 サイズ"
     - "冷蔵庫 隙間 何センチ"
 lede: "置き場にぴったりの冷蔵庫でも、玄関や廊下の角を通れなければ届きません。注文の前に測る場所と、幅が足りないときの相談先をまとめました。"
-quick_answer: "冷蔵庫の搬入経路は、手掛けを含む本体幅+10cmが最低ラインです。パナソニックの目安は左右5cmずつ、日立のFAQは左右10cm程度ずつなので、+20cmあれば両方を満たします。幅60cmの冷蔵庫なら70cm、できれば80cmです。どこか1か所でも+10cmに届かなければ、注文前に販売店へ相談してください。"
+quick_answer: "冷蔵庫の搬入経路は、手掛けを含む本体幅+10cmが最低ラインです。パナソニックの目安は左右5cmずつ、三菱電機は階段と廊下で左右10cm以上ずつなので、+20cmあれば両方を満たします。幅60cmの冷蔵庫なら70cm、できれば80cmです。どこか1か所でも+10cmに届かなければ、注文前に販売店へ相談してください。"
 excerpt: "冷蔵庫の搬入は本体幅+10cmが最低ライン。測る場所の一覧と、設置のすき間、容量の目安をまとめました。"
 faq:
   - q: "冷蔵庫の搬入経路に10cmの余裕がないと、搬入できませんか？"
-    a: "必ず断られるわけではありませんが、メーカーの目安を下回ります。通れるかは機種と住まいの形で決まるので、注文前に販売店に寸法を伝えて相談してください。パナソニックの公式通販には有料の現地調査もあります。"
+    a: "必ず断られるわけではありませんが、メーカーの目安を下回ります。通れるかは機種と住まいの形で決まるので、注文前に販売店に寸法を伝えて相談してください。パナソニックと東芝の公式通販で買うなら、有料の下見も頼めます（パナソニックは首都圏と関西の一部のみ）。"
   - q: "搬入のために冷蔵庫のドアを外してもいいですか？"
-    a: "自分では外さないでください。日立は、ドアに基板や配線があり、操作パネルのない機種でも出荷時にネジを調整しているためだと説明しています。"
+    a: "冷蔵庫のドアは、自分では外さないでください。シャープの取扱説明書は、修理技術者以外による分解を禁じています（SJ-P461Dの例）。そのままで通らないときは、注文前に販売店へ相談してください。"
   - q: "冷蔵庫の周りのすき間は何センチ必要ですか？"
-    a: "機種ごとに違います。東芝の目安は側面1〜2cm以上、背面と上部が各5cm以上です。パナソニックと日立には、上部5cm以上、左右各5mm以上の機種もあります。取扱説明書か据付必要寸法図で確認してください。"
+    a: "機種ごとに違います。東芝の目安は側面1〜2cm以上、背面と上部が各5cm以上です。パナソニック、三菱電機、シャープには、上部5cm以上、左右各5mm以上の機種もあります。取扱説明書か仕様表で確認してください。"
   - q: "搬入できないと断られることはありますか？"
     a: "あります。パナソニックの公式通販は、特殊な階段、曲がり角、カウンター越しなどでは、設置できない場合や追加費用がかかる場合があると案内しています。"
   - q: "4人家族の冷蔵庫は何Lが目安ですか？"
     a: "パナソニックとシャープの目安は500〜550L、東芝は450〜520Lです。自炊やまとめ買いの量で変わります。"
 mentioned_apps:
   - doesitfit
-read_time: "約4分で読めます"
+read_time: "約5分で読めます"
 ---
-冷蔵庫の搬入経路は、手掛けを含む本体幅+10cmを最低ライン、+20cmを余裕のある幅と考えます。[パナソニックの公式通販](https://panasonic.jp/store/guide/price/reizo.html)は、左右5cmずつ、合わせて+10cmが通るかを確かめるよう案内しています。日立は[購入前の案内](https://kadenfan.hitachi.co.jp/rei/contents/rei_qa/contents03.html)で「本体寸法+10cm」、[FAQ](https://kadenfan.hitachi.co.jp/support/rei/q_a/a150.html)では左右10cm程度ずつ、合わせて+20cmを目安にしています。
+冷蔵庫の搬入経路は、手掛けを含む本体幅+10cmを最低ライン、+20cmを余裕のある幅と考えます。[パナソニックの公式通販](https://panasonic.jp/store/guide/price/reizo.html)は、左右5cmずつ、合わせて+10cmが通るかを確かめるよう案内しています。[東芝の公式通販](https://shop.toshiba-lifestyle.com/jp/shop/pages/refrigerator_installation.aspx)も、商品寸法+10cm以上が必要としています。[三菱電機](https://kuratoku.lcx.mitsubishielectric.co.jp/professional/detail_633/)の目安は、玄関とエレベーターが縦横とも本体+10cm程度、階段と廊下が上下左右に10cm以上ずつです。階段と廊下の幅は、合わせて+20cm以上になります。
 
 | 本体幅（手掛け込み） | 最低ライン（+10cm） | 余裕のある幅（+20cm） |
 |---|---|---|
@@ -48,7 +48,7 @@ read_time: "約4分で読めます"
 
 ## 搬入経路で測る場所
 
-本体の寸法は、気になる機種の「据付必要寸法図」で確認します。次に、外から置き場まで順に測ります。
+本体の寸法は、気になる機種の仕様表か取扱説明書で確認します。次に、外から置き場まで順に測ります。
 
 | 場所 | 測るもの | 見落としやすい点 |
 |---|---|---|
@@ -65,9 +65,9 @@ read_time: "約4分で読めます"
 
 +10cmは目安なので、下回ったら必ず搬入できないというものではありません。ただ、自分で「通る」と決めて注文するのは避けます。狭い場所の寸法と写真を用意して、注文前に販売店に見てもらいます。[パナソニックの公式通販](https://panasonic.jp/store/guide/price/reizo.html)は、特殊な階段や曲がり角などがある場合、設置できないことや、追加費用をもらって設置を提案することがあるとしています。搬入・設置を申し込まずに買うと、梱包されたまま玄関先（軒先）での受け渡しになります。
 
-同じ公式通販には[有料の現地調査](https://panasonic.jp/store/contents/field-survey-service.html)もあります。料金は1回3,000円（税込）、支払いは当日の現金のみです。対象は首都圏と関西の一部地域で、この通販で買う商品に限られます。搬入できないという結果でも料金はかかります。
+同じ公式通販には[有料の現地調査](https://panasonic.jp/store/contents/field-survey-service.html)もあります。料金は1回3,000円（税込）、支払いは当日の現金のみです。対象は首都圏と関西の一部地域で、この通販で買う商品に限られます。搬入できないという結果でも料金はかかります。東芝の公式通販でも、注文のときに事前の下見を頼めます。料金は3,300円（税込）で、当日に現金で払います。
 
-幅を稼ぐために、自分で冷蔵庫のドアを外すのはやめてください。ドアには基板や配線があり、ない機種でも出荷時にネジを調整しているため、日立は[取り外さないよう](https://kadenfan.hitachi.co.jp/support/rei/q_a/a150.html)求めています。
+幅を稼ぐために、自分で冷蔵庫のドアを外すのはやめてください。シャープの[取扱説明書](https://jp.sharp/support/refrigerator/doc/sjp461d_mn.pdf)（SJ-P461D）は、火災や感電、けがの原因になるとして、修理技術者以外による分解を禁じています。通り道の室内ドアが当たりそうなら、そのドアを外せば通るかどうかも含めて、注文前に販売店に相談します。
 
 ## 置き場のすき間は何センチ？
 
@@ -76,12 +76,13 @@ read_time: "約4分で読めます"
 | メーカー | 左右 | 上 | 背面 |
 |---|---|---|---|
 | [東芝](https://www.toshiba-lifestyle.com/jp/refrigerators/contents-list/how-to-choose-refrigerator)の目安 | 1〜2cm以上 | 5cm以上 | 5cm以上 |
-| [パナソニック](https://panasonic.jp/store/guide/price/reizo.html)NR-F608WPXの例 | 各5mm以上 | 5cm以上 | 寸法図で確認 |
-| [日立](https://kadenfan.hitachi.co.jp/support/rei/q_a/a30.html)R-WX74Kの例 | 各5mm以上 | 5cm以上 | 寸法図で確認 |
+| [パナソニック](https://panasonic.jp/store/guide/price/reizo.html)NR-F608WPXの例 | 各5mm以上 | 5cm以上 | 機種ごとに確認 |
+| [三菱電機](https://faq01.mitsubishielectric.co.jp/faq/show/8352?site_domain=default)「置けるスマート大容量」シリーズの例 | 各5mm以上 | 5cm以上 | 機種ごとに確認 |
+| [シャープ](https://jp.sharp/support/refrigerator/doc/sjp461d_mn.pdf)SJ-P461Dの例 | 各5mm以上 | 5cm以上 | すき間不要 |
 
-パナソニックと日立は、本体側面の中央が表示寸法より少し膨らんでいるとして、余裕を持って置くよう案内しています。
+三菱電機は、最小の寸法からさらに1cmほどの余裕をとるようすすめています。パナソニックも、本体側面の中央が表示寸法より少し大きいとして、余裕を持って置くよう案内しています。
 
-置けても、ドアが開かないと使えません。R-WX74Kの場合、ドアを開けるための奥行きは1,230mmです。左右に壁や棚があるなら、引き出しを出せる90度まで開くのに左右10mmずつ、完全に開くのに45mmずつのすき間が要ります。
+置けても、ドアが開かないと使えません。シャープのSJ-P461Dは、壁ぎわに置くなら壁との間を3.5cm以上あけます。それより狭いとドアが90度まで開かず、棚を外せないことがあります。ドアや引き出しを開いたときの奥行きも、買う前に確認してください。
 
 ## 容量の目安は何L？
 
@@ -109,9 +110,10 @@ read_time: "約4分で読めます"
 - [パナソニック：冷蔵庫の設置方法](https://panasonic.jp/life/housework/100116.html)
 - [パナソニック：冷蔵庫の選び方](https://panasonic.jp/reizo/select.html)
 - [パナソニック：現地調査サービス](https://panasonic.jp/store/contents/field-survey-service.html)
-- [日立：冷蔵庫の搬入に必要なスペース](https://kadenfan.hitachi.co.jp/support/rei/q_a/a150.html)
-- [日立：冷蔵庫の設置に必要なスペース](https://kadenfan.hitachi.co.jp/support/rei/q_a/a30.html)
-- [日立：わが家に搬入して置ける？](https://kadenfan.hitachi.co.jp/rei/contents/rei_qa/contents03.html)
+- [三菱電機：冷蔵庫の選び方5つのポイント](https://kuratoku.lcx.mitsubishielectric.co.jp/professional/detail_633/)
+- [三菱電機：本体幅ぴったりの設置スペース](https://faq01.mitsubishielectric.co.jp/faq/show/8352?site_domain=default)
+- [東芝：冷蔵庫の搬入・設置について](https://shop.toshiba-lifestyle.com/jp/shop/pages/refrigerator_installation.aspx)
 - [東芝：冷蔵庫の選び方](https://www.toshiba-lifestyle.com/jp/refrigerators/contents-list/how-to-choose-refrigerator)
 - [シャープ：冷蔵庫の選び方](https://jp.sharp/reizo/guide/)
+- [シャープ：SJ-P461Dの取扱説明書](https://jp.sharp/support/refrigerator/doc/sjp461d_mn.pdf)
 - [LIXIL：室内ドア枠の取付け説明書](https://assets.lixil.com/content/dam/lixil-assets/manual/202510/MAP-530.pdf)

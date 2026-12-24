@@ -114,7 +114,7 @@ CI、メタデータの編集ツール、売上のダッシュボードのよう
 
 ## JWT（トークン）の中身
 
-APIには.p8ファイルそのものは送られません。ツールが手元のマシンでJSON Web Token（[RFC 7519](https://tools.ietf.org/html/rfc7519){: hreflang="en"}（英語））を作り、署名してリクエストに付けます。ヘッダーにはES256で署名していることとKey ID（`kid`）を、ペイロードにはIssuer ID（`iss`）、発行時刻（`iat`）、有効期限（`exp`）、対象（`aud`、値は`appstoreconnect-v1`）を入れます。許可するリクエストを`scope`で絞ることもできます。Appleは保管している公開鍵で署名を確かめるため、署名が正しければ、秘密鍵の持ち主が送ったリクエストだとわかります。ほとんどのリクエストで有効期間が20分を超えるトークンは拒否され、期限内の使い回しが勧められています（[Generating Tokens for API Requests](https://developer.apple.com/documentation/appstoreconnectapi/generating-tokens-for-api-requests){: hreflang="en"}（英語））。
+APIには.p8ファイルそのものは送られません。ツールが手元のマシンでJSON Web Token（[RFC 7519](https://www.rfc-editor.org/rfc/rfc7519.html){: hreflang="en"}（英語））を作り、署名してリクエストに付けます。ヘッダーにはES256で署名していることとKey ID（`kid`）を、ペイロードにはIssuer ID（`iss`）、発行時刻（`iat`）、有効期限（`exp`）、対象（`aud`、値は`appstoreconnect-v1`）を入れます。許可するリクエストを`scope`で絞ることもできます。Appleは保管している公開鍵で署名を確かめるため、署名が正しければ、秘密鍵の持ち主が送ったリクエストだとわかります。ほとんどのリクエストで有効期間が20分を超えるトークンは拒否され、期限内の使い回しが勧められています（[Generating Tokens for API Requests](https://developer.apple.com/documentation/appstoreconnectapi/generating-tokens-for-api-requests){: hreflang="en"}（英語））。
 
 ```
 Header:  { "alg": "ES256", "kid": "2X9R4HXF34", "typ": "JWT" }
