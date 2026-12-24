@@ -1,0 +1,205 @@
+---
+layout: default
+local_only: true
+permalink: /ja/alternatives/jorte/
+title: "ジョルテの代わりになるアプリと、プレミアムの料金・解約"
+quick_answer: "ジョルテの代わりにTaskful Dayを使えるのは、ToDoの部分だけです。Taskful Dayは当スタジオの1日単位のプランナーで、終わらなかったタスクを自動で今日へ繰り越します。予定の登録、カレンダーの共有、日記帳の役目は引き継げません。月額¥360のジョルテプレミアムをやめたいだけなら、アプリを替えない手もあります。共有カレンダー、日記、ToDoは、ジョルテの無料の機能に入っています。"
+seo:
+  title: "ジョルテの代わりと解約方法｜Taskful Day"
+  description: "ジョルテプレミアムとジョルテプラスの料金、有料と無料の違い、解約の期限を整理しました。共有カレンダーを使う人と、ToDoだけ替えたい人に分けて案内します。"
+  keywords:
+    - "ジョルテ の 代わり"
+    - "ジョルテ 料金"
+    - "ジョルテ 解約"
+    - "ジョルテ 有料 無料 違い"
+    - "ジョルテ プレミアム 解約"
+    - "ジョルテ プラス 料金"
+    - "ジョルテ 共有"
+    - "ジョルテ 安全性"
+last_updated: 2026-12-24
+---
+{%- include t.html -%}
+{%- assign app = site.apps | where: "slug", "taskful-day" | first -%}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "{{ site.url }}/ja/alternatives/jorte/#webpage",
+  "url": "{{ site.url }}/ja/alternatives/jorte/",
+  "name": {{ page.seo.title | jsonify }},
+  "description": {{ page.seo.description | jsonify }},
+  "isPartOf": { "@id": "{{ site.url }}/ja/#website" },
+  "about": { "@id": "{{ site.url }}/#organization" },
+  "inLanguage": "ja",
+  "breadcrumb": {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Lagerland Apps", "item": "{{ site.url }}/ja/" },
+      { "@type": "ListItem", "position": 2, "name": "比較", "item": "{{ site.url }}/ja/alternatives/" },
+      { "@type": "ListItem", "position": 3, "name": "ジョルテとの比較", "item": "{{ site.url }}/ja/alternatives/jorte/" }
+    ]
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "ja",
+  "mainEntity": [
+    { "@type": "Question", "name": "ジョルテの有料と無料の違いは何ですか？", "acceptedAnswer": { "@type": "Answer", "text": "広告の非表示、パスワードロック、シークレットカレンダー、アイコンや着せ替えの使い放題などが有料です。共有カレンダー、日記、ToDo、バックアップは無料で使えます。プレミアムとプラスで使える機能がどう違うかは、申し込む前にアプリで確認してください。" } },
+    { "@type": "Question", "name": "ジョルテプレミアムはどう解約しますか？", "acceptedAnswer": { "@type": "Answer", "text": "iPhoneの「設定」＞自分の名前＞「サブスクリプション」で、自動更新を解除します。会員期間が終わる24時間以上前に手続きしないと、更新されます。当月分のキャンセルは受け付けていません。返金を求める場合の窓口はサポートページで案内しています。" } },
+    { "@type": "Question", "name": "カレンダーを共有できる、ジョルテの代わりはありますか？", "acceptedAnswer": { "@type": "Answer", "text": "Taskful Dayには共有カレンダーがないので、代わりになりません。一人で使う手帳アプリを探しているなら、ライフベアとの比較も参考にしてください。" } },
+    { "@type": "Question", "name": "ジョルテに入れた予定をTaskful Dayで見られますか？", "acceptedAnswer": { "@type": "Answer", "text": "Appleの「カレンダー」にも入っている予定なら見られます。Proの週間グリッドに表示され、タスクとの重なりを確かめられます。Taskful Dayから予定は編集できません。" } },
+    { "@type": "Question", "name": "ジョルテの安全性はどこで確かめられますか？", "acceptedAnswer": { "@type": "Answer", "text": "App Storeの「アプリのプライバシー」で、データの扱いを読めます。ジョルテの欄には、位置情報、ID、使用状況データなどがトラッキングに使われる場合があると書かれています。開発者が記入した内容で、Appleは検証していません。" } }
+  ]
+}
+</script>
+
+<section class="hero hero--home">
+  <div class="hero-left reveal">
+    <p class="overline">カレンダー共有・プレミアムの料金・解約の期限</p>
+    <h1 class="h1">ジョルテの代わりを<br><span class="gradient-text">探す前に確かめること</span></h1>
+    <p class="lead">先に、無料のまま残せる機能とプレミアムの解約方法をまとめます。そのうえで、ToDoをTaskful Dayへ分けると何が変わるかを見ていきます。</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="{% include l.html url="/apps/taskful-day/" %}"{% if l_en %} hreflang="en"{% endif %}>Taskful Dayを見る{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+      <a class="btn btn-secondary" href="#compare">違いを見る</a>
+    </div>
+  </div>
+</section>
+
+{% include quick-answer.html %}
+
+<section id="compare" class="section reveal">
+  <h2 class="h2">ジョルテをやめると困る機能</h2>
+  <p class="lead">ジョルテについては、App Storeにある開発者の説明をもとにしています。</p>
+  <div class="grid grid-2 stagger">
+    <div class="card">
+      <div class="card-title">家族や同僚との共有</div>
+      <div class="card-text"><strong>Taskful Day：</strong>共有カレンダーも共有リストもありません。自分のタスクだけを扱います。<br><br><strong>ジョルテ：</strong>家族や同僚との共有カレンダーを、無料で使えます。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">予定の見え方</div>
+      <div class="card-text"><strong>Taskful Day：</strong>ふだんは今日のリストを見ます。Proの週間グリッドには、Appleの「カレンダー」の予定も表示専用で並びます。<br><br><strong>ジョルテ：</strong>月、週、日、バーティカルなどの表示があり、仕事用と私用のカレンダーをワンタップで切り替えます。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">ToDoの扱い</div>
+      <div class="card-text"><strong>Taskful Day：</strong>文章やSiriで追加します。終わらなかったものは、翌日アプリを開くと今日のリストに入っています。<br><br><strong>ジョルテ：</strong>ToDoにも通知を付けられます。プレミアムサービスでは、ToDoリストを10個まで追加できます。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">ほかの端末との同期</div>
+      <div class="card-text"><strong>Taskful Day：</strong>ProのiCloud同期で、iPhone、iPad、Macのタスクをそろえます。AndroidやWebには対応していません。<br><br><strong>ジョルテ：</strong>無料のジョルテクラウドで、予定、日記、ToDoを同期します。iOS以外の端末やパソコンからも使えます。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">ウィジェット</div>
+      <div class="card-text"><strong>Taskful Day：</strong>ロック画面用の3種類は無料、ホーム画面用の21種類はProです。<br><br><strong>ジョルテ：</strong>予定をウィジェットで確認できます。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">広告</div>
+      <div class="card-text"><strong>Taskful Day：</strong>無料版もProも広告なしです。<br><br><strong>ジョルテ：</strong>広告の非表示は、有料のプレミアムサービスに含まれます。</div>
+    </div>
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">ジョルテの料金と、Taskful Dayの料金</h2>
+  <p class="lead">ジョルテの有料プランは、ジョルテプレミアムとジョルテプラスから選びます。</p>
+  <div class="card" style="overflow-x:auto;padding:0;">
+    <table class="compare-matrix" style="width:100%;border-collapse:collapse;font-size:var(--text-sm);">
+      <thead>
+        <tr style="text-align:left;">
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">項目</th>
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">Taskful Day</th>
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">ジョルテ</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>無料の範囲</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">タスク合計50件まで</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">共有、日記、ToDo、バックアップ</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>月額</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">{P_MONTHLY@taskful-day}</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">プレミアム¥360</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>年額</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">{P_YEARLY@taskful-day}</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">プレミアム¥3,600、プラス¥480</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>買い切り</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">{P_LIFETIME@taskful-day}（Pro）</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">アイコン、着せ替え、壁紙など</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>日記</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">気分とメモの「ジャーナル」</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">あり（写真の50GB保存は有料）</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>パソコン</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Macに対応</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">ジョルテクラウド</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>Apple Watch</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">対応</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">対応</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);"><strong>向いている人</strong></td><td style="padding:var(--s-3) var(--s-4);">自分のタスクを片づける人</td><td style="padding:var(--s-3) var(--s-4);">予定を人と共有する人</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="testimonials-footnote" style="margin-top:var(--s-3);">価格と評価は日本のApp Storeの掲載内容です（2026年12月24日に確認）。ジョルテの評価は5点満点中3.6（5,023件）。価格と機能は変わることがあります。</p>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">ToDoを分けるか、ジョルテを続けるか</h2>
+  <div class="grid grid-2 stagger">
+    <div class="card">
+      <div class="card-title">ToDoをTaskful Dayに移すとよい人</div>
+      <ul class="bullets">
+        <li>終わらなかったToDoの日付を、毎回直している人</li>
+        <li>予定はAppleの「カレンダー」に入れている人</li>
+        <li>アカウントを作らずにタスクを管理したい人</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="card-title">ジョルテを使い続けるとよい人</div>
+      <ul class="bullets">
+        <li>共有カレンダーで家族や同僚と予定を合わせている人</li>
+        <li>六曜、和暦、旧暦を見ながら予定を立てる人</li>
+        <li>予定と日記を同じ手帳に残したい人</li>
+        <li>iPhone以外の端末でも予定を開く人</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+{% if app %}
+<section class="section reveal">
+  <h2 class="h2">Taskful Dayについて</h2>
+  <div class="grid grid-2 stagger">
+    {% include app-card.html app=app %}
+  </div>
+</section>
+{% endif %}
+
+<section id="faq" class="section reveal">
+  <div class="section-center"><p class="overline">質問</p><h2 class="h2">よくある質問</h2></div>
+  <div class="faq">
+    <details class="faq-item" open><summary>ジョルテの有料と無料の違いは何ですか？</summary><div class="faq-a">広告の非表示、パスワードロック、シークレットカレンダー、アイコンや着せ替えの使い放題などが有料です。共有カレンダー、日記、ToDo、バックアップは無料で使えます。プレミアムとプラスで使える機能がどう違うかは、申し込む前にアプリで確認してください。</div></details>
+    <details class="faq-item"><summary>ジョルテプレミアムはどう解約しますか？</summary><div class="faq-a">iPhoneの「設定」＞自分の名前＞「サブスクリプション」で、自動更新を解除します。会員期間が終わる24時間以上前に手続きしないと、更新されます。当月分のキャンセルは受け付けていません。返金を求める場合の窓口は<a href="{% include l.html url="/support/" %}"{% if l_en %} hreflang="en"{% endif %}>サポートページ{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>で案内しています。</div></details>
+    <details class="faq-item"><summary>カレンダーを共有できる、ジョルテの代わりはありますか？</summary><div class="faq-a">Taskful Dayには共有カレンダーがないので、代わりになりません。一人で使う手帳アプリを探しているなら、<a href="/ja/alternatives/lifebear/">ライフベアとの比較</a>も参考にしてください。</div></details>
+    <details class="faq-item"><summary>ジョルテに入れた予定をTaskful Dayで見られますか？</summary><div class="faq-a">Appleの「カレンダー」にも入っている予定なら見られます。Proの週間グリッドに表示され、タスクとの重なりを確かめられます。Taskful Dayから予定は編集できません。</div></details>
+    <details class="faq-item"><summary>ジョルテの安全性はどこで確かめられますか？</summary><div class="faq-a">App Storeの「アプリのプライバシー」で、データの扱いを読めます。ジョルテの欄には、位置情報、ID、使用状況データなどがトラッキングに使われる場合があると書かれています。開発者が記入した内容で、Appleは検証していません。</div></details>
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">続けるためのアプリも比べる</h2>
+  <p class="lead">予定表とは別に、習慣や毎日のルーティンを記録するアプリの比較です。</p>
+  <div class="grid grid-3 stagger">
+    <a class="card" href="/ja/alternatives/keizoku-suru-gijutsu/">
+      <div class="card-title">「継続する技術」アプリの使い方と、複数の習慣の管理</div>
+      <div class="card-text">毎日ワンタップで目標を記録するなら「継続する技術」。習慣も用事も1つのリストで計画するならTaskful Dayです。</div>
+    </a>
+    <a class="card" href="/ja/alternatives/minchalle/">
+      <div class="card-title">みんチャレの代わりに、一人で予定を管理するアプリ</div>
+      <div class="card-text">一人で毎日の用事を進めるならTaskful Day。匿名の5人で写真を報告し、励まし合うならみんチャレです。</div>
+    </a>
+    <a class="card" href="/ja/alternatives/my-routine/">
+      <div class="card-title">マイルーティンアプリの料金：月額・年額・買い切り</div>
+      <div class="card-text">絵文字やグラフでルーティンを記録するならマイルーティン。残った用事を自動で今日へ移すならTaskful Dayです。</div>
+    </a>
+  </div>
+  <div class="actions" style="margin-top:var(--s-4);justify-content:center;">
+    <a class="btn btn-secondary" href="{% include l.html url="/alternatives/" %}"{% if l_en %} hreflang="en"{% endif %}>{{ t.alt_all_comparisons }}{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>
+
+<section class="cta-section reveal">
+  <p class="overline">使ってみる</p>
+  <h2 class="h2">残ったToDoは、自動で今日へ</h2>
+  <p class="lead">新しくインストールすると、週間グリッドを含むProを7日間使えます。カードの登録は要りません。</p>
+  <div class="actions">
+    <a class="btn btn-primary" href="{% include l.html url="/apps/taskful-day/" %}"{% if l_en %} hreflang="en"{% endif %}>Taskful Dayを詳しく見る{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>

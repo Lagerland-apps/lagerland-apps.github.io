@@ -1,0 +1,205 @@
+---
+layout: default
+local_only: true
+permalink: /ja/alternatives/pet-techo/
+title: "アプリ「ペット手帳」の使い方とオンライン受付"
+quick_answer: "ペット手帳（STEPDAYS）の使い方は、ペットの情報とかかりつけの動物病院を登録し、日々の体調を記録していく流れです。病院が導入していれば、自宅からのオンライン受付や事前問診にも使えます。ダウンロードは無料です。当スタジオのPawzaは、動物病院の書類をスキャンし、投薬やワクチンと一緒にまとめる記録アプリで、受付や予約の機能はありません。病院の受付や問診に使うならペット手帳、書類と投薬の管理ならPawzaです。"
+seo:
+  title: "ペット手帳の使い方とオンライン受付｜Pawza"
+  description: "STEPDAYSのアプリ「ペット手帳」の使い方を、病院の登録、オンライン受付、事前問診、健康記録の順に紹介。受付ができないときの確認点と、Pawzaとの違いもわかります。"
+  keywords:
+    - "ペット手帳 使い方"
+    - "ペット手帳 オンライン受付 やり方"
+    - "ペット手帳 オンライン受付 できない"
+    - "ペット手帳 オンライン受付"
+    - "ペット手帳 評判"
+    - "ペット手帳 アプリ 無料"
+last_updated: 2026-12-24
+---
+{%- include t.html -%}
+{%- assign app = site.apps | where: "slug", "pawza" | first -%}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "{{ site.url }}/ja/alternatives/pet-techo/#webpage",
+  "url": "{{ site.url }}/ja/alternatives/pet-techo/",
+  "name": {{ page.seo.title | jsonify }},
+  "description": {{ page.seo.description | jsonify }},
+  "isPartOf": { "@id": "{{ site.url }}/ja/#website" },
+  "about": { "@id": "{{ site.url }}/#organization" },
+  "inLanguage": "ja",
+  "breadcrumb": {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Lagerland Apps", "item": "{{ site.url }}/ja/" },
+      { "@type": "ListItem", "position": 2, "name": "比較", "item": "{{ site.url }}/ja/alternatives/" },
+      { "@type": "ListItem", "position": 3, "name": "ペット手帳（STEPDAYS）との比較", "item": "{{ site.url }}/ja/alternatives/pet-techo/" }
+    ]
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "ja",
+  "mainEntity": [
+    { "@type": "Question", "name": "ペット手帳の使い方は？", "acceptedAnswer": { "@type": "Answer", "text": "最初にペットの情報を登録し、次にかかりつけの動物病院を登録します。提携病院からはメッセージやお知らせが届き、病院が導入していれば、アプリから事前問診やオンライン受付ができます。食欲や体重などの体調は、健康記録に残していきます。" } },
+    { "@type": "Question", "name": "ペット手帳でオンライン受付ができないのはなぜですか？", "acceptedAnswer": { "@type": "Answer", "text": "通っている病院がオンライン受付を導入していないと使えません。導入しているかどうかは病院に確認してください。提携病院は全国941病院（2023年9月時点）とされていますが、受付や事前問診に対応するかどうかは病院によって違います。" } },
+    { "@type": "Question", "name": "ペット手帳は無料ですか？", "acceptedAnswer": { "@type": "Answer", "text": "ダウンロードは無料で、App Storeの掲載にアプリ内購入の表示はありません。Pawzaもペット1匹までは無料です。2匹目からの登録や通院記録のPDFにはPawza Proが必要で、月額{P_MONTHLY@pawza}か年額{P_YEARLY@pawza}（どちらも{TRIAL@pawza}から）、買い切りなら{P_LIFETIME@pawza}です。" } },
+    { "@type": "Question", "name": "ペット手帳は犬と猫以外でも使えますか？", "acceptedAnswer": { "@type": "Answer", "text": "小動物も登録できます。ただし、コラム、しつけ動画、Q&A、保険選びなど一部の内容は、今のところ犬と猫だけが対象です。Pawzaには、うさぎ、鳥、爬虫類、馬なども登録できます。" } },
+    { "@type": "Question", "name": "Pawzaで動物病院の受付はできますか？", "acceptedAnswer": { "@type": "Answer", "text": "できません。Pawzaは記録を残すアプリで、予約や受付、獣医師へのメッセージの機能はありません。受付はペット手帳、書類と投薬の記録はPawza、と分けて両方使うこともできます。" } }
+  ]
+}
+</script>
+
+<section class="hero hero--home">
+  <div class="hero-left reveal">
+    <p class="overline">動物病院の受付・事前問診・健康記録</p>
+    <h1 class="h1">ペット手帳の使い方と<br><span class="gradient-text">オンライン受付</span></h1>
+    <p class="lead">アプリ「ペット手帳」には、かかりつけの動物病院を登録できます。提携病院からはお知らせが届き、導入している病院ならオンライン受付や事前問診もできます。Pawzaは病院とはつながらず、もらった書類と毎日の記録を自分のデバイスにまとめます。</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="{% include l.html url="/apps/pawza/" %}"{% if l_en %} hreflang="en"{% endif %}>Pawzaを見る{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+      <a class="btn btn-secondary" href="#compare">違いを見る</a>
+    </div>
+  </div>
+</section>
+
+{% include quick-answer.html %}
+
+<section id="compare" class="section reveal">
+  <h2 class="h2">病院とつながるか、手元にまとめるか</h2>
+  <p class="lead">ペット手帳については、日本のApp Storeの説明をもとにしています。</p>
+  <div class="grid grid-2 stagger">
+    <div class="card">
+      <div class="card-title">受付と待ち時間</div>
+      <div class="card-text"><strong>Pawza：</strong>予約や受付の機能はありません。通院の予定はリマインダーで知らせます。<br><br><strong>ペット手帳：</strong>オンライン受付を導入している病院なら、自宅からスマホで受付でき、病院から呼び出しの通知が届きます。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">診察の前の準備</div>
+      <div class="card-text"><strong>Pawza：</strong>Proの「通院記録のPDF」に、薬、ワクチン、体重、症状、自分で書いた「相談したいこと」をまとめて渡せます。<br><br><strong>ペット手帳：</strong>事前問診を導入している病院には、診てもらいたいことや症状をアプリから先に伝えられます。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">毎日の健康記録</div>
+      <div class="card-text"><strong>Pawza：</strong>フード、水、散歩、トイレ、気分をワンタップで残し、体重の推移はグラフで見られます。<br><br><strong>ペット手帳：</strong>食欲、体重、おしっこ、うんちなどの体調や日々の様子を、写真とコメントで残せます。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">届くもの</div>
+      <div class="card-text"><strong>Pawza：</strong>自分で設定したワクチン、薬、通院などのリマインダーが届きます。広告はありません。<br><br><strong>ペット手帳：</strong>提携病院からのメッセージや休診日のお知らせに加えて、季節や成長に合わせたコラム、獣医師や専門家が答えるQ&A、しつけ動画が届きます。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">病院の記録と書類</div>
+      <div class="card-text"><strong>Pawza：</strong>ワクチン接種証明書や検査結果を撮影すると、デバイス上で文字を読み取り、確認してから保存します。無料版のスキャンは10回までです。<br><br><strong>ペット手帳：</strong>病院の記録も、体調と一緒に健康記録に残せます。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">アカウントとデータ</div>
+      <div class="card-text"><strong>Pawza：</strong>アカウントは不要です。記録はデバイスに保存し、iCloudにサインインしていれば自分のiCloudで同期します。<br><br><strong>ペット手帳：</strong>所在地、メールアドレス、名前、電話番号などを「ユーザに関連付けられたデータ」として表示しています。開発者による表示で、Appleは検証していません。</div>
+    </div>
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">ペット手帳とPawzaの比較表</h2>
+  <p class="lead">オンライン受付、事前問診、メッセージを使えるかどうかは、通っている病院によって変わります。</p>
+  <div class="card" style="overflow-x:auto;padding:0;">
+    <table class="compare-matrix" style="width:100%;border-collapse:collapse;font-size:var(--text-sm);">
+      <thead>
+        <tr style="text-align:left;">
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">機能</th>
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">Pawza</th>
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">ペット手帳</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>動物病院の登録</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">連絡先を保存</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">提携病院を登録</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>オンライン受付</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">なし</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">導入している病院で使える</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>事前問診</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">なし</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">導入している病院で使える</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>病院からのお知らせ</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">なし</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">提携病院から届く</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>体重</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">推移をグラフで表示</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">健康記録に入力</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>診察前に渡す情報</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">PDF（Pro）</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">事前問診</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>対応デバイス</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">iPhone、iPad</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">iPhone</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>料金</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">1匹まで無料、Proは有料</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">無料でダウンロード</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);"><strong>向いている人</strong></td><td style="padding:var(--s-3) var(--s-4);">書類と投薬を管理したい人</td><td style="padding:var(--s-3) var(--s-4);">提携病院に通っている人</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="testimonials-footnote" style="margin-top:var(--s-3);">価格と評価は日本のApp Storeの掲載内容です（2026年12月24日に確認）。ペット手帳の評価は5点満点中3.3（245件）。価格と機能は変わることがあります。</p>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">どちらを入れるか</h2>
+  <div class="grid grid-2 stagger">
+    <div class="card">
+      <div class="card-title">Pawzaを入れるなら</div>
+      <ul class="bullets">
+        <li>複数の病院の書類を1つの記録にまとめたいとき</li>
+        <li>薬やワクチンの時期を通知してほしいとき</li>
+        <li>病院が提携しているかどうかに関係なく記録したいとき</li>
+        <li>アカウントを作らずに使いたいとき</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="card-title">ペット手帳を入れるなら</div>
+      <ul class="bullets">
+        <li>通っている病院がオンライン受付を導入しているとき</li>
+        <li>診察の前に症状を病院へ伝えておきたいとき</li>
+        <li>病院からのお知らせをアプリで受け取りたいとき</li>
+        <li>コラムやしつけ動画も見たいとき</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+{% if app %}
+<section class="section reveal">
+  <h2 class="h2">Pawzaについて</h2>
+  <div class="grid grid-2 stagger">
+    {% include app-card.html app=app %}
+  </div>
+</section>
+{% endif %}
+
+<section id="faq" class="section reveal">
+  <div class="section-center"><p class="overline">質問</p><h2 class="h2">よくある質問</h2></div>
+  <div class="faq">
+    <details class="faq-item" open><summary>ペット手帳の使い方は？</summary><div class="faq-a">最初にペットの情報を登録し、次にかかりつけの動物病院を登録します。提携病院からはメッセージやお知らせが届き、病院が導入していれば、アプリから事前問診やオンライン受付ができます。食欲や体重などの体調は、健康記録に残していきます。</div></details>
+    <details class="faq-item"><summary>ペット手帳でオンライン受付ができないのはなぜですか？</summary><div class="faq-a">通っている病院がオンライン受付を導入していないと使えません。導入しているかどうかは病院に確認してください。提携病院は全国941病院（2023年9月時点）とされていますが、受付や事前問診に対応するかどうかは病院によって違います。</div></details>
+    <details class="faq-item"><summary>ペット手帳は無料ですか？</summary><div class="faq-a">ダウンロードは無料で、App Storeの掲載にアプリ内購入の表示はありません。Pawzaもペット1匹までは無料です。2匹目からの登録や通院記録のPDFにはPawza Proが必要で、月額{P_MONTHLY@pawza}か年額{P_YEARLY@pawza}（どちらも{TRIAL@pawza}から）、買い切りなら{P_LIFETIME@pawza}です。</div></details>
+    <details class="faq-item"><summary>ペット手帳は犬と猫以外でも使えますか？</summary><div class="faq-a">小動物も登録できます。ただし、コラム、しつけ動画、Q&A、保険選びなど一部の内容は、今のところ犬と猫だけが対象です。Pawzaには、うさぎ、鳥、爬虫類、馬なども登録できます。</div></details>
+    <details class="faq-item"><summary>Pawzaで動物病院の受付はできますか？</summary><div class="faq-a">できません。Pawzaは記録を残すアプリで、予約や受付、獣医師へのメッセージの機能はありません。受付はペット手帳、書類と投薬の記録はPawza、と分けて両方使うこともできます。</div></details>
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">ほかのペットアプリとの比較</h2>
+  <p class="lead">家族と同じ記録に書き込むなら<a href="/ja/alternatives/petnote-plus/">ペットノートPlus</a>、犬や猫の写真を見せ合うなら<a href="/ja/alternatives/dokonoko/">ドコノコ</a>の比較も参考になります。</p>
+  <div class="grid grid-3 stagger">
+    <a class="card" href="/ja/alternatives/dokonoko/">
+      <div class="card-title">ドコノコの使い方は？健康記録のPawzaとの使い分け</div>
+      <div class="card-text">犬や猫の写真を見せ合うならドコノコ。ワクチンや投薬、動物病院の書類を残すならPawza。役割が違うので、両方を使い分けられます。</div>
+    </a>
+    <a class="card" href="/ja/alternatives/petnote-plus/">
+      <div class="card-title">ペットノートプラス（ペットノートPlus）の使い方と、無料・有料の違い</div>
+      <div class="card-text">最大15人で記録を共有するならペットノートPlus。動物病院の書類をスキャンして、自分のデバイスで整理するならPawzaが向いています。</div>
+    </a>
+    <a class="card" href="/ja/alternatives/last-time-tracker/">
+      <div class="card-title">「最後はいつ？」の使い方と、無料で試せる代わりのアプリ</div>
+      <div class="card-text">Whilebackは前回からの時間を文字盤で見せるアプリで、イベント3件まで無料です。Apple Watchから記録するなら「最後はいつ？」が向いています。</div>
+    </a>
+  </div>
+  <div class="actions" style="margin-top:var(--s-4);justify-content:center;">
+    <a class="btn btn-secondary" href="{% include l.html url="/alternatives/" %}"{% if l_en %} hreflang="en"{% endif %}>{{ t.alt_all_comparisons }}{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>
+
+<section class="cta-section reveal">
+  <p class="overline">使ってみる</p>
+  <h2 class="h2">病院でもらった紙を、1つの記録に</h2>
+  <p class="lead">Pawzaの無料版でも、薬やワクチンのリマインダー、「緊急カード」、10回までの書類スキャンを使えます。</p>
+  <div class="actions">
+    <a class="btn btn-primary" href="{% include l.html url="/apps/pawza/" %}"{% if l_en %} hreflang="en"{% endif %}>Pawzaを詳しく見る{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>

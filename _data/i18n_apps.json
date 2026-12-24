@@ -10042,7 +10042,7 @@
      "q": "EarnLockはどんなアプリですか？"
     },
     {
-     "a": "これらのアプリは、開こうとしたアプリの手前に、一時停止やタイマー、タップを挟みます。EarnLockが挟むのは、Appleのヘルスケアで測る毎日の活動目標です。半分まで進むと一部のアプリが1日1回、約1時間開き、達成すれば深夜0時まですべて開きます。また、最初は何もブロックせず、ブロックされていたはずの回数を数えるシャドウウィークから始まるので、最初の本当のロックを自分の習慣に合わせられます。アカウントは不要で、アプリ1つのロックはずっと無料です。Premiumは月額、年額、{P_LIFETIME}の買い切りから選べます。iPhoneの「スクリーンタイム」の設定と、ほかの7本のアプリとの違いは、<a href=\"/ja/guides/iphone-screen-time-limits/\">スクリーンタイムを制限する方法のガイド</a>にまとめています。",
+     "a": "これらのアプリは、開こうとしたアプリの手前に、一時停止やタイマー、タップを挟みます。EarnLockが挟むのは、Appleのヘルスケアで測る毎日の活動目標です。半分まで進むと一部のアプリが1日1回、約1時間開き、達成すれば深夜0時まですべて開きます。また、最初は何もブロックせず、ブロックされていたはずの回数を数えるシャドウウィークから始まるので、最初の本当のロックを自分の習慣に合わせられます。アカウントは不要で、アプリ1つのロックはずっと無料です。Premiumは月額、年額、{P_LIFETIME}の買い切りから選べます。iPhoneの「スクリーンタイム」の設定と、ほかの7本のアプリとの違いは、<a href=\"/ja/guides/iphone-screen-time-limits/\">スクリーンタイムを制限する方法のガイド</a>にまとめています。「<a href=\"/ja/alternatives/smayame/\">スマホをやめれば魚が育つ</a>」、<a href=\"/ja/alternatives/blockin/\">Blockin</a>、<a href=\"/ja/alternatives/sutarokku/\">スタロック</a>、「<a href=\"/ja/alternatives/shuchu/\">集中</a>」、<a href=\"/ja/alternatives/appblock/\">AppBlock</a>、「<a href=\"/ja/alternatives/oazuke/\">おあずけ</a>」との比較もあります。",
      "q": "Opal、one sec、ScreenZen、Forestとの違いは何ですか？"
     },
     {
@@ -10999,7 +10999,7 @@
      "q": "日本語に対応していますか？"
     },
     {
-     "a": "新旧両方のiPhoneで同じApple Accountを使ってiCloudにサインインすると、予定は自分のiCloudのプライベートデータベースを通じて同期されます。状態は「設定」の「iCloud同期」で確認できます。「設定」から、すべてをJSONファイルに書き出すこともできます。プレミアムの購入は、同じApple AccountでサインインしたiPhoneなら、どれでも復元できます。",
+     "a": "新旧両方のiPhoneで同じApple Accountを使ってiCloudにサインインすると、予定は自分のiCloudのプライベートデータベースを通じて同期されます。状態は「設定」の「iCloud同期」で確認できます。「設定」から、予定の内容をJSONファイルに書き出すこともできます。プレミアムの購入は、同じApple AccountでサインインしたiPhoneなら、どれでも復元できます。",
      "q": "iPhoneを機種変更したら、予定はどうなりますか？"
     },
     {
@@ -11109,7 +11109,7 @@
      "q": "Apple Watchで使えますか？"
     },
     {
-     "a": "多くのToDoアプリでは、未処理のタスクがたまり続け、できなかったものに印が付きます。Taskful Dayは1日ずつ計画し、終わらなかったタスクを自動で今日へ移し、「今日」のリストに期限切れのバッジを出しません。1日を時計、タイムライン、マップで見ることもでき、アカウントなしでiPhone、iPad、Mac、Apple Watchで使えます。一緒に使えるほかの3本は、<a href=\"/ja/for/calm-productivity/\">連続記録に追われない仕事効率化アプリのページ</a>で紹介しています。",
+     "a": "多くのToDoアプリでは、未処理のタスクがたまり続け、できなかったものに印が付きます。Taskful Dayは1日ずつ計画し、終わらなかったタスクを自動で今日へ移し、「今日」のリストに期限切れのバッジを出しません。1日を時計、タイムライン、マップで見ることもでき、アカウントなしでiPhone、iPad、Mac、Apple Watchで使えます。一緒に使えるほかの3本は、<a href=\"/ja/for/calm-productivity/\">連続記録に追われない仕事効率化アプリのページ</a>で紹介しています。<a href=\"/ja/alternatives/todoist/\">Todoist</a>、<a href=\"/ja/alternatives/ticktick/\">TickTick</a>、<a href=\"/ja/alternatives/structured/\">Structured</a>、<a href=\"/ja/alternatives/tiimo/\">Tiimo</a>、<a href=\"/ja/alternatives/microsoft-to-do/\">Microsoft To Do</a>、<a href=\"/ja/alternatives/google-tasks/\">Google ToDo リスト</a>、<a href=\"/ja/alternatives/lifebear/\">ライフベア</a>、<a href=\"/ja/alternatives/jorte/\">ジョルテ</a>との違いは、それぞれの比較ページで説明しています。",
      "q": "ほかのToDoアプリとどこが違いますか？"
     },
     {

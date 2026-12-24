@@ -17,7 +17,7 @@ plans:
     price: "{P_ZERO}"
     summary: "合計50件までタスクを作成できるプランナーです。新しくインストールすると、カードの登録なしで、最初の7日間はProを使えます。"
     features:
-      - "作成できるタスクは合計50件まで（累計なので、削除しても件数は戻りません）"
+      - "作成できるタスクは合計50件まで（累計なので、削除しても件数は戻りません。繰り返しタスクは、繰り返すたびに1件と数えます）"
       - "文章でのタスク入力、「受信箱」、Siri、iPhoneとiPadでの音声入力"
       - "自動繰り越し、繰り返しタスク、スヌーズできるリマインダー"
       - "「ジャーナル」と、週ごとの「分析」"
@@ -185,7 +185,7 @@ faq:
   - q: "Apple Watchで使えますか？"
     a: "はい。Apple Watchアプリには「今」「今日」「明日」が表示され、スワイプでタスクを完了したりスヌーズしたりできます。新しいタスクは音声入力かスクリブルで追加します。iPhoneアプリのインストールが必要です。「受信箱」の整理、ワークスペースの切り替え、「繰り越し」と「ジャーナルの連続」のコンプリケーションはProの機能で、「今日」のコンプリケーションは無料です。"
   - q: "ほかのToDoアプリとどこが違いますか？"
-    a: "多くのToDoアプリでは、未処理のタスクがたまり続け、できなかったものに印が付きます。Taskful Dayは1日ずつ計画し、終わらなかったタスクを自動で今日へ移し、「今日」のリストに期限切れのバッジを出しません。1日を時計、タイムライン、マップで見ることもでき、アカウントなしでiPhone、iPad、Mac、Apple Watchで使えます。一緒に使えるほかの3本は、<a href=\"/ja/for/calm-productivity/\">連続記録に追われない仕事効率化アプリのページ</a>で紹介しています。"
+    a: "多くのToDoアプリでは、未処理のタスクがたまり続け、できなかったものに印が付きます。Taskful Dayは1日ずつ計画し、終わらなかったタスクを自動で今日へ移し、「今日」のリストに期限切れのバッジを出しません。1日を時計、タイムライン、マップで見ることもでき、アカウントなしでiPhone、iPad、Mac、Apple Watchで使えます。一緒に使えるほかの3本は、<a href=\"/ja/for/calm-productivity/\">連続記録に追われない仕事効率化アプリのページ</a>で紹介しています。<a href=\"/ja/alternatives/todoist/\">Todoist</a>、<a href=\"/ja/alternatives/ticktick/\">TickTick</a>、<a href=\"/ja/alternatives/structured/\">Structured</a>、<a href=\"/ja/alternatives/tiimo/\">Tiimo</a>、<a href=\"/ja/alternatives/microsoft-to-do/\">Microsoft To Do</a>、<a href=\"/ja/alternatives/google-tasks/\">Google ToDo リスト</a>、<a href=\"/ja/alternatives/lifebear/\">ライフベア</a>、<a href=\"/ja/alternatives/jorte/\">ジョルテ</a>との違いは、それぞれの比較ページで説明しています。"
   - q: "集中タイマーはありますか？"
     a: "はい、Proで使えます。「フォーカスモード」は1つのタスクとチェックリストの項目を表示し、Proでは10分、25分、45分、または5〜120分の好きな長さのタイマーが加わります。iPhoneでは、残り時間がライブアクティビティとしてロック画面とDynamic Islandにも表示されます。"
   - q: "Taskful Dayは無料ですか？"

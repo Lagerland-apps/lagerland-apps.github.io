@@ -12,7 +12,7 @@ Pages are written from the ENGLISH pages, never from another translation.
 | Keyword research (Tier 1) | 2026-12-24: Google suggest (hl=ja, gl=jp), Bing (ja-JP), App Store hints (storefront 143462), "People also ask" for 10 queries, Search Console filtered to Japan. Raw data: `_i18n/ja-keywords.md` |
 | Tier 1 pages | written (Sonnet, one writer per app page) and reviewed by separate agents on another model 2026-12-24, no native review yet: home, apps hub, 26 app pages (Goful unlisted), 26 support pages, 26 privacy policies + Clippet terms, about, support hub, transparency (+ `_data/i18n_transparency/ja.yml`), llms.txt, llms-full.txt, 26 OG cards. Home, hub, about and every app page had a blind back-translation check |
 | Tier 2 pages | written (Sonnet, one writer per page) and reviewed by five separate agents on another model 2026-12-24, no native review yet: 6 guides, 5 local-only guides (iphone-screen-time-limits, shift-calendar-apps, iphone-countdown-widget, one-time-purchase-iphone-apps, bill-splitting-apps), 5 audience pages (for/indie-ios-developers included: Japan is the only language that has it), both hubs, 16 llms.txt lines. Tier 2 complete |
-| Tier 3 pages | written (Sonnet, three to five pages per writer) and reviewed by separate agents on another model 2026-12-24, no native review yet: hub and 49 comparisons in batches 1 to 2 (22, 27), incl. 23 Japan-only: shoko, minna-no-tsumeshogi, hyakutan-shogi, kento-shogi, kifumi-ai, duolingo-chess, minna-no-chess, age-of-history, stresswatch, sleep-cycle, jukusui-alarm, sleep-meister, stress-scan, otterlife, ringconn, supershift, nasukare, shift-work-calendar, shifter, kintore-memo, burnfit, gymwork, nike-training-club. More batches follow |
+| Tier 3 pages | written (Sonnet, three to five pages per writer) and reviewed by separate agents on another model 2026-12-24, no native review yet: hub and 90 comparisons in batches 1 to 3 (22, 27, 41), incl. 47 Japan-only: shoko, minna-no-tsumeshogi, hyakutan-shogi, kento-shogi, kifumi-ai, duolingo-chess, minna-no-chess, age-of-history, stresswatch, sleep-cycle, jukusui-alarm, sleep-meister, stress-scan, otterlife, ringconn, supershift, nasukare, shift-work-calendar, shifter, kintore-memo, burnfit, gymwork, nike-training-club, smayame, blockin, sutarokku, shuchu, appblock, oazuke, todoist, ticktick, structured, microsoft-to-do, google-tasks, tiimo, lifebear, jorte, keizoku-suru-gijutsu, minchalle, my-routine, thedaybefore, ato-nannichi, koishite, cajico, petnote-plus, pet-techo, dokonoko. More batches follow |
 | Tier 4 | not started: the blog links to English |
 | Live | yes, `live: true` since 2026-12-24 (Tier 1; 81 indexable URLs, 99 with Tier 2, Goful's 3 pages unlisted) |
 | Native review | none (NATIVE REVIEWER: none). Every page is logged as "no native review yet" |
@@ -270,6 +270,47 @@ pages (`~/Downloads/githubcode/tools-translation/ja/tier3/`).
 | alternatives/burnfit* | LiftLog | `バーンフィット 料金` | `バーンフィット 無料`, `バーンフィット 解約`, `バーンフィット 有料` |
 | alternatives/gymwork* | GymLogger X | `gymwork 料金` | `gymwork アプリ 料金`, `gymwork 無料`, `gymwork pro` |
 | alternatives/nike-training-club* | LiftLog | `nike training club 使い方` | `nike training club とは`, `nike training club 料金`, `nike training club 無料` |
+| alternatives/forest | EarnLock | `forest アプリ 使い方` | `forest アプリ`, `forest アプリ 料金`, `forest アプリ 課金` |
+| alternatives/one-sec | EarnLock | `one sec 使い方` | `one sec 似たアプリ`, `one sec 料金`, `one sec 買い切り` |
+| alternatives/opal | EarnLock | `opal アプリ 料金` | `opal アプリ 無料`, `opal アプリ 解約`, `opal アプリ 使い方` |
+| alternatives/screenzen | EarnLock | `screenzen 日本語` | `screenzen 無料`, `screenzen 安全性`, `screenzen` |
+| alternatives/steppin | EarnLock | `steppin 類似 アプリ` | `steppin アプリ 使い方`, `steppin アプリ 無料`, `steppin アプリ` |
+| alternatives/jomo | EarnLock | `jomo アプリ 使い方` | `jomo アプリ`, `jomo 料金`, `jomo 代わり` |
+| alternatives/brick | EarnLock | `brick スマホ依存` | `brick スマホ 日本`, `brick スマホブロック`, `brick スマホ` |
+| alternatives/smayame* | EarnLock | `スマホをやめれば魚が育つ 似たアプリ` | `スマホをやめれば魚が育つ 使い方`, `スマホをやめれば魚が育つ 口コミ`, `スマホをやめれば魚が育つ 無料` |
+| alternatives/blockin* | EarnLock | `blockin 無料 有料 違い` | `blockin 料金`, `blockin 解約`, `blockin 評判` |
+| alternatives/sutarokku* | EarnLock | `スタロック 解除方法` | `スタロック 緊急解除`, `スタロック 料金`, `スタロック 買い切り` |
+| alternatives/shuchu* | EarnLock | `集中 アプリ 使い方` | `集中 アプリ 課金`, `集中 アプリ 安全性`, `集中 アプリ 無料` |
+| alternatives/appblock* | EarnLock | `appblock 厳格モード` | `appblock 料金`, `appblock 評判`, `appblock 安全性` |
+| alternatives/oazuke* | EarnLock | `おあずけ アプリ 使い方` | `おあずけ アプリ 無料`, `おあずけ アプリ 安全性`, `おあずけ アプリ` |
+| alternatives/habitica | Taskful Day | `habitica 似たアプリ` | `habitica 類似`, `habitica 日本語`, `habitica 使い方` |
+| alternatives/streaks-app | Taskful Day | `streaks アプリ 使い方` | `streaks アプリ`, `streaks アプリ 無料`, `streaks アプリ レビュー` |
+| alternatives/productive | Taskful Day | `productive アプリ 使い方` | `productive アプリ`, `productive アプリ 無料`, `productive アプリ 料金` |
+| alternatives/habitnow | Taskful Day | `habitnow アプリ` | `habitnow iphone`, `habitnow ios`, `habitnow 無料` |
+| alternatives/way-of-life | Taskful Day | `way of life アプリ 使い方` | `way of life アプリ`, `way of life app`, `way of life アプリ 料金` |
+| alternatives/todoist* | Taskful Day | `todoist 代わり` | `todoist 買い切り`, `todoist 解約`, `todoist サブスク 解約` |
+| alternatives/ticktick* | Taskful Day | `ticktick 代わり` | `ticktick 似たアプリ`, `ticktick 買い切り`, `ticktick 無料 有料 違い` |
+| alternatives/structured* | Taskful Day | `structured アプリ 買い切り` | `structured アプリ 料金`, `structured アプリ 評判`, `structured アプリ 使い方` |
+| alternatives/microsoft-to-do* | Taskful Day | `microsoft to do 代わり` | `microsoft to do 代替`, `microsoft to do 使い方`, `microsoft to do 無料` |
+| alternatives/google-tasks* | Taskful Day | `google todoリスト 使い方` | `google todoリスト アプリ`, `google todoリスト 通知`, `google todoリスト 共有` |
+| alternatives/tiimo* | Taskful Day | `tiimo 有料 無料 違い` | `tiimo 料金`, `tiimo 評判`, `tiimo 日本語` |
+| alternatives/lifebear* | Taskful Day | `ライフベア 代わり` | `ライフベア 似たアプリ`, `ライフベア 料金`, `ライフベア 無料プラン` |
+| alternatives/jorte* | Taskful Day | `ジョルテ の 代わり` | `ジョルテ 料金`, `ジョルテ 解約`, `ジョルテ 有料 無料 違い` |
+| alternatives/keizoku-suru-gijutsu* | Taskful Day | `継続する技術 アプリ 使い方` | `継続する技術 アプリ 複数`, `継続する技術 アプリ`, `継続する技術 アプリ 無料` |
+| alternatives/minchalle* | Taskful Day | `みんチャレ 代わり` | `みんチャレ 似たアプリ`, `みんチャレ 料金`, `みんチャレ 解約` |
+| alternatives/my-routine* | Taskful Day | `マイルーティン アプリ 料金` | `マイルーティン アプリ 買い切り`, `マイルーティン アプリ 解約`, `マイルーティン アプリ 有料` |
+| alternatives/countdown-star | Soon. | `カウントダウンスター 使い方` | `カウントダウンスター ウィジェット`, `カウントダウンスター 無料`, `カウントダウンスター ロック画面` |
+| alternatives/days-matter | Soon. | `days matter` | `days matter ios`, `days matter pro`, `days matter app features` |
+| alternatives/thedaybefore* | Soon. | `thedaybefore 使い方` | `thedaybefore ウィジェット`, `thedaybefore ロック画面`, `thedaybefore アプリ` |
+| alternatives/ato-nannichi* | Soon. | `あと何日 アプリ 使い方` | `あと何日 アプリ 無料`, `あと何日 アプリ ウィジェット`, `あと何日 アプリ iphone` |
+| alternatives/koishite* | Soon. | `恋して アプリ 使い方` | `恋して アプリ 無料`, `恋して アプリ 危険性`, `恋して アプリ` |
+| alternatives/last-time-tracker | Whileback | `最後はいつ アプリ 使い方` | `最後はいつ アプリ 無料`, `最後はいつ アプリ`, `最後はいつ 代わり` |
+| alternatives/tody | Whileback | `tody アプリ 使い方` | `tody アプリ 料金`, `tody アプリ`, `tody 代わり` |
+| alternatives/sweepy | Whileback | `sweepy アプリ` | `sweepy`, `sweepy app`, `sweepy cleaning app` |
+| alternatives/cajico* | Whileback | `cajico アプリ` | `カジコ アプリ 無料`, `cajico`, `cajico カジコ` |
+| alternatives/petnote-plus* | Pawza | `ペットノート プラス 使い方` | `ペットノート プラス 有料`, `ペットノートプラス 無料`, `ペットノートプラス 共有` |
+| alternatives/pet-techo* | Pawza | `ペット手帳 使い方` | `ペット手帳 オンライン受付 やり方`, `ペット手帳 オンライン受付 できない`, `ペット手帳 オンライン受付` |
+| alternatives/dokonoko* | Pawza | `ドコノコ 使い方` | `ドコノコ 評判`, `ドコノコ 無料`, `ドコノコ アプリ` |
 
 ## Content that needs care in Japan
 
