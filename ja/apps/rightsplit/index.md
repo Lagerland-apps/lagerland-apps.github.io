@@ -250,7 +250,7 @@ faq:
   - q: "税込（VAT込み）のレシートにも対応していますか？"
     a: "はい。RightSplitは、各品目を印字された価格のまま扱います。EUや英国で一般的なVAT込みのレシートのように、各行にすでに税が含まれている場合は、割り振る税金の行がないので、割り勘の結果はレシートと一致します。米国の大半の地域のように、税が別の行で加算されるレシートでは、その行を税金として読み取り、各自の注文額に比例して割り振ります。"
   - q: "何人まで割り勘できますか？"
-    a: "割り勘画面では、人数を2〜50人の間で設定します。スキャンしたレシートでは、テーブルにいる人を追加します。旅行やルームシェアでは、Pro+のスペースが全員の残高をiPhoneの中に記録します。グループの全員が自分のスマホから同じ台帳を見て書き込む必要があるなら、<a href=\"/alternatives/splitwise/\" hreflang=\"en\">Splitwise</a>（英語）や、旅行の台帳なら<a href=\"/alternatives/tricount/\" hreflang=\"en\">Tricount</a>（英語）のような、グループ向けのツールが合っています。"
+    a: "割り勘画面では、人数を2〜50人の間で設定します。スキャンしたレシートでは、テーブルにいる人を追加します。旅行やルームシェアでは、Pro+のスペースが全員の残高をiPhoneの中に記録します。グループの全員が自分のスマホから同じ台帳を見て書き込む必要があるなら、<a href=\"/ja/alternatives/splitwise/\">Splitwise</a>や、旅行の台帳なら<a href=\"/ja/alternatives/tricount/\">Tricount</a>のような、グループ向けのツールが合っています。"
   - q: "Apple Pay、Venmo、PayPalと連携できますか？"
     a: "リンクでつながりますが、RightSplit自体がお金を動かすことはありません。自分のVenmo、PayPal.me、Revolut、Wiseのユーザー名、IBAN、Apple Payを登録しておけます。「メイン」の支払い方法がPayPal.meかRevolutなら、各自のメッセージに金額入りのリンクが付きます（PayPal.meはPayPalが対応する通貨の場合）。VenmoとWiseのリンクはプロフィールを開き、Apple PayとIBANにはリンクが付きません。支払いはそれぞれのサービスで行います。使える支払い方法は地域によって異なります。入金されたかどうかはリンクではわからないため、支払い済みの印は自分で付けます。<a href=\"/alternatives/venmo-split/\" hreflang=\"en\">RightSplitとVenmo Splitの比較</a>（英語）もご覧ください。"
   - q: "iPad、Mac、Apple Watchで使えますか？"
@@ -258,7 +258,7 @@ faq:
   - q: "ウィジェットはありますか？"
     a: "はい。18種類あり、12種類は無料です。「ポケット割り勘」はホーム画面に置くテンキーで、アプリを開かずに割り勘を計算できます。ほかに、前回の割り勘、最近の割り勘、割り勘の統計を表示するウィジェットがあります。Pro+の「精算」と「支払い待ち」には、まだ払っていない人が表示され、ウィジェットから支払い済みにできます。「支払う」ウィジェット（Pay-Meカード）もPro+の機能で、「ウィジェットに表示」をオンにするまでは表示されません。"
   - q: "Splitwiseとはどう違いますか？"
-    a: "<a href=\"/alternatives/splitwise/\" hreflang=\"en\">Splitwise</a>（英語）は、グループで共有する台帳のためのアプリです。ルームメイトとの支出、続いていく旅行の費用、何か月もかけてたまる貸し借りを、各自が自分のアカウントから記録し、残高を確認します。RightSplitは手元のiPhoneで使う計算ツールです。アカウントを作ったり友達を追加したりせずに、1枚のレシートをスキャンして分け、金額を送ります。旅行やルームシェアでは、Pro+のスペースがレシートと支出をまとめ、各自の残高を記録し、送金回数が最も少なくなる精算方法を計算します。スペースは自分のiPhoneの中だけにあり、同期はありません。ほかの人が見られるのは送った内容で、最新の残高を一緒に見ることはできません。<a href=\"/alternatives/splitwise/\" hreflang=\"en\">Splitwiseとの詳しい比較</a>（英語）のほか、<a href=\"/alternatives/tab/\" hreflang=\"en\">Tab</a>（英語）、<a href=\"/alternatives/tricount/\" hreflang=\"en\">Tricount</a>（英語）、<a href=\"/alternatives/settle-up/\" hreflang=\"en\">Settle Up</a>（英語）、<a href=\"/alternatives/venmo-split/\" hreflang=\"en\">Venmo Split</a>（英語）との比較もあります。日本のアプリも含めた比較は、<a href=\"/ja/guides/bill-splitting-apps/\">割り勘アプリのガイド</a>にあります。"
+    a: "<a href=\"/ja/alternatives/splitwise/\">Splitwise</a>は、グループで共有する台帳のためのアプリです。ルームメイトとの支出、続いていく旅行の費用、何か月もかけてたまる貸し借りを、各自が自分のアカウントから記録し、残高を確認します。RightSplitは手元のiPhoneで使う計算ツールです。アカウントを作ったり友達を追加したりせずに、1枚のレシートをスキャンして分け、金額を送ります。旅行やルームシェアでは、Pro+のスペースがレシートと支出をまとめ、各自の残高を記録し、送金回数が最も少なくなる精算方法を計算します。スペースは自分のiPhoneの中だけにあり、同期はありません。ほかの人が見られるのは送った内容で、最新の残高を一緒に見ることはできません。<a href=\"/ja/alternatives/splitwise/\">Splitwiseとの詳しい比較</a>のほか、<a href=\"/alternatives/tab/\" hreflang=\"en\">Tab</a>（英語）、<a href=\"/ja/alternatives/tricount/\">Tricount</a>、<a href=\"/alternatives/settle-up/\" hreflang=\"en\">Settle Up</a>（英語）、<a href=\"/alternatives/venmo-split/\" hreflang=\"en\">Venmo Split</a>（英語）との比較もあります。日本のアプリも含めた比較は、<a href=\"/ja/guides/bill-splitting-apps/\">割り勘アプリのガイド</a>にあります。<a href=\"/ja/alternatives/walica/\">Walica</a>、<a href=\"/ja/alternatives/paypay-warikan/\">PayPayの割り勘</a>、<a href=\"/ja/alternatives/recopay/\">レコペイ</a>については、個別の比較ページもあります。"
   - q: "日本語に対応していますか？"
     a: "はい。アプリの画面は日本語に対応しています。ウィジェットも日本語で表示されますが、Siriのフレーズは英語のみです。日本のApp Storeでの名前は「RightSplit: レシート割り勘・チップ計算」です。"
 

@@ -1,0 +1,212 @@
+---
+layout: default
+local_only: true
+permalink: /ja/alternatives/recopay/
+title: "レコペイとは？使い方と料金をRightSplitと比較"
+quick_answer: "レコペイの使い方は、イベントに友達を招待し、払った人が支払いを記録して、最後に精算するという流れです。アプリを入れた全員が同じデータを見て書き込め、レシートの読み取りにも対応しています。ダウンロードは無料で、有料のレコペイPLUSがあります。当スタジオのRightSplitは、一人のiPhoneでレシートを品目ごとに分け、各自に金額を送るアプリです。旅行の記録を全員で共有するならレコペイ、その場の会計を一人で片づけるならRightSplitが向いています。"
+seo:
+  title: "レコペイとは？使い方と料金｜RightSplit"
+  description: "割り勘アプリのレコペイについて、共同編集の使い方、レシート読み取り、旅のしおり、料金を紹介。一人で会計を分けるiPhoneアプリRightSplitとの違いもまとめました。"
+  keywords:
+    - "レコペイ 使い方"
+    - "レコペイ 割り勘"
+    - "レコペイとは"
+    - "レコペイ"
+    - "レコペイ アプリ"
+last_updated: 2026-12-24
+---
+{%- include t.html -%}
+{%- assign app = site.apps | where: "slug", "rightsplit" | first -%}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "{{ site.url }}/ja/alternatives/recopay/#webpage",
+  "url": "{{ site.url }}/ja/alternatives/recopay/",
+  "name": {{ page.seo.title | jsonify }},
+  "description": {{ page.seo.description | jsonify }},
+  "isPartOf": { "@id": "{{ site.url }}/ja/#website" },
+  "about": { "@id": "{{ site.url }}/#organization" },
+  "inLanguage": "ja",
+  "breadcrumb": {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Lagerland Apps", "item": "{{ site.url }}/ja/" },
+      { "@type": "ListItem", "position": 2, "name": "比較", "item": "{{ site.url }}/ja/alternatives/" },
+      { "@type": "ListItem", "position": 3, "name": "レコペイとの比較", "item": "{{ site.url }}/ja/alternatives/recopay/" }
+    ]
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "ja",
+  "mainEntity": [
+    { "@type": "Question", "name": "レコペイの使い方は？", "acceptedAnswer": { "@type": "Answer", "text": "イベントに友達を招待し、立て替えた人が支払いを記録していきます。最後に、誰が誰に払えばよいかを送金回数が最小になるように計算します。" } },
+    { "@type": "Question", "name": "レコペイとは、どんなアプリですか？", "acceptedAnswer": { "@type": "Answer", "text": "複数人の支払いを共同で記録し、精算する割り勘アプリです。旅行や飲み会のほか、カップルの共有家計簿や、ルームシェアの支払い管理にも使えます。日本語と英語に対応しています。" } },
+    { "@type": "Question", "name": "レコペイはレシートを読み取れますか？", "acceptedAnswer": { "@type": "Answer", "text": "はい、レシート読み取り機能があります。RightSplitもレシートを読み取り、品目を頼んだ人に割り当てて各自の金額を出します。" } },
+    { "@type": "Question", "name": "レコペイは無料ですか？", "acceptedAnswer": { "@type": "Answer", "text": "ダウンロードは無料です。有料のレコペイPLUSはアプリ内購入で、価格は¥500、1年間のものは¥3,600です。" } },
+    { "@type": "Question", "name": "RightSplitはレコペイの代わりになりますか？", "acceptedAnswer": { "@type": "Answer", "text": "1回の会計を一人で分けるなら、代わりになります。全員が同じ記録を編集する使い方には向きません。共同で記録するアプリをほかにも見たい場合は、Splitwiseとの比較があります。" } }
+  ]
+}
+</script>
+
+<section class="hero hero--home">
+  <div class="hero-left reveal">
+    <p class="overline">みんなで編集・レシート読み取り・旅のしおり</p>
+    <h1 class="h1">レコペイの使い方、<br><span class="gradient-text">共同編集から精算まで</span></h1>
+    <p class="lead">レコペイは、旅行やBBQの支払いをみんなで記録して精算するアプリです。RightSplitもレシートを読み取りますが、こちらは一人で会計を分けて、金額を知らせるためのアプリです。</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="{% include l.html url="/apps/rightsplit/" %}"{% if l_en %} hreflang="en"{% endif %}>RightSplitを見る{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+      <a class="btn btn-secondary" href="#compare">違いを見る</a>
+    </div>
+  </div>
+</section>
+
+{% include quick-answer.html %}
+
+<section id="compare" class="section reveal">
+  <h2 class="h2">レコペイとRightSplitの違い</h2>
+  <p class="lead">どちらもレシートを読み取れます。大きな違いは、誰が記録するかです。</p>
+  <div class="grid grid-2 stagger">
+    <div class="card">
+      <div class="card-title">記録する人</div>
+      <div class="card-text"><strong>RightSplit：</strong>自分のiPhoneに保存し、同期はしません。ほかの人には、各自の金額がメッセージで届きます。<br><br><strong>レコペイ：</strong>App Storeの説明によると、アプリを入れた全員が同じデータを見て記録できます。友達をイベントに招待して、共同で編集します。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">レシートの読み取り</div>
+      <div class="card-text"><strong>RightSplit：</strong>読み取った品目ごとに頼んだ人をタップすると、各自の金額が出ます。最初のスキャンは無料で、2回目からはPro+の機能です。<br><br><strong>レコペイ：</strong>レシート読み取り機能があります。支払いは、払った人がそのつど記録していきます。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">割り勘に入らない人がいるとき</div>
+      <div class="card-text"><strong>RightSplit：</strong>品目を割り当てた人だけで分けるので、飲まない人にお酒の代金はかかりません。<br><br><strong>レコペイ：</strong>お酒を飲まない人を宅飲みの代金から外すような、支払いごとに対象者が変わる精算を想定しています。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">旅行の計画</div>
+      <div class="card-text"><strong>RightSplit：</strong>旅のしおりの機能はなく、レシートと支出の記録に絞っています。<br><br><strong>レコペイ：</strong>持ち物、やること、計画、旅程をチェックリストで管理でき、旅のしおりとしても使えます。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">精算の計算</div>
+      <div class="card-text"><strong>RightSplit：</strong>Pro+のスペースに旅行の支出をまとめると、送金回数が最も少ない精算を計算します。<br><br><strong>レコペイ：</strong>送金回数が最小になる精算を計算します。今、誰が多く払っているかも確認できます。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">外貨</div>
+      <div class="card-text"><strong>RightSplit：</strong>58通貨のレシートを割り勘できます。Pro+のスペースでは、このうち30通貨を日次レートで換算します。<br><br><strong>レコペイ：</strong>主要50通貨に対応します。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">料金</div>
+      <div class="card-text"><strong>RightSplit：</strong>均等割りと最初のスキャンは無料です。Pro+は{P_YEARLY@rightsplit}/年、または買い切り{P_LIFETIME@rightsplit}です。<br><br><strong>レコペイ：</strong>ダウンロードは無料です。アプリ内購入には、レコペイPLUS（¥500）とレコペイPLUS 1年間（¥3,600）があります。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">データの扱い</div>
+      <div class="card-text"><strong>RightSplit：</strong>広告とトラッキングはなく、レシート、金額、名前はiPhoneの中に残ります。<br><br><strong>レコペイ：</strong>「アプリのプライバシー」では、使用状況データがトラッキングに使われる場合があるとしています。開発者が示した情報で、Appleは検証していません。</div>
+    </div>
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">レコペイとRightSplitの比較表</h2>
+  <p class="lead">共同編集、レシート、料金などを一覧にしました。</p>
+  <div class="card" style="overflow-x:auto;padding:0;">
+    <table class="compare-matrix" style="width:100%;border-collapse:collapse;font-size:var(--text-sm);">
+      <thead>
+        <tr style="text-align:left;">
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">機能</th>
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">RightSplit</th>
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">レコペイ</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>対応端末</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">iPhone</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">iPhone、iPad</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>共同編集</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">なし</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">あり</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>ほかの人のアプリ</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">不要</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">共有するなら必要</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>レシート読み取り</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">あり（2回目からPro+）</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">あり</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>旅のしおり</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">なし</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">あり</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>共有の家計簿</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">なし</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">カップルや夫婦で使える</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>対応通貨</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">58通貨</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">主要50通貨</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>有料プラン</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">年額または買い切り</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">¥500、1年間は¥3,600</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);"><strong>向いている人</strong></td><td style="padding:var(--s-3) var(--s-4);">会計を引き受ける幹事</td><td style="padding:var(--s-3) var(--s-4);">全員で記録したいグループ</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="testimonials-footnote" style="margin-top:var(--s-3);">レコペイの情報と価格、評価は日本のApp Storeの掲載内容です（2026年12月24日に確認）。評価は5点満点中4.7（1,791件）。価格と機能は変わることがあります。</p>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">記録のしかたで選ぶ</h2>
+  <div class="grid grid-2 stagger">
+    <div class="card">
+      <div class="card-title">RightSplitが向いている人</div>
+      <ul class="bullets">
+        <li>友人にアプリを入れてもらわずに済ませたい人</li>
+        <li>頼んだ品で金額を分けたい人</li>
+        <li>広告のないアプリを使いたい人</li>
+        <li>各自の金額をメッセージで知らせたい人</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="card-title">レコペイが向いている人</div>
+      <ul class="bullets">
+        <li>旅行の参加者全員で支払いを書き込みたい人</li>
+        <li>持ち物や旅程も同じアプリで管理したい人</li>
+        <li>パートナーと共有の家計簿をつけたい人</li>
+        <li>iPadでも使いたい人</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+{% if app %}
+<section class="section reveal">
+  <h2 class="h2">RightSplitについて</h2>
+  <div class="grid grid-2 stagger">
+    {% include app-card.html app=app %}
+  </div>
+</section>
+{% endif %}
+
+<section id="faq" class="section reveal">
+  <div class="section-center"><p class="overline">質問</p><h2 class="h2">よくある質問</h2></div>
+  <div class="faq">
+    <details class="faq-item" open><summary>レコペイの使い方は？</summary><div class="faq-a">イベントに友達を招待し、立て替えた人が支払いを記録していきます。最後に、誰が誰に払えばよいかを送金回数が最小になるように計算します。</div></details>
+    <details class="faq-item"><summary>レコペイとは、どんなアプリですか？</summary><div class="faq-a">複数人の支払いを共同で記録し、精算する割り勘アプリです。旅行や飲み会のほか、カップルの共有家計簿や、ルームシェアの支払い管理にも使えます。日本語と英語に対応しています。</div></details>
+    <details class="faq-item"><summary>レコペイはレシートを読み取れますか？</summary><div class="faq-a">はい、レシート読み取り機能があります。RightSplitもレシートを読み取り、品目を頼んだ人に割り当てて各自の金額を出します。</div></details>
+    <details class="faq-item"><summary>レコペイは無料ですか？</summary><div class="faq-a">ダウンロードは無料です。有料のレコペイPLUSはアプリ内購入で、価格は¥500、1年間のものは¥3,600です。</div></details>
+    <details class="faq-item"><summary>RightSplitはレコペイの代わりになりますか？</summary><div class="faq-a">1回の会計を一人で分けるなら、代わりになります。全員が同じ記録を編集する使い方には向きません。共同で記録するアプリをほかにも見たい場合は、<a href="{% include l.html url="/alternatives/splitwise/" %}"{% if l_en %} hreflang="en"{% endif %}>Splitwiseとの比較{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>があります。</div></details>
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">ほかの割り勘アプリと比べる</h2>
+  <p class="lead">目的に合うアプリを探すなら、<a href="/ja/guides/bill-splitting-apps/">割り勘アプリ6本の比較</a>もあります。</p>
+  <div class="grid grid-3 stagger">
+    <a class="card" href="/ja/alternatives/splitwise/">
+      <div class="card-title">Splitwiseの使い方と代わりの割り勘アプリ</div>
+      <div class="card-text">RightSplitは1回の会計のレシートを読み取り、各自に金額と支払い用リンクを送ります。全員で台帳を共有するならSplitwiseが向いています。</div>
+    </a>
+    <a class="card" href="/ja/alternatives/tricount/">
+      <div class="card-title">tricountは日本語対応？1回の会計ならRightSplit</div>
+      <div class="card-text">tricountは旅行の支出をみんなで記録するアプリです。RightSplitなら、グループを作らずに1回の会計を読み取り、分けて、送れます。</div>
+    </a>
+    <a class="card" href="/ja/alternatives/walica/">
+      <div class="card-title">Walica（ワリカ）の使い方と外貨・端数の扱い</div>
+      <div class="card-text">Walicaは、URLを共有して旅行の立替を集めるWebサービスです。RightSplitはレシート1枚を品目ごとに分け、各自の金額を送ります。</div>
+    </a>
+  </div>
+  <div class="actions" style="margin-top:var(--s-4);justify-content:center;">
+    <a class="btn btn-secondary" href="{% include l.html url="/alternatives/" %}"{% if l_en %} hreflang="en"{% endif %}>{{ t.alt_all_comparisons }}{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>
+
+<section class="cta-section reveal">
+  <p class="overline">使ってみる</p>
+  <h2 class="h2">一人で会計を片づける</h2>
+  <p class="lead">レシートを撮り、頼んだ人をタップすると、各自の金額が出ます。</p>
+  <div class="actions">
+    <a class="btn btn-primary" href="{% include l.html url="/apps/rightsplit/" %}"{% if l_en %} hreflang="en"{% endif %}>RightSplitを詳しく見る{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>

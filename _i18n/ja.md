@@ -12,7 +12,7 @@ Pages are written from the ENGLISH pages, never from another translation.
 | Keyword research (Tier 1) | 2026-12-24: Google suggest (hl=ja, gl=jp), Bing (ja-JP), App Store hints (storefront 143462), "People also ask" for 10 queries, Search Console filtered to Japan. Raw data: `_i18n/ja-keywords.md` |
 | Tier 1 pages | written (Sonnet, one writer per app page) and reviewed by separate agents on another model 2026-12-24, no native review yet: home, apps hub, 26 app pages (Goful unlisted), 26 support pages, 26 privacy policies + Clippet terms, about, support hub, transparency (+ `_data/i18n_transparency/ja.yml`), llms.txt, llms-full.txt, 26 OG cards. Home, hub, about and every app page had a blind back-translation check |
 | Tier 2 pages | written (Sonnet, one writer per page) and reviewed by five separate agents on another model 2026-12-24, no native review yet: 6 guides, 5 local-only guides (iphone-screen-time-limits, shift-calendar-apps, iphone-countdown-widget, one-time-purchase-iphone-apps, bill-splitting-apps), 5 audience pages (for/indie-ios-developers included: Japan is the only language that has it), both hubs, 16 llms.txt lines. Tier 2 complete |
-| Tier 3 pages | written (Sonnet, three to five pages per writer) and reviewed by separate agents on another model 2026-12-24, no native review yet: hub and 90 comparisons in batches 1 to 3 (22, 27, 41), incl. 47 Japan-only: shoko, minna-no-tsumeshogi, hyakutan-shogi, kento-shogi, kifumi-ai, duolingo-chess, minna-no-chess, age-of-history, stresswatch, sleep-cycle, jukusui-alarm, sleep-meister, stress-scan, otterlife, ringconn, supershift, nasukare, shift-work-calendar, shifter, kintore-memo, burnfit, gymwork, nike-training-club, smayame, blockin, sutarokku, shuchu, appblock, oazuke, todoist, ticktick, structured, microsoft-to-do, google-tasks, tiimo, lifebear, jorte, keizoku-suru-gijutsu, minchalle, my-routine, thedaybefore, ato-nannichi, koishite, cajico, petnote-plus, pet-techo, dokonoko. More batches follow |
+| Tier 3 pages | written (Sonnet, three to five pages per writer) and reviewed by separate agents on another model 2026-12-24, no native review yet: hub and 151 comparisons in batches 1 to 4 (22, 27, 41, 61), incl. 71 Japan-only: shoko, minna-no-tsumeshogi, hyakutan-shogi, kento-shogi, kifumi-ai, duolingo-chess, minna-no-chess, age-of-history, stresswatch, sleep-cycle, jukusui-alarm, sleep-meister, stress-scan, otterlife, ringconn, supershift, nasukare, shift-work-calendar, shifter, kintore-memo, burnfit, gymwork, nike-training-club, smayame, blockin, sutarokku, shuchu, appblock, oazuke, todoist, ticktick, structured, microsoft-to-do, google-tasks, tiimo, lifebear, jorte, keizoku-suru-gijutsu, minchalle, my-routine, thedaybefore, ato-nannichi, koishite, cajico, petnote-plus, pet-techo, dokonoko, ilovepdf, smallpdf, kantan-douga-asshuku, the-unarchiver, clipy, copipe-cho, clibor, aloha-browser, sleipnir, firefox-focus, duckduckgo, moneyforward-me, zaim, moneytree, walica, paypay-warikan, recopay, iphone-measure-app, madori-touch, magicplan, block-blast, mainichi-noutore, peak, lumosity. Tier 3 complete; what was left out and why: see the research file |
 | Tier 4 | not started: the blog links to English |
 | Live | yes, `live: true` since 2026-12-24 (Tier 1; 81 indexable URLs, 99 with Tier 2, Goful's 3 pages unlisted) |
 | Native review | none (NATIVE REVIEWER: none). Every page is logged as "no native review yet" |
@@ -311,6 +311,67 @@ pages (`~/Downloads/githubcode/tools-translation/ja/tier3/`).
 | alternatives/petnote-plus* | Pawza | `ペットノート プラス 使い方` | `ペットノート プラス 有料`, `ペットノートプラス 無料`, `ペットノートプラス 共有` |
 | alternatives/pet-techo* | Pawza | `ペット手帳 使い方` | `ペット手帳 オンライン受付 やり方`, `ペット手帳 オンライン受付 できない`, `ペット手帳 オンライン受付` |
 | alternatives/dokonoko* | Pawza | `ドコノコ 使い方` | `ドコノコ 評判`, `ドコノコ 無料`, `ドコノコ アプリ` |
+| alternatives/handbrake | MediaKit | `handbrake 代わり` | `handbrake 使い方`, `handbrake mac`, `handbrake 安全性` |
+| alternatives/pdf-expert | MediaKit | `pdf expert 買い切り` | `pdf expert 料金`, `pdf expert 無料 有料 違い`, `pdf expert 解約` |
+| alternatives/documents-by-readdle | MediaKit | `documents by readdle 使い方` | `documents by readdle`, `documents by readdleとは`, `documents by readdle 料金` |
+| alternatives/cloudconvert | MediaKit | `cloudconvert 安全性` | `cloudconvert 無料 制限`, `cloudconvert 料金`, `cloudconvert 使い方` |
+| alternatives/convertio | MediaKit | `convertio 安全性` | `convertio 安全ですか`, `convertio 無料 制限`, `convertio 料金` |
+| alternatives/xnconvert | MediaKit | `xnconvert 使い方` | `xnconvert 日本語`, `xnconvert 安全性`, `xnconvert mac` |
+| alternatives/wondershare-uniconverter | MediaKit | `uniconverter 無料 有料 違い` | `uniconverter 無料版 有料版 違い`, `uniconverter 買い切り`, `uniconverter 料金` |
+| alternatives/hitpaw-video-converter | MediaKit | `hitpaw video converter 評判` | `hitpaw video converter 料金`, `hitpaw video converter 解約方法`, `hitpaw video converter 無料版 制限` |
+| alternatives/imazing-heic-converter | MediaKit | `imazing heic converter 使い方` | `imazing heic converter 安全性`, `imazing heic converter 無料`, `imazing heic converter windows` |
+| alternatives/izip | MediaKit | `izip 使い方` | `izip 使い方 iphone`, `izip 使い方 パスワード`, `izip pro 違い` |
+| alternatives/image-size | MediaKit | `画像サイズ アプリ 使い方` | `画像サイズ アプリ iphone`, `画像サイズ アプリ`, `画像サイズ アプリ 無料` |
+| alternatives/compress-videos-resize-video | MediaKit | `動画圧縮 アプリ 無料 安全` | `動画圧縮アプリ 無料 安全`, `動画圧縮 アプリ 無料`, `動画圧縮 アプリ` |
+| alternatives/ilovepdf* | MediaKit | `ilovepdf 安全性` | `ilovepdf 無料 制限`, `ilovepdf 料金`, `ilovepdf 比較` |
+| alternatives/smallpdf* | MediaKit | `smallpdf 無料 制限` | `smallpdf 安全性`, `smallpdf 解約`, `smallpdf 料金` |
+| alternatives/kantan-douga-asshuku* | MediaKit | `かんたん動画圧縮 使い方` | `かんたん動画圧縮 アプリ 使い方`, `かんたん動画圧縮 無料`, `かんたん動画圧縮 安全性` |
+| alternatives/the-unarchiver* | MediaKit | `the unarchiver 使い方` | `the unarchiver 安全性`, `the unarchiver 展開 できない`, `the unarchiver mac` |
+| alternatives/paste-app | Clippet | `paste mac アプリ` | `paste app for mac`, `paste 料金`, `paste 代わり` |
+| alternatives/pastebot | Clippet | `pastebot` | `pastebot mac`, `pastebot 3`, `pastebot alternative` |
+| alternatives/maccy | Clippet | `maccy 使い方` | `maccy 無料`, `maccy 安全性`, `maccy mac 無料` |
+| alternatives/raycast | Clippet | `raycast 使い方` | `raycast 料金`, `raycast 安全性`, `raycast とは` |
+| alternatives/clipy* | Clippet | `clipy 代わり` | `clipy 使い方`, `clipy 安全性`, `clipy paste 比較` |
+| alternatives/copipe-cho* | Clippet | `コピペ帳 使い方` | `iphone コピペ帳 使い方`, `コピペ帳 アプリ`, `コピペ帳` |
+| alternatives/clibor* | Clippet | `clibor mac` | `clibor mac 使い方`, `clibor mac ダウンロード`, `clibor mac インストール` |
+| alternatives/brave-browser | OneHander | `brave ブラウザ 代わり` | `brave ブラウザ`, `brave ブラウザ 比較`, `brave ブラウザ 無料` |
+| alternatives/video-lite | OneHander | `video lite 使い方` | `video lite アプリ`, `video lite`, `video lite app` |
+| alternatives/yubepip | OneHander | `yubepip アプリ` | `yubepip iphone`, `yubepip`, `yubepip app` |
+| alternatives/safari-video | OneHander | `safari 動画` | `safari 動画 全画面`, `safari 動画 片手`, `iphone safari 動画` |
+| alternatives/aloha-browser* | OneHander | `aloha browser 代わり` | `aloha browser 使い方`, `aloha browser 安全性`, `aloha browser 無料` |
+| alternatives/sleipnir* | OneHander | `sleipnir mobile 代わり` | `sleipnir 代わり`, `sleipnir mobile 使い方`, `sleipnir サービス終了` |
+| alternatives/firefox-focus* | OneHander | `firefox focus 使い方` | `firefox focus とは`, `firefox focus 安全性`, `firefox focus 広告ブロック` |
+| alternatives/duckduckgo* | OneHander | `duckduckgo ブラウザ 安全性` | `duckduckgo 安全性`, `duckduckgo とは`, `duckduckgo 無料` |
+| alternatives/bobby | AllPaid | `bobby アプリ` | `bobby サブスク`, `bobby サブスク管理 アプリ`, `bobby アプリ 代わり` |
+| alternatives/moneyforward-me* | AllPaid | `マネーフォワード me 無料 有料 違い` | `マネーフォワード me 料金`, `マネーフォワード me 無料で できること`, `マネーフォワード me 解約` |
+| alternatives/zaim* | AllPaid | `zaim 代わり` | `zaim 無料 有料 違い`, `zaim プレミアム 料金`, `zaim 解約` |
+| alternatives/moneytree* | AllPaid | `マネーツリー アプリ 安全性` | `マネーツリー アプリ 使い方`, `マネーツリー 無料 有料 違い`, `マネーツリー アプリ 無料` |
+| alternatives/splitwise | RightSplit | `splitwise 使い方` | `splitwise 日本語`, `splitwise 無料`, `splitwise` |
+| alternatives/tricount | RightSplit | `tricount 日本語` | `tricount 使い方 日本語`, `tricount アプリ`, `tricount` |
+| alternatives/walica* | RightSplit | `walica 使い方` | `walica 外貨`, `walica`, `walica とは` |
+| alternatives/paypay-warikan* | RightSplit | `paypay 割り勘 やり方` | `paypay 割り勘 使い方`, `paypay 割り勘機能`, `paypay 割り勘` |
+| alternatives/recopay* | RightSplit | `レコペイ 使い方` | `レコペイ 割り勘`, `レコペイとは`, `レコペイ` |
+| alternatives/iphone-measure-app* | Does It Fit? | `iphone 計測 アプリ 精度` | `iphone 計測アプリ 使い方 長さ`, `iphone 計測 アプリ 使い方`, `iphone 計測 アプリ 無料` |
+| alternatives/madori-touch* | Does It Fit? | `間取りtouch+ 使い方` | `間取りtouch+ 無料`, `間取りtouch+ パソコン`, `間取りtouch+ アプリ` |
+| alternatives/magicplan* | Does It Fit? | `magicplan 使い方` | `magicplan 日本語`, `magicplan 料金`, `magicplan 無料` |
+| alternatives/wikipedia-app | WanderWiki | `ウィキペディア アプリ 使い方` | `ウィキペディア アプリ 評判`, `ウィキペディア アプリ 無料`, `ウィキペディア アプリ と は` |
+| alternatives/wikiwand | WanderWiki | `wikiwand wikipedia 違い` | `wikiwand とは`, `wikiwand 日本語`, `wikiwand` |
+| alternatives/kiwix | WanderWiki | `kiwix 日本語` | `kiwix とは`, `kiwix 容量`, `kiwix` |
+| alternatives/two-dots | Millrace | `two dots 攻略` | `two dots 無料`, `two dots`, `two dots game` |
+| alternatives/flow-free | Millrace | `flow free 無料` | `flow free`, `flow free 攻略`, `flow freeゲーム` |
+| alternatives/suika-game | Millrace | `スイカゲーム 似たアプリ` | `スイカゲーム 買い切り`, `スイカゲーム 安全性`, `スイカゲーム 料金` |
+| alternatives/kami-2 | Millrace | `kami 2 パズル` | `kami 2`, `kami 2 代わり`, `kami 2 ヒント` |
+| alternatives/block-blast* | Millrace | `ブロックブラスト 似たアプリ` | `ブロックブラスト 買い切り`, `ブロックブラスト 安全性`, `ブロックブラスト 料金` |
+| alternatives/nonograms-katana | Tare | `ノノグラム カタナ 無料` | `ノノグラム カタナ`, `ノノグラムカタナ ダンジョン`, `ノノグラム カタナ ダンジョン` |
+| alternatives/baba-is-you | Tare | `baba is you スマホ 違い` | `baba is you 日本語`, `baba is you`, `baba is you 無料` |
+| alternatives/mainichi-noutore* | Tare | `毎日脳トレ 無料` | `毎日脳トレ 評判`, `毎日脳トレ`, `毎日脳トレアプリ 無料` |
+| alternatives/peak* | Tare | `peak 脳トレ 課金` | `peak 脳トレ 無料`, `peak 脳トレ 効果`, `peak 脳トレ` |
+| alternatives/lumosity* | Tare | `lumosity 料金` | `lumosity 日本語`, `lumosity 評判`, `lumosity 無料` |
+| alternatives/picsew | Mockly | `picsew 使い方` | `picsew 日本語`, `picsew`, `picsewアプリ` |
+| alternatives/fastlane-frameit | Mockly | `fastlane frameit` | `fastlane frameit frames`, `fastlane snapshot frameit`, `fastlane frameit 代わり` |
+| alternatives/app-store-connect-web | AppMeta | `app store connect 使い方` | `app store connect とは`, `app store connect 無料`, `app store connect 料金` |
+| alternatives/app-store-connect-app | AppMeta Pulse | `app store connect ダウンロード数 確認` | `app store connect ダウンロード数`, `app store connect レビュー 通知`, `app store connect 売上` |
+| alternatives/revenuecat | AppMeta Pulse | `revenuecat 使い方` | `revenuecat 料金`, `revenuecat とは`, `revenuecat 日本語` |
 
 ## Content that needs care in Japan
 

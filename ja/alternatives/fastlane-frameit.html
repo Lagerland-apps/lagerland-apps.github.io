@@ -1,0 +1,184 @@
+---
+layout: default
+ref: /alternatives/fastlane-frameit/
+permalink: /ja/alternatives/fastlane-frameit/
+translated_from: 2026-10-29
+title: "fastlane frameitの代わりになるMacアプリ"
+quick_answer: "fastlane frameitの代わりに、画面を見ながら手でスクリーンショットをデザインしたい開発者には、MacアプリのMocklyがあります。frameitは無料でオープンソースのコマンドラインツールです。FramefileとImageMagickを使ってスクショにデバイスフレームと見出しを付け、CIに向いています。Mocklyは3Dデバイスモデル6種類に画面をはめ込み、App Storeの全50言語のテキストを1つのプロジェクトで書いて翻訳し、自分のAPIキーでApp Store Connectへアップロードします。価格は{P_APP@mockly}の買い切りです。"
+seo:
+  title: "fastlane frameitの代わり｜Mockly"
+  description: "fastlane frameitの代わりに、App StoreのスクショをGUIで作るMacアプリMockly。3Dデバイス、50言語、AI翻訳、アップロードの違いを比べます。"
+  keywords:
+    - "fastlane frameit"
+    - "fastlane frameit frames"
+    - "fastlane snapshot frameit"
+    - "fastlane frameit 代わり"
+    - "frameit gui"
+    - "frameit 代わり"
+last_updated: 2026-12-24
+---
+{%- include t.html -%}
+{%- assign app = site.apps | where: "slug", "mockly" | first -%}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "{{ site.url }}/ja/alternatives/fastlane-frameit/#webpage",
+  "url": "{{ site.url }}/ja/alternatives/fastlane-frameit/",
+  "name": {{ page.seo.title | jsonify }},
+  "description": {{ page.seo.description | jsonify }},
+  "isPartOf": { "@id": "{{ site.url }}/ja/#website" },
+  "about": { "@id": "{{ site.url }}/#organization" },
+  "inLanguage": "ja",
+  "breadcrumb": {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Lagerland Apps", "item": "{{ site.url }}/ja/" },
+      { "@type": "ListItem", "position": 2, "name": "比較", "item": "{{ site.url }}/ja/alternatives/" },
+      { "@type": "ListItem", "position": 3, "name": "fastlane frameitとの比較", "item": "{{ site.url }}/ja/alternatives/fastlane-frameit/" }
+    ]
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "ja",
+  "mainEntity": [
+    { "@type": "Question", "name": "fastlane frameitの代わりになるGUIのツールは？", "acceptedAnswer": { "@type": "Answer", "text": "MacアプリのMocklyがあります。frameitはコマンドラインで動き、FramefileとImageMagickを使ってスクショにフレームを付けます。Mocklyはデザインの作業をMacアプリで行います。3Dデバイスモデル6種類、テキストと背景、App Storeの全50言語を1つのプロジェクトで扱い、自分のキーでAI翻訳して、App Store Connectへアップロードします。価格は{P_APP@mockly}の買い切りです。" } },
+    { "@type": "Question", "name": "frameitは無料なのに、Mocklyにお金を払う理由は？", "acceptedAnswer": { "@type": "Answer", "text": "画面を見ながらデザインしたいなら、Mocklyに{P_APP@mockly}を払う価値があります。3Dデバイスにスクショをはめ込み、テキストを一度書き、自分のAIのキーかCSVで翻訳して、App Store Connectへアップロードできます。FramefileもImageMagickも使いません。frameitは確かに無料でオープンソースです。全工程をスクリプト化したCIでは、とてもよく機能します。" } },
+    { "@type": "Question", "name": "frameitと違って、Mocklyのデバイスフレームは3Dですか？", "acceptedAnswer": { "@type": "Answer", "text": "はい。frameitは、スクショの周りに平面の2Dフレームを合成します。Mocklyは、iPhone、iPad、MacBook Pro、Apple Watchの3Dモデルにスクショをはめ込みます。3軸で回転でき、見た目は「リアル」「クレイ」「UIのみ」、投影は透視投影か平行投影から選べます。" } },
+    { "@type": "Question", "name": "CIではframeit、デザインではMocklyと使い分けられますか？", "acceptedAnswer": { "@type": "Answer", "text": "できます。理にかなった分け方です。撮影とフレーム付けの自動化はCIのfastlaneに残し、ストア掲載用にデザインとローカライズをした画像がほしいときにMocklyを開きます。撮影した画像のファイル名がMocklyの命名規則（言語、ページ、デバイス）に合っていれば、出力フォルダをリンクすると、全言語で各画像が対応するデバイスに入ります。" } },
+    { "@type": "Question", "name": "MocklyにFramefileやImageMagickは必要ですか？", "acceptedAnswer": { "@type": "Answer", "text": "必要ありません。MocklyはMac App Storeで入手するMacアプリで、Framefileも設定ファイルもImageMagickも使いません。設定はすべてアプリの中で行い、「画像を保存」で、選んだアートボードと同じサイズのPNGかHEICに書き出します。" } },
+    { "@type": "Question", "name": "MocklyはApp Store Connectにアップロードできますか？", "acceptedAnswer": { "@type": "Answer", "text": "できます。App Store ConnectのAPIキー（キーID、発行者ID、.p8ファイル）を登録してアプリとバージョンを選ぶと、選んだ言語のページを画像にしてアップロードします。同じディスプレイタイプの既存のスクリーンショットは置き換わります。frameitの場合は、フレームを付けた画像をfastlane deliverに渡します。" } }
+  ]
+}
+</script>
+
+<section class="hero hero--home">
+  <div class="hero-left reveal">
+    <p class="overline">App Storeのスクショ・Macアプリ・コマンドライン不要</p>
+    <h1 class="h1">fastlane frameitの代わりに<br><span class="gradient-text">画面を見ながら作るスクショ</span></h1>
+    <p class="lead">fastlane frameitは、スクリーンショットにデバイスフレームを付ける定番のコマンドラインツールです。無料でスクリプト化でき、CIによく合います。設定はFramefileに書き、合成にはImageMagickを使います。Mocklyは、デザインの作業をMacアプリで行います。スクショを3Dデバイスにはめ込み、テキストを一度書いて最大50言語に翻訳し、まとめてApp Store Connectへアップロードします。価格は{P_APP@mockly}の買い切りです。</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="{% include l.html url="/apps/mockly/" %}"{% if l_en %} hreflang="en"{% endif %}>Mocklyを見る{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+      <a class="btn btn-secondary" href="#compare">違いを比較</a>
+    </div>
+  </div>
+</section>
+
+{% include quick-answer.html %}
+
+<section id="compare" class="section reveal">
+  <h2 class="h2">Mocklyとfastlane frameitの違い</h2>
+  <p class="lead">どちらもスクショをデバイスにはめ込みます。frameitはCI向けのコマンドラインツール、Mocklyはデザイン作業向けのMacアプリです。</p>
+  <div class="grid grid-2 stagger">
+    <div class="card"><div class="card-title">操作方法</div><div class="card-text"><strong>Mockly：</strong>ページ一覧とキャンバスに加えて、デバイス、テキスト、画像、背景を設定するインスペクタを備えたMacアプリです。<br><br><strong>fastlane frameit：</strong>コマンドラインで実行し、設定はFramefileに書きます。</div></div>
+    <div class="card"><div class="card-title">デバイス</div><div class="card-text"><strong>Mockly：</strong>3Dモデルが6種類あります（iPhone 17 Pro Max、11インチと12.9インチのiPad Pro、16インチMacBook Pro、Apple Watch Ultra、Apple Watch Series 11）。X、Y、Z軸の回転、スケール、オフセットを設定し、「リアル」「クレイ」「UIのみ」で描画します。<br><br><strong>fastlane frameit：</strong>平面の2DデバイスフレームをImageMagickで合成します。</div></div>
+    <div class="card"><div class="card-title">自動化</div><div class="card-text"><strong>Mockly：</strong>アプリを開いて手で作業します。撮影した画像のファイル名に言語、ページ、デバイスを入れてフォルダをリンクすると、各画像が対応するデバイスに入ります。<br><br><strong>fastlane frameit：</strong>すべてスクリプト化してCIで実行できます。撮影はfastlane snapshot、アップロードはfastlane deliverと組み合わせます。</div></div>
+    <div class="card"><div class="card-title">料金と準備</div><div class="card-text"><strong>Mockly：</strong>Mac App Storeで{P_APP@mockly}の買い切りです。Ruby、fastlane、ImageMagickをインストールする必要はありません。<br><br><strong>fastlane frameit：</strong>無料でオープンソースです。Ruby、fastlane、ImageMagickが必要です。</div></div>
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">機能ごとの比較表</h2>
+  <p class="lead">スクショへのフレームの付け方を選ぶ開発者向けの一覧です。</p>
+  <div class="card" style="overflow-x:auto;padding:0;">
+    <table class="compare-matrix" style="width:100%;border-collapse:collapse;font-size:var(--text-sm);">
+      <thead>
+        <tr style="text-align:left;">
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">機能</th>
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">Mockly</th>
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">fastlane frameit</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>操作方法</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Macアプリ</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">コマンドライン</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>デバイスフレーム</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">3Dモデル6種類</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">2Dフレーム</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>準備</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Mac App Storeから入手</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Framefile、Ruby、ImageMagick</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>CIでの自動化</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">非対応（アプリで操作）</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">非常に得意</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>翻訳</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">自分のキーのAIかCSV</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">言語ごとに自分で用意</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>App Store Connectへのアップロード</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">内蔵（自分のAPIキー）</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">fastlane deliver経由</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);"><strong>料金</strong></td><td style="padding:var(--s-3) var(--s-4);">{P_APP@mockly}の買い切り</td><td style="padding:var(--s-3) var(--s-4);">無料、オープンソース</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">Mocklyとframeitの選び方</h2>
+  <div class="grid grid-2 stagger">
+    <div class="card">
+      <div class="card-title">Mocklyが向いている場合</div>
+      <ul class="bullets">
+        <li>Framefileを編集するより、見た目を確かめながらデザインしたい</li>
+        <li>平面の枠より、好きな角度に回せる3Dデバイスを使いたい</li>
+        <li>自分のキーでのAI翻訳とApp Store Connectへのアップロードを、1つのアプリで済ませたい</li>
+        <li>フレームを付けるためにRuby、fastlane、ImageMagickを入れたくない</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="card-title">fastlane frameitのままでよい場合</div>
+      <ul class="bullets">
+        <li>ビルドのたびに、CIで自動的にフレームを付けている</li>
+        <li>fastlane snapshotとdeliverを運用中で、全工程をスクリプト化したい</li>
+        <li>誰も手で操作しなくて済む、無料でオープンソースのパイプラインがいい</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+{% if app %}
+<section class="section reveal">
+  <h2 class="h2">Mocklyについて</h2>
+  <div class="grid grid-2 stagger">
+    {% include app-card.html app=app %}
+  </div>
+</section>
+{% endif %}
+
+<section id="faq" class="section reveal">
+  <div class="section-center"><p class="overline">質問</p><h2 class="h2">よくある質問</h2></div>
+  <div class="faq">
+    <details class="faq-item" open><summary>fastlane frameitの代わりになるGUIのツールは？</summary><div class="faq-a">MacアプリのMocklyがあります。frameitはコマンドラインで動き、FramefileとImageMagickを使ってスクショにフレームを付けます。Mocklyはデザインの作業をMacアプリで行います。3Dデバイスモデル6種類、テキストと背景、App Storeの全50言語を1つのプロジェクトで扱い、自分のキーでAI翻訳して、App Store Connectへアップロードします。価格は{P_APP@mockly}の買い切りです。</div></details>
+    <details class="faq-item"><summary>frameitは無料なのに、Mocklyにお金を払う理由は？</summary><div class="faq-a">画面を見ながらデザインしたいなら、Mocklyに{P_APP@mockly}を払う価値があります。3Dデバイスにスクショをはめ込み、テキストを一度書き、自分のAIのキーかCSVで翻訳して、App Store Connectへアップロードできます。FramefileもImageMagickも使いません。frameitは確かに無料でオープンソースです。全工程をスクリプト化したCIでは、とてもよく機能します。</div></details>
+    <details class="faq-item"><summary>frameitと違って、Mocklyのデバイスフレームは3Dですか？</summary><div class="faq-a">はい。frameitは、スクショの周りに平面の2Dフレームを合成します。Mocklyは、iPhone、iPad、MacBook Pro、Apple Watchの3Dモデルにスクショをはめ込みます。3軸で回転でき、見た目は「リアル」「クレイ」「UIのみ」、投影は透視投影か平行投影から選べます。</div></details>
+    <details class="faq-item"><summary>CIではframeit、デザインではMocklyと使い分けられますか？</summary><div class="faq-a">できます。理にかなった分け方です。撮影とフレーム付けの自動化はCIのfastlaneに残し、ストア掲載用にデザインとローカライズをした画像がほしいときにMocklyを開きます。撮影した画像のファイル名がMocklyの命名規則（言語、ページ、デバイス）に合っていれば、出力フォルダをリンクすると、全言語で各画像が対応するデバイスに入ります。</div></details>
+    <details class="faq-item"><summary>MocklyにFramefileやImageMagickは必要ですか？</summary><div class="faq-a">必要ありません。MocklyはMac App Storeで入手するMacアプリで、Framefileも設定ファイルもImageMagickも使いません。設定はすべてアプリの中で行い、「画像を保存」で、選んだアートボードと同じサイズのPNGかHEICに書き出します。</div></details>
+    <details class="faq-item"><summary>MocklyはApp Store Connectにアップロードできますか？</summary><div class="faq-a">できます。App Store ConnectのAPIキー（キーID、発行者ID、.p8ファイル）を登録してアプリとバージョンを選ぶと、選んだ言語のページを画像にしてアップロードします。同じディスプレイタイプの既存のスクリーンショットは置き換わります。frameitの場合は、フレームを付けた画像をfastlane deliverに渡します。</div></details>
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">ほかの比較</h2>
+  <div class="grid grid-3 stagger">
+    <a class="card" href="/ja/alternatives/picsew/">
+      <div class="card-title">Picsewの使い方と、ストア用スクショをMacで作るアプリ</div>
+      <div class="card-text">Macで3Dデバイスに画面をはめ込み、AI翻訳とApp Store Connectへのアップロードまで行うならMockly。長いスクショをつなげるならPicsew。</div>
+    </a>
+    <a class="card" href="/ja/alternatives/app-store-connect-web/">
+      <div class="card-title">App Store Connectの使い方：Web版とMacアプリAppMeta</div>
+      <div class="card-text">AppMetaは、App Store Connectの掲載情報を、反映前に差分を見ながらMacで編集できるアプリです。たまに直すだけならWeb版で足ります。</div>
+    </a>
+    <a class="card" href="/ja/alternatives/app-store-connect-app/">
+      <div class="card-title">App Store Connectアプリで売上とダウンロード数を見る</div>
+      <div class="card-text">審査への提出や通知なら、Appleの無料アプリで足ります。収益、MRR、サブスクの数字を1画面で追うならAppMeta Pulseです。</div>
+    </a>
+  </div>
+  <div class="actions" style="margin-top:var(--s-4);justify-content:center;">
+    <a class="btn btn-secondary" href="{% include l.html url="/alternatives/" %}"{% if l_en %} hreflang="en"{% endif %}>{{ t.alt_all_comparisons }}{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>
+
+<section class="cta-section reveal">
+  <p class="overline">使ってみる</p>
+  <h2 class="h2">Mocklyを使う</h2>
+  <p class="lead">App Storeのスクショを3Dデバイスでデザインし、翻訳してアップロードするまで、1つのMacアプリで行えます。価格は{P_APP@mockly}の買い切りです。</p>
+  <div class="actions">
+    <a class="btn btn-primary" href="{{ app.app_store_url }}" rel="noopener">Mocklyを入手</a>
+    <a class="btn btn-secondary" href="{% include l.html url="/apps/mockly/" %}"{% if l_en %} hreflang="en"{% endif %}>詳しく見る{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>

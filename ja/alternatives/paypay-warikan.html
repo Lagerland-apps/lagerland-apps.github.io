@@ -1,0 +1,204 @@
+---
+layout: default
+local_only: true
+permalink: /ja/alternatives/paypay-warikan/
+title: "PayPayの割り勘のやり方：グループ支払いの手順"
+quick_answer: "PayPayの割り勘は「グループ支払い」で行います。やり方は、ホーム画面の「送る」を開き、右下の「＋」から「グループ支払いを作る」を選んで、金額とメンバーを決めるという手順です。手数料は無料で、グループは20人までです。頼んだ品で金額を変えたい会計なら、当スタジオのiPhoneアプリRightSplitで、レシートから各自の金額を出せます。RightSplitはお金を動かさず、PayPayの支払いリンクもないため、送金はPayPayで行います。"
+seo:
+  title: "PayPayの割り勘のやり方と手数料｜RightSplit"
+  description: "PayPayのグループ支払いで割り勘するやり方を、幹事とメンバーに分けて説明。手数料、人数の上限、品目ごとの金額を出すRightSplitとの使い分けもわかります。"
+  keywords:
+    - "paypay 割り勘 やり方"
+    - "paypay 割り勘 使い方"
+    - "paypay 割り勘機能"
+    - "paypay 割り勘"
+    - "paypay 割り勘 請求"
+    - "paypay 割り勘 支払い方法"
+last_updated: 2026-12-24
+---
+{%- include t.html -%}
+{%- assign app = site.apps | where: "slug", "rightsplit" | first -%}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "{{ site.url }}/ja/alternatives/paypay-warikan/#webpage",
+  "url": "{{ site.url }}/ja/alternatives/paypay-warikan/",
+  "name": {{ page.seo.title | jsonify }},
+  "description": {{ page.seo.description | jsonify }},
+  "isPartOf": { "@id": "{{ site.url }}/ja/#website" },
+  "about": { "@id": "{{ site.url }}/#organization" },
+  "inLanguage": "ja",
+  "breadcrumb": {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Lagerland Apps", "item": "{{ site.url }}/ja/" },
+      { "@type": "ListItem", "position": 2, "name": "比較", "item": "{{ site.url }}/ja/alternatives/" },
+      { "@type": "ListItem", "position": 3, "name": "PayPayの割り勘との比較", "item": "{{ site.url }}/ja/alternatives/paypay-warikan/" }
+    ]
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "ja",
+  "mainEntity": [
+    { "@type": "Question", "name": "PayPayの割り勘のやり方は？", "acceptedAnswer": { "@type": "Answer", "text": "「送る」の画面の右下にある「＋」から「グループ支払いを作る」を選び、金額とメンバーを決めて作成します。通知を受け取ったメンバーが「支払う」を選ぶと、PayPay残高が送られます。" } },
+    { "@type": "Question", "name": "PayPayの割り勘に手数料はかかりますか？", "acceptedAnswer": { "@type": "Answer", "text": "いいえ。PayPay残高を送るのも受け取るのも、手数料は無料です。" } },
+    { "@type": "Question", "name": "PayPayのグループには何人まで入れますか？", "acceptedAnswer": { "@type": "Answer", "text": "一つのグループにつき20人までです。参加しているメンバーなら、誰でもほかの人を追加、招待できます。" } },
+    { "@type": "Question", "name": "割り勘で受け取ったPayPay残高は出金できますか？", "acceptedAnswer": { "@type": "Answer", "text": "残高の種類と本人確認の状況によります。送られたのがPayPayマネーライトの場合と、送られた時点で自分の本人確認が済んでいない場合は、銀行口座へ出金できません。" } },
+    { "@type": "Question", "name": "LINEのグループトークからPayPayで送れますか？", "acceptedAnswer": { "@type": "Answer", "text": "いいえ。LINEからPayPay残高を送れるのは、1対1のトークルームです。" } },
+    { "@type": "Question", "name": "RightSplitで出した金額をPayPayで払ってもらえますか？", "acceptedAnswer": { "@type": "Answer", "text": "はい。ただし、2つのアプリは連携していません。RightSplitから各自に金額を知らせ、相手にPayPayを開いて送ってもらいます。届いたかどうかはPayPayで確認します。" } }
+  ]
+}
+</script>
+
+<section class="hero hero--home">
+  <div class="hero-left reveal">
+    <p class="overline">グループ支払いの手順・手数料無料・20人まで</p>
+    <h1 class="h1">PayPayで割り勘する<br><span class="gradient-text">やり方と注意点</span></h1>
+    <p class="lead">PayPayで割り勘するときに使うのは、今は「グループ支払い」という機能です。幹事が作る手順とメンバーが払う手順、頼んだ品によって金額を変えたいときの分け方を説明します。</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="{% include l.html url="/apps/rightsplit/" %}"{% if l_en %} hreflang="en"{% endif %}>RightSplitを見る{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+      <a class="btn btn-secondary" href="#compare">違いを見る</a>
+    </div>
+  </div>
+</section>
+
+{% include quick-answer.html %}
+
+<section id="compare" class="section reveal">
+  <h2 class="h2">グループ支払いの手順と、金額の出し方</h2>
+  <p class="lead">請求と送金はPayPay、品目ごとの計算はRightSplitと、役割が分かれます。</p>
+  <div class="grid grid-2 stagger">
+    <div class="card">
+      <div class="card-title">幹事がすること</div>
+      <div class="card-text"><strong>RightSplit：</strong>レシートを読み取り、品目ごとに頼んだ人をタップして、各自の金額を出します。レシートの読み取りは最初の1回が無料で、そのあとはPro+が必要です。<br><br><strong>PayPay：</strong>ホーム画面の「送る」を開き、右下の「＋」から「グループ支払いを作る」を選びます。請求する金額を入力し、グループかメンバーを選んで作成すると、メンバーに通知が届きます。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">人によって金額を変える</div>
+      <div class="card-text"><strong>RightSplit：</strong>頼んだ品で金額が決まります。シェアした料理はシェアした人で分け、レシートに税金とチップの記載があれば、注文額に比例して割り振ります。<br><br><strong>PayPay：</strong>同じ額なら「均等割り」、違う額なら「金額の調整」を選び、一人ずつ変えます。この2つが表示されない4.46.0より前のバージョンでも、金額は調整できます。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">メンバーがすること</div>
+      <div class="card-text"><strong>RightSplit：</strong>アプリは不要です。店名と金額の入ったメッセージを受け取ります。<br><br><strong>PayPay：</strong>支払い依頼の通知を開き、内容を確認して「支払う」を選びます。チェックマークが出たら支払い完了です。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">払った人の確認</div>
+      <div class="card-text"><strong>RightSplit：</strong>Pro+の機能です。払った人に自分で支払い済みの印を付けると、支払いが済んだ人数がロック画面に表示されます。<br><br><strong>PayPay：</strong>作った人は、グループチャットの「詳細を見る」で、誰が払ったかを確認できます。全員が払うと「完了」のチェックマークが付きます。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">お金の動き</div>
+      <div class="card-text"><strong>RightSplit：</strong>お金は動かしません。PayPayの支払いリンクもなく、メッセージに入れられるリンクはPayPal.me、Revolut、Venmo、Wiseだけです。<br><br><strong>PayPay：</strong>メンバーが「支払う」を選ぶと、請求した人にPayPay残高が送られます。金額は一円単位で決められます。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">店で払ったあと</div>
+      <div class="card-text"><strong>RightSplit：</strong>レシートを撮るか、写真から選んで読み取ります。読み取った品目は、どれも編集できます。<br><br><strong>PayPay：</strong>店でPayPayを使って立て替えたなら、支払い完了画面か取引履歴の「この支払いをわりかんする」からも精算を作れます。</div>
+    </div>
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">PayPayのグループ支払いとRightSplitの比較表</h2>
+  <p class="lead">品目ごとの金額を計算するアプリと、お金を送るアプリの違いです。</p>
+  <div class="card" style="overflow-x:auto;padding:0;">
+    <table class="compare-matrix" style="width:100%;border-collapse:collapse;font-size:var(--text-sm);">
+      <thead>
+        <tr style="text-align:left;">
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">機能</th>
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">RightSplit</th>
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">PayPay</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>主な役割</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">品目ごとの計算</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">請求と送金</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>料金</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">最初のスキャンは無料、以降はPro+</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">送る・受け取るは手数料無料</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>メンバーの準備</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">アプリ不要</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">PayPayが必要</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>金額の決め方</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">品目から計算</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">合計を均等割り、または個別に調整</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>送金</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">なし</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">PayPay残高</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>人数</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">割り勘画面で2〜50人</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">1グループ20人まで</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>支払い状況</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">自分で印を付ける（Pro+）</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">「詳細を見る」で確認</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);"><strong>向いている人</strong></td><td style="padding:var(--s-3) var(--s-4);">頼んだ品に差がある会計の幹事</td><td style="padding:var(--s-3) var(--s-4);">送金まで済ませたいグループ</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="testimonials-footnote" style="margin-top:var(--s-3);">PayPayの情報は公式サイトと日本のApp Storeの掲載内容です（2026年12月24日に確認）。評価は5点満点中4.6（2,509,786件）。機能は変わることがあります。</p>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">使い分けの目安</h2>
+  <div class="grid grid-2 stagger">
+    <div class="card">
+      <div class="card-title">RightSplitも使うとよい場面</div>
+      <ul class="bullets">
+        <li>飲む人と飲まない人で金額を変えたい飲み会</li>
+        <li>品数が多く、打ち込むのが大変なレシート</li>
+        <li>PayPayを使っていない海外の友人との食事</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="card-title">PayPayだけで足りる場面</div>
+      <ul class="bullets">
+        <li>合計を人数で割るだけの会計</li>
+        <li>その場で送金まで済ませたい集まり</li>
+        <li>全員がPayPayを使っているグループ</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+{% if app %}
+<section class="section reveal">
+  <h2 class="h2">RightSplitについて</h2>
+  <div class="grid grid-2 stagger">
+    {% include app-card.html app=app %}
+  </div>
+</section>
+{% endif %}
+
+<section id="faq" class="section reveal">
+  <div class="section-center"><p class="overline">質問</p><h2 class="h2">よくある質問</h2></div>
+  <div class="faq">
+    <details class="faq-item" open><summary>PayPayの割り勘のやり方は？</summary><div class="faq-a">「送る」の画面の右下にある「＋」から「グループ支払いを作る」を選び、金額とメンバーを決めて作成します。通知を受け取ったメンバーが「支払う」を選ぶと、PayPay残高が送られます。</div></details>
+    <details class="faq-item"><summary>PayPayの割り勘に手数料はかかりますか？</summary><div class="faq-a">いいえ。PayPay残高を送るのも受け取るのも、手数料は無料です。</div></details>
+    <details class="faq-item"><summary>PayPayのグループには何人まで入れますか？</summary><div class="faq-a">一つのグループにつき20人までです。参加しているメンバーなら、誰でもほかの人を追加、招待できます。</div></details>
+    <details class="faq-item"><summary>割り勘で受け取ったPayPay残高は出金できますか？</summary><div class="faq-a">残高の種類と本人確認の状況によります。送られたのがPayPayマネーライトの場合と、送られた時点で自分の本人確認が済んでいない場合は、銀行口座へ出金できません。</div></details>
+    <details class="faq-item"><summary>LINEのグループトークからPayPayで送れますか？</summary><div class="faq-a">いいえ。LINEからPayPay残高を送れるのは、1対1のトークルームです。</div></details>
+    <details class="faq-item"><summary>RightSplitで出した金額をPayPayで払ってもらえますか？</summary><div class="faq-a">はい。ただし、2つのアプリは連携していません。RightSplitから各自に金額を知らせ、相手にPayPayを開いて送ってもらいます。届いたかどうかはPayPayで確認します。</div></details>
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">割り勘アプリの比較</h2>
+  <p class="lead"><a href="/ja/guides/bill-splitting-apps/">割り勘アプリのガイド</a>では、飲み会、旅行、カップルなどの場面別にアプリを紹介しています。</p>
+  <div class="grid grid-3 stagger">
+    <a class="card" href="/ja/alternatives/recopay/">
+      <div class="card-title">レコペイとは？使い方と料金をRightSplitと比較</div>
+      <div class="card-text">旅行の支払いもしおりも、みんなで編集できるのがレコペイです。会計を一人で引き受ける幹事には、RightSplitが向いています。</div>
+    </a>
+    <a class="card" href="/ja/alternatives/splitwise/">
+      <div class="card-title">Splitwiseの使い方と代わりの割り勘アプリ</div>
+      <div class="card-text">RightSplitは1回の会計のレシートを読み取り、各自に金額と支払い用リンクを送ります。全員で台帳を共有するならSplitwiseが向いています。</div>
+    </a>
+    <a class="card" href="/ja/alternatives/tricount/">
+      <div class="card-title">tricountは日本語対応？1回の会計ならRightSplit</div>
+      <div class="card-text">tricountは旅行の支出をみんなで記録するアプリです。RightSplitなら、グループを作らずに1回の会計を読み取り、分けて、送れます。</div>
+    </a>
+  </div>
+  <div class="actions" style="margin-top:var(--s-4);justify-content:center;">
+    <a class="btn btn-secondary" href="{% include l.html url="/alternatives/" %}"{% if l_en %} hreflang="en"{% endif %}>{{ t.alt_all_comparisons }}{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>
+
+<section class="cta-section reveal">
+  <p class="overline">使ってみる</p>
+  <h2 class="h2">金額の計算を任せる</h2>
+  <p class="lead">RightSplitで各自の金額を出して知らせ、支払いはPayPayで受け取れます。</p>
+  <div class="actions">
+    <a class="btn btn-primary" href="{% include l.html url="/apps/rightsplit/" %}"{% if l_en %} hreflang="en"{% endif %}>RightSplitを詳しく見る{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>

@@ -1,0 +1,201 @@
+---
+layout: default
+local_only: true
+permalink: /ja/alternatives/madori-touch/
+title: "間取りTouch＋の使い方とできること"
+quick_answer: "間取りTouch＋の使い方は、部屋を配置して形と大きさを整え、建具と家具を加え、仕上がった間取り図をJPEG画像で出力する、という流れです。引っ越しや模様替え、リフォームの検討に使う日本語のアプリで、ダウンロードは無料です。部屋全体の配置を考えるなら、このアプリが向いています。家具が置き場所に入るかだけを知りたいなら、当スタジオのDoes It Fit?があります。間取り図は作らず、保存した置き場所の寸法と店の商品を比べて判定します。"
+seo:
+  title: "間取りTouch＋の使い方とDoes It Fit?との違い"
+  description: "間取りTouch＋で部屋と家具を配置し、JPEG画像に出力するまでの流れと料金を紹介。家具が入るかだけを判定するDoes It Fit?との違いも分かります。"
+  keywords:
+    - "間取りtouch+ 使い方"
+    - "間取りtouch+ 無料"
+    - "間取りtouch+ パソコン"
+    - "間取りtouch+ アプリ"
+    - "間取りtouch+"
+last_updated: 2026-12-24
+---
+{%- include t.html -%}
+{%- assign app = site.apps | where: "slug", "doesitfit" | first -%}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "{{ site.url }}/ja/alternatives/madori-touch/#webpage",
+  "url": "{{ site.url }}/ja/alternatives/madori-touch/",
+  "name": {{ page.seo.title | jsonify }},
+  "description": {{ page.seo.description | jsonify }},
+  "isPartOf": { "@id": "{{ site.url }}/ja/#website" },
+  "about": { "@id": "{{ site.url }}/#organization" },
+  "inLanguage": "ja",
+  "breadcrumb": {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Lagerland Apps", "item": "{{ site.url }}/ja/" },
+      { "@type": "ListItem", "position": 2, "name": "比較", "item": "{{ site.url }}/ja/alternatives/" },
+      { "@type": "ListItem", "position": 3, "name": "間取りTouch＋との比較", "item": "{{ site.url }}/ja/alternatives/madori-touch/" }
+    ]
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "ja",
+  "mainEntity": [
+    { "@type": "Question", "name": "間取りTouch＋はどうやって使いますか？", "acceptedAnswer": { "@type": "Answer", "text": "部屋を配置し、形と大きさを整えるところから始めます。続いて建具、家具、設備を加え、サイズと向きを合わせます。建具は壁に自動で配置されます。部屋名も設定でき、帖数は自動で計算されます。仕上がった図はJPEG画像にして、アルバムに保存するかメールで送ります。" } },
+    { "@type": "Question", "name": "間取りTouch＋は無料ですか？", "acceptedAnswer": { "@type": "Answer", "text": "ダウンロードは無料で、App Storeのページにアプリ内購入の表示はありません。プライバシー欄には、サードパーティ広告と、位置情報やIDを使うトラッキングの項目があります。この内容は開発者の申告で、Appleは検証していません。" } },
+    { "@type": "Question", "name": "間取りTouch＋はパソコンでも使えますか？", "acceptedAnswer": { "@type": "Answer", "text": "App Storeにあるのは、iPhone用のアプリです。図をJPEG画像にしてメールで送れば、パソコンでもその画像を開いて見られます。" } },
+    { "@type": "Question", "name": "作りかけの間取り図は残りますか？", "acceptedAnswer": { "@type": "Answer", "text": "残ります。自動バックアップと復元の機能があり、作成の途中でアプリを終了しても、次に起動したときに再開できます。" } },
+    { "@type": "Question", "name": "カメラで間取り図を作れるアプリはありますか？", "acceptedAnswer": { "@type": "Answer", "text": "magicplanは、iPhoneやiPadのカメラで間取り図を作るアプリです。リフォームなどの業務向けで、画面は日本語に対応していません。" } },
+    { "@type": "Question", "name": "Does It Fit?で間取り図は作れますか？", "acceptedAnswer": { "@type": "Answer", "text": "作れません。保存するのは、置き場所と手元のモノの寸法です。図が必要なら間取りTouch＋、買いたい家具が入るかを店で確かめるならDoes It Fit?と使い分けられます。" } }
+  ]
+}
+</script>
+
+<section class="hero hero--home">
+  <div class="hero-left reveal">
+    <p class="overline">間取り図の作成・ダウンロード無料・日本語対応</p>
+    <h1 class="h1">間取りTouch＋の<br><span class="gradient-text">使い方とできること</span></h1>
+    <p class="lead">間取りTouch＋は、引っ越しや模様替えの前に間取り図を作り、家具の置き方を考えるアプリです。図を作る流れと、寸法の確認だけで足りる場合の選択肢を紹介します。</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="{% include l.html url="/apps/doesitfit/" %}"{% if l_en %} hreflang="en"{% endif %}>Does It Fit?を見る{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+      <a class="btn btn-secondary" href="#compare">違いを見る</a>
+    </div>
+  </div>
+</section>
+
+{% include quick-answer.html %}
+
+<section id="compare" class="section reveal">
+  <h2 class="h2">図で考えるか、寸法で答えを出すか</h2>
+  <p class="lead">間取りTouch＋の機能は、App Storeの説明をもとにまとめました。</p>
+  <div class="grid grid-2 stagger">
+    <div class="card">
+      <div class="card-title">作るもの</div>
+      <div class="card-text"><strong>Does It Fit?：</strong>場所ごとの幅・高さ・奥行きの記録です。テレビ台のスペースや洗濯機置き場などを登録します。間取り図は作りません。<br><br><strong>間取りTouch＋：</strong>部屋を並べた間取り図です。柱、階段、梁などの構造物も配置できます。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">家具の扱い</div>
+      <div class="card-text"><strong>Does It Fit?：</strong>商品の幅・高さ・奥行きを、スペースの同じ辺と比べます。向きを変えれば入るかどうかは判定しません。<br><br><strong>間取りTouch＋：</strong>家具や設備を図に加え、サイズや向きを変えながら配置を試せます。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">仕上がり</div>
+      <div class="card-text"><strong>Does It Fit?：</strong>「収まる」「ぎりぎり」「収まらない」のスタンプと、各辺の余裕や超過です。<br><br><strong>間取りTouch＋：</strong>部屋名と帖数の入った間取り図です。帖数は自動で計算され、図はJPEG画像で保存できます。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">寸法の入れ方</div>
+      <div class="card-text"><strong>Does It Fit?：</strong>手で入力するか、iPhoneのカメラで測ります。カメラの測定値は推定値です。<br><br><strong>間取りTouch＋：</strong>図の上で部屋の形やサイズを変えて、実際の間取りに近づけます。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">料金と広告</div>
+      <div class="card-text"><strong>Does It Fit?：</strong>広告はありません。無料版はスペース3件、モノ3件、フィットチェック10回までで、Proにすると上限がなくなります。<br><br><strong>間取りTouch＋：</strong>ダウンロードは無料です。プライバシー欄には、データの利用目的としてサードパーティ広告が挙がっています。</div>
+    </div>
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">間取りTouch＋とDoes It Fit?の比較表</h2>
+  <p class="lead">図がほしいのか、入るかどうかを知りたいのかで選べます。</p>
+  <div class="card" style="overflow-x:auto;padding:0;">
+    <table class="compare-matrix" style="width:100%;border-collapse:collapse;font-size:var(--text-sm);">
+      <thead>
+        <tr style="text-align:left;">
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">機能</th>
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">Does It Fit?</th>
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">間取りTouch＋</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>主な目的</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">収まるかの判定</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">間取り図の作成</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>家具の向き</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">入力した向きで比較</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">図の上で変更</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>帖数の計算</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">なし</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">自動</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>出てくるもの</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">判定と各辺の余裕</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">JPEG画像の間取り図</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>寸法の入れ方</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">手入力、カメラ</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">図の上で調整</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>料金</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">基本無料（Proあり）</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">ダウンロード無料</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>対応端末</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">iPhone（iOS 18以降）</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">iPhone（iOS 15以降）</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);"><strong>向いている人</strong></td><td style="padding:var(--s-3) var(--s-4);">店で判断したい人</td><td style="padding:var(--s-3) var(--s-4);">配置を図で考えたい人</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="testimonials-footnote" style="margin-top:var(--s-3);">価格と評価は日本のApp Storeの掲載内容です（2026年12月24日に確認）。間取りTouch＋の評価は5点満点中3.5（6,631件）。確認した時点のバージョンは1.2.2（2023年3月28日）です。価格と機能は変わることがあります。</p>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">目的で選ぶ</h2>
+  <div class="grid grid-2 stagger">
+    <div class="card">
+      <div class="card-title">Does It Fit?が向いている人</div>
+      <ul class="bullets">
+        <li>置きたい場所が数か所に決まっている人</li>
+        <li>高さと奥行きも含めて確かめたい人</li>
+        <li>売り場で商品のサイズを入力し、その場で判断したい人</li>
+        <li>広告のないアプリを使いたい人</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="card-title">間取りTouch＋が向いている人</div>
+      <ul class="bullets">
+        <li>部屋全体の家具レイアウトを考えたい人</li>
+        <li>新築やリフォームの間取りを検討中の人</li>
+        <li>間取り図を画像にしてメールで送りたい人</li>
+        <li>不動産の仕事で間取りをメモする人</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+{% if app %}
+<section class="section reveal">
+  <h2 class="h2">Does It Fit?について</h2>
+  <div class="grid grid-2 stagger">
+    {% include app-card.html app=app %}
+  </div>
+</section>
+{% endif %}
+
+<section id="faq" class="section reveal">
+  <div class="section-center"><p class="overline">質問</p><h2 class="h2">よくある質問</h2></div>
+  <div class="faq">
+    <details class="faq-item" open><summary>間取りTouch＋はどうやって使いますか？</summary><div class="faq-a">部屋を配置し、形と大きさを整えるところから始めます。続いて建具、家具、設備を加え、サイズと向きを合わせます。建具は壁に自動で配置されます。部屋名も設定でき、帖数は自動で計算されます。仕上がった図はJPEG画像にして、アルバムに保存するかメールで送ります。</div></details>
+    <details class="faq-item"><summary>間取りTouch＋は無料ですか？</summary><div class="faq-a">ダウンロードは無料で、App Storeのページにアプリ内購入の表示はありません。プライバシー欄には、サードパーティ広告と、位置情報やIDを使うトラッキングの項目があります。この内容は開発者の申告で、Appleは検証していません。</div></details>
+    <details class="faq-item"><summary>間取りTouch＋はパソコンでも使えますか？</summary><div class="faq-a">App Storeにあるのは、iPhone用のアプリです。図をJPEG画像にしてメールで送れば、パソコンでもその画像を開いて見られます。</div></details>
+    <details class="faq-item"><summary>作りかけの間取り図は残りますか？</summary><div class="faq-a">残ります。自動バックアップと復元の機能があり、作成の途中でアプリを終了しても、次に起動したときに再開できます。</div></details>
+    <details class="faq-item"><summary>カメラで間取り図を作れるアプリはありますか？</summary><div class="faq-a"><a href="/ja/alternatives/magicplan/">magicplan</a>は、iPhoneやiPadのカメラで間取り図を作るアプリです。リフォームなどの業務向けで、画面は日本語に対応していません。</div></details>
+    <details class="faq-item"><summary>Does It Fit?で間取り図は作れますか？</summary><div class="faq-a">作れません。保存するのは、置き場所と手元のモノの寸法です。図が必要なら間取りTouch＋、買いたい家具が入るかを店で確かめるならDoes It Fit?と使い分けられます。</div></details>
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">ほかの比較</h2>
+  <p class="lead">iPhoneの「計測」や、業務向けの間取りアプリとの違いもまとめています。</p>
+  <div class="grid grid-3 stagger">
+    <a class="card" href="/ja/alternatives/magicplan/">
+      <div class="card-title">magicplanの料金と使い方、日本語対応</div>
+      <div class="card-text">magicplanは間取り図と見積もりを作る業務向けのアプリです。家具が入るかを日本語で確かめるならDoes It Fit?。</div>
+    </a>
+    <a class="card" href="/ja/alternatives/iphone-measure-app/">
+      <div class="card-title">iPhone計測アプリの精度と使い分け</div>
+      <div class="card-text">その場で長さを知りたいなら「計測」。家のサイズを保存して、商品が収まるかを店で判定するならDoes It Fit?。</div>
+    </a>
+    <a class="card" href="/ja/alternatives/last-time-tracker/">
+      <div class="card-title">「最後はいつ？」の使い方と、無料で試せる代わりのアプリ</div>
+      <div class="card-text">Whilebackは前回からの時間を文字盤で見せるアプリで、イベント3件まで無料です。Apple Watchから記録するなら「最後はいつ？」が向いています。</div>
+    </a>
+  </div>
+  <div class="actions" style="margin-top:var(--s-4);justify-content:center;">
+    <a class="btn btn-secondary" href="{% include l.html url="/alternatives/" %}"{% if l_en %} hreflang="en"{% endif %}>{{ t.alt_all_comparisons }}{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>
+
+<section class="cta-section reveal">
+  <p class="overline">使ってみる</p>
+  <h2 class="h2">置き場所の寸法を持って店へ</h2>
+  <p class="lead">スペースを保存しておけば、商品タグの数字を入力するだけで各辺の余裕が分かります。</p>
+  <div class="actions">
+    <a class="btn btn-primary" href="{% include l.html url="/apps/doesitfit/" %}"{% if l_en %} hreflang="en"{% endif %}>Does It Fit?を詳しく見る{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>

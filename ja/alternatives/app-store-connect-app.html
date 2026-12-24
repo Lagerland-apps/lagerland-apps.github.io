@@ -1,0 +1,218 @@
+---
+layout: default
+ref: /alternatives/app-store-connect-app/
+permalink: /ja/alternatives/app-store-connect-app/
+translated_from: 2026-11-13
+title: "App Store Connectアプリで売上とダウンロード数を見る"
+quick_answer: "App Store Connectアプリを使うと、iPhoneやiPadでアプリの売上とダウンロード数を確認できます。無料のApple純正アプリで、Apple Accountでサインインします。アプリのステータスの確認と審査への提出、TestFlight、レビューへの返信、マーケティングアセットの作成、通知にも対応しています。当スタジオのAppMeta Pulseは、Appleのアプリと併用するダッシュボードです。Appleの売上とサブスクリプションのレポートを読み、収益または売上、MRR、登録者、トライアル、ダウンロード数をアプリごとに表示します。売上の履歴は、App Store Connectで見られる約1年を過ぎてもiPhoneに残り、12種類のウィジェットとレビューの一括返信も使えます。価格、ビルド、メタデータは変更できません。自分のApp Store Connect APIキーが必要で、料金は月額{P_MONTHLY@appmeta-pulse}か年額{P_YEARLY@appmeta-pulse}（どちらも{TRIAL@appmeta-pulse}付き）、買い切りなら{P_LIFETIME@appmeta-pulse}です。"
+seo:
+  title: "App Store Connectの売上とダウンロード数"
+  description: "App Store ConnectアプリとAppMeta Pulseを比較。Appleの無料アプリは提出や通知などの管理用、Pulseは収益、MRR、ダウンロード数のダッシュボードです。"
+  keywords:
+    - "app store connect ダウンロード数"
+    - "app store connect ダウンロード数 確認"
+    - "app store connect レビュー 通知"
+    - "app store connect 売上"
+    - "app store connect iphone ダウンロード数"
+    - "app store connect サブスク"
+    - "app store connect ウィジェット"
+last_updated: 2026-12-24
+---
+{%- include t.html -%}
+{%- assign app = site.apps | where: "slug", "appmeta-pulse" | first -%}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "{{ site.url }}/ja/alternatives/app-store-connect-app/#webpage",
+  "url": "{{ site.url }}/ja/alternatives/app-store-connect-app/",
+  "name": {{ page.seo.title | jsonify }},
+  "description": {{ page.seo.description | jsonify }},
+  "isPartOf": { "@id": "{{ site.url }}/ja/#website" },
+  "about": { "@id": "{{ site.url }}/#organization" },
+  "inLanguage": "ja",
+  "breadcrumb": {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Lagerland Apps", "item": "{{ site.url }}/ja/" },
+      { "@type": "ListItem", "position": 2, "name": "比較", "item": "{{ site.url }}/ja/alternatives/" },
+      { "@type": "ListItem", "position": 3, "name": "App Store Connectアプリとの比較", "item": "{{ site.url }}/ja/alternatives/app-store-connect-app/" }
+    ]
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "ja",
+  "mainEntity": [
+    { "@type": "Question", "name": "AppMeta PulseはApp Store Connectアプリの代わりになる？", "acceptedAnswer": { "@type": "Answer", "text": "多くの開発者にとっては、代わりになりません。AppleのApp Store Connectアプリは、アプリのステータスの確認と提出、TestFlight、レビューの返信、マーケティングアセット、通知といった管理のためのアプリです。AppMeta Pulseはお金まわりのダッシュボードで、全アプリの収益、売上、MRR、サブスクリプション、トライアル、ダウンロード数を表示し、App Store Connectで見られる約1年を過ぎた売上の履歴も残します。ビルド、価格、メタデータは操作できません。2つは併用できます。" } },
+    { "@type": "Question", "name": "App Store Connectアプリで売上やダウンロード数は見られる？", "acceptedAnswer": { "@type": "Answer", "text": "見られます。AppleはApp Store Connectアプリについて、iPhoneやiPadでアプリの売上やダウンロード数をモニターできると案内しています。サブスクリプションについては、Web版のApp Store Connectの「アナリティクス」に専用のダッシュボードがあります。AppMeta Pulseは、Appleの日次の売上レポートとサブスクリプションレポートを読み、収益または売上、MRR、アクティブなサブスクリプション、トライアルをアプリごとに表示します。ダウンロード数とインストール数の定義はこのページでは扱っていないので、AppleのApp Store Connectヘルプで確認してください。" } },
+    { "@type": "Question", "name": "AppMeta PulseにAPIキーが必要なのはなぜ？", "acceptedAnswer": { "@type": "Answer", "text": "AppMeta Pulseが第三者のアプリだからです。App Store ConnectはAppleが運営しているので、AppleのアプリにはApple Accountでサインインできます。第三者のアプリは、自分で作成したキーを使い、公式のApp Store Connect APIを通じて同じデータを取得します。AppMeta PulseにはAdmin権限のキーとベンダー番号が必要です。キーは追加したiPhoneのキーチェーンに保管され、同期されることはありません。リクエストはAppleのサーバーに直接送られます。" } },
+    { "@type": "Question", "name": "AppMeta Pulseでビルドの提出やTestFlightの管理はできる？", "acceptedAnswer": { "@type": "Answer", "text": "できません。AppMeta Pulseには、ビルド、審査への提出、TestFlight、価格、メタデータを操作する機能がありません。App Store Connectに送るのは、自分で書いたレビューの返信と、Appleがインプレッションのデータを用意するのに必要なアナリティクスレポートのリクエストだけです。リリースの作業には、AppleのApp Store ConnectアプリかWebサイトを使ってください。" } },
+    { "@type": "Question", "name": "審査状況や新しいレビューの通知を受け取るには？", "acceptedAnswer": { "@type": "Answer", "text": "AppleのApp Store Connectアプリを使います。アプリのステータスの変更、新しいレビュー、テスターからのフィードバック、特集への掲載が通知されます。AppMeta Pulseは通知を送りません。その代わり、収益、売上、MRR、トレンド、サブスクリプション、レビューを表示する12種類のウィジェットを、ホーム画面とロック画面に置けます。" } },
+    { "@type": "Question", "name": "App Store Connectアプリは無料？AppMeta Pulseの料金は？", "acceptedAnswer": { "@type": "Answer", "text": "AppleのApp Store Connectアプリは無料です。AppMeta Pulseもダウンロードは無料で、サンプルデータのデモを試せます。自分の数字を見る料金は、月額{P_MONTHLY@appmeta-pulse}か年額{P_YEARLY@appmeta-pulse}（どちらも{TRIAL@appmeta-pulse}から始まります）、買い切りなら{P_LIFETIME@appmeta-pulse}です。日本以外の国では、購入時にその国の通貨で表示されます。" } }
+  ]
+}
+</script>
+
+<section class="hero hero--home">
+  <div class="hero-left reveal">
+    <p class="overline">iPhoneで使うApp Store Connect・置き換えずに併用</p>
+    <h1 class="h1">App Store Connectの売上を<br><span class="gradient-text">どのアプリで見る？</span></h1>
+    <p class="lead">
+      AppleのApp Store Connectアプリは、App Storeを運営するApple自身が出している無料アプリです。審査状況の確認、TestFlightのテスターとビルドの管理、レビューへの返信ができ、変化があれば通知が届く、よくできた管理ツールです。AppMeta Pulseの役割はもっと狭く、販売中の全アプリの収益、サブスクリプション、レビューをAppleのレポートと同じ用語で表示し、App Store Connectで見られる約1年を過ぎた売上の履歴も残します。価格、ビルド、メタデータは変更できません。おそらく、Appleのアプリも入れたまま使うことになります。
+    </p>
+    <div class="actions">
+      <a class="btn btn-primary" href="{% include l.html url="/apps/appmeta-pulse/" %}"{% if l_en %} hreflang="en"{% endif %}>AppMeta Pulseを見る{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+      <a class="btn btn-secondary" href="#compare">表で比べる</a>
+    </div>
+  </div>
+</section>
+
+{% include quick-answer.html %}
+
+<section id="compare" class="section reveal">
+  <h2 class="h2">Appleのアプリの役割、AppMeta Pulseの役割</h2>
+  <p class="lead">重なるのは、売上の数字とレビューへの返信です。それ以外では、Appleのアプリがリリースの管理を、Pulseがレポートの表示を受け持ちます。</p>
+  <div class="grid grid-2 stagger">
+    <div class="card">
+      <div class="card-title">何のためのアプリか</div>
+      <div class="card-text"><strong>AppMeta Pulse：</strong>ダッシュボードです。Appleの日次の「売上とトレンド」レポート、サブスクリプションレポート、App Storeのインプレッション数とプロダクトページ閲覧数、カスタマーレビューを読み、取得した日のデータをすべてiPhoneに残します。App Store Connectに書き込むのは、自分で送るレビューの返信と、Appleがインプレッションのデータを用意するのに必要なアナリティクスレポートのリクエストだけです。<br><br><strong>App Store Connectアプリ：</strong>管理用のアプリです。App Storeの説明によると、アプリのステータスの確認と提出、TestFlightのテスターグループとビルドの管理、フィードバックの確認、売上とトレンド、評価とレビューの表示、新規公開や特集をアピールするマーケティングアセットの作成、通知ができます。<br><br>iPhoneからリリースの作業ができるのは、Appleのアプリです。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">料金とサインイン</div>
+      <div class="card-text"><strong>AppMeta Pulse：</strong>月額{P_MONTHLY@appmeta-pulse}か年額{P_YEARLY@appmeta-pulse}（どちらも{TRIAL@appmeta-pulse}付き）、買い切りなら{P_LIFETIME@appmeta-pulse}です。Admin権限のApp Store Connect APIキー、発行者IDとキーID、ベンダー番号を登録します。キーは、追加したiPhoneのキーチェーンに保管されます。<br><br><strong>App Store Connectアプリ：</strong>無料です。Apple AccountでサインインするのでAPIキーを作る必要がなく、チームのメンバーも自分のApp Store Connectの権限で使えます。<br><br>料金の安さと設定の早さではAppleのアプリが上で、この差は大きいです。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">売上とサブスクの数字</div>
+      <div class="card-text"><strong>AppMeta Pulse：</strong>収益と売上を「金額を表示」の設定で切り替え、アプリごとと全アプリの合計で表示します。サブスクリプションレポートからはMRR、アクティブなサブスクリプション、トライアル、解約率がわかります。ダウンロード数は返金分を差し引いた数です。直前の期間と比べられ、1年分のデータがたまれば前年とも比べられます。金額は欧州中央銀行（ECB）の月次レートで1つの通貨に換算した概算です。<br><br><strong>App Store Connectアプリ：</strong>主要な売上とトレンドを表示します。MRRなどのサブスクリプション指標は、App Storeの説明に記載がありません。Web版のApp Store Connectには、「アナリティクス」にサブスクリプションのダッシュボードがあります。<br><br>もとになるAppleのデータは同じで、1つの画面にどこまで並べるかが違います。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">通知とウィジェット</div>
+      <div class="card-text"><strong>AppMeta Pulse：</strong>通知はありません。代わりにホーム画面とロック画面の12種類のウィジェットがあり、収益、売上、MRR、トレンド、サブスクリプション、レビューを表示します。更新は日中が約1時間ごとで、同期のたびにも更新されます。<br><br><strong>App Store Connectアプリ：</strong>アプリのステータスの変更、新しいレビュー、テスターからのフィードバック、特集への掲載を通知します。<br><br>App Reviewの承認をすぐに知りたいなら、Appleのアプリが向いています。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">レビューへの返信</div>
+      <div class="card-text"><strong>AppMeta Pulse：</strong>カスタマーレビューを読み、翻訳し、1件ずつ、または最大25件まとめて返信できます。よく使う文面はテンプレートに保存できます。対応iPhoneとiOS 26でApple Intelligenceを使うと、デバイス上で書いた英語の下書きが2つ、返信の入力画面に出ます。<br><br><strong>App Store Connectアプリ：</strong>最新の評価とレビューを表示し、返信できます。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">対応デバイスとプライバシー</div>
+      <div class="card-text"><strong>AppMeta Pulse：</strong>iPhone（iOS 17以降）とMac（macOS 14以降）で使えます。広告、トラッキング、第三者の解析ツールはありません。AppMeta Pulseのサーバーもなく、リクエストはデバイスからAppleに直接送られます。<br><br><strong>App Store Connectアプリ：</strong>iPhoneとiPad（iOS 17、iPadOS 17以降）で使えます。「アプリのプライバシー」には、ユーザーに関連付けられるデータとして連絡先情報やIDなど、関連付けられないデータとして使用状況データや診断などが挙がっています。<br><br>App Store Connectのアカウントを運営しているのはAppleなので、Appleのアプリを使ってもデータを預ける相手は変わりません。Pulseは売上を読み取る第三者のアプリです。データの扱いは<a href="{% include l.html url="/apps/appmeta-pulse/privacy/" %}"{% if l_en %} hreflang="en"{% endif %}>プライバシーポリシー{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>で確認してください。</div>
+    </div>
+  </div>
+  <p class="testimonials-footnote" style="margin-top:var(--s-3);">App Store Connectアプリの日本での評価は5点満点中4.7（2,856件）です。価格と評価は日本のApp Storeの掲載内容です（2026年12月24日に確認）。価格と機能は変わることがあります。</p>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">App Store Connectアプリとの機能の比較</h2>
+  <p class="lead">App Storeの情報と、AppMeta Pulseのソースコードをもとに比べました。</p>
+  <div class="card" style="overflow-x:auto;padding:0;">
+    <table class="compare-matrix" style="width:100%;border-collapse:collapse;font-size:var(--text-sm);">
+      <thead>
+        <tr style="text-align:left;">
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">機能</th>
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">AppMeta Pulse</th>
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">App Store Connectアプリ</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>提供元</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Lagerland Apps（独立系スタジオ）</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Apple</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>料金</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">月額{P_MONTHLY@appmeta-pulse}か年額{P_YEARLY@appmeta-pulse}（どちらも{TRIAL@appmeta-pulse}付き）、買い切り{P_LIFETIME@appmeta-pulse}</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">無料</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>サインイン</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Admin権限のAPIキーとベンダー番号</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Apple Account</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>ステータスの確認と提出</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">非対応</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">対応</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>TestFlightのテスターとビルド</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">非対応</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">対応</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>売上とトレンド</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">日次の売上レポートから、収益または売上を表示</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">主要な数字を表示</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>レビュー返信</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">最大25件まとめて返信、デバイス上の下書き（任意）</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">対応</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>プッシュ通知</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">なし</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">ステータス、レビュー、テスターのフィードバック、特集</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>マーケティングアセット</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">非対応</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">対応</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>アカウントへの変更</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">レビューの返信とアナリティクスレポートのリクエストのみ</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">あり（管理ツール）</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>対応デバイス</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">iPhone、Mac</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">iPhone、iPad</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>プライバシー</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">広告、トラッキング、第三者の解析なし。独自のサーバーもなし</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">連絡先情報やIDなど、ユーザーに関連付けられるデータあり</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);"><strong>向いている用途</strong></td><td style="padding:var(--s-3) var(--s-4);">全アプリの収益、MRR、ダウンロード数、レビューの確認と、履歴の保存</td><td style="padding:var(--s-3) var(--s-4);">外出先でのリリース、テスター、レビューの管理</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">どちらを選ぶか、両方使うか</h2>
+  <div class="grid grid-2 stagger">
+    <div class="card">
+      <div class="card-title">AppMeta Pulseが合う人</div>
+      <ul class="bullets">
+        <li>App Store Connectを開くのは、リリース作業よりも昨日の売れ行きを見るため</li>
+        <li>サブスクを販売していて、MRR、アクティブなサブスクリプション、トライアルを1画面で見たい</li>
+        <li>App Store Connectで見られる約1年を過ぎても、売上の履歴を残したい</li>
+        <li>複数のアプリを出していて、アプリごとの収益も全体の収益も見たい</li>
+        <li>数字をホーム画面やロック画面のウィジェットで見たい</li>
+        <li>ビルド、価格、メタデータを変更する機能のないアプリがいい</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="card-title">App Store Connectアプリだけで足りる人</div>
+      <ul class="bullets">
+        <li>TestFlight、審査への提出、ステータスの確認をiPhoneでしたい</li>
+        <li>App Reviewの結果や新しいレビューは、プッシュ通知で知りたい</li>
+        <li>APIキーを作りたくない、または2つ目のアプリにお金をかけたくない</li>
+        <li>iPadアプリが必要</li>
+        <li>知りたいことは、Appleの売上とトレンドの画面で足りている</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+{% if app %}
+<section class="section reveal">
+  <h2 class="h2">AppMeta Pulseについて</h2>
+  <div class="grid grid-2 stagger">
+    {% include app-card.html app=app %}
+  </div>
+</section>
+{% endif %}
+
+<section id="faq" class="section reveal">
+  <div class="section-center"><p class="overline">よくある質問</p><h2 class="h2">FAQ</h2></div>
+  <div class="faq">
+    <details class="faq-item" open><summary>AppMeta PulseはApp Store Connectアプリの代わりになる？</summary><div class="faq-a">多くの開発者にとっては、代わりになりません。AppleのApp Store Connectアプリは、アプリのステータスの確認と提出、TestFlight、レビューの返信、マーケティングアセット、通知といった管理のためのアプリです。AppMeta Pulseはお金まわりのダッシュボードで、全アプリの収益、売上、MRR、サブスクリプション、トライアル、ダウンロード数を表示し、App Store Connectで見られる約1年を過ぎた売上の履歴も残します。ビルド、価格、メタデータは操作できません。2つは併用できます。</div></details>
+    <details class="faq-item"><summary>App Store Connectアプリで売上やダウンロード数は見られる？</summary><div class="faq-a">見られます。AppleはApp Store Connectアプリについて、iPhoneやiPadでアプリの売上やダウンロード数をモニターできると案内しています。サブスクリプションについては、Web版のApp Store Connectの「アナリティクス」に専用のダッシュボードがあります。AppMeta Pulseは、Appleの日次の売上レポートとサブスクリプションレポートを読み、収益または売上、MRR、アクティブなサブスクリプション、トライアルをアプリごとに表示します。ダウンロード数とインストール数の定義はこのページでは扱っていないので、AppleのApp Store Connectヘルプで確認してください。</div></details>
+    <details class="faq-item"><summary>AppMeta PulseにAPIキーが必要なのはなぜ？</summary><div class="faq-a">AppMeta Pulseが第三者のアプリだからです。App Store ConnectはAppleが運営しているので、AppleのアプリにはApple Accountでサインインできます。第三者のアプリは、自分で作成したキーを使い、公式のApp Store Connect APIを通じて同じデータを取得します。AppMeta PulseにはAdmin権限のキーとベンダー番号が必要です。キーは追加したiPhoneのキーチェーンに保管され、同期されることはありません。リクエストはAppleのサーバーに直接送られます。</div></details>
+    <details class="faq-item"><summary>AppMeta Pulseでビルドの提出やTestFlightの管理はできる？</summary><div class="faq-a">できません。AppMeta Pulseには、ビルド、審査への提出、TestFlight、価格、メタデータを操作する機能がありません。App Store Connectに送るのは、自分で書いたレビューの返信と、Appleがインプレッションのデータを用意するのに必要なアナリティクスレポートのリクエストだけです。リリースの作業には、AppleのApp Store ConnectアプリかWebサイトを使ってください。</div></details>
+    <details class="faq-item"><summary>審査状況や新しいレビューの通知を受け取るには？</summary><div class="faq-a">AppleのApp Store Connectアプリを使います。アプリのステータスの変更、新しいレビュー、テスターからのフィードバック、特集への掲載が通知されます。AppMeta Pulseは通知を送りません。その代わり、収益、売上、MRR、トレンド、サブスクリプション、レビューを表示する12種類のウィジェットを、ホーム画面とロック画面に置けます。</div></details>
+    <details class="faq-item"><summary>App Store Connectアプリは無料？AppMeta Pulseの料金は？</summary><div class="faq-a">AppleのApp Store Connectアプリは無料です。AppMeta Pulseもダウンロードは無料で、サンプルデータのデモを試せます。自分の数字を見る料金は、月額{P_MONTHLY@appmeta-pulse}か年額{P_YEARLY@appmeta-pulse}（どちらも{TRIAL@appmeta-pulse}から始まります）、買い切りなら{P_LIFETIME@appmeta-pulse}です。日本以外の国では、購入時にその国の通貨で表示されます。</div></details>
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">ほかの比較</h2>
+  <div class="grid grid-3 stagger">
+    <a class="card" href="/ja/alternatives/revenuecat/">
+      <div class="card-title">RevenueCatの使い方と、SDK不要で売上を見る方法</div>
+      <div class="card-text">購入の処理やペイウォールまで任せるならRevenueCat。アプリに何も追加せず、Appleのレポートで収益やMRRを見るならAppMeta Pulse。</div>
+    </a>
+    <a class="card" href="/ja/alternatives/app-store-connect-web/">
+      <div class="card-title">App Store Connectの使い方：Web版とMacアプリAppMeta</div>
+      <div class="card-text">AppMetaは、App Store Connectの掲載情報を、反映前に差分を見ながらMacで編集できるアプリです。たまに直すだけならWeb版で足ります。</div>
+    </a>
+    <a class="card" href="/ja/alternatives/picsew/">
+      <div class="card-title">Picsewの使い方と、ストア用スクショをMacで作るアプリ</div>
+      <div class="card-text">Macで3Dデバイスに画面をはめ込み、AI翻訳とApp Store Connectへのアップロードまで行うならMockly。長いスクショをつなげるならPicsew。</div>
+    </a>
+  </div>
+  <div class="actions" style="margin-top:var(--s-4);justify-content:center;">
+    <a class="btn btn-secondary" href="{% include l.html url="/alternatives/" %}"{% if l_en %} hreflang="en"{% endif %}>{{ t.alt_all_comparisons }}{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>
+
+<section class="cta-section reveal">
+  <p class="overline">試してみる</p>
+  <h2 class="h2">AppMeta Pulseを開く</h2>
+  <p class="lead">収益、MRR、サブスクリプション、レビューを見るApp Store Connect用のダッシュボードです。リリースに使っているアプリと並べて使えます。無料でダウンロードして、サンプルデータのデモを開けます。</p>
+  <div class="actions">
+    <a class="btn btn-primary" href="{% include l.html url="/apps/appmeta-pulse/" %}"{% if l_en %} hreflang="en"{% endif %}>AppMeta Pulseの詳細{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+    <a class="btn btn-secondary" href="{% include l.html url="/alternatives/revenuecat/" %}"{% if l_en %} hreflang="en"{% endif %}>RevenueCatとの比較{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>

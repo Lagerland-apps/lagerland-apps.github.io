@@ -9624,7 +9624,7 @@
      "q": "支払いをカレンダーで見られますか？"
     },
     {
-     "a": "いいえ。AllPaidで扱うのは、支払い、サブスク、契約の管理と支払いのリマインダーです。本格的な予算管理、収入の記録、取引の分類はできません。家計全体を管理したいなら、マネーフォワード ME、Moneytree、Zaimのほうが合っています。家計簿アプリとの違いは、<a href=\"/ja/guides/bill-tracker-without-bank-connection/\">銀行連携なしで支払いを管理するガイド</a>で説明しています。",
+     "a": "いいえ。AllPaidで扱うのは、支払い、サブスク、契約の管理と支払いのリマインダーです。本格的な予算管理、収入の記録、取引の分類はできません。家計全体を管理したいなら、マネーフォワード ME、Moneytree、Zaimのほうが合っています。家計簿アプリとの違いは、<a href=\"/ja/guides/bill-tracker-without-bank-connection/\">銀行連携なしで支払いを管理するガイド</a>で説明しています。<a href=\"/ja/alternatives/moneyforward-me/\">マネーフォワード ME</a>、<a href=\"/ja/alternatives/zaim/\">Zaim</a>、<a href=\"/ja/alternatives/moneytree/\">Moneytree</a>との個別の比較もあります。",
      "q": "AllPaidは家計簿アプリですか？"
     },
     {
@@ -9750,7 +9750,7 @@
      "q": "AppStats、App Sales、Appfiguresとはどう違いますか？"
     },
     {
-     "a": "Appleの<a href=\"https://apps.apple.com/jp/app/app-store-connect/id1234793120\" rel=\"noopener\">App Store Connectアプリ</a>は、アカウントを運用するためのアプリです。AppMeta Pulseは、ビジネスの動きを追うためのアプリです。App Store Connectで見られる約1年を過ぎても売上の履歴を残し、今年と前年を比べ、収益、サブスクリプション、ペースを12種類のウィジェットに表示し、レビューの返信をデバイス上で下書きします。価格、ビルド、メタデータは変更できません。App Store Connectに送るのは、自分で書いたレビューの返信と、Appleが必要とするアナリティクスレポートのリクエストだけです。機能ごとの違いは<a href=\"/alternatives/app-store-connect-app/\" hreflang=\"en\">詳しい比較</a>（英語）にまとめています。",
+     "a": "Appleの<a href=\"https://apps.apple.com/jp/app/app-store-connect/id1234793120\" rel=\"noopener\">App Store Connectアプリ</a>は、アカウントを運用するためのアプリです。AppMeta Pulseは、ビジネスの動きを追うためのアプリです。App Store Connectで見られる約1年を過ぎても売上の履歴を残し、今年と前年を比べ、収益、サブスクリプション、ペースを12種類のウィジェットに表示し、レビューの返信をデバイス上で下書きします。価格、ビルド、メタデータは変更できません。App Store Connectに送るのは、自分で書いたレビューの返信と、Appleが必要とするアナリティクスレポートのリクエストだけです。機能ごとの違いは<a href=\"/ja/alternatives/app-store-connect-app/\">詳しい比較</a>にまとめています。",
      "q": "Apple公式のApp Store Connectアプリとは何が違いますか？"
     },
     {
@@ -9977,7 +9977,7 @@
      "q": "Does It Fit?は無料ですか？"
     },
     {
-     "a": "測定値は推定値で、手早い確認に向いています。アプリにもそう表示されます。カメラの測定値には信頼度（高・中・低）と、暗い照明や光る表面など信頼度を下げた理由が表示され、保存前に数値を直せます。ぎりぎりのときはメジャーで確認してください。",
+     "a": "測定値は推定値で、手早い確認に向いています。アプリにもそう表示されます。カメラの測定値には信頼度（高・中・低）と、暗い照明や光る表面など信頼度を下げた理由が表示され、保存前に数値を直せます。ぎりぎりのときはメジャーで確認してください。iPhoneに入っている計測アプリとの違いは、<a href=\"/ja/alternatives/iphone-measure-app/\">Appleの「計測」との比較</a>にまとめています。",
      "q": "カメラで測ったデータはどのくらい正確ですか？"
     },
     {
@@ -10358,7 +10358,7 @@
      "q": "作業を自動化できますか？"
     },
     {
-     "a": "オンラインの変換サイトは、ファイルをサーバーにアップロードして処理し、結果を送り返します。MediaKitは同じ作業をiPhone、iPad、Macの上で行うので、契約書やスキャンした書類、家族の動画がデバイスの外に出ることはなく、アップロードを待つ時間もありません。6種類のファイルをアプリ1本で扱え、ツールを実行する前に予測サイズが表示され、結果を元のファイルと比較できます。",
+     "a": "オンラインの変換サイトは、ファイルをサーバーにアップロードして処理し、結果を送り返します。MediaKitは同じ作業をiPhone、iPad、Macの上で行うので、契約書やスキャンした書類、家族の動画がデバイスの外に出ることはなく、アップロードを待つ時間もありません。6種類のファイルをアプリ1本で扱え、ツールを実行する前に予測サイズが表示され、結果を元のファイルと比較できます。<a href=\"/ja/alternatives/ilovepdf/\">iLovePDF</a>と<a href=\"/ja/alternatives/smallpdf/\">Smallpdf</a>のほか、解凍アプリの<a href=\"/ja/alternatives/the-unarchiver/\">The Unarchiver</a>との比較もあります。",
      "q": "オンラインの変換サイトとは何が違いますか？"
     },
     {
@@ -10582,7 +10582,7 @@
      "q": "シークバーはどう使いますか？"
     },
     {
-     "a": "ページの中でOneHanderからアクセスできるHTML5の動画プレーヤーで使えます。サイト側の全画面ボタンを押しても、OneHanderのプレーヤーが開きます。DRMを使うプレーヤーや、動画の要素を隠しているプレーヤーは操作できません。サイトによっては動作が異なることがあります。サイト側のプレーヤーのほうが使いやすい場合は、「設定」で「動画をプレーヤーで開く」をオフにしてください。",
+     "a": "ページの中でOneHanderからアクセスできるHTML5の動画プレーヤーで使えます。サイト側の全画面ボタンを押しても、OneHanderのプレーヤーが開きます。DRMを使うプレーヤーや、動画の要素を隠しているプレーヤーは操作できません。サイトによっては動作が異なることがあります。サイト側のプレーヤーのほうが使いやすい場合は、「設定」で「動画をプレーヤーで開く」をオフにしてください。ふだん使いのブラウザとの違いは、<a href=\"/ja/alternatives/aloha-browser/\">Aloha Browser</a>、<a href=\"/ja/alternatives/sleipnir/\">Sleipnir</a>、<a href=\"/ja/alternatives/firefox-focus/\">Firefox Focus</a>、<a href=\"/ja/alternatives/duckduckgo/\">DuckDuckGo</a>との比較で説明しています。",
      "q": "どのウェブサイトでも使えますか？"
     },
     {
@@ -10772,7 +10772,7 @@
      "q": "税込（VAT込み）のレシートにも対応していますか？"
     },
     {
-     "a": "割り勘画面では、人数を2〜50人の間で設定します。スキャンしたレシートでは、テーブルにいる人を追加します。旅行やルームシェアでは、Pro+のスペースが全員の残高をiPhoneの中に記録します。グループの全員が自分のスマホから同じ台帳を見て書き込む必要があるなら、<a href=\"/alternatives/splitwise/\" hreflang=\"en\">Splitwise</a>（英語）や、旅行の台帳なら<a href=\"/alternatives/tricount/\" hreflang=\"en\">Tricount</a>（英語）のような、グループ向けのツールが合っています。",
+     "a": "割り勘画面では、人数を2〜50人の間で設定します。スキャンしたレシートでは、テーブルにいる人を追加します。旅行やルームシェアでは、Pro+のスペースが全員の残高をiPhoneの中に記録します。グループの全員が自分のスマホから同じ台帳を見て書き込む必要があるなら、<a href=\"/ja/alternatives/splitwise/\">Splitwise</a>や、旅行の台帳なら<a href=\"/ja/alternatives/tricount/\">Tricount</a>のような、グループ向けのツールが合っています。",
      "q": "何人まで割り勘できますか？"
     },
     {
@@ -10788,7 +10788,7 @@
      "q": "ウィジェットはありますか？"
     },
     {
-     "a": "<a href=\"/alternatives/splitwise/\" hreflang=\"en\">Splitwise</a>（英語）は、グループで共有する台帳のためのアプリです。ルームメイトとの支出、続いていく旅行の費用、何か月もかけてたまる貸し借りを、各自が自分のアカウントから記録し、残高を確認します。RightSplitは手元のiPhoneで使う計算ツールです。アカウントを作ったり友達を追加したりせずに、1枚のレシートをスキャンして分け、金額を送ります。旅行やルームシェアでは、Pro+のスペースがレシートと支出をまとめ、各自の残高を記録し、送金回数が最も少なくなる精算方法を計算します。スペースは自分のiPhoneの中だけにあり、同期はありません。ほかの人が見られるのは送った内容で、最新の残高を一緒に見ることはできません。<a href=\"/alternatives/splitwise/\" hreflang=\"en\">Splitwiseとの詳しい比較</a>（英語）のほか、<a href=\"/alternatives/tab/\" hreflang=\"en\">Tab</a>（英語）、<a href=\"/alternatives/tricount/\" hreflang=\"en\">Tricount</a>（英語）、<a href=\"/alternatives/settle-up/\" hreflang=\"en\">Settle Up</a>（英語）、<a href=\"/alternatives/venmo-split/\" hreflang=\"en\">Venmo Split</a>（英語）との比較もあります。日本のアプリも含めた比較は、<a href=\"/ja/guides/bill-splitting-apps/\">割り勘アプリのガイド</a>にあります。",
+     "a": "<a href=\"/ja/alternatives/splitwise/\">Splitwise</a>は、グループで共有する台帳のためのアプリです。ルームメイトとの支出、続いていく旅行の費用、何か月もかけてたまる貸し借りを、各自が自分のアカウントから記録し、残高を確認します。RightSplitは手元のiPhoneで使う計算ツールです。アカウントを作ったり友達を追加したりせずに、1枚のレシートをスキャンして分け、金額を送ります。旅行やルームシェアでは、Pro+のスペースがレシートと支出をまとめ、各自の残高を記録し、送金回数が最も少なくなる精算方法を計算します。スペースは自分のiPhoneの中だけにあり、同期はありません。ほかの人が見られるのは送った内容で、最新の残高を一緒に見ることはできません。<a href=\"/ja/alternatives/splitwise/\">Splitwiseとの詳しい比較</a>のほか、<a href=\"/alternatives/tab/\" hreflang=\"en\">Tab</a>（英語）、<a href=\"/ja/alternatives/tricount/\">Tricount</a>、<a href=\"/alternatives/settle-up/\" hreflang=\"en\">Settle Up</a>（英語）、<a href=\"/alternatives/venmo-split/\" hreflang=\"en\">Venmo Split</a>（英語）との比較もあります。日本のアプリも含めた比較は、<a href=\"/ja/guides/bill-splitting-apps/\">割り勘アプリのガイド</a>にあります。<a href=\"/ja/alternatives/walica/\">Walica</a>、<a href=\"/ja/alternatives/paypay-warikan/\">PayPayの割り勘</a>、<a href=\"/ja/alternatives/recopay/\">レコペイ</a>については、個別の比較ページもあります。",
      "q": "Splitwiseとはどう違いますか？"
     },
     {

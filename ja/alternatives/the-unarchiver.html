@@ -1,0 +1,203 @@
+---
+layout: default
+local_only: true
+permalink: /ja/alternatives/the-unarchiver/
+title: "The Unarchiverの使い方と展開できる形式"
+quick_answer: "The Unarchiverの使い方は、圧縮ファイルをこのアプリで開くだけです。Finderの「情報を見る」で、圧縮ファイルをいつもThe Unarchiverで開くように設定しておけば、次からはファイルを開くだけで展開できます。MacPawが提供するMac用の無料アプリで、RARや7-zipにも対応します。Macで展開するだけなら、The Unarchiverで足ります。iPhoneやiPadでも解凍したい人や、自分でZIPやTARを作りたい人には、当スタジオのMediaKitがあります。"
+seo:
+  title: "The Unarchiverの使い方｜MediaKit"
+  description: "The Unarchiverの使い方を、圧縮ファイルをいつもこのアプリで開く設定から解説します。展開できないときに確認する形式や、MediaKitとの違いもまとめました。"
+  keywords:
+    - "the unarchiver 使い方"
+    - "the unarchiver 安全性"
+    - "the unarchiver 展開 できない"
+    - "the unarchiver mac"
+    - "the unarchiver 無料"
+    - "the unarchiver 圧縮"
+    - "the unarchiver windows"
+last_updated: 2026-12-24
+---
+{%- include t.html -%}
+{%- assign app = site.apps | where: "slug", "mediakit" | first -%}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "{{ site.url }}/ja/alternatives/the-unarchiver/#webpage",
+  "url": "{{ site.url }}/ja/alternatives/the-unarchiver/",
+  "name": {{ page.seo.title | jsonify }},
+  "description": {{ page.seo.description | jsonify }},
+  "isPartOf": { "@id": "{{ site.url }}/ja/#website" },
+  "about": { "@id": "{{ site.url }}/#organization" },
+  "inLanguage": "ja",
+  "breadcrumb": {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Lagerland Apps", "item": "{{ site.url }}/ja/" },
+      { "@type": "ListItem", "position": 2, "name": "比較", "item": "{{ site.url }}/ja/alternatives/" },
+      { "@type": "ListItem", "position": 3, "name": "The Unarchiverとの比較", "item": "{{ site.url }}/ja/alternatives/the-unarchiver/" }
+    ]
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "ja",
+  "mainEntity": [
+    { "@type": "Question", "name": "The Unarchiverの使い方を教えてください。", "acceptedAnswer": { "@type": "Answer", "text": "Finderで圧縮ファイルを1つ選び、「ファイル」メニューから「情報を見る」を開きます。「このアプリケーションで開く」でThe Unarchiverを選び、「すべてを変更」をクリックします。次からは、同じ種類のファイルをダブルクリックするだけで展開できます。" } },
+    { "@type": "Question", "name": "The Unarchiverで展開できないのはなぜですか？", "acceptedAnswer": { "@type": "Answer", "text": "圧縮ファイルの形式や作り方が、対応の範囲外かもしれません。公式サイトの対応表では、ACEは古いファイルだけ、ARJは分割ファイルに非対応、StuffItは暗号化に非対応、StuffIt Xは一部だけの対応です。.001や.002に分かれたファイルは、単純に分割したものなら結合して開けます。" } },
+    { "@type": "Question", "name": "The Unarchiverの安全性はどうですか？", "acceptedAnswer": { "@type": "Answer", "text": "プライバシー欄によると、収集する場合があるのは利用者に関連付けないクラッシュデータです。この内容は開発元のMacPawが記入したもので、Appleは検証していません。アプリはApp Storeと公式サイトから入手できます。" } },
+    { "@type": "Question", "name": "The UnarchiverはWindowsでも使えますか？", "acceptedAnswer": { "@type": "Answer", "text": "いいえ、Mac用のアプリです。ほかのOS向けには、開発元がコマンドラインツールを用意しています。MediaKitもiPhone、iPad、Mac用で、Windowsでは動きません。" } },
+    { "@type": "Question", "name": "iPhoneでRARを解凍できますか？", "acceptedAnswer": { "@type": "Answer", "text": "MediaKitなら、RAR4とRAR5を解凍できます。暗号化されたRARには対応していません。最初の3日間を過ぎると、解凍にはProが必要です。iPhoneで7-zipも解凍したいときは、iZipとの比較も参考にしてください。" } }
+  ]
+}
+</script>
+
+<section class="hero hero--home">
+  <div class="hero-left reveal">
+    <p class="overline">Mac用の無料展開アプリ・設定・対応形式</p>
+    <h1 class="h1">The Unarchiverの<br><span class="gradient-text">使い方と対応形式</span></h1>
+    <p class="lead">届いた.rarや.7zをMacで展開できる無料アプリが、The Unarchiverです。一度設定しておけば、あとはファイルを開くだけで済みます。設定の手順と対応形式をまとめ、iPhoneでも解凍できる当スタジオのMediaKitと比べました。</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="{% include l.html url="/apps/mediakit/" %}"{% if l_en %} hreflang="en"{% endif %}>MediaKitを見る{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+      <a class="btn btn-secondary" href="#compare">違いを見る</a>
+    </div>
+  </div>
+</section>
+
+{% include quick-answer.html %}
+
+<section id="compare" class="section reveal">
+  <h2 class="h2">展開専用か、ファイル全般か</h2>
+  <p class="lead">The Unarchiverは圧縮ファイルの展開に絞ったアプリで、MediaKitは動画やPDFも扱うツール集です。</p>
+  <div class="grid grid-2 stagger">
+    <div class="card">
+      <div class="card-title">対応機種</div>
+      <div class="card-text"><strong>MediaKit：</strong>iOS 18以降のiPhone、iPadOS 18以降のiPad、macOS 14.6以降のMacで使えます。<br><br><strong>The Unarchiver：</strong>macOS 10.13以降のMac用です。iPhoneとiPadには、The Unarchiverをもとにした別のアプリ「Archives」があります。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">開ける形式</div>
+      <div class="card-text"><strong>MediaKit：</strong>ZIP、TAR、TAR.GZ、GZIP、XZ、BZIP2、RAR4、RAR5を解凍できます。7-zipやLZHには対応していません。<br><br><strong>The Unarchiver：</strong>ZIP、RAR、7-zip、TARに加え、LZHやStuffItなどの古い形式、ISOなどのディスクイメージも展開できます。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">暗号化されたRAR</div>
+      <div class="card-text"><strong>MediaKit：</strong>暗号化されたRARは解凍できません。<br><br><strong>The Unarchiver：</strong>暗号化されたRARも、分割されたRARも展開できます。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">中身とファイル名</div>
+      <div class="card-text"><strong>MediaKit：</strong>解凍する前に、アーカイブの中身を確認できます。<br><br><strong>The Unarchiver：</strong>ファイル名の文字コードを判別するので、海外から届いたファイルも文字化けを防いで展開できます。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">アーカイブの作成</div>
+      <div class="card-text"><strong>MediaKit：</strong>ZIP、TAR、TAR.GZ、GZIP、XZ、BZIP2を作成できます。RARは作成できません。<br><br><strong>The Unarchiver：</strong>圧縮ファイルを展開するためのアプリです。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">料金</div>
+      <div class="card-text"><strong>MediaKit：</strong>解凍と作成は、最初の3日間は支払いなしで使えます。その後はPro（月額{P_MONTHLY@mediakit}、年額{P_YEARLY@mediakit}、または買い切り{P_LIFETIME@mediakit}）が必要です。<br><br><strong>The Unarchiver：</strong>無料です。公式サイトによると、追加機能のアプリ内購入もありません。</div>
+    </div>
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">機能の早見表</h2>
+  <p class="lead">Macで展開するだけか、iPhoneでの解凍や圧縮もするかで選べます。</p>
+  <div class="card" style="overflow-x:auto;padding:0;">
+    <table class="compare-matrix" style="width:100%;border-collapse:collapse;font-size:var(--text-sm);">
+      <thead>
+        <tr style="text-align:left;">
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">項目</th>
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">MediaKit</th>
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">The Unarchiver</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>解凍の料金</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">3日間は無料、その後はPro</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">無料</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>iPhone・iPad</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">対応</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">別のアプリ「Archives」</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>7-zipとLZHの展開</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">非対応</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">対応</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>暗号化されたRAR</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">非対応</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">対応</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>ZIPの作成</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">対応</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">展開専用</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>必要なmacOS</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">macOS 14.6以降</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">macOS 10.13以降</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>日本語</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">対応</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">対応</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);"><strong>向いている人</strong></td><td style="padding:var(--s-3) var(--s-4);">iPhoneでも解凍したい</td><td style="padding:var(--s-3) var(--s-4);">Macで無料で展開したい</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="testimonials-footnote" style="margin-top:var(--s-3);">価格と対応機種は日本のApp Store、対応形式はApp Storeと開発元の公式サイトによります（2026年12月24日に確認）。価格と機能は変わることがあります。</p>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">使う場面で決める</h2>
+  <div class="grid grid-2 stagger">
+    <div class="card">
+      <div class="card-title">MediaKitが向いている人</div>
+      <ul class="bullets">
+        <li>iPhoneやiPadでもRARを解凍したい</li>
+        <li>自分でZIPやTAR.GZを作りたい</li>
+        <li>解凍した動画や画像を、同じアプリで小さくしたい</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="card-title">The Unarchiverが向いている人</div>
+      <ul class="bullets">
+        <li>Macで圧縮ファイルを無料で展開したい</li>
+        <li>7-zipやLZH、古い形式を開きたい</li>
+        <li>暗号化されたRARを受け取ることがある</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+{% if app %}
+<section class="section reveal">
+  <h2 class="h2">MediaKitについて</h2>
+  <div class="grid grid-2 stagger">
+    {% include app-card.html app=app %}
+  </div>
+</section>
+{% endif %}
+
+<section id="faq" class="section reveal">
+  <div class="section-center"><p class="overline">質問</p><h2 class="h2">よくある質問</h2></div>
+  <div class="faq">
+    <details class="faq-item" open><summary>The Unarchiverの使い方を教えてください。</summary><div class="faq-a">Finderで圧縮ファイルを1つ選び、「ファイル」メニューから「情報を見る」を開きます。「このアプリケーションで開く」でThe Unarchiverを選び、「すべてを変更」をクリックします。次からは、同じ種類のファイルをダブルクリックするだけで展開できます。</div></details>
+    <details class="faq-item"><summary>The Unarchiverで展開できないのはなぜですか？</summary><div class="faq-a">圧縮ファイルの形式や作り方が、対応の範囲外かもしれません。公式サイトの対応表では、ACEは古いファイルだけ、ARJは分割ファイルに非対応、StuffItは暗号化に非対応、StuffIt Xは一部だけの対応です。.001や.002に分かれたファイルは、単純に分割したものなら結合して開けます。</div></details>
+    <details class="faq-item"><summary>The Unarchiverの安全性はどうですか？</summary><div class="faq-a">プライバシー欄によると、収集する場合があるのは利用者に関連付けないクラッシュデータです。この内容は開発元のMacPawが記入したもので、Appleは検証していません。アプリはApp Storeと公式サイトから入手できます。</div></details>
+    <details class="faq-item"><summary>The UnarchiverはWindowsでも使えますか？</summary><div class="faq-a">いいえ、Mac用のアプリです。ほかのOS向けには、開発元がコマンドラインツールを用意しています。MediaKitもiPhone、iPad、Mac用で、Windowsでは動きません。</div></details>
+    <details class="faq-item"><summary>iPhoneでRARを解凍できますか？</summary><div class="faq-a"><a href="{% include l.html url="/apps/mediakit/" %}"{% if l_en %} hreflang="en"{% endif %}>MediaKit{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>なら、RAR4とRAR5を解凍できます。暗号化されたRARには対応していません。最初の3日間を過ぎると、解凍にはProが必要です。iPhoneで7-zipも解凍したいときは、<a href="{% include l.html url="/alternatives/izip/" %}"{% if l_en %} hreflang="en"{% endif %}>iZipとの比較{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>も参考にしてください。</div></details>
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">ほかのファイルツールとの比較</h2>
+  <p class="lead">ファイルの変換や圧縮に使うアプリも比べています。</p>
+  <div class="grid grid-3 stagger">
+    <a class="card" href="/ja/alternatives/handbrake/">
+      <div class="card-title">HandBrakeの代わりになるアプリ</div>
+      <div class="card-text">MediaKitは少ない手順で動画を目標サイズに圧縮できます。エンコードを細かく調整するときやWindowsで使うときは、HandBrakeが向いています。</div>
+    </a>
+    <a class="card" href="/ja/alternatives/pdf-expert/">
+      <div class="card-title">PDF Expertの料金と買い切り、代わりのアプリ</div>
+      <div class="card-text">MediaKitはPDFの圧縮や結合、墨消し、OCRをデバイス上で処理し、買い切り（{P_LIFETIME@mediakit}）も選べます。本格的な編集にはPDF Expertが向いています。</div>
+    </a>
+    <a class="card" href="/ja/alternatives/documents-by-readdle/">
+      <div class="card-title">Documents by Readdleの使い方と併用アプリ</div>
+      <div class="card-text">Documentsは整理と閲覧、MediaKitは変換と圧縮のアプリです。ファイルの管理が目的ならDocumentsで足ります。</div>
+    </a>
+  </div>
+  <div class="actions" style="margin-top:var(--s-4);justify-content:center;">
+    <a class="btn btn-secondary" href="{% include l.html url="/alternatives/" %}"{% if l_en %} hreflang="en"{% endif %}>{{ t.alt_all_comparisons }}{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>
+
+<section class="cta-section reveal">
+  <p class="overline">使ってみる</p>
+  <h2 class="h2">iPhoneでも解凍と圧縮を</h2>
+  <p class="lead">最初の3日間は、解凍を含む全ツールを1ファイルずつ試せます。</p>
+  <div class="actions">
+    <a class="btn btn-primary" href="{% include l.html url="/apps/mediakit/" %}"{% if l_en %} hreflang="en"{% endif %}>MediaKitを詳しく見る{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>
