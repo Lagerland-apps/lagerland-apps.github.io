@@ -13,7 +13,7 @@ Pages are written from the ENGLISH pages, never from another translation.
 | Tier 1 pages | written (Sonnet, one writer per app page) and reviewed by separate agents on another model 2026-12-24, no native review yet: home, apps hub, 26 app pages (Goful unlisted), 26 support pages, 26 privacy policies + Clippet terms, about, support hub, transparency (+ `_data/i18n_transparency/ja.yml`), llms.txt, llms-full.txt, 26 OG cards. Home, hub, about and every app page had a blind back-translation check |
 | Tier 2 pages | written (Sonnet, one writer per page) and reviewed by five separate agents on another model 2026-12-24, no native review yet: 6 guides, 5 local-only guides (iphone-screen-time-limits, shift-calendar-apps, iphone-countdown-widget, one-time-purchase-iphone-apps, bill-splitting-apps), 5 audience pages (for/indie-ios-developers included: Japan is the only language that has it), both hubs, 16 llms.txt lines. Tier 2 complete |
 | Tier 3 pages | written (Sonnet, three to five pages per writer) and reviewed by separate agents on another model 2026-12-24, no native review yet: hub and 151 comparisons in batches 1 to 4 (22, 27, 41, 61), incl. 71 Japan-only: shoko, minna-no-tsumeshogi, hyakutan-shogi, kento-shogi, kifumi-ai, duolingo-chess, minna-no-chess, age-of-history, stresswatch, sleep-cycle, jukusui-alarm, sleep-meister, stress-scan, otterlife, ringconn, supershift, nasukare, shift-work-calendar, shifter, kintore-memo, burnfit, gymwork, nike-training-club, smayame, blockin, sutarokku, shuchu, appblock, oazuke, todoist, ticktick, structured, microsoft-to-do, google-tasks, tiimo, lifebear, jorte, keizoku-suru-gijutsu, minchalle, my-routine, thedaybefore, ato-nannichi, koishite, cajico, petnote-plus, pet-techo, dokonoko, ilovepdf, smallpdf, kantan-douga-asshuku, the-unarchiver, clipy, copipe-cho, clibor, aloha-browser, sleipnir, firefox-focus, duckduckgo, moneyforward-me, zaim, moneytree, walica, paypay-warikan, recopay, iphone-measure-app, madori-touch, magicplan, block-blast, mainichi-noutore, peak, lumosity. Tier 3 complete; what was left out and why: see the research file |
-| Tier 4 pages | written (Sonnet, two to five posts per writer) and reviewed by separate agents on another model, 2026-12-24, no native review yet: journal hub and 91 posts in batches 1 to 6 (15, 22, 12, 12, 16, 14), 76 of them Japan-only. More batches follow |
+| Tier 4 pages | written (Sonnet, two to five posts per writer) and reviewed by separate agents on another model, 2026-12-24, no native review yet: journal hub and 106 posts in batches 1 to 7 (15, 22, 12, 12, 16, 14, 15), 89 of them Japan-only. More batches follow |
 | Live | yes, `live: true` since 2026-12-24 (Tier 1; 81 indexable URLs, 99 with Tier 2, Goful's 3 pages unlisted) |
 | Native review | none (NATIVE REVIEWER: none). Every page is logged as "no native review yet" |
 | Build time | 219 s for the full site before Japanese (2026-12-24) |
@@ -470,6 +470,21 @@ Queries that moved to a post: `夜勤明け 過ごし方` (from for/shift-worker
 | journal/splitting-a-nomikai-bill-by-share* | RightSplit | `割り勘 傾斜` | `割り勘 傾斜 計算`, `割り勘 傾斜 エクセル`, `割り勘 飲まない人` |
 | journal/sharing-living-costs-as-a-couple* | RightSplit | `同棲 生活費` | `同棲 生活費 平均`, `同棲 生活費 分担方法`, `同棲 生活費 折半 おかしい` |
 | journal/splitting-trip-costs* | RightSplit | `旅行 割り勘` | `旅行 割り勘 計算`, `旅行 割り勘 モヤモヤ`, `ガソリン代 割り勘` |
+| journal/what-an-iphone-app-can-actually-block | EarnLock | `iphone アプリ 制限` | `iphone アプリ 制限 解除`, `iphone アプリ 制限 パスワード`, `iphone アプリ 制限 時間帯` |
+| journal/average-screen-time* | EarnLock | `スクリーンタイム 平均` | `スクリーンタイム 平均 大学生`, `スクリーンタイム 平均 30代`, `スクリーンタイム 平均時間` |
+| journal/screen-time-not-working* | EarnLock | `スクリーンタイム できない` | `スクリーンタイム 解除できない`, `スクリーンタイム パスコード 忘れた`, `スクリーンタイム 子供 反映されない` |
+| journal/phone-before-bed* | EarnLock | `寝る前 スマホ` | `寝る前 スマホ 何時間前`, `寝る前 スマホ 何分前`, `寝る前 スマホ 影響 厚生労働省` |
+| journal/digital-detox* | EarnLock | `デジタルデトックス やり方` | `デジタルデトックス`, `デジタルデトックス 効果`, `デジタルデトックス やり方 1日` |
+| journal/dopamine-detox* | EarnLock | `ドーパミンデトックス` | `ドーパミンデトックスとは`, `ドーパミンデトックス やり方`, `ドーパミンデトックス 方法` |
+| journal/short-videos-and-the-brain* | EarnLock | `ショート動画 脳` | `ショート動画 脳に悪い`, `ショート動画 脳への影響`, `ショート動画 脳への影響 論文` |
+| journal/youtube-tiktok-instagram-time-limits* | EarnLock | `youtube 時間制限` | `youtube 時間制限 解除`, `youtube 時間制限 子供`, `tiktok 時間制限` |
+| journal/resolutions-and-the-fitness-app-trap | Taskful Day | `新年の抱負` | `新年の抱負 例`, `新年の抱負 例文 健康`, `新年の抱負 一言` |
+| journal/eisenhower-matrix* | Taskful Day | `アイゼンハワーマトリクス` | `アイゼンハワーマトリクス 由来`, `アイゼンハワーマトリクス 7つの習慣`, `アイゼンハワーマトリクス 例` |
+| journal/how-long-to-form-a-habit* | Taskful Day | `習慣化 何日` | `習慣化 何日かかる`, `習慣化 21日`, `習慣化 66日` |
+| journal/how-to-make-a-to-do-list* | Taskful Day | `todoリスト 作り方` | `todoリスト 作り方 コツ`, `todoリスト 作り方 手書き`, `todoリスト 作り方 エクセル` |
+| journal/time-blocking* | Taskful Day | `タイムブロッキング` | `タイムブロッキングとは`, `タイムブロッキング やり方`, `タイムブロッキング 手帳` |
+| journal/how-to-stop-procrastinating* | Taskful Day | `先延ばし 癖` | `先延ばし癖 治し方`, `先延ばし癖 原因`, `先延ばし 改善` |
+| journal/how-to-plan-your-day* | Taskful Day | `スケジュール 立て方` | `スケジュール 立て方 1日`, `スケジュール 立て方 コツ`, `スケジュール 立て方 仕事` |
 
 ## Content that needs care in Japan
 

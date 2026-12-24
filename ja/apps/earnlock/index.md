@@ -245,7 +245,7 @@ faq:
     a: "はい。アプリの画面は日本語に対応しています。全部で33言語に対応しています。"
 
 related_journal:
-  anchor: "iPhoneのアプリが実際にブロックできるもの、できないもの"
+  anchor: "iPhoneのアプリ制限で止められるものと、仕組み上止められないもの"
 
 enrichment:
   use_cases:
