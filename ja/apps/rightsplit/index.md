@@ -17,7 +17,6 @@ seo:
   keywords:
     - 割り勘 アプリ
     - 割り勘 レシート
-    - 旅行 割り勘 アプリ
     - 割り勘 計算
     - 飲み会 割り勘
     - 割り勘 アプリ 傾斜
@@ -259,7 +258,7 @@ faq:
   - q: "ウィジェットはありますか？"
     a: "はい。18種類あり、12種類は無料です。「ポケット割り勘」はホーム画面に置くテンキーで、アプリを開かずに割り勘を計算できます。ほかに、前回の割り勘、最近の割り勘、割り勘の統計を表示するウィジェットがあります。Pro+の「精算」と「支払い待ち」には、まだ払っていない人が表示され、ウィジェットから支払い済みにできます。「支払う」ウィジェット（Pay-Meカード）もPro+の機能で、「ウィジェットに表示」をオンにするまでは表示されません。"
   - q: "Splitwiseとはどう違いますか？"
-    a: "<a href=\"/alternatives/splitwise/\" hreflang=\"en\">Splitwise</a>（英語）は、グループで共有する台帳のためのアプリです。ルームメイトとの支出、続いていく旅行の費用、何か月もかけてたまる貸し借りを、各自が自分のアカウントから記録し、残高を確認します。RightSplitは手元のiPhoneで使う計算ツールです。アカウントを作ったり友達を追加したりせずに、1枚のレシートをスキャンして分け、金額を送ります。旅行やルームシェアでは、Pro+のスペースがレシートと支出をまとめ、各自の残高を記録し、送金回数が最も少なくなる精算方法を計算します。スペースは自分のiPhoneの中だけにあり、同期はありません。ほかの人が見られるのは送った内容で、最新の残高を一緒に見ることはできません。<a href=\"/alternatives/splitwise/\" hreflang=\"en\">Splitwiseとの詳しい比較</a>（英語）のほか、<a href=\"/alternatives/tab/\" hreflang=\"en\">Tab</a>（英語）、<a href=\"/alternatives/tricount/\" hreflang=\"en\">Tricount</a>（英語）、<a href=\"/alternatives/settle-up/\" hreflang=\"en\">Settle Up</a>（英語）、<a href=\"/alternatives/venmo-split/\" hreflang=\"en\">Venmo Split</a>（英語）との比較もあります。"
+    a: "<a href=\"/alternatives/splitwise/\" hreflang=\"en\">Splitwise</a>（英語）は、グループで共有する台帳のためのアプリです。ルームメイトとの支出、続いていく旅行の費用、何か月もかけてたまる貸し借りを、各自が自分のアカウントから記録し、残高を確認します。RightSplitは手元のiPhoneで使う計算ツールです。アカウントを作ったり友達を追加したりせずに、1枚のレシートをスキャンして分け、金額を送ります。旅行やルームシェアでは、Pro+のスペースがレシートと支出をまとめ、各自の残高を記録し、送金回数が最も少なくなる精算方法を計算します。スペースは自分のiPhoneの中だけにあり、同期はありません。ほかの人が見られるのは送った内容で、最新の残高を一緒に見ることはできません。<a href=\"/alternatives/splitwise/\" hreflang=\"en\">Splitwiseとの詳しい比較</a>（英語）のほか、<a href=\"/alternatives/tab/\" hreflang=\"en\">Tab</a>（英語）、<a href=\"/alternatives/tricount/\" hreflang=\"en\">Tricount</a>（英語）、<a href=\"/alternatives/settle-up/\" hreflang=\"en\">Settle Up</a>（英語）、<a href=\"/alternatives/venmo-split/\" hreflang=\"en\">Venmo Split</a>（英語）との比較もあります。日本のアプリも含めた比較は、<a href=\"/ja/guides/bill-splitting-apps/\">割り勘アプリのガイド</a>にあります。"
   - q: "日本語に対応していますか？"
     a: "はい。アプリの画面は日本語に対応しています。ウィジェットも日本語で表示されますが、Siriのフレーズは英語のみです。日本のApp Storeでの名前は「RightSplit: レシート割り勘・チップ計算」です。"
 

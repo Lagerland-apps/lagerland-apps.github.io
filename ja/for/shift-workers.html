@@ -1,0 +1,149 @@
+---
+layout: default
+ref: /for/shift-workers/
+permalink: /ja/for/shift-workers/
+translated_from: 2026-12-23
+title: "夜勤の過ごし方を支える、シフト勤務向けiPhoneアプリ"
+quick_answer: "夜勤や交代勤務の過ごし方をiPhoneで整えたい人は、まず当スタジオのAfterShiftから始めてください。勤務が終わってから次の勤務が始まるまでの睡眠を仮眠も含めて測り、繰り返しのシフト周期から8週間先までのシフト表を埋め、カフェインカットオフと仮眠の通知を次のシフトに合わせます。必要に応じて、Appleのヘルスケアの睡眠、心拍変動（HRV）、安静時心拍数から毎日のレディネスを出すObserva、終わらなかったタスクを繰り越すデイリープランナーのTaskful Day、銀行のログインなしで支払いの期日を知らせるAllPaidも加えられます。4本ともアカウントは不要で、データがLagerland Appsに送られることはありません。"
+seo:
+  title: "夜勤の過ごし方を支えるiPhoneアプリ4本"
+  description: "夜勤の過ごし方を支えるiPhoneアプリ4本。看護、救急、介護、工場などで夜勤や交代勤務をする人が、睡眠を勤務から次の勤務まで通して測り、毎日のレディネスも確認できます。アカウントは不要です。"
+  keywords:
+    - 夜勤 過ごし方
+    - 夜勤明け 過ごし方
+    - 夜勤 睡眠 コツ
+    - 夜勤 生活リズム
+    - 交代勤務 睡眠
+    - 夜勤 過ごし方 看護師
+    - 夜勤 過ごし方 工場
+last_updated: 2026-12-24
+---
+{%- include t.html -%}
+{%- assign shift_apps_slugs = "aftershift,observa,taskful-day,allpaid" | split: "," -%}
+{%- assign shift_apps = '' | split: '' -%}
+{%- for slug in shift_apps_slugs -%}
+  {%- assign match = site.apps | where: "slug", slug | first -%}
+  {%- if match and match.status == "live" -%}{%- assign shift_apps = shift_apps | push: match -%}{%- endif -%}
+{%- endfor -%}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "{{ site.url }}/ja/for/shift-workers/#webpage",
+  "url": "{{ site.url }}/ja/for/shift-workers/",
+  "name": {{ page.seo.title | jsonify }},
+  "description": {{ page.seo.description | jsonify }},
+  "isPartOf": { "@id": "{{ site.url }}/ja/#website" },
+  "about": { "@id": "{{ site.url }}/#organization" },
+  "inLanguage": "ja",
+  "datePublished": "2026-12-24",
+  "dateModified": "{{ page.last_updated | date: '%Y-%m-%d' }}",
+  "audience": {
+    "@type": "PeopleAudience",
+    "audienceType": "看護師、介護職員、救急隊員、消防士、工場で働く人など、夜勤や交代勤務のある人"
+  },
+  "breadcrumb": {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Lagerland Apps", "item": "{{ site.url }}/ja/" },
+      { "@type": "ListItem", "position": 2, "name": "シフト勤務の人向け", "item": "{{ site.url }}/ja/for/shift-workers/" }
+    ]
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "ja",
+  "mainEntity": [
+    { "@type": "Question", "name": "シフト勤務に合うiPhoneの睡眠アプリはどれですか？", "acceptedAnswer": { "@type": "Answer", "text": "当スタジオがそのために作ったのがAfterShiftです。多くの睡眠記録アプリは1日を午前0時から午前0時までで数えるため、夜勤の人の睡眠は2つに分かれてしまいます。AfterShiftは勤務の終わりから次の勤務の始まりまで通して睡眠を測り、仮眠もその分に数え、カフェインカットオフと仮眠の通知を次のシフトに合わせます。シフト表、睡眠の読み込み、通知は無料です。AfterShiftの準備度、睡眠スコア、シフト回復スコア、トレンドはAfterShift Premiumの機能です。" } },
+    { "@type": "Question", "name": "夜勤のある看護師が、回復の状態を記録するにはどうすればいいですか？", "acceptedAnswer": { "@type": "Answer", "text": "シフト表はAfterShiftに登録し、睡眠は仮眠も含めてAppleのヘルスケアから読み込みます。カフェインと追加の仮眠もAfterShiftに記録します。毎日の体の状態も知りたい場合は、Observaを加えます。睡眠、HRV（SDNN）、安静時心拍数、トレーニング負荷を自分のベースラインと比べてレディネスを算出し、数値を動かした要因は「このスコアの理由」で確認できます。Apple Watchか、睡眠をAppleのヘルスケアに保存する睡眠アプリが必要です。" } },
+    { "@type": "Question", "name": "無料で使えますか？", "acceptedAnswer": { "@type": "Answer", "text": "4本とも無料でダウンロードでき、それぞれにずっと使える無料版があります。AfterShiftはシフト表、睡眠の読み込み、シフトに合わせた通知が無料で、回復のスコアとトレンドはPremiumで加わります。Observaは毎日のレディネス、睡眠スコア、ストレスの状態が無料で、長期の傾向、機能年齢、ECG履歴、トレーニング分析はプレミアムで加わります。Taskful Dayの無料版で作成できるタスクは合計50件まで、AllPaidは支払い3件まで無料です。4本ともアカウントは不要です。" } },
+    { "@type": "Question", "name": "シフトのパターンが変わっても使えますか？", "acceptedAnswer": { "@type": "Answer", "text": "はい。AfterShiftでは、4勤4休やパナマ（2-2-3）など7つの周期から選ぶか、最長12週間の独自の周期を組むと、8週間先までのシフト表が埋まります。シフトの種類と休みの日には自分で名前を付けられるので、長時間の日勤、夜勤、オンコールのどれも登録できます。シフトが変わったら、長押しで延長、移動、入れ替えができます。Taskful Dayは1日ずつ計画するアプリで、終わらなかったタスクは次にアプリを開いたときに今日へ移ります。" } },
+    { "@type": "Question", "name": "Apple Watchと連携できますか？", "acceptedAnswer": { "@type": "Answer", "text": "ObservaとAfterShiftはどちらもAppleのヘルスケアを読み取るので、Apple Watchがそこに記録したデータは、追加のペアリングなしで届きます。AfterShiftが読み取るのは睡眠です。Observaは睡眠、心拍数、HRV、ワークアウトを読み取り、レディネスとトレーニング判断を表示する専用のApple Watchアプリもあります。AfterShiftのWatchアプリには、これからのシフトと、手首への静かなタップで起こす仮眠タイマーがあります。Taskful Dayには、iPhoneアプリと組み合わせて使うWatchアプリがあります。AllPaidにApple Watchアプリはありません。" } },
+    { "@type": "Question", "name": "日本語に対応していますか？", "acceptedAnswer": { "@type": "Answer", "text": "はい。4本ともアプリの画面は日本語に対応しています。ただしTaskful Dayで、入力した文章から日付や時刻を読み取る機能は日本語に対応していません。" } }
+  ]
+}
+</script>
+
+<section class="hero hero--home">
+  <div class="hero-left reveal">
+    <p class="overline">看護・介護・救急・消防・工場の交代勤務</p>
+    <h1 class="h1">夜勤の過ごし方を支える、<br><span class="gradient-text">シフト勤務向けiPhoneアプリ。</span></h1>
+    <p class="lead">多くの睡眠アプリは、9時から5時の生活を基準にしています。交代勤務や夜勤の人、分けて眠る人にとっては、睡眠を数える区切りがずれ、目標もその週の生活に合いません。AfterShiftの出発点はシフト表です。ほかの3本が、そのまわりを補います。</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="#stack">4本のアプリを見る</a>
+      <a class="btn btn-secondary" href="#faq">よくある質問</a>
+    </div>
+  </div>
+</section>
+
+{% include quick-answer.html %}
+
+<section class="section reveal">
+  <h2 class="h2">多くの睡眠アプリがシフト勤務に合わない理由</h2>
+  <p class="lead">睡眠は1日1回、夜にまとめて取るものと想定し、午前0時から午前0時までで数えるからです。実際には、夜勤の前に仮眠を取り、夜勤明けは2回に分けて眠り、「1日」は前の勤務が終わった時点で始まります。9時から5時を前提にした記録アプリは、この睡眠を2つの日付に分けるので、よく眠れた1回の睡眠が短い2晩に見えることがあります。</p>
+  <p class="lead">AfterShiftは、勤務と勤務の間を一区切りとして測ります。ほかの3本は、勤務時間がずれると後回しになりがちなこと、つまり回復の確認、起きている時間の計画、支払いの期日の管理を受け持ちます。</p>
+</section>
+
+<section id="stack" class="section--lg reveal">
+  <div class="section-center">
+    <p class="overline">4本のアプリ</p>
+    <h2 class="h2">組み合わせて使える、プライバシー重視の4本</h2>
+    <p class="lead">まとめて使うことも、1本だけ使うこともできます。4本とも、フィンランドで一人で営むプライバシー重視のスタジオ、Lagerland Appsのアプリです。どれもアカウント登録を求めず、データが開発者に送られることもありません。</p>
+  </div>
+  <div class="grid grid-2 stagger">
+    {%- for app in shift_apps -%}{% include app-card.html app=app %}{%- endfor -%}
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">シフト勤務での使い分け</h2>
+  <div class="grid grid-2 stagger">
+    <div class="card">
+      <div class="card-title">1. AfterShift：シフト表と睡眠</div>
+      <div class="card-text">周期を一度設定すると、AfterShiftが8週間先までのシフト表を埋めます。長時間の日勤や夜勤を含め、職場で使っているシフトの種類と休みの日を、必要な数だけ名前を付けて登録できます。睡眠はAppleのヘルスケアから読み込まれ、仮眠には仮眠のタグが付きます。リラックスタイム、カフェインカットオフ、仮眠の通知は次のシフトに合わせて届きます。Premiumでは、次のシフトに向けた準備度、睡眠スコア、シフト回復スコアが加わります。ほかの選択肢は<a href="/ja/guides/shift-calendar-apps/">シフトカレンダーアプリのガイド</a>で比べられます。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">2. Observa：データの読み解き</div>
+      <div class="card-text">Observaは、Apple WatchがAppleのヘルスケアに保存した睡眠、HRV（SDNN）、安静時心拍数、ワークアウトを読み取り、毎日のレディネス、睡眠スコア、ストレスの状態にまとめます。レディネスとストレスは自分のベースラインと比べます。「このスコアの理由」をタップすると、レディネスを動かした要因がわかります。毎日のスコアは無料です。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">3. Taskful Day：1日の計画</div>
+      <div class="card-text">Taskful Dayは1日ずつ計画するアプリで、その1日がいつ始まるかは決めつけません。連続の夜勤に入る前に手を付けられなかったタスクも、アプリを開くと今日へ移るので、リストが期限切れの赤い山になることはありません。タスクは文章の入力、音声入力、Siriで追加できます（文章から日付や時刻を読み取る機能は日本語に対応していません）。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">4. AllPaid：支払いの管理</div>
+      <div class="card-text">眠る時間帯が毎週変わると、支払いの期日は見落としやすくなります。家賃、公共料金、サブスクを一度登録すれば、AllPaidが期日の前に通知し、支払い済みにすると次の期日に進みます。銀行のログイン情報を求めることはありません。支払い3件までは無料です。</div>
+    </div>
+  </div>
+  <p class="small" style="margin-top:var(--s-3);">このページの内容は、医療上の助言ではありません。</p>
+</section>
+
+<section id="faq" class="section reveal">
+  <div class="section-center">
+    <p class="overline">質問と回答</p>
+    <h2 class="h2">よくある質問</h2>
+  </div>
+  <div class="faq">
+    <details class="faq-item" open><summary>シフト勤務に合うiPhoneの睡眠アプリはどれですか？</summary><div class="faq-a">当スタジオがそのために作ったのがAfterShiftです。多くの睡眠記録アプリは1日を午前0時から午前0時までで数えるため、夜勤の人の睡眠は2つに分かれてしまいます。AfterShiftは勤務の終わりから次の勤務の始まりまで通して睡眠を測り、仮眠もその分に数え、カフェインカットオフと仮眠の通知を次のシフトに合わせます。シフト表、睡眠の読み込み、通知は無料です。AfterShiftの準備度、睡眠スコア、シフト回復スコア、トレンドはAfterShift Premiumの機能です。</div></details>
+    <details class="faq-item"><summary>夜勤のある看護師が、回復の状態を記録するにはどうすればいいですか？</summary><div class="faq-a">シフト表はAfterShiftに登録し、睡眠は仮眠も含めてAppleのヘルスケアから読み込みます。カフェインと追加の仮眠もAfterShiftに記録します。毎日の体の状態も知りたい場合は、Observaを加えます。睡眠、HRV（SDNN）、安静時心拍数、トレーニング負荷を自分のベースラインと比べてレディネスを算出し、数値を動かした要因は「このスコアの理由」で確認できます。Apple Watchか、睡眠をAppleのヘルスケアに保存する睡眠アプリが必要です。</div></details>
+    <details class="faq-item"><summary>無料で使えますか？</summary><div class="faq-a">4本とも無料でダウンロードでき、それぞれにずっと使える無料版があります。AfterShiftはシフト表、睡眠の読み込み、シフトに合わせた通知が無料で、回復のスコアとトレンドはPremiumで加わります。Observaは毎日のレディネス、睡眠スコア、ストレスの状態が無料で、長期の傾向、機能年齢、ECG履歴、トレーニング分析はプレミアムで加わります。Taskful Dayの無料版で作成できるタスクは合計50件まで、AllPaidは支払い3件まで無料です。4本ともアカウントは不要です。</div></details>
+    <details class="faq-item"><summary>シフトのパターンが変わっても使えますか？</summary><div class="faq-a">はい。AfterShiftでは、4勤4休やパナマ（2-2-3）など7つの周期から選ぶか、最長12週間の独自の周期を組むと、8週間先までのシフト表が埋まります。シフトの種類と休みの日には自分で名前を付けられるので、長時間の日勤、夜勤、オンコールのどれも登録できます。シフトが変わったら、長押しで延長、移動、入れ替えができます。Taskful Dayは1日ずつ計画するアプリで、終わらなかったタスクは次にアプリを開いたときに今日へ移ります。</div></details>
+    <details class="faq-item"><summary>Apple Watchと連携できますか？</summary><div class="faq-a">ObservaとAfterShiftはどちらもAppleのヘルスケアを読み取るので、Apple Watchがそこに記録したデータは、追加のペアリングなしで届きます。AfterShiftが読み取るのは睡眠です。Observaは睡眠、心拍数、HRV、ワークアウトを読み取り、レディネスとトレーニング判断を表示する専用のApple Watchアプリもあります。AfterShiftのWatchアプリには、これからのシフトと、手首への静かなタップで起こす仮眠タイマーがあります。Taskful Dayには、iPhoneアプリと組み合わせて使うWatchアプリがあります。AllPaidにApple Watchアプリはありません。</div></details>
+    <details class="faq-item"><summary>日本語に対応していますか？</summary><div class="faq-a">はい。4本ともアプリの画面は日本語に対応しています。ただしTaskful Dayで、入力した文章から日付や時刻を読み取る機能は日本語に対応していません。</div></details>
+  </div>
+</section>
+
+<section class="cta-section reveal">
+  <p class="overline">最初の一歩</p>
+  <h2 class="h2">まずはAfterShiftから</h2>
+  <p class="lead">シフト周期を一度入力すれば、AfterShiftが8週間先まで埋めます。ほかのアプリは、必要になったときに追加してください。</p>
+  <div class="actions">
+    <a class="btn btn-primary" href="{% include l.html url="/apps/aftershift/" %}"{% if l_en %} hreflang="en"{% endif %}>AfterShiftを詳しく見る{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+    <a class="btn btn-secondary" href="{% include l.html url="/apps/" %}"{% if l_en %} hreflang="en"{% endif %}>すべてのアプリを見る{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>

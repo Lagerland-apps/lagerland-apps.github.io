@@ -1,0 +1,126 @@
+---
+layout: default
+ref: /for/offline-games/
+permalink: /ja/for/offline-games/
+translated_from: 2026-12-23
+title: "オフラインで遊べるiPhoneゲーム：戦略とパズルの6本"
+quick_answer: "iPhoneやiPadのオフラインゲームで、広告のない戦略ゲームやパズルを探しているなら、Lagerland Appsのゲームが6本あります。Sabres & Railsは南北戦争の戦略ゲームで、戦闘はすべて自分の指で操作します。相手はコンピュータか、同じデバイスで遊ぶ友だちです。Chessful、Shogiful、Xiangqifulはチェス、将棋、中国将棋（シャンチー）を学べるアプリで、どの対局もデバイス上のエンジンが解析します。この3本はMacでも使えます。Tareは、どのステージも答えがちょうど1つの、言葉のない天秤パズル、Millraceは、全ステージの最短手数が証明されたタイルパズルです。6本ともダウンロードは無料で、無料のまま遊べる部分があり、アカウントは必要ありません。"
+seo:
+  title: "オフラインで遊べるiPhoneゲーム｜広告なし6本"
+  description: "オフラインで遊べるiPhone・iPad向けゲーム6本。南北戦争の戦略ゲーム、チェス、将棋、シャンチー、論理パズル2本です。広告もアカウント登録もありません。"
+  keywords:
+    - "オフライン ゲーム iphone"
+    - "オフラインで遊べるゲーム"
+    - "機内モード ゲーム"
+    - "飛行機 ゲーム オフライン"
+    - "オフライン ゲーム 広告なし"
+    - "iphone 暇つぶし ゲーム オフライン"
+last_updated: 2026-12-24
+---
+{%- include t.html -%}
+{%- assign slugs = "sabres-and-rails,chessful,shogiful,xiangqiful,tare,millrace" | split: "," -%}
+{%- assign apps_for = '' | split: '' -%}
+{%- for slug in slugs -%}{%- assign m = site.apps | where: "slug", slug | first -%}{%- if m and m.status == "live" -%}{%- assign apps_for = apps_for | push: m -%}{%- endif -%}{%- endfor -%}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "{{ site.url }}/ja/for/offline-games/#webpage",
+  "url": "{{ site.url }}/ja/for/offline-games/",
+  "name": {{ page.seo.title | jsonify }},
+  "description": {{ page.seo.description | jsonify }},
+  "isPartOf": { "@id": "{{ site.url }}/ja/#website" },
+  "about": { "@id": "{{ site.url }}/#organization" },
+  "inLanguage": "ja",
+  "datePublished": "2026-12-24",
+  "dateModified": "{{ page.last_updated | date: '%Y-%m-%d' }}",
+  "audience": { "@type": "PeopleAudience", "audienceType": "広告なしでオフラインで遊べる戦略ゲームやパズルを探している人" },
+  "breadcrumb": {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Lagerland Apps", "item": "{{ site.url }}/ja/" },
+      { "@type": "ListItem", "position": 2, "name": "オフラインで遊べるゲーム", "item": "{{ site.url }}/ja/for/offline-games/" }
+    ]
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "ja",
+  "mainEntity": [
+    { "@type": "Question", "name": "広告なしでオフラインで遊べるiPhoneゲームはありますか？", "acceptedAnswer": { "@type": "Answer", "text": "はい。Lagerland Appsには6本あり、どれも広告を表示しません。指で戦闘を操作する南北戦争の戦略ゲームならSabres & Rails、デバイス上のエンジンを相手にチェス、将棋、シャンチーを学んで指すならChessful、Shogiful、Xiangqiful、どのステージにも確認済みの答えがある論理パズルならTareかMillraceです。6本ともiPhoneとiPadで使え、インターネット接続なしで遊べます。" } },
+    { "@type": "Question", "name": "1台のデバイスで2人で遊べるのはどのゲームですか？", "acceptedAnswer": { "@type": "Answer", "text": "Sabres & Railsは、1台で2人が対戦できるように作っています。iPhoneかiPadの地図で交代に手を進め、部隊がぶつかると、分割画面で同じ戦闘を2人同時に戦います。6本のどれにも、オンライン対戦はありません。" } },
+    { "@type": "Question", "name": "機内モードでも遊べますか？", "acceptedAnswer": { "@type": "Answer", "text": "はい。Sabres & Rails、Chessful、Shogiful、Xiangqiful、Tare、Millraceは、ステージやエンジン、セーブデータがデバイスの中にあり、遊ぶのに通信は必要ないため、飛行機の中でも遊べます。購入と復元はAppleを通すため、通信が必要です。" } },
+    { "@type": "Question", "name": "無料で遊べますか？", "acceptedAnswer": { "@type": "Answer", "text": "6本ともダウンロードは無料で、無料のまま遊べる部分があります。Sabres & Railsは、どの戦争もゲーム内の最初の3か月が無料で、「戦争まるごと」（{P_IAP:The Whole War@sabres-and-rails}）を1回購入すると最後まで遊べます。Chessful、Shogiful、Xiangqifulは無料で使えますが、解析、問題、コーチのヒントに1日の上限があり、Proやプレミアムはサブスクリプションか、1回だけ支払う買い切りで利用できます。ChessfulのProは、アプリ内では「プレミアム」と表示されます。Tareは最初の20ステージが無料で、残りの180ステージは{P_IAP:Tare Full Access@tare}の購入1回で開きます。Millraceは全ステージが無料で、テーマパックとアンドゥパックは任意の購入です。価格は日本のApp Storeのものです。ほかの国では、購入時にその国の通貨で表示されます。" } },
+    { "@type": "Question", "name": "データの収集やアカウント登録はありますか？", "acceptedAnswer": { "@type": "Answer", "text": "6本とも、アカウントは必要なく、広告もありません。第三者の解析SDKや広告SDKも入っていません。対局や進み具合、セーブデータはデバイスに保存され、iCloudで同期するゲームでは自分のiCloudのプライベートデータベースにも保存されます。各アプリが何をするかは、プライバシーポリシーと透明性レポートに書いています。" } },
+    { "@type": "Question", "name": "日本語に対応していますか？", "acceptedAnswer": { "@type": "Answer", "text": "はい。6本とも、アプリの画面は日本語に対応しています。Chessfulは、日本のApp Storeでは「チェスフル」という名前です。" } }
+  ]
+}
+</script>
+
+<section class="hero hero--home">
+  <div class="hero-left reveal">
+    <p class="overline">ゲームそのものを楽しみたい人へ</p>
+    <h1 class="h1">オフラインで遊べるiPhoneゲーム。<br><span class="gradient-text">戦略もパズルも、途中で広告は出ません。</span></h1>
+    <p class="lead">無料ゲームには、数分ごとに広告で止まるもの、アカウント登録を求めるもの、通信がないと始まらないものが少なくありません。iPhoneとiPad向けのこの6本は、飛行機の中でも遊べて、対局や進み具合はデバイスに残ります。どれも、お金を払う前に無料の部分をしっかり遊んで確かめられます。</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="#stack">ゲームを見る</a>
+      <a class="btn btn-secondary" href="#faq">よくある質問</a>
+    </div>
+  </div>
+</section>
+
+{% include quick-answer.html %}
+
+<section class="section reveal">
+  <h2 class="h2">オフラインゲームは何で選ぶ？</h2>
+  <p class="lead">まず、電波があってもなくても、開けば始まることです。ステージもエンジンもセーブデータもデバイスの中にあれば、飛行機の中でも、電波の届かない場所でも同じように遊べます。</p>
+  <p class="lead">何が無料で、何にお金がかかるのかがはっきりしていることも大事です。この6本には、どれも期限なしで遊べる無料の部分があります。有料なのは、内容のはっきりした1回の購入か、任意のアップグレードです。</p>
+  <p class="lead">ほかの開発元の戦略ゲームも探すなら、<a href="{% include l.html url="/journal/offline-strategy-games-iphone-no-ads/" %}"{% if l_en %} hreflang="en"{% endif %}>広告なしでオフラインで遊べるiPhone向けターン制戦略ゲームの記事{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>をどうぞ。6本を比べ、それぞれの料金と、飛行機に乗る前の確認方法を紹介しています。</p>
+</section>
+
+<section id="stack" class="section--lg reveal">
+  <div class="section-center">
+    <p class="overline">ゲーム一覧</p>
+    <h2 class="h2">オフラインで遊べる6本</h2>
+  </div>
+  <div class="grid grid-2 stagger">
+    {%- for app in apps_for -%}{% include app-card.html app=app %}{%- endfor -%}
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">どれから始める？</h2>
+  <div class="grid grid-2 stagger">
+    <div class="card"><div class="card-title">Sabres &amp; Rails：戦闘も自分で指揮する南北戦争</div><div class="card-text">25の地域に分かれたアメリカの地図で、北軍か南軍の部隊を動かします。敵とぶつかると戦闘です。大砲を狙うのも、歩兵を進めるのも、騎兵を突撃させるのも、リアルタイムに自分の指で操作します。相手は3つの階級から選ぶコンピュータか、同じデバイスの友だちで、友だちとは分割画面で戦います。どの戦争も、ゲーム内の最初の3か月は無料です。ほかの戦略ゲームとの違いは、<a href="{% include l.html url="/alternatives/risk-global-domination/" %}"{% if l_en %} hreflang="en"{% endif %}>RISK: Global Dominationとの比較{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>と<a href="{% include l.html url="/alternatives/polytopia/" %}"{% if l_en %} hreflang="en"{% endif %}>The Battle of Polytopiaとの比較{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>にまとめています。戦争をまるごとスマホの画面に収めた工夫は、<a href="{% include l.html url="/journal/fitting-a-whole-war-on-a-phone-screen/" %}"{% if l_en %} hreflang="en"{% endif %}>開発の記事{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>で紹介しています。</div></div>
+    <div class="card"><div class="card-title">Chessful、Shogiful、Xiangqiful：定番のボードゲームを学ぶ</div><div class="card-text">Chessfulはチェス、Shogifulは将棋、Xiangqifulは中国将棋（シャンチー）のアプリです。どれも最初の一手から教え、エンジンが指す40人の対戦相手がいます。どの対局もデバイス上で解析し、ミスを1つずつ説明して練習につなげます。Xiangqifulには西洋式の記号の駒もあるので、駒の字に慣れないうちも指せます。3本ともiPhone、iPad、Macで使えます。</div></div>
+    <div class="card"><div class="card-title">Tare：ルールは1つ、言葉のないパズル</div><div class="card-text">絵で描かれたモビールにおもりを吊るし、すべての棒がつり合えばクリアです。隠れた重さは、絵のカードから推理します。全200ステージは、どれも答えがちょうど1つであることを確認済みです。制限時間もライフもなく、最初の20ステージは無料です。</div></div>
+    <div class="card"><div class="card-title">Millrace：最短手数を目指すタイルパズル</div><div class="card-text">全64ステージのそれぞれで、盤面、届くタイルの順番、手数の上限が決まっています。最短手数は解法プログラムが証明済みなので、完璧な解にどこまで近づけたかがわかります。全ステージ、フリープレイ、デイリーチャレンジは無料です。</div></div>
+  </div>
+</section>
+
+<section id="faq" class="section reveal">
+  <div class="section-center"><p class="overline">質問</p><h2 class="h2">よくある質問</h2></div>
+  <div class="faq">
+    <details class="faq-item" open><summary>広告なしでオフラインで遊べるiPhoneゲームはありますか？</summary><div class="faq-a">はい。Lagerland Appsには6本あり、どれも広告を表示しません。指で戦闘を操作する南北戦争の戦略ゲームならSabres &amp; Rails、デバイス上のエンジンを相手にチェス、将棋、シャンチーを学んで指すならChessful、Shogiful、Xiangqiful、どのステージにも確認済みの答えがある論理パズルならTareかMillraceです。6本ともiPhoneとiPadで使え、インターネット接続なしで遊べます。</div></details>
+    <details class="faq-item"><summary>1台のデバイスで2人で遊べるのはどのゲームですか？</summary><div class="faq-a">Sabres &amp; Railsは、1台で2人が対戦できるように作っています。iPhoneかiPadの地図で交代に手を進め、部隊がぶつかると、分割画面で同じ戦闘を2人同時に戦います。6本のどれにも、オンライン対戦はありません。</div></details>
+    <details class="faq-item"><summary>機内モードでも遊べますか？</summary><div class="faq-a">はい。Sabres &amp; Rails、Chessful、Shogiful、Xiangqiful、Tare、Millraceは、ステージやエンジン、セーブデータがデバイスの中にあり、遊ぶのに通信は必要ないため、飛行機の中でも遊べます。購入と復元はAppleを通すため、通信が必要です。</div></details>
+    <details class="faq-item"><summary>無料で遊べますか？</summary><div class="faq-a">6本ともダウンロードは無料で、無料のまま遊べる部分があります。Sabres &amp; Railsは、どの戦争もゲーム内の最初の3か月が無料で、「戦争まるごと」（{P_IAP:The Whole War@sabres-and-rails}）を1回購入すると最後まで遊べます。Chessful、Shogiful、Xiangqifulは無料で使えますが、解析、問題、コーチのヒントに1日の上限があり、Proやプレミアムはサブスクリプションか、1回だけ支払う買い切りで利用できます。ChessfulのProは、アプリ内では「プレミアム」と表示されます。Tareは最初の20ステージが無料で、残りの180ステージは{P_IAP:Tare Full Access@tare}の購入1回で開きます。Millraceは全ステージが無料で、テーマパックとアンドゥパックは任意の購入です。価格は日本のApp Storeのものです。ほかの国では、購入時にその国の通貨で表示されます。</div></details>
+    <details class="faq-item"><summary>データの収集やアカウント登録はありますか？</summary><div class="faq-a">6本とも、アカウントは必要なく、広告もありません。第三者の解析SDKや広告SDKも入っていません。対局や進み具合、セーブデータはデバイスに保存され、iCloudで同期するゲームでは自分のiCloudのプライベートデータベースにも保存されます。各アプリが何をするかは、プライバシーポリシーと<a href="{% include l.html url="/transparency/" %}"{% if l_en %} hreflang="en"{% endif %}>透明性レポート{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>に書いています。</div></details>
+    <details class="faq-item"><summary>日本語に対応していますか？</summary><div class="faq-a">はい。6本とも、アプリの画面は日本語に対応しています。Chessfulは、日本のApp Storeでは「チェスフル」という名前です。</div></details>
+  </div>
+</section>
+
+<section class="cta-section reveal">
+  <p class="overline">最初の1本</p>
+  <h2 class="h2">まずはSabres &amp; Railsから</h2>
+  <p class="lead">6本の中でいちばん新しいゲームです。どの戦争もゲーム内の最初の3か月は無料で、同じデバイスの友だちとも、コンピュータとも戦えます。</p>
+  <div class="actions">
+    <a class="btn btn-primary" href="{% include l.html url="/apps/sabres-and-rails/" %}"{% if l_en %} hreflang="en"{% endif %}>Sabres &amp; Railsを見る{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+    <a class="btn btn-secondary" href="{% include l.html url="/apps/" %}"{% if l_en %} hreflang="en"{% endif %}>すべてのアプリ{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>

@@ -1,0 +1,136 @@
+---
+layout: default
+ref: /for/apple-health-power-users/
+permalink: /ja/for/apple-health-power-users/
+translated_from: 2026-11-08
+title: "ヘルスケアを使いこなす人のApple Watch健康管理アプリ"
+quick_answer: "Apple Watchの健康管理アプリを探していて、ヘルスケアのデータを毎日の判断に活かしたい人は、当スタジオのObservaから始めてください。毎朝、睡眠、心拍変動（HRV、SDNN）、安静時心拍数、トレーニング負荷を自分のベースラインと比べ、100点満点のレディネスを算出します。「今日はトレーニングすべきでしょうか？」には理由も添えて答えます。iPhone、iPad、Apple Watchで使え、分析はデバイス上で行います。筋トレをする人は、終えたワークアウトをヘルスケアに保存するApple Watch対応の記録アプリGymLogger Xを、シフト勤務の人は、勤務と勤務の間の睡眠を測るAfterShiftを組み合わせられます。3本とも広告はなく、アカウントも必要ありません。"
+seo:
+  title: "Apple Watchの健康管理アプリ｜ヘルスケア活用"
+  description: "Apple Watchの健康管理アプリ3本を紹介します。中心のObservaは、睡眠、HRV、心拍のデータを毎日のレディネスにまとめ、理由も示します。分析はデバイス上で行います。"
+  keywords:
+    - apple watch 健康管理 アプリ
+    - apple watch 健康管理
+    - apple watch ヘルスケア アプリ
+    - ヘルスケア アプリ おすすめ
+    - ヘルスケア アプリ 連携
+    - iphone ヘルスケア 活用
+last_updated: 2026-12-24
+---
+{%- include t.html -%}
+{%- assign slugs = "observa,gymlogger-x,aftershift" | split: "," -%}
+{%- assign apps_for = '' | split: '' -%}
+{%- for slug in slugs -%}{%- assign m = site.apps | where: "slug", slug | first -%}{%- if m and m.status == "live" -%}{%- assign apps_for = apps_for | push: m -%}{%- endif -%}{%- endfor -%}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "{{ site.url }}/ja/for/apple-health-power-users/#webpage",
+  "url": "{{ site.url }}/ja/for/apple-health-power-users/",
+  "name": {{ page.seo.title | jsonify }},
+  "description": {{ page.seo.description | jsonify }},
+  "isPartOf": { "@id": "{{ site.url }}/ja/#website" },
+  "about": { "@id": "{{ site.url }}/#organization" },
+  "inLanguage": "ja",
+  "datePublished": "2026-12-24",
+  "dateModified": "{{ page.last_updated | date: '%Y-%m-%d' }}",
+  "audience": { "@type": "PeopleAudience", "audienceType": "Apple WatchとAppleのヘルスケアを使いこなす人" },
+  "breadcrumb": {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Lagerland Apps", "item": "{{ site.url }}/ja/" },
+      { "@type": "ListItem", "position": 2, "name": "ヘルスケアを使いこなす人向け", "item": "{{ site.url }}/ja/for/apple-health-power-users/" }
+    ]
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "ja",
+  "mainEntity": [
+    { "@type": "Question", "name": "Appleのヘルスケアのデータを分析するアプリのおすすめは？", "acceptedAnswer": { "@type": "Answer", "text": "ヘルスケアのデータから今日どうするかを決めたい人には、そのために作った当スタジオのObservaがあります。毎朝、睡眠、HRV（SDNN）、安静時心拍数、トレーニング負荷を自分のベースラインと比べて、100点満点のレディネスを算出します。「今日はトレーニングすべきでしょうか？」には、「強め」「維持」「回復する」「休息」のどれかを理由と一緒に答えます。スコアを動かした指標は「このスコアの理由」で確認できます。毎日のスコアは無料で、分析はデバイス上で行います。" } },
+    { "@type": "Question", "name": "Observaは健康データをアップロードしますか？", "acceptedAnswer": { "@type": "Answer", "text": "いいえ。分析はiPhone、iPad、Apple Watchの上で行い、アプリ自体はネットワーク通信をしません。アカウントもiCloud同期もなく、解析用のSDKも入っていません。インターネットを使うのは、購入と、自分で開いたリンクだけです。" } },
+    { "@type": "Question", "name": "ObservaはAutoSleepやGentler Streakと何が違いますか？", "acceptedAnswer": { "@type": "Answer", "text": "AutoSleepは、Apple Watchのデータから睡眠を記録して採点するアプリです。Gentler Streakは、その日どれくらい体を動かすかの目安を示します。Observaは毎朝、ヘルスケアのデータをより広く読み取ります。睡眠、HRV（SDNN）、安静時心拍数、トレーニング負荷を1つのレディネスにまとめ、トレーニング判断とその理由を示します。睡眠は、どのアプリが保存したものでもヘルスケアから読み取るので、どちらのアプリとも併用できます。" } },
+    { "@type": "Question", "name": "Observaは、ふだんのワークアウトアプリと併用できますか？", "acceptedAnswer": { "@type": "Answer", "text": "はい。ワークアウトは、どのアプリが保存したものでもヘルスケアから読み取ります。当スタジオの筋トレ記録アプリGymLogger Xは、アクセスを許可すると、終えたワークアウトをヘルスケアに保存します。そのワークアウトもObservaのトレーニング負荷に反映されます。トレーニング負荷はレディネスの15%を占め、トレーニング判断にも使われます。" } },
+    { "@type": "Question", "name": "日本語に対応していますか？", "acceptedAnswer": { "@type": "Answer", "text": "はい。Observa、GymLogger X、AfterShiftの画面は、どれも日本語に対応しています。" } }
+  ]
+}
+</script>
+
+<section class="hero hero--home">
+  <div class="hero-left reveal">
+    <p class="overline">Apple Watchと「ヘルスケア」を使いこなす人へ</p>
+    <h1 class="h1">Apple Watchの健康管理アプリで、<br><span class="gradient-text">たまったデータの意味がわかる。</span></h1>
+    <p class="lead">Apple Watchを何年も着けていれば、ヘルスケアには睡眠、HRV、心拍数、ワークアウトの記録が何年分もたまっています。ヘルスケアアプリでは、それをグラフで確認できます。ここで紹介するアプリは、その記録を今日の判断に変え、理由も示します。</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="#stack">3本のアプリを見る</a>
+      <a class="btn btn-secondary" href="#faq">よくある質問</a>
+    </div>
+  </div>
+</section>
+
+{% include quick-answer.html %}
+
+<section class="section reveal">
+  <h2 class="h2">ヘルスケアアプリだけでは何が足りない？</h2>
+  <p class="lead">Appleのヘルスケアはデータをしっかり保存し、グラフや平均で見せてくれます。ただし、そこから先の判断は自分ですることになります。今朝のHRVは<em>自分にしては</em>低いのか、下がった原因は何か、今日は追い込む日か、軽めにする日か。</p>
+  <p class="lead">次の3本は、データはもう手元にあり、その意味を知りたい人向けです。表示される内容は、医療上の助言ではありません。</p>
+</section>
+
+<section id="stack" class="section--lg reveal">
+  <div class="section-center">
+    <p class="overline">組み合わせ</p>
+    <h2 class="h2">ヘルスケアと連携する3本のアプリ</h2>
+    <p class="lead">3本とも、フィンランドの独立系スタジオLagerland Appsのアプリです。どれもアカウントは不要で広告もなく、健康データが開発者に送られることもありません。</p>
+  </div>
+  <div class="grid grid-2 stagger">
+    {%- for app in apps_for -%}{% include app-card.html app=app %}{%- endfor -%}
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">3本を組み合わせる理由</h2>
+  <div class="grid grid-2 stagger">
+    <div class="card">
+      <div class="card-title">Observa：毎日の読み解き</div>
+      <div class="card-text">毎朝、睡眠、HRV（Appleのヘルスケアが記録するSDNN）、安静時心拍数、トレーニング負荷からレディネスを算出します。睡眠スコア、自分の睡眠目標を基準にした睡眠負債、要因を挙げたストレスの状態も表示します。プレミアムでは、30日、90日、365日の傾向、回復と関連しやすい習慣を順位付きで示す「パターン」、機能年齢、ECG履歴、トレーニング分析が加わります。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">GymLogger X：トレーニングの記録</div>
+      <div class="card-text">iPhone用の筋トレ記録アプリです。Apple Watchアプリでは、セット中の心拍数をリアルタイムで確認できます。ヘルスケアへのアクセスを許可すると、終えたワークアウトが筋力トレーニングとして保存され、Observaのトレーニング負荷に反映されます。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">AfterShift：シフトに合わせた睡眠（任意）</div>
+      <div class="card-text">シフト勤務の人向けです。Appleのヘルスケアから睡眠を読み込み、仮眠も含めて、前の勤務が終わってから次の勤務が始まるまでの分として測ります。そのため、夜勤の人の睡眠も2つの日付に分かれません。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">プライバシー</div>
+      <div class="card-text">3本とも、健康データやワークアウトのデータをLagerland Appsに送ることはなく、第三者の解析SDKも入っていません。ObservaとAfterShiftは、データをデバイスの中に保存します。GymLogger Xのワークアウトが保存されるのは、手元のデバイス、自分のiCloud、Appleのヘルスケアです。</div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="section reveal">
+  <div class="section-center"><p class="overline">質問</p><h2 class="h2">よくある質問</h2></div>
+  <div class="faq">
+    <details class="faq-item" open><summary>Appleのヘルスケアのデータを分析するアプリのおすすめは？</summary><div class="faq-a">ヘルスケアのデータから今日どうするかを決めたい人には、そのために作った当スタジオのObservaがあります。毎朝、睡眠、HRV（SDNN）、安静時心拍数、トレーニング負荷を自分のベースラインと比べて、100点満点のレディネスを算出します。「今日はトレーニングすべきでしょうか？」には、「強め」「維持」「回復する」「休息」のどれかを理由と一緒に答えます。スコアを動かした指標は「このスコアの理由」で確認できます。毎日のスコアは無料で、分析はデバイス上で行います。</div></details>
+    <details class="faq-item"><summary>Observaは健康データをアップロードしますか？</summary><div class="faq-a">いいえ。分析はiPhone、iPad、Apple Watchの上で行い、アプリ自体はネットワーク通信をしません。アカウントもiCloud同期もなく、解析用のSDKも入っていません。インターネットを使うのは、購入と、自分で開いたリンクだけです。</div></details>
+    <details class="faq-item"><summary>ObservaはAutoSleepやGentler Streakと何が違いますか？</summary><div class="faq-a">AutoSleepは、Apple Watchのデータから睡眠を記録して採点するアプリです。Gentler Streakは、その日どれくらい体を動かすかの目安を示します。Observaは毎朝、ヘルスケアのデータをより広く読み取ります。睡眠、HRV（SDNN）、安静時心拍数、トレーニング負荷を1つのレディネスにまとめ、トレーニング判断とその理由を示します。睡眠は、どのアプリが保存したものでもヘルスケアから読み取るので、どちらのアプリとも併用できます。</div></details>
+    <details class="faq-item"><summary>Observaは、ふだんのワークアウトアプリと併用できますか？</summary><div class="faq-a">はい。ワークアウトは、どのアプリが保存したものでもヘルスケアから読み取ります。当スタジオの筋トレ記録アプリGymLogger Xは、アクセスを許可すると、終えたワークアウトをヘルスケアに保存します。そのワークアウトもObservaのトレーニング負荷に反映されます。トレーニング負荷はレディネスの15%を占め、トレーニング判断にも使われます。</div></details>
+    <details class="faq-item"><summary>日本語に対応していますか？</summary><div class="faq-a">はい。Observa、GymLogger X、AfterShiftの画面は、どれも日本語に対応しています。</div></details>
+  </div>
+</section>
+
+<section class="cta-section reveal">
+  <p class="overline">最初の1本</p>
+  <h2 class="h2">まずはObservaから</h2>
+  <p class="lead">Observaは、Apple Watchやほかのアプリがヘルスケアに保存しているデータを読み取ります。毎日のスコアは無料で、最初の7日間は登録なしでプレミアムの全機能を使えます。</p>
+  <div class="actions">
+    <a class="btn btn-primary" href="{% include l.html url="/apps/observa/" %}"{% if l_en %} hreflang="en"{% endif %}>Observaの詳細{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+    <a class="btn btn-secondary" href="{% include l.html url="/apps/" %}"{% if l_en %} hreflang="en"{% endif %}>すべてのアプリを見る{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>

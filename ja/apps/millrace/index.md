@@ -303,4 +303,4 @@ Millraceのステージに、人が手で描いたものはありません。生
 
 MillraceはiPhoneとiPadに対応し、iOSまたはiPadOS 18が必要です。40の言語・地域版があります。
 
-答えを証明できるパズルが好きな人には、同じスタジオの[Tare](/ja/apps/tare/)もあります。言葉のない天秤パズルで、モビールにおもりを吊るし、隠れた重さを絵のカードから推理します。どのステージも、答えがちょうど1つであることを確認済みです。2本をThrees、Flow Free、Baba Is Youなどと比べた記事が、[iPhone向け論理パズルゲームのおすすめ](/guides/best-logic-puzzle-games-iphone/){: hreflang="en"}（英語）です。
+答えを証明できるパズルが好きな人には、同じスタジオの[Tare](/ja/apps/tare/)もあります。言葉のない天秤パズルで、モビールにおもりを吊るし、隠れた重さを絵のカードから推理します。どのステージも、答えがちょうど1つであることを確認済みです。2本をThrees、Flow Free、Baba Is Youなどと比べた記事が、[iPhone向け論理パズルゲームのおすすめ](/ja/guides/best-logic-puzzle-games-iphone/)です。

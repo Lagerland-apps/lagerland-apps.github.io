@@ -1,0 +1,85 @@
+---
+layout: default
+ref: /for/
+permalink: /ja/for/
+translated_from: 2026-12-08
+title: "対象別"
+quick_answer: "Lagerland Appsの対象別ページは、アプリを使う人ごとにまとめた5ページです。不規則な時間に眠るシフト勤務の人、ヘルスケアにデータがたまっている人、連続記録に追われずに予定を立てたい人、広告なしのオフラインゲームで遊びたい人、App Store Connectで長い時間を過ごすiOSの個人開発者が対象です。各ページで当スタジオのアプリを3〜6本紹介し、それぞれの役立ち方と、最初に使う1本を示します。"
+seo:
+  title: "使う人で選ぶアプリ｜夜勤・健康・ゲーム・開発"
+  description: "夜勤のある人、ヘルスケアを活用したい人、連続記録に追われたくない人、オフラインで遊びたい人、個人開発者。5つのタイプ別に、当スタジオのアプリと最初に使う1本を紹介します。"
+  keywords:
+    - 夜勤 アプリ
+    - 交代勤務 アプリ
+    - apple watch 健康アプリ おすすめ
+    - todoアプリ シンプル
+    - wifiなしで遊べるゲーム
+last_updated: 2026-12-24
+---
+{%- include t.html -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "@id": "{{ site.url }}/ja/for/#webpage",
+  "url": "{{ site.url }}/ja/for/",
+  "name": {{ page.seo.title | jsonify }},
+  "description": {{ page.seo.description | jsonify }},
+  "inLanguage": "ja",
+  "datePublished": "2026-12-24",
+  "isPartOf": { "@id": "{{ site.url }}/ja/#website" },
+  "breadcrumb": {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Lagerland Apps", "item": "{{ site.url }}/ja/" },
+      { "@type": "ListItem", "position": 2, "name": "対象別", "item": "{{ site.url }}/ja/for/" }
+    ]
+  },
+  "mainEntity": {
+    "@type": "ItemList",
+    "numberOfItems": 5,
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "夜勤の過ごし方を支える、シフト勤務向けiPhoneアプリ", "url": "{{ site.url }}{% include l.html url="/for/shift-workers/" %}" },
+      { "@type": "ListItem", "position": 2, "name": "ヘルスケアを使いこなす人のApple Watch健康管理アプリ", "url": "{{ site.url }}{% include l.html url="/for/apple-health-power-users/" %}" },
+      { "@type": "ListItem", "position": 3, "name": "連続記録に追われない仕事効率化アプリ", "url": "{{ site.url }}{% include l.html url="/for/calm-productivity/" %}" },
+      { "@type": "ListItem", "position": 4, "name": "オフラインで遊べるiPhoneゲーム：戦略とパズルの6本", "url": "{{ site.url }}{% include l.html url="/for/offline-games/" %}" },
+      { "@type": "ListItem", "position": 5, "name": "iOSの個人開発ツール：App Storeのリリースに使う3本", "url": "{{ site.url }}{% include l.html url="/for/indie-ios-developers/" %}" }
+    ]
+  }
+}
+</script>
+
+<section class="hero hero--home">
+  <div class="hero-left reveal">
+    <p class="overline">こんな人に</p>
+    <h1 class="h1">暮らし方と働き方に<br><span class="gradient-text">合わせて選ぶアプリ</span></h1>
+    <p class="lead">5つの短いページがあります。勤務の形や仕事に合う当スタジオのアプリを数本ずつ組み合わせ、最初に使う1本を示します。</p>
+  </div>
+</section>
+
+{% include quick-answer.html %}
+
+<section class="section--lg reveal">
+  <div class="grid grid-2 stagger">
+    <a class="card card-app" href="{% include l.html url="/for/shift-workers/" %}">
+      <div class="card-title">夜勤・交代勤務の人向けアプリ</div>
+      <div class="card-text">勤務から次の勤務まで通して睡眠を測るAfterShiftを中心に、回復の確認、1日の計画、支払いの管理に使える当スタジオの4本を紹介します。</div>
+    </a>
+    <a class="card card-app" href="{% include l.html url="/for/apple-health-power-users/" %}">
+      <div class="card-title">Apple Watchの健康管理アプリ</div>
+      <div class="card-text">ヘルスケアにたまった睡眠、HRV、ワークアウトの記録を、毎日の判断に活かしたい人へ。当スタジオのアプリ3本を紹介します。</div>
+    </a>
+    <a class="card card-app" href="{% include l.html url="/for/calm-productivity/" %}">
+      <div class="card-title">連続記録に追われない仕事効率化アプリ</div>
+      <div class="card-text">予定、カウントダウン、家事、睡眠を分担する当スタジオの4本。終わらなかったタスクは自動で今日に移り、期限切れの赤い山になりません。</div>
+    </a>
+    <a class="card card-app" href="{% include l.html url="/for/offline-games/" %}">
+      <div class="card-title">オフラインで遊べるゲーム6本</div>
+      <div class="card-text">飛行機の中でも、電波の届かない場所でも遊べる戦略ゲームとパズル。広告もアカウント登録もない、当スタジオのゲームを紹介します。</div>
+    </a>
+    <a class="card card-app" href="{% include l.html url="/for/indie-ios-developers/" %}">
+      <div class="card-title">iOSの個人開発ツール3本</div>
+      <div class="card-text">掲載情報の差分確認、多言語スクリーンショット、売上とレビューの確認。リリース作業を分担する当スタジオのアプリ3本です。</div>
+    </a>
+  </div>
+</section>

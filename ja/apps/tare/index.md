@@ -134,7 +134,7 @@ comparison_table:
     - feature: "価格"
       values: ["無料（20ステージ）、残り180ステージは{P_IAP:Tare Full Access}の買い切り", "買い切り、アプリ内購入なし", "広告付きで無料、フルゲームは買い切りで解放、Apple Arcade版もあり", "無料で開始、Kahoot! Kidsのサブスクリプション", "無料、買い切りのVIPで広告を削除、ヒントパックあり", "無料のオープンソース、アプリ内購入なし"]
     - feature: "App Storeのプライバシー表示"
-      values: ["データの収集なし", "データの収集なし", "ユーザに関連付けられないデータ（第三者の広告を含む）", "ユーザに関連付けられたデータ（解析を含む）", "ユーザに関連付けられないデータ", "データの収集なし"]
+      values: ["データの収集なし", "データの収集なし", "ユーザに関連付けられないデータ（サードパーティ広告を含む）", "ユーザに関連付けられたデータ（解析を含む）", "ユーザに関連付けられないデータ", "データの収集なし"]
     - feature: "対応機種"
       values: ["iPhone、iPad", "iPhone、iPad、Mac、Apple Vision（ほかにSteam、Android）", "iPhone、iPad、Mac", "iPhone、iPad", "iPhone、iPad、Mac", "iPhone、iPad、Mac（ほかにパソコン、ウェブ、Android）"]
   footnote: "他社アプリの情報は、2026年11月8日に、各アプリのApp Storeの公開ページとリリースノートで確認しました。価格、広告、プライバシー表示は変わることがあるので、インストール前にご確認ください。Good Sudoku+はApple Arcade版です。DragonBoxのApp Storeの説明には、Kahoot! Kidsのサブスクリプションが必要という記載と、無料で始められるという記載の両方があります。詳しくは比較ページで説明しています。"

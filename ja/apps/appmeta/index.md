@@ -266,7 +266,7 @@ privacy:
 
 faq:
   - q: "AppMetaはどんなアプリですか？"
-    a: "AppMetaは、掲載情報を自分で管理する個人開発者のための、App Store Connect用ネイティブMacアプリです。全ロケールを1つのウインドウで編集でき、反映する前に、App Store Connect上の掲載情報との差分をフィールド単位で確認できます。キーワードの難易度と需要は実際のApp Storeで測定し、根拠も表示します。アプリ内購入、サブスクリプション、TestFlight、Game Center、レビュー、審査への提出、売上、診断も同じアプリで扱えます。macOS 14以降で動き、APIキーはMacのキーチェーンに保管され、Appleと直接通信します。デモモードは無料です。自分のアカウントを接続するにはPro（年額{P_YEARLY}または買い切り{P_LIFETIME}）が必要です。"
+    a: "AppMetaは、掲載情報を自分で管理する個人開発者のための、App Store Connect用ネイティブMacアプリです。全ロケールを1つのウインドウで編集でき、反映する前に、App Store Connect上の掲載情報との差分をフィールド単位で確認できます。キーワードの難易度と需要は実際のApp Storeで測定し、根拠も表示します。アプリ内購入、サブスクリプション、TestFlight、Game Center、レビュー、審査への提出、売上、診断も同じアプリで扱えます。macOS 14以降で動き、APIキーはMacのキーチェーンに保管され、Appleと直接通信します。デモモードは無料です。自分のアカウントを接続するにはPro（年額{P_YEARLY}または買い切り{P_LIFETIME}）が必要です。MocklyやAppMeta Pulseとの使い分けは、<a href=\"/ja/for/indie-ios-developers/\">iOSの個人開発者向けのページ</a>で紹介しています。"
   - q: "AppMetaはApp Store Connectの代わりになりますか？"
     a: "AppMetaは、AppleのApp Store Connect APIを通じて、App Store Connectと併用するツールです。編集はAppMetaのほうが速く進みます。全ロケールを1つのウインドウに表示し、1つのフィールドを全ロケールまとめて直し、反映前にApp Store Connect上の掲載情報との差分を確認できます。Webサイトのスクレイピングはせず、間にAppMetaのサーバーも入りません。アプリのプライバシーの詳細、Game Centerの画像、TestFlightのテスターの追加など、App Store Connect本体が必要な作業もあります。AppMetaは第三者の開発ツールで、Appleとは提携していません。"
   - q: "fastlane deliverとの違いは何ですか？"

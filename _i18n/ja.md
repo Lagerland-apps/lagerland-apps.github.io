@@ -11,8 +11,9 @@ Pages are written from the ENGLISH pages, never from another translation.
 | Setup (config default, locales.yml block, `_data/i18n/ja.yml`, sitemap and feed stubs) | done 2026-12-24 (ja.yml written by a Sonnet agent, reviewed and copy-edited by another model: 103 of 371 values changed; rendered with throwaway app, support and privacy pages at 1280 and 320 px) |
 | Keyword research (Tier 1) | 2026-12-24: Google suggest (hl=ja, gl=jp), Bing (ja-JP), App Store hints (storefront 143462), "People also ask" for 10 queries, Search Console filtered to Japan. Raw data: `_i18n/ja-keywords.md` |
 | Tier 1 pages | written (Sonnet, one writer per app page) and reviewed by separate agents on another model 2026-12-24, no native review yet: home, apps hub, 26 app pages (Goful unlisted), 26 support pages, 26 privacy policies + Clippet terms, about, support hub, transparency (+ `_data/i18n_transparency/ja.yml`), llms.txt, llms-full.txt, 26 OG cards. Home, hub, about and every app page had a blind back-translation check |
-| Tier 2, 3, 4 | not started |
-| Live | yes, `live: true` since 2026-12-24 (Tier 1; 81 indexable URLs, Goful's 3 pages unlisted) |
+| Tier 2 pages | written (Sonnet, one writer per page) and reviewed by five separate agents on another model 2026-12-24, no native review yet: 6 guides, 5 local-only guides (iphone-screen-time-limits, shift-calendar-apps, iphone-countdown-widget, one-time-purchase-iphone-apps, bill-splitting-apps), 5 audience pages (for/indie-ios-developers included: Japan is the only language that has it), both hubs, 16 llms.txt lines. Tier 2 complete |
+| Tier 3, 4 | not started: comparisons and blog link to English |
+| Live | yes, `live: true` since 2026-12-24 (Tier 1; 81 indexable URLs, 99 with Tier 2, Goful's 3 pages unlisted) |
 | Native review | none (NATIVE REVIEWER: none). Every page is logged as "no native review yet" |
 | Build time | 219 s for the full site before Japanese (2026-12-24) |
 
@@ -147,7 +148,7 @@ compounds (「筋トレ記録アプリ」 for `筋トレ 記録 アプリ`), and
 
 | Page | Primary query | Secondary queries | Strength |
 |---|---|---|---|
-| Home (/ja/) | `広告なし アプリ` | `買い切り アプリ`, `mac アプリ おすすめ`, `apple watch アプリ おすすめ` | weak (tails are games and YouTube) |
+| Home (/ja/) | `広告なし アプリ` | `mac アプリ おすすめ`, `apple watch アプリ おすすめ` | weak (tails are games and YouTube) |
 | Apps hub (/ja/apps/) | `iphone 便利アプリ` | `iphone アプリ おすすめ`, `ipad アプリ おすすめ` | medium |
 | About | `個人開発 アプリ` | `個人開発者` | weak (brand page) |
 | Support hub | `サブスク 解約 iphone` | `app store 返金`, `iphone サブスク 確認`, `apple.com/bill とは` | strong |
@@ -168,7 +169,7 @@ compounds (「筋トレ記録アプリ」 for `筋トレ 記録 アプリ`), and
 | Observa | `apple watch 心拍変動` | `睡眠スコア`, `睡眠 アプリ apple watch`, `hrv アプリ` (`自律神経 アプリ`: keyword only, no medical claim) | strong |
 | OneHander | `動画 ブラウザ` (tails want downloads: never promise them) | `iphone 片手操作`, `iphone ブラウザ おすすめ` | weak |
 | Pawza | `ペット 手帳 アプリ` | `ペット 健康管理 アプリ`, `犬 ワクチン スケジュール`, `犬 健康管理 アプリ` | strong |
-| RightSplit | `割り勘 アプリ` | `割り勘 レシート`, `旅行 割り勘 アプリ`, `割り勘 計算` | strong |
+| RightSplit | `割り勘 アプリ` | `割り勘 レシート`, `割り勘 計算` | strong |
 | Sabres & Rails | `南北戦争 ゲーム` | `戦略ゲーム アプリ`, `ターン制 ストラテジー` | weak |
 | Shogiful | `将棋 棋譜解析` | `将棋 解析`, `将棋 アプリ`, `詰将棋 アプリ`, `将棋 初心者 アプリ` | strong |
 | Soon. | `カウントダウン アプリ` | `カウントダウン ウィジェット`, `あと何日 アプリ`, `記念日 アプリ` | strong |
@@ -183,6 +184,33 @@ Search Console, country Japan (read 2026-12-24): lagerland.app had 0 clicks and 
 clicks and 3.25k impressions (14.4 to 21.12, 231 queries, most clicks hidden by Google). Nearly all of it is English: wikiwand,
 shogi pieces, habitnow, fastlane frameit. The Japanese ones are about shogi (`詰将棋 アプリ`, `将棋アプリ 無料`, `将棋 アプリ おすすめ`,
 `将棋ウォーズ無料`), so Shogiful is the page with a head start. Nothing changes a Tier 1 primary.
+
+## Tier 2 keywords (2026-12-24)
+
+Research, store data and raw suggestions: `~/Downloads/githubcode/ja-tier2-research-2026-12-24.md`. Briefs: `_i18n/ja-tier2-brief.md`, `_i18n/ja-tier2-review-brief.md`.
+
+| Page | Primary query | Notes |
+|---|---|---|
+| guides/best-shogi-apps-iphone | `将棋 アプリ おすすめ` | no kanji-barrier angle; 将皇 and みんなの詰将棋 added |
+| guides/best-chess-apps-iphone | `チェス アプリ おすすめ` | みんなのチェス added |
+| guides/best-logic-puzzle-games-iphone | `論理パズル アプリ おすすめ` | |
+| guides/workout-app-without-subscription | `筋トレ 記録 アプリ おすすめ` | 筋トレMEMO and ジムワーク added |
+| guides/bill-tracker-without-bank-connection | `家計簿 アプリ 連携なし` | compares AllPaid with マネーフォワード ME, Moneytree and Zaim: Rocket Money, Monarch and Copilot aren't sold in Japan. AllPaid is not a 家計簿アプリ and the page says so |
+| guides/best-xiangqi-apps-iphone | `シャンチー アプリ おすすめ` | 天天象棋 isn't sold in Japan |
+| guides/iphone-screen-time-limits (local-only) | `スクリーンタイム 制限` | |
+| guides/shift-calendar-apps (local-only) | `シフト カレンダー アプリ` | 三交代, 4勤2休; not for making staff rosters (シフト作成) |
+| guides/iphone-countdown-widget (local-only) | `あと何日 ウィジェット` | |
+| guides/one-time-purchase-iphone-apps (local-only) | `買い切り アプリ おすすめ` | apps other than games |
+| guides/bill-splitting-apps (local-only) | `割り勘 アプリ おすすめ` | |
+| for/shift-workers | `夜勤 過ごし方` | no labour-law or pay-law statements |
+| for/apple-health-power-users | `apple watch 健康管理 アプリ` | |
+| for/calm-productivity | `仕事効率化 アプリ` | our apps only: no おすすめ |
+| for/offline-games | `オフライン ゲーム iphone` | |
+| for/indie-ios-developers | `個人開発 ツール` | |
+
+Queue for Tier 4 (how-to queries): iphone 動画 圧縮 方法, heic jpg 変換 iphone, 割り勘 端数, チェス ルール, シャンチー ルール, 夜勤明け 過ごし方, 家事 分担.
+Competitor prices on guides: typed as in the Japanese store (`¥1,000`), read 2026-12-24; a period only where the purchase row names it. Ratings: 「5点満点中4.6（54,212件）」.
+Section names: ガイド (/ja/guides/), 対象別 (/ja/for/; the footer link says こんな人に). Our apps on guides: 「当スタジオの…」.
 
 ## Content that needs care in Japan
 
@@ -204,6 +232,9 @@ shogi pieces, habitnow, fastlane frameit. The Japanese ones are about shogi (`�
 - Katakana buzzwords: シームレス, ソリューション, パワフル, スマートに, サポートします for every verb, 実現, 体験.
 - From the Tier 1 reviews (2026-12-24): 平易な, 区間, 印が付く, 前へ戻る, 構文の色分け (シンタックスハイライト), 44のプログラム (44種類の), 見せかけ for "simulated", {TRIAL}で始まります (から始まります／付き), 既成プログラム, 盤石 for a board set, 段 for a ladder rung,
   計画 for "plan", 限定的 (制限あり), 習慣トラッカー (習慣化アプリ), デイプランナー (デイリープランナー), 表計算シート (表計算ソフト), つくる (作る), 出資者 (投資家), 先へ送る (繰り越す), 申告 for "declare" (宣言), その旨, 「はい、…」 in table cells (use （）).
+- From the Tier 2 reviews (2026-12-24): 「→」 in card titles (use ：), 自社 for our apps (当スタジオの), 顔ぶれ and 〜の仲間 for things, 「3つの型」 (3種類), 「アプリが販売しています」, 「〜ではない？」 headings, 「はじめに一つ。」, 有料の壁, 気前がよい,
+  頭一つ抜けています (needs a source), 一度払い (買い切り), 拡張する for "upgrade", 〜の形です, 必要なことで選ぶ (目的で選ぶ), DL無料, 期日が抜け落ちる, 目安が使えます, ｜ in an H1.
+- H1 and H2 at 320 px: long katakana compounds break inside a word. Put <wbr> between the words (チェスアプリ<wbr>おすすめ) and keep 買い切り whole with a nowrap span.
 - Lead with what Japanese readers come for. The English shogi and xiangqi pages sell "no need to read the kanji": true abroad, meaningless in Japan.
 - Translationese: それは/これは at the start of every sentence, plural 〜たち for things, long noun chains with の three times in a row, passive where Japanese uses an active verb, 「〜を提供します」.
 
@@ -242,11 +273,15 @@ shogi pieces, habitnow, fastlane frameit. The Japanese ones are about shogi (`�
 | 26 support pages | 2026-12-24 | 2026-12-24 | not required | no native review yet |
 | 26 privacy policies, Clippet terms | 2026-12-24 | 2026-12-24, sentence by sentence | not required | no native review yet |
 | llms.txt, llms-full.txt, interface strings | 2026-12-24 | 2026-12-24 | not required | no native review yet |
+| 6 guides, 5 local-only guides | 2026-12-24 | 2026-12-24 | not required | no native review yet |
+| 5 audience pages | 2026-12-24 | 2026-12-24 | not required | no native review yet |
+| guides and audience hubs | 2026-12-24 | 2026-12-24 | not required | no native review yet |
 
 ## For a native reader
 
 - 「切手シート」 as the breadcrumb and 「シート2025-2026・フィンランドで発行」 in the header: does the stamp metaphor land?
 - 「機微なデータ」 as a privacy heading; 「一人で営む」 for the one-person studio.
+- Tier 2: 「タブ疲れ」, 「気負わない」, 「ゲーム感覚の仕事術」; 「家計簿アプリの銀行連携なしで」 as a heading, 「買い切り課金」; 「日勤、準夜勤、夜勤」 for 三交代 (nurses may expect 深夜勤), 歯止め; 夜のくつろぎに, 息の長いゲーム; 割り打ちの銀のような両取り, 研究機能（スタディ）.
 - Home H1 「広告も追跡もないアプリを、一人で25本。」 (追跡 against トラッキング); About H1 「…が恋しい人へ」; 「GDPRを基準に」.
 - 中番 (swing shift), レディネス, ハードセット, 回復債務, 反映 (push), モノ, 傾斜 for every uneven split, 馬龍消し, 砲架のない砲, 絵で描かれたモビール, 「いつぶりで最後に…をしたのはいつ」 as a spoken phrase.
 

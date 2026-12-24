@@ -2249,6 +2249,8 @@ span.lang-switch__item { font-weight: 700; border-left-color: var(--ink); }
 :lang(ja) .issue-selvedge h1 { font-size: clamp(1.75rem, 2.65vw, 2.4rem); max-width: none; }
 :lang(ja) .about-strip--split > .h2 { max-width: 14em; }
 :lang(ja) .plan-price { white-space: normal; word-break: auto-phrase; }
+/* Table cells may break after any Japanese character, so narrow screens squeezed columns to one character per line: keep a readable width, the table scrolls */
+:lang(ja) :is(.compare-matrix, .compare-table) :is(th, td) { min-width: 7.5em; word-break: auto-phrase; }
 :lang(ko) body { font-family: "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans CJK KR", "Noto Sans KR", sans-serif; }
 :lang(zh) body { font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", "Noto Sans SC", sans-serif; }
 @media (max-width: 1024px) {

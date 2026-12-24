@@ -1,0 +1,166 @@
+---
+layout: default
+ref: /guides/bill-tracker-without-bank-connection/
+permalink: /ja/guides/bill-tracker-without-bank-connection/
+translated_from: 2026-11-07
+title: "家計簿アプリの銀行連携なしで支払いだけを管理する"
+quick_answer: "銀行連携なしで支払いの期日だけを管理したいなら、当スタジオのAllPaidがあります。ただし家計簿アプリではないので、日々の支出や収入は記録しません。家計簿をつけたい人には、マネーフォワード ME、Moneytree、Zaimがあります。3本ともApp Storeの説明で銀行やカードとの連携を案内していて、Zaimは手入力での記録も挙げています。AllPaidでは、家賃や公共料金を一度登録すると期日の前に通知が届き、支払ったらワンタップで支払い済みにできます。よく知られた名前なら、カテゴリと繰り返しも提案されます。{PLATFORMS@allpaid}で使え、支払い3件までは無料です。任意のProは{P_MONTHLY@allpaid}/月からです。"
+seo:
+  title: "家計簿アプリの銀行連携なしで支払いだけ管理する方法"
+  description: "家計簿アプリの銀行連携なしで家賃や公共料金の支払いを管理する方法。手入力で使う当スタジオのAllPaidと、マネーフォワード ME、Moneytree、Zaimの違いも説明します。"
+  keywords:
+    - 家計簿 アプリ 連携なし
+    - 家計簿 アプリ 連携しない
+    - 家計簿 アプリ 手入力
+    - 家計簿 アプリ 安全
+    - 支払い管理 アプリ おすすめ
+    - サブスク管理 アプリ おすすめ
+last_updated: 2026-12-24
+---
+{%- include t.html -%}
+{%- assign app = site.apps | where: "slug", "allpaid" | first -%}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "{{ site.url }}/ja/guides/bill-tracker-without-bank-connection/#webpage",
+  "url": "{{ site.url }}/ja/guides/bill-tracker-without-bank-connection/",
+  "name": {{ page.seo.title | jsonify }},
+  "description": {{ page.seo.description | jsonify }},
+  "isPartOf": { "@id": "{{ site.url }}/ja/#website" },
+  "about": { "@id": "{{ site.url }}/#organization" },
+  "inLanguage": "ja",
+  "datePublished": "2026-12-24",
+  "dateModified": "{{ page.last_updated | date: '%Y-%m-%d' }}",
+  "breadcrumb": {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Lagerland Apps", "item": "{{ site.url }}/ja/" },
+      { "@type": "ListItem", "position": 2, "name": "ガイド", "item": "{{ site.url }}{% include l.html url="/guides/" %}" },
+      { "@type": "ListItem", "position": 3, "name": "家計簿アプリの銀行連携なしで支払いだけを管理する", "item": "{{ site.url }}/ja/guides/bill-tracker-without-bank-connection/" }
+    ]
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "ja",
+  "mainEntity": [
+    { "@type": "Question", "name": "銀行と連携せずに支払いを管理できるアプリはありますか？", "acceptedAnswer": { "@type": "Answer", "text": "はい。当スタジオのAllPaidは、手で入力した内容だけで動く、プライバシー重視の支払い管理アプリです。銀行とは連携せず、口座の情報をまとめて取得する外部のサービスも使いません。支払いは自分で追加して、支払ったら支払い済みにします。家計簿アプリではないので、日々の支出や収入は記録しません。データは自分のデバイスに残ります。iCloud同期（Pro）をオンにした場合は、自分のiCloudのプライベートデータベースを使います。" } },
+    { "@type": "Question", "name": "家計簿アプリは銀行連携なしでも使えますか？", "acceptedAnswer": { "@type": "Answer", "text": "App Storeの説明によると、Zaimは手入力やレシート撮影で、マネーフォワード MEは現金の支出をレシートの読み取りで記録できます。ただし、連携しないままどこまで使えるかは書かれていないので、各アプリで確かめてください。AllPaidは連携なしで使えますが、家計簿アプリではなく支払いの管理アプリです。" } },
+    { "@type": "Question", "name": "家計簿アプリはなぜ銀行と連携するのですか？", "acceptedAnswer": { "@type": "Answer", "text": "入出金やカードの明細を自動で取り込み、家計簿を作るためです。手入力の手間が減るかわりに、口座の情報をアプリで扱うことになります。銀行の情報を別の会社に預けたくない場合は、手で入力する方法があります。支払いの期日だけなら、手入力を前提に作ったAllPaidで管理できます。" } },
+    { "@type": "Question", "name": "手入力での支払い管理は続けられますか？", "acceptedAnswer": { "@type": "Answer", "text": "はい。最初の登録を済ませれば続けられます。定期的な支払いは、月によって大きく変わらないものがほとんどです。NetflixやSpotifyのようなよく知られた名前を入力すると、AllPaidがカテゴリと繰り返しを提案します。支払い済みにする操作は、アプリでも通知からでもワンタップです。" } },
+    { "@type": "Question", "name": "AllPaidはウィジェットやSiriに対応していますか？", "acceptedAnswer": { "@type": "Answer", "text": "はい。ウィジェットは10種類あり、すべて無料です。ホーム画面には「次の請求」「今後の請求」「月間カレンダー」などを、ロック画面には「次の請求」を置けます。Siriに「AllPaidで支払い期限の請求を教えて」と話しかけると、7日以内に期限が来る支払いを読み上げます。" } },
+    { "@type": "Question", "name": "AllPaidは日本語に対応していますか？", "acceptedAnswer": { "@type": "Answer", "text": "はい。アプリの画面は日本語に対応しています。" } }
+  ]
+}
+</script>
+
+<section class="hero hero--home">
+  <div class="hero-left reveal">
+    <p class="overline">ガイド・悩みと解決策</p>
+    <h1 class="h1">
+      家計簿アプリの銀行連携なしで<br><span class="gradient-text">支払いだけを管理する</span>
+    </h1>
+    <p class="lead">
+      家賃、電気、ガス、水道、携帯、保険、サブスク、クレジットカードの引き落とし。支払いには、それぞれ期日があります。家計簿アプリには、銀行やカードとの連携を案内しているものがあります。銀行の情報を外部のアプリに預けたくない人、「何をいつ払うか」だけわかればいい人には、支払いを自分で登録して管理する方法があります。
+    </p>
+    <div class="actions">
+      <a class="btn btn-primary" href="#answer">答えを見る</a>
+      <a class="btn btn-secondary" href="#faq">よくある質問</a>
+    </div>
+  </div>
+</section>
+
+{% include quick-answer.html %}
+
+<section class="section reveal">
+  <h2 class="h2">連携を案内している家計簿アプリ3本</h2>
+  <p class="lead">マネーフォワード ME、Moneytree、Zaimは、日々の支出や収入、資産まで幅広く扱うアプリです。どれも無料でダウンロードでき、アプリ内購入があります。以下は各アプリのApp Storeの説明にもとづく紹介で、実際に試した結果ではありません。</p>
+  <div class="grid grid-2 stagger">
+    <div class="card"><div class="card-title">マネーフォワード ME：自動で家計簿</div><div class="card-text">銀行やクレジットカードと連携すると家計簿が自動で作られ、食費や光熱費などに分類されます。連携できるのは、銀行、カード、証券、電子マネーなど2,434のサービスです（2026年11月30日現在、同社調べ）。</div></div>
+    <div class="card"><div class="card-title">マネーフォワード ME：レシートと通知</div><div class="card-text">現金の支出はレシートを撮って入力できます。設定した金額以上の入出金があったときや、カードの引き落とし額が決まったときは通知が届きます。</div></div>
+    <div class="card"><div class="card-title">Moneytree：明細を自動で更新</div><div class="card-text">最初に登録すると、口座残高やカードの明細が自動で更新され、AIがカテゴリに分類します。2,500以上の金融サービスに対応し、広告は表示されないとしています。</div></div>
+    <div class="card"><div class="card-title">Moneytree：通知と有料プラン</div><div class="card-text">カードの支払日や口座残高の低下を通知します。有料のGrowには、予算設定、月次レポート、サブスク一覧などがあります。</div></div>
+    <div class="card"><div class="card-title">Zaim：手入力とレシート撮影</div><div class="card-text">手入力やレシート撮影で記録できます。銀行や電子マネーと連携して、家計簿を自動で作ることもできます。App Storeでは「家計簿くふうZaim」という名前です。</div></div>
+    <div class="card"><div class="card-title">Zaim：予算と共有</div><div class="card-text">カテゴリ別の予算を設定でき、パートナーと家計簿を共有できます。広告の非表示はZaimプレミアムの機能です。</div></div>
+  </div>
+  <p class="lead" style="margin-top:var(--s-4);">他社アプリの価格は日本のApp Storeのものです。マネーフォワード MEはスタンダードコースが月額¥590または年額¥6,490、資産形成アドバンスコースが月額¥980または年額¥10,700です。MoneytreeのGrowは月額¥430または年額¥4,300、Zaimプレミアムは月額¥480または年額¥4,800です。</p>
+  <p class="small" style="margin-top:var(--s-3);">日本のApp Storeでの評価は5点満点中、<a href="https://apps.apple.com/jp/app/id594145971" rel="noopener" target="_blank">マネーフォワード ME</a>が4.4（184,035件）、<a href="https://apps.apple.com/jp/app/id586847189" rel="noopener" target="_blank">Moneytree</a>が4.5（167,207件）、<a href="https://apps.apple.com/jp/app/id445850671" rel="noopener" target="_blank">Zaim</a>が4.3（128,049件）です（App Store、2026年12月24日に確認）。</p>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">銀行と連携する前に確認したいこと</h2>
+  <p class="lead">連携すると明細が自動で取り込まれ、記録の手間が減ります。その前に、次の4点を確かめておきましょう。</p>
+  <div class="grid grid-2 stagger">
+    <div class="card"><div class="card-title">取り込まれる情報の範囲</div><div class="card-text">取り込まれるのは、家賃や公共料金の支払いだけではありません。たとえばマネーフォワード MEでは、連携した銀行やカードなどの入出金履歴、利用明細、残高を見られます。</div></div>
+    <div class="card"><div class="card-title">各社の安全対策の説明</div><div class="card-text">マネーフォワードは、情報を通信時も保管時も暗号化すると説明しています。Zaimは、連携には履歴の閲覧に必要な情報だけを使い、資金移動に必要な情報は預からないとしています。</div></div>
+    <div class="card"><div class="card-title">プランによる違い</div><div class="card-text">使える機能はプランで変わります。たとえばZaimで銀行やカードの情報を好きなタイミングで更新するには、Zaimプレミアムが必要です（一部の銀行は対象外の場合があります）。</div></div>
+    <div class="card"><div class="card-title">使う銀行への対応</div><div class="card-text">自動で取り込めるのは、アプリが対応している銀行やカードだけです。自分が使っている金融機関が対象かどうかを確かめてください。</div></div>
+  </div>
+</section>
+
+<section id="answer" class="section--lg reveal">
+  <div class="section-center">
+    <p class="overline">答え</p>
+    <h2 class="h2">AllPaid：手入力で使う支払い管理アプリ</h2>
+    <p class="lead">AllPaidは当スタジオのアプリで、{PLATFORMS@allpaid}で使えます。家計簿アプリではなく、支払いの期日を管理するアプリです。支払いは自分で追加し、よく知られた名前ならカテゴリと繰り返しが提案されます。月間サマリーでその月の支払いと合計を確認し、支払ったものはワンタップで支払い済みにします。銀行との連携もアカウントもありません。データは自分のデバイスに残り、iCloud同期（Pro）をオンにした場合は自分のiCloudのプライベートデータベースを使います。AllPaidが代わりに支払うことはありません。</p>
+    <p class="lead">日々の支出や収入まで記録したい人には、上の3本のような家計簿アプリが向いています。手入力でつけたいなら、説明に手入力とレシート撮影を挙げているZaimが候補です。AllPaidの機能は<a href="{% include l.html url="/apps/allpaid/" %}"{% if l_en %} hreflang="en"{% endif %}>AllPaidのページ{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>で説明しています。Proには買い切りもあります。買い切りで使えるほかのアプリは、<a href="/ja/guides/one-time-purchase-iphone-apps/">買い切りアプリのガイド</a>で紹介しています。</p>
+  </div>
+  {% if app %}
+  <div class="grid grid-2 stagger">
+    {% include app-card.html app=app %}
+  </div>
+  {% endif %}
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">手入力は面倒？</h2>
+  <p class="lead">手間がかかるのは最初だけです。たいていの家庭なら、定期的な支払いは一度にまとめて登録できます。登録したあとは、次のように使えます。</p>
+  <div class="grid grid-2 stagger">
+    <div class="card"><div class="card-title">入力を助ける提案</div><div class="card-text">「Netflix」と入力すると、カテゴリと繰り返しの周期が提案されます。金額は任意なので、名前と支払い期限だけでも登録できます。</div></div>
+    <div class="card"><div class="card-title">支払い済みはワンタップ</div><div class="card-text">アプリの中でも、届いた通知からでも操作できます。間違えて押したときは元に戻せます。</div></div>
+    <div class="card"><div class="card-title">ほとんどの支払いは毎月同じ</div><div class="card-text">家賃、公共料金、サブスクは毎月決まって発生します。一度登録すれば自動で繰り返すので、追加するのは新しい支払いだけです。</div></div>
+    <div class="card"><div class="card-title">予定はいつでも目に入る</div><div class="card-text">月間サマリーには、支払い予定、支払い済み、残りの合計が出ます。「月間カレンダー」と「今後の請求」のウィジェットをホーム画面に置けば、アプリを開かなくても、たいていの予定は確認できます。</div></div>
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">手入力にすると、何ができなくなる？</h2>
+  <div class="card">
+    <p>手入力の支払い管理にすると、次のものはなくなります。</p>
+    <ul class="bullets">
+      <li>サブスクの自動検出（忘れている定期的な請求は見つけられません）</li>
+      <li>複数の口座をまたいだ資金の見通し</li>
+      <li>お金のことはアプリがすべて把握している、という感覚</li>
+    </ul>
+    <p style="margin-top:var(--s-3);">こうした機能が必要な人には、AllPaidは向いていません。銀行と連携するアプリを選んでください。そのかわり、口座の情報をアプリで扱うことになります。AllPaidが向いているのは、最初に一度まとめて登録する手間をかけてでも、銀行の情報を外部のアプリに預けたくない人です。</p>
+  </div>
+</section>
+
+<section id="faq" class="section reveal">
+  <div class="section-center"><p class="overline">質問</p><h2 class="h2">よくある質問</h2></div>
+  <div class="faq">
+    <details class="faq-item" open><summary>銀行と連携せずに支払いを管理できるアプリはありますか？</summary><div class="faq-a">はい。当スタジオのAllPaidは、手で入力した内容だけで動く、プライバシー重視の支払い管理アプリです。銀行とは連携せず、口座の情報をまとめて取得する外部のサービスも使いません。支払いは自分で追加して、支払ったら支払い済みにします。家計簿アプリではないので、日々の支出や収入は記録しません。データは自分のデバイスに残ります。iCloud同期（Pro）をオンにした場合は、自分のiCloudのプライベートデータベースを使います。</div></details>
+    <details class="faq-item"><summary>家計簿アプリは銀行連携なしでも使えますか？</summary><div class="faq-a">App Storeの説明によると、Zaimは手入力やレシート撮影で、マネーフォワード MEは現金の支出をレシートの読み取りで記録できます。ただし、連携しないままどこまで使えるかは書かれていないので、各アプリで確かめてください。AllPaidは連携なしで使えますが、家計簿アプリではなく支払いの管理アプリです。</div></details>
+    <details class="faq-item"><summary>家計簿アプリはなぜ銀行と連携するのですか？</summary><div class="faq-a">入出金やカードの明細を自動で取り込み、家計簿を作るためです。手入力の手間が減るかわりに、口座の情報をアプリで扱うことになります。銀行の情報を別の会社に預けたくない場合は、手で入力する方法があります。支払いの期日だけなら、手入力を前提に作ったAllPaidで管理できます。</div></details>
+    <details class="faq-item"><summary>手入力での支払い管理は続けられますか？</summary><div class="faq-a">はい。最初の登録を済ませれば続けられます。定期的な支払いは、月によって大きく変わらないものがほとんどです。NetflixやSpotifyのようなよく知られた名前を入力すると、AllPaidがカテゴリと繰り返しを提案します。支払い済みにする操作は、アプリでも通知からでもワンタップです。</div></details>
+    <details class="faq-item"><summary>AllPaidはウィジェットやSiriに対応していますか？</summary><div class="faq-a">はい。ウィジェットは10種類あり、すべて無料です。ホーム画面には「次の請求」「今後の請求」「月間カレンダー」などを、ロック画面には「次の請求」を置けます。Siriに「AllPaidで支払い期限の請求を教えて」と話しかけると、7日以内に期限が来る支払いを読み上げます。</div></details>
+    <details class="faq-item"><summary>AllPaidは日本語に対応していますか？</summary><div class="faq-a">はい。アプリの画面は日本語に対応しています。</div></details>
+  </div>
+</section>
+
+<section class="cta-section reveal">
+  <p class="overline">使ってみる</p>
+  <h2 class="h2">AllPaidを試す</h2>
+  <p class="lead">アカウントのいらない、手入力の支払い管理アプリです。支払い3件までは無料で、任意のProでは登録件数が無制限になり、支出分析とiCloud同期も使えます。</p>
+  <div class="actions">
+    <a class="btn btn-primary" href="{% include l.html url="/apps/allpaid/" %}"{% if l_en %} hreflang="en"{% endif %}>AllPaidを見る{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+    <a class="btn btn-secondary" href="{% include l.html url="/guides/" %}"{% if l_en %} hreflang="en"{% endif %}>ガイド一覧{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+    <a class="btn btn-secondary" href="{% include l.html url="/apps/" %}"{% if l_en %} hreflang="en"{% endif %}>すべてのアプリ{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>

@@ -1,0 +1,413 @@
+---
+layout: default
+permalink: /ja/guides/iphone-screen-time-limits/
+local_only: true
+title: "iPhoneのスクリーンタイムを制限する方法"
+quick_answer: "iPhoneのスクリーンタイムは、「設定」＞「スクリーンタイム」で制限します。iOS 27では、「許容時間」でカテゴリごとの1日の使用時間を、「スクリーンタイムのスケジュール」で使える時間帯を決めます（すべてのAppleデバイスがバージョン27以降の場合）。自分でかけた制限は、同じ「設定」から自分で外せます。つい無視してしまうなら、解除しにくいロックをかけるアプリ、開く前に待たせるアプリ、歩数目標を達成するまで開かないアプリを足す方法があります。"
+seo:
+  title: "iPhoneのスクリーンタイム制限：設定と「制限を無視」対策"
+  description: "iPhoneのスクリーンタイムで制限をかける手順と、つい「制限を無視」してしまう人が足せる8本のアプリ。ブロック、待ち時間、歩数目標の違いと、日本での価格を比べます。"
+  keywords:
+    - スクリーンタイム 制限
+    - iphone アプリ 制限 時間
+    - スクリーンタイム 制限を無視 できなくする
+    - スクリーンタイム 減らす 方法
+    - sns 制限 アプリ
+    - スクリーンタイム 設定
+last_updated: 2026-12-24
+---
+{%- include t.html -%}
+{%- assign app = site.apps | where: "slug", "earnlock" | first -%}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "{{ site.url }}/ja/guides/iphone-screen-time-limits/#webpage",
+  "url": "{{ site.url }}/ja/guides/iphone-screen-time-limits/",
+  "name": {{ page.seo.title | jsonify }},
+  "description": {{ page.seo.description | jsonify }},
+  "isPartOf": {
+    "@id": "{{ site.url }}/ja/#website"
+  },
+  "about": {
+    "@id": "{{ site.url }}/#organization"
+  },
+  "inLanguage": "ja",
+  "datePublished": "2026-12-24",
+  "dateModified": "{{ page.last_updated | date: '%Y-%m-%d' }}"
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Lagerland Apps",
+      "item": "{{ site.url }}/ja/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "ガイド",
+      "item": "{{ site.url }}{% include l.html url="/guides/" %}"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "iPhoneのスクリーンタイムを制限する方法",
+      "item": "{{ site.url }}/ja/guides/iphone-screen-time-limits/"
+    }
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "@id": "{{ site.url }}/ja/guides/iphone-screen-time-limits/#list",
+  "name": "スクリーンタイムの制限に使う機能とアプリ",
+  "description": "iPhoneのスクリーンタイムと、自分のiPhoneの使用を制限する8本のアプリ。",
+  "inLanguage": "ja",
+  "numberOfItems": 9,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "スクリーンタイム：iPhoneの標準機能",
+      "url": "https://support.apple.com/ja-jp/guide/iphone/iphbfa595995/ios"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "EarnLock（当スタジオのアプリ）：歩数などの目標を達成するまでアプリをロック",
+      "url": "{{ site.url }}{% include l.html url="/apps/earnlock/" %}"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Blockin：時間帯や利用時間でアプリをブロック",
+      "url": "https://apps.apple.com/jp/app/id1659162950"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "スタロック：決めた時間だけスマホをロック",
+      "url": "https://apps.apple.com/jp/app/id6504188981"
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Opal：スケジュールと利用上限でアプリをブロック",
+      "url": "https://apps.apple.com/jp/app/id1497465230"
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "AppBlock：時間、場所、Wi-Fiでブロック",
+      "url": "https://apps.apple.com/jp/app/id1515753232"
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "one sec：アプリを開く前に深呼吸のアニメーション",
+      "url": "https://apps.apple.com/jp/app/id1532875441"
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "スマホをやめれば魚が育つ：育成ゲーム付きの集中タイマー",
+      "url": "https://apps.apple.com/jp/app/id1669133971"
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "Forest：木が育つ集中タイマー",
+      "url": "https://apps.apple.com/jp/app/id866450515"
+    }
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "ja",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "iPhoneのスクリーンタイムを制限するにはどうすればいいですか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "「設定」＞「スクリーンタイム」を開きます。iOS 27では、「許容時間」で1日に使える時間を決めます。デバイス全体の時間と、「エンターテインメント」「ゲーム」「ソーシャルメディア」などのカテゴリごとの時間を設定できます。使える時間帯は「スクリーンタイムのスケジュール」で決めます。初めてのときは「アプリとウェブサイトのアクティビティをオンにする」をタップします。この2つの機能を使うには、すべてのAppleデバイスがバージョン27以降である必要があります。このページでは、それより前のバージョンは説明していません。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "スクリーンタイムの「制限を無視」をできなくする方法はありますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "このページで参照したAppleの案内には、その方法は載っていません。スクリーンタイムパスコードという機能もありますが、自分で決めたパスコードは自分で入力できます。つい外してしまう場合は、解除しにくいアプリを足す方法があります。App Storeの説明によると、スタロックは自分では解除できず、BlockinはBlockin MAXのロックアウトモードで解除が不可能になり、OpalのDeep Focusは途中でキャンセルも回避もできません。AppBlockには、制限を回避できないようにするStrictモードがあります。当スタジオのEarnLockは、歩数などの目標を達成するまでアプリをロックします。ただし1日1回の緊急解放があり、iOSでEarnLockのスクリーンタイムへのアクセスをオフにすることもできます。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Instagramだけを制限できますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "このページで参照したAppleの案内にあるのは、カテゴリごとの許容時間と1日の合計時間です。アプリ1つだけを制限する手順は載っていません。App Storeの説明によると、OpalとAppBlockではアプリごとに使う時間の上限を決められ、one secはInstagramなどを開くと深呼吸のアニメーションを表示します。当スタジオのEarnLockでは、Instagramだけを選んで、歩数目標を達成するまでロックできます。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "無料で使えるアプリはありますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "スクリーンタイムはiPhoneの標準機能なので、何もインストールせずに使えます。このページの8本はどれも無料でダウンロードできます。当スタジオのEarnLockは、アプリかカテゴリ1つを歩数目標でロックする機能がずっと無料で、アカウントも必要ありません。one secは、App Storeの説明によると1つのアプリなら無料で、それ以上はone sec proが必要です。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "日本語に対応していますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "はい。このページで紹介している8本は、どれも日本語に対応しています（App Store、2026年12月24日に確認）。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "子どものスマホ制限にも使えますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "このページは、自分のiPhoneを制限したい人向けです。当スタジオのEarnLockには、ペアレンタルコントロールの機能はありません。子どものデバイスについては、Appleが「子供と家族向けのAppleデバイス」で案内しています。"
+      }
+    }
+  ]
+}
+</script>
+
+<section class="hero hero--home">
+  <div class="hero-left reveal">
+    <p class="overline">ガイド・スマホの使いすぎ対策</p>
+    <h1 class="h1">iPhoneのスクリーンタイム<wbr>制限<br><span class="gradient-text">まずは標準機能から。</span></h1>
+    <p class="lead">iPhoneの標準機能「スクリーンタイム」では、アプリを使える時間と時間帯を決められます。ただし、自分でかけた制限は、同じ「設定」から自分で外せます。このページでは設定の手順と、つい「制限を無視」してしまう人が足せる8本のアプリを紹介します。<strong>そのうちの1本、EarnLockは、このページを公開しているLagerland Appsのアプリです。</strong></p>
+    <p class="lead">自分のiPhoneの使い方を変えたい人向けのページです。ペアレンタルコントロールは扱いません。</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="#mushi">「制限を無視」の対策を見る</a>
+      <a class="btn btn-secondary" href="#hikaku">比較表を見る</a>
+    </div>
+  </div>
+</section>
+
+{% include quick-answer.html %}
+
+<section class="section reveal">
+  <h2 class="h2">まずはスクリーンタイムで制限する</h2>
+  <p class="lead">「設定」アプリを開き、「スクリーンタイム」をタップします。初めて「許容時間」か「スクリーンタイムのスケジュール」を開いたときは、「アプリとウェブサイトのアクティビティをオンにする」をタップします。</p>
+  <p class="lead">スケジュールと許容時間を使うには、すべてのAppleデバイスをiOS 27、iPadOS 27、macOS 27、watchOS 27、visionOS 27以降にする必要があります。ファミリー共有グループで設定する場合も、すべてのデバイスの更新が必要です。下の名称はiOS 27のもので、それより前のバージョンは説明していません。</p>
+  <div class="grid grid-2 stagger">
+    <div class="card">
+      <div class="card-title">許容時間</div>
+      <div class="card-text">「エンターテインメント」「ゲーム」「ソーシャルメディア」などのカテゴリをタップし、スライダを左右にドラッグして時間を決めます。デバイスを使える合計時間も、同じようにスライダで変えられます。各カテゴリのアプリは、カテゴリの許容時間か1日の合計時間に達するまで使えます。アプリが関連ウェブサイトを宣言している場合は、そのウェブサイトにも許容時間が適用されます。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">スクリーンタイムのスケジュール</div>
+      <div class="card-text">「スケジュール」をオンにして「スケジュールを追加」をタップし、曜日を選んで「完了」ボタンをタップします。「時間枠」をタップすると、名前、開始時刻と停止時刻、使えるカテゴリを変えられます。特定の時間枠で許容時間を使うには、「許容時間」で「スクリーンタイムのスケジュールを合わせる」をオンにします。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">常に許可</div>
+      <div class="card-text">スケジュールや許容時間に関係なく使えるアプリと、連絡できる相手を選びます。Appleは例として、緊急時に備えて家族やヘルスケアアプリを追加しておくことを挙げています。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">ほかのデバイスにも適用</div>
+      <div class="card-text">「スクリーンタイムを管理」をタップして「デバイス間で共有」をオンにすると、同じApple AccountでサインインしているiPhone、iPad、Macに制限とスケジュールが適用されます。これにも、すべてのAppleデバイスでバージョン27以降が必要です。</div>
+    </div>
+  </div>
+  <h3 class="h3" style="margin-top:var(--s-6);">使用時間を確認する</h3>
+  <p class="lead">スクリーンタイムをオンにしたら、「1日の平均」をタップし、「週」か「日」を選びます。下にスクロールすると、デバイスを持ち上げた回数と受け取った通知の件数もわかります。週間レポートには最もよく使ったアプリも表示されるので、何から制限するかを決める手がかりになります。</p>
+  <h3 class="h3" style="margin-top:var(--s-6);">制限をオフにする</h3>
+  <p class="lead">スケジュールは、「スクリーンタイムのスケジュール」で「スケジュール」をオフにします。許容時間は、「許容時間」＞「カテゴリを管理」でカテゴリを選び、「（カテゴリ名）カテゴリを削除」を選択します。すべて止めるには、「スクリーンタイムを管理」＞「『アプリとウェブサイトのアクティビティ』をオフにする」をタップします。スクリーンタイムパスコードについては、Appleが別のページ「iPhoneでスクリーンタイムのパスコードを作成する/変更する/削除する」で説明しています。</p>
+  <p class="small">出典：AppleのiPhoneユーザガイド<a href="https://support.apple.com/ja-jp/guide/iphone/iphbfa595995/ios" rel="noopener">「iPhoneで自分のスクリーンタイムを設定する」</a>と<a href="https://support.apple.com/ja-jp/guide/iphone/iphb0c7313c9/ios" rel="noopener">「iPhoneのスクリーンタイムにスクリーンタイムのスケジュールと許容時間を設定する」</a>（2026年12月24日に確認）。</p>
+</section>
+
+<section id="instagram" class="section reveal">
+  <h2 class="h2">InstagramやTikTokの時間を制限する</h2>
+  <p class="lead">上で参照したAppleの案内にあるのは、カテゴリごとの制限です。「ソーシャルメディア」の時間は、次の順に決めます。</p>
+  <ol>
+    <li>「設定」アプリで「スクリーンタイム」をタップします。</li>
+    <li>「許容時間」をタップします。</li>
+    <li>「ソーシャルメディア」をタップします。表示されていない場合は、「カテゴリを管理」をタップし、追加ボタンからカテゴリを選びます。</li>
+    <li>スライダを左右にドラッグするか、マイナスまたはプラスのボタンをタップします。</li>
+  </ol>
+  <p class="lead" style="margin-top:var(--s-4);">「ソーシャルメディア」のアプリは、このカテゴリの許容時間か1日の合計時間に達するまで使えます。InstagramやTikTokがどのカテゴリに入るかは、Appleの案内には書かれていません。「カテゴリを管理」でカテゴリをタップし、さらにアプリをタップすると、そのアプリの1日の平均使用時間がわかります。</p>
+  <p class="lead">InstagramやTikTokだけを制限したい場合は、<a href="#apps">下のアプリ</a>が候補になります。App Storeの説明によると、OpalとAppBlockはアプリごとに使う時間の上限を決められます。</p>
+</section>
+
+<section id="mushi" class="section reveal">
+  <h2 class="h2">「制限を無視」してしまうときの3つの対策</h2>
+  <p class="lead">上で参照したAppleの案内に、「制限を無視」を使えなくする方法は載っていません。スクリーンタイムパスコードという機能もありますが、自分で決めたパスコードは自分で入力できます。つい外してしまう場合は、解除に手間のかかるアプリを足す方法があります。仕組みは大きく3種類です。</p>
+  <div class="grid grid-3 stagger">
+    <div class="card">
+      <div class="card-title">ブロックする：Blockin、スタロック、Opal、AppBlock</div>
+      <div class="card-text">決めた時間帯や条件でアプリを使えなくします。App Storeの説明によると、スタロックは自分では解除できません。Blockinは、Blockin MAXのロックアウトモードで解除が不可能になります。OpalのDeep Focusは途中でキャンセルも回避もできず、AppBlockには制限を回避できないようにするStrictモードがあります。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">開く前に待たせる：one sec</div>
+      <div class="card-text">設定したアプリを開くと深呼吸のアニメーションが出ます。無意識に開くのを、いったん止める仕組みです。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">体を動かして開ける：EarnLock（当スタジオ）</div>
+      <div class="card-text">毎日の活動目標（無料版は歩数）を達成するまでロックします。運動量はAppleのヘルスケアのデータで測ります。目標の半分まで進むと、一部のアプリが1日1回、約1時間開きます。</div>
+    </div>
+  </div>
+  <p class="small" style="margin-top:var(--s-3);">「スマホをやめれば魚が育つ」とForestは、魚や木を育てる集中タイマーです。どちらも、集中している間に使えるアプリを制限できます。</p>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">選ぶ前に確認したいこと</h2>
+  <div class="grid grid-2 stagger">
+    <div class="card">
+      <div class="card-title">データの扱い</div>
+      <div class="card-text">App Storeの説明によると、Opalは処理をすべてデバイス上で行い、個人の閲覧データをデバイスの外に送りません。AppBlockは、個人データが共有されることはないとしています。当スタジオのEarnLockはアカウントが不要で、データはiPhoneの中に保存されます。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">ロック中も使いたいアプリ</div>
+      <div class="card-text">スクリーンタイムでは「常に許可」で選びます。App Storeの説明によると、スタロックには許可アプリ、Opal、AppBlock、Forestには許可リストがあり、必要なアプリを使えるまま残せます。</div>
+    </div>
+  </div>
+</section>
+
+<section id="earnlock" class="section reveal">
+  <h2 class="h2">EarnLock：歩いた分だけアプリが開く</h2>
+  <p class="lead">EarnLockは当スタジオのアプリです。Appleのスクリーンタイムの選択画面でアプリやカテゴリを選び、毎日の目標を決めます。無料版は歩数、Premiumでは運動時間とアクティブカロリーも選べます。目標の半分まで進むと、1つずつ選んだアプリの一部が1日1回、約1時間開きます。達成すれば、深夜0時まですべて開いたままです。iOS 17以降が必要です。</p>
+  <div class="grid grid-2 stagger">
+    <div class="card">
+      <div class="card-title">アプリ1つは無料</div>
+      <div class="card-text">アプリかカテゴリ1つを歩数目標でロックする機能は、すべてのウィジェットも含めてずっと無料です。アカウントは不要で、データはiPhoneの中に保存されます。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">シャドウウィーク</div>
+      <div class="card-text">最初の7日間は何もブロックせず、ブロックされていたはずの回数だけを数えます。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">緊急解放</div>
+      <div class="card-text">2桁の計算問題を解き、15分、30分、60分から選ぶと、その間だけアプリが開きます。使えるのは1日1回です。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">Premium</div>
+      <div class="card-text">月額{P_MONTHLY@earnlock}か年額{P_YEARLY@earnlock}（どちらも{TRIAL@earnlock}付き）、または買い切り{P_LIFETIME@earnlock}です。ロックするアプリが無制限になり、運動時間とアクティブカロリーの目標、Apple Watchアプリ、スマートスケジュールが加わります。</div>
+    </div>
+  </div>
+  <h3 class="h3" style="margin-top:var(--s-6);">EarnLockが向かない人</h3>
+  <div class="grid grid-2 stagger">
+    <div class="card">
+      <div class="card-title">ペアレンタルコントロールが必要</div>
+      <div class="card-text">EarnLockは自分のiPhoneを制限するアプリで、保護者向けの機能はありません。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">抜け道のないロックが欲しい</div>
+      <div class="card-text">EarnLockには、あえて1日1回の緊急解放を用意しています。また、iOSではEarnLockのスクリーンタイムへのアクセスをオフにできます。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">iPhoneもApple Watchも持たずに運動する</div>
+      <div class="card-text">進捗はAppleのヘルスケアから読み取るので、体を動かすときはiPhoneを持つか、Apple Watchを着ける必要があります。</div>
+    </div>
+    <div class="card">
+      <div class="card-title">持病がある</div>
+      <div class="card-text">EarnLockは医療機器ではなく、健康についての助言もしません。毎日の活動目標が体に影響するかもしれない場合は、先に医師に相談してください。</div>
+    </div>
+  </div>
+  <div class="grid grid-2 stagger" style="margin-top:var(--s-6);">
+    {% if app %}{% include app-card.html app=app %}{% endif %}
+  </div>
+  <p class="small" style="margin-top:var(--s-3);">月額、年額、買い切りのすべてがファミリー共有に対応しています。買い切りは1回だけの支払いで、自動更新はありません。</p>
+  <p class="small">詳しくは<a href="{% include l.html url="/journal/what-an-iphone-app-can-actually-block/" %}"{% if l_en %} hreflang="en"{% endif %}>iPhoneのアプリが実際にブロックできるもの、できないもの{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>。</p>
+</section>
+
+<section id="apps" class="section reveal">
+  <h2 class="h2">ほかの7本のアプリ</h2>
+  <p class="lead">内容は、日本のApp Storeにある各アプリの説明にもとづいています（App Store、2026年12月24日に確認）。当スタジオで試したものではありません。他社アプリの価格は日本のApp Storeのものです。</p>
+  <div class="grid grid-2 stagger">
+    <div class="card">
+      <div class="card-title">Blockin</div>
+      <div class="card-text">App Storeの説明によると、ブロックする時間帯や1日の利用時間を決められるほか、すぐにアプリを止めるクイックブロックがあります。Blockin MAXを利用すると、解除が不可能になるロックアウトモードや、解除しようとするたびに待ち時間が延びるタイムアウトモードを使えます。日本のApp Storeでの評価は5点満点中4.6（20,277件）です。iOS 16以降が必要です。無料でダウンロードでき、アプリ内購入は毎月プラン¥1,650、年間プラン¥6,600、買い切りプラン¥13,000です。<a href="https://apps.apple.com/jp/app/id1659162950" rel="noopener">App StoreでBlockinを見る</a></div>
+    </div>
+    <div class="card">
+      <div class="card-title">スタロック</div>
+      <div class="card-text">決めた時間だけスマホをロックするアプリです。SNSやゲームなど選んだアプリを制限でき、時間を決めてすぐロックする機能、予約ロック、ロック中も使える許可アプリがあります。App Storeの説明では、自分では解除できないアプリだとしています。日本のApp Storeでの評価は5点満点中4.7（9,691件）です。iOS 17以降が必要です。無料でダウンロードでき、アプリ内購入はマンスリープランが¥390から、年間プランが¥5,400、ライフタイムプランが¥11,900です。<a href="https://apps.apple.com/jp/app/id6504188981" rel="noopener">App Storeでスタロックを見る</a></div>
+    </div>
+    <div class="card">
+      <div class="card-title">Opal</div>
+      <div class="card-text">曜日や時間帯を指定してアプリやウェブサイトをブロックし、1日の利用時間の上限も設定できます。App Storeの説明によると、Deep Focusでは途中のキャンセルや回避ができません。日本のApp Storeでの評価は5点満点中4.6（4,364件）です。iOS 18以降が必要です。無料でダウンロードでき、アプリ内購入には月額¥1,990から、年額¥7,990からのプランがあります。<a href="https://apps.apple.com/jp/app/id1497465230" rel="noopener">App StoreでOpalを見る</a>、<a href="{% include l.html url="/alternatives/opal/" %}"{% if l_en %} hreflang="en"{% endif %}>EarnLockとの比較{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a></div>
+    </div>
+    <div class="card">
+      <div class="card-title">AppBlock</div>
+      <div class="card-text">時間、場所、Wi-Fiに合わせてアプリを自動でブロックします。ウェブサイトのブロック、アプリごとの使用制限、制限を回避できないようにするStrictモードもあります。日本のApp Storeでの評価は5点満点中4.5（2,241件）です。iOS 17以降が必要です。無料でダウンロードでき、Premiumは月額¥500から、年額¥3,900からです。<a href="https://apps.apple.com/jp/app/id1515753232" rel="noopener">App StoreでAppBlockを見る</a></div>
+    </div>
+    <div class="card">
+      <div class="card-title">one sec</div>
+      <div class="card-text">ショートカットのオートメーションを使い、設定したアプリを開くと深呼吸のアニメーションを表示します。完全にブロックするのではなく、アクセスを遅らせる仕組みです。無料のSafari拡張機能もあります。日本のApp Storeでの評価は5点満点中4.8（7,887件）です。iOS 15以降が必要です。1つのアプリなら無料で、one sec proは月額¥660、年額¥1,990、買い切り¥15,000です。<a href="https://apps.apple.com/jp/app/id1532875441" rel="noopener">App Storeでone secを見る</a>、<a href="{% include l.html url="/alternatives/one-sec/" %}"{% if l_en %} hreflang="en"{% endif %}>EarnLockとの比較{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a></div>
+    </div>
+    <div class="card">
+      <div class="card-title">スマホをやめれば魚が育つ</div>
+      <div class="card-text">育成ゲームをしながら目標達成をめざす集中タイマーです。iOSのスクリーンタイムを利用してアプリを制限し、ポモドーロタイマーとしても使えます。日本のApp Storeでの評価は5点満点中4.5（16,548件）です。iOS 18以降が必要です。無料でダウンロードでき、アプリ内購入には広告削除と便利機能（1ヶ月）の¥180などがあります。<a href="https://apps.apple.com/jp/app/id1669133971" rel="noopener">App Storeで「スマホをやめれば魚が育つ」を見る</a></div>
+    </div>
+    <div class="card">
+      <div class="card-title">Forest</div>
+      <div class="card-text">スマホを置いて集中すると木が育ち、早くやめると枯れます。許可リストを作ると、集中している間は気が散るアプリをブロックできます。タイムガードでは、スケジュールに沿ってブロックできます。日本のApp Storeでの評価は5点満点中4.7（10,803件）です。iOS 16以降が必要です。無料でダウンロードでき、アプリ内購入と有料のForest Plusがあります。<a href="https://apps.apple.com/jp/app/id866450515" rel="noopener">App StoreでForestを見る</a>、<a href="{% include l.html url="/alternatives/forest/" %}"{% if l_en %} hreflang="en"{% endif %}>EarnLockとの比較{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a></div>
+    </div>
+  </div>
+</section>
+
+<section id="hikaku" class="section reveal">
+  <h2 class="h2">9つの手段を並べて比較</h2>
+  <div class="card" style="overflow-x:auto;">
+    <table class="compare-matrix" style="width:100%;border-collapse:collapse;font-size:var(--text-sm);">
+      <thead>
+        <tr style="text-align:left;">
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">手段</th><th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">止め方</th><th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">料金</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>スクリーンタイム</strong>（Apple）</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">許容時間とスケジュール</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">標準機能</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>EarnLock</strong>（当スタジオ）</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">目標達成までロック</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">1アプリ無料</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>Blockin</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">時間帯・利用時間</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">月額¥1,650</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>スタロック</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">時間を決めてロック</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">月額¥390から</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>Opal</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">スケジュール・上限</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">月額¥1,990から</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>AppBlock</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">時間・場所・Wi-Fi</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">月額¥500から</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>one sec</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">開く前に深呼吸</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">1アプリ無料</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>スマホをやめれば魚が育つ</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">集中タイマー</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">ダウンロード無料</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>Forest</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">集中タイマー</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">ダウンロード無料</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="small" style="margin-top:var(--s-3);">料金の欄は、有料プランの月額か、無料で使える範囲です。EarnLock、one sec、「スマホをやめれば魚が育つ」、Forestにも、有料プランかアプリ内購入があります。</p>
+</section>
+
+<section id="faq" class="section reveal">
+  <div class="section-center"><p class="overline">質問</p><h2 class="h2">よくある質問</h2></div>
+  <div class="faq">
+    <details class="faq-item" open><summary>iPhoneのスクリーンタイムを制限するにはどうすればいいですか？</summary><div class="faq-a">「設定」＞「スクリーンタイム」を開きます。iOS 27では、「許容時間」で1日に使える時間を決めます。デバイス全体の時間と、「エンターテインメント」「ゲーム」「ソーシャルメディア」などのカテゴリごとの時間を設定できます。使える時間帯は「スクリーンタイムのスケジュール」で決めます。初めてのときは「アプリとウェブサイトのアクティビティをオンにする」をタップします。この2つの機能を使うには、すべてのAppleデバイスがバージョン27以降である必要があります。このページでは、それより前のバージョンは説明していません。</div></details>
+    <details class="faq-item"><summary>スクリーンタイムの「制限を無視」をできなくする方法はありますか？</summary><div class="faq-a">このページで参照したAppleの案内には、その方法は載っていません。スクリーンタイムパスコードという機能もありますが、自分で決めたパスコードは自分で入力できます。つい外してしまう場合は、解除しにくいアプリを足す方法があります。App Storeの説明によると、スタロックは自分では解除できず、BlockinはBlockin MAXのロックアウトモードで解除が不可能になり、OpalのDeep Focusは途中でキャンセルも回避もできません。AppBlockには、制限を回避できないようにするStrictモードがあります。当スタジオのEarnLockは、歩数などの目標を達成するまでアプリをロックします。ただし1日1回の緊急解放があり、iOSでEarnLockのスクリーンタイムへのアクセスをオフにすることもできます。</div></details>
+    <details class="faq-item"><summary>Instagramだけを制限できますか？</summary><div class="faq-a">このページで参照したAppleの案内にあるのは、カテゴリごとの許容時間と1日の合計時間です。アプリ1つだけを制限する手順は載っていません。App Storeの説明によると、OpalとAppBlockではアプリごとに使う時間の上限を決められ、one secはInstagramなどを開くと深呼吸のアニメーションを表示します。当スタジオのEarnLockでは、Instagramだけを選んで、歩数目標を達成するまでロックできます。</div></details>
+    <details class="faq-item"><summary>無料で使えるアプリはありますか？</summary><div class="faq-a">スクリーンタイムはiPhoneの標準機能なので、何もインストールせずに使えます。このページの8本はどれも無料でダウンロードできます。当スタジオのEarnLockは、アプリかカテゴリ1つを歩数目標でロックする機能がずっと無料で、アカウントも必要ありません。one secは、App Storeの説明によると1つのアプリなら無料で、それ以上はone sec proが必要です。</div></details>
+    <details class="faq-item"><summary>日本語に対応していますか？</summary><div class="faq-a">はい。このページで紹介している8本は、どれも日本語に対応しています（App Store、2026年12月24日に確認）。</div></details>
+    <details class="faq-item"><summary>子どものスマホ制限にも使えますか？</summary><div class="faq-a">このページは、自分のiPhoneを制限したい人向けです。当スタジオのEarnLockには、ペアレンタルコントロールの機能はありません。子どものデバイスについては、Appleが「子供と家族向けのAppleデバイス」で案内しています。</div></details>
+  </div>
+</section>
+
+<section class="cta-section reveal">
+  <p class="overline">始めてみる</p>
+  <h2 class="h2">続けられる歯止めを選ぶ</h2>
+  <p class="lead">スクリーンタイムを開いて、いちばん時間を使っているアプリを確認し、続けられそうな歯止めを選んでください。歩いてアプリを開ける方法を試すなら、当スタジオのEarnLockがアプリ1つまで無料です。予定ややることの整理には、<a href="{% include l.html url="/for/calm-productivity/" %}"{% if l_en %} hreflang="en"{% endif %}>連続記録に追われない仕事効率化アプリ{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>のページも参考にしてください。</p>
+  <div class="actions">
+    <a class="btn btn-primary" href="{% include l.html url="/apps/earnlock/" %}"{% if l_en %} hreflang="en"{% endif %}>EarnLockを見る{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+    <a class="btn btn-secondary" href="{% include l.html url="/guides/" %}"{% if l_en %} hreflang="en"{% endif %}>すべてのガイド{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>
