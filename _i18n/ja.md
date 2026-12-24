@@ -13,7 +13,7 @@ Pages are written from the ENGLISH pages, never from another translation.
 | Tier 1 pages | written (Sonnet, one writer per app page) and reviewed by separate agents on another model 2026-12-24, no native review yet: home, apps hub, 26 app pages (Goful unlisted), 26 support pages, 26 privacy policies + Clippet terms, about, support hub, transparency (+ `_data/i18n_transparency/ja.yml`), llms.txt, llms-full.txt, 26 OG cards. Home, hub, about and every app page had a blind back-translation check |
 | Tier 2 pages | written (Sonnet, one writer per page) and reviewed by five separate agents on another model 2026-12-24, no native review yet: 6 guides, 5 local-only guides (iphone-screen-time-limits, shift-calendar-apps, iphone-countdown-widget, one-time-purchase-iphone-apps, bill-splitting-apps), 5 audience pages (for/indie-ios-developers included: Japan is the only language that has it), both hubs, 16 llms.txt lines. Tier 2 complete |
 | Tier 3 pages | written (Sonnet, three to five pages per writer) and reviewed by separate agents on another model 2026-12-24, no native review yet: hub and 151 comparisons in batches 1 to 4 (22, 27, 41, 61), incl. 71 Japan-only: shoko, minna-no-tsumeshogi, hyakutan-shogi, kento-shogi, kifumi-ai, duolingo-chess, minna-no-chess, age-of-history, stresswatch, sleep-cycle, jukusui-alarm, sleep-meister, stress-scan, otterlife, ringconn, supershift, nasukare, shift-work-calendar, shifter, kintore-memo, burnfit, gymwork, nike-training-club, smayame, blockin, sutarokku, shuchu, appblock, oazuke, todoist, ticktick, structured, microsoft-to-do, google-tasks, tiimo, lifebear, jorte, keizoku-suru-gijutsu, minchalle, my-routine, thedaybefore, ato-nannichi, koishite, cajico, petnote-plus, pet-techo, dokonoko, ilovepdf, smallpdf, kantan-douga-asshuku, the-unarchiver, clipy, copipe-cho, clibor, aloha-browser, sleipnir, firefox-focus, duckduckgo, moneyforward-me, zaim, moneytree, walica, paypay-warikan, recopay, iphone-measure-app, madori-touch, magicplan, block-blast, mainichi-noutore, peak, lumosity. Tier 3 complete; what was left out and why: see the research file |
-| Tier 4 pages | written (Sonnet, two to five posts per writer) and reviewed by separate agents on another model, 2026-12-24, no native review yet: journal hub and 106 posts in batches 1 to 7 (15, 22, 12, 12, 16, 14, 15), 89 of them Japan-only. More batches follow |
+| Tier 4 pages | written (Sonnet, two to five posts per writer) and reviewed by separate agents on another model, 2026-12-24, no native review yet: journal hub and 126 posts in batches 1 to 8 (15, 22, 12, 12, 16, 14, 15, 20), 104 of them Japan-only. More batches follow |
 | Live | yes, `live: true` since 2026-12-24 (Tier 1; 81 indexable URLs, 99 with Tier 2, Goful's 3 pages unlisted) |
 | Native review | none (NATIVE REVIEWER: none). Every page is logged as "no native review yet" |
 | Build time | 219 s for the full site before Japanese (2026-12-24) |
@@ -485,6 +485,26 @@ Queries that moved to a post: `夜勤明け 過ごし方` (from for/shift-worker
 | journal/time-blocking* | Taskful Day | `タイムブロッキング` | `タイムブロッキングとは`, `タイムブロッキング やり方`, `タイムブロッキング 手帳` |
 | journal/how-to-stop-procrastinating* | Taskful Day | `先延ばし 癖` | `先延ばし癖 治し方`, `先延ばし癖 原因`, `先延ばし 改善` |
 | journal/how-to-plan-your-day* | Taskful Day | `スケジュール 立て方` | `スケジュール 立て方 1日`, `スケジュール 立て方 コツ`, `スケジュール 立て方 仕事` |
+| journal/compress-a-video-for-email | MediaKit | `動画 メール 送る` | `動画 メール 送れない`, `動画 容量 大きい 送る`, `動画 を メール で 送る gmail` |
+| journal/iphone-clipboard-history | Clippet | `iphone クリップボード どこ` | `iphone クリップボード どこで見る`, `クリップボード に コピー どこ iphone`, `クリップボードとは iphone` |
+| journal/mac-clipboard-history | Clippet | `mac コピー 履歴` | `mac コピー履歴確認`, `mac コピー 履歴 ショートカット`, `mac コピー 履歴 アプリ` |
+| journal/fullscreen-web-video-on-iphone | OneHander | `ピクチャインピクチャ できない` | `ピクチャインピクチャ できない iphone`, `ピクチャインピクチャ できない youtube`, `ピクチャインピクチャ できない safari` |
+| journal/left-handed-iphone-settings | OneHander | `iphone 左利き` | `iphone 左利き 設定`, `iphone 左利きモード`, `iphone 左利き 使い づらい` |
+| journal/compress-video-without-losing-quality* | MediaKit | `動画 圧縮 画質` | `動画 圧縮 画質落とさず`, `動画 圧縮 画質落とさず iphone`, `動画 圧縮 画質そのまま` |
+| journal/send-long-videos-on-line* | MediaKit | `line 動画 送れない` | `line 動画 送れない 容量`, `line 動画 5分以上`, `line 動画 画質 落とさず 送る` |
+| journal/iphone-video-file-size* | MediaKit | `iphone 動画 容量` | `iphone 動画 容量 小さく`, `iphone 動画 1分 容量`, `iphone 動画 1時間 容量` |
+| journal/heic-to-jpg-on-iphone* | MediaKit | `heic jpg 変換 iphone` | `heic jpg 変換 iphone 設定`, `heic jpg 変換 iphone ファイル`, `heicとは` |
+| journal/mov-to-mp4* | MediaKit | `mov mp4 変換` | `mov mp4 変換 iphone`, `mov mp4 違い`, `mov mp4 変換 無料` |
+| journal/webp-to-jpg* | MediaKit | `webp jpg 変換` | `webp jpg 変換 一括`, `webpとは`, `webp jpg 変換 mac` |
+| journal/h264-or-h265* | MediaKit | `h264 h265 違い` | `h264 h265 違い 画質`, `h264 h265 違い youtube`, `h264 h265 av1 違い` |
+| journal/extract-audio-from-video* | MediaKit | `動画 音声 抽出` | `動画 音声 抽出 無料`, `動画 音声 抽出 iphone`, `動画 音声 抽出 wav` |
+| journal/merge-pdfs-on-iphone-and-mac* | MediaKit | `pdf 結合 iphone` | `pdf 結合 iphone 無料`, `写真 pdf 結合 iphone`, `pdf 結合 スマホ` |
+| journal/compress-pdf* | MediaKit | `pdf 圧縮` | `pdf 圧縮 無料`, `pdf 圧縮 mac`, `pdf 圧縮 mac プレビュー` |
+| journal/compress-images* | MediaKit | `画像 容量 小さく` | `画像 容量 小さく スマホ`, `画像 容量 小さく パソコン`, `画像 圧縮` |
+| journal/remove-photo-metadata* | MediaKit | `写真 情報 削除` | `写真 位置情報 削除 iphone`, `exif 削除 iphone`, `写真の位置情報を消す方法` |
+| journal/garbled-zip-file-names* | MediaKit | `zip 文字化け mac` | `mac zip windows 文字化け`, `mac zip 解凍 文字化け`, `mac で作成した zip 文字化け` |
+| journal/open-rar-files* | MediaKit | `rar 解凍 mac` | `rar 解凍 mac フリー`, `rar 解凍 mac コマンド`, `rar 解凍 iphone` |
+| journal/universal-clipboard* | Clippet | `ユニバーサルクリップボード` | `ユニバーサルクリップボード できない`, `ユニバーサルクリップボード 設定`, `iphone mac コピペ` |
 
 ## Content that needs care in Japan
 
