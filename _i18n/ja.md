@@ -13,7 +13,7 @@ Pages are written from the ENGLISH pages, never from another translation.
 | Tier 1 pages | written (Sonnet, one writer per app page) and reviewed by separate agents on another model 2026-12-24, no native review yet: home, apps hub, 26 app pages (Goful unlisted), 26 support pages, 26 privacy policies + Clippet terms, about, support hub, transparency (+ `_data/i18n_transparency/ja.yml`), llms.txt, llms-full.txt, 26 OG cards. Home, hub, about and every app page had a blind back-translation check |
 | Tier 2 pages | written (Sonnet, one writer per page) and reviewed by five separate agents on another model 2026-12-24, no native review yet: 6 guides, 5 local-only guides (iphone-screen-time-limits, shift-calendar-apps, iphone-countdown-widget, one-time-purchase-iphone-apps, bill-splitting-apps), 5 audience pages (for/indie-ios-developers included: Japan is the only language that has it), both hubs, 16 llms.txt lines. Tier 2 complete |
 | Tier 3 pages | written (Sonnet, three to five pages per writer) and reviewed by separate agents on another model 2026-12-24, no native review yet: hub and 151 comparisons in batches 1 to 4 (22, 27, 41, 61), incl. 71 Japan-only: shoko, minna-no-tsumeshogi, hyakutan-shogi, kento-shogi, kifumi-ai, duolingo-chess, minna-no-chess, age-of-history, stresswatch, sleep-cycle, jukusui-alarm, sleep-meister, stress-scan, otterlife, ringconn, supershift, nasukare, shift-work-calendar, shifter, kintore-memo, burnfit, gymwork, nike-training-club, smayame, blockin, sutarokku, shuchu, appblock, oazuke, todoist, ticktick, structured, microsoft-to-do, google-tasks, tiimo, lifebear, jorte, keizoku-suru-gijutsu, minchalle, my-routine, thedaybefore, ato-nannichi, koishite, cajico, petnote-plus, pet-techo, dokonoko, ilovepdf, smallpdf, kantan-douga-asshuku, the-unarchiver, clipy, copipe-cho, clibor, aloha-browser, sleipnir, firefox-focus, duckduckgo, moneyforward-me, zaim, moneytree, walica, paypay-warikan, recopay, iphone-measure-app, madori-touch, magicplan, block-blast, mainichi-noutore, peak, lumosity. Tier 3 complete; what was left out and why: see the research file |
-| Tier 4 pages | written (Sonnet, two to five posts per writer) and reviewed by separate agents on another model, 2026-12-24, no native review yet: journal hub and 15 posts in batch 1 (15), 9 of them Japan-only. More batches follow |
+| Tier 4 pages | written (Sonnet, two to five posts per writer) and reviewed by separate agents on another model, 2026-12-24, no native review yet: journal hub and 37 posts in batches 1 to 2 (15, 22), 28 of them Japan-only. More batches follow |
 | Live | yes, `live: true` since 2026-12-24 (Tier 1; 81 indexable URLs, 99 with Tier 2, Goful's 3 pages unlisted) |
 | Native review | none (NATIVE REVIEWER: none). Every page is logged as "no native review yet" |
 | Build time | 219 s for the full site before Japanese (2026-12-24) |
@@ -394,6 +394,28 @@ Queries that moved to a post: `夜勤明け 過ごし方` (from for/shift-worker
 | journal/supercompensation-time* | GymLogger X | `超回復 時間` | `超回復 時間 部位`, `超回復 時間 年齢`, `筋トレ 超回復 時間` |
 | journal/cardio-before-or-after-weights* | GymLogger X | `筋トレ 有酸素 順番` | `筋トレ 有酸素 順番 ダイエット`, `筋トレ 有酸素 順番 筋肥大`, `筋トレ 有酸素 順番 時間` |
 | journal/10000-steps-distance-and-time* | EarnLock | `1万歩 何キロ` | `1万歩 時間`, `1万歩 カロリー`, `8000歩 何キロ` |
+| journal/apple-watch-hrv-without-a-baseline | Observa | `心拍変動 平均` | `心拍変動 平均 50代`, `心拍変動 平均 30代`, `心拍変動 正常値` |
+| journal/how-to-sleep-after-a-night-shift | AfterShift | `夜勤明け 過ごし方` | `夜勤明け 寝れない`, `夜勤明け 睡眠時間`, `夜勤明け 過ごし方 看護師` |
+| journal/how-to-sleep-on-call | AfterShift | `当直明け` | `当直明け 過ごし方`, `当直 睡眠`, `オンコール 寝れない` |
+| journal/resting-heart-rate-by-age* | Observa | `安静時心拍数 年齢` | `安静時心拍数 年齢別`, `安静時心拍数 平均 年齢別`, `安静時心拍数 正常値` |
+| journal/heart-rate-while-sleeping* | Observa | `睡眠中 心拍数` | `睡眠中 心拍数 低い`, `睡眠中 心拍数 平均`, `睡眠中 心拍数 30台` |
+| journal/blood-oxygen-normal-range* | Observa | `血中酸素濃度 正常値` | `血中酸素濃度 正常値 睡眠時`, `血中酸素濃度 正常値 高齢者`, `血中酸素 睡眠中` |
+| journal/vo2-max-by-age* | Observa | `最大酸素摂取量 平均` | `最大酸素摂取量 年齢別`, `最大酸素摂取量 平均 40代`, `最大酸素摂取量 平均 50代` |
+| journal/heart-rate-zones* | Observa | `心拍ゾーン` | `心拍ゾーン 計算`, `心拍ゾーン2`, `ゾーン2 心拍数` |
+| journal/apple-watch-sleep-score-explained* | Observa | `apple watch 睡眠スコア` | `apple watch 睡眠スコア 見方`, `apple watch 睡眠スコア 仕組み`, `apple watch 睡眠スコア 精度` |
+| journal/apple-watch-blood-pressure* | Observa | `apple watch 血圧` | `apple watch 血圧測定`, `apple watch 高血圧通知`, `apple watch 高血圧通知 対応機種` |
+| journal/apple-watch-sleep-apnea* | Observa | `apple watch 無呼吸` | `apple watch 無呼吸症候群`, `apple watch 無呼吸症候群 設定`, `apple watch 無呼吸 精度` |
+| journal/core-sleep* | Observa | `コア睡眠` | `コア睡眠とは`, `コア睡眠 多い`, `コア睡眠 理想` |
+| journal/deep-sleep* | Observa | `深い睡眠 理想` | `深い睡眠 時間`, `深い睡眠 割合`, `深い睡眠 何分` |
+| journal/rem-sleep* | Observa | `レム睡眠 時間` | `レム睡眠 時間 平均`, `レム睡眠 割合`, `レム睡眠 割合 理想` |
+| journal/sleep-duration-by-age* | Observa | `睡眠時間 年齢別` | `睡眠時間 年齢別 平均`, `睡眠時間 理想`, `睡眠時間 平均` |
+| journal/catching-up-on-sleep* | AfterShift | `睡眠負債 解消` | `睡眠負債 解消 何日`, `睡眠負債 解消できない`, `睡眠負債 解消方法` |
+| journal/nap-on-a-night-shift* | AfterShift | `夜勤 仮眠 時間` | `夜勤 仮眠 時間 法律`, `夜勤 仮眠時間 労働基準法`, `夜勤 仮眠 時間 看護師` |
+| journal/how-long-to-nap* | AfterShift | `昼寝 時間` | `昼寝 時間 ベスト`, `昼寝 時間 最適`, `仮眠 20分` |
+| journal/how-long-caffeine-lasts* | AfterShift | `カフェイン 効果 時間` | `カフェイン 抜ける時間`, `カフェイン 抜ける時間 計算`, `カフェイン 何時間前まで` |
+| journal/shift-patterns-and-days-off* | AfterShift | `4勤2休` | `4勤2休 年間休日`, `4勤2休 きつい`, `3勤3休` |
+| journal/night-work-hours-and-pay* | AfterShift | `深夜手当 何時から` | `深夜手当 何時から 正社員`, `バイト 深夜手当 何時から何時まで`, `残業 深夜手当 何時から` |
+| journal/is-night-work-bad-for-you* | AfterShift | `夜勤 体に悪い` | `夜勤 体に悪い 嘘`, `看護師 夜勤 体に悪い`, `夜勤 寿命` |
 
 ## Content that needs care in Japan
 

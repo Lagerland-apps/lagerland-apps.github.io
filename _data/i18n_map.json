@@ -2035,6 +2035,7 @@
     "es-mx": "/es-mx/journal/apple-watch-hrv-without-a-baseline/",
     "fr": "/fr/journal/apple-watch-hrv-without-a-baseline/",
     "it": "/it/journal/apple-watch-hrv-without-a-baseline/",
+    "ja": "/ja/journal/apple-watch-hrv-without-a-baseline/",
     "nl": "/nl/journal/apple-watch-hrv-without-a-baseline/",
     "pt": "/pt/journal/apple-watch-hrv-without-a-baseline/",
     "pt-br": "/pt-br/journal/apple-watch-hrv-without-a-baseline/"
@@ -2225,11 +2226,13 @@
     "en": "/journal/how-to-sleep-after-a-night-shift/",
     "es-mx": "/es-mx/journal/how-to-sleep-after-a-night-shift/",
     "fr": "/fr/journal/how-to-sleep-after-a-night-shift/",
+    "ja": "/ja/journal/how-to-sleep-after-a-night-shift/",
     "nl": "/nl/journal/how-to-sleep-after-a-night-shift/"
   },
   "/journal/how-to-sleep-on-call/": {
     "de": "/de/journal/how-to-sleep-on-call/",
-    "en": "/journal/how-to-sleep-on-call/"
+    "en": "/journal/how-to-sleep-on-call/",
+    "ja": "/ja/journal/how-to-sleep-on-call/"
   },
   "/journal/i-will-not-ask-for-your-bank-login/": {
     "de": "/de/journal/i-will-not-ask-for-your-bank-login/",

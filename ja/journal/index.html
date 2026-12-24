@@ -4,16 +4,16 @@ ref: /journal/
 permalink: /ja/journal/
 translated_from: 2026-10-26
 title: "ブログ"
-quick_answer: "Lagerland Appsのブログは、毎日の暮らしで出てくる疑問に、出典を示しながら1本の記事で1つずつ答えます。テーマは筋トレと歩数です。どの記事にも、当スタジオのアプリで役立つ点と、できないことを書いています。健康、ペット、法律、お金の記事は公的機関の資料や研究をもとにしていますが、医師、獣医師、弁護士、税理士の助言に代わるものではありません。"
+quick_answer: "Lagerland Appsのブログは、毎日の暮らしで出てくる疑問に、出典を示しながら1本の記事で1つずつ答えます。テーマは筋トレと歩数、心拍数と血中酸素、睡眠、夜勤とシフト勤務です。どの記事にも、当スタジオのアプリで役立つ点と、できないことを書いています。健康、ペット、法律、お金の記事は公的機関の資料や研究をもとにしていますが、医師、獣医師、弁護士、税理士の助言に代わるものではありません。"
 seo:
-  title: "筋トレと歩数の疑問に出典つきで答える"
-  description: "筋トレの頻度、回数、セット数、休憩時間、1日の歩数など、よくある疑問に研究と公的な資料をもとに1本ずつ答えるブログです。"
+  title: "出典つきで答える暮らしのQ&Aブログ"
+  description: "筋トレや睡眠、夜勤など、暮らしの中で出てくる疑問に、公的機関の資料や研究を示しながら、1本の記事で1つずつ答えるブログです。"
   keywords:
     - lagerland apps ブログ
     - 筋トレ 毎日
+    - 昼寝 効果
     - 筋トレ 停滞期
     - 筋トレ 時間帯
-    - 筋トレ 何分
 last_updated: 2026-12-24
 ---
 {%- include t.html -%}
@@ -68,7 +68,29 @@ last_updated: 2026-12-24
     { "@type": "ListItem", "position": 12, "url": "{{ site.url }}/ja/journal/training-with-sore-muscles/", "name": "筋肉痛でも筋トレしていい？休む目安と受診が必要なサイン" },
     { "@type": "ListItem", "position": 13, "url": "{{ site.url }}/ja/journal/supercompensation-time/", "name": "超回復の時間は48〜72時間？部位と年齢を研究で確かめる" },
     { "@type": "ListItem", "position": 14, "url": "{{ site.url }}/ja/journal/cardio-before-or-after-weights/", "name": "筋トレと有酸素運動の順番はどっちが先？目的別の答え" },
-    { "@type": "ListItem", "position": 15, "url": "{{ site.url }}/ja/journal/10000-steps-distance-and-time/", "name": "1万歩は何キロ？身長別の距離と時間、消費カロリーの目安" }
+    { "@type": "ListItem", "position": 15, "url": "{{ site.url }}/ja/journal/10000-steps-distance-and-time/", "name": "1万歩は何キロ？身長別の距離と時間、消費カロリーの目安" },
+    { "@type": "ListItem", "position": 16, "url": "{{ site.url }}/ja/journal/apple-watch-hrv-without-a-baseline/", "name": "心拍変動の平均はどのくらい？年齢別の目安とApple Watchの値の読み方" },
+    { "@type": "ListItem", "position": 17, "url": "{{ site.url }}/ja/journal/resting-heart-rate-by-age/", "name": "安静時心拍数の年齢別の平均は？20代から80代の表と正常値、高いときの対処" },
+    { "@type": "ListItem", "position": 18, "url": "{{ site.url }}/ja/journal/heart-rate-while-sleeping/", "name": "睡眠中の心拍数の平均は？30台や40台は低すぎるのか、夜中に上がる原因も" },
+    { "@type": "ListItem", "position": 19, "url": "{{ site.url }}/ja/journal/blood-oxygen-normal-range/", "name": "血中酸素濃度の正常値は？睡眠時・高齢者の目安と低いときの対応" },
+    { "@type": "ListItem", "position": 20, "url": "{{ site.url }}/ja/journal/vo2-max-by-age/", "name": "最大酸素摂取量の平均は？年代別・男女別のVO2max目安表" },
+    { "@type": "ListItem", "position": 21, "url": "{{ site.url }}/ja/journal/heart-rate-zones/", "name": "心拍ゾーンの計算方法と年齢別の早見表、ゾーン2と脂肪燃焼の心拍数" },
+    { "@type": "ListItem", "position": 22, "url": "{{ site.url }}/ja/journal/apple-watch-blood-pressure/", "name": "Apple Watchで血圧は測れる？高血圧パターンの通知と家庭での測り方" },
+    { "@type": "ListItem", "position": 23, "url": "{{ site.url }}/ja/journal/apple-watch-sleep-score-explained/", "name": "Apple Watchの睡眠スコアの見方：100点の配分、5段階の評価、精度" },
+    { "@type": "ListItem", "position": 24, "url": "{{ site.url }}/ja/journal/apple-watch-sleep-apnea/", "name": "Apple Watchの無呼吸通知の設定と対応機種、精度、受診の目安" },
+    { "@type": "ListItem", "position": 25, "url": "{{ site.url }}/ja/journal/core-sleep/", "name": "コア睡眠とは？レム睡眠・深い睡眠との違いと割合の目安" },
+    { "@type": "ListItem", "position": 26, "url": "{{ site.url }}/ja/journal/deep-sleep/", "name": "深い睡眠の理想は何分？時間と割合の目安、増やし方" },
+    { "@type": "ListItem", "position": 27, "url": "{{ site.url }}/ja/journal/rem-sleep/", "name": "レム睡眠の時間はどれくらい？平均の割合と少ないとき・多いとき" },
+    { "@type": "ListItem", "position": 28, "url": "{{ site.url }}/ja/journal/sleep-duration-by-age/", "name": "睡眠時間は年齢別に何時間必要？目安と日本人の平均" },
+    { "@type": "ListItem", "position": 29, "url": "{{ site.url }}/ja/journal/catching-up-on-sleep/", "name": "睡眠負債の解消は何日かかる？寝だめの効果と研究でわかること" },
+    { "@type": "ListItem", "position": 30, "url": "{{ site.url }}/ja/journal/how-long-to-nap/", "name": "昼寝の時間は何分がベスト？仮眠20分とパワーナップのやり方" },
+    { "@type": "ListItem", "position": 31, "url": "{{ site.url }}/ja/journal/how-long-caffeine-lasts/", "name": "カフェインの効果は何時間続く？抜ける時間の計算と寝る前の締め切り" },
+    { "@type": "ListItem", "position": 32, "url": "{{ site.url }}/ja/journal/how-to-sleep-after-a-night-shift/", "name": "夜勤明けの過ごし方：帰り道、暗い寝室、仮眠、休日の寝方" },
+    { "@type": "ListItem", "position": 33, "url": "{{ site.url }}/ja/journal/how-to-sleep-on-call/", "name": "当直明けとオンコールの睡眠：眠りが浅くなる理由と回復の仕方" },
+    { "@type": "ListItem", "position": 34, "url": "{{ site.url }}/ja/journal/nap-on-a-night-shift/", "name": "夜勤の仮眠時間は何分がいい？夜勤中と夜勤前の目安と法律" },
+    { "@type": "ListItem", "position": 35, "url": "{{ site.url }}/ja/journal/shift-patterns-and-days-off/", "name": "4勤2休の年間休日は？3勤3休など交代勤務の形を比較" },
+    { "@type": "ListItem", "position": 36, "url": "{{ site.url }}/ja/journal/night-work-hours-and-pay/", "name": "深夜手当は何時から何時まで？割増率と計算のしかた" },
+    { "@type": "ListItem", "position": 37, "url": "{{ site.url }}/ja/journal/is-night-work-bad-for-you/", "name": "夜勤は体に悪い？寿命・がん・心臓の研究でわかっていること" }
   ]
 }
 </script>
@@ -81,6 +103,10 @@ last_updated: 2026-12-24
 </section>
 
 {% include quick-answer.html %}
+
+<nav class="section" aria-label="テーマ">
+  <p class="small"><a href="#theme-1">筋トレと歩数</a>・<a href="#theme-2">心拍数とApple Watch</a>・<a href="#theme-3">睡眠と昼寝</a>・<a href="#theme-4">夜勤とシフト勤務</a></p>
+</nav>
 
 <section class="section reveal" id="theme-1">
   <h2 class="h2">筋トレと歩数</h2>
@@ -144,6 +170,112 @@ last_updated: 2026-12-24
     <a class="card card-app" href="/ja/journal/10000-steps-distance-and-time/">
       <div class="card-title">1万歩は何キロ？身長別の距離と時間、消費カロリーの目安</div>
       <div class="card-text">1万歩と8,000歩の距離、かかる時間、消費カロリーの目安を、身長別、体重別の表で確認できます。</div>
+    </a>
+  </div>
+</section>
+
+<section class="section reveal" id="theme-2">
+  <h2 class="h2">心拍数とApple Watch</h2>
+  <div class="grid grid-2 stagger">
+    <a class="card card-app" href="/ja/journal/apple-watch-hrv-without-a-baseline/">
+      <div class="card-title">心拍変動の平均はどのくらい？年齢別の目安とApple Watchの値の読み方</div>
+      <div class="card-text">心拍変動の年齢別の平均値と、Apple Watchの数値を自分のふだんの値と比べる読み方。</div>
+    </a>
+    <a class="card card-app" href="/ja/journal/resting-heart-rate-by-age/">
+      <div class="card-title">安静時心拍数の年齢別の平均は？20代から80代の表と正常値、高いときの対処</div>
+      <div class="card-text">安静時心拍数の年代別・男女別の平均、人間ドックの判定区分、高いときの受診の目安。</div>
+    </a>
+    <a class="card card-app" href="/ja/journal/heart-rate-while-sleeping/">
+      <div class="card-title">睡眠中の心拍数の平均は？30台や40台は低すぎるのか、夜中に上がる原因も</div>
+      <div class="card-text">睡眠中の心拍数の平均と幅、30台や40台の見方、夜中に上がる原因と受診の目安。</div>
+    </a>
+    <a class="card card-app" href="/ja/journal/blood-oxygen-normal-range/">
+      <div class="card-title">血中酸素濃度の正常値は？睡眠時・高齢者の目安と低いときの対応</div>
+      <div class="card-text">SpO2の正常値と受診の目安、睡眠中や高齢者の見方、Apple Watchの数字の限界をまとめました。</div>
+    </a>
+    <a class="card card-app" href="/ja/journal/vo2-max-by-age/">
+      <div class="card-title">最大酸素摂取量の平均は？年代別・男女別のVO2max目安表</div>
+      <div class="card-text">年代別・男女別の最大酸素摂取量の平均と、健康づくりのための基準値を表で確かめられます。</div>
+    </a>
+    <a class="card card-app" href="/ja/journal/heart-rate-zones/">
+      <div class="card-title">心拍ゾーンの計算方法と年齢別の早見表、ゾーン2と脂肪燃焼の心拍数</div>
+      <div class="card-text">5つの心拍ゾーンを年齢別に計算した早見表と、最大心拍数の式、脂肪燃焼の心拍数の目安。</div>
+    </a>
+    <a class="card card-app" href="/ja/journal/apple-watch-blood-pressure/">
+      <div class="card-title">Apple Watchで血圧は測れる？高血圧パターンの通知と家庭での測り方</div>
+      <div class="card-text">Apple Watchは血圧の数値を測れません。高血圧パターンの通知の対応機種と精度、血圧計での測り方を確認できます。</div>
+    </a>
+  </div>
+</section>
+
+<section class="section reveal" id="theme-3">
+  <h2 class="h2">睡眠と昼寝</h2>
+  <div class="grid grid-2 stagger">
+    <a class="card card-app" href="/ja/journal/apple-watch-sleep-score-explained/">
+      <div class="card-title">Apple Watchの睡眠スコアの見方：100点の配分、5段階の評価、精度</div>
+      <div class="card-text">Apple Watchの睡眠スコアの配点と5段階の評価、出ないときの確認点、精度の研究がわかります。</div>
+    </a>
+    <a class="card card-app" href="/ja/journal/apple-watch-sleep-apnea/">
+      <div class="card-title">Apple Watchの無呼吸通知の設定と対応機種、精度、受診の目安</div>
+      <div class="card-text">Apple Watchの無呼吸通知の条件と設定、臨床試験の精度、通知がなくても受診したい症状がわかります。</div>
+    </a>
+    <a class="card card-app" href="/ja/journal/core-sleep/">
+      <div class="card-title">コア睡眠とは？レム睡眠・深い睡眠との違いと割合の目安</div>
+      <div class="card-text">Apple Watchの「コア睡眠」は浅いノンレム睡眠のこと。割合の目安と、多いときの見方をまとめます。</div>
+    </a>
+    <a class="card card-app" href="/ja/journal/deep-sleep/">
+      <div class="card-title">深い睡眠の理想は何分？時間と割合の目安、増やし方</div>
+      <div class="card-text">深い睡眠の時間と割合の目安を研究の値で示し、少ないときの見方と増やすためにできることをまとめます。</div>
+    </a>
+    <a class="card card-app" href="/ja/journal/rem-sleep/">
+      <div class="card-title">レム睡眠の時間はどれくらい？平均の割合と少ないとき・多いとき</div>
+      <div class="card-text">レム睡眠の平均的な時間と割合、少ない日と多い日の理由、ノンレム睡眠との違いをまとめます。</div>
+    </a>
+    <a class="card card-app" href="/ja/journal/sleep-duration-by-age/">
+      <div class="card-title">睡眠時間は年齢別に何時間必要？目安と日本人の平均</div>
+      <div class="card-text">年齢別の睡眠時間の目安と、10代から85歳以上までの日本人の平均を表でまとめました。</div>
+    </a>
+    <a class="card card-app" href="/ja/journal/catching-up-on-sleep/">
+      <div class="card-title">睡眠負債の解消は何日かかる？寝だめの効果と研究でわかること</div>
+      <div class="card-text">睡眠負債は何日で戻るのか、休日の寝だめはどこまで効くのかを研究からたどります。</div>
+    </a>
+    <a class="card card-app" href="/ja/journal/how-long-to-nap/">
+      <div class="card-title">昼寝の時間は何分がベスト？仮眠20分とパワーナップのやり方</div>
+      <div class="card-text">昼寝は30分以内が目安です。10分、20分、30分、60分の研究の違いと、コーヒーナップのやり方をまとめます。</div>
+    </a>
+    <a class="card card-app" href="/ja/journal/how-long-caffeine-lasts/">
+      <div class="card-title">カフェインの効果は何時間続く？抜ける時間の計算と寝る前の締め切り</div>
+      <div class="card-text">コーヒー1杯のカフェインが何時間でどれだけ残るか、寝る時刻から逆算した締め切りとあわせてまとめました。</div>
+    </a>
+  </div>
+</section>
+
+<section class="section reveal" id="theme-4">
+  <h2 class="h2">夜勤とシフト勤務</h2>
+  <div class="grid grid-2 stagger">
+    <a class="card card-app" href="/ja/journal/how-to-sleep-after-a-night-shift/">
+      <div class="card-title">夜勤明けの過ごし方：帰り道、暗い寝室、仮眠、休日の寝方</div>
+      <div class="card-text">勤務の終わりから帰り道、寝室、次の夜勤前の仮眠、休日の寝方まで、夜勤明けを順番にまとめました。</div>
+    </a>
+    <a class="card card-app" href="/ja/journal/how-to-sleep-on-call/">
+      <div class="card-title">当直明けとオンコールの睡眠：眠りが浅くなる理由と回復の仕方</div>
+      <div class="card-text">呼ばれない夜でも眠りが浅い理由、睡眠慣性の長さ、カフェインと仮眠の使い方、当直明けの回復を研究からまとめました。</div>
+    </a>
+    <a class="card card-app" href="/ja/journal/nap-on-a-night-shift/">
+      <div class="card-title">夜勤の仮眠時間は何分がいい？夜勤中と夜勤前の目安と法律</div>
+      <div class="card-text">夜勤中と夜勤前の仮眠は何分がいいか、看護師の基準と研究の目安、労働基準法での扱いをまとめます。</div>
+    </a>
+    <a class="card card-app" href="/ja/journal/shift-patterns-and-days-off/">
+      <div class="card-title">4勤2休の年間休日は？3勤3休など交代勤務の形を比較</div>
+      <div class="card-text">4勤2休や3勤3休の年間休日と週の平均労働時間、三交代のシフト例、体への負担を比べました。</div>
+    </a>
+    <a class="card card-app" href="/ja/journal/night-work-hours-and-pay/">
+      <div class="card-title">深夜手当は何時から何時まで？割増率と計算のしかた</div>
+      <div class="card-text">深夜手当がつく時間帯、残業や休日と重なるときの割増率、時給と月給の計算例をまとめます。</div>
+    </a>
+    <a class="card card-app" href="/ja/journal/is-night-work-bad-for-you/">
+      <div class="card-title">夜勤は体に悪い？寿命・がん・心臓の研究でわかっていること</div>
+      <div class="card-text">心臓病やがん、寿命との関連を日本と海外の研究で確かめ、法律で決まっている健康診断と、夜勤の負担を減らす工夫をまとめました。</div>
     </a>
   </div>
 </section>
