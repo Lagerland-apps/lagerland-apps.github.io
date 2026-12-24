@@ -13,7 +13,7 @@ Pages are written from the ENGLISH pages, never from another translation.
 | Tier 1 pages | written (Sonnet, one writer per app page) and reviewed by separate agents on another model 2026-12-24, no native review yet: home, apps hub, 26 app pages (Goful unlisted), 26 support pages, 26 privacy policies + Clippet terms, about, support hub, transparency (+ `_data/i18n_transparency/ja.yml`), llms.txt, llms-full.txt, 26 OG cards. Home, hub, about and every app page had a blind back-translation check |
 | Tier 2 pages | written (Sonnet, one writer per page) and reviewed by five separate agents on another model 2026-12-24, no native review yet: 6 guides, 5 local-only guides (iphone-screen-time-limits, shift-calendar-apps, iphone-countdown-widget, one-time-purchase-iphone-apps, bill-splitting-apps), 5 audience pages (for/indie-ios-developers included: Japan is the only language that has it), both hubs, 16 llms.txt lines. Tier 2 complete |
 | Tier 3 pages | written (Sonnet, three to five pages per writer) and reviewed by separate agents on another model 2026-12-24, no native review yet: hub and 151 comparisons in batches 1 to 4 (22, 27, 41, 61), incl. 71 Japan-only: shoko, minna-no-tsumeshogi, hyakutan-shogi, kento-shogi, kifumi-ai, duolingo-chess, minna-no-chess, age-of-history, stresswatch, sleep-cycle, jukusui-alarm, sleep-meister, stress-scan, otterlife, ringconn, supershift, nasukare, shift-work-calendar, shifter, kintore-memo, burnfit, gymwork, nike-training-club, smayame, blockin, sutarokku, shuchu, appblock, oazuke, todoist, ticktick, structured, microsoft-to-do, google-tasks, tiimo, lifebear, jorte, keizoku-suru-gijutsu, minchalle, my-routine, thedaybefore, ato-nannichi, koishite, cajico, petnote-plus, pet-techo, dokonoko, ilovepdf, smallpdf, kantan-douga-asshuku, the-unarchiver, clipy, copipe-cho, clibor, aloha-browser, sleipnir, firefox-focus, duckduckgo, moneyforward-me, zaim, moneytree, walica, paypay-warikan, recopay, iphone-measure-app, madori-touch, magicplan, block-blast, mainichi-noutore, peak, lumosity. Tier 3 complete; what was left out and why: see the research file |
-| Tier 4 pages | written (Sonnet, two to five posts per writer) and reviewed by separate agents on another model, 2026-12-24, no native review yet: journal hub and 49 posts in batches 1 to 3 (15, 22, 12), 38 of them Japan-only. More batches follow |
+| Tier 4 pages | written (Sonnet, two to five posts per writer) and reviewed by separate agents on another model, 2026-12-24, no native review yet: journal hub and 61 posts in batches 1 to 4 (15, 22, 12, 12), 49 of them Japan-only. More batches follow |
 | Live | yes, `live: true` since 2026-12-24 (Tier 1; 81 indexable URLs, 99 with Tier 2, Goful's 3 pages unlisted) |
 | Native review | none (NATIVE REVIEWER: none). Every page is logged as "no native review yet" |
 | Build time | 219 s for the full site before Japanese (2026-12-24) |
@@ -428,6 +428,18 @@ Queries that moved to a post: `夜勤明け 過ごし方` (from for/shift-worker
 | journal/dog-and-cat-age-chart* | Pawza | `犬 人間 年齢` | `犬 人間 年齢 換算`, `犬 人間 年齢 計算`, `犬 人間 年齢 小型 犬` |
 | journal/dog-and-cat-breathing-rate* | Pawza | `犬 呼吸数` | `犬 呼吸数 正常値`, `犬 呼吸数 測り方`, `猫 呼吸数` |
 | journal/pet-disaster-kit* | Pawza | `ペット 防災` | `ペット 防災 必要なもの`, `ペット 防災 リスト`, `ペット 防災 グッズ` |
+| journal/how-often-to-change-sheets-and-air-filters | Whileback | `シーツ 洗濯 頻度` | `シーツ 洗う 頻度`, `シーツ 洗濯 頻度 平均`, `枕カバー 洗濯 頻度` |
+| journal/how-often-to-wash-a-futon* | Whileback | `布団 洗う 頻度` | `布団 洗う 頻度 コインランドリー`, `布団 洗う 頻度 一人暮らし`, `布団 洗う 頻度 冬` |
+| journal/air-conditioner-filter-cleaning* | Whileback | `エアコン フィルター 掃除 頻度` | `エアコン 掃除 頻度`, `エアコン フィルター 掃除 頻度 自動`, `エアコン フィルター 掃除 頻度 ダイキン` |
+| journal/washing-machine-drum-cleaning* | Whileback | `洗濯槽 掃除 頻度` | `ドラム式 洗濯槽 掃除 頻度`, `洗濯槽 掃除 頻度 日立`, `洗濯機 カビ 掃除 頻度` |
+| journal/kitchen-fan-cleaning* | Whileback | `換気扇 掃除 頻度` | `換気扇 掃除 頻度 キッチン`, `レンジフード 掃除 頻度`, `お 風呂 換気扇 掃除 頻度` |
+| journal/humidifier-cleaning* | Whileback | `加湿器 掃除 頻度` | `加湿器 フィルター 掃除 頻度`, `加湿器 クエン酸 掃除 頻度`, `加湿器 スチーム式 掃除 頻度` |
+| journal/bathroom-toilet-and-drain-cleaning* | Whileback | `風呂 掃除 頻度` | `風呂 掃除 頻度 一人暮らし`, `風呂 掃除 頻度 シャワー のみ`, `風呂 掃除 頻度 平均` |
+| journal/sharing-housework* | Whileback | `家事 分担 表` | `家事 分担 表 テンプレート`, `家事 分担 リスト`, `家事 分担 共働き 割合` |
+| journal/year-end-cleaning-checklist* | Whileback | `大掃除 リスト` | `大掃除 リスト 一覧`, `大掃除 順番`, `大掃除 いつから` |
+| journal/appliance-lifespan* | Whileback | `家電 寿命` | `家電 寿命 一覧`, `エアコン 寿命`, `冷蔵庫 寿命` |
+| journal/smoke-alarm-and-extinguisher-replacement* | Whileback | `火災報知器 交換` | `火災報知器 交換時期`, `火災報知器 交換 自分で`, `火災報知器 交換 しない と どうなる` |
+| journal/engine-oil-change-interval* | Whileback | `オイル交換 時期` | `オイル交換 時期 目安`, `オイル交換 何キロ`, `オイル交換 頻度 軽自動車` |
 
 ## Content that needs care in Japan
 
