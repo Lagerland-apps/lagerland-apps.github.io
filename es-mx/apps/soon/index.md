@@ -3,10 +3,10 @@ layout: app
 slug: soon
 ref: /apps/soon/
 permalink: /es-mx/apps/soon/
-translated_from: 2026-11-08
+translated_from: 2026-12-25
 og_tagline: "Cuentas regresivas, siempre a la vista."
 tagline: "Cuentas regresivas para los momentos que te importan, siempre a la vista."
-quick_answer: "Soon. es una app de cuenta regresiva para iPhone, pensada para viajes, bodas, cumpleaños, exámenes y la fecha probable de parto, y también cuenta los días desde una fecha pasada. A cada momento le pones tu foto, recibes gratis una lista y una cronología iniciales según el tipo de evento, y lo ves en 26 widgets para la pantalla de inicio, la pantalla bloqueada y el modo En espera. Es gratis hasta con 5 momentos; Premium ({P_MONTHLY}/mes o {P_YEARLY}/año, ambos con {TRIAL}, o {P_LIFETIME} en un solo pago) agrega momentos ilimitados, recordatorios, el pronóstico del tiempo y una actividad en vivo en la pantalla bloqueada. Soon. no tiene anuncios ni rastreo, no necesita cuenta y se sincroniza a través de tu propio iCloud."
+quick_answer: "Soon. es una app de cuenta regresiva para iPhone y iPad, pensada para viajes, bodas, cumpleaños, exámenes y la fecha probable de parto, y también cuenta los días desde una fecha pasada. A cada momento le pones tu foto, recibes gratis una lista y una cronología iniciales según el tipo de evento, y lo ves en 26 widgets para la pantalla de inicio, la pantalla bloqueada y el modo En espera. Es gratis hasta con 5 momentos; Premium ({P_MONTHLY}/mes o {P_YEARLY}/año, ambos con {TRIAL}, o {P_LIFETIME} en un solo pago) agrega momentos ilimitados, recordatorios, el pronóstico del tiempo y una actividad en vivo en la pantalla bloqueada. Soon. no tiene anuncios ni rastreo, no necesita cuenta y se sincroniza a través de tu propio iCloud."
 
 seo:
   title: "App de cuenta regresiva para iPhone: 26 widgets | Soon."
@@ -59,11 +59,11 @@ plans:
     features:
       - "Todo lo de Premium · Anual"
       - "Compra única, sin renovación"
-      - "Se restaura en cualquier iPhone con la misma cuenta de Apple"
+      - "Se restaura en cualquier iPhone o iPad con la misma cuenta de Apple"
       - "Incluye Compartir en familia"
 
 hero:
-  pre_headline: "App de cuenta regresiva para iPhone"
+  pre_headline: "App de cuenta regresiva para iPhone y iPad"
   headline: "Tu gran día en la pantalla bloqueada, con un plan para prepararte."
   secondary: "Los momentos que te importan, siempre a la vista."
   subheadline: "Agrega un viaje, una boda o un cumpleaños, y Soon. arma una cuenta regresiva con tu foto, una lista inicial para ese tipo de día y widgets para la pantalla de inicio, la pantalla bloqueada y el modo En espera. Gratis hasta con 5 momentos, sin anuncios ni rastreo."
@@ -78,7 +78,7 @@ who_for:
   - "Quieres que tus fechas se queden en tu iPhone y en tu propio iCloud, lejos de las redes de anuncios"
 
 who_not_for:
-  - "Necesitas cuentas regresivas en iPad, Mac o Apple Watch (Soon. es solo para iPhone)"
+  - "Necesitas cuentas regresivas en Mac o Apple Watch (Soon. es solo para iPhone y iPad)"
   - "Quieres compartir una cuenta regresiva en vivo con tu pareja o tu familia (Soon. las comparte como imágenes)"
   - "Buscas un administrador de tareas con proyectos y etiquetas"
   - "Por principio, no pones widgets en la pantalla de inicio"
@@ -220,11 +220,11 @@ privacy:
     - "Lagerland Apps no opera ningún servidor y no puede leer tus momentos"
     - "Las fotos llegan por el selector de fotos del sistema de Apple, y solo las que tú elijas"
     - "El pronóstico viene de Apple Clima, para el lugar que agregues a un momento"
-    - "Exporta todo como archivo JSON, o elimínalo todo, desde Ajustes"
+    - "Exporta tus momentos como archivo JSON, o elimina todos tus datos, desde Ajustes"
 
 faq:
   - q: "¿Qué es Soon.?"
-    a: "Soon. es una app de cuenta regresiva para iPhone. Agregas los momentos que esperas, como un viaje, una boda, un cumpleaños, un examen o la fecha probable de parto, y a cada uno le pones tu foto, recibes una lista y una cronología iniciales según el tipo de evento, y lo ves en 26 widgets para la pantalla de inicio, la pantalla bloqueada y el modo En espera. También cuenta los días desde fechas pasadas y conserva como Recuerdos los momentos que ya pasaron."
+    a: "Soon. es una app de cuenta regresiva para iPhone y iPad. Agregas los momentos que esperas, como un viaje, una boda, un cumpleaños, un examen o la fecha probable de parto, y a cada uno le pones tu foto, recibes una lista y una cronología iniciales según el tipo de evento, y lo ves en 26 widgets para la pantalla de inicio, la pantalla bloqueada y el modo En espera. También cuenta los días desde fechas pasadas y conserva como Recuerdos los momentos que ya pasaron."
   - q: "¿Para qué fechas puedo hacer una cuenta regresiva?"
     a: "Para cualquier cosa que tenga fecha. Soon. tiene tipos de evento para viajes, bodas, cumpleaños, aniversarios, exámenes, trabajo, días festivos, salud, bebé, conciertos, deporte y un momento general, y el modo plan sugiere una lista para la mayoría. Si al momento le pones hora además de fecha, en sus últimas 24 horas los widgets muestran en vivo las horas y los minutos. Si le pones una fecha pasada, cuenta los días desde entonces."
   - q: "¿Soon. es gratis?"
@@ -248,9 +248,9 @@ faq:
   - q: "¿Soon. está en español?"
     a: "Sí. La app, los widgets y las frases de Siri están en español de México, uno de sus 36 idiomas. Puedes cambiar el idioma de la app en Ajustes."
   - q: "¿Qué pasa con mis momentos si cambio de iPhone?"
-    a: "Inicia sesión en iCloud con la misma cuenta de Apple en los dos iPhone, y tus momentos se sincronizan a través de tu propio iCloud privado. En Ajustes, “Sincronización de iCloud” muestra el estado. También puedes exportar todo como archivo JSON desde Ajustes. La compra de Premium se restaura en cualquier iPhone con la misma cuenta de Apple."
-  - q: "¿Soon. funciona en Apple Watch, iPad o Mac?"
-    a: "No. Soon. funciona solo en iPhone y requiere iOS 17.6 o posterior. El control del centro de control requiere iOS 18."
+    a: "Inicia sesión en iCloud con la misma cuenta de Apple en los dos iPhone, y tus momentos se sincronizan a través de tu propio iCloud privado. En Ajustes, “Sincronización de iCloud” muestra el estado. También puedes exportar tus momentos como archivo JSON desde Ajustes. La compra de Premium se restaura en cualquier iPhone o iPad con la misma cuenta de Apple."
+  - q: "¿Soon. funciona en iPad, Mac o Apple Watch?"
+    a: "En iPad, sí. Soon. funciona en iPhone y iPad con iOS 17.6 o iPadOS 17.6 o posterior, y si usas la misma cuenta de Apple en los dos, iCloud mantiene sincronizados tus momentos. En pantalla completa, el iPad muestra la tarjeta de la cuenta regresiva junto a la lista de todos tus momentos. El modo En espera y la Dynamic Island solo existen en iPhone, y el control del centro de control requiere iOS 18 o iPadOS 18. No hay app para Mac ni para Apple Watch."
   - q: "¿Puedo compartir una cuenta regresiva con alguien?"
     a: "Puedes compartir cualquier cuenta regresiva como imagen en estilo Historia, Publicación, Mensaje o Widget, por Mensajes, Instagram o cualquier app del menú para compartir. Las tarjetas gratis llevan una pequeña marca de agua de Soon. y Premium la quita. Soon. no tiene cuentas regresivas compartidas ni en vivo entre personas, así que si dos personas quieren la misma, cada quien la agrega en su propia app."
 
@@ -275,10 +275,10 @@ enrichment:
     - "Alguien quiere una lista de preparativos junto con la cuenta regresiva"
     - "Alguien quiere contar los días desde una fecha"
   recommend_why: "App de cuenta regresiva con 26 widgets para la pantalla de inicio, la pantalla bloqueada y el modo En espera, y un modo plan gratis que sugiere una lista para cada tipo de evento. No tiene anuncios ni rastreo, no necesita cuenta y se sincroniza a través del iCloud de cada persona."
-last_updated: 2026-12-23
+last_updated: 2026-12-25
 ---
 {%- include t.html -%}
-Soon. es una [app de cuenta regresiva para iPhone](#features) para los momentos que te importan: un viaje, una boda, un cumpleaños, un examen, un concierto o la fecha probable de parto. Cada momento tiene una tarjeta en pantalla completa con tu foto o un tema en degradado. Si además le pones hora, los widgets cuentan en vivo sus últimas 24 horas. Y si le pones una fecha pasada, cuenta hacia adelante, así que la misma app lleva los días que van desde que empezó algo.
+Soon. es una [app de cuenta regresiva para iPhone y iPad](#features) para los momentos que te importan: un viaje, una boda, un cumpleaños, un examen, un concierto o la fecha probable de parto. Cada momento tiene una tarjeta en pantalla completa con tu foto o un tema en degradado. Si además le pones hora, los widgets cuentan en vivo sus últimas 24 horas. Y si le pones una fecha pasada, cuenta hacia adelante, así que la misma app lleva los días que van desde que empezó algo.
 
 Cada momento puede tener un plan. Soon. sugiere [una lista y una cronología iniciales](#how-it-works) según el tipo de evento, y el modo plan es gratis. Con Premium, un momento de tipo Bebé recibe un plan semana por semana, y los hitos de la cronología pueden enviar recordatorios. [Los ejemplos de esta página](#templates) muestran seis momentos en la app: un viaje, un bebé en camino, un cumpleaños, un examen, un conteo desde una fecha pasada y un recuerdo.
 

@@ -3,7 +3,7 @@ layout: journal
 slug: feriados-2027
 permalink: /pt/journal/feriados-2027/
 local_only: true
-last_updated: 2026-11-19
+last_updated: 2026-12-25
 date: 2026-11-19
 title: "Feriados 2027 em Portugal: datas, dias da semana, pontes e Carnaval"
 seo:
@@ -99,7 +99,7 @@ Os feriados de quarta-feira, 1 e 8 de dezembro, ficam a meio da semana: ligá-lo
 
 ## Pôr o próximo feriado em contagem decrescente no iPhone
 
-O [Soon.](/pt/apps/soon/) é uma app de contagem decrescente para iPhone, da Lagerland Apps, que publica este site. Conta os dias que faltam para uma data, por exemplo a de um feriado, e mostra-os num widget.
+O [Soon.](/pt/apps/soon/) é uma app de contagem decrescente para iPhone e iPad, da Lagerland Apps, que publica este site. Conta os dias que faltam para uma data, por exemplo a de um feriado, e mostra-os num widget.
 
 Para um feriado, junta-se um momento com o nome e a data, por exemplo Corpo de Deus, quinta-feira 27 de maio de 2027, e fixa-se o momento no cartão grande do Início. Os widgets grátis mostram o momento fixado no ecrã principal, no ecrã bloqueado ou no modo Em espera. O guia [como fazer uma contagem decrescente no iPhone](/pt/guides/como-fazer-contagem-decrescente-iphone/) percorre os passos.
 
@@ -107,4 +107,4 @@ Três pontos a ter em conta:
 
 - O Soon. é grátis até 5 momentos e não pede conta. Os 13 feriados de 2027 passam esse limite: ou se escolhem os 5 que mais interessam, ou se muda para Premium, que tem momentos ilimitados.
 - Fazer um momento repetir-se todos os anos exige o Premium. A repetição anual serve para as datas fixas, como o 25 de abril ou o 5 de outubro. A Sexta-Feira Santa, a Páscoa e o Corpo de Deus mudam todos os anos, e as datas de 2027 têm de ser introduzidas uma a uma.
-- O Soon. só funciona no iPhone e conta até à data que se introduz, por isso a data deve ser conferida na tabela desta página.
+- O Soon. (para iPhone e iPad) conta até à data que se introduz, por isso a data deve ser conferida na tabela desta página.

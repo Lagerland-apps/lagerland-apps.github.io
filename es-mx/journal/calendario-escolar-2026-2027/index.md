@@ -3,7 +3,7 @@ layout: journal
 slug: calendario-escolar-2026-2027
 permalink: /es-mx/journal/calendario-escolar-2026-2027/
 local_only: true
-last_updated: 2026-12-24
+last_updated: 2026-12-25
 date: 2026-12-24
 title: "Calendario escolar 2026-2027 de la SEP: días sin clases, puentes y vacaciones"
 seo:
@@ -124,7 +124,7 @@ En [calendarioescolar.sep.gob.mx](https://calendarioescolar.sep.gob.mx/), mes po
 
 ## ¿Cómo ver cuántos días faltan para las vacaciones?
 
-[Soon.](/es-mx/apps/soon/) es nuestra app de cuenta regresiva para iPhone. Agregas el 22 de marzo o el 9 de julio como momento y ves los días que faltan en un widget de la pantalla de inicio o de la pantalla bloqueada. La versión gratis admite hasta 5 momentos, y sus widgets muestran el que tengas fijado. Las fechas las escribes tú o las importas de tu calendario. En [cómo poner una cuenta regresiva en el iPhone](/es-mx/guides/como-poner-cuenta-regresiva-en-iphone/) está el paso a paso del widget.
+[Soon.](/es-mx/apps/soon/) es nuestra app de cuenta regresiva para iPhone y iPad. Agregas el 22 de marzo o el 9 de julio como momento y ves los días que faltan en un widget de la pantalla de inicio o de la pantalla bloqueada. La versión gratis admite hasta 5 momentos, y sus widgets muestran el que tengas fijado. Las fechas las escribes tú o las importas de tu calendario. En [cómo poner una cuenta regresiva en el iPhone](/es-mx/guides/como-poner-cuenta-regresiva-en-iphone/) está el paso a paso del widget.
 
 ## Fuentes
 

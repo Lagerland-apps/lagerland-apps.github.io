@@ -30,7 +30,7 @@ mentioned_apps:
   - soon
 read_time: "5 min read"
 excerpt: "Most countdown apps show you days. Soon.'s Plan mode suggests what to do with them: a checklist and a milestone timeline for the kind of event, written in advance and shipped with the app, with no AI involved. A note on the design."
-last_updated: 2026-11-08
+last_updated: 2026-12-25
 ---
 
 Most countdown apps stop at days because days are easy. Subtract one date from another and you get a number. You can render that number large, pin a photo behind it, and ship.
@@ -101,4 +101,4 @@ If you build planning features into a vertical app (workout, cooking, study, pro
 
 ---
 
-[Soon. is available on the App Store](https://apps.apple.com/app/id6757280643) for iPhone. It is free for up to 5 moments, Plan mode included, with no time limit. Premium adds unlimited moments, reminders for moments and timeline milestones, the weather forecast, daily notes, repeating moments, and Baby mode. More on the [Soon. app page](/apps/soon/).
+[Soon. is available on the App Store](https://apps.apple.com/app/id6757280643) for iPhone and iPad. It is free for up to 5 moments, Plan mode included, with no time limit. Premium adds unlimited moments, reminders for moments and timeline milestones, the weather forecast, daily notes, repeating moments, and Baby mode. More on the [Soon. app page](/apps/soon/).

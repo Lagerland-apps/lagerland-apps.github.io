@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-23T21:04:38.754Z",
+    "generated_at": "2026-12-25T07:35:38.385Z",
     "source": "App Store Connect API",
     "live_app_count": 25,
     "territories": [
@@ -6906,7 +6906,8 @@
     "soon": {
       "live": true,
       "platforms": [
-        "iOS"
+        "iOS",
+        "iPadOS"
       ],
       "app_price": {
         "free": true,
@@ -7216,7 +7217,7 @@
       "other_iaps": [
         {
           "type": "consumable",
-          "label": "Support the developer",
+          "label": "Coffee Tip",
           "family_sharing": false,
           "prices": {
             "USA": {
@@ -7272,7 +7273,7 @@
               "currency": "PLN"
             },
             "TUR": {
-              "amount": "49.99",
+              "amount": "59.99",
               "currency": "TRY"
             },
             "NLD": {
@@ -7285,6 +7286,156 @@
             },
             "SAU": {
               "amount": "4.99",
+              "currency": "SAR"
+            }
+          }
+        },
+        {
+          "type": "consumable",
+          "label": "Celebration Tip",
+          "family_sharing": false,
+          "prices": {
+            "USA": {
+              "amount": "9.0",
+              "currency": "USD"
+            },
+            "DEU": {
+              "amount": "10.0",
+              "currency": "EUR"
+            },
+            "FRA": {
+              "amount": "10.0",
+              "currency": "EUR"
+            },
+            "ITA": {
+              "amount": "10.0",
+              "currency": "EUR"
+            },
+            "ESP": {
+              "amount": "10.0",
+              "currency": "EUR"
+            },
+            "PRT": {
+              "amount": "10.0",
+              "currency": "EUR"
+            },
+            "CHN": {
+              "amount": "58.0",
+              "currency": "CNY"
+            },
+            "JPN": {
+              "amount": "1500",
+              "currency": "JPY"
+            },
+            "KOR": {
+              "amount": "15000",
+              "currency": "KRW"
+            },
+            "IDN": {
+              "amount": "179000",
+              "currency": "IDR"
+            },
+            "MEX": {
+              "amount": "199.0",
+              "currency": "MXN"
+            },
+            "BRA": {
+              "amount": "59.9",
+              "currency": "BRL"
+            },
+            "POL": {
+              "amount": "39.99",
+              "currency": "PLN"
+            },
+            "TUR": {
+              "amount": "599.99",
+              "currency": "TRY"
+            },
+            "NLD": {
+              "amount": "10.0",
+              "currency": "EUR"
+            },
+            "RUS": {
+              "amount": "799.0",
+              "currency": "RUB"
+            },
+            "SAU": {
+              "amount": "39.99",
+              "currency": "SAR"
+            }
+          }
+        },
+        {
+          "type": "consumable",
+          "label": "Cake Tip",
+          "family_sharing": false,
+          "prices": {
+            "USA": {
+              "amount": "4.0",
+              "currency": "USD"
+            },
+            "DEU": {
+              "amount": "5.0",
+              "currency": "EUR"
+            },
+            "FRA": {
+              "amount": "5.0",
+              "currency": "EUR"
+            },
+            "ITA": {
+              "amount": "5.0",
+              "currency": "EUR"
+            },
+            "ESP": {
+              "amount": "5.0",
+              "currency": "EUR"
+            },
+            "PRT": {
+              "amount": "5.0",
+              "currency": "EUR"
+            },
+            "CHN": {
+              "amount": "28.0",
+              "currency": "CNY"
+            },
+            "JPN": {
+              "amount": "600",
+              "currency": "JPY"
+            },
+            "KOR": {
+              "amount": "6600",
+              "currency": "KRW"
+            },
+            "IDN": {
+              "amount": "79000",
+              "currency": "IDR"
+            },
+            "MEX": {
+              "amount": "89.0",
+              "currency": "MXN"
+            },
+            "BRA": {
+              "amount": "24.9",
+              "currency": "BRL"
+            },
+            "POL": {
+              "amount": "19.99",
+              "currency": "PLN"
+            },
+            "TUR": {
+              "amount": "249.99",
+              "currency": "TRY"
+            },
+            "NLD": {
+              "amount": "5.0",
+              "currency": "EUR"
+            },
+            "RUS": {
+              "amount": "349.0",
+              "currency": "RUB"
+            },
+            "SAU": {
+              "amount": "17.99",
               "currency": "SAR"
             }
           }

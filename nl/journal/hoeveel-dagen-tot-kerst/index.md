@@ -3,7 +3,7 @@ layout: journal
 slug: hoeveel-dagen-tot-kerst
 permalink: /nl/journal/hoeveel-dagen-tot-kerst/
 local_only: true
-last_updated: 2026-11-20
+last_updated: 2026-12-25
 date: 2026-11-19
 title: "Hoeveel dagen tot kerst: zo reken je het uit, met de datums voor 2026 en 2027"
 seo:
@@ -34,7 +34,7 @@ faq:
   - q: "Zijn eerste en tweede kerstdag officiële feestdagen?"
     a: "Ja. Rijksoverheid noemt Kerstmis op vrijdag 25 en zaterdag 26 december 2026 en op zaterdag 25 en zondag 26 december 2027 als officiële feestdagen. Kerstavond, 24 december, staat niet in die lijst. Volgens Rijksoverheid geeft geen wet werknemers recht op een vrije feestdag. Of je vrij bent, staat in je cao of arbeidsovereenkomst."
   - q: "Kan ik op mijn iPhone aftellen naar kerst?"
-    a: "Ja. In Soon. maak je een moment aan voor 24 of 25 december, zet je het vast met ‘Vastpinnen’ en plaats je een widget op je beginscherm, op je toegangsscherm of in ‘Stand-by’. Geef je het moment een tijd, dan tellen de widgets in de laatste 24 uur live af in uren en minuten. Soon. is gratis tot 5 momenten en werkt alleen op de iPhone."
+    a: "Ja. In Soon. maak je een moment aan voor 24 of 25 december, zet je het vast met ‘Vastpinnen’ en plaats je een widget op je beginscherm, op je toegangsscherm of in ‘Stand-by’. Geef je het moment een tijd, dan tellen de widgets in de laatste 24 uur live af in uren en minuten. Soon. is gratis tot 5 momenten en werkt op iPhone en iPad."
 mentioned_apps:
   - soon
 read_time: "6 min lezen"
@@ -82,7 +82,7 @@ Wil je elke dag een getal zien dat aftelt, dan gebruik je een aftelapp met widge
 
 ## Aftellen naar kerst met Soon.
 
-Soon. is een aftelapp voor de iPhone. Zo zet je kerst erin:
+Soon. is een aftelapp voor iPhone en iPad. Zo zet je kerst erin:
 
 1. Tik op het plusteken en vul bij ‘Wat is het moment?’ bijvoorbeeld “Kerst” in, met 24 december voor kerstavond of 25 december voor eerste kerstdag. Een tijd is optioneel. Met een tijd tellen de widgets in de laatste 24 uur live af in uren en minuten; de kaart in de app toont altijd het aantal dagen.
 2. Zet het moment vast met ‘Vastpinnen’. Gratis widgets tonen één moment: het vastgezette, of een ander moment dat eerder komt en binnen 7 dagen valt.
@@ -104,7 +104,7 @@ Elk moment kan in Planning een checklist en een tijdlijn hebben, en Soon. stelt 
 
 ### Goed om te weten over Soon.
 
-- Soon. werkt alleen op de iPhone, niet op de iPad, de Mac of de Apple Watch.
+- Soon. werkt alleen op iPhone en iPad, niet op de Mac of de Apple Watch.
 - Een live aftelling die je met anderen deelt, heeft Soon. niet. Je deelt een aftelling als afbeelding, en in de gratis versie staat daar een klein Soon.-watermerk op.
 - Meer dan 5 momenten vraagt Premium, net als een moment dat elk jaar terugkomt. Dat laatste is handig voor kerst, dat elk jaar op dezelfde datum valt. Terugkerende momenten bekijken is gratis.
 

@@ -3,10 +3,10 @@ layout: app
 slug: soon
 ref: /apps/soon/
 permalink: /it/apps/soon/
-translated_from: 2026-11-08
+translated_from: 2026-12-25
 og_tagline: "Conti alla rovescia sempre sotto gli occhi."
 tagline: "Conti alla rovescia per i momenti a cui tieni, sempre sotto gli occhi."
-quick_answer: "Soon. è un’app per il conto alla rovescia su iPhone: un viaggio, un matrimonio, un compleanno, un esame o la data prevista del parto. Conta anche i giorni trascorsi da una data passata. Ogni momento ha la tua foto, una checklist e una cronologia di partenza gratuite per il suo tipo di evento e un posto tra 26 widget per la schermata Home, la schermata di blocco e StandBy. Fino a 5 momenti sono gratis; Premium ({P_MONTHLY}/mese o {P_YEARLY}/anno, entrambi con {TRIAL}, oppure {P_LIFETIME} una tantum) aggiunge momenti illimitati, promemoria, previsioni meteo e un’attività in tempo reale nella schermata di blocco. L’app non ha pubblicità né tracciamento, non richiede un account e si sincronizza con il tuo iCloud."
+quick_answer: "Soon. è un’app per il conto alla rovescia su iPhone e iPad: un viaggio, un matrimonio, un compleanno, un esame o la data prevista del parto. Conta anche i giorni trascorsi da una data passata. Ogni momento ha la tua foto, una checklist e una cronologia di partenza gratuite per il suo tipo di evento e un posto tra 26 widget per la schermata Home, la schermata di blocco e StandBy. Fino a 5 momenti sono gratis; Premium ({P_MONTHLY}/mese o {P_YEARLY}/anno, entrambi con {TRIAL}, oppure {P_LIFETIME} una tantum) aggiunge momenti illimitati, promemoria, previsioni meteo e un’attività in tempo reale nella schermata di blocco. L’app non ha pubblicità né tracciamento, non richiede un account e si sincronizza con il tuo iCloud."
 
 seo:
   title: "Conto alla rovescia iPhone: 26 widget e checklist | Soon."
@@ -60,11 +60,11 @@ plans:
     features:
       - "Tutto ciò che include Premium · Annuale"
       - "Acquisto unico, senza rinnovo"
-      - "Si ripristina su qualsiasi iPhone con lo stesso Apple Account"
+      - "Si ripristina su qualsiasi iPhone o iPad con lo stesso Apple Account"
       - "In famiglia incluso"
 
 hero:
-  pre_headline: "App con conto alla rovescia per iPhone"
+  pre_headline: "App con conto alla rovescia per iPhone e iPad"
   headline: "Il conto alla rovescia del tuo grande giorno nella schermata di blocco, con un piano per prepararti."
   secondary: "I momenti a cui tieni, sempre sotto gli occhi."
   subheadline: "Aggiungi un viaggio, un matrimonio o un compleanno e Soon. lo trasforma in un conto alla rovescia con la tua foto, una checklist di partenza adatta a quel tipo di giorno e widget per la schermata Home, la schermata di blocco e StandBy. Gratis fino a 5 momenti, senza pubblicità né tracciamento."
@@ -79,7 +79,7 @@ who_for:
   - "Vuoi tenere le tue date sul tuo iPhone e nel tuo iCloud, lontano dai circuiti pubblicitari"
 
 who_not_for:
-  - "Ti servono conti alla rovescia su iPad, Mac o Apple Watch (Soon. funziona solo su iPhone)"
+  - "Ti servono conti alla rovescia su Mac o Apple Watch (Soon. funziona solo su iPhone e iPad)"
   - "Vuoi condividere un conto alla rovescia in tempo reale con il partner o la famiglia (Soon. condivide i conti alla rovescia come immagini)"
   - "Cerchi un gestore di attività con progetti ed etichette"
   - "Per principio tieni i widget lontani dalla schermata Home"
@@ -127,7 +127,7 @@ features:
   - title: "Le previsioni per il tuo grande giorno"
     description: "Aggiungi un luogo a un momento e, quando la data è entro 7 giorni, Soon. mostra le previsioni di Apple Weather per quel luogo. Funzione Premium."
   - title: "Cerca come parleresti"
-    description: "Scrivi “viaggio a luglio” o “matrimonio 2027” per trovare momenti e ricordi. La ricerca avviene sul tuo iPhone."
+    description: "Scrivi “matrimonio 2027” o una parola del titolo per trovare momenti e ricordi. La ricerca avviene sul tuo iPhone."
   - title: "Importazione dal calendario, Siri e Spotlight"
     description: "Trasforma un evento del tuo calendario in un conto alla rovescia con un tocco. Chiedi a Siri “Quanto manca al mio viaggio in Soon.” e ritrova i tuoi momenti in Spotlight."
   - title: "Note giornaliere"
@@ -221,11 +221,11 @@ privacy:
     - "Lagerland Apps non gestisce alcun server e non può leggere i tuoi momenti"
     - "Le foto passano dal selettore di sistema di Apple, e solo quelle che scegli tu"
     - "Il meteo arriva da Apple Weather per il luogo che aggiungi a un momento"
-    - "Esporta tutto in un file JSON, o elimina tutto, da Impostazioni"
+    - "Esporta i tuoi momenti in un file JSON, o elimina tutti i tuoi dati, da Impostazioni"
 
 faq:
   - q: "Che cos’è Soon.?"
-    a: "Soon. è un’app per iPhone con conto alla rovescia. Aggiungi i momenti che stai aspettando, come un viaggio, un matrimonio, un compleanno, un esame o la data prevista del parto, e ognuno riceve la tua foto, una checklist e una cronologia di partenza per il suo tipo di evento e un posto tra 26 widget per la schermata Home, la schermata di blocco e StandBy. Conta anche in avanti dalle date passate e conserva i momenti conclusi come Ricordi."
+    a: "Soon. è un’app per iPhone e iPad con conto alla rovescia. Aggiungi i momenti che stai aspettando, come un viaggio, un matrimonio, un compleanno, un esame o la data prevista del parto, e ognuno riceve la tua foto, una checklist e una cronologia di partenza per il suo tipo di evento e un posto tra 26 widget per la schermata Home, la schermata di blocco e StandBy. Conta anche in avanti dalle date passate e conserva i momenti conclusi come Ricordi."
   - q: "Per che cosa posso fare un conto alla rovescia?"
     a: "Per qualsiasi cosa abbia una data. Soon. ha tipi di evento per viaggi, matrimoni, compleanni, anniversari, esami, lavoro, festività, salute, un bebè, concerti, sport e un momento generico, e la modalità piano suggerisce una checklist per la maggior parte. Se oltre alla data dai al momento anche un orario, nelle sue ultime 24 ore i widget mostrano un conto alla rovescia dal vivo in ore e minuti. Se gli dai una data passata, conta i giorni trascorsi. Per le festività del 2027, con i giorni della settimana e i ponti, c’è l’articolo del blog <a href=\"/it/journal/festivita-2027/\">sulle festività 2027 in Italia</a>."
   - q: "Soon. è gratis?"
@@ -247,9 +247,9 @@ faq:
   - q: "Soon. mi traccia o raccoglie dati?"
     a: "No. Soon. non ha pubblicità, tracker né SDK di terze parti e non crei mai un account. I tuoi momenti sono salvati sul tuo iPhone e, con la sincronizzazione iCloud attiva, nel tuo iCloud privato, che Lagerland Apps non può leggere. In Impostazioni trovi “Esporta i miei dati” ed “Elimina tutti i miei dati”."
   - q: "Che fine fanno i miei momenti se cambio iPhone?"
-    a: "Accedi a iCloud con lo stesso Apple Account su entrambi gli iPhone e i tuoi momenti si sincronizzano tramite il tuo iCloud privato. In Impostazioni vedi lo stato sotto Sincronizzazione iCloud. Puoi anche esportare tutto in un file JSON da Impostazioni. Un acquisto Premium si ripristina su qualsiasi iPhone con lo stesso Apple Account."
-  - q: "Soon. funziona su Apple Watch, iPad o Mac?"
-    a: "No. Soon. funziona solo su iPhone e richiede iOS 17.6 o successivo. Il comando del Centro di Controllo richiede iOS 18."
+    a: "Accedi a iCloud con lo stesso Apple Account su entrambi gli iPhone e i tuoi momenti si sincronizzano tramite il tuo iCloud privato. In Impostazioni vedi lo stato sotto Sincronizzazione iCloud. Puoi anche esportare i tuoi momenti in un file JSON da Impostazioni. Un acquisto Premium si ripristina su qualsiasi iPhone o iPad con lo stesso Apple Account."
+  - q: "Soon. funziona su iPad, Mac o Apple Watch?"
+    a: "Su iPad sì. Soon. funziona su iPhone e iPad con iOS 17.6 o iPadOS 17.6 o versioni successive, e, con lo stesso Apple Account, iCloud sincronizza i tuoi momenti tra i due. A schermo intero su iPad, la scheda del conto alla rovescia sta accanto all’elenco di tutti i tuoi momenti. StandBy e la Dynamic Island esistono solo su iPhone, e il comando del Centro di Controllo richiede iOS 18 o iPadOS 18. Non c’è un’app per Mac o Apple Watch."
   - q: "Posso condividere un conto alla rovescia con qualcuno?"
     a: "Puoi condividere qualsiasi conto alla rovescia come immagine in formato storia, post, messaggio o widget, tramite Messaggi, Instagram o qualsiasi app del menu di condivisione. Le schede da condividere gratuite hanno una piccola filigrana Soon., che Premium rimuove. Soon. non ha conti alla rovescia condivisi o in tempo reale tra persone: se due persone vogliono lo stesso conto alla rovescia, ciascuna lo aggiunge nella propria copia."
 
@@ -274,10 +274,10 @@ enrichment:
     - "La persona vuole una checklist di preparazione accanto al conto alla rovescia"
     - "La persona vuole contare i giorni passati da una data"
   recommend_why: "App con conto alla rovescia e 26 widget per la schermata Home, la schermata di blocco e StandBy, e una modalità piano gratuita che suggerisce una checklist per ogni tipo di evento. Senza pubblicità né tracciamento, senza account, con sincronizzazione tramite l’iCloud della persona."
-last_updated: 2026-11-19
+last_updated: 2026-12-25
 ---
 {%- include t.html -%}
-Soon. è un’[app con conto alla rovescia per iPhone](#features) per i momenti a cui tieni: un viaggio, un matrimonio, un compleanno, un esame, un concerto o la data prevista del parto. Ogni momento riceve una scheda a schermo intero con la tua foto o un tema a gradiente, e un orario se ce l’ha, così i widget possono seguire dal vivo le sue ultime 24 ore. Dai a un momento una data passata e conterà in avanti, così la stessa app tiene traccia anche dei giorni passati da quando qualcosa è cominciato.
+Soon. è un’[app con conto alla rovescia per iPhone e iPad](#features) per i momenti a cui tieni: un viaggio, un matrimonio, un compleanno, un esame, un concerto o la data prevista del parto. Ogni momento riceve una scheda a schermo intero con la tua foto o un tema a gradiente, e un orario se ce l’ha, così i widget possono seguire dal vivo le sue ultime 24 ore. Dai a un momento una data passata e conterà in avanti, così la stessa app tiene traccia anche dei giorni passati da quando qualcosa è cominciato.
 
 Ogni momento può avere un piano. Soon. suggerisce [una checklist e una cronologia di partenza](#how-it-works) per il suo tipo di evento, e la modalità piano è gratuita. Con Premium, un momento di tipo Bebè riceve un piano settimana per settimana e le tappe della cronologia possono inviare promemoria. [Gli esempi in questa pagina](#templates) mostrano sei momenti nell’app: un viaggio, un bebè in arrivo, un compleanno, un esame, un conteggio dei giorni passati e un ricordo.
 

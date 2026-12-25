@@ -3,7 +3,7 @@ layout: journal
 slug: jours-feries-2027
 permalink: /fr/journal/jours-feries-2027/
 local_only: true
-last_updated: 2026-11-08
+last_updated: 2026-12-25
 date: 2026-11-08
 title: "Jours fériés 2027 en France : dates, ponts, Alsace-Moselle et outre-mer"
 seo:
@@ -125,4 +125,4 @@ Trois points à connaître :
 
 - Soon. est gratuite jusqu’à 5 événements. Les 11 jours fériés de 2027 dépassent cette limite : choisissez les quelques dates qui comptent pour vous, ou passez à Premium pour des événements illimités.
 - Créer ou modifier une répétition (chaque semaine, chaque mois, chaque année) est réservé à Premium. Une répétition annuelle conviendrait aux dates fixes comme le 14 juillet, mais pas à Pâques, à l’Ascension ni à la Pentecôte, dont la date change chaque année : leurs dates de 2027 sont à saisir une par une.
-- Soon. ne fonctionne que sur iPhone et compte jusqu’à la date que vous saisissez : vérifiez cette date dans la fiche de Service-Public.
+- Soon. (pour iPhone et iPad) compte jusqu’à la date que vous saisissez : vérifiez cette date dans la fiche de Service-Public.

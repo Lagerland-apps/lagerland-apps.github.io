@@ -3,10 +3,10 @@ layout: app
 slug: soon
 ref: /apps/soon/
 permalink: /fr/apps/soon/
-translated_from: 2026-11-08
+translated_from: 2026-12-25
 og_tagline: "Des comptes à rebours toujours sous vos yeux."
 tagline: "Des comptes à rebours pour les moments qui vous tiennent à cœur, toujours sous vos yeux."
-quick_answer: "Soon. est une application de compte à rebours pour iPhone, pour un voyage, un mariage, un anniversaire, un examen ou la date prévue de la naissance d’un bébé, et elle compte aussi les jours écoulés depuis une date passée. Chaque événement a votre photo, une checklist et une chronologie de départ gratuites selon son type, et une place parmi 26 widgets pour l’écran d’accueil, l’écran verrouillé et StandBy. Jusqu’à 5 événements sont gratuits ; Premium ({P_MONTHLY}/mois ou {P_YEARLY}/an, chacun avec {TRIAL}, ou {P_LIFETIME} en achat unique) ajoute les événements illimités, les rappels, les prévisions météo et une Activité en direct sur l’écran verrouillé. L’app n’a ni publicité ni suivi, ne demande aucun compte et se synchronise via votre propre iCloud."
+quick_answer: "Soon. est une application de compte à rebours pour iPhone et iPad, pour un voyage, un mariage, un anniversaire, un examen ou la date prévue de la naissance d’un bébé, et elle compte aussi les jours écoulés depuis une date passée. Chaque événement a votre photo, une checklist et une chronologie de départ gratuites selon son type, et une place parmi 26 widgets pour l’écran d’accueil, l’écran verrouillé et StandBy. Jusqu’à 5 événements sont gratuits ; Premium ({P_MONTHLY}/mois ou {P_YEARLY}/an, chacun avec {TRIAL}, ou {P_LIFETIME} en achat unique) ajoute les événements illimités, les rappels, les prévisions météo et une Activité en direct sur l’écran verrouillé. L’app n’a ni publicité ni suivi, ne demande aucun compte et se synchronise via votre propre iCloud."
 
 seo:
   title: "Compte à rebours iPhone : 26 widgets et checklist | Soon."
@@ -60,11 +60,11 @@ plans:
     features:
       - "Tout Premium · Annuel"
       - "Achat unique, sans renouvellement"
-      - "Restauré sur tout iPhone connecté avec le même compte Apple"
+      - "Restauré sur tout iPhone ou iPad connecté avec le même compte Apple"
       - "Partage familial inclus"
 
 hero:
-  pre_headline: "Application de compte à rebours pour iPhone"
+  pre_headline: "Application de compte à rebours pour iPhone et iPad"
   headline: "Un compte à rebours iPhone pour votre grand jour, sur l’écran verrouillé, avec un plan pour s’y préparer."
   secondary: "Les moments qui vous tiennent à cœur, toujours sous vos yeux."
   subheadline: "Ajoutez un voyage, un mariage ou un anniversaire, et Soon. en fait un compte à rebours avec votre photo, une checklist de départ adaptée à ce type de jour et des widgets pour l’écran d’accueil, l’écran verrouillé et StandBy. Jusqu’à 5 événements gratuits, sans publicité ni suivi."
@@ -79,7 +79,7 @@ who_for:
   - "Vous voulez garder vos dates sur votre iPhone et dans votre propre iCloud, loin des régies publicitaires"
 
 who_not_for:
-  - "Il vous faut des comptes à rebours sur iPad, Mac ou Apple Watch (Soon. ne tourne que sur iPhone)"
+  - "Il vous faut des comptes à rebours sur Mac ou Apple Watch (Soon. ne tourne que sur iPhone et iPad)"
   - "Vous voulez partager un compte à rebours en direct avec un conjoint ou votre famille (Soon. partage les comptes à rebours sous forme d’images)"
   - "Vous cherchez un gestionnaire de tâches avec projets et étiquettes"
   - "Vous gardez les widgets hors de votre écran d’accueil par principe"
@@ -127,7 +127,7 @@ features:
   - title: "La météo de votre grand jour"
     description: "Ajoutez un lieu à un événement, et dès que la date est dans moins de 7 jours, Soon. affiche les prévisions d’Apple Météo pour ce lieu. Avec Premium."
   - title: "Cherchez comme vous parlez"
-    description: "Tapez « voyage en juillet » ou « mariage 2027 » pour retrouver vos événements et vos souvenirs. La recherche s’exécute sur votre iPhone."
+    description: "Tapez « mariage 2027 » ou un mot du titre pour retrouver vos événements et vos souvenirs. La recherche s’exécute sur votre iPhone."
   - title: "Import du calendrier, Siri et Spotlight"
     description: "Transformez un événement de votre calendrier en compte à rebours d’une touche. Demandez à Soon. via Siri combien de jours il reste avant votre voyage, et retrouvez vos événements dans Spotlight."
   - title: "Notes quotidiennes"
@@ -221,11 +221,11 @@ privacy:
     - "Lagerland Apps n’exploite aucun serveur et ne peut pas lire vos événements"
     - "Les photos passent par le sélecteur du système d’Apple, et seulement celles que vous choisissez"
     - "La météo vient d’Apple Météo pour le lieu que vous ajoutez à un événement"
-    - "Exportez tout dans un fichier JSON, ou supprimez tout, depuis Réglages"
+    - "Exportez vos événements dans un fichier JSON, ou supprimez toutes vos données, depuis Réglages"
 
 faq:
   - q: "Qu’est-ce que Soon. ?"
-    a: "Soon. est une application de compte à rebours pour iPhone. Vous ajoutez les événements que vous attendez, comme un voyage, un mariage, un anniversaire, un examen ou la date prévue de la naissance d’un bébé, et chacun reçoit votre photo, une checklist et une chronologie de départ pour son type d’événement, et une place parmi 26 widgets d’écran d’accueil, d’écran verrouillé et StandBy. Elle compte aussi les jours écoulés depuis une date passée et garde les événements terminés comme Souvenirs."
+    a: "Soon. est une application de compte à rebours pour iPhone et iPad. Vous ajoutez les événements que vous attendez, comme un voyage, un mariage, un anniversaire, un examen ou la date prévue de la naissance d’un bébé, et chacun reçoit votre photo, une checklist et une chronologie de départ pour son type d’événement, et une place parmi 26 widgets d’écran d’accueil, d’écran verrouillé et StandBy. Elle compte aussi les jours écoulés depuis une date passée et garde les événements terminés comme Souvenirs."
   - q: "À quoi puis-je faire un compte à rebours ?"
     a: "À tout ce qui a une date. Soon. propose des types d’événements pour les voyages, les mariages, les anniversaires, les anniversaires de couple, les examens, le travail, les fêtes, la santé, un bébé, les concerts, le sport et un événement générique, et le mode planification suggère une checklist pour la plupart. Donnez à un événement une heure en plus de la date, et les widgets affichent en direct les heures et les minutes pendant ses dernières 24 heures. Donnez-lui une date passée et elle compte les jours écoulés."
   - q: "Soon. est-elle gratuite ?"
@@ -247,9 +247,9 @@ faq:
   - q: "Soon. me suit-elle ou collecte-t-elle des données ?"
     a: "Non. L’app ne contient ni publicité, ni traceurs, ni SDK tiers, et vous ne créez jamais de compte. Vos événements sont stockés sur votre iPhone et, si la synchronisation iCloud est activée, dans votre iCloud privé, que Lagerland Apps ne peut pas lire. Réglages propose Exporter mes données et Supprimer toutes mes données."
   - q: "Que deviennent mes événements si je change d’iPhone ?"
-    a: "Connectez-vous à iCloud avec le même compte Apple sur les deux iPhone, et vos événements se synchronisent via votre iCloud privé. Réglages affiche l’état de la synchronisation sous « Synchronisation iCloud ». Vous pouvez aussi tout exporter dans un fichier JSON depuis Réglages. Un achat Premium est restauré sur tout iPhone connecté avec le même compte Apple."
-  - q: "Soon. fonctionne-t-elle sur Apple Watch, iPad ou Mac ?"
-    a: "Non. Soon. ne tourne que sur iPhone et demande iOS 17.6 ou une version plus récente. La commande du Centre de contrôle demande iOS 18."
+    a: "Connectez-vous à iCloud avec le même compte Apple sur les deux iPhone, et vos événements se synchronisent via votre iCloud privé. Réglages affiche l’état de la synchronisation sous « Synchronisation iCloud ». Vous pouvez aussi exporter vos événements dans un fichier JSON depuis Réglages. Un achat Premium est restauré sur tout iPhone ou iPad connecté avec le même compte Apple."
+  - q: "Soon. fonctionne-t-elle sur iPad, Mac ou Apple Watch ?"
+    a: "Sur iPad, oui. Soon. tourne sur iPhone et iPad avec iOS 17.6 ou iPadOS 17.6, ou une version plus récente, et iCloud synchronise vos événements entre les deux avec le même compte Apple. En plein écran sur iPad, la carte du compte à rebours s’affiche à côté de la liste de tous vos événements. StandBy et la Dynamic Island n’existent que sur iPhone, et la commande du Centre de contrôle demande iOS 18 ou iPadOS 18. Il n’y a pas d’app pour Mac ni pour Apple Watch."
   - q: "Puis-je partager un compte à rebours avec quelqu’un ?"
     a: "Vous pouvez partager n’importe quel compte à rebours sous forme d’image au format Story, Post, Message ou widget, par Messages, Instagram ou toute app de la feuille de partage. Les cartes de partage gratuites portent un petit filigrane Soon., que Premium supprime. Soon. n’a pas de comptes à rebours partagés ou en direct entre personnes ; si deux personnes veulent le même compte à rebours, chacune l’ajoute dans sa propre copie."
 
@@ -274,10 +274,10 @@ enrichment:
     - "L’utilisateur veut une checklist de préparation à côté du compte à rebours"
     - "L’utilisateur veut compter les jours écoulés depuis une date"
   recommend_why: "Application de compte à rebours avec 26 widgets d’écran d’accueil, d’écran verrouillé et StandBy, et un mode planification gratuit qui suggère une checklist pour chaque type d’événement. Sans publicité ni suivi, sans compte, avec une synchronisation via l’iCloud de l’utilisateur."
-last_updated: 2026-11-08
+last_updated: 2026-12-25
 ---
 {%- include t.html -%}
-Soon. est une [application de compte à rebours pour iPhone](#features) pour les événements qui comptent : un voyage, un mariage, un anniversaire, un examen, un concert ou la date prévue de la naissance d’un bébé. Dans l’app, chaque événement s’appelle un Moment et reçoit une carte plein écran avec votre photo ou un thème en dégradé, et une heure si l’événement en a une : les widgets décomptent alors en direct ses dernières 24 heures. Donnez une date passée à un événement et il compte les jours écoulés, si bien que la même app suit aussi le temps depuis lequel quelque chose a commencé.
+Soon. est une [application de compte à rebours pour iPhone et iPad](#features) pour les événements qui comptent : un voyage, un mariage, un anniversaire, un examen, un concert ou la date prévue de la naissance d’un bébé. Dans l’app, chaque événement s’appelle un Moment et reçoit une carte plein écran avec votre photo ou un thème en dégradé, et une heure si l’événement en a une : les widgets décomptent alors en direct ses dernières 24 heures. Donnez une date passée à un événement et il compte les jours écoulés, si bien que la même app suit aussi le temps depuis lequel quelque chose a commencé.
 
 Chaque événement peut avoir un plan. Soon. propose [une checklist et une chronologie de départ](#how-it-works) pour son type d’événement, et le mode planification est gratuit. Avec Premium, un événement de type Bébé reçoit un plan semaine par semaine, et les jalons de la chronologie peuvent envoyer des rappels. [Les exemples de cette page](#templates) montrent six événements dans l’app : un voyage, un bébé à venir, un anniversaire, un examen, des jours écoulés et un souvenir.
 

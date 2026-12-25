@@ -3,7 +3,7 @@ layout: journal
 slug: dias-festivos-2027
 permalink: /es-mx/journal/dias-festivos-2027/
 local_only: true
-last_updated: 2026-12-24
+last_updated: 2026-12-25
 date: 2026-12-24
 title: "Días festivos 2027 en México: descanso obligatorio, puentes y pago"
 seo:
@@ -100,7 +100,7 @@ Los bancos cierran los sábados, los domingos y once fechas más, según la [lis
 
 ## ¿Cómo ver cuántos días faltan para el próximo puente?
 
-[Soon.](/es-mx/apps/soon/) es nuestra app de cuenta regresiva para iPhone. Agregas el puente que esperas, por ejemplo el 15 de marzo, y ves los días que faltan en un widget de la pantalla de inicio o de la pantalla bloqueada. La versión gratis admite hasta 5 momentos, suficientes para los cuatro puentes, y sus widgets muestran el que tengas fijado. Las fechas las escribes tú o las importas de tu calendario. No hay versión para iPad ni para Mac. La [guía para poner una cuenta regresiva en el iPhone](/es-mx/guides/como-poner-cuenta-regresiva-en-iphone/) explica cómo agregar el widget.
+[Soon.](/es-mx/apps/soon/) es nuestra app de cuenta regresiva para iPhone y iPad. Agregas el puente que esperas, por ejemplo el 15 de marzo, y ves los días que faltan en un widget de la pantalla de inicio o de la pantalla bloqueada. La versión gratis admite hasta 5 momentos, suficientes para los cuatro puentes, y sus widgets muestran el que tengas fijado. Las fechas las escribes tú o las importas de tu calendario. No hay versión para Mac. La [guía para poner una cuenta regresiva en el iPhone](/es-mx/guides/como-poner-cuenta-regresiva-en-iphone/) explica cómo agregar el widget.
 
 ## Fuentes
 

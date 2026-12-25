@@ -3,7 +3,7 @@ layout: journal
 slug: festivita-2027
 permalink: /it/journal/festivita-2027/
 local_only: true
-last_updated: 2026-11-19
+last_updated: 2026-12-25
 date: 2026-11-19
 title: "Le festività del 2027 in Italia, i ponti e la nuova festa del 4 ottobre"
 seo:
@@ -92,7 +92,7 @@ Ogni comune festeggia il proprio santo patrono, ma le ricorrenze dei patroni non
 
 ## Contare i giorni alla prossima festività con Soon.
 
-[Soon.](/it/apps/soon/) è l’app per il conto alla rovescia su iPhone di Lagerland Apps, lo studio che pubblica questo sito. Mostra quanti giorni mancano a una data che scegli tu, per esempio la prossima festività o il prossimo fine settimana lungo.
+[Soon.](/it/apps/soon/) è l’app per il conto alla rovescia su iPhone e iPad di Lagerland Apps, lo studio che pubblica questo sito. Mostra quanti giorni mancano a una data che scegli tu, per esempio la prossima festività o il prossimo fine settimana lungo.
 
 Crea un momento alla data che ti interessa, per esempio lunedì 4 ottobre 2027, e fissalo: Soon. lo mostra nella scheda grande in cima alla Home. L’app ha 26 widget per la schermata Home, la schermata di blocco e StandBy, e i widget gratuiti mostrano il momento fissato. La guida [Come mettere un conto alla rovescia su iPhone](/it/guides/come-mettere-conto-alla-rovescia-iphone/) spiega come aggiungere il widget.
 
@@ -100,4 +100,4 @@ Tre cose da sapere:
 
 - Soon. è gratis fino a 5 momenti. Le 12 festività del 2027 superano il limite: scegli le date che contano per te, oppure passa a Premium per avere momenti illimitati.
 - Rendere ricorrente un momento (ogni settimana, ogni mese o ogni anno) richiede Premium; vedere i momenti ricorrenti è gratis. La ripetizione annuale va bene per le date fisse come il 25 aprile o l’8 dicembre, non per Pasquetta, che cambia ogni anno: quella data inseriscila a mano.
-- Soon. funziona solo su iPhone e conta fino alla data che inserisci: controlla la data nella tabella qui sopra.
+- Soon. (per iPhone e iPad) conta fino alla data che inserisci: controlla la data nella tabella qui sopra.

@@ -3,7 +3,7 @@ layout: app
 slug: soon
 name: "Soon."
 tagline: "Countdowns for the moments you care about, always in view."
-quick_answer: "Soon. is a countdown app for iPhone for trips, weddings, birthdays, exams, and a baby's due date, and it counts up from past dates too. Each moment gets your own photo, a free starter checklist and timeline for its kind of event, and a place on 26 Home Screen, Lock Screen, and StandBy widgets. It is free for up to 5 moments, and Premium ({P_MONTHLY}/mo or {P_YEARLY}/yr, each with a {TRIAL}, or {P_LIFETIME} once) adds unlimited moments, reminders, the weather forecast, and a Lock Screen Live Activity. Soon. has no ads or tracking, needs no account, and syncs through your own iCloud."
+quick_answer: "Soon. is an iPhone and iPad countdown app for trips, weddings, birthdays, exams, and a baby's due date, and it counts up from past dates too. Each moment gets your own photo, a free starter checklist and timeline for its kind of event, and a place on 26 Home Screen, Lock Screen, and StandBy widgets. It is free for up to 5 moments, and Premium ({P_MONTHLY}/mo or {P_YEARLY}/yr, each with a {TRIAL}, or {P_LIFETIME} once) adds unlimited moments, reminders, the weather forecast, and a Lock Screen Live Activity. Soon. has no ads or tracking, needs no account, and syncs through your own iCloud."
 category: lifestyle
 status: live
 
@@ -55,7 +55,7 @@ plans:
     features:
       - "Everything in Premium · Annual"
       - "One-time purchase, no renewal"
-      - "Restores on any iPhone signed in with the same Apple Account"
+      - "Restores on any iPhone or iPad signed in with the same Apple Account"
       - "Family Sharing included"
 
 icon: "/assets/icons/soon.png"
@@ -67,6 +67,7 @@ seo:
   keywords:
     - countdown app iphone
     - countdown widget iphone
+    - countdown app ipad
     - lock screen countdown widget
     - days until app
     - trip countdown app
@@ -79,7 +80,7 @@ seo:
     - countdown with checklist
 
 hero:
-  pre_headline: "Countdown app for iPhone"
+  pre_headline: "Countdown app for iPhone and iPad"
   headline: "Your big day on your Lock Screen, with a plan to get ready for it."
   secondary: "The moments you care about, always in view."
   subheadline: "Add a trip, a wedding, or a birthday, and Soon. turns it into a countdown with your own photo, a starter checklist for that kind of day, and widgets for the Home Screen, Lock Screen, and StandBy. Free for up to 5 moments, with no ads or tracking."
@@ -94,7 +95,7 @@ who_for:
   - "You want your dates kept on your iPhone and in your own iCloud, away from ad networks"
 
 who_not_for:
-  - "You need countdowns on iPad, Mac, or Apple Watch (Soon. is iPhone only)"
+  - "You need countdowns on a Mac or Apple Watch (Soon. runs only on iPhone and iPad)"
   - "You want to share a live countdown with a partner or family (Soon. shares countdowns as images)"
   - "You want a task manager with projects and tags"
   - "You keep widgets off your Home Screen on principle"
@@ -257,11 +258,11 @@ privacy:
     - "Lagerland Apps runs no server and cannot read your moments"
     - "Photos come through Apple's system picker, and only the ones you choose"
     - "Weather comes from Apple Weather for the place you add to a moment"
-    - "Export everything as a JSON file, or delete it all, from Settings"
+    - "Export your moments as a JSON file, or delete all your data, from Settings"
 
 faq:
   - q: "What is Soon.?"
-    a: "Soon. is a countdown app for iPhone. You add the moments you're waiting for, such as a trip, a wedding, a birthday, an exam, or a baby's due date, and each one gets your own photo, a starter checklist and timeline for its kind of event, and a place on 26 Home Screen, Lock Screen, and StandBy widgets. It also counts up from past dates and keeps finished moments as Memories."
+    a: "Soon. is a countdown app for iPhone and iPad. You add the moments you're waiting for, such as a trip, a wedding, a birthday, an exam, or a baby's due date, and each one gets your own photo, a starter checklist and timeline for its kind of event, and a place on 26 Home Screen, Lock Screen, and StandBy widgets. It also counts up from past dates and keeps finished moments as Memories."
   - q: "What can I count down to?"
     a: "Anything with a date. Soon. has event types for trips, weddings, birthdays, anniversaries, exams, work, holidays, health, a baby, concerts, sport, and a general moment, and Plan mode suggests a checklist for most of them. Give a moment a time as well as a date, and in its last 24 hours widgets show a live countdown in hours and minutes. Give it a past date and it counts the days since."
   - q: "Is Soon. free?"
@@ -283,9 +284,9 @@ faq:
   - q: "Does Soon. track me or collect data?"
     a: "No. Soon. has no ads, trackers, or third-party SDKs, and you never create an account. Your moments are stored on your iPhone and, with iCloud sync on, in your own private iCloud, which Lagerland Apps cannot read. Settings has Export My Data and Delete All My Data."
   - q: "What happens to my moments if I switch iPhones?"
-    a: "Sign in to iCloud with the same Apple Account on both iPhones, and your moments sync through your private iCloud. Settings shows the status under iCloud Sync. You can also export everything as a JSON file from Settings. A Premium purchase restores on any iPhone signed in with the same Apple Account."
-  - q: "Does Soon. work on Apple Watch, iPad, or Mac?"
-    a: "No. Soon. runs on iPhone only and needs iOS 17.6 or later. The Control Center control needs iOS 18."
+    a: "Sign in to iCloud with the same Apple Account on both iPhones, and your moments sync through your private iCloud. Settings shows the status under iCloud Sync. You can also export your moments as a JSON file from Settings. A Premium purchase restores on any iPhone or iPad signed in with the same Apple Account."
+  - q: "Does Soon. work on iPad, Mac, or Apple Watch?"
+    a: "On iPad, yes. Soon. runs on iPhone and iPad with iOS 17.6 or iPadOS 17.6 or later, and with the same Apple Account on both, iCloud keeps your moments in sync. In full screen on iPad, your countdown card sits next to a list of all your moments. StandBy and the Dynamic Island are iPhone features, and the Control Center control needs iOS 18 or iPadOS 18. There is no Mac or Apple Watch app."
   - q: "Can I share a countdown with someone?"
     a: "You can share any countdown as an image in Story, Post, Message, or widget style, through Messages, Instagram, or any app in the share sheet. Free share cards carry a small Soon. watermark, and Premium removes it. Soon. doesn't have shared or live countdowns between people, so if two people want the same countdown, each adds it in their own copy."
 
@@ -295,7 +296,7 @@ support:
 
 release:
   first_release: "2026-01-16"
-  last_updated: "2026-10-30"
+  last_updated: "2026-12-21"
 
 ratings:
   value: "5.0"
@@ -310,9 +311,9 @@ related_journal:
 # links into the page sections, the privacy policy, and the comparisons.
 show_body: true
 about_heading: "What Soon. does: countdowns, plans, widgets, and memories"
-last_updated: 2026-11-08
+last_updated: 2026-12-25
 ---
-Soon. is a [countdown app for iPhone](#features) for the moments you care about: a trip, a wedding, a birthday, an exam, a concert, or a baby's due date. Each moment gets a full-screen card with your own photo or a gradient theme, and a time of day if it has one, so widgets can tick down its last 24 hours live. Give a moment a past date and it counts up instead, so the same app keeps track of the days since something began.
+Soon. is a [countdown app for iPhone and iPad](#features) for the moments you care about: a trip, a wedding, a birthday, an exam, a concert, or a baby's due date. Each moment gets a full-screen card with your own photo or a gradient theme, and a time of day if it has one, so widgets can tick down its last 24 hours live. Give a moment a past date and it counts up instead, so the same app keeps track of the days since something began.
 
 Every moment can have a plan. Soon. suggests [a starter checklist and timeline](#how-it-works) for its kind of event, and Plan mode is free. With Premium, a Baby moment gets a week-by-week plan, and timeline milestones can send reminders. [The examples on this page](#templates) show six moments in the app: a trip, a baby on the way, a birthday, an exam, a count-up, and a memory.
 

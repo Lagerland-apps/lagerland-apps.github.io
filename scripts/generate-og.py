@@ -128,7 +128,7 @@ META = {
     "rightsplit":    "Free · Scan receipts · $7.99 lifetime · iPhone",
     "sabres-and-rails": "Free to start · Real-time battles · 2 players · iPhone + iPad",
     "shogiful":      "Plain-English coaching · YaneuraOu engine · iPhone & Mac",
-    "soon":          "Free · Beautiful countdowns · Widgets · iPhone",
+    "soon":          "Free · Beautiful countdowns · Widgets · iPhone + iPad",
     "taskful-day":   "Free · Calm planning · iPhone · iPad · Mac · Watch",
     "tare":          "20 levels free · No ads · No words · iPhone + iPad",
     "wanderwiki":    "Swipe Wikipedia · 33 languages · Ad-free · iPhone",

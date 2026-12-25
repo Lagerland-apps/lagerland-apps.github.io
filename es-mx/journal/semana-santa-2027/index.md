@@ -3,7 +3,7 @@ layout: journal
 slug: semana-santa-2027
 permalink: /es-mx/journal/semana-santa-2027/
 local_only: true
-last_updated: 2026-12-24
+last_updated: 2026-12-25
 date: 2026-12-24
 title: "Semana Santa 2027 en México: fechas, vacaciones de la SEP y días libres"
 seo:
@@ -101,7 +101,7 @@ El Miércoles de Ceniza, 10 de febrero, y dura hasta la Misa de la Cena del Señ
 
 ## ¿Cómo ver la cuenta regresiva en tu iPhone?
 
-[Soon.](/es-mx/apps/soon/) es nuestra app de cuenta regresiva para iPhone. Agregas el 25 de marzo, o el día en que sales de viaje, y ves los días que faltan en un widget de la pantalla de inicio o de la pantalla bloqueada. Para un viaje, además, te sugiere una lista de preparativos, incluida en la versión gratis, que admite hasta 5 momentos. La fecha la escribes tú o la importas de tu calendario. No hay versión para iPad ni para Mac. La [guía para poner una cuenta regresiva en el iPhone](/es-mx/guides/como-poner-cuenta-regresiva-en-iphone/) explica cómo agregar el widget.
+[Soon.](/es-mx/apps/soon/) es nuestra app de cuenta regresiva para iPhone y iPad. Agregas el 25 de marzo, o el día en que sales de viaje, y ves los días que faltan en un widget de la pantalla de inicio o de la pantalla bloqueada. Para un viaje, además, te sugiere una lista de preparativos, incluida en la versión gratis, que admite hasta 5 momentos. La fecha la escribes tú o la importas de tu calendario. No hay versión para Mac. La [guía para poner una cuenta regresiva en el iPhone](/es-mx/guides/como-poner-cuenta-regresiva-en-iphone/) explica cómo agregar el widget.
 
 ## Fuentes
 

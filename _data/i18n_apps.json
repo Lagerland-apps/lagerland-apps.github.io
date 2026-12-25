@@ -1503,7 +1503,7 @@
   "soon": {
    "faq": [
     {
-     "a": "Soon. ist eine Countdown-App fürs iPhone. Du legst die Momente an, auf die du wartest, etwa eine Reise, eine Hochzeit, einen Geburtstag, eine Prüfung oder den Geburtstermin eines Babys. Jeder bekommt dein eigenes Foto, eine Checkliste mit Zeitleiste passend zur Art des Ereignisses und einen Platz in 26 Widgets für Home-Bildschirm, Sperrbildschirm und StandBy. Die App zählt auch die Tage seit einem vergangenen Datum und behält vorbeigegangene Momente als Erinnerungen.",
+     "a": "Soon. ist eine Countdown-App für iPhone und iPad. Du legst die Momente an, auf die du wartest, etwa eine Reise, eine Hochzeit, einen Geburtstag, eine Prüfung oder den Geburtstermin eines Babys. Jeder bekommt dein eigenes Foto, eine Checkliste mit Zeitleiste passend zur Art des Ereignisses und einen Platz in 26 Widgets für Home-Bildschirm, Sperrbildschirm und StandBy. Die App zählt auch die Tage seit einem vergangenen Datum und behält vorbeigegangene Momente als Erinnerungen.",
      "q": "Was ist Soon. für eine App?"
     },
     {
@@ -1551,12 +1551,12 @@
      "q": "Trackt mich Soon. oder sammelt die App Daten?"
     },
     {
-     "a": "Melde dich auf beiden iPhones mit demselben Apple Account bei iCloud an, dann kommen deine Momente über deine private iCloud aufs neue iPhone. Den Status zeigen die Einstellungen unter „iCloud-Synchronisierung“. Du kannst auch alles als JSON-Datei exportieren. Ein Premium-Kauf wird auf jedem iPhone wiederhergestellt, das mit demselben Apple Account angemeldet ist.",
+     "a": "Melde dich auf beiden iPhones mit demselben Apple Account bei iCloud an, dann kommen deine Momente über deine private iCloud aufs neue iPhone. Den Status zeigen die Einstellungen unter „iCloud-Synchronisierung“. Du kannst deine Momente auch als JSON-Datei exportieren. Ein Premium-Kauf wird auf jedem iPhone oder iPad wiederhergestellt, das mit demselben Apple Account angemeldet ist.",
      "q": "Was passiert mit meinen Momenten, wenn ich ein neues iPhone bekomme?"
     },
     {
-     "a": "Nein. Soon. läuft nur auf dem iPhone und braucht iOS 17.6 oder neuer. Die Steuerung im Kontrollzentrum braucht iOS 18.",
-     "q": "Gibt es Soon. für Apple Watch, iPad oder Mac?"
+     "a": "Fürs iPad ja. Soon. läuft auf iPhone und iPad ab iOS 17.6 oder iPadOS 17.6, und mit demselben Apple Account auf beiden hält iCloud deine Momente synchron. Im Vollbild auf dem iPad steht die Countdown-Karte neben einer Liste aller deiner Momente. StandBy und die Dynamic Island gibt es nur auf dem iPhone, und die Steuerung im Kontrollzentrum braucht iOS 18 oder iPadOS 18. Eine App für Mac oder Apple Watch gibt es nicht.",
+     "q": "Gibt es Soon. für iPad, Mac oder Apple Watch?"
     },
     {
      "a": "Du kannst jeden Countdown als Bild teilen, im Format Story, Post, Nachricht oder Widget, über Nachrichten, Instagram oder jede App im Menü „Teilen“. In der kostenlosen Version tragen geteilte Bilder ein kleines Soon.-Wasserzeichen, Premium entfernt es. Gemeinsame Live-Countdowns zwischen mehreren Personen gibt es in Soon. nicht. Wollen zwei Leute denselben Countdown, legt ihn jeder in seiner eigenen App an.",
@@ -3395,7 +3395,7 @@
   "soon": {
    "faq": [
     {
-     "a": "Soon. es una app de cuenta atrás para iPhone. Añades los eventos que esperas, como un viaje, una boda, un cumpleaños, un examen o la fecha prevista del parto, y cada uno recibe tu foto, una lista de tareas y una cronología iniciales para su tipo de evento, y un sitio entre 26 widgets de la pantalla de inicio, de la pantalla de bloqueo y de En reposo (StandBy). También cuenta los días desde una fecha pasada y guarda los eventos terminados como Recuerdos.",
+     "a": "Soon. es una app de cuenta atrás para iPhone y iPad. Añades los eventos que esperas, como un viaje, una boda, un cumpleaños, un examen o la fecha prevista del parto, y cada uno recibe tu foto, una lista de tareas y una cronología iniciales para su tipo de evento, y un sitio entre 26 widgets de la pantalla de inicio, de la pantalla de bloqueo y de En reposo (StandBy). También cuenta los días desde una fecha pasada y guarda los eventos terminados como Recuerdos.",
      "q": "¿Qué es Soon.?"
     },
     {
@@ -3439,12 +3439,12 @@
      "q": "¿Soon. me rastrea o recopila datos?"
     },
     {
-     "a": "Inicia sesión en iCloud con la misma cuenta de Apple en los dos iPhone y tus eventos se sincronizan a través de tu iCloud privado. Ajustes muestra el estado en «Sincronización de iCloud». También puedes exportarlo todo en un archivo JSON desde Ajustes. Una compra de Premium se restaura en cualquier iPhone con la misma cuenta de Apple.",
+     "a": "Inicia sesión en iCloud con la misma cuenta de Apple en los dos iPhone y tus eventos se sincronizan a través de tu iCloud privado. Ajustes muestra el estado en «Sincronización de iCloud». También puedes exportar tus eventos en un archivo JSON desde Ajustes. Una compra de Premium se restaura en cualquier iPhone o iPad con la misma cuenta de Apple.",
      "q": "¿Qué pasa con mis eventos si cambio de iPhone?"
     },
     {
-     "a": "No. Soon. solo funciona en iPhone y necesita iOS 17.6 o posterior. El control del centro de control necesita iOS 18.",
-     "q": "¿Soon. funciona en Apple Watch, iPad o Mac?"
+     "a": "En el iPad, sí. Soon. funciona en iPhone y iPad con iOS 17.6 o iPadOS 17.6 o posterior, y si usas la misma cuenta de Apple en los dos, iCloud mantiene tus eventos sincronizados. A pantalla completa en el iPad, la tarjeta de la cuenta atrás aparece junto a la lista de todos tus eventos. En reposo (StandBy) y la Dynamic Island solo existen en el iPhone, y el control del centro de control necesita iOS 18 o iPadOS 18. No hay app para el Mac ni para el Apple Watch.",
+     "q": "¿Soon. funciona en iPad, Mac o Apple Watch?"
     },
     {
      "a": "Puedes compartir cualquier cuenta atrás como imagen en formato Historia, Publicación, Mensaje o Widget, por Mensajes, Instagram o cualquier app del menú Compartir. Las tarjetas gratuitas llevan una pequeña marca de agua de Soon., que Premium quita. Soon. no tiene cuentas atrás compartidas ni en directo entre personas; si dos personas quieren la misma cuenta atrás, cada una la añade en su propia copia.",
@@ -5287,7 +5287,7 @@
   "soon": {
    "faq": [
     {
-     "a": "Soon. es una app de cuenta regresiva para iPhone. Agregas los momentos que esperas, como un viaje, una boda, un cumpleaños, un examen o la fecha probable de parto, y a cada uno le pones tu foto, recibes una lista y una cronología iniciales según el tipo de evento, y lo ves en 26 widgets para la pantalla de inicio, la pantalla bloqueada y el modo En espera. También cuenta los días desde fechas pasadas y conserva como Recuerdos los momentos que ya pasaron.",
+     "a": "Soon. es una app de cuenta regresiva para iPhone y iPad. Agregas los momentos que esperas, como un viaje, una boda, un cumpleaños, un examen o la fecha probable de parto, y a cada uno le pones tu foto, recibes una lista y una cronología iniciales según el tipo de evento, y lo ves en 26 widgets para la pantalla de inicio, la pantalla bloqueada y el modo En espera. También cuenta los días desde fechas pasadas y conserva como Recuerdos los momentos que ya pasaron.",
      "q": "¿Qué es Soon.?"
     },
     {
@@ -5335,12 +5335,12 @@
      "q": "¿Soon. está en español?"
     },
     {
-     "a": "Inicia sesión en iCloud con la misma cuenta de Apple en los dos iPhone, y tus momentos se sincronizan a través de tu propio iCloud privado. En Ajustes, “Sincronización de iCloud” muestra el estado. También puedes exportar todo como archivo JSON desde Ajustes. La compra de Premium se restaura en cualquier iPhone con la misma cuenta de Apple.",
+     "a": "Inicia sesión en iCloud con la misma cuenta de Apple en los dos iPhone, y tus momentos se sincronizan a través de tu propio iCloud privado. En Ajustes, “Sincronización de iCloud” muestra el estado. También puedes exportar tus momentos como archivo JSON desde Ajustes. La compra de Premium se restaura en cualquier iPhone o iPad con la misma cuenta de Apple.",
      "q": "¿Qué pasa con mis momentos si cambio de iPhone?"
     },
     {
-     "a": "No. Soon. funciona solo en iPhone y requiere iOS 17.6 o posterior. El control del centro de control requiere iOS 18.",
-     "q": "¿Soon. funciona en Apple Watch, iPad o Mac?"
+     "a": "En iPad, sí. Soon. funciona en iPhone y iPad con iOS 17.6 o iPadOS 17.6 o posterior, y si usas la misma cuenta de Apple en los dos, iCloud mantiene sincronizados tus momentos. En pantalla completa, el iPad muestra la tarjeta de la cuenta regresiva junto a la lista de todos tus momentos. El modo En espera y la Dynamic Island solo existen en iPhone, y el control del centro de control requiere iOS 18 o iPadOS 18. No hay app para Mac ni para Apple Watch.",
+     "q": "¿Soon. funciona en iPad, Mac o Apple Watch?"
     },
     {
      "a": "Puedes compartir cualquier cuenta regresiva como imagen en estilo Historia, Publicación, Mensaje o Widget, por Mensajes, Instagram o cualquier app del menú para compartir. Las tarjetas gratis llevan una pequeña marca de agua de Soon. y Premium la quita. Soon. no tiene cuentas regresivas compartidas ni en vivo entre personas, así que si dos personas quieren la misma, cada quien la agrega en su propia app.",
@@ -7191,7 +7191,7 @@
   "soon": {
    "faq": [
     {
-     "a": "Soon. est une application de compte à rebours pour iPhone. Vous ajoutez les événements que vous attendez, comme un voyage, un mariage, un anniversaire, un examen ou la date prévue de la naissance d’un bébé, et chacun reçoit votre photo, une checklist et une chronologie de départ pour son type d’événement, et une place parmi 26 widgets d’écran d’accueil, d’écran verrouillé et StandBy. Elle compte aussi les jours écoulés depuis une date passée et garde les événements terminés comme Souvenirs.",
+     "a": "Soon. est une application de compte à rebours pour iPhone et iPad. Vous ajoutez les événements que vous attendez, comme un voyage, un mariage, un anniversaire, un examen ou la date prévue de la naissance d’un bébé, et chacun reçoit votre photo, une checklist et une chronologie de départ pour son type d’événement, et une place parmi 26 widgets d’écran d’accueil, d’écran verrouillé et StandBy. Elle compte aussi les jours écoulés depuis une date passée et garde les événements terminés comme Souvenirs.",
      "q": "Qu’est-ce que Soon. ?"
     },
     {
@@ -7235,12 +7235,12 @@
      "q": "Soon. me suit-elle ou collecte-t-elle des données ?"
     },
     {
-     "a": "Connectez-vous à iCloud avec le même compte Apple sur les deux iPhone, et vos événements se synchronisent via votre iCloud privé. Réglages affiche l’état de la synchronisation sous « Synchronisation iCloud ». Vous pouvez aussi tout exporter dans un fichier JSON depuis Réglages. Un achat Premium est restauré sur tout iPhone connecté avec le même compte Apple.",
+     "a": "Connectez-vous à iCloud avec le même compte Apple sur les deux iPhone, et vos événements se synchronisent via votre iCloud privé. Réglages affiche l’état de la synchronisation sous « Synchronisation iCloud ». Vous pouvez aussi exporter vos événements dans un fichier JSON depuis Réglages. Un achat Premium est restauré sur tout iPhone ou iPad connecté avec le même compte Apple.",
      "q": "Que deviennent mes événements si je change d’iPhone ?"
     },
     {
-     "a": "Non. Soon. ne tourne que sur iPhone et demande iOS 17.6 ou une version plus récente. La commande du Centre de contrôle demande iOS 18.",
-     "q": "Soon. fonctionne-t-elle sur Apple Watch, iPad ou Mac ?"
+     "a": "Sur iPad, oui. Soon. tourne sur iPhone et iPad avec iOS 17.6 ou iPadOS 17.6, ou une version plus récente, et iCloud synchronise vos événements entre les deux avec le même compte Apple. En plein écran sur iPad, la carte du compte à rebours s’affiche à côté de la liste de tous vos événements. StandBy et la Dynamic Island n’existent que sur iPhone, et la commande du Centre de contrôle demande iOS 18 ou iPadOS 18. Il n’y a pas d’app pour Mac ni pour Apple Watch.",
+     "q": "Soon. fonctionne-t-elle sur iPad, Mac ou Apple Watch ?"
     },
     {
      "a": "Vous pouvez partager n’importe quel compte à rebours sous forme d’image au format Story, Post, Message ou widget, par Messages, Instagram ou toute app de la feuille de partage. Les cartes de partage gratuites portent un petit filigrane Soon., que Premium supprime. Soon. n’a pas de comptes à rebours partagés ou en direct entre personnes ; si deux personnes veulent le même compte à rebours, chacune l’ajoute dans sa propre copie.",
@@ -9075,7 +9075,7 @@
   "soon": {
    "faq": [
     {
-     "a": "Soon. è un’app per iPhone con conto alla rovescia. Aggiungi i momenti che stai aspettando, come un viaggio, un matrimonio, un compleanno, un esame o la data prevista del parto, e ognuno riceve la tua foto, una checklist e una cronologia di partenza per il suo tipo di evento e un posto tra 26 widget per la schermata Home, la schermata di blocco e StandBy. Conta anche in avanti dalle date passate e conserva i momenti conclusi come Ricordi.",
+     "a": "Soon. è un’app per iPhone e iPad con conto alla rovescia. Aggiungi i momenti che stai aspettando, come un viaggio, un matrimonio, un compleanno, un esame o la data prevista del parto, e ognuno riceve la tua foto, una checklist e una cronologia di partenza per il suo tipo di evento e un posto tra 26 widget per la schermata Home, la schermata di blocco e StandBy. Conta anche in avanti dalle date passate e conserva i momenti conclusi come Ricordi.",
      "q": "Che cos’è Soon.?"
     },
     {
@@ -9119,12 +9119,12 @@
      "q": "Soon. mi traccia o raccoglie dati?"
     },
     {
-     "a": "Accedi a iCloud con lo stesso Apple Account su entrambi gli iPhone e i tuoi momenti si sincronizzano tramite il tuo iCloud privato. In Impostazioni vedi lo stato sotto Sincronizzazione iCloud. Puoi anche esportare tutto in un file JSON da Impostazioni. Un acquisto Premium si ripristina su qualsiasi iPhone con lo stesso Apple Account.",
+     "a": "Accedi a iCloud con lo stesso Apple Account su entrambi gli iPhone e i tuoi momenti si sincronizzano tramite il tuo iCloud privato. In Impostazioni vedi lo stato sotto Sincronizzazione iCloud. Puoi anche esportare i tuoi momenti in un file JSON da Impostazioni. Un acquisto Premium si ripristina su qualsiasi iPhone o iPad con lo stesso Apple Account.",
      "q": "Che fine fanno i miei momenti se cambio iPhone?"
     },
     {
-     "a": "No. Soon. funziona solo su iPhone e richiede iOS 17.6 o successivo. Il comando del Centro di Controllo richiede iOS 18.",
-     "q": "Soon. funziona su Apple Watch, iPad o Mac?"
+     "a": "Su iPad sì. Soon. funziona su iPhone e iPad con iOS 17.6 o iPadOS 17.6 o versioni successive, e, con lo stesso Apple Account, iCloud sincronizza i tuoi momenti tra i due. A schermo intero su iPad, la scheda del conto alla rovescia sta accanto all’elenco di tutti i tuoi momenti. StandBy e la Dynamic Island esistono solo su iPhone, e il comando del Centro di Controllo richiede iOS 18 o iPadOS 18. Non c’è un’app per Mac o Apple Watch.",
+     "q": "Soon. funziona su iPad, Mac o Apple Watch?"
     },
     {
      "a": "Puoi condividere qualsiasi conto alla rovescia come immagine in formato storia, post, messaggio o widget, tramite Messaggi, Instagram o qualsiasi app del menu di condivisione. Le schede da condividere gratuite hanno una piccola filigrana Soon., che Premium rimuove. Soon. non ha conti alla rovescia condivisi o in tempo reale tra persone: se due persone vogliono lo stesso conto alla rovescia, ciascuna lo aggiunge nella propria copia.",
@@ -10975,7 +10975,7 @@
   "soon": {
    "faq": [
     {
-     "a": "Soon.はiPhone向けのカウントダウンアプリです。旅行、結婚式、誕生日、試験、出産予定日など、待っている予定を追加します。予定ごとに自分の写真を設定でき、予定の種類に合わせたチェックリストとタイムラインのひな形が付きます。カウントダウンは、ホーム画面、ロック画面、スタンバイ用の26種類のウィジェットに表示できます。過去の日付からのカウントアップもでき、終わった予定は「思い出」として残せます。",
+     "a": "Soon.はiPhoneとiPad向けのカウントダウンアプリです。旅行、結婚式、誕生日、試験、出産予定日など、待っている予定を追加します。予定ごとに自分の写真を設定でき、予定の種類に合わせたチェックリストとタイムラインのひな形が付きます。カウントダウンは、ホーム画面、ロック画面、スタンバイ用の26種類のウィジェットに表示できます。過去の日付からのカウントアップもでき、終わった予定は「思い出」として残せます。",
      "q": "Soon.はどんなアプリですか？"
     },
     {
@@ -11023,12 +11023,12 @@
      "q": "日本語に対応していますか？"
     },
     {
-     "a": "新旧両方のiPhoneで同じApple Accountを使ってiCloudにサインインすると、予定は自分のiCloudのプライベートデータベースを通じて同期されます。状態は「設定」の「iCloud同期」で確認できます。「設定」から、予定の内容をJSONファイルに書き出すこともできます。プレミアムの購入は、同じApple AccountでサインインしたiPhoneなら、どれでも復元できます。",
+     "a": "新旧両方のiPhoneで同じApple Accountを使ってiCloudにサインインすると、予定は自分のiCloudのプライベートデータベースを通じて同期されます。状態は「設定」の「iCloud同期」で確認できます。「設定」から、予定の内容をJSONファイルに書き出すこともできます。プレミアムの購入は、同じApple AccountでサインインしたiPhoneやiPadなら、どれでも復元できます。",
      "q": "iPhoneを機種変更したら、予定はどうなりますか？"
     },
     {
-     "a": "いいえ。Soon.はiPhone専用で、iOS 17.6以降が必要です。コントロールセンターのコントロールを使うにはiOS 18が必要です。",
-     "q": "Apple Watch、iPad、Macでも使えますか？"
+     "a": "iPadでは使えます。Soon.はiPhoneとiPadに対応し、iOS 17.6以降またはiPadOS 17.6以降が必要です。両方で同じApple Accountを使えば、予定はiCloudで同期されます。iPadの全画面表示では、カウントダウンのカードの横にすべての予定の一覧が並びます。スタンバイとDynamic IslandはiPhoneだけの機能で、コントロールセンターのコントロールを使うにはiOS 18またはiPadOS 18が必要です。MacとApple Watch向けのアプリはありません。",
+     "q": "iPad、Mac、Apple Watchでも使えますか？"
     },
     {
      "a": "どのカウントダウンも、「ストーリー」「投稿」「メッセージ」「ウィジェット」のどれかのスタイルで画像にして、メッセージやInstagramなど、共有シートに出るアプリから送れます。無料版の共有カードには小さなSoon.の透かしが入り、プレミアムでは消えます。同じカウントダウンを複数の人でリアルタイムに共有する機能はありません。2人で同じ日を数えたいときは、それぞれのアプリに追加します。",
@@ -12867,7 +12867,7 @@
   "soon": {
    "faq": [
     {
-     "a": "Soon. is een aftelapp voor de iPhone. Je voegt de momenten toe waar je naar uitkijkt, zoals een reis, een bruiloft, een verjaardag, een tentamen of de uitgerekende datum van een baby. Elk moment krijgt je eigen foto, een checklist en een tijdlijn voor die soort gebeurtenis en een plek op 26 widgets voor het beginscherm, het toegangsscherm en ‘Stand-by’. De app telt ook op vanaf datums in het verleden en bewaart afgeronde momenten als Herinneringen.",
+     "a": "Soon. is een aftelapp voor iPhone en iPad. Je voegt de momenten toe waar je naar uitkijkt, zoals een reis, een bruiloft, een verjaardag, een tentamen of de uitgerekende datum van een baby. Elk moment krijgt je eigen foto, een checklist en een tijdlijn voor die soort gebeurtenis en een plek op 26 widgets voor het beginscherm, het toegangsscherm en ‘Stand-by’. De app telt ook op vanaf datums in het verleden en bewaart afgeronde momenten als Herinneringen.",
      "q": "Wat is Soon.?"
     },
     {
@@ -12911,12 +12911,12 @@
      "q": "Volgt Soon. mij of verzamelt de app gegevens?"
     },
     {
-     "a": "Log op beide iPhones in bij iCloud met dezelfde Apple Account en je momenten synchroniseren via je privé-iCloud. In Instellingen zie je de status onder iCloud-synchronisatie. Je kunt ook alles als JSON-bestand exporteren via Instellingen. Een Premium-aankoop wordt hersteld op elke iPhone met dezelfde Apple Account.",
+     "a": "Log op beide iPhones in bij iCloud met dezelfde Apple Account en je momenten synchroniseren via je privé-iCloud. In Instellingen zie je de status onder iCloud-synchronisatie. Je kunt je momenten ook als JSON-bestand exporteren via Instellingen. Een Premium-aankoop wordt hersteld op elke iPhone of iPad met dezelfde Apple Account.",
      "q": "Wat gebeurt er met mijn momenten als ik van iPhone wissel?"
     },
     {
-     "a": "Nee. Soon. werkt alleen op de iPhone en vraagt iOS 17.6 of nieuwer. De bediening in het bedieningspaneel vraagt iOS 18.",
-     "q": "Werkt Soon. op de Apple Watch, de iPad of de Mac?"
+     "a": "Op de iPad wel. Soon. werkt op iPhone en iPad met iOS 17.6 of iPadOS 17.6 of nieuwer, en met dezelfde Apple Account op beide apparaten houdt iCloud je momenten gesynchroniseerd. Gebruik je de app op de iPad op volledig scherm, dan staat je aftelkaart naast een lijst met al je momenten. ‘Stand-by’ en het Dynamic Island bestaan alleen op de iPhone, en de bediening in het bedieningspaneel vraagt iOS 18 of iPadOS 18. Er is geen app voor de Mac of de Apple Watch.",
+     "q": "Werkt Soon. op de iPad, de Mac of de Apple Watch?"
     },
     {
      "a": "Je kunt elke aftelling als afbeelding delen in de vorm van een story, een post, een bericht of een widget, via Berichten, Instagram of een andere app in het deelmenu. Gratis deelkaarten hebben een klein Soon.-watermerk, dat Premium weghaalt. Soon. kent geen gedeelde of live aftellingen tussen mensen. Willen twee mensen dezelfde aftelling, dan voegt ieder hem toe in de eigen app.",
@@ -14747,7 +14747,7 @@
   "soon": {
    "faq": [
     {
-     "a": "O Soon. é uma app de contagem decrescente para iPhone. Juntam-se os momentos que se esperam, como uma viagem, um casamento, um aniversário, um exame ou a data prevista do parto, e cada um recebe uma foto à escolha, uma lista de tarefas e uma cronologia iniciais para o seu tipo de evento, e um lugar entre 26 widgets do ecrã principal, do ecrã bloqueado e do modo Em espera. Conta também os dias desde uma data passada e guarda os momentos terminados como Memórias.",
+     "a": "O Soon. é uma app de contagem decrescente para iPhone e iPad. Juntam-se os momentos que se esperam, como uma viagem, um casamento, um aniversário, um exame ou a data prevista do parto, e cada um recebe uma foto à escolha, uma lista de tarefas e uma cronologia iniciais para o seu tipo de evento, e um lugar entre 26 widgets do ecrã principal, do ecrã bloqueado e do modo Em espera. Conta também os dias desde uma data passada e guarda os momentos terminados como Memórias.",
      "q": "O que é o Soon.?"
     },
     {
@@ -14791,12 +14791,12 @@
      "q": "O Soon. segue a sua atividade ou recolhe dados?"
     },
     {
-     "a": "Basta iniciar sessão no iCloud com a mesma conta Apple nos dois iPhone, e os momentos sincronizam-se através do iCloud privado. Definições mostra o estado em «Sincronização do iCloud». Também se pode exportar tudo num ficheiro JSON a partir de Definições. Uma compra do Premium restaura-se em qualquer iPhone com a mesma conta Apple.",
+     "a": "Basta iniciar sessão no iCloud com a mesma conta Apple nos dois iPhone, e os momentos sincronizam-se através do iCloud privado. Definições mostra o estado em «Sincronização do iCloud». Também se podem exportar os momentos num ficheiro JSON a partir de Definições. Uma compra do Premium restaura-se em qualquer iPhone ou iPad com a mesma conta Apple.",
      "q": "O que acontece aos momentos ao mudar de iPhone?"
     },
     {
-     "a": "Não. O Soon. só funciona no iPhone e precisa do iOS 17.6 ou posterior. O controlo da central de controlo precisa do iOS 18.",
-     "q": "O Soon. funciona no Apple Watch, no iPad ou no Mac?"
+     "a": "No iPad, sim. O Soon. funciona no iPhone e no iPad com o iOS 17.6 ou o iPadOS 17.6 ou posterior e, com a mesma conta Apple nos dois, o iCloud mantém os momentos sincronizados. Em ecrã inteiro no iPad, o cartão da contagem decrescente fica ao lado da lista de todos os momentos. O modo Em espera e a Dynamic Island só existem no iPhone, e o controlo da central de controlo precisa do iOS 18 ou do iPadOS 18. Não há app para o Mac nem para o Apple Watch.",
+     "q": "O Soon. funciona no iPad, no Mac ou no Apple Watch?"
     },
     {
      "a": "Qualquer contagem decrescente pode ser partilhada como imagem, em formato de story, publicação, mensagem ou widget, pelas Mensagens, pelo Instagram ou por qualquer app da folha de partilha. Os cartões grátis têm uma pequena marca de água do Soon., que o Premium retira. O Soon. não tem contagens decrescentes partilhadas nem em direto entre pessoas; se duas pessoas quiserem a mesma contagem decrescente, cada uma junta-a na sua própria cópia.",
@@ -16619,7 +16619,7 @@
   "soon": {
    "faq": [
     {
-     "a": "O Soon. é um app de contagem regressiva para iPhone. Você adiciona os momentos que está esperando, como uma viagem, um casamento, um aniversário, uma prova ou a data prevista do parto. Cada um leva uma foto sua, vem com uma lista e uma linha do tempo iniciais para o tipo de evento e pode aparecer em 26 widgets da Tela de Início, da Tela Bloqueada e do modo Em Espera. Ele também conta os dias desde datas passadas e guarda os momentos encerrados como Memórias.",
+     "a": "O Soon. é um app de contagem regressiva para iPhone e iPad. Você adiciona os momentos que está esperando, como uma viagem, um casamento, um aniversário, uma prova ou a data prevista do parto. Cada um leva uma foto sua, vem com uma lista e uma linha do tempo iniciais para o tipo de evento e pode aparecer em 26 widgets da Tela de Início, da Tela Bloqueada e do modo Em Espera. Ele também conta os dias desde datas passadas e guarda os momentos encerrados como Memórias.",
      "q": "O que o Soon. faz?"
     },
     {
@@ -16667,12 +16667,12 @@
      "q": "O Soon. está em português?"
     },
     {
-     "a": "Inicie sessão no iCloud com a mesma Conta Apple nos dois iPhones, e seus momentos são sincronizados pelo seu iCloud privado. Os Ajustes mostram o status em “Sincronização do iCloud”. Você também pode exportar tudo em um arquivo JSON pelos Ajustes. A compra do Premium pode ser restaurada em qualquer iPhone com a mesma Conta Apple.",
+     "a": "Inicie sessão no iCloud com a mesma Conta Apple nos dois iPhones, e seus momentos são sincronizados pelo seu iCloud privado. Os Ajustes mostram o status em “Sincronização do iCloud”. Você também pode exportar seus momentos em um arquivo JSON pelos Ajustes. A compra do Premium pode ser restaurada em qualquer iPhone ou iPad com a mesma Conta Apple.",
      "q": "O que acontece com meus momentos se eu trocar de iPhone?"
     },
     {
-     "a": "Não. O Soon. funciona só no iPhone e exige o iOS 17.6 ou posterior. O controle da Central de Controle exige o iOS 18.",
-     "q": "O Soon. funciona no Apple Watch, no iPad ou no Mac?"
+     "a": "No iPad, sim. O Soon. funciona no iPhone e no iPad com o iOS 17.6 ou o iPadOS 17.6 ou posterior e, com a mesma Conta Apple nos dois, o iCloud mantém seus momentos sincronizados. Em tela cheia no iPad, o cartão da contagem regressiva fica ao lado da lista de todos os seus momentos. O modo Em Espera e a Dynamic Island só existem no iPhone, e o controle da Central de Controle exige o iOS 18 ou o iPadOS 18. Não há app para Mac nem para Apple Watch.",
+     "q": "O Soon. funciona no iPad, no Mac ou no Apple Watch?"
     },
     {
      "a": "Você pode compartilhar qualquer contagem regressiva como imagem nos estilos Story, Publicar, Mensagem ou Widget, pelo Mensagens, pelo Instagram ou por qualquer app do menu de compartilhamento. Os cartões grátis levam uma pequena marca d’água do Soon., que o Premium remove. O Soon. não tem contagens compartilhadas nem ao vivo entre pessoas; se duas pessoas quiserem a mesma contagem, cada uma adiciona no próprio app.",

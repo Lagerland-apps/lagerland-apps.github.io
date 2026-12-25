@@ -3,7 +3,7 @@ layout: journal
 slug: public-holidays-2027
 permalink: /ja/journal/public-holidays-2027/
 local_only: true
-last_updated: 2026-12-24
+last_updated: 2026-12-25
 date: 2026-12-24
 title: "2027年の祝日一覧：曜日と3連休、ゴールデンウィーク、シルバーウィーク"
 seo:
@@ -128,7 +128,7 @@ read_time: "約4分で読めます"
 
 ## 連休まであと何日かを数える
 
-当スタジオのアプリ[Soon.](/ja/apps/soon/)は、iPhone向けのカウントダウンアプリです。連休の初日や出発日を登録すると、ホーム画面やロック画面のウィジェットに残り日数が出ます。iPhoneのカレンダーにある予定は、タップするだけで取り込めます。予定は5件まで無料で、iPadとApple Watchには対応していません。
+当スタジオのアプリ[Soon.](/ja/apps/soon/)は、iPhoneとiPad向けのカウントダウンアプリです。連休の初日や出発日を登録すると、ホーム画面やロック画面のウィジェットに残り日数が出ます。iPhoneのカレンダーにある予定は、タップするだけで取り込めます。予定は5件まで無料で、Apple Watchには対応していません。
 
 連休に出かけるなら[旅行の持ち物リスト](/ja/journal/travel-packing-list/)、二人の記念日を数えるなら[記念日の数え方](/ja/journal/how-to-count-anniversaries/)もどうぞ。
 

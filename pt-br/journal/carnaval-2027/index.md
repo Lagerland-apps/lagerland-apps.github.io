@@ -3,7 +3,7 @@ layout: journal
 slug: carnaval-2027
 permalink: /pt-br/journal/carnaval-2027/
 local_only: true
-last_updated: 2026-12-23
+last_updated: 2026-12-25
 date: 2026-12-23
 title: "Carnaval 2027: que dia cai, se é feriado e quantos dias faltam"
 seo:
@@ -99,7 +99,7 @@ Como a Páscoa cai [entre 22 de março e 25 de abril](https://agenciabrasil.ebc.
 
 ## Contagem regressiva no iPhone
 
-O [Soon.](/pt-br/apps/soon/) é nosso app de contagem regressiva para iPhone. Crie um momento com o dia 6 ou 9 de fevereiro, escolha uma foto do lugar para onde vai e ponha um widget com os dias restantes na Tela de Início ou na Tela Bloqueada. O modo planejamento sugere uma lista e uma linha do tempo conforme o tipo de evento, como viagem ou show. A versão grátis inclui até 5 momentos; lembretes e previsão do tempo são do Premium. O app não funciona no iPad nem no Apple Watch.
+O [Soon.](/pt-br/apps/soon/) é nosso app de contagem regressiva para iPhone e iPad. Crie um momento com o dia 6 ou 9 de fevereiro, escolha uma foto do lugar para onde vai e ponha um widget com os dias restantes na Tela de Início ou na Tela Bloqueada. O modo planejamento sugere uma lista e uma linha do tempo conforme o tipo de evento, como viagem ou show. A versão grátis inclui até 5 momentos; lembretes e previsão do tempo são do Premium. O app não funciona no Apple Watch.
 
 Veja o passo a passo no guia [como colocar contagem regressiva no iPhone](/pt-br/guides/como-colocar-contagem-regressiva-no-iphone/). Para o fim do ano, há a tabela de [quantos dias faltam para o Natal](/pt-br/journal/quantos-dias-faltam-para-o-natal/).
 

@@ -3,7 +3,7 @@ layout: journal
 slug: car-inspection-dates
 permalink: /ja/journal/car-inspection-dates/
 local_only: true
-last_updated: 2026-12-24
+last_updated: 2026-12-25
 date: 2026-12-24
 title: "車検はいつから受けられる？満了日の2か月前からの数え方と早見表"
 seo:
@@ -101,7 +101,7 @@ read_time: "約5分で読めます"
 
 ## 満了日までの日数を表示しておく
 
-2年に1度の車検は、満了日を忘れやすい予定です。当スタジオのiPhoneアプリ[Soon.](/ja/apps/soon/)に満了日を登録しておくと、あと何日かをホーム画面やロック画面のウィジェットで見られます。予定は5件まで無料で、通知はプレミアムの機能です。車検の予約や、車検証からの満了日の読み取りはできません。
+2年に1度の車検は、満了日を忘れやすい予定です。当スタジオのiPhone・iPadアプリ[Soon.](/ja/apps/soon/)に満了日を登録しておくと、あと何日かをホーム画面やロック画面のウィジェットで見られます。予定は5件まで無料で、通知はプレミアムの機能です。車検の予約や、車検証からの満了日の読み取りはできません。
 
 連休前後を避けて予約したいときは[2027年の祝日](/ja/journal/public-holidays-2027/)を、車検と一緒に済ませるなら[オイル交換の時期](/ja/journal/engine-oil-change-interval/)も確認しておくと、日程を決めやすくなります。
 

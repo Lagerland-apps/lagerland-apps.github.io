@@ -3,7 +3,7 @@ layout: journal
 slug: cuantos-dias-faltan-para-navidad
 permalink: /es/journal/cuantos-dias-faltan-para-navidad/
 local_only: true
-last_updated: 2026-11-19
+last_updated: 2026-12-25
 date: 2026-11-19
 title: "¿Cuántos días faltan para Navidad? Cómo contarlos y ver la cuenta atrás en el iPhone"
 seo:
@@ -104,7 +104,7 @@ Los eventos se sincronizan entre tus dispositivos a través de tu iCloud privado
 
 ## Lo que Soon. no hace
 
-- Solo funciona en iPhone, con iOS 17.6 o posterior: no hay versión para iPad, Mac ni Apple Watch.
+- Solo funciona en iPhone y iPad, con iOS 17.6 o iPadOS 17.6 o posterior: no hay versión para Mac ni Apple Watch.
 - No comparte una cuenta atrás en directo con otras personas. Se comparte una tarjeta como imagen, con una pequeña marca de agua de Soon. en la versión gratuita; si dos personas quieren la misma cuenta atrás, cada una la añade en su iPhone.
 - No es gratis sin límite: a partir de 5 eventos hace falta Premium.
 

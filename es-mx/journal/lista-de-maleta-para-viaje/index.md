@@ -3,7 +3,7 @@ layout: journal
 slug: lista-de-maleta-para-viaje
 permalink: /es-mx/journal/lista-de-maleta-para-viaje/
 local_only: true
-last_updated: 2026-12-24
+last_updated: 2026-12-25
 date: 2026-12-24
 title: "Lista de maleta para viaje: ropa, documentos y equipaje de avión"
 seo:
@@ -139,7 +139,7 @@ Si también tienes pendientes del trabajo o de la casa, sepáralos con [una list
 
 ## ¿Cómo ayuda Soon.?
 
-[Soon.](/es-mx/apps/soon/) es nuestra app de cuenta regresiva para iPhone. Agregas el viaje con su fecha y, al abrir Plan, te sugiere una lista y una cronología iniciales. Marcas lo que ya está, agregas lo tuyo y ves en un widget cuántos días faltan. Es gratis hasta con 5 momentos; los recordatorios y el pronóstico del tiempo son parte de Premium.
+[Soon.](/es-mx/apps/soon/) es nuestra app de cuenta regresiva para iPhone y iPad. Agregas el viaje con su fecha y, al abrir Plan, te sugiere una lista y una cronología iniciales. Marcas lo que ya está, agregas lo tuyo y ves en un widget cuántos días faltan. Es gratis hasta con 5 momentos; los recordatorios y el pronóstico del tiempo son parte de Premium.
 
 La lista inicial es la misma para todos los viajes, así que los requisitos de tu destino y las reglas de tu aerolínea los revisas tú.
 

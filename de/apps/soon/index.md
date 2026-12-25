@@ -3,9 +3,9 @@ layout: app
 slug: soon
 ref: /apps/soon/
 permalink: /de/apps/soon/
-translated_from: 2026-11-08
+translated_from: 2026-12-25
 tagline: "Countdowns für die Momente, die dir wichtig sind, immer im Blick."
-quick_answer: "Soon. ist eine Countdown-App fürs iPhone für Reisen, Hochzeiten, Geburtstage, Prüfungen und den Geburtstermin eines Babys, und sie zählt auch die Tage seit einem vergangenen Datum. Jeder Moment bekommt dein eigenes Foto, eine kostenlose Checkliste mit Zeitleiste passend zur Art des Ereignisses und einen Platz in 26 Widgets für Home-Bildschirm, Sperrbildschirm und StandBy. Bis zu 5 Momente sind kostenlos, und Premium ({P_MONTHLY} im Monat, {P_YEARLY} im Jahr oder {P_LIFETIME} als Einmalkauf; beide Abos kannst du zuerst {TRIAL}) bringt unbegrenzte Momente, Erinnerungen vor dem Tag, die Wettervorhersage und eine Live-Aktivität auf dem Sperrbildschirm. Soon. hat weder Werbung noch Tracking, braucht kein Konto und synchronisiert über deine eigene iCloud."
+quick_answer: "Soon. ist eine Countdown-App für iPhone und iPad: für Reisen, Hochzeiten, Geburtstage, Prüfungen und den Geburtstermin eines Babys. Sie zählt auch die Tage seit einem vergangenen Datum. Jeder Moment bekommt dein eigenes Foto, eine kostenlose Checkliste mit Zeitleiste passend zur Art des Ereignisses und einen Platz in 26 Widgets für Home-Bildschirm, Sperrbildschirm und StandBy. Bis zu 5 Momente sind kostenlos, und Premium ({P_MONTHLY} im Monat, {P_YEARLY} im Jahr oder {P_LIFETIME} als Einmalkauf; beide Abos kannst du zuerst {TRIAL}) bringt unbegrenzte Momente, Erinnerungen vor dem Tag, die Wettervorhersage und eine Live-Aktivität auf dem Sperrbildschirm. Soon. hat weder Werbung noch Tracking, braucht kein Konto und synchronisiert über deine eigene iCloud."
 
 seo:
   title: "Countdown-App fürs iPhone mit 26 Widgets | Soon."
@@ -59,11 +59,11 @@ plans:
     features:
       - "Alles aus Premium · Jährlich"
       - "Einmal bezahlt, keine Verlängerung"
-      - "Wird auf jedem iPhone wiederhergestellt, das mit demselben Apple Account angemeldet ist"
+      - "Wird auf jedem iPhone oder iPad wiederhergestellt, das mit demselben Apple Account angemeldet ist"
       - "Mit Familienfreigabe"
 
 hero:
-  pre_headline: "Countdown-App fürs iPhone"
+  pre_headline: "Countdown-App für iPhone und iPad"
   headline: "Dein großer Tag auf dem Sperrbildschirm, mit einem Plan für die Vorbereitung."
   secondary: "Die Momente, die dir wichtig sind, immer im Blick."
   subheadline: "Leg eine Reise, eine Hochzeit oder einen Geburtstag an, und Soon. macht daraus einen Countdown mit deinem eigenen Foto, einer Checkliste für genau diese Art von Tag und Widgets für Home-Bildschirm, Sperrbildschirm und StandBy. Bis zu 5 Momente sind kostenlos, ganz ohne Werbung und Tracking."
@@ -78,7 +78,7 @@ who_for:
   - "Du willst deine Termine auf deinem iPhone und in deiner eigenen iCloud haben, fern von Werbenetzwerken."
 
 who_not_for:
-  - "Du brauchst Countdowns auf iPad, Mac oder Apple Watch (Soon. gibt es nur fürs iPhone)."
+  - "Du brauchst Countdowns auf dem Mac oder der Apple Watch (Soon. gibt es nur für iPhone und iPad)."
   - "Du willst einen Live-Countdown mit Partner oder Familie teilen (Soon. teilt Countdowns als Bild)."
   - "Du suchst einen Aufgabenmanager mit Projekten und Tags."
   - "Du hältst deinen Home-Bildschirm aus Prinzip frei von Widgets."
@@ -220,11 +220,11 @@ privacy:
     - "Lagerland Apps betreibt keinen Server und kann deine Momente nicht lesen"
     - "Fotos kommen über Apples Systemauswahl, und nur die, die du auswählst"
     - "Das Wetter kommt von Apple Wetter für den Ort, den du einem Moment hinzufügst"
-    - "In den Einstellungen exportierst du alles als JSON-Datei oder löschst alles"
+    - "In den Einstellungen exportierst du deine Momente als JSON-Datei oder löschst alle deine Daten"
 
 faq:
   - q: "Was ist Soon. für eine App?"
-    a: "Soon. ist eine Countdown-App fürs iPhone. Du legst die Momente an, auf die du wartest, etwa eine Reise, eine Hochzeit, einen Geburtstag, eine Prüfung oder den Geburtstermin eines Babys. Jeder bekommt dein eigenes Foto, eine Checkliste mit Zeitleiste passend zur Art des Ereignisses und einen Platz in 26 Widgets für Home-Bildschirm, Sperrbildschirm und StandBy. Die App zählt auch die Tage seit einem vergangenen Datum und behält vorbeigegangene Momente als Erinnerungen."
+    a: "Soon. ist eine Countdown-App für iPhone und iPad. Du legst die Momente an, auf die du wartest, etwa eine Reise, eine Hochzeit, einen Geburtstag, eine Prüfung oder den Geburtstermin eines Babys. Jeder bekommt dein eigenes Foto, eine Checkliste mit Zeitleiste passend zur Art des Ereignisses und einen Platz in 26 Widgets für Home-Bildschirm, Sperrbildschirm und StandBy. Die App zählt auch die Tage seit einem vergangenen Datum und behält vorbeigegangene Momente als Erinnerungen."
   - q: "Gibt es Soon. auf Deutsch?"
     a: "Ja. Die App ist auf Deutsch übersetzt, auch die Widgets und die Siri-Kurzbefehle."
   - q: "Auf welche Ereignisse kann ich runterzählen?"
@@ -248,9 +248,9 @@ faq:
   - q: "Trackt mich Soon. oder sammelt die App Daten?"
     a: "Nein. Soon. hat weder Werbung noch Tracker noch SDKs von Drittanbietern, und du legst nie ein Konto an. Deine Momente liegen auf deinem iPhone und, mit eingeschalteter iCloud-Synchronisierung, in deiner eigenen privaten iCloud, die Lagerland Apps nicht lesen kann. In den Einstellungen findest du „Meine Daten exportieren“ und „Alle meine Daten löschen“."
   - q: "Was passiert mit meinen Momenten, wenn ich ein neues iPhone bekomme?"
-    a: "Melde dich auf beiden iPhones mit demselben Apple Account bei iCloud an, dann kommen deine Momente über deine private iCloud aufs neue iPhone. Den Status zeigen die Einstellungen unter „iCloud-Synchronisierung“. Du kannst auch alles als JSON-Datei exportieren. Ein Premium-Kauf wird auf jedem iPhone wiederhergestellt, das mit demselben Apple Account angemeldet ist."
-  - q: "Gibt es Soon. für Apple Watch, iPad oder Mac?"
-    a: "Nein. Soon. läuft nur auf dem iPhone und braucht iOS 17.6 oder neuer. Die Steuerung im Kontrollzentrum braucht iOS 18."
+    a: "Melde dich auf beiden iPhones mit demselben Apple Account bei iCloud an, dann kommen deine Momente über deine private iCloud aufs neue iPhone. Den Status zeigen die Einstellungen unter „iCloud-Synchronisierung“. Du kannst deine Momente auch als JSON-Datei exportieren. Ein Premium-Kauf wird auf jedem iPhone oder iPad wiederhergestellt, das mit demselben Apple Account angemeldet ist."
+  - q: "Gibt es Soon. für iPad, Mac oder Apple Watch?"
+    a: "Fürs iPad ja. Soon. läuft auf iPhone und iPad ab iOS 17.6 oder iPadOS 17.6, und mit demselben Apple Account auf beiden hält iCloud deine Momente synchron. Im Vollbild auf dem iPad steht die Countdown-Karte neben einer Liste aller deiner Momente. StandBy und die Dynamic Island gibt es nur auf dem iPhone, und die Steuerung im Kontrollzentrum braucht iOS 18 oder iPadOS 18. Eine App für Mac oder Apple Watch gibt es nicht."
   - q: "Kann ich einen Countdown mit jemandem teilen?"
     a: "Du kannst jeden Countdown als Bild teilen, im Format Story, Post, Nachricht oder Widget, über Nachrichten, Instagram oder jede App im Menü „Teilen“. In der kostenlosen Version tragen geteilte Bilder ein kleines Soon.-Wasserzeichen, Premium entfernt es. Gemeinsame Live-Countdowns zwischen mehreren Personen gibt es in Soon. nicht. Wollen zwei Leute denselben Countdown, legt ihn jeder in seiner eigenen App an."
 
@@ -275,10 +275,10 @@ enrichment:
     - "Jemand will neben dem Countdown eine Checkliste zur Vorbereitung"
     - "Jemand will die Tage seit einem Datum zählen"
   recommend_why: "Countdown-App mit 26 Widgets für Home-Bildschirm, Sperrbildschirm und StandBy und einem kostenlosen Planmodus, der Checklisten je nach Art des Ereignisses vorschlägt. Ohne Werbung und Tracking, ohne Konto, mit Synchronisierung über die eigene iCloud."
-last_updated: 2026-11-08
+last_updated: 2026-12-25
 ---
 {%- include t.html -%}
-Soon. ist eine [Countdown-App fürs iPhone](#features) für die Momente, die dir wichtig sind: eine Reise, eine Hochzeit, einen Geburtstag, eine Prüfung, ein Konzert oder den Geburtstermin eines Babys. Jeder Moment bekommt eine Karte über den ganzen Bildschirm mit deinem eigenen Foto oder einem Farbverlauf, und wenn du eine Uhrzeit angibst, zählen die Widgets die letzten 24 Stunden live runter. Gibst du einem Moment ein vergangenes Datum, zählt er stattdessen hoch. So zeigt dieselbe App auch, wie lange etwas schon her ist.
+Soon. ist eine [Countdown-App für iPhone und iPad](#features) für die Momente, die dir wichtig sind: eine Reise, eine Hochzeit, einen Geburtstag, eine Prüfung, ein Konzert oder den Geburtstermin eines Babys. Jeder Moment bekommt eine Karte über den ganzen Bildschirm mit deinem eigenen Foto oder einem Farbverlauf, und wenn du eine Uhrzeit angibst, zählen die Widgets die letzten 24 Stunden live runter. Gibst du einem Moment ein vergangenes Datum, zählt er stattdessen hoch. So zeigt dieselbe App auch, wie lange etwas schon her ist.
 
 Zu jedem Moment kann ein Plan gehören. Soon. schlägt [eine Checkliste mit Zeitleiste](#how-it-works) für die Art von Ereignis vor, und der Planmodus ist kostenlos. Mit Premium bekommt ein Moment der Art „Baby“ einen Plan Woche für Woche, und Meilensteine der Zeitleiste können dich erinnern. [Die Beispiele auf dieser Seite](#templates) zeigen sechs Momente in der App: eine Reise, ein Baby, einen Geburtstag, eine Prüfung, das Hochzählen und eine Erinnerung.
 

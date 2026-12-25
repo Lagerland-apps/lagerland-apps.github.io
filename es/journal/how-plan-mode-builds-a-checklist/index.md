@@ -3,8 +3,8 @@ layout: journal
 slug: how-plan-mode-builds-a-checklist
 ref: /journal/how-plan-mode-builds-a-checklist/
 permalink: /es/journal/how-plan-mode-builds-a-checklist/
-translated_from: 2026-11-08
-last_updated: 2026-11-19
+translated_from: 2026-12-25
+last_updated: 2026-12-25
 date: 2026-11-19
 title: "Lista para organizar una boda, un viaje o la llegada de un bebé: así la crea el modo plan de Soon."
 seo:
@@ -105,4 +105,4 @@ Si metes funciones de planificación en una app especializada (entrenamiento, co
 
 ---
 
-[Soon. está disponible en el App Store](https://apps.apple.com/app/id6757280643) para iPhone. Es gratis hasta 5 eventos, con el modo plan incluido y sin límite de tiempo. Premium añade eventos ilimitados, recordatorios para los eventos y los hitos de la cronología, la previsión del tiempo, las notas diarias, los eventos que se repiten y el modo bebé. Más en la [página de la app Soon.](/es/apps/soon/).
+[Soon. está disponible en el App Store](https://apps.apple.com/app/id6757280643) para iPhone y iPad. Es gratis hasta 5 eventos, con el modo plan incluido y sin límite de tiempo. Premium añade eventos ilimitados, recordatorios para los eventos y los hitos de la cronología, la previsión del tiempo, las notas diarias, los eventos que se repiten y el modo bebé. Más en la [página de la app Soon.](/es/apps/soon/).

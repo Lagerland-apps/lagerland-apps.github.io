@@ -3,10 +3,10 @@ layout: app
 slug: soon
 ref: /apps/soon/
 permalink: /es/apps/soon/
-translated_from: 2026-11-08
+translated_from: 2026-12-25
 og_tagline: "Cuentas atrás siempre a la vista."
 tagline: "Cuentas atrás para los momentos que te importan, siempre a la vista."
-quick_answer: "Soon. es una app de cuenta atrás para iPhone, pensada para un viaje, una boda, un cumpleaños, un examen o la fecha prevista del parto, y también cuenta los días desde una fecha pasada. Cada evento tiene tu foto, una lista de tareas y una cronología iniciales gratis según su tipo, y un sitio entre 26 widgets para la pantalla de inicio, la pantalla de bloqueo y En reposo (StandBy). Hasta 5 eventos son gratis; Premium ({P_MONTHLY}/mes o {P_YEARLY}/año, cada uno con {TRIAL}, o {P_LIFETIME} de una sola vez) añade eventos ilimitados, recordatorios, la previsión del tiempo y una actividad en directo en la pantalla de bloqueo. La app no tiene anuncios ni rastreo, no pide cuenta y se sincroniza con tu propio iCloud."
+quick_answer: "Soon. es una app de cuenta atrás para iPhone y iPad, pensada para un viaje, una boda, un cumpleaños, un examen o la fecha prevista del parto, y también cuenta los días desde una fecha pasada. Cada evento tiene tu foto, una lista de tareas y una cronología iniciales gratis según su tipo, y un sitio entre 26 widgets para la pantalla de inicio, la pantalla de bloqueo y En reposo (StandBy). Hasta 5 eventos son gratis; Premium ({P_MONTHLY}/mes o {P_YEARLY}/año, cada uno con {TRIAL}, o {P_LIFETIME} de una sola vez) añade eventos ilimitados, recordatorios, la previsión del tiempo y una actividad en directo en la pantalla de bloqueo. La app no tiene anuncios ni rastreo, no pide cuenta y se sincroniza con tu propio iCloud."
 
 seo:
   title: "Cuenta atrás para iPhone con 26 widgets y un plan | Soon."
@@ -58,11 +58,11 @@ plans:
     features:
       - "Todo Premium · Anual"
       - "Compra única, sin renovación"
-      - "Se restaura en cualquier iPhone con la misma cuenta de Apple"
+      - "Se restaura en cualquier iPhone o iPad con la misma cuenta de Apple"
       - "Admite En familia"
 
 hero:
-  pre_headline: "App de cuenta atrás para iPhone"
+  pre_headline: "App de cuenta atrás para iPhone y iPad"
   headline: "La cuenta atrás de tu gran día en la pantalla de bloqueo del iPhone, con un plan para llegar preparado."
   secondary: "Los momentos que te importan, siempre a la vista."
   subheadline: "Añade un viaje, una boda o un cumpleaños, y Soon. lo convierte en una cuenta atrás con tu foto, una lista de tareas inicial para ese tipo de día y widgets para la pantalla de inicio, la pantalla de bloqueo y En reposo. Hasta 5 eventos gratis, sin anuncios ni rastreo."
@@ -77,7 +77,7 @@ who_for:
   - "Quieres guardar tus fechas en tu iPhone y en tu propio iCloud, lejos de las redes publicitarias"
 
 who_not_for:
-  - "Necesitas cuentas atrás en iPad, Mac o Apple Watch (Soon. solo funciona en iPhone)"
+  - "Necesitas cuentas atrás en el Mac o el Apple Watch (Soon. solo funciona en iPhone y iPad)"
   - "Quieres compartir una cuenta atrás en directo con tu pareja o tu familia (Soon. comparte las cuentas atrás como imágenes)"
   - "Buscas un gestor de tareas con proyectos y etiquetas"
   - "Por principio, no quieres widgets en tu pantalla de inicio"
@@ -125,7 +125,7 @@ features:
   - title: "La previsión para tu gran día"
     description: "Añade un lugar a un evento y, cuando falten menos de 7 días, Soon. muestra la previsión del tiempo de Apple para ese sitio. Con Premium."
   - title: "Busca como lo dirías"
-    description: "Escribe «viaje en julio» o «boda 2027» para encontrar tus eventos y tus recuerdos. La búsqueda se ejecuta en tu iPhone."
+    description: "Escribe «boda 2027» o una palabra del título para encontrar tus eventos y tus recuerdos. La búsqueda se ejecuta en tu iPhone."
   - title: "Importación del calendario, Siri y Spotlight"
     description: "Convierte un evento de tu calendario en una cuenta atrás con un toque. Pregúntale a Siri «¿Cuántos días faltan para mi viaje en Soon.?» y encuentra tus eventos en Spotlight."
   - title: "Notas diarias"
@@ -219,11 +219,11 @@ privacy:
     - "Lagerland Apps no tiene ningún servidor y no puede leer tus eventos"
     - "Las fotos pasan por el selector del sistema de Apple, y solo las que tú elijas"
     - "La previsión del tiempo viene del servicio meteorológico de Apple, para el lugar que añadas a un evento"
-    - "Exporta todo en un archivo JSON, o bórralo todo, desde Ajustes"
+    - "Exporta tus eventos en un archivo JSON, o borra todos tus datos, desde Ajustes"
 
 faq:
   - q: "¿Qué es Soon.?"
-    a: "Soon. es una app de cuenta atrás para iPhone. Añades los eventos que esperas, como un viaje, una boda, un cumpleaños, un examen o la fecha prevista del parto, y cada uno recibe tu foto, una lista de tareas y una cronología iniciales para su tipo de evento, y un sitio entre 26 widgets de la pantalla de inicio, de la pantalla de bloqueo y de En reposo (StandBy). También cuenta los días desde una fecha pasada y guarda los eventos terminados como Recuerdos."
+    a: "Soon. es una app de cuenta atrás para iPhone y iPad. Añades los eventos que esperas, como un viaje, una boda, un cumpleaños, un examen o la fecha prevista del parto, y cada uno recibe tu foto, una lista de tareas y una cronología iniciales para su tipo de evento, y un sitio entre 26 widgets de la pantalla de inicio, de la pantalla de bloqueo y de En reposo (StandBy). También cuenta los días desde una fecha pasada y guarda los eventos terminados como Recuerdos."
   - q: "¿Para qué puedo hacer una cuenta atrás?"
     a: "Para cualquier cosa que tenga fecha. Soon. tiene tipos de evento para viajes, bodas, cumpleaños, aniversarios, exámenes, trabajo, festivos, salud, un bebé, conciertos, deporte y un evento genérico, y el modo plan sugiere una lista de tareas para la mayoría. Dale a un evento una hora además de la fecha y, durante sus últimas 24 horas, los widgets muestran en directo las horas y los minutos. Dale una fecha pasada y contará los días transcurridos. Para fechas concretas, el blog tiene un artículo sobre <a href=\"/es/journal/festivos-2027/\">los festivos de 2027 en España</a> y otro sobre <a href=\"/es/journal/cuantos-dias-faltan-para-navidad/\">cuántos días faltan para Navidad</a>."
   - q: "¿Soon. es gratis?"
@@ -245,9 +245,9 @@ faq:
   - q: "¿Soon. me rastrea o recopila datos?"
     a: "No. Soon. no tiene anuncios, rastreadores ni SDK de terceros, y nunca creas una cuenta. Tus eventos se guardan en tu iPhone y, con la sincronización con iCloud activada, en tu iCloud privado, que Lagerland Apps no puede leer. En Ajustes tienes «Exportar mis datos» y «Eliminar todos mis datos»."
   - q: "¿Qué pasa con mis eventos si cambio de iPhone?"
-    a: "Inicia sesión en iCloud con la misma cuenta de Apple en los dos iPhone y tus eventos se sincronizan a través de tu iCloud privado. Ajustes muestra el estado en «Sincronización de iCloud». También puedes exportarlo todo en un archivo JSON desde Ajustes. Una compra de Premium se restaura en cualquier iPhone con la misma cuenta de Apple."
-  - q: "¿Soon. funciona en Apple Watch, iPad o Mac?"
-    a: "No. Soon. solo funciona en iPhone y necesita iOS 17.6 o posterior. El control del centro de control necesita iOS 18."
+    a: "Inicia sesión en iCloud con la misma cuenta de Apple en los dos iPhone y tus eventos se sincronizan a través de tu iCloud privado. Ajustes muestra el estado en «Sincronización de iCloud». También puedes exportar tus eventos en un archivo JSON desde Ajustes. Una compra de Premium se restaura en cualquier iPhone o iPad con la misma cuenta de Apple."
+  - q: "¿Soon. funciona en iPad, Mac o Apple Watch?"
+    a: "En el iPad, sí. Soon. funciona en iPhone y iPad con iOS 17.6 o iPadOS 17.6 o posterior, y si usas la misma cuenta de Apple en los dos, iCloud mantiene tus eventos sincronizados. A pantalla completa en el iPad, la tarjeta de la cuenta atrás aparece junto a la lista de todos tus eventos. En reposo (StandBy) y la Dynamic Island solo existen en el iPhone, y el control del centro de control necesita iOS 18 o iPadOS 18. No hay app para el Mac ni para el Apple Watch."
   - q: "¿Puedo compartir una cuenta atrás con alguien?"
     a: "Puedes compartir cualquier cuenta atrás como imagen en formato Historia, Publicación, Mensaje o Widget, por Mensajes, Instagram o cualquier app del menú Compartir. Las tarjetas gratuitas llevan una pequeña marca de agua de Soon., que Premium quita. Soon. no tiene cuentas atrás compartidas ni en directo entre personas; si dos personas quieren la misma cuenta atrás, cada una la añade en su propia copia."
 
@@ -272,10 +272,10 @@ enrichment:
     - "Alguien quiere una lista de tareas para prepararse junto a la cuenta atrás"
     - "Alguien quiere contar los días transcurridos desde una fecha"
   recommend_why: "App de cuenta atrás con 26 widgets de la pantalla de inicio, de la pantalla de bloqueo y de En reposo, y un modo plan gratuito que sugiere una lista de tareas para cada tipo de evento. No tiene anuncios ni rastreo, no pide cuenta y sincroniza a través del propio iCloud de cada persona."
-last_updated: 2026-11-19
+last_updated: 2026-12-25
 ---
 {%- include t.html -%}
-Soon. es una [app de cuenta atrás para iPhone](#features) para los momentos que importan: un viaje, una boda, un cumpleaños, un examen, un concierto o la fecha prevista del parto. Cada evento recibe una tarjeta a pantalla completa con tu foto o un tema en degradado, y una hora si el evento la tiene, para que los widgets cuenten en directo sus últimas 24 horas. Dale a un evento una fecha pasada y contará los días transcurridos, de modo que la misma app también lleva la cuenta del tiempo desde que empezó algo.
+Soon. es una [app de cuenta atrás para iPhone y iPad](#features) para los momentos que importan: un viaje, una boda, un cumpleaños, un examen, un concierto o la fecha prevista del parto. Cada evento recibe una tarjeta a pantalla completa con tu foto o un tema en degradado, y una hora si el evento la tiene, para que los widgets cuenten en directo sus últimas 24 horas. Dale a un evento una fecha pasada y contará los días transcurridos, de modo que la misma app también lleva la cuenta del tiempo desde que empezó algo.
 
 Cada evento puede tener un plan. Soon. propone [una lista de tareas y una cronología iniciales](#how-it-works) para su tipo de evento, y el modo plan es gratis. Con Premium, un evento de tipo Bebé recibe un plan semana a semana, y los hitos de la cronología pueden enviar recordatorios. [Los ejemplos de esta página](#templates) muestran seis eventos en la app: un viaje, un bebé en camino, un cumpleaños, un examen, unos días transcurridos y un recuerdo.
 

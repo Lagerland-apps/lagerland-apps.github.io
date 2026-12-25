@@ -3,7 +3,7 @@ layout: journal
 slug: quantos-dias-faltam-para-o-natal
 permalink: /pt-br/journal/quantos-dias-faltam-para-o-natal/
 local_only: true
-last_updated: 2026-12-23
+last_updated: 2026-12-25
 date: 2026-12-23
 title: "Quantos dias faltam para o Natal de 2027?"
 seo:
@@ -98,7 +98,7 @@ Use essas datas para listar presentes, reservar passagens ou combinar quem faz a
 
 O [Soon.](/pt-br/apps/soon/) é nosso app de contagem regressiva. Crie um momento com 25 de dezembro de 2027, escolha uma foto e coloque um widget na Tela de Início ou na Tela Bloqueada para ver quantos dias faltam sem abrir o app. Na Tela Bloqueada, a opção “Mostrar meses e semanas” acrescenta a contagem nesse formato. Também dá para perguntar à Siri “Quantos dias faltam para a viagem no Soon.”, trocando “a viagem” pelo nome do seu momento.
 
-A versão grátis inclui até 5 momentos, com 1 fixado nos widgets. Os lembretes de 7, 3 e 1 dia antes são do Premium, e o app funciona só no iPhone. O passo a passo está no guia [como colocar contagem regressiva no iPhone](/pt-br/guides/como-colocar-contagem-regressiva-no-iphone/). Se a próxima data for a folia, veja o [Carnaval 2027](/pt-br/journal/carnaval-2027/).
+A versão grátis inclui até 5 momentos, com 1 fixado nos widgets. Os lembretes de 7, 3 e 1 dia antes são do Premium, e o app funciona no iPhone e no iPad. O passo a passo está no guia [como colocar contagem regressiva no iPhone](/pt-br/guides/como-colocar-contagem-regressiva-no-iphone/). Se a próxima data for a folia, veja o [Carnaval 2027](/pt-br/journal/carnaval-2027/).
 
 ## Fontes
 

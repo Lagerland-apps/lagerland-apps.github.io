@@ -3,8 +3,8 @@ layout: journal
 slug: how-plan-mode-builds-a-checklist
 ref: /journal/how-plan-mode-builds-a-checklist/
 permalink: /it/journal/how-plan-mode-builds-a-checklist/
-translated_from: 2026-11-08
-last_updated: 2026-11-19
+translated_from: 2026-12-25
+last_updated: 2026-12-25
 date: 2026-11-19
 title: "Checklist matrimonio, viaggio o bebè: come la prepara la modalità piano di Soon."
 seo:
@@ -103,4 +103,4 @@ Se inserisci funzioni di pianificazione in un’app verticale (allenamento, cuci
 
 ---
 
-[Soon. è disponibile su App Store](https://apps.apple.com/app/id6757280643) per iPhone. È gratis fino a 5 momenti, modalità piano compresa, senza limiti di tempo. Premium aggiunge momenti illimitati, promemoria per i momenti e per le tappe della cronologia, previsioni meteo, note giornaliere, momenti ricorrenti e modalità Bebè. Altro sulla [pagina dell’app Soon.](/it/apps/soon/).
+[Soon. è disponibile su App Store](https://apps.apple.com/app/id6757280643) per iPhone e iPad. È gratis fino a 5 momenti, modalità piano compresa, senza limiti di tempo. Premium aggiunge momenti illimitati, promemoria per i momenti e per le tappe della cronologia, previsioni meteo, note giornaliere, momenti ricorrenti e modalità Bebè. Altro sulla [pagina dell’app Soon.](/it/apps/soon/).

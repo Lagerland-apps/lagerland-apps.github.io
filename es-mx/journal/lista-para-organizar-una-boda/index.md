@@ -3,7 +3,7 @@ layout: journal
 slug: lista-para-organizar-una-boda
 permalink: /es-mx/journal/lista-para-organizar-una-boda/
 local_only: true
-last_updated: 2026-12-24
+last_updated: 2026-12-25
 date: 2026-12-24
 title: "Lista para organizar una boda: qué hacer mes por mes"
 seo:
@@ -113,7 +113,7 @@ En febrero. De los 491,640 matrimonios registrados en 2025, 14.5% fue en ese mes
 
 ## ¿Cómo ayuda Soon.?
 
-[Soon.](/es-mx/apps/soon/) es nuestra app de cuenta regresiva para iPhone. Agregas la boda con su fecha y, al abrir Plan, te sugiere una lista y una cronología iniciales. Marcas lo que ya hiciste, agregas tus propias tareas y ves los días que faltan en un widget. Todo eso es gratis hasta con 5 momentos; los recordatorios son parte de Premium.
+[Soon.](/es-mx/apps/soon/) es nuestra app de cuenta regresiva para iPhone y iPad. Agregas la boda con su fecha y, al abrir Plan, te sugiere una lista y una cronología iniciales. Marcas lo que ya hiciste, agregas tus propias tareas y ves los días que faltan en un widget. Todo eso es gratis hasta con 5 momentos; los recordatorios son parte de Premium.
 
 La lista inicial es la misma para todas las bodas, así que los requisitos de tu Registro Civil los agregas tú. Las cuentas regresivas no se comparten en vivo: puedes mandarle a tu pareja una imagen, o cada quien agrega la boda en su iPhone.
 

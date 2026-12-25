@@ -3,7 +3,7 @@ layout: journal
 slug: feestdagen-2027
 permalink: /nl/journal/feestdagen-2027/
 local_only: true
-last_updated: 2026-11-19
+last_updated: 2026-12-25
 date: 2026-11-19
 title: "Feestdagen 2027 in Nederland: datums, weekdagen en weeknummers"
 seo:
@@ -32,7 +32,7 @@ faq:
   - q: "Wanneer zijn de schoolvakanties in 2027?"
     a: "Volgens Rijksoverheid is de voorjaarsvakantie van 20 tot en met 28 februari 2027 in regio Noord en Midden en van 13 tot en met 21 februari in regio Zuid. De meivakantie loopt overal van 24 april tot en met 2 mei. De zomervakantie begint op 10 juli (Noord), 17 juli (Midden) of 24 juli (Zuid). De datums van de voorjaarsvakantie zijn adviesdata: een school mag ervan afwijken, dus kijk ook in de schoolgids."
   - q: "Hoe tel ik op mijn iPhone af naar de volgende feestdag?"
-    a: "Maak in Soon. een moment aan met de datum van de feestdag, zet het vast en voeg een widget toe aan je beginscherm, toegangsscherm of ‘Stand-by’. Soon. is gratis tot 5 momenten en werkt alleen op de iPhone."
+    a: "Maak in Soon. een moment aan met de datum van de feestdag, zet het vast en voeg een widget toe aan je beginscherm, toegangsscherm of ‘Stand-by’. Soon. is gratis tot 5 momenten en werkt op iPhone en iPad."
 mentioned_apps:
   - soon
 read_time: "6 min lezen"
@@ -117,4 +117,4 @@ Drie dingen om te weten:
 
 - Soon. is gratis tot 5 momenten. De 11 feestdagen in de tabel passen daar niet allemaal in. Kies de dagen die voor jou tellen, of neem Premium voor onbeperkt veel momenten.
 - Een moment elk jaar laten terugkeren hoort bij Premium. Voor 1 januari, 5 mei en de kerstdagen werkt dat goed. Goede Vrijdag, Pasen, Hemelvaartsdag en Pinksteren vallen elk jaar op een andere datum, en Koningsdag schuift naar zaterdag als 27 april op een zondag valt. Die datums voer je elk jaar zelf in.
-- Soon. werkt alleen op de iPhone en telt af naar de datum die je invoert. Controleer die datum dus in de lijst van Rijksoverheid.
+- Soon. (voor iPhone en iPad) telt af naar de datum die je invoert. Controleer die datum dus in de lijst van Rijksoverheid.

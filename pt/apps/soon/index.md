@@ -3,10 +3,10 @@ layout: app
 slug: soon
 ref: /apps/soon/
 permalink: /pt/apps/soon/
-translated_from: 2026-11-08
+translated_from: 2026-12-25
 og_tagline: "Contagens decrescentes sempre à vista."
 tagline: "Contagens decrescentes para os momentos que importam, sempre à vista."
-quick_answer: "O Soon. é uma app de contagem decrescente para iPhone, para uma viagem, um casamento, um aniversário, um exame ou a data prevista do parto, e também conta os dias desde uma data passada. Cada momento recebe uma foto própria, uma lista de tarefas e uma cronologia iniciais gratuitas, adaptadas ao tipo de evento, e um lugar entre 26 widgets para o ecrã principal, o ecrã bloqueado e o modo Em espera. Até 5 momentos são grátis; o Premium ({P_MONTHLY}/mês ou {P_YEARLY}/ano, cada um com {TRIAL}, ou {P_LIFETIME} num único pagamento) acrescenta momentos ilimitados, lembretes, a previsão meteorológica e uma atividade em tempo real no ecrã bloqueado. A app não tem anúncios nem seguimento, não pede conta e sincroniza através do próprio iCloud."
+quick_answer: "O Soon. é uma app de contagem decrescente para iPhone e iPad, para uma viagem, um casamento, um aniversário, um exame ou a data prevista do parto, e também conta os dias desde uma data passada. Cada momento recebe uma foto própria, uma lista de tarefas e uma cronologia iniciais gratuitas, adaptadas ao tipo de evento, e um lugar entre 26 widgets para o ecrã principal, o ecrã bloqueado e o modo Em espera. Até 5 momentos são grátis; o Premium ({P_MONTHLY}/mês ou {P_YEARLY}/ano, cada um com {TRIAL}, ou {P_LIFETIME} num único pagamento) acrescenta momentos ilimitados, lembretes, a previsão meteorológica e uma atividade em tempo real no ecrã bloqueado. A app não tem anúncios nem seguimento, não pede conta e sincroniza através do próprio iCloud."
 
 seo:
   title: "Contagem decrescente iPhone com 26 widgets | Soon."
@@ -59,11 +59,11 @@ plans:
     features:
       - "Tudo o que inclui o Premium · Anual"
       - "Compra única, sem renovação"
-      - "Restaura-se em qualquer iPhone com a mesma conta Apple"
+      - "Restaura-se em qualquer iPhone ou iPad com a mesma conta Apple"
       - "Inclui a Partilha com a família"
 
 hero:
-  pre_headline: "App de contagem decrescente para iPhone"
+  pre_headline: "App de contagem decrescente para iPhone e iPad"
   headline: "A contagem decrescente do grande dia no ecrã bloqueado do iPhone, com um plano para chegar preparado."
   secondary: "Os momentos que importam, sempre à vista."
   subheadline: "Basta juntar uma viagem, um casamento ou um aniversário, e o Soon. transforma-o numa contagem decrescente com uma foto própria, uma lista de tarefas inicial para esse tipo de dia e widgets para o ecrã principal, o ecrã bloqueado e o modo Em espera. Até 5 momentos grátis, sem anúncios nem seguimento."
@@ -78,7 +78,7 @@ who_for:
   - "Quer as datas guardadas no iPhone e no próprio iCloud, longe das redes de publicidade"
 
 who_not_for:
-  - "Precisa de contagens decrescentes no iPad, no Mac ou no Apple Watch (o Soon. só funciona no iPhone)"
+  - "Precisa de contagens decrescentes no Mac ou no Apple Watch (o Soon. só funciona no iPhone e no iPad)"
   - "Quer partilhar uma contagem decrescente em direto com o par ou com a família (o Soon. partilha as contagens decrescentes como imagens)"
   - "Procura um gestor de tarefas com projetos e etiquetas"
   - "Por princípio, não quer widgets no ecrã principal"
@@ -126,7 +126,7 @@ features:
   - title: "A previsão para o grande dia"
     description: "Com um local associado ao momento, o Soon. mostra a previsão da Meteorologia da Apple para esse sítio, a partir do momento em que a data fica a menos de 7 dias. Premium."
   - title: "Pesquisa como se diria em voz alta"
-    description: "Basta escrever «viagem em julho» ou «casamento 2027» para encontrar momentos e memórias. A pesquisa corre no iPhone."
+    description: "Basta escrever «casamento 2027» ou uma palavra do título para encontrar momentos e memórias. A pesquisa corre no iPhone."
   - title: "Importação do calendário, Siri e Spotlight"
     description: "Um evento do calendário passa a contagem decrescente com um toque. Pode perguntar-se à Siri «Quantos dias faltam para a minha viagem no Soon.» e encontrar os momentos no Spotlight."
   - title: "Notas diárias"
@@ -220,11 +220,11 @@ privacy:
     - "A Lagerland Apps não tem servidor e não pode ler os momentos"
     - "As fotos passam pelo seletor do sistema da Apple, e só as escolhidas"
     - "A previsão meteorológica vem da Meteorologia da Apple, para o local associado a um momento"
-    - "Exporta-se tudo num ficheiro JSON, ou apaga-se tudo, em Definições"
+    - "Exportam-se os momentos num ficheiro JSON, ou apagam-se todos os dados, em Definições"
 
 faq:
   - q: "O que é o Soon.?"
-    a: "O Soon. é uma app de contagem decrescente para iPhone. Juntam-se os momentos que se esperam, como uma viagem, um casamento, um aniversário, um exame ou a data prevista do parto, e cada um recebe uma foto à escolha, uma lista de tarefas e uma cronologia iniciais para o seu tipo de evento, e um lugar entre 26 widgets do ecrã principal, do ecrã bloqueado e do modo Em espera. Conta também os dias desde uma data passada e guarda os momentos terminados como Memórias."
+    a: "O Soon. é uma app de contagem decrescente para iPhone e iPad. Juntam-se os momentos que se esperam, como uma viagem, um casamento, um aniversário, um exame ou a data prevista do parto, e cada um recebe uma foto à escolha, uma lista de tarefas e uma cronologia iniciais para o seu tipo de evento, e um lugar entre 26 widgets do ecrã principal, do ecrã bloqueado e do modo Em espera. Conta também os dias desde uma data passada e guarda os momentos terminados como Memórias."
   - q: "Para que se pode fazer uma contagem decrescente?"
     a: "Para tudo o que tenha data. O Soon. tem tipos de evento para viagens, casamentos, aniversários, exames, trabalho, feriados, saúde, um bebé, concertos, desporto e um momento geral, e o modo planeamento sugere uma lista de tarefas para a maioria. Com uma hora além da data, os widgets mostram em direto as horas e os minutos nas últimas 24 horas. Com uma data passada, o momento conta os dias decorridos."
   - q: "O Soon. é grátis?"
@@ -246,9 +246,9 @@ faq:
   - q: "O Soon. segue a sua atividade ou recolhe dados?"
     a: "Não. O Soon. não tem anúncios, ferramentas de seguimento nem SDK de terceiros, e nunca se cria uma conta. Os momentos ficam guardados no iPhone e, com a sincronização com o iCloud ativada, no iCloud privado, que a Lagerland Apps não pode ler. Em Definições, estão as opções «Exportar os meus dados» e «Eliminar todos os meus dados»."
   - q: "O que acontece aos momentos ao mudar de iPhone?"
-    a: "Basta iniciar sessão no iCloud com a mesma conta Apple nos dois iPhone, e os momentos sincronizam-se através do iCloud privado. Definições mostra o estado em «Sincronização do iCloud». Também se pode exportar tudo num ficheiro JSON a partir de Definições. Uma compra do Premium restaura-se em qualquer iPhone com a mesma conta Apple."
-  - q: "O Soon. funciona no Apple Watch, no iPad ou no Mac?"
-    a: "Não. O Soon. só funciona no iPhone e precisa do iOS 17.6 ou posterior. O controlo da central de controlo precisa do iOS 18."
+    a: "Basta iniciar sessão no iCloud com a mesma conta Apple nos dois iPhone, e os momentos sincronizam-se através do iCloud privado. Definições mostra o estado em «Sincronização do iCloud». Também se podem exportar os momentos num ficheiro JSON a partir de Definições. Uma compra do Premium restaura-se em qualquer iPhone ou iPad com a mesma conta Apple."
+  - q: "O Soon. funciona no iPad, no Mac ou no Apple Watch?"
+    a: "No iPad, sim. O Soon. funciona no iPhone e no iPad com o iOS 17.6 ou o iPadOS 17.6 ou posterior e, com a mesma conta Apple nos dois, o iCloud mantém os momentos sincronizados. Em ecrã inteiro no iPad, o cartão da contagem decrescente fica ao lado da lista de todos os momentos. O modo Em espera e a Dynamic Island só existem no iPhone, e o controlo da central de controlo precisa do iOS 18 ou do iPadOS 18. Não há app para o Mac nem para o Apple Watch."
   - q: "É possível partilhar uma contagem decrescente com alguém?"
     a: "Qualquer contagem decrescente pode ser partilhada como imagem, em formato de story, publicação, mensagem ou widget, pelas Mensagens, pelo Instagram ou por qualquer app da folha de partilha. Os cartões grátis têm uma pequena marca de água do Soon., que o Premium retira. O Soon. não tem contagens decrescentes partilhadas nem em direto entre pessoas; se duas pessoas quiserem a mesma contagem decrescente, cada uma junta-a na sua própria cópia."
 
@@ -273,10 +273,10 @@ enrichment:
     - "Alguém quer uma lista de tarefas para se preparar a par da contagem decrescente"
     - "Alguém quer contar os dias decorridos desde uma data"
   recommend_why: "App de contagem decrescente com 26 widgets do ecrã principal, do ecrã bloqueado e do modo Em espera, e um modo planeamento grátis que sugere uma lista de tarefas para cada tipo de evento. Não tem anúncios nem seguimento, não pede conta e sincroniza através do próprio iCloud de cada pessoa."
-last_updated: 2026-11-19
+last_updated: 2026-12-25
 ---
 {%- include t.html -%}
-O Soon. é uma [app de contagem decrescente para iPhone](#features) para os momentos que importam: uma viagem, um casamento, um aniversário, um exame, um concerto ou a data prevista do parto. Cada momento recebe um cartão em ecrã inteiro com uma foto à escolha ou um tema em gradiente, e uma hora se houver, para os widgets contarem em direto as últimas 24 horas. Com uma data passada, o momento conta os dias decorridos, de modo que a mesma app também acompanha o tempo desde que algo começou.
+O Soon. é uma [app de contagem decrescente para iPhone e iPad](#features) para os momentos que importam: uma viagem, um casamento, um aniversário, um exame, um concerto ou a data prevista do parto. Cada momento recebe um cartão em ecrã inteiro com uma foto à escolha ou um tema em gradiente, e uma hora se houver, para os widgets contarem em direto as últimas 24 horas. Com uma data passada, o momento conta os dias decorridos, de modo que a mesma app também acompanha o tempo desde que algo começou.
 
 Cada momento pode ter um plano. O Soon. sugere [uma lista de tarefas e uma cronologia iniciais](#how-it-works) para o seu tipo de evento, e o modo planeamento é grátis. Com o Premium, um momento do tipo Bebé tem um plano semana a semana, e os marcos da cronologia podem enviar lembretes. [Os exemplos desta página](#templates) mostram seis momentos na app: uma viagem, um bebé a caminho, um aniversário, um exame, dias decorridos e uma memória.
 

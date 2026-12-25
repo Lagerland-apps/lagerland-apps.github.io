@@ -3,8 +3,8 @@ layout: journal
 slug: countdown-psychology-why-anticipation-beats-reminders
 ref: /journal/countdown-psychology-why-anticipation-beats-reminders/
 permalink: /de/journal/countdown-psychology-why-anticipation-beats-reminders/
-translated_from: 2026-11-08
-last_updated: 2026-11-08
+translated_from: 2026-12-25
+last_updated: 2026-12-25
 date: 2026-10-29
 title: "Psychologie der Vorfreude: warum ein Countdown mehr bringt als eine Erinnerung"
 seo:
@@ -134,4 +134,4 @@ Wenige Werkzeuge stellen die Vorfreude in den Mittelpunkt, und es ist Platz für
 
 ---
 
-[Soon. gibt es im App Store](https://apps.apple.com/de/app/id6757280643) fürs iPhone. Bis zu 5 Momente sind kostenlos, ohne Zeitlimit. Premium bringt Mitteilungen vor dem Tag, die Vorhersage aus Apple Wetter, sobald der Tag höchstens 7 Tage entfernt ist, tägliche Notizen und wiederkehrende Momente. Deine Momente werden über dein eigenes iCloud-Konto synchronisiert. Wie die vorgeschlagenen Pläne funktionieren, steht in [Wie der Planmodus eine Checkliste für Hochzeit, Reise oder Baby baut](/de/journal/how-plan-mode-builds-a-checklist/).
+[Soon. gibt es im App Store](https://apps.apple.com/de/app/id6757280643) für iPhone und iPad. Bis zu 5 Momente sind kostenlos, ohne Zeitlimit. Premium bringt Mitteilungen vor dem Tag, die Vorhersage aus Apple Wetter, sobald der Tag höchstens 7 Tage entfernt ist, tägliche Notizen und wiederkehrende Momente. Deine Momente werden über dein eigenes iCloud-Konto synchronisiert. Wie die vorgeschlagenen Pläne funktionieren, steht in [Wie der Planmodus eine Checkliste für Hochzeit, Reise oder Baby baut](/de/journal/how-plan-mode-builds-a-checklist/).

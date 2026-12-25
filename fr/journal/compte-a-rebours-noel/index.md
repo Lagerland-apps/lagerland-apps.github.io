@@ -3,7 +3,7 @@ layout: journal
 slug: compte-a-rebours-noel
 permalink: /fr/journal/compte-a-rebours-noel/
 local_only: true
-last_updated: 2026-11-08
+last_updated: 2026-12-25
 date: 2026-11-08
 title: "Compte à rebours Noël sur iPhone : widget, écran verrouillé, « En veille »"
 seo:
@@ -90,7 +90,7 @@ Soon. est disponible en 36 langues, dont le français.
 
 ## Ce que Soon. ne fait pas
 
-- Elle ne fonctionne que sur iPhone : pas d’iPad, de Mac ni d’Apple Watch.
+- Elle ne fonctionne que sur iPhone et iPad : pas de Mac ni d’Apple Watch.
 - Elle ne partage pas un compte à rebours en direct avec d’autres personnes. On partage une carte en image, avec un petit filigrane Soon. dans la version gratuite.
 - Elle n’est pas gratuite sans limite : au-delà de 5 événements, il faut Premium.
 

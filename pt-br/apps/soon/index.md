@@ -3,10 +3,10 @@ layout: app
 slug: soon
 ref: /apps/soon/
 permalink: /pt-br/apps/soon/
-translated_from: 2026-11-08
+translated_from: 2026-12-25
 og_tagline: "Contagens regressivas sempre à vista."
 tagline: "Contagem regressiva para os momentos que importam, sempre à vista."
-quick_answer: "O Soon. é um app de contagem regressiva para iPhone, feito para viagens, casamentos, aniversários, provas e a data prevista do parto, e também conta os dias desde uma data passada. Cada momento leva uma foto sua, vem com uma lista e uma linha do tempo sugeridas para o tipo de evento, sem custo, e pode aparecer em 26 widgets da Tela de Início, da Tela Bloqueada e do modo Em Espera. É grátis para até 5 momentos; o Premium ({P_MONTHLY}/mês ou {P_YEARLY}/ano, cada um com {TRIAL}, ou {P_LIFETIME} uma única vez) libera momentos ilimitados, lembretes, previsão do tempo e uma Atividade ao Vivo na Tela Bloqueada. O Soon. não tem anúncios nem rastreamento, não pede conta e sincroniza pelo seu próprio iCloud."
+quick_answer: "O Soon. é um app de contagem regressiva para iPhone e iPad, feito para viagens, casamentos, aniversários, provas e a data prevista do parto, e também conta os dias desde uma data passada. Cada momento leva uma foto sua, vem com uma lista e uma linha do tempo sugeridas para o tipo de evento, sem custo, e pode aparecer em 26 widgets da Tela de Início, da Tela Bloqueada e do modo Em Espera. É grátis para até 5 momentos; o Premium ({P_MONTHLY}/mês ou {P_YEARLY}/ano, cada um com {TRIAL}, ou {P_LIFETIME} uma única vez) libera momentos ilimitados, lembretes, previsão do tempo e uma Atividade ao Vivo na Tela Bloqueada. O Soon. não tem anúncios nem rastreamento, não pede conta e sincroniza pelo seu próprio iCloud."
 
 seo:
   title: "App de contagem regressiva para iPhone: 26 widgets | Soon."
@@ -58,11 +58,11 @@ plans:
     features:
       - "Tudo do Premium · Anual"
       - "Compra única, sem renovação"
-      - "Pode ser restaurado em qualquer iPhone com a mesma Conta Apple"
+      - "Pode ser restaurado em qualquer iPhone ou iPad com a mesma Conta Apple"
       - "Compartilhamento Familiar incluído"
 
 hero:
-  pre_headline: "App de contagem regressiva para iPhone"
+  pre_headline: "App de contagem regressiva para iPhone e iPad"
   headline: "A contagem regressiva do seu grande dia na Tela Bloqueada, com um plano para se preparar."
   secondary: "Os momentos que importam, sempre à vista."
   subheadline: "Adicione uma viagem, um casamento ou um aniversário, e o Soon. cria uma contagem regressiva com sua foto, uma lista inicial para esse tipo de dia e widgets para a Tela de Início, a Tela Bloqueada e o modo Em Espera. Grátis para até 5 momentos, sem anúncios nem rastreamento."
@@ -77,7 +77,7 @@ who_for:
   - "Quer que suas datas fiquem no seu iPhone e no seu próprio iCloud, longe de redes de anúncios"
 
 who_not_for:
-  - "Você precisa de contagens regressivas no iPad, no Mac ou no Apple Watch (o Soon. é só para iPhone)"
+  - "Você precisa de contagens regressivas no Mac ou no Apple Watch (o Soon. é só para iPhone e iPad)"
   - "Quer compartilhar uma contagem regressiva ao vivo com outra pessoa ou com a família (o Soon. compartilha contagens como imagens)"
   - "Procura um gerenciador de tarefas com projetos e etiquetas"
   - "Não quer widgets na Tela de Início por princípio"
@@ -125,7 +125,7 @@ features:
   - title: "A previsão do tempo para o grande dia"
     description: "Adicione um lugar a um momento e, quando faltarem 7 dias ou menos, o Soon. mostra a previsão do tempo da Apple para o local. Recurso Premium."
   - title: "Busque do jeito que você falaria"
-    description: "Digite “viagem em julho” ou “casamento 2027” para achar momentos e memórias. A busca acontece no seu iPhone."
+    description: "Digite “casamento 2027” ou uma palavra do título para achar momentos e memórias. A busca acontece no seu iPhone."
   - title: "Importação do calendário, Siri e Spotlight"
     description: "Transforme um evento do calendário em contagem regressiva com um toque. Pergunte à Siri “Quantos dias faltam para a viagem no Soon.” e encontre seus momentos no Spotlight."
   - title: "Notas diárias"
@@ -219,11 +219,11 @@ privacy:
     - "A Lagerland Apps não mantém servidor e não consegue ler seus momentos"
     - "As fotos vêm pelo seletor de fotos do sistema da Apple, e só as que você escolher"
     - "A previsão do tempo vem da Apple (Apple Weather), para o lugar que você adicionar a um momento"
-    - "Exporte tudo em um arquivo JSON, ou apague tudo, nos Ajustes"
+    - "Exporte seus momentos em um arquivo JSON, ou apague todos os seus dados, nos Ajustes"
 
 faq:
   - q: "O que o Soon. faz?"
-    a: "O Soon. é um app de contagem regressiva para iPhone. Você adiciona os momentos que está esperando, como uma viagem, um casamento, um aniversário, uma prova ou a data prevista do parto. Cada um leva uma foto sua, vem com uma lista e uma linha do tempo iniciais para o tipo de evento e pode aparecer em 26 widgets da Tela de Início, da Tela Bloqueada e do modo Em Espera. Ele também conta os dias desde datas passadas e guarda os momentos encerrados como Memórias."
+    a: "O Soon. é um app de contagem regressiva para iPhone e iPad. Você adiciona os momentos que está esperando, como uma viagem, um casamento, um aniversário, uma prova ou a data prevista do parto. Cada um leva uma foto sua, vem com uma lista e uma linha do tempo iniciais para o tipo de evento e pode aparecer em 26 widgets da Tela de Início, da Tela Bloqueada e do modo Em Espera. Ele também conta os dias desde datas passadas e guarda os momentos encerrados como Memórias."
   - q: "Para quais datas posso fazer contagem regressiva?"
     a: "Para tudo que tem data. O Soon. tem tipos de evento para viagem, casamento, aniversário, aniversário de relacionamento, prova, trabalho, feriado, saúde, bebê, show, esporte e um momento genérico, e o modo planejamento sugere uma lista para a maioria deles. Se o momento tiver horário além da data, nas últimas 24 horas os widgets mostram ao vivo as horas e os minutos. Se a data já passou, ele conta os dias desde então."
   - q: "O Soon. é grátis?"
@@ -247,9 +247,9 @@ faq:
   - q: "O Soon. está em português?"
     a: "Sim. O app está em português do Brasil, um dos seus 36 idiomas, inclusive nos widgets e nas frases da Siri. Você pode trocar o idioma do app nos Ajustes."
   - q: "O que acontece com meus momentos se eu trocar de iPhone?"
-    a: "Inicie sessão no iCloud com a mesma Conta Apple nos dois iPhones, e seus momentos são sincronizados pelo seu iCloud privado. Os Ajustes mostram o status em “Sincronização do iCloud”. Você também pode exportar tudo em um arquivo JSON pelos Ajustes. A compra do Premium pode ser restaurada em qualquer iPhone com a mesma Conta Apple."
-  - q: "O Soon. funciona no Apple Watch, no iPad ou no Mac?"
-    a: "Não. O Soon. funciona só no iPhone e exige o iOS 17.6 ou posterior. O controle da Central de Controle exige o iOS 18."
+    a: "Inicie sessão no iCloud com a mesma Conta Apple nos dois iPhones, e seus momentos são sincronizados pelo seu iCloud privado. Os Ajustes mostram o status em “Sincronização do iCloud”. Você também pode exportar seus momentos em um arquivo JSON pelos Ajustes. A compra do Premium pode ser restaurada em qualquer iPhone ou iPad com a mesma Conta Apple."
+  - q: "O Soon. funciona no iPad, no Mac ou no Apple Watch?"
+    a: "No iPad, sim. O Soon. funciona no iPhone e no iPad com o iOS 17.6 ou o iPadOS 17.6 ou posterior e, com a mesma Conta Apple nos dois, o iCloud mantém seus momentos sincronizados. Em tela cheia no iPad, o cartão da contagem regressiva fica ao lado da lista de todos os seus momentos. O modo Em Espera e a Dynamic Island só existem no iPhone, e o controle da Central de Controle exige o iOS 18 ou o iPadOS 18. Não há app para Mac nem para Apple Watch."
   - q: "Posso compartilhar uma contagem regressiva com alguém?"
     a: "Você pode compartilhar qualquer contagem regressiva como imagem nos estilos Story, Publicar, Mensagem ou Widget, pelo Mensagens, pelo Instagram ou por qualquer app do menu de compartilhamento. Os cartões grátis levam uma pequena marca d’água do Soon., que o Premium remove. O Soon. não tem contagens compartilhadas nem ao vivo entre pessoas; se duas pessoas quiserem a mesma contagem, cada uma adiciona no próprio app."
 
@@ -274,10 +274,10 @@ enrichment:
     - "Alguém quer uma lista de preparativos junto com a contagem regressiva"
     - "Alguém quer contar os dias desde uma data"
   recommend_why: "App de contagem regressiva com 26 widgets para a Tela de Início, a Tela Bloqueada e o modo Em Espera, e um modo planejamento grátis que sugere uma lista para cada tipo de evento. Não tem anúncios nem rastreamento, não pede conta e sincroniza pelo iCloud de cada pessoa."
-last_updated: 2026-12-23
+last_updated: 2026-12-25
 ---
 {%- include t.html -%}
-O Soon. é um [app de contagem regressiva para iPhone](#features) para os momentos que importam: uma viagem, um casamento, um aniversário, uma prova, um show ou a data prevista do parto. Cada momento ganha um cartão em tela cheia com sua foto ou um tema em degradê. Se ele tiver horário, os widgets contam ao vivo as últimas 24 horas. Com uma data passada, o momento conta os dias desde então, e o mesmo app mostra há quanto tempo algo começou.
+O Soon. é um [app de contagem regressiva para iPhone e iPad](#features) para os momentos que importam: uma viagem, um casamento, um aniversário, uma prova, um show ou a data prevista do parto. Cada momento ganha um cartão em tela cheia com sua foto ou um tema em degradê. Se ele tiver horário, os widgets contam ao vivo as últimas 24 horas. Com uma data passada, o momento conta os dias desde então, e o mesmo app mostra há quanto tempo algo começou.
 
 Todo momento pode ter um plano. O Soon. sugere [uma lista e uma linha do tempo iniciais](#how-it-works) para aquele tipo de evento, e o modo planejamento é grátis. Com o Premium, um momento do tipo Bebê ganha um plano semana a semana, e os marcos da linha do tempo podem enviar lembretes. [Os exemplos desta página](#templates) mostram seis momentos no app: uma viagem, um bebê a caminho, um aniversário, uma prova, uma contagem de dias desde uma data e uma Memória.
 

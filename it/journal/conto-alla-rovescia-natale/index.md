@@ -3,7 +3,7 @@ layout: journal
 slug: conto-alla-rovescia-natale
 permalink: /it/journal/conto-alla-rovescia-natale/
 local_only: true
-last_updated: 2026-11-19
+last_updated: 2026-12-25
 date: 2026-11-19
 title: "Quanti giorni mancano a Natale e come avere il conto alla rovescia sull’iPhone"
 seo:
@@ -105,7 +105,7 @@ I momenti si sincronizzano tra i tuoi dispositivi con il tuo iCloud privato, gra
 
 ## Che cosa non fa Soon.
 
-- L’app funziona solo su iPhone, con iOS 17.6 o successivo: non c’è un’app per iPad, Mac o Apple Watch.
+- L’app funziona solo su iPhone e iPad, con iOS 17.6 o iPadOS 17.6 o versioni successive: non c’è un’app per Mac o Apple Watch.
 - Non condivide un conto alla rovescia in tempo reale con altre persone. Puoi condividerlo come immagine, con una piccola filigrana Soon. nella versione gratuita.
 - Non è gratis senza limiti: oltre i 5 momenti serve Premium. Se crei un momento per la Vigilia, uno per Natale e uno per Capodanno, ne usi 3 su 5.
 

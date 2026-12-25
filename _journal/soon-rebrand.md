@@ -13,12 +13,12 @@ seo:
     - "soon countdown"
     - "app rebrand"
 date: 2026-04-13
-last_updated: 2026-11-08
+last_updated: 2026-12-25
 lede: "After a year of slow growth, the countdown app was fully rebuilt and relaunched as Soon. This post covers why the old name had to go, what the rebuild added, and what stayed the same."
-quick_answer: "TheWait was rebuilt and renamed Soon. in April 2026 because the old name framed countdowns as passive waiting, when the app is about looking forward to something. Soon. is a countdown app for iPhone with a free Plan mode checklist for each kind of event, 26 Home Screen, Lock Screen, and StandBy widgets, natural-language search, calendar import, and Memories for days that have passed. It has no ads or tracking, needs no account, and syncs through your own iCloud."
+quick_answer: "TheWait was rebuilt and renamed Soon. in April 2026 because the old name framed countdowns as passive waiting, when the app is about looking forward to something. Soon. is a countdown app for iPhone and iPad with a free Plan mode checklist for each kind of event, 26 Home Screen, Lock Screen, and StandBy widgets, natural-language search, calendar import, and Memories for days that have passed. It has no ads or tracking, needs no account, and syncs through your own iCloud."
 faq:
   - q: "What happened to TheWait countdown app?"
-    a: "TheWait was rebuilt and renamed Soon. in April 2026. The old name described the app as passive waiting; the new one fits the anticipation the app is about. Soon. is a countdown app for iPhone, free for up to 5 moments."
+    a: "TheWait was rebuilt and renamed Soon. in April 2026. The old name described the app as passive waiting; the new one fits the anticipation the app is about. Soon. is a countdown app for iPhone and iPad, free for up to 5 moments."
   - q: "What is new in Soon. compared to TheWait?"
     a: "The rebuild brought Plan mode, which suggests a starter checklist and timeline for the kind of event, widgets for the Home Screen, Lock Screen, and StandBy (26 of them today), natural-language search such as \"trip in july\" or \"birthdays this year\", and Memories that keep a day after it has passed."
   - q: "How much does Soon. cost?"
@@ -75,4 +75,4 @@ If you're building something and the name is slightly wrong, take this as permis
 
 ---
 
-[Soon. is available on the App Store](https://apps.apple.com/app/id6757280643) for iPhone. It is free for up to 5 moments, with no time limit. Premium adds unlimited moments, reminders, the weather forecast, daily notes, and repeating moments.
+[Soon. is available on the App Store](https://apps.apple.com/app/id6757280643) for iPhone and iPad. It is free for up to 5 moments, with no time limit. Premium adds unlimited moments, reminders, the weather forecast, daily notes, and repeating moments.

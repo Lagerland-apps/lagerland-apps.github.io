@@ -3,7 +3,7 @@ layout: journal
 slug: wedding-anniversary-names
 permalink: /ja/journal/wedding-anniversary-names/
 local_only: true
-last_updated: 2026-12-24
+last_updated: 2026-12-25
 date: 2026-12-24
 title: "結婚記念日一覧表：1周年から75周年までの呼び名と読み方、意味"
 seo:
@@ -109,7 +109,7 @@ read_time: "約5分で読めます"
 
 ## 記念日までの日数をiPhoneに出す
 
-当スタジオのアプリ[Soon.](/ja/apps/soon/)は、記念日まであと何日かを、自分の写真を背景にして表示するiPhone向けのカウントダウンアプリです。結婚した日を入れると、その日からの経過日数も数えます。予定は5件まで無料です。毎年の繰り返しと、記念日に届く「思い出の日」の通知はプレミアム（{P_MONTHLY@soon}/月）の機能です。iPadとApple Watchには対応していません。
+当スタジオのアプリ[Soon.](/ja/apps/soon/)は、記念日まであと何日かを、自分の写真を背景にして表示する、iPhoneとiPad向けのカウントダウンアプリです。結婚した日を入れると、その日からの経過日数も数えます。予定は5件まで無料です。毎年の繰り返しと、記念日に届く「思い出の日」の通知はプレミアム（{P_MONTHLY@soon}/月）の機能です。Apple Watchには対応していません。
 
 付き合った日からの日数は[記念日の数え方](/ja/journal/how-to-count-anniversaries/)、子どもの節目は[お宮参りやお食い初めの日の数え方](/ja/journal/baby-milestones-in-japan/)で計算できます。
 

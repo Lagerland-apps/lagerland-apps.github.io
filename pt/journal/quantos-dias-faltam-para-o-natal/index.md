@@ -3,7 +3,7 @@ layout: journal
 slug: quantos-dias-faltam-para-o-natal
 permalink: /pt/journal/quantos-dias-faltam-para-o-natal/
 local_only: true
-last_updated: 2026-11-19
+last_updated: 2026-12-25
 date: 2026-11-19
 title: "Quantos dias faltam para o Natal? Como contar e ver a contagem decrescente no iPhone"
 seo:
@@ -98,7 +98,7 @@ O Soon. é grátis até 5 momentos, enquanto a app for usada. O Premium custa {P
 
 ## Limites do Soon.
 
-- Só funciona em iPhone, com o iOS 17.6 ou posterior. Não há app para o iPad, o Mac nem o Apple Watch.
+- Só funciona em iPhone e iPad, com o iOS 17.6 ou o iPadOS 17.6 ou posterior. Não há app para o Mac nem o Apple Watch.
 - Não partilha uma contagem decrescente em direto com outras pessoas. Partilha-se como imagem, e os cartões grátis têm uma pequena marca de água do Soon. Se duas pessoas quiserem a mesma contagem decrescente, cada uma junta-a no seu iPhone.
 - A versão grátis tem um limite de 5 momentos; para mais, é preciso o Premium.
 

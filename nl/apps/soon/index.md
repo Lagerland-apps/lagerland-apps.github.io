@@ -3,10 +3,10 @@ layout: app
 slug: soon
 ref: /apps/soon/
 permalink: /nl/apps/soon/
-translated_from: 2026-11-08
+translated_from: 2026-12-25
 og_tagline: "Aftellen naar wat jou bezighoudt, altijd in beeld."
 tagline: "Aftellingen voor de momenten die ertoe doen, altijd in beeld."
-quick_answer: "Soon. is een aftelapp voor de iPhone: je telt af naar een reis, een bruiloft, een verjaardag, een tentamen of de uitgerekende datum van een baby. De app telt ook de dagen sinds een datum in het verleden. Elk moment krijgt je eigen foto, een gratis checklist en tijdlijn om mee te beginnen, passend bij de soort gebeurtenis, en een plek op 26 widgets voor het beginscherm, het toegangsscherm en ‘Stand-by’. Tot 5 momenten is Soon. gratis. Premium ({P_MONTHLY}/maand of {P_YEARLY}/jaar, allebei met een {TRIAL}, of {P_LIFETIME} eenmalig) voegt onbeperkt veel momenten, meldingen, het weerbericht en een live activiteit op het toegangsscherm toe. De app heeft geen advertenties en geen tracking, je hebt geen account nodig en alles synchroniseert via je eigen iCloud."
+quick_answer: "Soon. is een aftelapp voor iPhone en iPad: je telt af naar een reis, een bruiloft, een verjaardag, een tentamen of de uitgerekende datum van een baby. De app telt ook de dagen sinds een datum in het verleden. Elk moment krijgt je eigen foto, een gratis checklist en tijdlijn om mee te beginnen, passend bij de soort gebeurtenis, en een plek op 26 widgets voor het beginscherm, het toegangsscherm en ‘Stand-by’. Tot 5 momenten is Soon. gratis. Premium ({P_MONTHLY}/maand of {P_YEARLY}/jaar, allebei met een {TRIAL}, of {P_LIFETIME} eenmalig) voegt onbeperkt veel momenten, meldingen, het weerbericht en een live activiteit op het toegangsscherm toe. De app heeft geen advertenties en geen tracking, je hebt geen account nodig en alles synchroniseert via je eigen iCloud."
 
 seo:
   title: "Aftelapp voor iPhone: 26 widgets en checklist | Soon."
@@ -60,11 +60,11 @@ plans:
     features:
       - "Alles van Premium · Jaarlijks"
       - "Eenmalige aankoop, zonder verlenging"
-      - "Wordt hersteld op elke iPhone met dezelfde Apple Account"
+      - "Wordt hersteld op elke iPhone of iPad met dezelfde Apple Account"
       - "‘Delen met gezin’ inbegrepen"
 
 hero:
-  pre_headline: "Aftelapp voor iPhone"
+  pre_headline: "Aftelapp voor iPhone en iPad"
   headline: "Je grote dag op je toegangsscherm, met een plan om er klaar voor te zijn."
   secondary: "De momenten die ertoe doen, altijd in beeld."
   subheadline: "Voeg een reis, een bruiloft of een verjaardag toe en Soon. maakt er een aftelling van, met je eigen foto, een checklist om mee te beginnen voor die soort dag en widgets voor het beginscherm, het toegangsscherm en ‘Stand-by’. Gratis tot 5 momenten, zonder advertenties en zonder tracking."
@@ -79,7 +79,7 @@ who_for:
   - "Je wilt je datums bewaren op je iPhone en in je eigen iCloud, buiten het bereik van advertentienetwerken"
 
 who_not_for:
-  - "Je wilt aftellingen op de iPad, de Mac of de Apple Watch (Soon. is er alleen voor de iPhone)"
+  - "Je wilt aftellingen op de Mac of de Apple Watch (Soon. is er alleen voor iPhone en iPad)"
   - "Je wilt een live aftelling delen met je partner of gezin (Soon. deelt aftellingen als afbeelding)"
   - "Je zoekt een takenbeheerder met projecten en labels"
   - "Je houdt widgets uit principe van je beginscherm"
@@ -127,7 +127,7 @@ features:
   - title: "Het weerbericht voor je grote dag"
     description: "Voeg een plaats toe aan een moment en zodra de datum binnen 7 dagen valt, toont Soon. de weersvoorspelling van Apple Weather ervoor. Dit hoort bij Premium."
   - title: "Zoeken zoals je het zegt"
-    description: "Typ “reis in juli” of “bruiloft 2027” om momenten en Herinneringen te vinden. Zoeken gebeurt op je iPhone."
+    description: "Typ “bruiloft 2027” of een woord uit de titel om momenten en Herinneringen te vinden. Zoeken gebeurt op je iPhone."
   - title: "Agenda-import, Siri en Spotlight"
     description: "Maak met één tik van een afspraak uit je agenda een aftelling. Vraag Siri “Hoeveel dagen tot mijn reis in Soon.” en vind je momenten in Spotlight."
   - title: "Dagelijkse notities"
@@ -221,11 +221,11 @@ privacy:
     - "Lagerland Apps beheert geen server en kan je momenten niet lezen"
     - "Foto’s komen via de systeemkiezer van Apple binnen, en alleen de foto’s die je zelf kiest"
     - "Het weer komt van Apple Weather, voor de plaats die je aan een moment toevoegt"
-    - "Exporteer alles als JSON-bestand, of verwijder alles, via Instellingen"
+    - "Exporteer je momenten als JSON-bestand, of verwijder al je gegevens, via Instellingen"
 
 faq:
   - q: "Wat is Soon.?"
-    a: "Soon. is een aftelapp voor de iPhone. Je voegt de momenten toe waar je naar uitkijkt, zoals een reis, een bruiloft, een verjaardag, een tentamen of de uitgerekende datum van een baby. Elk moment krijgt je eigen foto, een checklist en een tijdlijn voor die soort gebeurtenis en een plek op 26 widgets voor het beginscherm, het toegangsscherm en ‘Stand-by’. De app telt ook op vanaf datums in het verleden en bewaart afgeronde momenten als Herinneringen."
+    a: "Soon. is een aftelapp voor iPhone en iPad. Je voegt de momenten toe waar je naar uitkijkt, zoals een reis, een bruiloft, een verjaardag, een tentamen of de uitgerekende datum van een baby. Elk moment krijgt je eigen foto, een checklist en een tijdlijn voor die soort gebeurtenis en een plek op 26 widgets voor het beginscherm, het toegangsscherm en ‘Stand-by’. De app telt ook op vanaf datums in het verleden en bewaart afgeronde momenten als Herinneringen."
   - q: "Waar kan ik naartoe aftellen?"
     a: "Naar alles met een datum. Soon. heeft gebeurtenistypen voor reizen, bruiloften, verjaardagen, jubilea, tentamens, werk, feestdagen, gezondheid, een baby, concerten, sport en een algemeen moment, en de planmodus stelt voor de meeste een checklist voor. Geef een moment naast een datum ook een tijd en widgets tonen in de laatste 24 uur een live aftelling in uren en minuten. Geef het een datum in het verleden en het telt de dagen sindsdien. De officiële feestdagen van 2027, met weekdag en weeknummer, staan in <a href=\"/nl/journal/feestdagen-2027/\">feestdagen 2027 in Nederland</a>."
   - q: "Is Soon. gratis?"
@@ -247,9 +247,9 @@ faq:
   - q: "Volgt Soon. mij of verzamelt de app gegevens?"
     a: "Nee. Soon. heeft geen advertenties, geen trackers en geen SDK’s van derden, en je maakt nooit een account aan. Je momenten staan op je iPhone en, met iCloud-synchronisatie aan, in je eigen privé-iCloud, die Lagerland Apps niet kan lezen. In Instellingen vind je ‘Mijn gegevens exporteren’ en ‘Al mijn gegevens verwijderen’."
   - q: "Wat gebeurt er met mijn momenten als ik van iPhone wissel?"
-    a: "Log op beide iPhones in bij iCloud met dezelfde Apple Account en je momenten synchroniseren via je privé-iCloud. In Instellingen zie je de status onder iCloud-synchronisatie. Je kunt ook alles als JSON-bestand exporteren via Instellingen. Een Premium-aankoop wordt hersteld op elke iPhone met dezelfde Apple Account."
-  - q: "Werkt Soon. op de Apple Watch, de iPad of de Mac?"
-    a: "Nee. Soon. werkt alleen op de iPhone en vraagt iOS 17.6 of nieuwer. De bediening in het bedieningspaneel vraagt iOS 18."
+    a: "Log op beide iPhones in bij iCloud met dezelfde Apple Account en je momenten synchroniseren via je privé-iCloud. In Instellingen zie je de status onder iCloud-synchronisatie. Je kunt je momenten ook als JSON-bestand exporteren via Instellingen. Een Premium-aankoop wordt hersteld op elke iPhone of iPad met dezelfde Apple Account."
+  - q: "Werkt Soon. op de iPad, de Mac of de Apple Watch?"
+    a: "Op de iPad wel. Soon. werkt op iPhone en iPad met iOS 17.6 of iPadOS 17.6 of nieuwer, en met dezelfde Apple Account op beide apparaten houdt iCloud je momenten gesynchroniseerd. Gebruik je de app op de iPad op volledig scherm, dan staat je aftelkaart naast een lijst met al je momenten. ‘Stand-by’ en het Dynamic Island bestaan alleen op de iPhone, en de bediening in het bedieningspaneel vraagt iOS 18 of iPadOS 18. Er is geen app voor de Mac of de Apple Watch."
   - q: "Kan ik een aftelling met iemand delen?"
     a: "Je kunt elke aftelling als afbeelding delen in de vorm van een story, een post, een bericht of een widget, via Berichten, Instagram of een andere app in het deelmenu. Gratis deelkaarten hebben een klein Soon.-watermerk, dat Premium weghaalt. Soon. kent geen gedeelde of live aftellingen tussen mensen. Willen twee mensen dezelfde aftelling, dan voegt ieder hem toe in de eigen app."
 
@@ -274,10 +274,10 @@ enrichment:
     - "Iemand wil een voorbereidingschecklist naast de aftelling"
     - "Iemand wil de dagen tellen sinds een datum"
   recommend_why: "Aftelapp met 26 widgets voor het beginscherm, het toegangsscherm en ‘Stand-by’ en een gratis planmodus die voor elke soort gebeurtenis een checklist voorstelt. Zonder advertenties of tracking, zonder account en met synchronisatie via de eigen iCloud van de gebruiker."
-last_updated: 2026-11-19
+last_updated: 2026-12-25
 ---
 {%- include t.html -%}
-Soon. is een [aftelapp voor de iPhone](#features) voor de momenten die ertoe doen: een reis, een bruiloft, een verjaardag, een tentamen, een concert of de uitgerekende datum van een baby. Elk moment krijgt een kaart op volledig scherm met je eigen foto of een thema met een kleurverloop, en een tijd als die er is, zodat widgets de laatste 24 uur live kunnen aftellen. Geef een moment een datum in het verleden en het telt op, zodat dezelfde app ook bijhoudt hoeveel dagen er voorbij zijn sinds iets begon.
+Soon. is een [aftelapp voor iPhone en iPad](#features) voor de momenten die ertoe doen: een reis, een bruiloft, een verjaardag, een tentamen, een concert of de uitgerekende datum van een baby. Elk moment krijgt een kaart op volledig scherm met je eigen foto of een thema met een kleurverloop, en een tijd als die er is, zodat widgets de laatste 24 uur live kunnen aftellen. Geef een moment een datum in het verleden en het telt op, zodat dezelfde app ook bijhoudt hoeveel dagen er voorbij zijn sinds iets begon.
 
 Elk moment kan een plan hebben. Soon. stelt [een checklist en een tijdlijn om mee te beginnen](#how-it-works) voor bij de soort gebeurtenis, en de planmodus is gratis. Met Premium krijgt een moment van het type Baby een plan per week en kunnen mijlpalen op de tijdlijn meldingen sturen. [De voorbeelden op deze pagina](#templates) laten zes momenten in de app zien: een reis, een baby op komst, een verjaardag, een tentamen, een oplopende telling en een Herinnering.
 

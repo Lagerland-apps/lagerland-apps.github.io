@@ -3,7 +3,7 @@ layout: journal
 slug: feriados-2027
 permalink: /pt-br/journal/feriados-2027/
 local_only: true
-last_updated: 2026-12-23
+last_updated: 2026-12-25
 date: 2026-12-23
 title: "Feriados 2027: calendário nacional, feriadões e pontos facultativos"
 seo:
@@ -126,7 +126,7 @@ Estados e cidades-sede podem declarar feriado ou ponto facultativo nos dias de j
 
 ## Como contar os dias até o próximo feriado no iPhone
 
-O [Soon.](/pt-br/apps/soon/) é nosso app de contagem regressiva. Crie um momento do tipo feriado com a data que você espera e ponha um widget com os dias restantes na Tela de Início ou na Tela Bloqueada. Também dá para transformar um evento do seu calendário em contagem. A versão grátis guarda até 5 momentos, com 1 fixado nos widgets. O app funciona só no iPhone. O passo a passo dos widgets está no guia [como colocar contagem regressiva no iPhone](/pt-br/guides/como-colocar-contagem-regressiva-no-iphone/). Para o fim do ano, veja [quantos dias faltam para o Natal](/pt-br/journal/quantos-dias-faltam-para-o-natal/).
+O [Soon.](/pt-br/apps/soon/) é nosso app de contagem regressiva. Crie um momento do tipo feriado com a data que você espera e ponha um widget com os dias restantes na Tela de Início ou na Tela Bloqueada. Também dá para transformar um evento do seu calendário em contagem. A versão grátis guarda até 5 momentos, com 1 fixado nos widgets. O app funciona no iPhone e no iPad. O passo a passo dos widgets está no guia [como colocar contagem regressiva no iPhone](/pt-br/guides/como-colocar-contagem-regressiva-no-iphone/). Para o fim do ano, veja [quantos dias faltam para o Natal](/pt-br/journal/quantos-dias-faltam-para-o-natal/).
 
 ## Fontes
 

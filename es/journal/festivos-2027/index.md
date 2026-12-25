@@ -3,7 +3,7 @@ layout: journal
 slug: festivos-2027
 permalink: /es/journal/festivos-2027/
 local_only: true
-last_updated: 2026-11-19
+last_updated: 2026-12-25
 date: 2026-11-19
 title: "Festivos 2027 en España: las fechas del BOE y las de cada comunidad"
 seo:
@@ -161,7 +161,7 @@ El BOE del 14 de noviembre de 2026 publicó una resolución distinta, de la Secr
 
 ## Cuenta atrás hasta el próximo festivo con Soon.
 
-[Soon.](/es/apps/soon/) es una app de cuenta atrás para iPhone de Lagerland Apps, el estudio que publica esta web. Cuenta los días que faltan hasta la fecha que escribes.
+[Soon.](/es/apps/soon/) es una app de cuenta atrás para iPhone y iPad de Lagerland Apps, el estudio que publica esta web. Cuenta los días que faltan hasta la fecha que escribes.
 
 Para seguir un festivo, toca + y responde a «¿Cuál es el momento?» con un título y la fecha, por ejemplo el 12 de octubre de 2027. Después fija el evento: se verá en la tarjeta grande de arriba de Inicio, con los días que faltan. Soon. ofrece 26 widgets para la pantalla de inicio, la pantalla de bloqueo y En reposo, y los widgets gratuitos muestran el evento fijado. Los pasos para añadirlos están en la guía [Cómo poner una cuenta atrás en el iPhone](/es/guides/como-poner-cuenta-atras-iphone/). Para la Navidad hay un artículo aparte: [cuántos días faltan para Navidad](/es/journal/cuantos-dias-faltan-para-navidad/).
 
@@ -169,4 +169,4 @@ Antes de empezar, ten en cuenta tres cosas:
 
 - Soon. es gratis hasta 5 eventos. Las 12 fechas de una comunidad en 2027 pasan de ese límite, así que elige las que más te importen o pasa a Premium, que añade eventos ilimitados. Premium cuesta {P_MONTHLY@soon} al mes, {P_YEARLY@soon} al año o {P_LIFETIME@soon} con el plan De por vida.
 - Hacer que un evento se repita es una función de Premium. Una repetición anual encaja con una fecha fija, como el 1 de enero o el 12 de octubre, pero no con el Jueves Santo ni el Viernes Santo, que cambian de fecha cada año (el Viernes Santo de 2027 es el 26 de marzo). Para esos, escribe las fechas de 2027 una a una.
-- Soon. solo funciona en iPhone y cuenta hasta la fecha que escribes. Comprueba esa fecha en el BOE, o en el boletín de tu comunidad o de tu provincia si es un festivo local.
+- Soon. (para iPhone y iPad) cuenta hasta la fecha que escribes. Comprueba esa fecha en el BOE, o en el boletín de tu comunidad o de tu provincia si es un festivo local.

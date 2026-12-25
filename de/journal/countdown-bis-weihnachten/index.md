@@ -3,7 +3,7 @@ layout: journal
 slug: countdown-bis-weihnachten
 local_only: true
 permalink: /de/journal/countdown-bis-weihnachten/
-last_updated: 2026-11-08
+last_updated: 2026-12-25
 date: 2026-11-08
 title: "Wie viele Tage bis Weihnachten? Countdown fürs iPhone mit Widget und Sperrbildschirm"
 seo:
@@ -109,7 +109,7 @@ Jeder Moment in Soon. hat im Reiter „Planen“ eine Checkliste und eine Zeitle
 
 ## Was Soon. nicht kann
 
-- Soon. läuft auf dem iPhone, nicht auf iPad, Mac oder Apple Watch.
+- Soon. läuft auf iPhone und iPad, nicht auf Mac oder Apple Watch.
 - Es gibt keinen geteilten Live-Countdown für mehrere Personen. Du kannst eine Karte als Bild teilen; in der kostenlosen Version trägt sie ein kleines Soon.-Wasserzeichen.
 - Mehr als 5 aktive Momente sind Premium. Einen Moment so anzulegen, dass er jedes Jahr wiederkehrt, ebenfalls; die Wiederholung zu sehen ist kostenlos.
 - Die täglichen Notizen sind aus Vorlagen zusammengesetzt, nicht von einer KI geschrieben.

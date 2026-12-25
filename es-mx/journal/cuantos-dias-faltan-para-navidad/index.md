@@ -3,7 +3,7 @@ layout: journal
 slug: cuantos-dias-faltan-para-navidad
 permalink: /es-mx/journal/cuantos-dias-faltan-para-navidad/
 local_only: true
-last_updated: 2026-12-24
+last_updated: 2026-12-25
 date: 2026-12-24
 title: "¿Cuántos días faltan para Navidad 2027? Tabla por mes y para Año Nuevo"
 seo:
@@ -106,7 +106,7 @@ Con el widget de una app de cuenta regresiva ves el número sin abrir nada:
 
 La guía para [poner una cuenta regresiva en el iPhone](/es-mx/guides/como-poner-cuenta-regresiva-en-iphone/) compara varias apps y explica cómo hacerlo en la pantalla bloqueada.
 
-[Soon.](/es-mx/apps/soon/) es nuestra app de cuenta regresiva. Agregas Navidad como un momento con tu propia foto y la ves en los widgets de la pantalla de inicio, la pantalla bloqueada o el modo En espera. La versión gratis admite hasta 5 momentos. Para que Navidad se repita cada año necesitas Premium; sin él, creas un momento nuevo para 2028. Funciona solo en iPhone, sin versión para iPad ni para Mac.
+[Soon.](/es-mx/apps/soon/) es nuestra app de cuenta regresiva. Agregas Navidad como un momento con tu propia foto y la ves en los widgets de la pantalla de inicio, la pantalla bloqueada o el modo En espera. La versión gratis admite hasta 5 momentos. Para que Navidad se repita cada año necesitas Premium; sin él, creas un momento nuevo para 2028. Funciona en iPhone y iPad, sin versión para Mac.
 
 ## Fuentes
 

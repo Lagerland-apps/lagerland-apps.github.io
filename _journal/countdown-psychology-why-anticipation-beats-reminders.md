@@ -30,7 +30,7 @@ mentioned_apps:
   - soon
 read_time: "8 min read"
 excerpt: "Why countdown apps work, why anticipation motivates better than reminders, and what a countdown should do with the space it takes up on your Home Screen."
-last_updated: 2026-11-08
+last_updated: 2026-12-25
 ---
 
 Tourism researchers established something about fifteen years ago that the holiday-planning industry knows but rarely mentions: statistically, the happiest part of a vacation is the lead-up.
@@ -129,4 +129,4 @@ Few tools treat anticipation as the main experience, and there is room for many 
 
 ---
 
-[Soon. is available on the App Store](https://apps.apple.com/app/id6757280643) for iPhone. It is free for up to 5 moments, with no time limit. Premium adds reminders, the Apple Weather forecast once the date is within 7 days, daily notes, and repeating moments. How the starter plans work is in [How Plan mode builds a checklist](/journal/how-plan-mode-builds-a-checklist/).
+[Soon. is available on the App Store](https://apps.apple.com/app/id6757280643) for iPhone and iPad. It is free for up to 5 moments, with no time limit. Premium adds reminders, the Apple Weather forecast once the date is within 7 days, daily notes, and repeating moments. How the starter plans work is in [How Plan mode builds a checklist](/journal/how-plan-mode-builds-a-checklist/).

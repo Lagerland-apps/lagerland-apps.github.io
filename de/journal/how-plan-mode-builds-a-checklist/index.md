@@ -3,8 +3,8 @@ layout: journal
 slug: how-plan-mode-builds-a-checklist
 ref: /journal/how-plan-mode-builds-a-checklist/
 permalink: /de/journal/how-plan-mode-builds-a-checklist/
-translated_from: 2026-11-08
-last_updated: 2026-11-08
+translated_from: 2026-12-25
+last_updated: 2026-12-25
 date: 2026-10-29
 title: "Wie der Planmodus eine Checkliste für Hochzeit, Reise oder Baby baut"
 seo:
@@ -107,4 +107,4 @@ Warum ein Countdown mit Plan sich besser anfühlt als eine bloße Erinnerung, st
 
 ---
 
-[Soon. gibt es im App Store](https://apps.apple.com/de/app/id6757280643) fürs iPhone. Bis zu 5 Momente sind kostenlos, Planmodus inklusive, ohne Zeitlimit. Premium bringt unbegrenzte Momente, Erinnerungen für Momente und Meilensteine, die Wettervorhersage, tägliche Notizen, wiederkehrende Momente und den Baby-Plan. Mehr auf der [App-Seite von Soon.](/de/apps/soon/).
+[Soon. gibt es im App Store](https://apps.apple.com/de/app/id6757280643) für iPhone und iPad. Bis zu 5 Momente sind kostenlos, Planmodus inklusive, ohne Zeitlimit. Premium bringt unbegrenzte Momente, Erinnerungen für Momente und Meilensteine, die Wettervorhersage, tägliche Notizen, wiederkehrende Momente und den Baby-Plan. Mehr auf der [App-Seite von Soon.](/de/apps/soon/).

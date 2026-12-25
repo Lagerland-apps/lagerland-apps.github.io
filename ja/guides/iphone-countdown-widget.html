@@ -15,7 +15,7 @@ seo:
     - ロック画面 カウントダウン iphone
     - iphone カウントダウン やり方
     - 推し カウントダウン アプリ
-last_updated: 2026-12-24
+last_updated: 2026-12-25
 ---
 {%- include t.html -%}
 {%- assign app = site.apps | where: "slug", "soon" | first -%}
@@ -58,7 +58,7 @@ last_updated: 2026-12-24
   "inLanguage": "ja",
   "numberOfItems": 6,
   "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Soon.（当スタジオのアプリ）：広告なし、ウィジェット26種類、iPhone専用", "url": "{{ site.url }}{% include l.html url="/apps/soon/" %}" },
+    { "@type": "ListItem", "position": 1, "name": "Soon.（当スタジオのアプリ）：広告なし、ウィジェット26種類、iPhone・iPad対応", "url": "{{ site.url }}{% include l.html url="/apps/soon/" %}" },
     { "@type": "ListItem", "position": 2, "name": "あと何日：カウントダウンと経過日数、ホーム画面とロック画面のウィジェット", "url": "https://apps.apple.com/jp/app/id919998681" },
     { "@type": "ListItem", "position": 3, "name": "カウントダウンスター：Apple Watch、お祝いの演出、iCloud同期", "url": "https://apps.apple.com/jp/app/id576177593" },
     { "@type": "ListItem", "position": 4, "name": "Countdown Buddy：10種類のスタイルから選ぶホーム画面ウィジェット", "url": "https://apps.apple.com/jp/app/id1534850579" },
@@ -79,7 +79,7 @@ last_updated: 2026-12-24
     { "@type": "Question", "name": "無料の「あと何日」ウィジェットはありますか？", "acceptedAnswer": { "@type": "Answer", "text": "あります。カウントダウン Countdownは、App Storeの説明によると、円形とインラインのロック画面ウィジェットが無料です。当スタジオのSoon.は予定5件まで無料で、無料版のウィジェットにはピン留めした予定が表示されます。ウィジェットごとに予定を選べるのはプレミアムです。" } },
     { "@type": "Question", "name": "カレンダーの予定をカウントダウンにできますか？", "acceptedAnswer": { "@type": "Answer", "text": "カレンダーから取り込めるアプリがあります。当スタジオのSoon.では、カレンダーのイベントをタップするとカウントダウンになります。カウントダウン Countdownと記念日°も、App Storeの説明でカレンダーからの読み込みを挙げています。" } },
     { "@type": "Question", "name": "推しの誕生日やライブまでの日数も表示できますか？", "acceptedAnswer": { "@type": "Answer", "text": "日付を登録すれば表示できます。アプリ「あと何日」は、ライブやイベントの日の登録を使い方に挙げていて、繰り返しイベントも設定できます。当スタジオのSoon.にも登録できますが、毎年の繰り返しを設定するにはプレミアムが必要です。" } },
-    { "@type": "Question", "name": "Apple Watchでもカウントダウンを見られますか？", "acceptedAnswer": { "@type": "Answer", "text": "カウントダウンスターとカウントダウン Countdownは、App Storeの説明でApple Watchへの対応を挙げています。どちらも文字盤への追加ができます。当スタジオのSoon.はiPhone専用で、Apple Watchでは使えません。" } },
+    { "@type": "Question", "name": "Apple Watchでもカウントダウンを見られますか？", "acceptedAnswer": { "@type": "Answer", "text": "カウントダウンスターとカウントダウン Countdownは、App Storeの説明でApple Watchへの対応を挙げています。どちらも文字盤への追加ができます。当スタジオのSoon.はiPhoneとiPad専用で、Apple Watchでは使えません。" } },
     { "@type": "Question", "name": "過去の日付から何日たったかも表示できますか？", "acceptedAnswer": { "@type": "Answer", "text": "はい。当スタジオのSoon.では、予定に過去の日付を入れると、カード、ウィジェット、ロック画面に経過日数が表示されます。App Storeの説明では、あと何日とカウントダウンスターも過去の出来事からの経過を数えられ、Countdown Buddyにはカウントアップのウィジェットがあります。" } }
   ]
 }
@@ -152,7 +152,7 @@ last_updated: 2026-12-24
 
 <section class="section reveal">
   <h2 class="h2">当スタジオのアプリ、Soon.でできること</h2>
-  <p class="lead"><a href="{% include l.html url="/apps/soon/" %}"{% if l_en %} hreflang="en"{% endif %}>Soon.{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>は、Lagerland Appsが作るiPhone向けのアプリです。先に紹介しているのは当スタジオのアプリだからで、順位ではありません。</p>
+  <p class="lead"><a href="{% include l.html url="/apps/soon/" %}"{% if l_en %} hreflang="en"{% endif %}>Soon.{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>は、Lagerland Appsが作るiPhoneとiPad向けのアプリです。先に紹介しているのは当スタジオのアプリだからで、順位ではありません。</p>
   {% if app %}
   <div class="grid grid-2 stagger">
     {% include app-card.html app=app %}
@@ -165,7 +165,7 @@ last_updated: 2026-12-24
   <div class="grid grid-2 stagger" style="margin-top:var(--s-4);">
     <div class="card">
       <div class="card-title">Soon.が向かないケース</div>
-      <div class="card-text">iPad、Mac、Apple Watchでは使えません。ほかの人と共有できるのは画像だけです。リンクを送って家族や友達と一緒にカウントダウンしたいなら、その機能を挙げているカウントダウン Countdownが候補です。無料版は予定5件までで、リマインダーは届きません。</div>
+      <div class="card-text">MacとApple Watchでは使えません。ほかの人と共有できるのは画像だけです。リンクを送って家族や友達と一緒にカウントダウンしたいなら、その機能を挙げているカウントダウン Countdownが候補です。無料版は予定5件までで、リマインダーは届きません。</div>
     </div>
     <div class="card">
       <div class="card-title">Soon.の料金</div>
@@ -280,7 +280,7 @@ last_updated: 2026-12-24
     <details class="faq-item"><summary>無料の「あと何日」ウィジェットはありますか？</summary><div class="faq-a">あります。カウントダウン Countdownは、App Storeの説明によると、円形とインラインのロック画面ウィジェットが無料です。当スタジオのSoon.は予定5件まで無料で、無料版のウィジェットにはピン留めした予定が表示されます。ウィジェットごとに予定を選べるのはプレミアムです。</div></details>
     <details class="faq-item"><summary>カレンダーの予定をカウントダウンにできますか？</summary><div class="faq-a">カレンダーから取り込めるアプリがあります。当スタジオのSoon.では、カレンダーのイベントをタップするとカウントダウンになります。カウントダウン Countdownと記念日°も、App Storeの説明でカレンダーからの読み込みを挙げています。</div></details>
     <details class="faq-item"><summary>推しの誕生日やライブまでの日数も表示できますか？</summary><div class="faq-a">日付を登録すれば表示できます。アプリ「あと何日」は、ライブやイベントの日の登録を使い方に挙げていて、繰り返しイベントも設定できます。当スタジオのSoon.にも登録できますが、毎年の繰り返しを設定するにはプレミアムが必要です。</div></details>
-    <details class="faq-item"><summary>Apple Watchでもカウントダウンを見られますか？</summary><div class="faq-a">カウントダウンスターとカウントダウン Countdownは、App Storeの説明でApple Watchへの対応を挙げています。どちらも文字盤への追加ができます。当スタジオのSoon.はiPhone専用で、Apple Watchでは使えません。</div></details>
+    <details class="faq-item"><summary>Apple Watchでもカウントダウンを見られますか？</summary><div class="faq-a">カウントダウンスターとカウントダウン Countdownは、App Storeの説明でApple Watchへの対応を挙げています。どちらも文字盤への追加ができます。当スタジオのSoon.はiPhoneとiPad専用で、Apple Watchでは使えません。</div></details>
     <details class="faq-item"><summary>過去の日付から何日たったかも表示できますか？</summary><div class="faq-a">はい。当スタジオのSoon.では、予定に過去の日付を入れると、カード、ウィジェット、ロック画面に経過日数が表示されます。App Storeの説明では、あと何日とカウントダウンスターも過去の出来事からの経過を数えられ、Countdown Buddyにはカウントアップのウィジェットがあります。</div></details>
   </div>
   <p class="small" style="margin-top:var(--s-3);">関連するブログ記事：<a href="/ja/journal/how-to-count-anniversaries/">記念日の数え方</a>、<a href="/ja/journal/common-test-2027/">2027年の共通テストの日程</a>、<a href="/ja/journal/public-holidays-2027/">2027年の祝日と連休</a>、<a href="/ja/journal/wedding-anniversary-names/">結婚記念日の一覧</a>。</p>
