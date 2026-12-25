@@ -4,8 +4,10 @@
     host    the slug of the app that shows the list; left out of it. Empty for the general list.
   Order: _data/more_apps_order.yml, what that app's users are most likely to want first. Live apps missing there go
   last, by name; apps that aren't live yet are skipped until their page has status: live.
-  Name, tagline and App Store link come from _apps/*.md, platforms from _data/catalog.json, translated taglines from
-  _data/i18n_apps.json, icons (256 px) from assets/icons/sm/. The apps download this only when that screen opens.
+  Name, tagline and App Store link come from _apps/*.md, platforms from _data/catalog.json, icons (256 px) from
+  assets/icons/sm/. Translated taglines come from the app's translated page (_data/i18n_apps.json) in the languages
+  the site is live in, and from _data/more_apps_taglines.yml in every other language an app ships in. "no" repeats
+  "nb" for apps that use the old Norwegian code. The apps download this only when that screen opens.
   No campaign or tracking parameters. Installed apps keep reading these files: never rename a key or move a file.
 {%- endcomment -%}
 {%- assign _ma_live = site.apps | where: "status", "live" | sort: "name" -%}
@@ -31,6 +33,7 @@
       "icon": "{{ site.url }}/assets/icons/sm/{{ app.slug }}.webp",
       "tagline": {
         "en": {{ app.tagline | jsonify }}
+        {%- assign _ma_done = "|en|source|" -%}
         {%- for _lp in site.data.locales -%}
           {%- assign _ma_code = _lp[0] -%}
           {%- if _lp[1].live and _ma_code != "en" -%}
@@ -39,8 +42,20 @@
             {%- assign _ma_t = _ma_tx.tagline -%}
             {%- if _ma_t %},
         {{ _ma_code | jsonify }}: {{ _ma_t | jsonify }}
+              {%- assign _ma_done = _ma_done | append: _ma_code | append: "|" -%}
+              {%- if _ma_code == "zh" -%}{%- assign _ma_done = _ma_done | append: "zh-hans|" -%}{%- endif -%}
             {%- endif -%}
           {%- endif -%}
+        {%- endfor -%}
+        {%- for _lp in site.data.more_apps_taglines[app.slug] -%}
+          {%- assign _ma_code = _lp[0] -%}
+          {%- assign _ma_key = "|" | append: _ma_code | append: "|" -%}
+          {%- unless _ma_done contains _ma_key %},
+        {{ _ma_code | jsonify }}: {{ _lp[1] | jsonify }}
+            {%- if _ma_code == "nb" %},
+        "no": {{ _lp[1] | jsonify }}
+            {%- endif -%}
+          {%- endunless -%}
         {%- endfor %}
       }
     }

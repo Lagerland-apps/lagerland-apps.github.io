@@ -51,6 +51,46 @@ def page_lang(url):
     return m.group(1) if m else "en"
 
 
+def cfg_live_langs(repo):
+    """Codes of the languages with live: true in _data/locales.yml."""
+    txt = open(os.path.join(repo, "_data", "locales.yml"), encoding="utf-8").read()
+    blocks = re.split(r"(?m)^(?=[a-z][a-z-]*:\s*$)", txt)
+    return {b.split(":", 1)[0] for b in blocks if re.search(r"(?m)^  live:\s*true\s*$", b)}
+
+
+def more_apps_check(repo, root, live_langs, err, warn):
+    """_data/more_apps_taglines.yml and the built more-apps*.json: no app may fall back to English in a
+    language the others have, no text may outlive the English tagline it was written from."""
+    texts, slug = {}, None
+    for ln in open(os.path.join(repo, "_data", "more_apps_taglines.yml"), encoding="utf-8"):
+        m = re.match(r"([a-z0-9-]+):\s*$", ln)
+        if m: slug = m.group(1); texts[slug] = {}; continue
+        m = re.match(r'  ([a-z-]+): (".*")\s*$', ln)
+        if m: texts[slug][m.group(1)] = json.loads(m.group(2))
+    extra = {c for t in texts.values() for c in t} - {"source"}
+    for c in sorted(extra & {"zh-hans" if l == "zh" else l for l in live_langs}):
+        warn("more_apps_taglines.yml still has a language that now comes from its own pages: delete it there", c)
+    for fn in sorted(os.listdir(os.path.join(repo, "_apps"))):
+        fm = open(os.path.join(repo, "_apps", fn), encoding="utf-8").read().split("\n---", 1)[0]
+        m = re.search(r'(?m)^tagline:\s*(.*)$', fm)
+        t = texts.get(fn[:-3])
+        if t is None: err("app missing from _data/more_apps_taglines.yml", fn[:-3]); continue
+        if m and t.get("source") != _scalar(m.group(1)):
+            err("English tagline changed: rewrite its lines in _data/more_apps_taglines.yml, then source", fn[:-3])
+        for c in sorted(extra - set(t)): err("more_apps_taglines.yml: app has no text in a language", fn[:-3], c)
+    want = extra | live_langs
+    if "zh" in live_langs: want.discard("zh-hans")
+    if "nb" in want: want.add("no")
+    d = os.path.join(root, "more-apps")
+    for f in [os.path.join(root, "more-apps.json")] + [os.path.join(d, x) for x in sorted(os.listdir(d))]:
+        rel = os.path.relpath(f, root)
+        try: apps = json.load(open(f, encoding="utf-8"))["apps"]
+        except Exception as e: err("More apps list does not parse", rel, str(e)[:100]); continue
+        for a in apps:
+            gone = sorted(c for c in want if not a["tagline"].get(c))
+            if gone: err("More apps list: app has no text in a language", rel, a["slug"] + " " + " ".join(gone))
+
+
 def _scalar(v):
     v = v.strip()
     if len(v) >= 2 and v[0] == v[-1] and v[0] in "\"'":
@@ -532,6 +572,9 @@ def main():
     rb = open(os.path.join(root, "robots.txt"), encoding="utf-8").read()
     if re.search(r"(?im)^disallow:\s*/\s*$", rb): err("robots.txt disallows the whole site for some agent", "robots.txt")
     if f"Sitemap: {SITE}/sitemap.xml" not in rb: err("robots.txt does not list sitemap.xml", "robots.txt")
+
+    # "More apps" lists the apps download (_includes/more-apps-feed.html): every app in every language.
+    more_apps_check(repo, root, cfg_live_langs(repo), err, warn)
 
     # Master data (App Store Connect export) vs what the built pages say.
     # _data/catalog.json comes from scripts/sync-asc-master.mjs; pages must never contradict it.
