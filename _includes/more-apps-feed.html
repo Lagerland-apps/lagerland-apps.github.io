@@ -1,0 +1,50 @@
+{%- comment -%}
+  The app list behind the "More apps" row in Settings in the Lagerland apps. Used by /more-apps.json (every app)
+  and by more-apps/<slug>.json (one per app, served as /more-apps/<App Store ID>.json).
+    host    the slug of the app that shows the list; left out of it. Empty for the general list.
+  Order: _data/more_apps_order.yml, what that app's users are most likely to want first. Live apps missing there go
+  last, by name; apps that aren't live yet are skipped until their page has status: live.
+  Name, tagline and App Store link come from _apps/*.md, platforms from _data/catalog.json, translated taglines from
+  _data/i18n_apps.json, icons (256 px) from assets/icons/sm/. The apps download this only when that screen opens.
+  No campaign or tracking parameters. Installed apps keep reading these files: never rename a key or move a file.
+{%- endcomment -%}
+{%- assign _ma_live = site.apps | where: "status", "live" | sort: "name" -%}
+{%- assign _ma_host = include.host | default: "" -%}
+{%- assign _ma_order = site.data.more_apps_order[_ma_host] | default: site.data.more_apps_order.default -%}
+{%- assign _ma_rest = _ma_live | map: "slug" -%}
+{%- assign _ma_slugs = _ma_order | concat: _ma_rest | uniq -%}
+{%- assign _ma_first = true -%}
+{
+  "version": 1,
+  "developer_url": "https://apps.apple.com/developer/id1855943133",
+  "apps": [
+    {%- for _ma_slug in _ma_slugs -%}
+    {%- assign app = _ma_live | where: "slug", _ma_slug | first -%}
+    {%- if app and _ma_slug != _ma_host -%}
+    {%- unless _ma_first %},{% endunless -%}{%- assign _ma_first = false %}
+    {
+      "slug": {{ app.slug | jsonify }},
+      "name": {{ app.name | jsonify }},
+      "app_store_id": {{ app.app_store_url | split: "/id" | last | split: "?" | first | jsonify }},
+      "app_store_url": {{ app.app_store_url | jsonify }},
+      "platforms": {{ site.data.catalog.apps[app.slug].platforms | jsonify }},
+      "icon": "{{ site.url }}/assets/icons/sm/{{ app.slug }}.webp",
+      "tagline": {
+        "en": {{ app.tagline | jsonify }}
+        {%- for _lp in site.data.locales -%}
+          {%- assign _ma_code = _lp[0] -%}
+          {%- if _lp[1].live and _ma_code != "en" -%}
+            {%- assign _ma_words = site.data.i18n_apps[_ma_code] -%}
+            {%- assign _ma_tx = _ma_words[app.slug] -%}
+            {%- assign _ma_t = _ma_tx.tagline -%}
+            {%- if _ma_t %},
+        {{ _ma_code | jsonify }}: {{ _ma_t | jsonify }}
+            {%- endif -%}
+          {%- endif -%}
+        {%- endfor %}
+      }
+    }
+    {%- endif -%}
+    {%- endfor %}
+  ]
+}

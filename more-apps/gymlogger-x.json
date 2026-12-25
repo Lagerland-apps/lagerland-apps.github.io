@@ -1,0 +1,6 @@
+---
+layout: none
+permalink: /more-apps/6755734580.json
+sitemap: false
+---
+{% include more-apps-feed.html host="gymlogger-x" %}
