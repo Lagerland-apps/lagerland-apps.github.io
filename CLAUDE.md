@@ -219,7 +219,7 @@ DESIGN.md (written by the Impeccable documenter) holds the full token reference.
   (developer-tools, business, graphics, utilities). Each has a frame colour and tint (`.series-<key>` sets `--s`/`--t`).
   A new category needs a line in series.html.
 - **Stamps**: `_includes/stamp.html` (perforated stamp; denomination and devices come from the catalog via
-  app-facts), `_includes/postmark.html`. The homepage sheet is generated from `site.apps` in first-release order
+  app-facts; the homepage sheet shows no price, only the big stamp on an app page does), `_includes/postmark.html`. The homepage sheet is generated from `site.apps` in first-release order
   (`release.first_release`); only the newest app is postmarked. App pages open with the leaflet
   (`_includes/hero.html`): big stamp + first-day postmark, headline, App Store badge, details table.
   Screenshots render as a se-tenant strip (`_includes/screenshots.html`) directly under the hero.

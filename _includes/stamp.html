@@ -1,7 +1,9 @@
 {%- comment -%}
   One app as a perforated stamp.
   Usage: {% include stamp.html app=app index=n postmark=true tag="a" %}
-  Denomination and devices come from the App Store Connect catalog (app-facts).
+  Denomination (the price) and devices come from the App Store Connect catalog (app-facts).
+  Only the big stamp on an app page (tag="div") carries the price. The linked stamps on the homepage sheet show none, on
+  the stamp or in its label (owner, 2026-12-27: no cost next to the headline).
     app  the master document     tx  optional: the page with the words (tagline, url). Without it, the app's page in
          the current page's language is looked up (tx-app.html).
 {%- endcomment -%}
@@ -23,12 +25,13 @@
 {%- assign st_first = include.app.release.first_release -%}
 {%- assign st_df = site.data.locales[page.lang].stamp_date | default: "%d.%m.%y" -%}
 {%- assign st_pn = site.data.locales[page.lang].punct -%}
+{%- assign st_stop2 = st_pn.stop | append: st_pn.stop -%}
 {%- assign st_tag = include.tag | default: "a" -%}
 {%- assign st_shot = include.app.screenshots[0].src | default: include.app.screenshots[0] -%}
 {%- if st_shot -%}{%- include screenshot-set.html app=include.app -%}{%- if shots_dir != "" -%}{%- assign st_shot = st_shot | replace: shots_from, shots_dir -%}{%- endif -%}{%- endif -%}
-<{{ st_tag }} class="stamp series-{{ series_key }}"{% if st_tag == "a" %} href="{{ st_tx.url }}" aria-label="{% if st_pn %}{{ include.app.name }}{{ st_pn.colon }}{{ st_tx.tagline | escape }}{{ st_pn.stop }}{{ st_denom }}{{ st_pn.stop }}{{ st_plat | replace: ' · ', st_pn.list }}{{ st_pn.stop }}{% else %}{{ include.app.name }}: {{ st_tx.tagline | escape }} {{ st_denom }}. {{ st_plat | replace: ' · ', ', ' }}.{% endif %}"{% endif %} id="stamp-{{ include.app.slug }}" data-series="{{ series_key }}" data-slug="{{ include.app.slug }}" data-name="{{ include.app.name | escape }}" data-tag="{{ st_tx.tagline | escape }}" data-store="{{ include.app.app_store_url }}"{% if st_shot %} data-shot="{{ st_shot }}"{% endif %} style="--i:{{ include.index | default: 0 }}">
+<{{ st_tag }} class="stamp series-{{ series_key }}"{% if st_tag == "a" %} href="{{ st_tx.url }}" aria-label="{% if st_pn %}{{ include.app.name }}{{ st_pn.colon }}{{ st_tx.tagline | append: st_pn.stop | replace: st_stop2, st_pn.stop | escape }}{{ st_plat | replace: ' · ', st_pn.list }}{{ st_pn.stop }}{% else %}{{ include.app.name }}: {{ st_tx.tagline | escape }} {{ st_plat | replace: ' · ', ', ' }}.{% endif %}"{% endif %} id="stamp-{{ include.app.slug }}" data-series="{{ series_key }}" data-slug="{{ include.app.slug }}" data-name="{{ include.app.name | escape }}" data-tag="{{ st_tx.tagline | escape }}" data-store="{{ include.app.app_store_url }}"{% if st_shot %} data-shot="{{ st_shot }}"{% endif %} style="--i:{{ include.index | default: 0 }}">
   <span class="stamp__paper"><span class="stamp__field">
-    <span class="stamp__top">{% if st_first %}<time class="stamp__date" datetime="{{ st_first | date: '%Y-%m-%d' }}">{{ st_first | date: st_df }}</time>{% else %}<span></span>{% endif %}<span class="stamp__denom">{{ st_denom }}</span></span>
+    <span class="stamp__top">{% if st_first %}<time class="stamp__date" datetime="{{ st_first | date: '%Y-%m-%d' }}">{{ st_first | date: st_df }}</time>{% else %}<span></span>{% endif %}{% unless st_tag == "a" %}<span class="stamp__denom">{{ st_denom }}</span>{% endunless %}</span>
     <img class="stamp__icon" src="/assets/icons/sm/{{ include.app.slug }}.webp" alt="" width="128" height="128" {% if include.eager %}loading="eager" fetchpriority="high"{% else %}loading="lazy"{% endif %} decoding="async">
     <span class="stamp__name">{{ include.app.name }}</span>
     <span class="stamp__plat">{{ st_plat }}</span>
