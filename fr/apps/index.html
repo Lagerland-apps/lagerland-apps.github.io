@@ -2,9 +2,9 @@
 layout: default
 ref: /apps/
 permalink: /fr/apps/
-translated_from: 2026-11-08
+translated_from: 2026-12-27
 title: "Applications iPhone utiles, sans publicité"
-quick_answer: "Lagerland Apps propose {APP_COUNT} applications pour iPhone, iPad, Apple Watch et Mac, classées ici par usage : santé, sommeil et entraînement ; planning et comptes à rebours ; factures et frais partagés ; lecture de Wikipédia ; jeux de société et casse-têtes ; outils pour développeurs App Store ; conversion de fichiers. Aucune ne montre de publicité, ne vous suit ni ne demande de compte. Un seul développeur indépendant, en Finlande, les a toutes conçues."
+quick_answer: "Lagerland Apps propose {APP_COUNT} applications pour iPhone, iPad, Apple Watch et Mac, classées ici par usage : santé, sommeil et entraînement ; planning et comptes à rebours ; factures et frais partagés ; lecture de Wikipédia ; jeux de société et casse-têtes ; outils pour développeurs App Store ; conversion de fichiers. Aucune ne montre de publicité, ne vous suit ni ne demande de compte. Toutes viennent du même studio indépendant, en Finlande."
 seo:
   title: "Applications iPhone utiles : le catalogue Lagerland Apps"
   description: "Des applications iPhone utiles pour la santé, le planning, les factures et les jeux, aussi sur iPad, Apple Watch et Mac. Sans publicité ni suivi."
@@ -17,7 +17,7 @@ seo:
     - applications apple watch
     - application ipad utile
     - développeur indépendant apple
-last_updated: 2026-11-08
+last_updated: 2026-12-27
 ---
 
 {%- include t.html -%}
@@ -87,9 +87,9 @@ last_updated: 2026-11-08
 
 <section class="hero hero--home">
   <div class="hero-left reveal">
-    <p class="overline">{% if fr_apps.size > 0 %}{{ fr_apps.size }} {% if fr_apps.size == 1 %}app{% else %}apps{% endif %} · une seule personne · {% endif %}aucune publicité</p>
+    <p class="overline">{% if fr_apps.size > 0 %}{{ fr_apps.size }} {% if fr_apps.size == 1 %}app{% else %}apps{% endif %} · aucun compte · {% endif %}aucune publicité</p>
     <h1 class="h1">Des applications utiles pour <span class="gradient-text">iPhone, iPad, Watch et Mac.</span></h1>
-    <p class="lead">Voici toutes les apps de Lagerland Apps, classées par usage. Aucune ne montre de publicité, ne vous suit ni ne demande de compte. Une seule personne, en Finlande, les développe, en fixe les prix et en assure le support. Chaque fiche indique si l’app est gratuite, gratuite avec Pro ou en achat unique.</p>
+    <p class="lead">Voici toutes les apps de Lagerland Apps, classées par usage. Aucune ne montre de publicité, ne vous suit ni ne demande de compte. Ouvrez une fiche pour voir l’app à l’écran et ce qu’elle peut faire pour vous.</p>
     <div class="actions">
       <a class="btn btn-primary" href="#health">Parcourir les apps</a>
       <a class="btn btn-secondary" href="{% include l.html url="/#faq" %}"{% if l_en %} hreflang="en"{% endif %}>Comment ça marche{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
@@ -134,7 +134,7 @@ last_updated: 2026-11-08
   {%- if c_dev.size > 0 -%}
     <div id="developer" class="section reveal">
       <h2 class="h2">Outils pour développeurs sur les plateformes Apple</h2>
-      <p class="lead">Modifier et comparer votre fiche App Store sur Mac, suivre revenus, MRR et avis sur iPhone, et créer vos captures d’écran App Store en 3D. Des outils conçus par quelqu’un qui publie aussi ses apps sur l’App Store.</p>
+      <p class="lead">Modifier et comparer votre fiche App Store sur Mac, suivre revenus, MRR et avis sur iPhone, et créer vos captures d’écran App Store en 3D. Des outils conçus par un studio qui s’en sert pour publier ses propres apps.</p>
       <div class="grid grid-2 stagger">
         {%- for app in c_dev -%}{% include app-card.html app=app %}{%- endfor -%}
       </div>
@@ -179,6 +179,6 @@ last_updated: 2026-11-08
   <p class="lead">Chaque comparatif met une app Lagerland face à une app connue, point par point, et dit franchement quand l’autre app est le meilleur choix.</p>
   <div class="actions">
     <a class="btn btn-primary" href="{% include l.html url="/alternatives/" %}"{% if l_en %} hreflang="en"{% endif %}>Voir les comparatifs{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
-    <a class="btn btn-secondary" href="{% include l.html url="/lagerland-apps/" %}"{% if l_en %} hreflang="en"{% endif %}>À propos du développeur{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+    <a class="btn btn-secondary" href="{% include l.html url="/lagerland-apps/" %}"{% if l_en %} hreflang="en"{% endif %}>À propos du studio{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
   </div>
 </section>

@@ -116,7 +116,7 @@ who_not_for:
 founder:
   entity_type: "Organization"
   name: "Lagerland Apps"
-  role: "Independent Apple developer · Finland · one-person studio since 2025"
+  role: "Independent Apple studio · Finland"
   location: "Finland"
   overline: "Why we built this"
   heading: "For players who want their mistakes explained in words."
@@ -336,7 +336,7 @@ related_journal:
 show_body: true
 about_heading: "What Chessful does: chess analysis, training, and lessons"
 related_apps: ["shogiful", "xiangqiful"]
-last_updated: 2026-12-23
+last_updated: 2026-12-27
 ---
 Chessful is a [chess training and analysis app for iPhone, iPad, and Mac](#features) for players who keep losing the same way and can't see why. When a game ends, Stockfish checks every move on your device. Each mistake gets a card with what you played, what was best, a short explanation worded for your level, and the line that punishes your move. Those mistakes then become the puzzles in [your daily training](#how-it-works), and spaced review brings back the ones you miss until you solve them.
 

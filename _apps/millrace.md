@@ -255,7 +255,7 @@ privacy:
 founder:
   entity_type: "Organization"
   name: "Lagerland Apps"
-  role: "Independent Apple developer · Finland · one-person studio since 2025"
+  role: "Independent Apple studio · Finland"
   location: "Finland"
   photo: "/assets/icons/lagerland-mark.png"
   overline: "Why I built this"
@@ -291,7 +291,7 @@ release:
 
 show_body: true
 about_heading: "What Millrace is: a tile puzzle with a proven answer"
-last_updated: 2026-11-08
+last_updated: 2026-12-27
 ---
 
 Millrace is a tile logic puzzle for iPhone and iPad. Equal tiles merge when you slide them together, but each of its 64 levels is a closed problem with a goal, a move limit, and a known best solution.

@@ -24,7 +24,7 @@ Hosted on: GitHub Pages (static)
 
 /* PHILOSOPHY */
 
-Lagerland Apps is a one-person studio building privacy-first iOS
+Lagerland Apps is an independent studio building privacy-first iOS
 and macOS apps. Every app ships without advertising, without user
 accounts, and without third-party tracking. Data stays on-device;
 cloud sync uses the user's own iCloud account.

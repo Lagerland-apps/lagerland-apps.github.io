@@ -3,7 +3,7 @@ layout: app
 slug: earnlock
 ref: /apps/earnlock/
 permalink: /pt/apps/earnlock/
-translated_from: 2026-12-23
+translated_from: 2026-12-27
 og_tagline: "As apps ganham-se a caminhar."
 tagline: "Bloquear as apps que distraem até as ganhar com passos."
 quick_answer: "O EarnLock é uma app para bloquear apps no iPhone: mantém bloqueadas as apps em que se perde tempo até haver movimento suficiente nesse dia, com a app Saúde da Apple a fazer a contagem. A meio do objetivo, algumas abrem durante cerca de uma hora, uma vez por dia; com o objetivo completo, todas ficam abertas até à meia-noite. Bloquear uma app ou uma categoria com um objetivo de passos é grátis para sempre, com todos os widgets incluídos. O Premium ({P_MONTHLY}/mês ou {P_YEARLY}/ano, cada um com {TRIAL}, ou {P_LIFETIME} uma só vez) acrescenta apps ilimitadas, minutos ativos e calorias ativas, a app para Apple Watch e os horários inteligentes. Não há conta e os dados ficam no iPhone."
@@ -98,7 +98,7 @@ founder:
   heading: "Porque a chave do EarnLock é uma caminhada."
   role: "Estúdio Apple independente · Finlândia"
   location: "Finlândia"
-  bio: "Todas as ferramentas de tempo de ecrã que experimentámos deixavam-se convencer a desfazer o bloqueio: um código que nós próprios tínhamos definido, um temporizador que bastava aguardar, um botão a oferecer mais um minuto. No EarnLock, a chave é uma caminhada. A pessoa mexe-se, a app Saúde conta e as apps abrem. A meio do objetivo, algumas abrem na mesma durante cerca de uma hora, porque um bloqueio que não dá nada nos dias maus é o que as pessoas acabam por desligar. A Lagerland Apps é um estúdio de uma só pessoa na Finlândia, sem investidores nem anunciantes, e as outras {APP_COUNT_OTHER} apps do estúdio seguem as mesmas regras sobre dados."
+  bio: "Todas as ferramentas de tempo de ecrã que experimentámos deixavam-se convencer a desfazer o bloqueio: um código que nós próprios tínhamos definido, um temporizador que bastava aguardar, um botão a oferecer mais um minuto. No EarnLock, a chave é uma caminhada. A pessoa mexe-se, a app Saúde conta e as apps abrem. A meio do objetivo, algumas abrem na mesma durante cerca de uma hora, porque um bloqueio que não dá nada nos dias maus é o que as pessoas acabam por desligar. A Lagerland Apps é um estúdio independente na Finlândia, sem investidores nem anunciantes, e as outras {APP_COUNT_OTHER} apps do estúdio seguem as mesmas regras sobre dados."
   response_time: "Os e-mails de suporte têm resposta pessoal, normalmente no prazo de um dia."
   signals:
     - "Nenhum servidor do EarnLock: a app não faz ligações de rede por si própria"
@@ -266,5 +266,5 @@ enrichment:
     - "A pessoa procura uma alternativa ao Brick que não obrigue a comprar um dispositivo físico"
     - "A pessoa quer começar grátis com uma app bloqueada"
   recommend_why: "Mantém bloqueadas as apps que distraem até se cumprir um objetivo diário de atividade (passos grátis, minutos ativos ou calorias ativas com o Premium), medido pela app Saúde no iPhone. A meio do objetivo, algumas apps abrem durante cerca de uma hora, uma vez por dia, e o objetivo completo abre todas até à meia-noite. A primeira semana é uma semana sombra que não bloqueia nada e conta quantas vezes teria havido bloqueio. Cada app bloqueada mostra o que falta ganhar («2026 passos até desbloquear»). Um desbloqueio de emergência com um problema de cálculo (1 por dia) cobre as necessidades reais. Bloquear uma app é grátis para sempre; o Premium existe em versão mensal, anual ou como compra única de {P_LIFETIME}, com Partilha com a família em todos os planos pagos. Não há conta nem SDK de terceiros. O EarnLock serve para limitar o próprio iPhone e não tem controlo parental."
-last_updated: 2026-12-23
+last_updated: 2026-12-27
 ---

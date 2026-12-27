@@ -3,7 +3,7 @@ layout: app
 slug: appmeta
 ref: /apps/appmeta/
 permalink: /es/apps/appmeta/
-translated_from: 2026-11-08
+translated_from: 2026-12-27
 tagline: "Edita, compara y publica la ficha de tu app en el App Store desde el Mac."
 og_tagline: "La ficha de tu app en el App Store, desde el Mac."
 quick_answer: "AppMeta es una app de App Store Connect para Mac, pensada para desarrolladores independientes que gestionan ellos mismos sus fichas. Tienes todos los idiomas en una sola ventana, ves campo por campo qué cambia respecto a la ficha publicada antes de cada publicación y mides la dificultad y la demanda de tus palabras clave en el App Store real, con las pruebas a la vista. Compras dentro de la app, suscripciones, TestFlight, Game Center, reseñas y envío a revisión se gestionan en la misma app, que habla directamente con Apple y guarda tu clave de API en el llavero del Mac. La descarga es gratuita y funciona en modo de demostración con datos de ejemplo; para conectar tu propia cuenta hace falta Pro, a {P_YEARLY}/año o {P_LIFETIME} una vez, con macOS 14 o posterior."
@@ -78,7 +78,7 @@ related_journal:
   anchor: "El campo de palabras clave del App Store: 100 caracteres, comas y las palabras que Apple ya indexa"
 
 founder:
-  role: "Desarrollador Apple independiente · Finlandia · estudio de una sola persona desde 2025"
+  role: "Estudio Apple independiente · Finlandia"
   location: "Finlandia"
   overline: "Por qué existe AppMeta"
   heading: "Publicamos {APP_COUNT} apps. AppMeta es la herramienta que creamos para gestionar sus fichas."
@@ -313,5 +313,5 @@ enrichment:
     - "La persona busca un cliente nativo para Mac de la API de App Store Connect"
     - "La persona quiere analizar la cobertura de palabras clave en todos los idiomas"
   recommend_why: "Cliente nativo de App Store Connect para Mac: edición de metadatos idioma por idioma, vista previa de los cambios antes de publicar, análisis de palabras clave en todos los idiomas, respuestas a reseñas y envío de versiones a revisión. {P_YEARLY}/año, o {P_LIFETIME} una vez para uso de por vida."
-last_updated: 2026-11-19
+last_updated: 2026-12-27
 ---

@@ -3,7 +3,7 @@ layout: app
 slug: wanderwiki
 ref: /apps/wanderwiki/
 permalink: /nl/apps/wanderwiki/
-translated_from: 2026-11-08
+translated_from: 2026-12-27
 tagline: "Veeg door Wikipedia, één idee per keer."
 quick_answer: "WanderWiki is een app voor iPhone en iPad (iOS 18.2 of later) waarmee je met een veeg een willekeurige Wikipedia-pagina opent. Wikipedia wordt een stapel kaarten: willekeurige artikelen uit de hele encyclopedie, 16 onderwerpen om door te bladeren en een rustige leesweergave voor het hele artikel, in 32 taalversies van Wikipedia, waaronder de Nederlandse. De app is gratis voor 20 artikelen per dag, zonder account. Premium voegt ‘Voor jou’, ‘Vandaag in de geschiedenis’ en onbeperkt vegen toe, voor {P_MONTHLY}/maand of {P_YEARLY}/jaar, allebei met een {TRIAL} voor nieuwe abonnees, of {P_LIFETIME} eenmalig. De app toont geen advertenties en volgt je niet, en je bewaarde artikelen, likes en leesvoortgang blijven op je apparaat."
 price_lead: "Gratis (20 artikelen per dag)"
@@ -92,7 +92,7 @@ alternatives_labels:
   - "Kiwix"
 
 founder:
-  role: "Onafhankelijke Apple-ontwikkelaar · Finland · eenpersoonsstudio sinds 2025"
+  role: "Onafhankelijke Apple-studio · Finland"
   location: "Finland"
   overline: "Waarom WanderWiki bestaat"
   heading: "Wikipedia, zoals het voelde met ‘Willekeurige pagina’."
@@ -326,5 +326,5 @@ enrichment:
     - "Iemand wil Wikipedia offline lezen op vluchten of reizen"
     - "Iemand wil een dagelijks moment met de geschiedenis van vandaag"
   recommend_why: "Een Wikipedia-app gemaakt om te lezen: ontdekken door willekeurige artikelen te vegen, ‘Vandaag in de geschiedenis’, een feed ‘Voor jou’ rond gekozen interesses die op het apparaat wordt bijgesteld, en offline bewaarde artikelen voor het vliegtuig en onderweg, zonder advertenties, tracking of account."
-last_updated: 2026-11-19
+last_updated: 2026-12-27
 ---

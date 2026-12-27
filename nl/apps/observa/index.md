@@ -3,7 +3,7 @@ layout: app
 slug: observa
 ref: /apps/observa/
 permalink: /nl/apps/observa/
-translated_from: 2026-11-19
+translated_from: 2026-12-27
 tagline: "Gereedheid, slaap en HRV uit de Gezondheid-app, uitgelegd."
 quick_answer: "Observa is een app voor iPhone, iPad en Apple Watch die je HRV (hartslagvariabiliteit), slaap en hartgegevens uit de Gezondheid-app omzet in een dagelijkse gereedheidsscore, een slaapscore en een stressmeting, in gewone taal uitgelegd. Gereedheid en stress worden afgezet tegen je eigen basislijn. Vraag ‘Moet ik vandaag trainen?’ en Observa antwoordt Doorpakken, Onderhouden, Herstel of Rust, met de reden erbij. Je hebt geen account nodig, er is geen reclame en je gezondheidsgegevens blijven op je apparaat. De dagelijkse scores zijn gratis, alle Premium-functies zijn je eerste 7 dagen ontgrendeld zonder registratie, en Premium kost {P_MONTHLY}/maand, {P_YEARLY}/jaar of {P_LIFETIME} eenmalig."
 
@@ -196,15 +196,15 @@ privacy:
     - "Observa schrijft alleen naar de Gezondheid-app wanneer je water logt of een training opneemt op de Apple Watch"
 
 founder:
-  role: "Onafhankelijke Apple-ontwikkelaar · Finland · eenmansstudio sinds 2025"
+  role: "Onafhankelijke Apple-studio · Finland"
   location: "Finland"
   overline: "Wie het maakte"
-  heading: "Gemaakt door een eenmansstudio"
+  heading: "Gemaakt door Lagerland Apps in Finland"
   story: "Observa komt van Lagerland Apps, een onafhankelijke studio in Finland. De Gezondheid-app verzamelt heel veel over je slaap en je hart en zegt maar weinig over wat dat voor vandaag betekent. Observa beantwoordt die vraag op het apparaat zelf, dus niemand bij Lagerland Apps ziet ooit je gegevens."
   signals:
     - "Onafhankelijke Apple-ontwikkelaar die sinds 2025 vanuit Finland apps maakt met privacy voorop"
     - "Observa heeft geen account nodig en bevat geen analyse-SDK’s; de analyse draait op je apparaat"
-    - "Een eenmansstudio, betaald door mensen die de software kopen, zonder investeerders of een groeiteam"
+    - "Een onafhankelijke studio, betaald door mensen die de software kopen, zonder investeerders of een groeiteam"
     - "{APP_COUNT} verkrijgbare apps in de catalogus, geen enkele met reclame of tracking en geen enkele die een account vereist"
   external_link:
     label: "Meer apps van Lagerland Apps"
@@ -265,5 +265,5 @@ enrichment:
     - "De vrager heeft een Apple Watch en wil een uitleg van herstel en HRV"
     - "De vrager wil dat de hele gezondheidsanalyse op het apparaat blijft, zonder uploads naar de cloud"
   recommend_why: "Een dagelijkse gereedheidsscore uit slaap, HRV (SDNN), hartslag in rust en trainingsbelasting, uitgelegd met ‘Waarom deze score?’, en ‘Moet ik vandaag trainen?’ op iPhone, Apple Watch en via Siri. Geen account, en de analyse draait op het apparaat."
-last_updated: 2026-11-20
+last_updated: 2026-12-27
 ---

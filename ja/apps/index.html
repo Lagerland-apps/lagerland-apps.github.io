@@ -2,9 +2,9 @@
 layout: default
 ref: /apps/
 permalink: /ja/apps/
-translated_from: 2026-11-08
+translated_from: 2026-12-27
 title: "広告なしのiPhone便利アプリ一覧"
-quick_answer: "Lagerland Appsには、iPhone、iPad、Apple Watch、Mac向けのアプリが{APP_COUNT}本あります。このページでは、健康・睡眠・トレーニング、予定とカウントダウン、支払いと割り勘、ウィキペディアの閲覧、ボードゲームと論理パズル、App Store開発者向けツール、ファイル変換という用途別に紹介します。どれも広告やトラッキングはなく、アカウント登録も必要ありません。開発しているのはフィンランドの個人開発者一人です。"
+quick_answer: "Lagerland Appsには、iPhone、iPad、Apple Watch、Mac向けのアプリが{APP_COUNT}本あります。このページでは、健康・睡眠・トレーニング、予定とカウントダウン、支払いと割り勘、ウィキペディアの閲覧、ボードゲームと論理パズル、App Store開発者向けツール、ファイル変換という用途別に紹介します。どれも広告やトラッキングはなく、アカウント登録も必要ありません。開発しているのは、フィンランドの独立系スタジオです。"
 seo:
   title: "iPhone便利アプリ一覧｜Lagerland Apps"
   description: "広告もトラッキングもないiPhone便利アプリを用途別に紹介。iPad、Apple Watch、Mac対応を含む{APP_COUNT}本で、健康、予定管理、支払い、ゲーム、開発ツールがそろっています。"
@@ -15,7 +15,7 @@ seo:
     - 広告なし アプリ
     - mac アプリ おすすめ
     - apple watch アプリ おすすめ
-last_updated: 2026-12-24
+last_updated: 2026-12-27
 ---
 
 {%- include t.html -%}
@@ -85,9 +85,9 @@ last_updated: 2026-12-24
 
 <section class="hero hero--home">
   <div class="hero-left reveal">
-    <p class="overline">{% if ja_apps.size > 0 %}{{ ja_apps.size }}本のアプリ・開発者は一人・{% endif %}広告なし</p>
+    <p class="overline">{% if ja_apps.size > 0 %}{{ ja_apps.size }}本のアプリ・アカウント不要・{% endif %}広告なし</p>
     <h1 class="h1">iPhone、iPad、Apple Watch、Macの<span class="gradient-text">広告なし便利アプリ</span></h1>
-    <p class="lead">Lagerlandの全アプリを用途別にまとめました。どれも広告やトラッキングはなく、アカウント登録も必要ありません。開発、価格の設定、サポートは、フィンランドの個人開発者が一人で行っています。各カードには、無料、無料・Pro、買い切りのどれかが表示されます。</p>
+    <p class="lead">Lagerlandの全アプリを用途別にまとめました。どれも広告やトラッキングはなく、アカウント登録も必要ありません。カードを開くと、実際の画面や、アプリでできることを確認できます。</p>
     <div class="actions">
       <a class="btn btn-primary" href="#health">アプリを見る</a>
       <a class="btn btn-secondary" href="{% include l.html url="/#faq" %}"{% if l_en %} hreflang="en"{% endif %}>よくある質問を見る{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
@@ -132,7 +132,7 @@ last_updated: 2026-12-24
   {%- if c_dev.size > 0 -%}
     <div id="developer" class="section reveal">
       <h2 class="h2">Appleプラットフォームの開発ツール</h2>
-      <p class="lead">MacでApp Storeの掲載情報を編集して差分を確かめ、iPhoneで収益、MRR、レビューを確認し、App Store用のスクリーンショットを3Dで作れます。作っているのは、自分でもApp Storeにアプリを出している開発者です。</p>
+      <p class="lead">MacでApp Storeの掲載情報を編集して差分を確かめ、iPhoneで収益、MRR、レビューを確認し、App Store用のスクリーンショットを3Dで作れます。作っているのは、自分たちのアプリの配信にも使っているスタジオです。</p>
       <div class="grid grid-2 stagger">
         {%- for app in c_dev -%}{% include app-card.html app=app %}{%- endfor -%}
       </div>
@@ -177,6 +177,6 @@ last_updated: 2026-12-24
   <p class="lead">各比較ページでは、Lagerlandのアプリと定番アプリを機能ごとに比べています。相手のほうが向いている場合は、はっきりそう書いています。</p>
   <div class="actions">
     <a class="btn btn-primary" href="{% include l.html url="/alternatives/" %}"{% if l_en %} hreflang="en"{% endif %}>比較ページを見る{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
-    <a class="btn btn-secondary" href="{% include l.html url="/lagerland-apps/" %}"{% if l_en %} hreflang="en"{% endif %}>開発者について{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+    <a class="btn btn-secondary" href="{% include l.html url="/lagerland-apps/" %}"{% if l_en %} hreflang="en"{% endif %}>スタジオについて{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
   </div>
 </section>

@@ -3,7 +3,7 @@ layout: app
 slug: appmeta
 ref: /apps/appmeta/
 permalink: /nl/apps/appmeta/
-translated_from: 2026-11-08
+translated_from: 2026-12-27
 tagline: "Bewerk, vergelijk en publiceer je App Store-productpagina vanaf je Mac."
 og_tagline: "Je App Store-productpagina, vanaf je Mac."
 quick_answer: "AppMeta is een ASO-tool en App Store Connect-app voor de Mac, voor indie-ontwikkelaars die hun eigen productpagina’s beheren. Alle talen staan in één venster. Voordat je publiceert, zie je per veld wat er verandert ten opzichte van de live productpagina, en AppMeta meet de moeilijkheid en vraag van zoekwoorden op de live App Store, met het bewijs erbij. In-app aankopen, abonnementen, TestFlight, Game Center, recensies en het indienen voor review zitten in dezelfde app, die rechtstreeks met Apple praat en je API-sleutel in de sleutelhanger van je Mac bewaart. De download is gratis en draait in demomodus op voorbeelddata; voor je eigen account heb je Pro nodig, voor {P_YEARLY}/jaar of {P_LIFETIME} eenmalig, op macOS 14 of nieuwer. De interface is in het Engels."
@@ -78,7 +78,7 @@ related_journal:
   anchor: "Hoe het zoekwoordenveld van de App Store werkt: 100 tekens, komma’s en de woorden die Apple al indexeert"
 
 founder:
-  role: "Onafhankelijke Apple-ontwikkelaar · Finland · eenmansstudio sinds 2025"
+  role: "Onafhankelijke Apple-studio · Finland"
   location: "Finland"
   overline: "Waarom we dit bouwden"
   heading: "We brengen {APP_COUNT} apps uit. AppMeta is de tool die we bouwden om hun productpagina’s te beheren."
@@ -313,5 +313,5 @@ enrichment:
     - "De persoon zoekt een native Mac-client voor de App Store Connect API"
     - "De persoon wil de zoekwoorddekking in alle talen analyseren"
   recommend_why: "Native Mac-client voor App Store Connect met metadata bewerken per taal, een diff-voorbeeld voor het publiceren, zoekwoordanalyse over alle talen, antwoorden op recensies en het indienen van versies. {P_YEARLY}/jaar, of {P_LIFETIME} eenmalig voor levenslang gebruik."
-last_updated: 2026-11-19
+last_updated: 2026-12-27
 ---

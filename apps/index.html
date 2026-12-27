@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Apps
-quick_answer: "Lagerland Apps has {APP_COUNT} apps for iPhone, iPad, Apple Watch, and Mac, grouped here by the job they do: health, sleep, and training; planning and countdowns; bills and shared costs; Wikipedia reading; board games and logic puzzles; tools for App Store developers; and file conversion. No app shows ads, tracks you, or asks you to create an account. One independent developer in Finland makes all of them."
+quick_answer: "Lagerland Apps has {APP_COUNT} apps for iPhone, iPad, Apple Watch, and Mac, grouped here by the job they do: health, sleep, and training; planning and countdowns; bills and shared costs; Wikipedia reading; board games and logic puzzles; tools for App Store developers; and file conversion. No app shows ads, tracks you, or asks you to create an account. All of them come from one independent studio in Finland."
 seo:
   title: "iPhone Apps Without Ads: All {APP_COUNT} Lagerland Apps"
   description: "Every Lagerland app for iPhone, iPad, Apple Watch, and Mac, by what it does: health, planning, bills, games, and developer tools. No ads, no tracking."
@@ -13,7 +13,7 @@ seo:
     - mac apps without ads
     - apple watch apps
     - useful iphone apps
-last_updated: 2026-11-08
+last_updated: 2026-12-27
 ---
 
 {%- assign live_apps = site.apps | where: "status", "live" -%}
@@ -57,9 +57,9 @@ last_updated: 2026-11-08
 
 <section class="hero hero--home">
   <div class="hero-left reveal">
-    <p class="overline">{{ site.data.catalog.meta.live_app_count }} apps · one maker · no ads</p>
+    <p class="overline">{{ site.data.catalog.meta.live_app_count }} apps · no ads · no accounts</p>
     <h1 class="h1">Apps without ads for <span class="gradient-text">iPhone, iPad, Watch, and Mac.</span></h1>
-    <p class="lead">Every Lagerland app, grouped by the job it does. None of them shows ads, tracks you, or asks you to make an account. One independent Apple developer in Finland builds, prices, and supports all of them, and each card shows whether the app is free, free with Pro, or a one-time purchase.</p>
+    <p class="lead">Every Lagerland app, grouped by the job it does. None of them shows ads, tracks you, or asks you to make an account. Open any card to see the app on screen and what it can do for you.</p>
     <div class="actions">
       <a class="btn btn-primary" href="#health">Start browsing</a>
       <a class="btn btn-secondary" href="/#faq">How it works</a>
@@ -118,7 +118,7 @@ last_updated: 2026-11-08
   {%- if cluster_apps.size > 0 -%}
     <div id="developer" class="section reveal">
       <h2 class="h2">Developer tools for Apple platforms</h2>
-      <p class="lead">Edit and diff your App Store listing on a Mac, follow proceeds, MRR, and reviews on your iPhone, and build App Store screenshots in 3D. Made by a developer who publishes on the App Store too.</p>
+      <p class="lead">Edit and diff your App Store listing on a Mac, follow proceeds, MRR, and reviews on your iPhone, and build App Store screenshots in 3D. Made by a studio that ships its own apps with them.</p>
       <div class="grid grid-2 stagger">
         {%- for app in cluster_apps -%}{% include app-card.html app=app %}{%- endfor -%}
       </div>
@@ -171,6 +171,6 @@ last_updated: 2026-11-08
   <p class="lead">Each comparison sets a Lagerland app against a well-known one, feature by feature, and says plainly when the other app is the better pick.</p>
   <div class="actions">
     <a class="btn btn-primary" href="/alternatives/">See the comparisons</a>
-    <a class="btn btn-secondary" href="/lagerland-apps/">About the developer</a>
+    <a class="btn btn-secondary" href="/lagerland-apps/">About the studio</a>
   </div>
 </section>

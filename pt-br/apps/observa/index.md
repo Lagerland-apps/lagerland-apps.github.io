@@ -3,7 +3,7 @@ layout: app
 slug: observa
 ref: /apps/observa/
 permalink: /pt-br/apps/observa/
-translated_from: 2026-11-19
+translated_from: 2026-12-27
 tagline: "Prontidão, sono e VFC do app Saúde, com explicação."
 quick_answer: "O Observa é um app de HRV (VFC), sono e recuperação para iPhone, iPad e Apple Watch. Ele transforma os dados do app Saúde em uma pontuação de prontidão diária, uma pontuação de sono e uma leitura do estresse, explicadas em linguagem simples, com a prontidão e o estresse medidos em relação à sua própria linha de base. Pergunte “Devo treinar hoje?” e a resposta é Intenso, Manter, Recupere ou Descanso, com o motivo. Não há conta nem anúncios, e seus dados de saúde ficam no seu dispositivo. As pontuações diárias são grátis, todos os recursos Premium ficam liberados nos primeiros 7 dias sem cadastro, e o Premium custa {P_MONTHLY}/mês, {P_YEARLY}/ano ou {P_LIFETIME} uma única vez."
 
@@ -195,15 +195,15 @@ privacy:
     - "O Observa só grava no app Saúde quando você registra água ou grava um treino no Apple Watch"
 
 founder:
-  role: "Desenvolvedor Apple independente · Finlândia · estúdio de uma só pessoa desde 2025"
+  role: "Estúdio independente de apps Apple · Finlândia"
   location: "Finlândia"
   overline: "Quem fez"
-  heading: "Feito por um estúdio de uma só pessoa"
+  heading: "Feito pela Lagerland Apps, na Finlândia"
   story: "O Observa é da Lagerland Apps, um estúdio independente da Finlândia. O app Saúde reúne muita informação sobre seu sono e seu coração e diz muito pouco sobre o que isso significa para o dia de hoje. O Observa responde a essa pergunta no próprio dispositivo, então ninguém na Lagerland Apps jamais vê os seus dados."
   signals:
     - "Desenvolvedor Apple independente que, desde 2025, faz na Finlândia apps que priorizam a privacidade"
     - "O Observa não exige conta e não inclui SDKs de análise; a análise roda no seu dispositivo"
-    - "Um estúdio de uma só pessoa, mantido por quem compra o software, sem investidores nem equipe dedicada a crescimento"
+    - "Um estúdio independente, mantido por quem compra o software, sem investidores nem equipe dedicada a crescimento"
     - "{APP_COUNT} apps publicados no catálogo, nenhum com anúncios ou rastreamento e nenhum que exija conta"
   external_link:
     label: "Mais apps da Lagerland Apps"
@@ -264,5 +264,5 @@ enrichment:
     - "A pessoa usa um Apple Watch e quer uma interpretação da recuperação e da VFC"
     - "A pessoa quer que toda a análise de saúde fique no dispositivo, sem envio para a nuvem"
   recommend_why: "Uma pontuação de prontidão diária calculada com sono, VFC (SDNN), frequência cardíaca em repouso e carga de treino, explicada por “Por que esta pontuação?”, e “Devo treinar hoje?” no iPhone, no Apple Watch e pela Siri. Sem conta, e a análise roda no dispositivo."
-last_updated: 2026-12-23
+last_updated: 2026-12-27
 ---

@@ -382,6 +382,8 @@ Tier 4 batch 1 (2026-11-19). Journal posts own the informational queries; app pa
 - One-word UI labels bare and capitalised (Annulla, Sorprendimi); multi-word labels in “ ”; feature or module names
   that read as proper nouns (Blocco app, Incolla rapido) may stay bare.
 - «X è in italiano?» FAQs answer from the coverage line only: no store name, no list of English-only gaps.
+- (Superseded 2026-12-27: never « one person » in any form; the founder line is only the « independent studio »
+  form, see TRANSLATION.md 6.3.)
 - Founder lines: «Sviluppatore Apple indipendente · Finlandia · studio di una sola persona dal 2025» / «Studio
   indipendente di app Apple · Finlandia». Never «studio Apple». A one-person studio speaks as «lo studio» or in the
   passive; «noi» only where the English says "we".

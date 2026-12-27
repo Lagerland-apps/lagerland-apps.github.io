@@ -609,7 +609,12 @@ inbound link from an existing page in the same language and a routing line in `/
 
 - These pages carry the brand story. Translate the facts; rewrite the phrasing in that language's register.
 - "Lagerland Apps" is never translated or transliterated, in any script.
-- Studio facts (one person, Finland, since 2025, no ads, no tracking) stay exactly as precise as in English.
+- Studio facts (independent, Finland, since 2025, no ads, no tracking) stay exactly as precise as in English.
+- Since 2026-12-27 no page says the apps are made by one person, in any language: write « independent studio » (de
+  unabhängiges Studio, fr studio indépendant, ja 独立系スタジオ and so on), never a big team. Headlines, heroes and page
+  intros of the homepage, hub and about page never mention cost. This beats older wording in the language sheets.
+- The homepage headline (« Make your iPhone better at real life. ») is transcreated per language, not translated. Its
+  intro keeps the local search phrase (« applications sans pub », « Apps ohne Tracking »), because the headline has none.
 
 ### 6.4 Comparison pages (Tier 3)
 

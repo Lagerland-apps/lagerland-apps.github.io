@@ -1,0 +1,14 @@
+{%- comment -%}
+  One row of the homepage list « What do you want to make easier? »: the app's mini stamp, the situation, and what the app does about it.
+    slug   app slug
+    title  the situation, in the page's language
+    text   one sentence about the app, in the page's language
+{%- endcomment -%}
+{%- assign nr_app = site.apps | where: "slug", include.slug | first -%}
+{%- include series.html app=nr_app -%}
+{%- assign nr_url = "/apps/" | append: include.slug | append: "/" -%}
+<li class="series-{{ series_key }}"><a class="series-row" href="{% include l.html url=nr_url %}"{% if l_en %} hreflang="en"{% endif %}>
+  <span class="mini-stamp" aria-hidden="true"><span class="mini-stamp__paper"><span class="mini-stamp__field"><img src="/assets/icons/sm/{{ include.slug }}.webp" alt="" width="56" height="56" loading="lazy" decoding="async"></span></span></span>
+  <span><span class="series-row__name">{{ include.title }}</span>
+    <span class="series-row__desc">{{ include.text }}</span></span>
+</a></li>

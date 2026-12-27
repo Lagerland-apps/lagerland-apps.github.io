@@ -930,6 +930,7 @@ a.card:hover, .card-app:hover {
 .about-strip h2 { font-size: var(--text-2xl); margin-bottom: var(--s-3); }
 .about-strip p { margin: 0 0 var(--s-3); font-size: var(--text-base); line-height: 1.65; color: var(--ink-2); }
 .about-strip .tech { margin-top: 0; }
+.about-strip .actions { margin: var(--s-4) 0; }
 @media (max-width: 860px) { .about-strip { grid-template-columns: 1fr; gap: var(--s-4); } }
 
 /* Technical details table — the stamp leaflet's spec list */

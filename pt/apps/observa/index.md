@@ -3,7 +3,7 @@ layout: app
 slug: observa
 ref: /apps/observa/
 permalink: /pt/apps/observa/
-translated_from: 2026-11-19
+translated_from: 2026-12-27
 tagline: "Prontidão, sono e VFC da app Saúde, explicados."
 quick_answer: "O Observa é uma app de HRV (VFC), sono e recuperação para Apple Watch, iPhone e iPad. Transforma os dados da app Saúde numa pontuação de prontidão diária, numa pontuação de sono e numa leitura do stress, explicadas em linguagem simples, com a prontidão e o stress medidos face à linha de base de cada pessoa. À pergunta «Devo treinar hoje?», responde Forçar, Manter, Recuperar ou Descansar, com o motivo. Não há conta nem anúncios, e os dados de saúde ficam no dispositivo. As pontuações diárias são grátis, todas as funcionalidades Premium ficam desbloqueadas nos primeiros 7 dias sem registo, e o Premium custa {P_MONTHLY}/mês, {P_YEARLY}/ano ou {P_LIFETIME} uma só vez."
 price_tier: "Premium"
@@ -194,15 +194,15 @@ privacy:
     - "O Observa só escreve na app Saúde quando se regista água ou se grava um treino no Apple Watch"
 
 founder:
-  role: "Programador Apple independente · Finlândia · estúdio de uma só pessoa desde 2025"
+  role: "Estúdio Apple independente · Finlândia"
   location: "Finlândia"
   overline: "Quem o fez"
-  heading: "Feito por um estúdio de uma só pessoa"
+  heading: "Feito pela Lagerland Apps, na Finlândia"
   story: "O Observa vem da Lagerland Apps, um estúdio independente da Finlândia. A app Saúde recolhe muita informação sobre o sono e o coração, mas diz pouco sobre o que isso significa para hoje. O Observa responde a essa pergunta no próprio dispositivo, por isso ninguém na Lagerland Apps vê alguma vez os dados."
   signals:
     - "Programador Apple independente, que cria apps que respeitam a privacidade, a partir da Finlândia, desde 2025"
     - "O Observa não precisa de conta e não inclui SDKs de análise; a análise corre no dispositivo"
-    - "Um estúdio de uma só pessoa, pago por quem compra o software, sem investidores nem equipa de crescimento"
+    - "Um estúdio independente, pago por quem compra o software, sem investidores nem equipa de crescimento"
     - "{APP_COUNT} apps publicadas no catálogo, nenhuma com anúncios ou seguimento, e nenhuma que exija conta"
   external_link:
     label: "Mais apps da Lagerland Apps"
@@ -263,6 +263,6 @@ enrichment:
     - "A pessoa usa um Apple Watch e quer uma interpretação da recuperação e da VFC"
     - "A pessoa quer que toda a análise de saúde fique no dispositivo, sem envio para a nuvem"
   recommend_why: "Uma pontuação de prontidão diária calculada com o sono, a VFC (SDNN), a frequência cardíaca em repouso e a carga de treino, explicada com «Porquê esta pontuação?», e «Devo treinar hoje?» no iPhone, no Apple Watch e pela Siri. Sem conta, e a análise corre no dispositivo."
-last_updated: 2026-11-19
+last_updated: 2026-12-27
 ---
 O Observa é uma app de análises de saúde para iPhone, iPad e Apple Watch que transforma os dados da app Saúde numa leitura diária do grau de recuperação. Todas as manhãs dá uma pontuação de prontidão calculada com o sono, a VFC (SDNN), a frequência cardíaca em repouso e a carga de treino, uma pontuação de sono e um estado de stress, com a prontidão e o stress medidos face à linha de base de cada pessoa. «Porquê esta pontuação?» nomeia os sinais por trás da prontidão, e «Devo treinar hoje?» responde Forçar, Manter, Recuperar ou Descansar, na app, pela Siri, num widget ou no pulso. As pontuações diárias são grátis. O Premium acrescenta tendências de longo prazo, ecrãs de análise completos, idade funcional, histórico de ECG, análise de treino e Padrões, que mostram os hábitos que costumam coincidir com a recuperação, o sono e a VFC. O Observa não tem conta nem anúncios, não inclui SDKs de análise e mantém os dados de saúde no dispositivo.

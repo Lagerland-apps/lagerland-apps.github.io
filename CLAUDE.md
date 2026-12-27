@@ -205,7 +205,8 @@ tokens in `_includes/tokens.html` (`{P_MONTHLY}` etc.). After any App Store Conn
 
 ## Design system v4 "The Issue" (redesign, 2026-10-26)
 
-The studio publishes its apps like a post office issues stamps: one sheet, one stamp per app, one maker.
+The studio publishes its apps like a post office issues stamps: one sheet, one stamp per app. (Copy never says « one maker » or « one person », and never mentions cost in a
+headline or intro: PRODUCT.md, Positioning, 2026-12-27.)
 Direction contract: `.impeccable/surfaces/index-html.md`; product record: `PRODUCT.md` (both excluded from the build).
 DESIGN.md (written by the Impeccable documenter) holds the full token reference.
 

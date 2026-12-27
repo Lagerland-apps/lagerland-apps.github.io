@@ -140,7 +140,7 @@ who_not_for:
 founder:
   entity_type: "Organization"
   name: "Lagerland Apps"
-  role: "Independent Apple developer · Finland · one-person studio since 2025"
+  role: "Independent Apple studio · Finland"
   location: "Finland"
   overline: "Why we built this"
   heading: "For the player who can't read the pieces yet, and the one who has played for years."
@@ -338,7 +338,7 @@ ratings:
   value: "5.0"
   count: 4
   last_synced: "2026-11-16"
-last_updated: 2026-12-23
+last_updated: 2026-12-27
 ---
 Xiangqiful is a [xiangqi app for iPhone, iPad, and Mac](#features) that teaches the game from your first move and then helps you get better at it. Xiangqi is Chinese chess: two armies of sixteen pieces on the intersections of a nine-by-ten board, a river across the middle, and a palace at each end that the generals may never leave. Outside Asia, many people stop at the first look, because every piece is a Chinese character painted on a wooden disc.
 

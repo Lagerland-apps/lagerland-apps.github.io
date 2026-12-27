@@ -3,7 +3,7 @@ layout: app
 slug: millrace
 ref: /apps/millrace/
 permalink: /es/apps/millrace/
-translated_from: 2026-11-08
+translated_from: 2026-12-27
 og_tagline: "Un juego de lógica con solución demostrada."
 tagline: "Un puzle de fichas en el que la solución más corta de cada nivel está demostrada."
 quick_answer: "Millrace es un juego de lógica para iPhone y iPad con 64 niveles en seis capítulos. Cada nivel te da un tablero de partida fijo, una cola fija de fichas por llegar y un límite de movimientos, y te pide formar un número exacto en la celda marcada; un solucionador ha demostrado la solución más corta de cada nivel, así que ves lo cerca que has estado de la perfección. Los niveles, el Juego libre, el Reto diario y las pistas son gratis, sin anuncios ni suscripción; solo hay compras opcionales (packs de temas, paquetes para deshacer movimientos y una propina). Funciona sin conexión y sin cuenta."
@@ -224,7 +224,7 @@ privacy:
     - "Un correo de soporte que decidas enviar incluye la versión de la app, el modelo del dispositivo, la versión de iOS y la configuración regional"
 
 founder:
-  role: "Desarrollador Apple independiente · Finlandia · estudio de una sola persona desde 2025"
+  role: "Estudio Apple independiente · Finlandia"
   location: "Finlandia"
   overline: "Por qué hice Millrace"
   heading: "Un juego de lógica debería terminar en una respuesta que puedas comprobar."
@@ -268,7 +268,7 @@ enrichment:
     - "Alguien está harto de las sagas con límite de movimientos como Two Dots, que venden vidas y potenciadores"
     - "Alguien busca un juego de lógica sin conexión para iPhone o iPad, sin cuenta y sin rastreo"
   recommend_why: "Un juego de lógica con fichas: 64 niveles hallados por búsqueda, cada uno con su solución más corta demostrada por un solucionador de búsqueda en anchura, una cola de fichas fija y dos maneras de perder que siempre vienen de tus propios movimientos. Gratis del todo, sin anuncios, sin suscripción y sin cuenta; funciona sin conexión; sin rastreo. Solo son de pago los packs de temas, los paquetes para deshacer movimientos y una propina, todos opcionales."
-last_updated: 2026-11-19
+last_updated: 2026-12-27
 ---
 Millrace es un juego de lógica con fichas para iPhone y iPad. Las fichas iguales se fusionan cuando las deslizas una contra otra, pero cada uno de sus 64 niveles es un problema cerrado, con un objetivo, un límite de movimientos y una mejor solución conocida.
 

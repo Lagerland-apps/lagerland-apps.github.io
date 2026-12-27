@@ -1,6 +1,6 @@
 ---
 name: Lagerland Apps
-description: One maker in Finland issues his apps the way a post office issues stamps — one sheet, one stamp per app.
+description: An independent studio in Finland issues its apps the way a post office issues stamps — one sheet, one stamp per app.
 colors:
   postal-blue: "#1D3FD6"
   postal-blue-deep: "#1632B4"
@@ -151,7 +151,7 @@ components:
 
 **Creative North Star: "The Issue"**
 
-The studio publishes its apps the way a post office issues stamps: one printed sheet, one perforated stamp per app, one maker. Every surface is printed matter on light paper. The postal-yellow selvedge (the sheet's printed margin) carries the chrome: the top bar, the homepage masthead column, the screenshot band, the closing band and the footer. Cool sheet paper is the ground; white stamp paper carries anything that is "issued". Ink does the talking. A single postal blue is held back for the one thing a visitor should do and for keyboard focus.
+The studio publishes its apps the way a post office issues stamps: one printed sheet, one perforated stamp per app. Every surface is printed matter on light paper. The postal-yellow selvedge (the sheet's printed margin) carries the chrome: the top bar, the homepage masthead column, the screenshot band, the closing band and the footer. Cool sheet paper is the ground; white stamp paper carries anything that is "issued". Ink does the talking. A single postal blue is held back for the one thing a visitor should do and for keyboard focus.
 
 Density is that of a stamp sheet and its leaflet: the homepage is a tight 5×4 grid of stamps with release date, denomination, icon, name and devices; an app page is the stamp's leaflet, a big stamp beside its headline, then printed columns separated by perforation rules. Structure comes from rules, dashed cut lines and series-coloured frames, never from boxed cards nested in cards. Motion has one gesture: a stamp lifts off the sheet (rotate, rise, deeper shadow) on an exponential ease-out.
 

@@ -1,10 +1,10 @@
 ---
 layout: default
 title: Lagerland Apps
-quick_answer: "Lagerland Apps is a one-person Apple studio in Finland with {APP_COUNT} apps on the App Store for iPhone, iPad, Apple Watch, and Mac. They cover health and training, daily planning, bills, board games and logic puzzles, and tools for App Store developers. No app shows ads, requests the advertising identifier (IDFA), or asks you to create an account, and none sends your data to a server run by the studio. The people who use the apps pay for them, through optional upgrades or one-time purchases."
+quick_answer: "Lagerland Apps is an independent Apple studio in Finland with {APP_COUNT} apps on the App Store for iPhone, iPad, Apple Watch, and Mac. They cover health and training, daily planning, bills, board games and logic puzzles, and tools for App Store developers. No app shows ads, requests the advertising identifier (IDFA), or asks you to create an account, and none sends your data to a server run by the studio."
 seo:
   title: "Lagerland Apps: {APP_COUNT} iPhone and Mac Apps Without Tracking"
-  description: "One maker in Finland, {APP_COUNT} apps for iPhone, iPad, Apple Watch, and Mac. None of them shows ads, tracks you, or asks you to make an account."
+  description: "Make your iPhone better at real life. {APP_COUNT} apps for sleep, training, planning, bills, and board games, also on iPad, Watch, and Mac. No ads or tracking."
   keywords:
     - apps without tracking
     - privacy-first iOS apps
@@ -14,7 +14,7 @@ seo:
     - indie Mac apps
     - private health apps iPhone
     - Apple Health analytics app
-last_updated: 2026-12-23
+last_updated: 2026-12-27
 ---
 {%- include t.html -%}
 
@@ -64,7 +64,7 @@ last_updated: 2026-12-23
       "name": "Who makes Lagerland Apps?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Lagerland Apps is a one-person, independent Apple studio in Finland that has shipped apps for iPhone, iPad, Apple Watch, and Mac since 2025. One developer designs, codes, and supports every app. No investors, advertisers, or data brokers are involved, and the studio works under EU law, with the GDPR as the default."
+        "text": "Lagerland Apps is an independent Apple studio in Finland that has shipped apps for iPhone, iPad, Apple Watch, and Mac since 2025. The studio designs, codes, and supports every app itself. No investors, advertisers, or data brokers are involved, and it works under EU law, with the GDPR as the default."
       }
     },
     {
@@ -140,8 +140,8 @@ last_updated: 2026-12-23
      ============================ -->
 <section class="issue bleed" aria-labelledby="issue-title">
   <div class="issue-selvedge">
-    <h1 id="issue-title">{{ site.data.catalog.meta.live_app_count }} apps. One maker. No tracking in any of them.</h1>
-    <p class="issue-lede">An independent Apple studio in Finland. One person designs, builds, prices, and answers for every app on this sheet. None of them shows you an ad, asks you to sign up, or sends your data to us.</p>
+    <h1 id="issue-title">Make your iPhone better at real life.</h1>
+    <p class="issue-lede">Sleep around a night shift, know what to lift today, stay ahead of your bills, and find out why you lost at chess. {{ site.data.catalog.meta.live_app_count }} apps for iPhone, iPad, Apple Watch, and Mac.</p>
     <ul class="series-tabs" aria-label="Show a series on the sheet">
       <li><a class="series-tab is-pressed" href="#apps" data-series="all"><i style="background:var(--ink)"></i>Whole sheet<b>{{ sheet_apps.size }}</b></a></li>
       {%- for key in series_keys -%}
@@ -187,7 +187,7 @@ last_updated: 2026-12-23
 {% include quick-answer.html %}
 
 <!-- ============================
-     SHEET NOTES: who makes this, in plain words (entity block for humans + LLMs)
+     SHEET NOTES: which app for which situation, then who makes them (entity block for humans + LLMs)
      ============================ -->
 {%- comment %} Weighted-average App Store rating across live apps. Values are stored as strings like "5.0"; multiply by 10 to keep integer math precise to one decimal. {% endcomment -%}
 {%- assign sum_w10 = 0 -%}
@@ -212,10 +212,16 @@ last_updated: 2026-12-23
 <section id="about-strip" class="section section--notes reveal">
   <div class="about-strip">
     <div>
-      <h2 class="h2">One person makes every app</h2>
-      <p>Lagerland Apps is one developer in Finland making <strong>{{ site.data.catalog.meta.live_app_count }} privacy-first apps</strong> for iPhone, iPad, Apple Watch, and Mac. The same person designs, codes, tests, and supports each of them, so the person who reads your email about a bug is the person who fixes it.</p>
-      <p>With no investors and no ad revenue, an app here earns money only when you decide it is worth paying for. That is why no app carries an advertising or analytics SDK, requests the IDFA, or makes you create an account. Your data stays on your device or in your own iCloud. The few apps that go online connect straight to the service they need, such as Wikipedia for WanderWiki or App Store Connect for the developer tools.</p>
-      <p>The work covers health and training, daily planning, bills, board games and logic puzzles, and tools for App Store developers. Each app does one job.</p>
+      <h2 class="h2">What do you want to make easier?</h2>
+      <ul class="series-list">
+        {% include need-row.html slug="aftershift" title="Nights and shifts" text="AfterShift reminds you when to stop the coffee and wind down before your next shift." %}
+        {% include need-row.html slug="gymlogger-x" title="The gym" text="GymLogger X shows what you lifted last time and helps you spot a stalled lift early." %}
+        {% include need-row.html slug="allpaid" title="Bills" text="AllPaid reminds you before a bill is due or a contract renews." %}
+        {% include need-row.html slug="rightsplit" title="Dinner with friends" text="Scan the receipt with RightSplit, tap who had what, and send everyone their amount." %}
+        {% include need-row.html slug="chessful" title="Chess" text="Chessful shows you why you lost, then trains you on those exact mistakes." %}
+      </ul>
+      <div class="actions"><a class="btn btn-primary" href="#apps">Find your app</a></div>
+      <p>Lagerland Apps is an independent Apple studio in Finland. None of our apps shows ads, tracks you, or asks you to create an account. Your data stays on your device or in your own iCloud.</p>
       <p><a href="/transparency/">See what each app declares about your data</a> · <a href="/lagerland-apps/">About the studio</a></p>
     </div>
     <dl class="tech" aria-label="Studio facts">
@@ -238,7 +244,7 @@ last_updated: 2026-12-23
 {%- assign q2 = site.data.testimonials.observa | where: "author", "I.D." | first -%}
 {%- if q1 and q2 -%}
 <section class="section reveal" aria-labelledby="voices-title">
-  <h2 class="h2" id="voices-title">What one maker means in practice</h2>
+  <h2 class="h2" id="voices-title">What people say after using the apps</h2>
   <div class="grid grid-2 stagger">
     <figure class="card">
       <blockquote class="card-text">“{{ q1.quote }}”</blockquote>
@@ -257,7 +263,7 @@ last_updated: 2026-12-23
      ============================ -->
 <section id="apps" class="section--lg" aria-labelledby="apps-title">
   <h2 class="h2 reveal" id="apps-title">Find an app for what you need</h2>
-  <p class="lead reveal">Five series from one maker. Each app does one job, keeps your data with you, and is meant to feel calm.</p>
+  <p class="lead reveal">Five series, from sleep and training to tools for developers. Each app does one job and keeps your data with you.</p>
 
   {%- assign series_heads = "Health, sleep & training|Plan your day & read|Money & bills|Board games & logic puzzles|Tools for App Store developers, files & bills" | split: "|" -%}
   {%- assign series_leads = "Sleep and recovery for shift workers, a daily Readiness score from Apple Health, strength training logs, and your pet's health records.|A day planner that moves unfinished tasks forward, countdowns to the dates you are waiting for, an app blocker you unlock by moving, and Wikipedia one swipe at a time.|Bill and contract reminders that never connect to your bank.|Chess, shogi, and xiangqi with on-device engines that review your games, plus two logic puzzles. None of them shows ads.|Mac and iPhone tools for App Store Connect listings, sales and reviews, App Store screenshots, and file conversion on your own device, plus a bill splitter that reads the receipt and tells everyone what they owe." | split: "|" -%}
@@ -355,7 +361,7 @@ last_updated: 2026-12-23
 {%- if latest_posts.size > 0 -%}
 <section class="section reveal" aria-labelledby="journal-title">
   <h2 class="h2" id="journal-title">From the journal</h2>
-  <p class="lead">Release notes, design reasoning, and practical guides, written by the developer.</p>
+  <p class="lead">Practical guides, release notes, and the thinking behind the apps.</p>
   <div class="covers stagger">
     {%- for post in latest_posts -%}
       {%- assign pm = post.date | date: "%d.%m.%y" -%}
@@ -428,7 +434,7 @@ last_updated: 2026-12-23
   <div class="faq">
     <details class="faq-item" open>
       <summary>Who makes Lagerland Apps?</summary>
-      <div class="faq-a">Lagerland Apps is a one-person, independent Apple studio in Finland that has shipped apps for iPhone, iPad, Apple Watch, and Mac since 2025. One developer designs, codes, and supports every app. No investors, advertisers, or data brokers are involved, and the studio works under EU law, with the GDPR as the default.</div>
+      <div class="faq-a">Lagerland Apps is an independent Apple studio in Finland that has shipped apps for iPhone, iPad, Apple Watch, and Mac since 2025. The studio designs, codes, and supports every app itself. No investors, advertisers, or data brokers are involved, and it works under EU law, with the GDPR as the default.</div>
     </details>
     <details class="faq-item">
       <summary>Do Lagerland apps track me or collect personal data?</summary>
@@ -457,10 +463,10 @@ last_updated: 2026-12-23
      CLOSE: the sheet's bottom margin
      ============================ -->
 <section class="cta-section">
-  <h2 class="h2">Pick an app from the sheet and keep your data where it is.</h2>
-  <p class="lead">Every app page shows what is free, what the upgrade costs, and what the app does with your data, before you tap Get.</p>
+  <h2 class="h2">Your next favorite app is on this page.</h2>
+  <p class="lead">Open any app to see how it looks, what it does, and how it handles your data.</p>
   <div class="actions">
-    <a class="btn btn-primary" href="#issue-title">Back to the sheet</a>
-    <a class="btn btn-secondary" href="mailto:support@lagerland.app">Email the maker</a>
+    <a class="btn btn-primary" href="#issue-title">See all {{ site.data.catalog.meta.live_app_count }} apps</a>
+    <a class="btn btn-secondary" href="mailto:support@lagerland.app">Ask us a question</a>
   </div>
 </section>

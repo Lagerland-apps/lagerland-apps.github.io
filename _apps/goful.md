@@ -168,7 +168,7 @@ who_not_for:
 founder:
   entity_type: "Organization"
   name: "Lagerland Apps"
-  role: "Independent Apple developer · Finland · one-person studio since 2025"
+  role: "Independent Apple studio · Finland"
   location: "Finland"
   overline: "Why we built this"
   heading: "For the player who knows the rules and still can't see why the game slipped away."
@@ -330,7 +330,7 @@ related_apps: ["xiangqiful", "shogiful", "chessful"]
 
 show_body: true
 about_heading: "What Goful is: Go games, KataGo review, and training"
-last_updated: 2026-12-18
+last_updated: 2026-12-27
 ---
 Goful is a [Go app for iPhone, iPad, and Mac](#features) for the player who knows the rules and wants to know why the game slipped away. Go, called baduk in Korea and weiqi in China, is played with black and white stones on the intersections of a grid. Two players take turns placing stones, and the one who surrounds more of the board wins.
 

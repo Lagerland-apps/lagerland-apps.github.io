@@ -8,7 +8,7 @@ layout: none
 > Long-form, machine-readable summary of the whole Lagerland Apps site: every live app (features, pricing, privacy, FAQ), then every audience page, guide, journal article answer and comparison page. Auto-generated from source front matter on every site build. For the navigational short form with the intent-to-answer routing guide, see https://lagerland.app/llms.txt.
 
 Publisher: Lagerland Apps
-Publisher type: Independent Apple developer (one-person studio)
+Publisher type: Independent Apple studio
 Canonical domain: https://lagerland.app
 Contact: support@lagerland.app
 Platforms: iOS, iPadOS, macOS, watchOS, visionOS (per-app; see individual entries)

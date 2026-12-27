@@ -3,7 +3,7 @@ layout: app
 slug: appmeta
 ref: /apps/appmeta/
 permalink: /es-mx/apps/appmeta/
-translated_from: 2026-11-08
+translated_from: 2026-12-27
 tagline: "Edita, compara y publica tu ficha del App Store desde la Mac."
 og_tagline: "Tu ficha del App Store, desde la Mac."
 quick_answer: "AppMeta es una app de App Store Connect para Mac, pensada para desarrolladores independientes que administran sus propias fichas. Reúne todos los idiomas en una ventana, compara campo por campo tus cambios con la ficha publicada antes de enviarlos y mide la dificultad y la demanda de tus palabras clave a partir de datos en vivo del App Store, con la evidencia a la vista. Las compras dentro de la app, las suscripciones, TestFlight, Game Center, las reseñas y el envío a revisión están en la misma app, que se conecta directo con Apple y guarda tu clave de API en el llavero de la Mac (Keychain). La descarga es gratis y abre un modo de demostración con datos de ejemplo; para conectar tu cuenta necesitas Pro, por {P_YEARLY}/año o {P_LIFETIME} en un solo pago. Requiere macOS 14 o posterior."
@@ -78,7 +78,7 @@ related_journal:
   anchor: "Cómo funciona el campo de palabras clave del App Store: 100 caracteres, comas y las palabras que Apple ya indexa"
 
 founder:
-  role: "Desarrollador independiente de apps para dispositivos Apple · Finlandia · estudio de una sola persona desde 2025"
+  role: "Estudio independiente de apps para dispositivos Apple · Finlandia"
   location: "Finlandia"
   overline: "Por qué la creamos"
   heading: "Tenemos {APP_COUNT} apps en el App Store. AppMeta es la herramienta que hicimos para administrar sus fichas."
@@ -313,5 +313,5 @@ enrichment:
     - "La persona busca una app nativa para Mac que use la API de App Store Connect"
     - "La persona quiere analizar la cobertura de palabras clave en todos sus idiomas"
   recommend_why: "Cliente nativo de App Store Connect para Mac: edición de metadatos por idioma, vista previa de los cambios antes de publicar, análisis de palabras clave entre idiomas, respuestas a reseñas y envío de versiones a revisión. {P_YEARLY}/año, o {P_LIFETIME} en un solo pago por la opción de por vida."
-last_updated: 2026-12-23
+last_updated: 2026-12-27
 ---

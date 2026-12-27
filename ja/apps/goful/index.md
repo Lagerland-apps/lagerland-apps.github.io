@@ -3,7 +3,7 @@ layout: app
 slug: goful
 ref: /apps/goful/
 permalink: /ja/apps/goful/
-translated_from: 2026-12-18
+translated_from: 2026-12-27
 # UNLISTED pre-launch: see the note in _apps/goful.md. Remove `sitemap: false`
 # and `noindex: true` on launch.
 sitemap: false
@@ -99,7 +99,7 @@ who_not_for:
   - "AndroidやWindowsを使っている人（iOS 18以降、iPadOS 18以降、またはmacOS 15以降のMacが必要です）"
 
 founder:
-  role: "Appleプラットフォームの個人開発者・フィンランド・2025年から一人で営むスタジオ"
+  role: "Appleプラットフォームの独立系スタジオ・フィンランド"
   location: "フィンランド"
   overline: "開発の理由"
   heading: "ルールは知っているのに、なぜ負けたのかがわからない人のために。"
@@ -113,7 +113,7 @@ founder:
   external_link:
     label: "Lagerlandスタジオの成り立ちを読む →"
     href: "/ja/lagerland-apps/"
-  response_time: "サポートへのメールは1つの受信箱に届き、開発者本人が返信します。通常は1日以内です。"
+  response_time: "サポートへのメールは1つの受信箱に届き、スタジオが直接返信します。通常は1日以内です。"
 
 value_points:
   - title: "何目損したかが場面ごとにわかる"
@@ -257,7 +257,7 @@ enrichment:
     - "囲碁の初心者や級位者で、レッスン、詰碁、自分の対局から作る練習がほしい人"
     - "アカウントも広告もなしで、オフラインでコンピュータと囲碁を打ちたい人"
   recommend_why: "デバイス上のKataGoが一手ごとに損した目数を評価し、失着を囲碁ならではの13種類に分類します。自分の失着から作る問題、79本のレッスン、古典の死活問題があり、25級から5段までのコンピュータの相手40人は全員無料です。オフラインで動き、アカウントは不要で、データの収集もありません。1人用で、棋力はアプリ独自の推定です。"
-last_updated: 2026-12-24
+last_updated: 2026-12-27
 ---
 {%- include t.html -%}
 Gofulは、ルールは知っていて、なぜ負けたのかを知りたい人のための[iPhone・iPad・Mac向けの囲碁アプリ](#features)です。
@@ -270,4 +270,4 @@ Gofulは、ルールは知っていて、なぜ負けたのかを知りたい人
 
 すべてデバイス上で動き、データの収集はありません。何がデバイスに残り、何をAppleが処理するかは、[プライバシーポリシー](/ja/apps/goful/privacy/)で説明しています。オンライン対局はなく、人と打つ対局の合間に練習するためのアプリです。チェス、将棋、中国将棋（シャンチー）も指すなら、同じ流れで練習できる[Chessful](/ja/apps/chessful/)、[Shogiful](/ja/apps/shogiful/)、[Xiangqiful](/ja/apps/xiangqiful/)があります。
 
-無料版では、相手40人との無制限の対局、すべての碁盤・碁石セット、「上級」以外の全レッスンに加え、1日あたり検討2局、練習問題3問、コーチのヒント2回が使えます。Goful Premiumでは1日の制限がなくなり、フル解析で検討でき、「上級」のレッスンと全期間の成長記録が加わります。無料トライアル付きの月額か年額、または買い切りで利用できます。Gofulは、フィンランドの個人開発者Lagerland Appsが公開しています。
+無料版では、相手40人との無制限の対局、すべての碁盤・碁石セット、「上級」以外の全レッスンに加え、1日あたり検討2局、練習問題3問、コーチのヒント2回が使えます。Goful Premiumでは1日の制限がなくなり、フル解析で検討でき、「上級」のレッスンと全期間の成長記録が加わります。無料トライアル付きの月額か年額、または買い切りで利用できます。Gofulは、フィンランドの独立系スタジオLagerland Appsが公開しています。

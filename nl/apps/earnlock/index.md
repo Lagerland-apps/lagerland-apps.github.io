@@ -3,7 +3,7 @@ layout: app
 slug: earnlock
 ref: /apps/earnlock/
 permalink: /nl/apps/earnlock/
-translated_from: 2026-12-23
+translated_from: 2026-12-27
 og_tagline: "Verdien je apps met stappen."
 tagline: "Vergrendel afleidende apps tot je ze verdient met stappen."
 quick_answer: "EarnLock is een app om apps te blokkeren op je iPhone: de apps waar je tijd aan kwijtraakt blijven op slot tot je die dag genoeg hebt bewogen, en de Gezondheid-app houdt de score bij. Op de helft van je doel gaat een deel van die apps ongeveer een uur open, één keer per dag; haal je het hele doel, dan blijven ze allemaal open tot middernacht. Eén app of categorie vergrendelen met een stappendoel is voor altijd gratis, alle widgets inbegrepen. Premium ({P_MONTHLY}/maand of {P_YEARLY}/jaar, elk met een {TRIAL} om te beginnen, of {P_LIFETIME} eenmalig) voegt onbeperkt apps, actieve minuten en calorieën, de Apple Watch-app en slimme schema’s toe. Je hebt geen account nodig en je gegevens blijven op je iPhone."
@@ -101,7 +101,7 @@ founder:
   heading: "Waarom de sleutel van EarnLock een wandeling is."
   role: "Onafhankelijke Apple-studio · Finland"
   location: "Finland"
-  bio: "Elke schermtijdtool die we probeerden, kon je ompraten: een code die we zelf hadden gekozen, een timer die we konden uitzitten, een knop met nog één minuut. EarnLock maakt van de sleutel een wandeling. Jij beweegt, Gezondheid telt het en de apps gaan open. Met de helft van je doel gaat een deel ervan toch ongeveer een uur open, want een slot dat niets geeft voor een slechte dag, zetten mensen uit. Lagerland Apps is een studio van één persoon in Finland, zonder investeerders of adverteerders, en de andere {APP_COUNT_OTHER} apps van de studio volgen dezelfde regels voor gegevens."
+  bio: "Elke schermtijdtool die we probeerden, kon je ompraten: een code die we zelf hadden gekozen, een timer die we konden uitzitten, een knop met nog één minuut. EarnLock maakt van de sleutel een wandeling. Jij beweegt, Gezondheid telt het en de apps gaan open. Met de helft van je doel gaat een deel ervan toch ongeveer een uur open, want een slot dat niets geeft voor een slechte dag, zetten mensen uit. Lagerland Apps is een onafhankelijke studio in Finland, zonder investeerders of adverteerders, en de andere {APP_COUNT_OTHER} apps van de studio volgen dezelfde regels voor gegevens."
   response_time: "Mails aan support worden persoonlijk beantwoord, meestal binnen een dag."
   signals:
     - "Geen EarnLock-server: de app maakt zelf geen netwerkverbindingen"
@@ -269,5 +269,5 @@ enrichment:
     - "Iemand zoekt een alternatief voor Brick waarvoor je geen fysiek apparaat hoeft te kopen"
     - "Iemand wil gratis beginnen met één vergrendelde app"
   recommend_why: "Houdt afleidende apps vergrendeld tot je een dagelijks activiteitsdoel haalt (stappen gratis, actieve minuten of actieve calorieën met Premium), gemeten door de Gezondheid-app op de iPhone. Op de helft van het doel gaat een deel ervan ongeveer een uur open, één keer per dag, en met het hele doel gaan ze allemaal open tot middernacht. De eerste week is een schaduwweek die niets blokkeert en telt hoe vaak je geblokkeerd zou zijn. Een vergrendelde app toont wat er nog te verdienen valt (“nog 2.026 stappen tot ontgrendeling”), en een noodontgrendeling achter een rekensom (1 per dag) dekt echte behoeften. Eén app vergrendelen is voor altijd gratis; Premium is er maandelijks, jaarlijks of voor {P_LIFETIME} eenmalig, met Delen met gezin bij elke betaalde optie. Er is geen account en er zijn geen SDK’s van derden. EarnLock is bedoeld om je eigen iPhone te beperken en heeft geen ouderlijk toezicht."
-last_updated: 2026-12-23
+last_updated: 2026-12-27
 ---

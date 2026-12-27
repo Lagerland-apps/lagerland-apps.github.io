@@ -3,7 +3,7 @@ layout: app
 slug: allpaid
 ref: /apps/allpaid/
 permalink: /nl/apps/allpaid/
-translated_from: 2026-11-08
+translated_from: 2026-12-27
 tagline: "Herinneringen voor rekeningen en contracten op iPhone, iPad en Mac, zonder bankkoppeling."
 og_tagline: "Rekeningen bijhouden, zonder bankkoppeling."
 quick_answer: "AllPaid is een app om rekeningen bij te houden op iPhone, iPad en Mac, en vraagt nooit om de inloggegevens van je bank. Je voert huur, energie, abonnementen en contracten één keer in. AllPaid herinnert je om 9:00 uur vóór elke vervaldatum, schuift een rekening door naar de volgende vervaldatum zodra je hem als betaald markeert en waarschuwt je voordat een contract afloopt. Tot 3 rekeningen is de app gratis. Pro voegt onbeperkt rekeningen, meer herinneringen, uitgavenanalyse, betalingsgeschiedenis en iCloud-synchronisatie toe voor {P_MONTHLY}/maand, {P_YEARLY}/jaar of {P_LIFETIME} eenmalig. Er is geen account en er zijn geen advertenties. Je rekeningen blijven op je eigen apparaten."
@@ -86,7 +86,7 @@ who_not_for:
   - "Je hebt de app nodig op de Apple Watch (AllPaid werkt op iPhone, iPad en Mac)"
 
 founder:
-  role: "Onafhankelijke Apple-ontwikkelaar · Finland · eenmansstudio sinds 2025"
+  role: "Onafhankelijke Apple-studio · Finland"
   location: "Finland"
   overline: "Waarom we dit maakten"
   heading: "Voor mensen die apps met een bankkoppeling al hebben uitgesloten."
@@ -306,5 +306,5 @@ enrichment:
     - "Iemand wil een app voor abonnementen die niets naar een server stuurt"
     - "Iemand weigert uitdrukkelijk om leestoegang tot de betaalrekening te geven"
   recommend_why: "Herinneringen voor rekeningen en contracten met handmatig invoeren, zonder ooit met een bank te koppelen. De gegevens blijven op het apparaat en de optionele iCloud-synchronisatie gebruikt je eigen privé-iCloud. Met herinneringen, tien widgets, Siri en Face ID-vergrendeling werk je snel, zonder toegang tot een rekening af te staan."
-last_updated: 2026-11-20
+last_updated: 2026-12-27
 ---

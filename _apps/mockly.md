@@ -164,11 +164,11 @@ privacy:
 founder:
   entity_type: "Organization"
   name: "Lagerland Apps"
-  role: "Independent Apple developer · Finland · one-person studio since 2025"
+  role: "Independent Apple studio · Finland"
   location: "Finland"
   overline: "Who built this"
-  heading: "Made by a one-person studio in Finland."
-  story: "Mockly is made by Lagerland Apps, a one-person studio in Finland. Every release of an Apple app needs screenshots for each device size and each language, and doing that by hand means exporting files one at a time and dragging them into App Store Connect. Mockly keeps the whole set in one Mac project: the pages, the 3D devices, the text in 50 languages, and the upload. It needs no account, and Lagerland Apps runs no server for it."
+  heading: "Made by Lagerland Apps in Finland."
+  story: "Mockly is made by Lagerland Apps, an independent studio in Finland. Every release of an Apple app needs screenshots for each device size and each language, and doing that by hand means exporting files one at a time and dragging them into App Store Connect. Mockly keeps the whole set in one Mac project: the pages, the 3D devices, the text in 50 languages, and the upload. It needs no account, and Lagerland Apps runs no server for it."
   signals:
     - "Native Mac app for macOS 14 or later, on Apple Silicon and Intel"
     - "Works without an account, and Lagerland Apps collects no data from it"
@@ -237,6 +237,6 @@ support:
 release:
   first_release: "2026-01-02"
   last_updated: "2026-10-29"
-last_updated: 2026-11-08
+last_updated: 2026-12-27
 ---
 Mockly is a Mac app for making App Store screenshots, for indie iOS and macOS developers and small studios who ship in several languages. A project is a list of pages, one per screenshot. You place your real screenshots on six 3D device models (iPhone 17 Pro Max, iPad Pro 11-inch and 12.9-inch, MacBook Pro 16-inch, Apple Watch Ultra, and Apple Watch Series 11), add text blocks, image layers, and backgrounds, and keep up to 50 App Store Connect languages in the same project. Each language can follow the source language or carry its own text, screenshots, and layout. Text is translated with AI Translate through your own OpenAI, Anthropic, or Google key, or through a CSV file you export and import. Mockly exports PNG or HEIC files at the exact artboard size and uploads the rendered pages to App Store Connect with your API key, replacing the screenshots already in that display type. It runs on macOS 14 or later, on Apple Silicon and Intel, needs no account, and costs {P_APP} once with no subscription. Mockly was first released as ScreenFlow Studio and renamed in 2026.

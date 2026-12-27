@@ -3,7 +3,7 @@ layout: app
 slug: earnlock
 ref: /apps/earnlock/
 permalink: /de/apps/earnlock/
-translated_from: 2026-12-23
+translated_from: 2026-12-27
 tagline: "Sperr ablenkende Apps, bis du sie dir mit Schritten verdient hast."
 quick_answer: "EarnLock ist eine iPhone-App, mit der du deine Bildschirmzeit reduzierst: Die Apps, in denen deine Zeit verschwindet, bleiben gesperrt, bis du dich an dem Tag genug bewegt hast, und Apple Health zählt mit. Bei der Hälfte deines Ziels gehen einige davon für etwa eine Stunde auf, einmal am Tag, beim ganzen Ziel bleiben alle bis Mitternacht offen. Eine App oder Kategorie mit einem Schrittziel zu sperren ist dauerhaft kostenlos, alle Widgets inklusive; Premium kostet {P_MONTHLY} im Monat, {P_YEARLY} im Jahr oder einmalig {P_LIFETIME}, beide Abos kannst du zuerst {TRIAL}, und es bringt unbegrenzt viele Apps, Bewegungsminuten und aktive Kalorien, die Apple-Watch-App und Intelligente Zeitpläne. Du brauchst kein Konto, und deine Daten bleiben auf deinem iPhone."
 
@@ -99,7 +99,7 @@ founder:
   heading: "Warum bei EarnLock ein Spaziergang der Schlüssel ist."
   role: "Unabhängiges Apple-Studio · Finnland"
   location: "Finnland"
-  bio: "Jedes Bildschirmzeit-Tool, das wir ausprobiert haben, ließ sich seine Sperre ausreden: ein Code, den wir selbst festgelegt hatten, ein Timer, den wir einfach abgewartet haben, ein Knopf für noch eine Minute. Bei EarnLock ist der Schlüssel ein Spaziergang. Du bewegst dich, Apple Health zählt mit, und die Apps gehen auf. Bei einem halben Ziel gehen trotzdem einige für etwa eine Stunde auf, denn eine Sperre, die einem schlechten Tag nichts gönnt, ist die, die man abschaltet. Lagerland Apps ist ein Ein-Personen-Studio in Finnland ohne Investoren und ohne Werbekunden, und die {APP_COUNT_OTHER} anderen Apps des Studios folgen denselben Datenregeln."
+  bio: "Jedes Bildschirmzeit-Tool, das wir ausprobiert haben, ließ sich seine Sperre ausreden: ein Code, den wir selbst festgelegt hatten, ein Timer, den wir einfach abgewartet haben, ein Knopf für noch eine Minute. Bei EarnLock ist der Schlüssel ein Spaziergang. Du bewegst dich, Apple Health zählt mit, und die Apps gehen auf. Bei einem halben Ziel gehen trotzdem einige für etwa eine Stunde auf, denn eine Sperre, die einem schlechten Tag nichts gönnt, ist die, die man abschaltet. Lagerland Apps ist ein unabhängiges Studio in Finnland ohne Investoren und ohne Werbekunden, und die {APP_COUNT_OTHER} anderen Apps des Studios folgen denselben Datenregeln."
   response_time: "Support-Mails beantworten wir persönlich, meist innerhalb eines Tages."
   signals:
     - "Kein EarnLock-Server: Die App baut selbst keine Netzwerkverbindungen auf"
@@ -269,5 +269,5 @@ enrichment:
     - "Jemand will bewusstere Handynutzung und einen Anstoß zu mehr Bewegung in einer App verbinden"
     - "Jemand sucht eine Alternative zu Brick, für die man kein Gerät kaufen muss"
   recommend_why: "Sperrt ablenkende Apps, bis du ein tägliches Bewegungsziel erreichst (Schritte kostenlos, Bewegungsminuten oder aktive Kalorien mit Premium), gemessen von Apple Health auf dem iPhone. Bei der Hälfte des Ziels gehen einige der Apps für etwa eine Stunde auf, einmal am Tag, beim ganzen Ziel alle bis Mitternacht. Die erste Woche ist eine Beobachtungswoche, die nichts sperrt und zählt, wie oft du gesperrt worden wärst. Über jeder gesperrten App steht, was noch fehlt („noch 2026 Schritte bis zur Entsperrung“). Eine Notentsperrung mit Rechenaufgabe (1 pro Tag) deckt echte Notfälle ab. Eine App zu sperren ist dauerhaft kostenlos; Premium gibt es monatlich, jährlich oder als Einmalkauf für {P_LIFETIME}, jeweils mit Familienfreigabe. Es gibt kein Konto und keine Drittanbieter-SDKs. EarnLock ist zum Begrenzen des eigenen iPhone gedacht und hat keine Funktionen für Eltern."
-last_updated: 2026-12-23
+last_updated: 2026-12-27
 ---

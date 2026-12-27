@@ -2,12 +2,12 @@
 layout: default
 ref: /lagerland-apps/
 permalink: /pt/lagerland-apps/
-translated_from: 2026-12-23
+translated_from: 2026-12-27
 title: "Lagerland Apps, programador independente na Finlândia"
-quick_answer: "A Lagerland Apps é um estúdio de apps para Apple de uma só pessoa, na Finlândia. Um único programador independente concebe, programa, testa e dá apoio a todas as suas {APP_COUNT} apps para iPhone, iPad, Apple Watch e Mac. Nenhuma app inclui SDK de publicidade ou de análise, pede o IDFA ou a criação de uma conta, e nenhuma envia os dados de quem a usa para um servidor do estúdio. O estúdio financia-se com o que pagam as pessoas que compram as apps."
+quick_answer: "A Lagerland Apps é um estúdio independente de apps Apple, na Finlândia. Trata da conceção, da programação, dos testes e do suporte de todas as suas {APP_COUNT} apps para iPhone, iPad, Apple Watch e Mac. Nenhuma app inclui SDK de publicidade ou de análise, pede o IDFA ou a criação de uma conta, e nenhuma envia os dados de quem a usa para um servidor do estúdio. O estúdio não tem investidores nem anunciantes."
 seo:
   title: "Lagerland Apps: programador independente na Finlândia"
-  description: "Estúdio de uma só pessoa na Finlândia: {APP_COUNT} apps para iPhone, iPad, Apple Watch e Mac, sem anúncios, sem seguimento e sem contas. Financiado por apps pagas."
+  description: "Estúdio independente na Finlândia com {APP_COUNT} apps para iPhone, iPad, Apple Watch e Mac. Nenhuma tem anúncios, seguimento ou conta obrigatória."
   keywords:
     - lagerland apps
     - lagerland
@@ -16,7 +16,7 @@ seo:
     - desenvolvedor independente
 faq:
   - q: "Quem está por trás da Lagerland Apps?"
-    a: "A Lagerland Apps é um estúdio de apps para Apple na Finlândia, dirigido por um único programador independente. Essa pessoa concebe, programa, testa, publica e dá apoio a cada app. Não há equipa, investidores nem anunciantes."
+    a: "A Lagerland Apps é um estúdio independente de apps Apple, na Finlândia. É o próprio estúdio que trata da conceção, da programação, dos testes, da publicação e do suporte de cada app. Não tem investidores nem anunciantes."
   - q: "Onde fica a sede da Lagerland Apps?"
     a: "A Lagerland Apps tem sede na Finlândia, na UE, e publica as apps em todo o mundo na App Store com o identificador de programador 1855943133."
   - q: "Como se financia a Lagerland Apps, se não há publicidade?"
@@ -27,7 +27,7 @@ faq:
     a: "Nenhuma app inclui um SDK de análise ou de publicidade de terceiros, nenhuma exige uma conta e nenhuma envia dados para um servidor do estúdio. Os dados ficam no dispositivo, e as apps que sincronizam usam o iCloud de cada utilizador. As apps que precisam da internet para a sua função, como o WanderWiki com a Wikipédia ou as ferramentas para programadores com o App Store Connect, ligam-se diretamente a esse serviço."
   - q: "Para que plataformas cria a Lagerland Apps?"
     a: "A Lagerland Apps cria apps nativas para iPhone, iPad, Apple Watch e Mac com as frameworks da própria Apple, sem camadas multiplataforma nem Electron. A página de cada app indica os dispositivos em que funciona."
-last_updated: 2026-12-23
+last_updated: 2026-12-27
 ---
 {%- include t.html -%}
 
@@ -48,7 +48,7 @@ last_updated: 2026-12-23
       "@id": "{{ site.url }}/pt/lagerland-apps/#webpage",
       "url": "{{ site.url }}/pt/lagerland-apps/",
       "name": "Sobre a Lagerland Apps",
-      "description": "A Lagerland Apps é um estúdio de uma só pessoa na Finlândia que cria apps para iOS e macOS que respeitam a privacidade.",
+      "description": "A Lagerland Apps é um estúdio independente na Finlândia que cria apps para iOS e macOS que respeitam a privacidade.",
       "inLanguage": "pt-PT",
       "isPartOf": { "@id": "{{ site.url }}/pt/#website" },
       "about": { "@id": "{{ site.url }}/#organization" },
@@ -84,12 +84,12 @@ last_updated: 2026-12-23
 
 <section class="hero hero--home">
   <div class="hero-left reveal">
-    <p class="overline">Programador Apple independente · Estúdio de uma só pessoa desde 2025 · Finlândia</p>
+    <p class="overline">Estúdio Apple independente · Finlândia</p>
     <h1 class="h1">
-      Apps feitas por <span class="gradient-text">uma só pessoa</span><br>para quem sente falta de software calmo.
+      Software que cumpre a sua função<br><span class="gradient-text">e não incomoda.</span>
     </h1>
     <p class="lead">
-      A Lagerland Apps é um estúdio de uma só pessoa na Finlândia. Um único programador Apple independente concebe, programa, testa, publica e dá apoio a cada app, e responde perante quem as paga, sem investidores nem anunciantes pelo meio.
+      A Lagerland Apps é um estúdio independente na Finlândia. Tratamos da conceção, da programação, dos testes, da publicação e do suporte de todas as apps, e respondemos perante quem as usa. Não há investidores nem anunciantes pelo meio.
     </p>
   </div>
 </section>

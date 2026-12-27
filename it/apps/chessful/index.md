@@ -3,7 +3,7 @@ layout: app
 slug: chessful
 ref: /apps/chessful/
 permalink: /it/apps/chessful/
-translated_from: 2026-12-23
+translated_from: 2026-12-27
 tagline: "Scacchi che spiegano i tuoi errori e poi ti allenano proprio su quelli."
 og_tagline: "Scacchi che spiegano i tuoi errori."
 quick_answer: "Chessful è un’app di scacchi per allenarti e analizzare le tue partite su iPhone, iPad e Mac: Stockfish controlla ogni mossa sul dispositivo, ogni errore è spiegato in parole semplici, adatte al tuo livello, e i tuoi errori diventano i puzzle del tuo allenamento quotidiano. Va bene sia a chi comincia sia a chi sta migliorando, con 156 lezioni gratuite, 15.000 puzzle in 53 temi, 96 finali, 40 avversari da 400 a 2400 Elo e l’importazione delle tue partite di Chess.com o Lichess tramite nome utente o file PGN. È gratis con limiti giornalieri (2 analisi, 3 puzzle e 2 suggerimenti del coach al giorno); Pro costa {P_MONTHLY}/mese o {P_YEARLY}/anno, entrambi con {TRIAL}, oppure {P_LIFETIME} a vita. Le partite si sincronizzano tra i tuoi dispositivi tramite il tuo iCloud. Non serve alcun account e l’app non ha pubblicità, analisi d’uso né tracciamento."
@@ -88,7 +88,7 @@ who_not_for:
   - "Vuoi un corso seguito da un campione famoso (Magnus Trainer è costruito su questo; Chessful no)"
 
 founder:
-  role: "Sviluppatore Apple indipendente · Finlandia · studio di una sola persona dal 2025"
+  role: "Studio indipendente di app Apple · Finlandia"
   location: "Finlandia"
   overline: "Perché l’abbiamo creata"
   heading: "Per chi vuole i propri errori spiegati a parole."
@@ -281,7 +281,7 @@ enrichment:
   pricing_tiers:
     - "Gratis: le 156 lezioni e le spiegazioni degli errori, 2 analisi, 3 puzzle e 2 suggerimenti del coach al giorno, i primi 10 avversari, l’importazione delle partite tramite nome utente o in PGN, la sincronizzazione con iCloud"
     - "Pro: analisi, puzzle e suggerimenti senza limiti, tutti i 40 avversari, tutti i 96 finali, repertorio di aperture completo con esercizi, confronto settimanale e trend delle debolezze ({P_MONTHLY}/mese o {P_YEARLY}/anno, entrambi con prova gratuita, oppure {P_LIFETIME} a vita)"
-last_updated: 2026-12-23
+last_updated: 2026-12-27
 ---
 {%- include t.html -%}
 Chessful è un’[app di scacchi per allenarti e analizzare le tue partite su iPhone, iPad e Mac](#features), pensata per chi perde sempre allo stesso modo senza capire perché. Quando una partita finisce, Stockfish controlla ogni mossa sul tuo dispositivo. Ogni errore riceve una scheda: cosa hai giocato, qual era la mossa migliore, una breve spiegazione adatta al tuo livello e la linea che punisce la tua mossa. Questi errori diventano poi i puzzle del [tuo allenamento quotidiano](#how-it-works), e il ripasso a intervalli riporta quelli che sbagli finché non li risolvi.

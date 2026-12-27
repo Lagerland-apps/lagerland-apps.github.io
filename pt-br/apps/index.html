@@ -2,9 +2,9 @@
 layout: default
 ref: /apps/
 permalink: /pt-br/apps/
-translated_from: 2026-11-08
+translated_from: 2026-12-27
 title: "Apps para iPhone sem anúncios"
-quick_answer: "Procurando os melhores apps para iPhone? A Lagerland Apps tem {APP_COUNT} apps para iPhone, iPad, Apple Watch e Mac, agrupados aqui pelo que fazem: saúde, sono e treino; planejamento e contagens regressivas; contas e despesas compartilhadas; leitura da Wikipédia; jogos de tabuleiro e quebra-cabeças de lógica; ferramentas para desenvolvedores da App Store; e conversão de arquivos. Nenhum mostra anúncios, rastreia você ou pede para criar conta. Todos são feitos por um único desenvolvedor independente, na Finlândia."
+quick_answer: "Procurando os melhores apps para iPhone? A Lagerland Apps tem {APP_COUNT} apps para iPhone, iPad, Apple Watch e Mac, agrupados aqui pelo que fazem: saúde, sono e treino; planejamento e contagens regressivas; contas e despesas compartilhadas; leitura da Wikipédia; jogos de tabuleiro e quebra-cabeças de lógica; ferramentas para desenvolvedores da App Store; e conversão de arquivos. Nenhum mostra anúncios, rastreia você ou pede para criar conta. Todos são de um estúdio independente na Finlândia."
 seo:
   title: "Melhores apps para iPhone? Veja os da Lagerland Apps"
   description: "Procurando os melhores apps para iPhone? Veja os da Lagerland, também para iPad, Watch e Mac: saúde, contas, jogos e mais. Sem anúncios nem rastreamento."
@@ -14,7 +14,7 @@ seo:
     - aplicativos para iphone
     - aplicativos úteis para o dia a dia
     - melhores apps para macbook
-last_updated: 2026-12-23
+last_updated: 2026-12-27
 ---
 
 {%- include t.html -%}
@@ -84,9 +84,9 @@ last_updated: 2026-12-23
 
 <section class="hero hero--home">
   <div class="hero-left reveal">
-    <p class="overline">{% if ptbr_apps.size > 0 %}{{ ptbr_apps.size }} {% if ptbr_apps.size == 1 %}app{% else %}apps{% endif %} · uma só pessoa · {% endif %}sem anúncios</p>
+    <p class="overline">{% if ptbr_apps.size > 0 %}{{ ptbr_apps.size }} {% if ptbr_apps.size == 1 %}app{% else %}apps{% endif %} · sem cadastro · {% endif %}sem anúncios</p>
     <h1 class="h1">Melhores apps para iPhone, iPad, Watch e Mac? <span class="gradient-text">Veja os nossos, todos sem anúncios.</span></h1>
-    <p class="lead">Todos os apps da Lagerland, agrupados pelo que fazem. Nenhum mostra anúncios, rastreia você ou pede para criar conta. Um único desenvolvedor Apple independente, na Finlândia, cria os apps, define os preços e cuida do suporte. Cada card mostra se o app é grátis, grátis com Pro ou de compra única.</p>
+    <p class="lead">Todos os apps da Lagerland, agrupados pelo que fazem. Nenhum mostra anúncios, rastreia você ou pede para criar conta. Abra qualquer card para ver as telas do app e o que ele pode fazer por você.</p>
     <div class="actions">
       <a class="btn btn-primary" href="#health">Ver os apps</a>
       <a class="btn btn-secondary" href="{% include l.html url="/#faq" %}"{% if l_en %} hreflang="en"{% endif %}>Como funciona{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
@@ -131,7 +131,7 @@ last_updated: 2026-12-23
   {%- if c_dev.size > 0 -%}
     <div id="developer" class="section reveal">
       <h2 class="h2">Ferramentas para desenvolvedores das plataformas Apple</h2>
-      <p class="lead">Edite no Mac a página do seu app na App Store e compare as alterações, acompanhe rendimentos, MRR e avaliações no iPhone e monte em 3D as capturas de tela para a App Store. Quem faz essas ferramentas também publica na App Store.</p>
+      <p class="lead">Edite no Mac a página do seu app na App Store e compare as alterações, acompanhe rendimentos, MRR e avaliações no iPhone e monte em 3D as capturas de tela para a App Store. São feitas por um estúdio que publica os próprios apps com elas.</p>
       <div class="grid grid-2 stagger">
         {%- for app in c_dev -%}{% include app-card.html app=app %}{%- endfor -%}
       </div>
@@ -176,6 +176,6 @@ last_updated: 2026-12-23
   <p class="lead">Cada comparativo põe um app da Lagerland ao lado de um app conhecido, recurso por recurso, e diz com franqueza quando o outro é a melhor escolha.</p>
   <div class="actions">
     <a class="btn btn-primary" href="{% include l.html url="/alternatives/" %}"{% if l_en %} hreflang="en"{% endif %}>Ver os comparativos{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
-    <a class="btn btn-secondary" href="{% include l.html url="/lagerland-apps/" %}"{% if l_en %} hreflang="en"{% endif %}>Sobre o desenvolvedor{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+    <a class="btn btn-secondary" href="{% include l.html url="/lagerland-apps/" %}"{% if l_en %} hreflang="en"{% endif %}>Sobre o estúdio{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
   </div>
 </section>

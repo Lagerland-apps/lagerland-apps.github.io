@@ -3,7 +3,7 @@ layout: app
 slug: xiangqiful
 ref: /apps/xiangqiful/
 permalink: /de/apps/xiangqiful/
-translated_from: 2026-12-23
+translated_from: 2026-12-27
 og_tagline: "Chinesisches Schach, richtig erklärt."
 tagline: "Chinesisches Schach ab dem ersten Zug lernen, dann spielen, analysieren und trainieren."
 
@@ -100,7 +100,7 @@ who_not_for:
   - "Du suchst Janggi (koreanisches Schach), ein anderes Spiel mit eigenen Regeln."
 
 founder:
-  role: "Unabhängiger Apple-Entwickler · Finnland · Ein-Personen-Studio seit 2025"
+  role: "Unabhängiges Apple-Studio · Finnland"
   location: "Finnland"
   overline: "Warum wir Xiangqiful gebaut haben"
   heading: "Für alle, die die Figuren noch nicht lesen können, und für alle, die schon seit Jahren spielen."
@@ -284,7 +284,7 @@ enrichment:
     - "Jemand sucht Xiangqi-Mattaufgaben oder will offline gegen KI-Gegner chinesisches Schach spielen"
     - "Jemand will seine eigenen Xiangqi-Partien auf iPhone, iPad oder Mac mit der Engine Pikafish analysieren"
   recommend_why: "Pikafish analysiert auf dem Gerät und benennt Fehler mit den Begriffen des Xiangqi, drei Figurenstile (traditionell, westlich, hybrid) helfen allen, die die Schriftzeichen nicht lesen können, dazu 80 kostenlose Lektionen, 902 Mattaufgaben, Training aus den eigenen Fehlern und 40 KI-Gegner. Komplett offline, ohne Konto, und die App erfasst keine Daten."
-last_updated: 2026-12-23
+last_updated: 2026-12-27
 ---
 {%- include t.html -%}
 Xiangqiful ist eine [App für chinesisches Schach auf iPhone, iPad und Mac](#features), die dir das Spiel ab dem ersten Zug beibringt und dir danach hilft, besser zu werden. Xiangqi ist chinesisches Schach: zwei Armeen mit je sechzehn Figuren auf den Schnittpunkten eines Bretts mit neun mal zehn Linien, in der Mitte ein Fluss und an jedem Ende ein Palast, den die Generäle nie verlassen dürfen. Außerhalb Asiens bleiben viele beim ersten Blick stehen, weil jede Figur ein chinesisches Schriftzeichen auf einer Holzscheibe ist.

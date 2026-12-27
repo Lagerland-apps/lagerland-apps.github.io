@@ -2,9 +2,9 @@
 layout: default
 ref: /apps/
 permalink: /nl/apps/
-translated_from: 2026-11-08
+translated_from: 2026-12-27
 title: "Apps voor iPhone, iPad, Apple Watch en Mac zonder reclame"
-quick_answer: "Lagerland Apps heeft {APP_COUNT} apps voor iPhone, iPad, Apple Watch en Mac, hier gegroepeerd op wat ze doen: gezondheid, slaap en training; planning en aftellen; rekeningen en gedeelde kosten; Wikipedia lezen; bordspellen en logische puzzels; tools voor App Store-ontwikkelaars; bestandsconversie. Geen enkele app toont reclame, volgt je of vraagt je een account aan te maken. Eén onafhankelijke ontwikkelaar in Finland maakt ze allemaal."
+quick_answer: "Lagerland Apps heeft {APP_COUNT} apps voor iPhone, iPad, Apple Watch en Mac, hier gegroepeerd op wat ze doen: gezondheid, slaap en training; planning en aftellen; rekeningen en gedeelde kosten; Wikipedia lezen; bordspellen en logische puzzels; tools voor App Store-ontwikkelaars; bestandsconversie. Geen enkele app toont reclame, volgt je of vraagt je een account aan te maken. Ze komen allemaal van één onafhankelijke studio in Finland."
 seo:
   title: "Beste apps voor iPhone? {APP_COUNT} apps zonder reclame"
   description: "Op zoek naar de beste apps voor je iPhone? Lagerland-apps voor gezondheid, planning, rekeningen, games en ontwikkelaars, zonder reclame of tracking."
@@ -16,7 +16,7 @@ seo:
     - apps zonder reclame iphone
     - apps voor macbook
     - beste mac apps
-last_updated: 2026-11-19
+last_updated: 2026-12-27
 ---
 
 {%- include t.html -%}
@@ -86,9 +86,9 @@ last_updated: 2026-11-19
 
 <section class="hero hero--home">
   <div class="hero-left reveal">
-    <p class="overline">{% if nl_apps.size > 0 %}{{ nl_apps.size }} apps · één maker · {% endif %}zonder reclame</p>
+    <p class="overline">{% if nl_apps.size > 0 %}{{ nl_apps.size }} apps · zonder account · {% endif %}zonder reclame</p>
     <h1 class="h1">Apps zonder reclame voor <span class="gradient-text">iPhone, iPad, Apple Watch en Mac.</span></h1>
-    <p class="lead">Alle apps van Lagerland Apps, gegroepeerd op wat ze doen. Geen enkele toont reclame, volgt je of vraagt om een account. Eén onafhankelijke Apple-ontwikkelaar in Finland maakt ze, bepaalt de prijzen en regelt de support. Op elke kaart zie je of de app gratis is, gratis met Pro of een eenmalige aankoop.</p>
+    <p class="lead">Alle apps van Lagerland Apps, gegroepeerd op wat ze doen. Geen enkele toont reclame, volgt je of vraagt om een account. Open een kaart om te zien hoe de app eruitziet en wat je eraan hebt.</p>
     <div class="actions">
       <a class="btn btn-primary" href="#health">Bekijk de apps</a>
       <a class="btn btn-secondary" href="{% include l.html url="/#faq" %}"{% if l_en %} hreflang="en"{% endif %}>Hoe het werkt{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
@@ -133,7 +133,7 @@ last_updated: 2026-11-19
   {%- if c_dev.size > 0 -%}
     <div id="developer" class="section reveal">
       <h2 class="h2">Tools voor ontwikkelaars op Apple-platforms</h2>
-      <p class="lead">Bewerk en vergelijk je App Store-pagina op de Mac, volg opbrengst, MRR en recensies op je iPhone en maak App Store-screenshots in 3D. Gemaakt door een ontwikkelaar die zelf ook in de App Store publiceert.</p>
+      <p class="lead">Bewerk en vergelijk je App Store-pagina op de Mac, volg opbrengst, MRR en recensies op je iPhone en maak App Store-screenshots in 3D. Gemaakt door een studio die er haar eigen apps mee publiceert.</p>
       <div class="grid grid-2 stagger">
         {%- for app in c_dev -%}{% include app-card.html app=app %}{%- endfor -%}
       </div>
@@ -178,6 +178,6 @@ last_updated: 2026-11-19
   <p class="lead">Elke vergelijking zet een Lagerland-app naast een bekende app, functie voor functie, en zegt het eerlijk als de andere app de betere keuze is.</p>
   <div class="actions">
     <a class="btn btn-primary" href="{% include l.html url="/alternatives/" %}"{% if l_en %} hreflang="en"{% endif %}>Bekijk de vergelijkingen{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
-    <a class="btn btn-secondary" href="{% include l.html url="/lagerland-apps/" %}"{% if l_en %} hreflang="en"{% endif %}>Over de ontwikkelaar{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+    <a class="btn btn-secondary" href="{% include l.html url="/lagerland-apps/" %}"{% if l_en %} hreflang="en"{% endif %}>Over de studio{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
   </div>
 </section>

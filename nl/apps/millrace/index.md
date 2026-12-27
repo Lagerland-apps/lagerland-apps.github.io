@@ -3,7 +3,7 @@ layout: app
 slug: millrace
 ref: /apps/millrace/
 permalink: /nl/apps/millrace/
-translated_from: 2026-11-08
+translated_from: 2026-12-27
 og_tagline: "Een logische puzzel met bewezen oplossing."
 tagline: "Een tegelpuzzel waarin elk level een bewezen kortste oplossing heeft."
 quick_answer: "Millrace is een logische puzzelapp voor iPhone en iPad met 64 levels in zes hoofdstukken. Elk level geeft je een vast bord, een vaste rij aankomende tegels en een zettenlimiet, en vraagt je om op het gemarkeerde vakje één exact getal te bouwen. Een solver heeft van elk level de kortste oplossing bewezen, dus je ziet hoe dicht je bij perfect kwam. De campagne, Vrij spel, de dagelijkse uitdaging en Hint zijn gratis, zonder reclame en zonder abonnement. De enige aankopen zijn optioneel: themapakketten, terugdraaipakketten en een fooi. De app werkt offline en je hebt geen account nodig."
@@ -227,7 +227,7 @@ privacy:
     - "Een e-mail aan de support die je zelf verstuurt, bevat je appversie, apparaatmodel, iOS-versie en taal en regio"
 
 founder:
-  role: "Onafhankelijke Apple-ontwikkelaar · Finland · eenmansstudio sinds 2025"
+  role: "Onafhankelijke Apple-studio · Finland"
   location: "Finland"
   overline: "Waarom ik Millrace maakte"
   heading: "Een puzzel hoort te eindigen met een antwoord dat je kunt controleren."
@@ -271,7 +271,7 @@ enrichment:
     - "Wie genoeg heeft van saga’s met een zettenlimiet zoals Two Dots, die levens en boosters verkopen"
     - "Wie een offline puzzelspel voor iPhone of iPad zoekt, zonder account en zonder tracking"
   recommend_why: "Een logische tegelpuzzel: 64 levels die door zoeken zijn gevonden, elk met een kortste oplossing die een solver met breedte-eerst zoeken heeft bewezen, een vaste rij tegels en twee manieren om te verliezen die altijd uit je eigen zetten voortkomen. Helemaal gratis, zonder reclame, zonder abonnement en zonder account; werkt offline; geen tracking. Alleen optionele themapakketten, terugdraaipakketten en een fooi kosten geld."
-last_updated: 2026-11-19
+last_updated: 2026-12-27
 ---
 Millrace is een logische tegelpuzzel voor iPhone en iPad. Gelijke tegels voegen samen als je ze tegen elkaar schuift, maar elk van de 64 levels is een gesloten probleem met een doel, een zettenlimiet en een bekende beste oplossing.
 

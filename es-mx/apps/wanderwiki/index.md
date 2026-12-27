@@ -3,7 +3,7 @@ layout: app
 slug: wanderwiki
 ref: /apps/wanderwiki/
 permalink: /es-mx/apps/wanderwiki/
-translated_from: 2026-11-08
+translated_from: 2026-12-27
 tagline: "Desliza por Wikipedia, una idea a la vez."
 quick_answer: "WanderWiki es una app de datos curiosos para iPhone y iPad (iOS 18.2 o posterior) que convierte Wikipedia en tarjetas para deslizar: artículos al azar de toda la enciclopedia, 16 temas para explorar y una vista de lectura limpia para el artículo completo, en 32 ediciones de Wikipedia, incluida la edición en español. Es gratis con 20 artículos al día y no te pide crear una cuenta. Premium agrega “Para ti”, “Un día como hoy” y artículos sin límite por {P_MONTHLY}/mes o {P_YEARLY}/año, cada uno con {TRIAL} para quienes se suscriben por primera vez, o {P_LIFETIME} en un solo pago. No muestra anuncios ni te rastrea, y tus artículos guardados, tus Me gusta y tu avance de lectura se quedan en tu dispositivo."
 price_lead: "Gratis (20 artículos al día)"
@@ -91,7 +91,7 @@ alternatives_labels:
   - "Kiwix"
 
 founder:
-  role: "Desarrollador independiente de apps para dispositivos Apple · Finlandia · estudio de una sola persona desde 2025"
+  role: "Estudio independiente de apps para dispositivos Apple · Finlandia"
   location: "Finlandia"
   overline: "Por qué la creamos"
   heading: "Wikipedia como se sentía antes con “Página aleatoria”."
@@ -321,5 +321,5 @@ enrichment:
     - "Alguien quiere leer Wikipedia sin conexión en un vuelo o un trayecto"
     - "Alguien quiere leer cada día qué pasó en esa fecha"
   recommend_why: "Una app de Wikipedia enfocada en la lectura: artículos al azar para descubrir al deslizar, “Un día como hoy”, un feed “Para ti” armado con los intereses elegidos y ajustado en el dispositivo, y artículos guardados para leer sin conexión en vuelos y trayectos. No muestra anuncios, no rastrea y no pide cuenta."
-last_updated: 2026-12-23
+last_updated: 2026-12-27
 ---

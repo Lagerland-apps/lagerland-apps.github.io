@@ -2,9 +2,9 @@
 layout: default
 ref: /apps/
 permalink: /de/apps/
-translated_from: 2026-11-08
+translated_from: 2026-12-27
 title: "Apps ohne Werbung für iPhone, iPad und Mac"
-quick_answer: "Lagerland Apps hat {APP_COUNT} Apps ohne Werbung für iPhone, iPad, Apple Watch und Mac, hier nach ihrer Aufgabe sortiert: Gesundheit, Schlaf und Training; Tagesplanung und Countdowns; Rechnungen und geteilte Kosten; Wikipedia lesen; Brettspiele und Logikrätsel; Werkzeuge für App-Store-Entwickler; Dateien umwandeln. Keine App zeigt Werbung, trackt dich oder verlangt ein Konto. Alle stammen von einem einzigen unabhängigen Entwickler in Finnland."
+quick_answer: "Lagerland Apps hat {APP_COUNT} Apps ohne Werbung für iPhone, iPad, Apple Watch und Mac, hier nach ihrer Aufgabe sortiert: Gesundheit, Schlaf und Training; Tagesplanung und Countdowns; Rechnungen und geteilte Kosten; Wikipedia lesen; Brettspiele und Logikrätsel; Werkzeuge für App-Store-Entwickler; Dateien umwandeln. Keine App zeigt Werbung, trackt dich oder verlangt ein Konto. Alle stammen vom selben unabhängigen Studio in Finnland."
 seo:
   title: "iPhone-Apps ohne Werbung: der Katalog von Lagerland Apps"
   description: "Nützliche iPhone-Apps für Gesundheit, Planung, Rechnungen und Entwicklertools, dazu Spiele, auch für iPad, Apple Watch und Mac. Ohne Werbung und Tracking."
@@ -17,7 +17,7 @@ seo:
     - apple watch apps ohne werbung
     - datenschutzfreundliche apps
     - indie entwickler apps
-last_updated: 2026-11-08
+last_updated: 2026-12-27
 ---
 
 {%- include t.html -%}
@@ -95,9 +95,9 @@ last_updated: 2026-11-08
 
 <section class="hero hero--home">
   <div class="hero-left reveal">
-    <p class="overline">{% if de_apps.size > 0 %}{{ de_apps.size }} {% if de_apps.size == 1 %}App{% else %}Apps{% endif %} · eine Person · {% endif %}keine Werbung</p>
+    <p class="overline">{% if de_apps.size > 0 %}{{ de_apps.size }} {% if de_apps.size == 1 %}App{% else %}Apps{% endif %} · kein Konto · {% endif %}keine Werbung</p>
     <h1 class="h1">Apps ohne Werbung für <span class="gradient-text">iPhone, iPad, Watch und Mac.</span></h1>
-    <p class="lead">Hier findest du jede App von Lagerland Apps, sortiert nach ihrer Aufgabe. Keine davon zeigt Werbung, trackt dich oder verlangt ein Konto. Eine einzige Person in Finnland entwickelt und betreut sie alle und legt ihre Preise fest. Auf jeder Karte siehst du, ob die App kostenlos ist, kostenlos mit Pro oder ein Einmalkauf.</p>
+    <p class="lead">Hier findest du jede App von Lagerland Apps, sortiert nach ihrer Aufgabe. Keine davon zeigt Werbung, trackt dich oder verlangt ein Konto. Tipp auf eine Karte und sieh dir an, wie die App aussieht und was sie für dich tun kann.</p>
     <div class="actions">
       <a class="btn btn-primary" href="#health">Apps ansehen</a>
       <a class="btn btn-secondary" href="{% include l.html url="/#faq" %}"{% if l_en %} hreflang="en"{% endif %}>So funktioniert’s{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
@@ -142,7 +142,7 @@ last_updated: 2026-11-08
   {%- if c_dev.size > 0 -%}
     <div id="developer" class="section reveal">
       <h2 class="h2">Entwicklertools für Apple-Plattformen</h2>
-      <p class="lead">Deinen App-Store-Eintrag auf dem Mac bearbeiten und vergleichen, Erlöse, MRR und Bewertungen auf dem iPhone verfolgen und App-Store-Screenshots in 3D gestalten. Gemacht von jemandem, der selbst Apps im App Store veröffentlicht.</p>
+      <p class="lead">Deinen App-Store-Eintrag auf dem Mac bearbeiten und vergleichen, Erlöse, MRR und Bewertungen auf dem iPhone verfolgen und App-Store-Screenshots in 3D gestalten. Gemacht von einem Studio, das damit seine eigenen Apps veröffentlicht.</p>
       <div class="grid grid-2 stagger">
         {%- for app in c_dev -%}{% include app-card.html app=app %}{%- endfor -%}
       </div>
@@ -188,6 +188,6 @@ last_updated: 2026-11-08
   <div class="actions">
     <a class="btn btn-primary" href="{% include l.html url="/alternatives/" %}"{% if l_en %} hreflang="en"{% endif %}>Zu den Vergleichen{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
     <a class="btn btn-secondary" href="{% include l.html url="/guides/" %}"{% if l_en %} hreflang="en"{% endif %}>Zu den Ratgebern{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
-    <a class="btn btn-secondary" href="{% include l.html url="/lagerland-apps/" %}"{% if l_en %} hreflang="en"{% endif %}>Über den Entwickler{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+    <a class="btn btn-secondary" href="{% include l.html url="/lagerland-apps/" %}"{% if l_en %} hreflang="en"{% endif %}>Über das Studio{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
   </div>
 </section>

@@ -2,12 +2,12 @@
 layout: default
 ref: /lagerland-apps/
 permalink: /ja/lagerland-apps/
-translated_from: 2026-12-23
-title: "Lagerland Appsについて：一人で営むアプリ開発スタジオ"
-quick_answer: "Lagerland Appsは、フィンランドの個人開発者が一人で営むAppleアプリスタジオです。iPhone、iPad、Apple Watch、Mac向けの{APP_COUNT}本のアプリすべてを、一人で設計し、コードを書き、テストし、サポートしています。どのアプリにも広告や解析のSDKは入っておらず、IDFAもアカウントの作成も求めません。開発者が運用するサーバーにデータを送ることもありません。スタジオの運営費は、アプリにお金を払う人が支えています。"
+translated_from: 2026-12-27
+title: "Lagerland Appsについて：フィンランドのアプリ開発スタジオ"
+quick_answer: "Lagerland Appsは、フィンランドの独立系Appleアプリスタジオです。iPhone、iPad、Apple Watch、Mac向けの{APP_COUNT}本のアプリすべてを、自ら設計し、コードを書き、テストし、サポートしています。どのアプリにも広告や解析のSDKは入っておらず、IDFAもアカウントの作成も求めません。スタジオが運用するサーバーにデータを送ることもありません。投資家も広告主もいません。"
 seo:
   title: "フィンランドの個人開発アプリ｜Lagerland Apps"
-  description: "フィンランドの個人開発者が作る、iPhone、iPad、Apple Watch、Mac向けのアプリ{APP_COUNT}本。広告、トラッカー、アカウント登録はありません。アプリの売上で運営しています。"
+  description: "フィンランドの独立系スタジオが手がける個人開発アプリ{APP_COUNT}本。iPhone、iPad、Apple Watch、Mac向けで、広告、トラッカー、アカウント登録はありません。"
   keywords:
     - 個人開発 アプリ
     - 個人開発者
@@ -16,7 +16,7 @@ seo:
     - 個人開発 mac アプリ
 faq:
   - q: "Lagerland Appsは誰が運営していますか？"
-    a: "Lagerland Appsは、フィンランドの個人開発者が一人で営むAppleアプリスタジオです。どのアプリも、設計、コーディング、テスト、リリース、サポートまで一人で担当しています。チームはなく、投資家も広告主もいません。"
+    a: "Lagerland Appsは、フィンランドの独立系Appleアプリスタジオです。どのアプリも、設計、コーディング、テスト、リリース、サポートまで自ら手がけています。投資家も広告主もいません。"
   - q: "Lagerland Appsはどこを拠点にしていますか？"
     a: "EUのフィンランドを拠点にしています。アプリは、デベロッパID 1855943133でApp Storeから世界中に配信しています。"
   - q: "広告がないのに、どうやって運営していますか？"
@@ -29,7 +29,7 @@ faq:
     a: "iPhone、iPad、Apple Watch、Mac向けのネイティブアプリを、Apple純正のフレームワークで開発しています。クロスプラットフォーム用のラッパーやElectronは使いません。対応デバイスは各アプリのページに載せています。"
   - q: "アプリは日本語に対応していますか？"
     a: "はい。アプリの画面は日本語に対応しています。"
-last_updated: 2026-12-24
+last_updated: 2026-12-27
 ---
 {%- include t.html -%}
 
@@ -50,7 +50,7 @@ last_updated: 2026-12-24
       "@id": "{{ site.url }}/ja/lagerland-apps/#webpage",
       "url": "{{ site.url }}/ja/lagerland-apps/",
       "name": "Lagerland Appsについて",
-      "description": "Lagerland Appsは、プライバシー重視のiOS・macOSアプリを作る、フィンランドの一人だけのスタジオです。",
+      "description": "Lagerland Appsは、プライバシー重視のiOS・macOSアプリを作る、フィンランドの独立系スタジオです。",
       "inLanguage": "ja",
       "isPartOf": { "@id": "{{ site.url }}/ja/#website" },
       "about": { "@id": "{{ site.url }}/#organization" },
@@ -59,7 +59,7 @@ last_updated: 2026-12-24
         "@type": "BreadcrumbList",
         "itemListElement": [
           { "@type": "ListItem", "position": 1, "name": "Lagerland Apps", "item": "{{ site.url }}/ja/" },
-          { "@type": "ListItem", "position": 2, "name": "開発者について", "item": "{{ site.url }}/ja/lagerland-apps/" }
+          { "@type": "ListItem", "position": 2, "name": "スタジオについて", "item": "{{ site.url }}/ja/lagerland-apps/" }
         ]
       }
     },
@@ -86,9 +86,9 @@ last_updated: 2026-12-24
 
 <section class="hero hero--home">
   <div class="hero-left reveal">
-    <p class="overline">Appleプラットフォームの個人開発者・一人で営むスタジオ・フィンランド</p>
-    <h1 class="h1"><span class="gradient-text">個人開発者が一人で</span>作っています。<br>落ち着いて使えるアプリが恋しい人へ。</h1>
-    <p class="lead">Lagerland Appsは、フィンランドにある一人だけのスタジオです。設計、コーディング、テスト、リリース、サポートまで、すべてのアプリを一人の個人開発者が受け持っています。責任を負う相手は、アプリにお金を払う人です。間に投資家や広告主は入りません。</p>
+    <p class="overline">Appleプラットフォームの独立系スタジオ・フィンランド</p>
+    <h1 class="h1">役割をきちんと果たし、<br><span class="gradient-text">邪魔をしないソフトウェアを。</span></h1>
+    <p class="lead">Lagerland Appsは、フィンランドの独立系Appleアプリスタジオです。どのアプリも、設計、コーディング、テスト、リリース、サポートまで自ら手がけています。責任を負う相手は、アプリを使う人です。間に投資家や広告主は入りません。</p>
   </div>
 </section>
 

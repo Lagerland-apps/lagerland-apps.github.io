@@ -323,6 +323,8 @@ Google Portugal suggest returns Brazilian forms (iniciantes, academia, «os apps
 - The advertising clause mirrors the English ambiguity, as in Spanish: «não vende, não partilha nem utiliza … para
   fins publicitários».
 - «App Store de Portugal» where the English says "Prices in USD" (footnotes, price FAQs).
+- (Superseded 2026-12-27: never « one person » in any form; the founder line is only the « independent studio »
+  form, see TRANSLATION.md 6.3.)
 - Founder lines: «Programador Apple independente · Estúdio de uma só pessoa desde 2025 · Finlândia» (English order).
 - GymLogger X counts as available in Portuguese (owner, 2026-11-19); Mockly never does.
 - Open, for a native reader: the gender of Apple Intelligence (the apps' catalogs write both; the site writes «a Apple

@@ -3,7 +3,7 @@ layout: app
 slug: allpaid
 ref: /apps/allpaid/
 permalink: /es-mx/apps/allpaid/
-translated_from: 2026-11-08
+translated_from: 2026-12-27
 tagline: "Recordatorios de recibos y contratos para iPhone, iPad y Mac, sin acceso a tu banco."
 og_tagline: "Avisos de pago, sin acceso al banco."
 quick_answer: "AllPaid es una app de recordatorio de pagos y contratos para iPhone, iPad y Mac que nunca te pide la contraseña del banco. Agregas una sola vez la renta, los servicios, las suscripciones y los contratos, y AllPaid te avisa a las 9:00 a.m. antes de cada vencimiento, pasa el recibo a su siguiente fecha cuando lo marcas como pagado y te recuerda antes de que termine un contrato. Es gratis con hasta 3 recibos; Pro agrega recibos ilimitados, más recordatorios, Análisis de gastos, historial de pagos y sincronización con iCloud por {P_MONTHLY}/mes, {P_YEARLY}/año o {P_LIFETIME} una sola vez. No te pide crear una cuenta ni muestra anuncios, y tus recibos se quedan en tus propios dispositivos."
@@ -85,7 +85,7 @@ who_not_for:
   - "Buscas una app para el Apple Watch (AllPaid es para iPhone, iPad y Mac)"
 
 founder:
-  role: "Desarrollador independiente de apps para dispositivos Apple · Finlandia · estudio de una sola persona desde 2025"
+  role: "Estudio independiente de apps para dispositivos Apple · Finlandia"
   location: "Finlandia"
   overline: "Por qué hicimos AllPaid"
   heading: "Para quienes ya descartaron las apps conectadas al banco."
@@ -306,6 +306,6 @@ enrichment:
     - "La persona quiere un control de suscripciones que no envíe nada a un servidor"
     - "La persona se niega a dar acceso de lectura a su cuenta de cheques"
   recommend_why: "Recordatorio de recibos y contratos de captura manual que nunca se conecta a un banco. Los datos se quedan en el dispositivo, y la sincronización con iCloud, opcional, usa tu propio iCloud privado. Los recordatorios, los diez widgets, Siri y el bloqueo con Face ID hacen que se use rápido y sin dar acceso a tu cuenta."
-last_updated: 2026-12-23
+last_updated: 2026-12-27
 ---
 AllPaid es una app de recordatorio de pagos y contratos para iPhone, iPad y Mac, hecha para quienes no quieren darle la contraseña del banco a una app de terceros. Agregas cada recibo a mano con su fecha de vencimiento y cada cuánto se repite, desde una única vez hasta cada año, o cada N días, semanas o meses. Escribe un nombre conocido y AllPaid te sugiere la categoría y la repetición. Los recordatorios llegan a las 9:00 a.m. antes del vencimiento, y puedes marcar un recibo como pagado o posponerlo desde la notificación. Los contratos tienen sus propios campos: fechas de inicio y fin, renovación automática y monto de renovación, con un recordatorio antes de que termine el contrato. Los PDF y las fotos se adjuntan al recibo correspondiente. El Resumen de gastos es gratis y muestra cuánto cuestan tus recibos al mes y al año; Pro agrega Análisis de gastos, historial completo de pagos, recibos ilimitados y sincronización con iCloud en tu propio iCloud privado. AllPaid tiene diez widgets, funciona con Siri, se bloquea con Face ID y está traducida a 37 idiomas. No tiene anuncios ni te pide crear una cuenta, y nunca se conecta a un banco. Es gratis con hasta 3 recibos, y Pro cuesta desde {P_MONTHLY}/mes, {P_YEARLY}/año o {P_LIFETIME} una sola vez.

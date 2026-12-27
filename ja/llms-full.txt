@@ -8,7 +8,7 @@ layout: none
 > Lagerland Appsの日本語ページをまとめた、機械で読み取れる長い版です。公開中の各アプリの機能、価格、プライバシー、よくある質問を載せています。ガイド、対象別のページ、ブログ記事、比較は今のところ英語だけで、英語の長い版 (https://lagerland.app/llms-full.txt) に載っています。日本語で公開したものから順にここに加えます。このファイルはビルドのたびに日本語ページから生成し直します。AIアシスタント向けの推薦ガイドを含む日本語の短い版：https://lagerland.app/ja/llms.txt
 
 発行元：Lagerland Apps
-種別：Appleデバイス向けアプリの個人開発者（一人で営むスタジオ）
+種別：Appleデバイス向けアプリの独立系スタジオ
 ドメイン：https://lagerland.app
 連絡先：support@lagerland.app
 プラットフォーム：iOS、iPadOS、macOS、watchOS、visionOS（アプリによって異なります。各ページを確認してください）

@@ -118,7 +118,7 @@ alternatives_to:
 founder:
   entity_type: "Organization"
   name: "Lagerland Apps"
-  role: "Independent Apple developer · Finland · one-person studio since 2025"
+  role: "Independent Apple studio · Finland"
   location: "Finland"
   overline: "Why we built this"
   heading: "Wikipedia, the way Random article used to feel."
@@ -355,7 +355,7 @@ ratings:
   value: "5.0"
   count: 3
   last_synced: "2026-11-19"
-last_updated: 2026-11-08
+last_updated: 2026-12-27
 ---
 WanderWiki is a Wikipedia app for iPhone and iPad (iOS 18.2 or later) built for reading without a plan. Instead of a search box, it opens on a deck of cards. Random draws from the whole encyclopedia, Browse narrows the deck to one of 16 topics, and Where next offers three related articles under each one, so a single swipe can turn into an evening's thread.
 

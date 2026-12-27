@@ -3,7 +3,7 @@ layout: app
 slug: xiangqiful
 ref: /apps/xiangqiful/
 permalink: /fr/apps/xiangqiful/
-translated_from: 2026-12-23
+translated_from: 2026-12-27
 tagline: "Apprenez les échecs chinois dès le premier coup, puis jouez, analysez et entraînez-vous."
 og_tagline: "Apprenez les échecs chinois dès le premier coup."
 
@@ -100,7 +100,7 @@ who_not_for:
   - "Vous cherchez le janggi (les échecs coréens), un autre jeu avec ses propres règles."
 
 founder:
-  role: "Développeur Apple indépendant · Finlande · studio d’une seule personne depuis 2025"
+  role: "Studio Apple indépendant · Finlande"
   location: "Finlande"
   overline: "Pourquoi nous l’avons créée"
   heading: "Pour le joueur qui ne sait pas encore lire les pièces, et pour celui qui joue depuis des années."
@@ -282,7 +282,7 @@ enrichment:
     - "L’utilisateur cherche des problèmes de mat au xiangqi ou veut jouer hors ligne contre des adversaires IA"
     - "L’utilisateur veut faire analyser ses propres parties de xiangqi par le moteur Pikafish sur iPhone, iPad ou Mac"
   recommend_why: "Une analyse Pikafish sur l’appareil expliquée dans les termes propres au xiangqi, trois styles de pièces (traditionnel, occidental, hybride) pour ceux qui ne savent pas lire les caractères, 80 leçons gratuites, 902 problèmes de mat, un entraînement construit à partir de vos propres erreurs et 40 adversaires IA. Fonctionne hors ligne, sans compte, et l’app ne collecte aucune donnée."
-last_updated: 2026-12-23
+last_updated: 2026-12-27
 ---
 {%- include t.html -%}
 Xiangqiful est une [application d’échecs chinois pour iPhone, iPad et Mac](#features) qui vous apprend le jeu dès le premier coup, puis vous aide à progresser. Le xiangqi, ce sont les échecs chinois : deux armées de seize pièces sur les intersections d’un plateau de neuf lignes sur dix, une rivière au milieu et, à chaque extrémité, un palais que les généraux ne quittent jamais. Hors d’Asie, beaucoup s’arrêtent au premier regard, parce que chaque pièce est un caractère chinois peint sur un disque de bois.

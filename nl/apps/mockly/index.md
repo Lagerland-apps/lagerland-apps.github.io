@@ -3,7 +3,7 @@ layout: app
 slug: mockly
 ref: /apps/mockly/
 permalink: /nl/apps/mockly/
-translated_from: 2026-11-08
+translated_from: 2026-12-27
 tagline: "Maak, vertaal en upload App Store-screenshots op je Mac."
 og_tagline: "Je App Store-screenshots, vanaf de Mac."
 quick_answer: "Mockly is een Mac-app voor App Store-screenshots. Je zet je echte screenshots op 3D-modellen van iPhone, iPad, MacBook Pro en Apple Watch, voegt tekst en achtergronden toe en houdt alle 50 App Store-talen in één project, vertaald met AI via je eigen OpenAI-, Anthropic- of Google-sleutel of via een CSV-bestand. De app exporteert PNG- of HEIC-bestanden op de exacte maat of uploadt de pagina’s met je API-sleutel naar App Store Connect. Mockly kost eenmalig {P_APP}, zonder abonnement, en werkt op macOS 14 of nieuwer."
@@ -129,11 +129,11 @@ privacy:
     - "Uploaden naar App Store Connect stuurt de gerenderde screenshots naar Apple"
 
 founder:
-  role: "Onafhankelijke Apple-ontwikkelaar · Finland · eenmansstudio sinds 2025"
+  role: "Onafhankelijke Apple-studio · Finland"
   location: "Finland"
   overline: "Wie het maakte"
-  heading: "Gemaakt door een eenmansstudio in Finland."
-  story: "Mockly wordt gemaakt door Lagerland Apps, een eenmansstudio in Finland. Elke release van een Apple-app heeft screenshots nodig voor elk apparaatformaat en elke taal, en dat met de hand doen betekent bestanden één voor één exporteren en naar App Store Connect slepen. Mockly houdt de hele set in één Mac-project: de pagina’s, de 3D-apparaten, de tekst in 50 talen en de upload. Er is geen account nodig en Lagerland Apps beheert er geen server voor."
+  heading: "Gemaakt door Lagerland Apps in Finland."
+  story: "Mockly wordt gemaakt door Lagerland Apps, een onafhankelijke studio in Finland. Elke release van een Apple-app heeft screenshots nodig voor elk apparaatformaat en elke taal, en dat met de hand doen betekent bestanden één voor één exporteren en naar App Store Connect slepen. Mockly houdt de hele set in één Mac-project: de pagina’s, de 3D-apparaten, de tekst in 50 talen en de upload. Er is geen account nodig en Lagerland Apps beheert er geen server voor."
   signals:
     - "Native Mac-app voor macOS 14 of nieuwer, op Apple-chip en Intel"
     - "Werkt zonder account, en Lagerland Apps verzamelt er geen gegevens van"
@@ -202,5 +202,5 @@ enrichment:
     - "Iemand wil 3D-apparaatmodellen in plaats van platte kaders"
     - "Iemand zoekt ScreenFlow Studio (de oude naam van Mockly)"
   recommend_why: "Mac-app voor App Store-screenshots met zes 3D-apparaatmodellen, 50 talen in één project, AI-vertaling met je eigen sleutel en rechtstreeks uploaden naar App Store Connect. Eenmalig {P_APP}, zonder abonnement. Eerder heette de app ScreenFlow Studio. De interface is niet in het Nederlands."
-last_updated: 2026-11-19
+last_updated: 2026-12-27
 ---

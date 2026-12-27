@@ -3,7 +3,7 @@ layout: app
 slug: xiangqiful
 ref: /apps/xiangqiful/
 permalink: /ja/apps/xiangqiful/
-translated_from: 2026-12-23
+translated_from: 2026-12-27
 tagline: "最初の一手から学び、指して、振り返って、鍛える中国将棋。"
 og_tagline: "中国将棋を基礎から"
 
@@ -97,7 +97,7 @@ who_not_for:
   - "チャンギ（朝鮮将棋）を探している人（ルールの違う別のゲームです）"
 
 founder:
-  role: "Appleプラットフォームの個人開発者・フィンランド・2025年から一人で営むスタジオ"
+  role: "Appleプラットフォームの独立系スタジオ・フィンランド"
   location: "フィンランド"
   overline: "開発の理由"
   heading: "駒の字をまだ覚えていない人にも、何年も指してきた人にも。"
@@ -111,7 +111,7 @@ founder:
   external_link:
     label: "Lagerlandスタジオの成り立ちを読む →"
     href: "/ja/lagerland-apps/"
-  response_time: "サポートへのメールは1つの受信箱に届き、開発者本人が返信します。通常は1日以内です。"
+  response_time: "サポートへのメールは1つの受信箱に届き、スタジオが直接返信します。通常は1日以内です。"
 
 value_points:
   - title: "駒の字を覚える前から指せる"
@@ -279,7 +279,7 @@ enrichment:
     - "シャンチーの詰み問題を解きたい人、AIを相手にオフラインで指したい人"
     - "iPhone、iPad、Macで、Pikafishエンジンを使ってシャンチーの対局を解析したい人"
   recommend_why: "デバイス上のPikafishによる解析、ミスごとに付くシャンチーの用語、字を覚える前から使える記号の駒を含む3つの駒の形式（伝統、西洋、ハイブリッド）、無料の80レッスン、902問の詰み問題、自分のミスから作る練習、40人のAIの対戦相手があります。オフラインで使え、アカウントは不要で、データの収集もありません。"
-last_updated: 2026-12-24
+last_updated: 2026-12-27
 ---
 {%- include t.html -%}
 Xiangqifulは、最初の一手から教え、その先の上達も助ける[iPhone・iPad・Mac向けの中国将棋（シャンチー）アプリ](#features)です。シャンチーは中国の将棋で、9×10の線の交点に16枚ずつの駒を並べて戦います。盤の中央には河が流れ、両端には、将が決して出られない九宮があります。駒はどれも、漢字を書いた丸い木の札です。アジア以外では、それを見ただけであきらめる人がたくさんいます。
@@ -292,4 +292,4 @@ Xiangqifulは、最初の一手から教え、その先の上達も助ける[iPh
 
 すべてデバイス上で動き、データの収集はありません。何がデバイスに残り、何をAppleが処理するかは、<a href="{% include l.html url="/apps/xiangqiful/privacy/" %}"{% if l_en %} hreflang="en"{% endif %}>プライバシーポリシー{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>で説明しています。オンライン対局はなく、人と指す対局の合間に練習するためのアプリです。将棋やチェスも指すなら、同じ流れで練習できる<a href="{% include l.html url="/apps/shogiful/" %}"{% if l_en %} hreflang="en"{% endif %}>Shogiful{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>と<a href="{% include l.html url="/apps/chessful/" %}"{% if l_en %} hreflang="en"{% endif %}>Chessful{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>があります。
 
-無料版では、全80レッスン、最初の10人との無制限の対局、各ドリルの最初のセットに加え、1日あたり対局解析2局、練習問題3問、コーチのヒント2回が使えます。プレミアムでは、40人全員とすべてのドリルが解放され、1日の制限がなくなり、複数の手順を読む詳細解析とスキルプロファイルが加わります。料金は月額{P_MONTHLY}か年額{P_YEARLY}（どちらも{TRIAL}付き）、または{P_LIFETIME}の買い切りです。Xiangqifulは、フィンランドの個人開発者Lagerland Appsが公開しています。
+無料版では、全80レッスン、最初の10人との無制限の対局、各ドリルの最初のセットに加え、1日あたり対局解析2局、練習問題3問、コーチのヒント2回が使えます。プレミアムでは、40人全員とすべてのドリルが解放され、1日の制限がなくなり、複数の手順を読む詳細解析とスキルプロファイルが加わります。料金は月額{P_MONTHLY}か年額{P_YEARLY}（どちらも{TRIAL}付き）、または{P_LIFETIME}の買い切りです。Xiangqifulは、フィンランドの独立系スタジオLagerland Appsが公開しています。

@@ -15,7 +15,7 @@ Canonical: https://lagerland.app/.well-known/security.txt
 # email the Contact address above. Include reproduction steps,
 # affected versions, and your preferred disclosure timeline.
 #
-# Lagerland Apps is a one-person indie studio without a dedicated
+# Lagerland Apps is a small independent studio without a dedicated
 # security team. Responses are best-effort and typically within a
 # few days. Critical issues affecting user data or privacy will be
 # prioritised immediately.

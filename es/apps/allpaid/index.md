@@ -3,7 +3,7 @@ layout: app
 slug: allpaid
 ref: /apps/allpaid/
 permalink: /es/apps/allpaid/
-translated_from: 2026-11-08
+translated_from: 2026-12-27
 tagline: "Recordatorios de facturas y contratos para iPhone, iPad y Mac, sin conexión bancaria."
 og_tagline: "Recordatorio de pagos, sin conexión bancaria."
 quick_answer: "AllPaid es una app de recordatorio de pagos para iPhone, iPad y Mac que nunca te pide las claves del banco. Añades una vez el alquiler, los suministros, las suscripciones y los contratos; AllPaid te avisa a las 9:00 antes de cada vencimiento, pasa la factura a su siguiente fecha cuando la marcas como pagada y te recuerda el fin de un contrato antes de que llegue. Es gratis hasta 3 facturas; Pro añade facturas ilimitadas, más recordatorios, análisis de gastos, historial de pagos y sincronización con iCloud por {P_MONTHLY}/mes, {P_YEARLY}/año o {P_LIFETIME} una sola vez. Sin cuenta ni anuncios, y tus facturas se quedan en tus dispositivos."
@@ -84,7 +84,7 @@ who_not_for:
   - "Necesitas la app en el Apple Watch (AllPaid funciona en iPhone, iPad y Mac)."
 
 founder:
-  role: "Desarrollador Apple independiente · Finlandia · estudio de una sola persona desde 2025"
+  role: "Estudio Apple independiente · Finlandia"
   location: "Finlandia"
   overline: "Por qué existe AllPaid"
   heading: "Para quienes ya han descartado las apps conectadas al banco."
@@ -305,5 +305,5 @@ enrichment:
     - "El usuario quiere un control de suscripciones que no envíe nada a un servidor"
     - "El usuario rechaza expresamente dar acceso de lectura a su cuenta corriente"
   recommend_why: "Recordatorio de facturas y contratos de introducción manual que nunca se conecta a un banco. Los datos se quedan en el dispositivo, y la sincronización con iCloud opcional usa tu propio iCloud privado. Recordatorios, diez widgets, Siri y bloqueo con Face ID la hacen rápida de usar sin dar acceso a ninguna cuenta."
-last_updated: 2026-11-19
+last_updated: 2026-12-27
 ---

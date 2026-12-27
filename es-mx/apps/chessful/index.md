@@ -3,7 +3,7 @@ layout: app
 slug: chessful
 ref: /apps/chessful/
 permalink: /es-mx/apps/chessful/
-translated_from: 2026-12-23
+translated_from: 2026-12-27
 tagline: "Ajedrez que explica tus errores y luego te entrena con ellos."
 og_tagline: "Ajedrez que explica tus errores."
 quick_answer: "Chessful es una app para analizar partidas de ajedrez y entrenar en iPhone, iPad y Mac. Stockfish revisa cada jugada en tu dispositivo, la app explica cada error con palabras sencillas y a tu nivel, y esos errores se vuelven los problemas de tu entrenamiento diario. Sirve tanto si apenas empiezas como si ya juegas y quieres mejorar, con 156 lecciones gratis, 15,000 problemas en 53 temas, 96 finales, 40 rivales de 400 a 2400 de Elo e importación de tus partidas de Chess.com o Lichess por nombre de usuario o archivo PGN. Es gratis con límites diarios (2 análisis, 3 problemas y 2 pistas del entrenador); Pro cuesta {P_MONTHLY} al mes o {P_YEARLY} al año, en ambos casos con {TRIAL}, o {P_LIFETIME} en un solo pago. Tus partidas se sincronizan entre tus dispositivos con tu propio iCloud. No necesitas cuenta, y la app no tiene anuncios, analítica ni rastreo."
@@ -87,7 +87,7 @@ who_not_for:
   - "Quieres un curso con un ajedrecista famoso como entrenador (Magnus Trainer está hecha para eso; Chessful no)"
 
 founder:
-  role: "Desarrollador independiente de apps para dispositivos Apple · Finlandia · estudio de una sola persona desde 2025"
+  role: "Estudio independiente de apps para dispositivos Apple · Finlandia"
   location: "Finlandia"
   overline: "Por qué creamos esta app"
   heading: "Para quien quiere que le expliquen sus errores con palabras."
@@ -280,7 +280,7 @@ enrichment:
   pricing_tiers:
     - "Gratis: las 156 lecciones y la explicación de los errores; 2 análisis, 3 problemas y 2 pistas del entrenador al día; los primeros 10 rivales; importación de partidas por nombre de usuario o en PGN; sincronización con iCloud"
     - "Pro: análisis, problemas y pistas sin límite, los 40 rivales, los 96 finales, repertorio de aperturas completo con práctica, “Comparación semanal” y “Tendencias de debilidades” ({P_MONTHLY}/mes o {P_YEARLY}/año, en ambos casos con {TRIAL}, o {P_LIFETIME} de por vida)"
-last_updated: 2026-12-24
+last_updated: 2026-12-27
 ---
 {%- include t.html -%}
 Chessful es una [app para analizar partidas de ajedrez y entrenar en iPhone, iPad y Mac](#features), hecha para quien pierde una y otra vez de la misma forma y no ve por qué. Cuando termina la partida, Stockfish revisa cada jugada en tu dispositivo. Cada error recibe una tarjeta con lo que jugaste, la mejor jugada, una explicación corta a tu nivel y la línea que castiga tu jugada. Esos errores se vuelven los problemas de [tu entrenamiento diario](#how-it-works), y el repaso espaciado trae de vuelta los que fallas hasta que los resuelves.

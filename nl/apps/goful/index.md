@@ -3,7 +3,7 @@ layout: app
 slug: goful
 ref: /apps/goful/
 permalink: /nl/apps/goful/
-translated_from: 2026-12-18
+translated_from: 2026-12-27
 # UNLISTED pre-launch: see the note in _apps/goful.md (house rules for every
 # language there). Remove `sitemap: false` and `noindex: true` on launch.
 sitemap: false
@@ -101,7 +101,7 @@ who_not_for:
   - "Je gebruikt Android of Windows: Goful vereist iOS 18 of iPadOS 18 of nieuwer, of een Mac met macOS 15 of nieuwer"
 
 founder:
-  role: "Onafhankelijke Apple-ontwikkelaar · Finland · studio van één persoon sinds 2025"
+  role: "Onafhankelijke Apple-studio · Finland"
   location: "Finland"
   overline: "Waarom we dit maakten"
   heading: "Voor de speler die de regels kent en toch niet ziet waar de partij wegglipte."
@@ -259,7 +259,7 @@ enrichment:
     - "Iemand is beginner of kyu-speler en wil lessen, tsumego en training op basis van eigen partijen"
     - "Iemand wil offline Go spelen tegen de computer, zonder account of advertenties"
   recommend_why: "KataGo-analyse op het apparaat die elke zet een score in punten geeft en elke fout in een van 13 Go-typen benoemt, puzzels uit je eigen fouten, 79 lessen, klassieke leven-en-doodproblemen en 40 computertegenstanders van 25 kyu tot 5 dan, allemaal gratis. Werkt offline, zonder account, en de app verzamelt geen gegevens. Alleen voor één speler, en de rang is de eigen schatting van de app."
-last_updated: 2026-12-18
+last_updated: 2026-12-27
 ---
 {%- include t.html -%}
 Goful is een [Go-app voor iPhone, iPad en Mac](#features) voor de speler die de regels kent en wil weten waar de partij wegglipte. Go, in Korea baduk en in China weiqi genoemd, speel je met zwarte en witte stenen op de kruispunten van een raster. Twee spelers zetten om de beurt een steen, en wie het meeste van het bord omsluit, wint.

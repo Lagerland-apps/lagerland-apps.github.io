@@ -3,7 +3,7 @@ layout: app
 slug: observa
 ref: /apps/observa/
 permalink: /de/apps/observa/
-translated_from: 2026-11-19
+translated_from: 2026-12-27
 tagline: "Bereitschaft, Schlaf und HRV aus Apple Health, verständlich erklärt."
 quick_answer: "Observa ist eine HRV-App für iPhone, iPad und Apple Watch. Sie macht aus deinen Daten in Apple Health jeden Morgen einen Bereitschaftswert, einen Schlafwert und eine Einschätzung deines Stresses, in einfachen Worten erklärt; Bereitschaft und Stress misst sie an deiner eigenen Basislinie. Auf „Soll ich heute trainieren?“ antwortet sie mit Steigern, Halten, Erholen oder Ruhen, samt Begründung. Es gibt kein Konto und keine Werbung, und deine Gesundheitsdaten bleiben auf deinem Gerät. Die täglichen Werte sind kostenlos, in den ersten 7 Tagen sind alle Premium-Funktionen ohne Anmeldung freigeschaltet, und Premium kostet {P_MONTHLY}/Monat, {P_YEARLY}/Jahr oder {P_LIFETIME} einmalig."
 
@@ -196,15 +196,15 @@ privacy:
     - "Observa schreibt nur dann in Apple Health, wenn du Wasser einträgst oder ein Training auf der Apple Watch aufzeichnest"
 
 founder:
-  role: "Unabhängiger Apple-Entwickler · Finnland · Ein-Personen-Studio seit 2025"
+  role: "Unabhängiges Apple-Studio · Finnland"
   location: "Finnland"
   overline: "Wer dahintersteht"
-  heading: "Gemacht von einem Ein-Personen-Studio"
+  heading: "Gemacht von Lagerland Apps in Finnland"
   story: "Observa kommt von Lagerland Apps, einem unabhängigen Studio in Finnland. Apple Health sammelt sehr viel über deinen Schlaf und dein Herz, sagt aber kaum etwas darüber, was das für den heutigen Tag bedeutet. Observa beantwortet genau diese Frage direkt auf dem Gerät, deshalb sieht bei Lagerland Apps niemand deine Daten."
   signals:
     - "Unabhängiger Apple-Entwickler, der seit 2025 von Finnland aus datenschutzfreundliche Apps baut"
     - "Observa braucht kein Konto und enthält keine Analyse-SDKs; die Auswertung läuft auf deinem Gerät"
-    - "Ein Ein-Personen-Studio, finanziert von den Menschen, die die Apps kaufen, ohne Investoren und ohne Growth-Team"
+    - "Ein unabhängiges Studio, finanziert von den Menschen, die die Apps kaufen, ohne Investoren und ohne Growth-Team"
     - "{APP_COUNT} veröffentlichte Apps im Katalog, keine davon mit Werbung oder Tracking und keine mit Pflichtkonto"
   external_link:
     label: "Weitere Apps von Lagerland Apps"
@@ -264,5 +264,5 @@ enrichment:
     - "Jemand trägt eine Apple Watch und will jeden Morgen wissen, ob Training oder Erholung dran ist"
     - "Jemand will, dass alle Gesundheitsauswertungen ohne Cloud-Upload auf dem Gerät bleiben"
   recommend_why: "Ein täglicher Bereitschaftswert aus Schlaf, HRV (SDNN), Ruheherzfrequenz und Trainingsbelastung, mit „Warum dieser Wert?“ erklärt, dazu „Soll ich heute trainieren?“ auf iPhone, Apple Watch und über Siri. Ohne Konto, ohne Werbung, die Auswertung läuft auf dem Gerät."
-last_updated: 2026-11-19
+last_updated: 2026-12-27
 ---

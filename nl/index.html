@@ -2,19 +2,19 @@
 layout: default
 ref: /
 permalink: /nl/
-translated_from: 2026-12-23
-title: "Apps zonder reclame voor iPhone en Mac, van één maker"
-quick_answer: "Lagerland Apps is een onafhankelijke Apple-studio van één persoon in Finland, met {APP_COUNT} apps zonder reclame in de App Store voor iPhone, iPad, Apple Watch en Mac. Ze gaan over gezondheid en training, dagplanning, rekeningen, bordspellen, logische puzzels en tools voor wie apps in de App Store publiceert. Geen enkele app vraagt om de reclame-ID (IDFA) of om een account, en geen ervan stuurt je gegevens naar een server van de studio. Het geld komt van de mensen die de apps gebruiken, via optionele upgrades of eenmalige aankopen."
+translated_from: 2026-12-27
+title: "Apps zonder reclame voor iPhone en Mac"
+quick_answer: "Lagerland Apps is een onafhankelijke Apple-studio in Finland, met {APP_COUNT} apps zonder reclame in de App Store voor iPhone, iPad, Apple Watch en Mac. Ze gaan over gezondheid en training, dagplanning, rekeningen, bordspellen, logische puzzels en tools voor wie apps in de App Store publiceert. Geen enkele app vraagt om de reclame-ID (IDFA) of om een account, en geen ervan stuurt je gegevens naar een server van de studio."
 seo:
   title: "Apps zonder reclame voor iPhone en Mac: {APP_COUNT} apps"
-  description: "{APP_COUNT} apps zonder reclame voor iPhone, iPad, Apple Watch en Mac, van één ontwikkelaar in Finland. Ze volgen je niet en vragen niet om een account."
+  description: "Haal meer uit je iPhone in het dagelijks leven: {APP_COUNT} apps zonder reclame voor slaap, sport, planning, rekeningen en spellen. Ook voor iPad, Watch en Mac."
   keywords:
     - apps zonder reclame
     - apps zonder reclame iphone
     - spelletjes apps zonder reclame
     - puzzel apps zonder reclame
     - lagerland apps
-last_updated: 2026-12-23
+last_updated: 2026-12-27
 ---
 {%- include t.html -%}
 
@@ -76,7 +76,7 @@ last_updated: 2026-12-23
       "name": "Wie maakt Lagerland Apps?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Lagerland Apps is een onafhankelijke Apple-studio van één persoon in Finland, die sinds 2025 apps uitbrengt voor iPhone, iPad, Apple Watch en Mac. Eén ontwikkelaar ontwerpt en programmeert elke app en zorgt voor de support. Er zijn geen investeerders, adverteerders of datahandelaren bij betrokken, en de studio werkt onder EU-recht, met de AVG als standaard."
+        "text": "Lagerland Apps is een onafhankelijke Apple-studio in Finland, die sinds 2025 apps uitbrengt voor iPhone, iPad, Apple Watch en Mac. De studio ontwerpt en programmeert elke app zelf en zorgt ook zelf voor de support. Er zijn geen investeerders, adverteerders of datahandelaren bij betrokken, en de studio werkt onder EU-recht, met de AVG als standaard."
       }
     },
     {
@@ -148,8 +148,8 @@ last_updated: 2026-12-23
      ============================ -->
 <section class="issue bleed" aria-labelledby="issue-title">
   <div class="issue-selvedge">
-    <h1 id="issue-title">{{ site.data.catalog.meta.live_app_count }} apps zonder reclame voor iPhone en Mac. Eén maker. Geen tracking.</h1>
-    <p class="issue-lede">Een onafhankelijke Apple-studio in Finland. Eén persoon ontwerpt en bouwt elke app op dit vel, bepaalt de prijs en staat ervoor in. Geen ervan toont je reclame, vraagt je een account aan te maken of stuurt je gegevens naar ons.</p>
+    <h1 id="issue-title">Haal meer uit je iPhone in het dagelijks leven.</h1>
+    <p class="issue-lede">Plan je slaap rond je nachtdienst, weet wat je vandaag tilt, houd je rekeningen in de gaten en ontdek waarom je verloor met schaken. {{ site.data.catalog.meta.live_app_count }} apps zonder reclame voor iPhone, iPad, Apple Watch en Mac.</p>
     <ul class="series-tabs" aria-label="Toon een serie van het vel">
       <li><a class="series-tab is-pressed" href="#apps" data-series="all"><i style="background:var(--ink)"></i>Het hele vel<b>{{ sheet_apps.size }}</b></a></li>
       {%- for key in series_keys -%}
@@ -225,10 +225,16 @@ last_updated: 2026-12-23
 <section id="about-strip" class="section section--notes reveal">
   <div class="about-strip">
     <div>
-      <h2 class="h2">Eén persoon maakt elke app</h2>
-      <p>Lagerland Apps is één ontwikkelaar in Finland die <strong>{{ site.data.catalog.meta.live_app_count }} apps met privacy voorop</strong> maakt voor iPhone, iPad, Apple Watch en Mac. Dezelfde persoon ontwerpt, programmeert en test elke app en zorgt voor de support. Wie je e-mail over een bug leest, is dus ook degene die hem oplost.</p>
-      <p>Zonder investeerders en zonder advertentie-inkomsten verdient een app hier alleen geld als jij besluit dat hij het waard is. Daarom bevat geen app een advertentie- of analyse-SDK, vraagt geen app om de reclame-ID (IDFA) en hoef je nergens een account aan te maken. Je gegevens blijven op je apparaat of in je eigen iCloud. De paar apps die online gaan, maken rechtstreeks verbinding met de dienst die ze nodig hebben, zoals Wikipedia voor WanderWiki of App Store Connect voor de ontwikkelaarstools.</p>
-      <p>De apps gaan over gezondheid en training, dagplanning, rekeningen, bordspellen, logische puzzels en tools voor wie apps in de App Store publiceert. Elke app doet één ding.</p>
+      <h2 class="h2">Wat wil je makkelijker maken?</h2>
+      <ul class="series-list">
+        {% include need-row.html slug="aftershift" title="Nacht- en ploegendienst" text="AfterShift geeft je een seintje wanneer het tijd is om te stoppen met koffie en te ontspannen voor je volgende dienst." %}
+        {% include need-row.html slug="gymlogger-x" title="De sportschool" text="GymLogger X laat zien wat je de vorige keer tilde en helpt je vroeg te zien wanneer een oefening stilstaat." %}
+        {% include need-row.html slug="allpaid" title="Rekeningen" text="AllPaid waarschuwt je voordat je een rekening moet betalen of een contract wordt verlengd." %}
+        {% include need-row.html slug="rightsplit" title="Uit eten met vrienden" text="Scan de bon met RightSplit, tik aan wie wat had en stuur iedereen zijn bedrag." %}
+        {% include need-row.html slug="chessful" title="Schaken" text="Chessful laat zien waarom je verloor en traint je daarna op precies die fouten." %}
+      </ul>
+      <div class="actions"><a class="btn btn-primary" href="#apps">Vind jouw app</a></div>
+      <p>Lagerland Apps is een onafhankelijke Apple-studio in Finland. Geen van onze apps toont reclame, volgt je of vraagt je een account aan te maken. Je gegevens blijven op je apparaat of in je eigen iCloud.</p>
       <p><a href="{% include l.html url="/transparency/" %}"{% if l_en %} hreflang="en"{% endif %}>Bekijk wat elke app opgeeft over je gegevens{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a> · <a href="{% include l.html url="/lagerland-apps/" %}"{% if l_en %} hreflang="en"{% endif %}>Over de studio{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a></p>
     </div>
     <dl class="tech" aria-label="Feiten over de studio">
@@ -251,7 +257,7 @@ last_updated: 2026-12-23
 {%- assign q2 = site.data.testimonials.observa | where: "author", "I.D." | first -%}
 {%- if q1 and q2 -%}
 <section class="section reveal" aria-labelledby="voices-title">
-  <h2 class="h2" id="voices-title">Wat één maker in de praktijk betekent</h2>
+  <h2 class="h2" id="voices-title">Dit zeggen mensen die onze apps gebruiken</h2>
   <div class="grid grid-2 stagger">
     <figure class="card">
       <blockquote class="card-text" lang="en">“{{ q1.quote }}”</blockquote>
@@ -270,7 +276,7 @@ last_updated: 2026-12-23
      ============================ -->
 <section id="apps" class="section--lg" aria-labelledby="apps-title">
   <h2 class="h2 reveal" id="apps-title">Vind de app die je nodig hebt</h2>
-  <p class="lead reveal">Vijf series van één maker. Elke app doet één ding, houdt je gegevens bij jou en is gemaakt om rustig aan te voelen.</p>
+  <p class="lead reveal">Vijf series, van slaap en training tot tools voor ontwikkelaars. Elke app doet één ding en houdt je gegevens bij jou.</p>
 
   {%- assign series_heads = "Gezondheid, slaap en training|Plan je dag en lees|Geld en rekeningen|Bordspellen en logische puzzels|Tools voor App Store-ontwikkelaars, bestanden en rekeningen" | split: "|" -%}
   {%- assign series_leads = "Slaap en herstel voor mensen in ploegendienst, een dagelijkse gereedheidsscore uit de Gezondheid-app, krachttrainingslogs en de gezondheidsgegevens van je huisdier.|Een dagplanner die onafgemaakte taken doorschuift, aftellingen naar de datums waar je naar uitkijkt, een appblokker die je ontgrendelt door te bewegen en Wikipedia, één veeg tegelijk.|Herinneringen voor rekeningen en contracten die nooit verbinding maken met je bank.|Schaken, shogi en xiangqi met engines op je apparaat die je partijen analyseren, plus twee logische puzzels. Geen van deze games toont reclame.|Tools voor Mac en iPhone voor je productpagina’s in App Store Connect, verkoop en recensies, screenshots voor de App Store en bestandsconversie op je eigen apparaat. Daarnaast een app die een rekening splitst: hij leest het bonnetje en laat zien wie wat moet betalen." | split: "|" -%}
@@ -374,7 +380,7 @@ last_updated: 2026-12-23
 {%- if latest_posts.size > 0 -%}
 <section class="section reveal" aria-labelledby="journal-title">
   <h2 class="h2" id="journal-title">Uit de blog</h2>
-  <p class="lead">Releasenotes, ontwerpkeuzes en praktische gidsen, geschreven door de ontwikkelaar.</p>
+  <p class="lead">Praktische gidsen, releasenotes en de ideeën achter de apps.</p>
   <div class="covers stagger">
     {%- for post in latest_posts -%}
       {%- assign pm = post.date | date: "%d.%m.%y" -%}
@@ -447,7 +453,7 @@ last_updated: 2026-12-23
   <div class="faq">
     <details class="faq-item" open>
       <summary>Wie maakt Lagerland Apps?</summary>
-      <div class="faq-a">Lagerland Apps is een onafhankelijke Apple-studio van één persoon in Finland, die sinds 2025 apps uitbrengt voor iPhone, iPad, Apple Watch en Mac. Eén ontwikkelaar ontwerpt en programmeert elke app en zorgt voor de support. Er zijn geen investeerders, adverteerders of datahandelaren bij betrokken, en de studio werkt onder EU-recht, met de AVG als standaard.</div>
+      <div class="faq-a">Lagerland Apps is een onafhankelijke Apple-studio in Finland, die sinds 2025 apps uitbrengt voor iPhone, iPad, Apple Watch en Mac. De studio ontwerpt en programmeert elke app zelf en zorgt ook zelf voor de support. Er zijn geen investeerders, adverteerders of datahandelaren bij betrokken, en de studio werkt onder EU-recht, met de AVG als standaard.</div>
     </details>
     <details class="faq-item">
       <summary>Volgen de apps van Lagerland mij of verzamelen ze persoonsgegevens?</summary>
@@ -476,10 +482,10 @@ last_updated: 2026-12-23
      CLOSE: the sheet's bottom margin
      ============================ -->
 <section class="cta-section">
-  <h2 class="h2">Kies een app van het vel en houd je gegevens waar ze zijn.</h2>
-  <p class="lead">Op de pagina van elke app zie je wat gratis is, wat de upgrade kost en wat de app met je gegevens doet, voordat je op Download tikt.</p>
+  <h2 class="h2">Je volgende favoriete app staat op deze pagina.</h2>
+  <p class="lead">Open een app en bekijk hoe het scherm eruitziet, wat je ermee kunt en hoe de app met je gegevens omgaat.</p>
   <div class="actions">
-    <a class="btn btn-primary" href="#issue-title">Terug naar het vel</a>
-    <a class="btn btn-secondary" href="mailto:support@lagerland.app">Mail de maker</a>
+    <a class="btn btn-primary" href="#issue-title">Bekijk alle {{ site.data.catalog.meta.live_app_count }} apps</a>
+    <a class="btn btn-secondary" href="mailto:support@lagerland.app">Stel ons een vraag</a>
   </div>
 </section>

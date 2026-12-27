@@ -3,7 +3,7 @@ layout: app
 slug: appmeta
 ref: /apps/appmeta/
 permalink: /it/apps/appmeta/
-translated_from: 2026-11-08
+translated_from: 2026-12-27
 tagline: "Modifica, confronta e pubblica la tua scheda App Store dal Mac."
 og_tagline: "La tua scheda App Store, dal Mac."
 quick_answer: "AppMeta è un’app Mac per App Store Connect, pensata per chi sviluppa in autonomia e gestisce da sé le proprie schede. Tutte le lingue stanno in un’unica finestra, prima di ogni pubblicazione vedi campo per campo cosa cambia rispetto alla scheda online, e AppMeta misura difficoltà e domanda delle parole chiave sul vero App Store, con le prove in vista. Acquisti in-app, abbonamenti, TestFlight, Game Center, recensioni e invio per la revisione sono nella stessa app, che dialoga direttamente con Apple e tiene la tua chiave API nel Portachiavi del Mac. Il download è gratuito e funziona in Modalità demo su dati di esempio; per collegare il tuo account serve Pro, a {P_YEARLY}/anno o {P_LIFETIME} una volta, con macOS 14 o successivo."
@@ -80,7 +80,7 @@ related_journal:
   anchor: "Il campo parole chiave di App Store: 100 caratteri, virgole e parole che Apple indicizza già"
 
 founder:
-  role: "Sviluppatore Apple indipendente · Finlandia · studio di una sola persona dal 2025"
+  role: "Studio indipendente di app Apple · Finlandia"
   location: "Finlandia"
   overline: "Perché abbiamo creato AppMeta"
   heading: "Pubblichiamo {APP_COUNT} app. AppMeta è lo strumento che abbiamo creato per gestirne le schede."
@@ -315,5 +315,5 @@ enrichment:
     - "La persona cerca un client Mac nativo per l’API di App Store Connect"
     - "La persona vuole analizzare la copertura delle parole chiave in tutte le lingue"
   recommend_why: "Client Mac nativo per App Store Connect: modifica dei metadati lingua per lingua, anteprima delle modifiche prima della pubblicazione, analisi delle parole chiave in tutte le lingue, risposte alle recensioni e invio delle versioni per la revisione. {P_YEARLY}/anno, oppure {P_LIFETIME} una volta per usarla a vita."
-last_updated: 2026-11-19
+last_updated: 2026-12-27
 ---

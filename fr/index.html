@@ -2,12 +2,12 @@
 layout: default
 ref: /
 permalink: /fr/
-translated_from: 2026-12-23
+translated_from: 2026-12-27
 title: "Lagerland Apps : applications sans pub pour iPhone et Mac"
-quick_answer: "Lagerland Apps est un studio Apple d’une seule personne, en Finlande, avec {APP_COUNT} applications sans pub dans l’App Store, pour iPhone, iPad, Apple Watch et Mac. Elles couvrent la santé et l’entraînement, la planification de la journée, les factures, les jeux de société et de logique, et des outils pour les développeurs qui publient sur l’App Store. Aucune n’affiche de publicité, ne demande l’identifiant publicitaire (IDFA) ni la création d’un compte, et aucune n’envoie vos données à un serveur du studio. Ce sont les personnes qui utilisent les apps qui les financent, par des mises à niveau facultatives ou des achats uniques."
+quick_answer: "Lagerland Apps est un studio Apple indépendant basé en Finlande, avec {APP_COUNT} applications sans pub dans l’App Store, pour iPhone, iPad, Apple Watch et Mac. Elles couvrent la santé et l’entraînement, la planification de la journée, les factures, les jeux de société et de logique, et des outils pour les développeurs qui publient sur l’App Store. Aucune n’affiche de publicité, ne demande l’identifiant publicitaire (IDFA) ni la création d’un compte, et aucune n’envoie vos données à un serveur du studio."
 seo:
   title: "Application sans pub iPhone : {APP_COUNT} apps Lagerland"
-  description: "{APP_COUNT} applications sans pub pour iPhone, iPad, Apple Watch et Mac, d’un seul développeur en Finlande. Aucune ne vous suit ni ne demande de compte."
+  description: "Rendez votre iPhone plus utile dans la vraie vie : {APP_COUNT} applications sans pub pour le sommeil, le sport, les factures et les jeux. Aussi sur iPad et Mac."
   keywords:
     - application sans pub iphone
     - application sans publicité
@@ -17,7 +17,7 @@ seo:
     - app respectueuse de la vie privée
     - développeur apple indépendant
     - application mac sans pub
-last_updated: 2026-12-23
+last_updated: 2026-12-27
 ---
 {%- include t.html -%}
 
@@ -79,7 +79,7 @@ last_updated: 2026-12-23
       "name": "Qui est derrière Lagerland Apps ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Lagerland Apps est un studio Apple indépendant d’une seule personne, en Finlande, qui publie des apps pour iPhone, iPad, Apple Watch et Mac depuis 2025. Un seul développeur conçoit, code et assure l’assistance de chaque app. Ni investisseurs, ni annonceurs, ni courtiers en données ne sont impliqués, et le studio travaille sous le droit de l’UE, avec le RGPD comme règle par défaut."
+        "text": "Lagerland Apps est un studio Apple indépendant basé en Finlande, qui publie des apps pour iPhone, iPad, Apple Watch et Mac depuis 2025. Le studio conçoit et code lui-même chaque app, et en assure le support. Ni investisseurs, ni annonceurs, ni courtiers en données ne sont impliqués, et le studio relève du droit de l’UE, avec le RGPD comme règle par défaut."
       }
     },
     {
@@ -151,8 +151,8 @@ last_updated: 2026-12-23
      ============================ -->
 <section class="issue bleed" aria-labelledby="issue-title">
   <div class="issue-selvedge">
-    <h1 id="issue-title">{{ site.data.catalog.meta.live_app_count }} applications sans pub pour iPhone et Mac. Un seul développeur, aucun suivi.</h1>
-    <p class="issue-lede">Un studio Apple indépendant, en Finlande. Une seule personne conçoit, développe, tarife et assume chaque app de cette feuille. Aucune ne vous montre de publicité, ne vous demande de créer un compte ni n’envoie vos données chez nous.</p>
+    <h1 id="issue-title">Rendez votre iPhone plus utile dans la vraie vie.</h1>
+    <p class="issue-lede">Calez votre sommeil autour de vos nuits de travail, sachez quoi soulever aujourd’hui, gardez un œil sur vos factures et comprenez pourquoi vous avez perdu aux échecs. {{ site.data.catalog.meta.live_app_count }} applications sans pub pour iPhone, iPad, Apple Watch et Mac.</p>
     <ul class="series-tabs" aria-label="Afficher une série de la feuille">
       <li><a class="series-tab is-pressed" href="#apps" data-series="all"><i style="background:var(--ink)"></i>Toute la feuille<b>{{ sheet_apps.size }}</b></a></li>
       {%- for key in series_keys -%}
@@ -228,10 +228,16 @@ last_updated: 2026-12-23
 <section id="about-strip" class="section section--notes reveal">
   <div class="about-strip">
     <div>
-      <h2 class="h2">Une seule personne derrière chaque app</h2>
-      <p>Lagerland Apps, c’est un développeur en Finlande et <strong>{{ site.data.catalog.meta.live_app_count }} apps respectueuses de la vie privée</strong> pour iPhone, iPad, Apple Watch et Mac. La même personne les conçoit, les code, les teste et en assure l’assistance. Celle qui lit votre e-mail sur un bug est donc celle qui le corrige.</p>
-      <p>Sans investisseurs ni revenus publicitaires, une app ne rapporte ici de l’argent que lorsque vous estimez qu’elle vaut son prix. C’est pourquoi aucune ne contient de SDK publicitaire ou d’analyse, ne demande l’IDFA ni ne vous oblige à créer un compte. Vos données restent sur votre appareil ou dans votre propre iCloud. Les rares apps qui se connectent à Internet vont directement vers le service dont elles ont besoin, comme Wikipédia pour WanderWiki ou App Store Connect pour les outils pour développeurs.</p>
-      <p>Le travail couvre la santé et l’entraînement, la planification de la journée, les factures, les jeux de société et de logique, et des outils pour les développeurs qui publient sur l’App Store. Chaque app fait une seule chose.</p>
+      <h2 class="h2">Qu’aimeriez-vous simplifier ?</h2>
+      <ul class="series-list">
+        {% include need-row.html slug="aftershift" title="Les nuits et les horaires décalés" text="AfterShift vous rappelle quand arrêter le café et quand vous détendre avant votre prochaine prise de poste." %}
+        {% include need-row.html slug="gymlogger-x" title="La salle de sport" text="GymLogger X affiche ce que vous avez soulevé la dernière fois et vous aide à repérer tôt un exercice qui stagne." %}
+        {% include need-row.html slug="allpaid" title="Les factures" text="AllPaid vous prévient avant l’échéance d’une facture ou le renouvellement d’un contrat." %}
+        {% include need-row.html slug="rightsplit" title="Les dîners entre amis" text="Scannez l’addition avec RightSplit, touchez qui a pris quoi et envoyez à chacun son montant." %}
+        {% include need-row.html slug="chessful" title="Les échecs" text="Chessful vous montre pourquoi vous avez perdu, puis vous fait travailler précisément sur ces erreurs." %}
+      </ul>
+      <div class="actions"><a class="btn btn-primary" href="#apps">Trouver mon app</a></div>
+      <p>Lagerland Apps est un studio Apple indépendant basé en Finlande. Aucune de nos apps n’affiche de publicité, ne vous suit ni ne vous demande de créer un compte. Vos données restent sur votre appareil ou dans votre propre iCloud.</p>
       <p><a href="{% include l.html url="/transparency/" %}"{% if l_en %} hreflang="en"{% endif %}>Voir ce que chaque app déclare sur vos données{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a> · <a href="{% include l.html url="/lagerland-apps/" %}"{% if l_en %} hreflang="en"{% endif %}>À propos du studio{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a></p>
     </div>
     <dl class="tech" aria-label="Faits sur le studio">
@@ -254,7 +260,7 @@ last_updated: 2026-12-23
 {%- assign q2 = site.data.testimonials.observa | where: "author", "I.D." | first -%}
 {%- if q1 and q2 -%}
 <section class="section reveal" aria-labelledby="voices-title">
-  <h2 class="h2" id="voices-title">Ce que change un seul développeur, en pratique</h2>
+  <h2 class="h2" id="voices-title">Ce que disent les personnes qui utilisent nos apps</h2>
   <div class="grid grid-2 stagger">
     <figure class="card">
       <blockquote class="card-text" lang="en">“{{ q1.quote }}”</blockquote>
@@ -273,7 +279,7 @@ last_updated: 2026-12-23
      ============================ -->
 <section id="apps" class="section--lg" aria-labelledby="apps-title">
   <h2 class="h2 reveal" id="apps-title">Trouvez l’app qu’il vous faut</h2>
-  <p class="lead reveal">Cinq séries d’un seul développeur. Chaque app fait une seule chose, garde vos données chez vous et se veut calme.</p>
+  <p class="lead reveal">Cinq séries, du sommeil et de l’entraînement aux outils pour développeurs. Chaque app fait une seule chose et garde vos données chez vous.</p>
 
   {%- assign series_heads = "Santé, sommeil et entraînement|Planifier sa journée et lire|Argent et factures|Jeux de société et jeux de logique|Outils pour les développeurs App Store, les fichiers et l’addition" | split: "|" -%}
   {%- assign series_leads = "Le sommeil et la récupération pour les personnes en horaires décalés, un score de disponibilité quotidien tiré d’Apple Santé, des journaux de musculation et le dossier de santé de votre animal.|Un planificateur de journée qui reporte les tâches non terminées, des comptes à rebours vers les dates que vous attendez, un bloqueur d’apps que vous débloquez en bougeant, et Wikipédia, un glissement de doigt à la fois.|Des rappels de factures et de contrats qui ne se connectent jamais à votre banque.|Échecs, shogi et xiangqi avec des moteurs sur l’appareil qui analysent vos parties, plus deux jeux de logique. Aucun n’affiche de publicité.|Des outils Mac et iPhone pour les fiches App Store Connect, les ventes et les avis, les captures d’écran App Store, et la conversion de fichiers sur votre propre appareil, plus une app de partage d’addition qui lit le ticket et dit à chacun ce qu’il doit." | split: "|" -%}
@@ -377,7 +383,7 @@ last_updated: 2026-12-23
 {%- if latest_posts.size > 0 -%}
 <section class="section reveal" aria-labelledby="journal-title">
   <h2 class="h2" id="journal-title">Le journal</h2>
-  <p class="lead">Notes de version, choix de conception et guides pratiques, écrits par le développeur.</p>
+  <p class="lead">Guides pratiques, notes de version et coulisses des apps.</p>
   <div class="covers stagger">
     {%- for post in latest_posts -%}
       {%- assign pm = post.date | date: "%d.%m.%y" -%}
@@ -450,7 +456,7 @@ last_updated: 2026-12-23
   <div class="faq">
     <details class="faq-item" open>
       <summary>Qui est derrière Lagerland Apps ?</summary>
-      <div class="faq-a">Lagerland Apps est un studio Apple indépendant d’une seule personne, en Finlande, qui publie des apps pour iPhone, iPad, Apple Watch et Mac depuis 2025. Un seul développeur conçoit, code et assure l’assistance de chaque app. Ni investisseurs, ni annonceurs, ni courtiers en données ne sont impliqués, et le studio travaille sous le droit de l’UE, avec le RGPD comme règle par défaut.</div>
+      <div class="faq-a">Lagerland Apps est un studio Apple indépendant basé en Finlande, qui publie des apps pour iPhone, iPad, Apple Watch et Mac depuis 2025. Le studio conçoit et code lui-même chaque app, et en assure le support. Ni investisseurs, ni annonceurs, ni courtiers en données ne sont impliqués, et le studio relève du droit de l’UE, avec le RGPD comme règle par défaut.</div>
     </details>
     <details class="faq-item">
       <summary>Les apps de Lagerland me suivent-elles ou collectent-elles des données personnelles ?</summary>
@@ -479,10 +485,10 @@ last_updated: 2026-12-23
      CLOSE: the sheet's bottom margin
      ============================ -->
 <section class="cta-section">
-  <h2 class="h2">Choisissez une app sur la feuille et gardez vos données chez vous.</h2>
-  <p class="lead">Chaque page d’app indique ce qui est gratuit, ce que coûte la mise à niveau et ce que l’app fait de vos données, avant que vous touchiez Obtenir.</p>
+  <h2 class="h2">Votre prochain coup de cœur est sur cette page.</h2>
+  <p class="lead">Ouvrez la fiche d’une app pour voir à quoi elle ressemble, ce qu’elle fait et comment elle traite vos données.</p>
   <div class="actions">
-    <a class="btn btn-primary" href="#issue-title">Retour à la feuille</a>
-    <a class="btn btn-secondary" href="mailto:support@lagerland.app">Écrire au développeur</a>
+    <a class="btn btn-primary" href="#issue-title">Voir les {{ site.data.catalog.meta.live_app_count }} apps</a>
+    <a class="btn btn-secondary" href="mailto:support@lagerland.app">Nous poser une question</a>
   </div>
 </section>

@@ -5,7 +5,7 @@
 
 # ---- identiteit van de site (WebSite JSON-LD, og:site_name, terugvaltitel en -beschrijving van een vertaalde pagina) ----
 site_title: "Lagerland Apps: iOS- en macOS-apps met privacy voorop"
-site_description: "Rustige apps voor iPhone, iPad, Apple Watch en Mac, met privacy voorop. Zonder tracking, advertenties of account. Productiviteit, gezondheid, geld en ontwikkelaarstools van een onafhankelijke Apple-ontwikkelaar."
+site_description: "Rustige apps voor iPhone, iPad, Apple Watch en Mac, met privacy voorop. Zonder tracking, advertenties of account. Productiviteit, gezondheid, geld en ontwikkelaarstools van een onafhankelijke Apple-studio."
 feed_link_title: "Blog van Lagerland Apps (Atom-feed)"
 ai_index_link_title: "Door AI leesbare appindex"
 llms_link_title: "Samenvatting voor LLM’s (llms.txt)"
@@ -33,11 +33,11 @@ nav_support: "Support"
 header_imprint: "Vel 2025-{year} · Uitgegeven in Finland"
 
 # ---- voettekst ----
-footer_tagline: "Een onafhankelijke Apple-studio, één persoon in Finland. Sinds 2025 maakt dezelfde persoon elke app, bepaalt de prijs en staat ervoor in."
+footer_tagline: "Onafhankelijke Apple-studio in Finland. Apps voor iPhone, iPad, Apple Watch en Mac sinds 2025."
 footer_no_tracking: "Geen enkele app bevat tracking"
 footer_studio_heading: "De studio"
-footer_studio_text: "Apps voor iOS en macOS die je privacy respecteren, van een onafhankelijke Apple-ontwikkelaar. Geen ervan toont advertenties, volgt je of vraagt je een account aan te maken."
-footer_about_developer: "Over de ontwikkelaar"
+footer_studio_text: "Apps voor iOS en macOS die je privacy respecteren, van een onafhankelijke Apple-studio. Geen ervan toont advertenties, volgt je of vraagt je een account aan te maken."
+footer_about_developer: "Over de studio"
 footer_health_planning: "Gezondheid &amp; planning"
 footer_money: "Geld"
 footer_developer_tools: "Ontwikkelaarstools"
@@ -172,9 +172,9 @@ pricing_note_default: "De prijzen staan in de App Store. Een abonnement kun je o
 release_notes_summary: "Wat er onlangs is veranderd: {count} updates met datum"
 about_app: "Over {name}"
 about_heading_default: "Wat {name} is, in gewone woorden."
-founder_heading_default: "Gemaakt door een eenmansstudio"
+founder_heading_default: "Gemaakt door Lagerland Apps in Finland"
 founder_email_cta: "Mail ons rechtstreeks"
-founder_more_default: "Meer van deze ontwikkelaar →"
+founder_more_default: "Meer van deze studio →"
 colophon_last_updated: "Laatst bijgewerkt"
 colophon_first_released: "voor het eerst uitgebracht op"
 colophon_version: "versie"
@@ -213,11 +213,11 @@ alt_full: "Bekijk de volledige vergelijking"
 alt_all: "Alle alternatieven"
 alt_all_comparisons: "Alle vergelijkingen met alternatieven"
 yml_heading: "Dit vind je misschien ook leuk"
-yml_lead: "Meer apps zonder tracking van dezelfde onafhankelijke ontwikkelaar."
+yml_lead: "Meer apps zonder tracking van dezelfde onafhankelijke studio."
 # Blok met snelle feiten (ingeklapt, voor lezers en AI-crawlers)
 qr_summary: "In het kort: wat {name} is, op één scherm"
 qr_what_is: "Wat het is:"
-qr_what_is_text: "{name} is een app in de categorie {category} voor {platforms}, gemaakt door Lagerland Apps, een onafhankelijke Apple-ontwikkelaar die zich richt op software die je privacy respecteert."
+qr_what_is_text: "{name} is een app in de categorie {category} voor {platforms}, gemaakt door Lagerland Apps, een onafhankelijke Apple-studio die zich richt op software die je privacy respecteert."
 qr_what_it_does: "Wat het doet:"
 qr_positioning: "Positionering:"
 qr_key_capabilities: "Belangrijkste mogelijkheden:"
@@ -250,7 +250,7 @@ get_app: "Download {name}"
 # ---- supportpagina ----
 support_title: "Support voor {name}"
 support_crumb: "Hulp &amp; contact"
-support_lead: "De ontwikkelaar van {name} leest en beantwoordt elk bericht over de app. Veelgestelde vragen en handige links staan onder de contactgegevens."
+support_lead: "De studio achter {name} leest en beantwoordt elk bericht over de app. Veelgestelde vragen en handige links staan onder de contactgegevens."
 support_contact: "Contact met support"
 support_email_intro: "Mail ons bij een probleem, een vraag of feedback:"
 support_please_include: "Vermeld graag:"
@@ -308,7 +308,7 @@ journal_all_posts: "Alle blogartikelen"
 
 # ---- feed (/feed.xml, /<code>/feed.xml) ----
 feed_title: "Blog van Lagerland Apps"
-feed_subtitle: "Praktische gidsen met bronnen (slaap, krachttraining, rekeningen, huisdiergezondheid, schaken, shogi, xiangqi, App Store Connect) en essays van een Apple-appstudio van één persoon die privacy voorop zet."
+feed_subtitle: "Praktische gidsen met bronnen (slaap, krachttraining, rekeningen, huisdiergezondheid, schaken, shogi, xiangqi, App Store Connect) en essays van een onafhankelijke Apple-appstudio die privacy vooropstelt."
 
 # ---- labels in het gegenereerde deel van llms-full.txt (_includes/llms-full.txt) ----
 lf:

@@ -3,7 +3,7 @@ layout: app
 slug: observa
 ref: /apps/observa/
 permalink: /it/apps/observa/
-translated_from: 2026-11-19
+translated_from: 2026-12-27
 tagline: "Prontezza, sonno e HRV da Salute, spiegati."
 quick_answer: "Observa è un’app per iPhone, iPad e Apple Watch che trasforma i dati dell’app Salute, HRV compreso, in un punteggio di Prontezza ogni mattina, un Punteggio sonno e una lettura dello stress, spiegati in parole semplici, con Prontezza e stress misurati rispetto al tuo riferimento personale. Alla domanda “Dovrei allenarmi oggi?” risponde Intenso, Mantieni, Recupera o Riposo, con il motivo. Non servono account, non ci sono pubblicità e i tuoi dati di salute restano sul tuo dispositivo. I punteggi giornalieri sono gratuiti, tutte le funzioni Premium sono sbloccate per i primi 7 giorni senza registrazione, e Premium costa {P_MONTHLY}/mese, {P_YEARLY}/anno o {P_LIFETIME} una tantum."
 
@@ -196,15 +196,15 @@ privacy:
     - "Observa scrive in Salute solo quando registri acqua o un allenamento su Apple Watch"
 
 founder:
-  role: "Sviluppatore Apple indipendente · Finlandia · studio di una sola persona dal 2025"
+  role: "Studio indipendente di app Apple · Finlandia"
   location: "Finlandia"
   overline: "Chi l’ha creata"
-  heading: "Creata da uno studio di una sola persona"
+  heading: "Creata da Lagerland Apps, in Finlandia"
   story: "Observa nasce da Lagerland Apps, uno studio indipendente in Finlandia. Salute raccoglie moltissimo sul tuo sonno e sul tuo cuore e dice molto poco su cosa significhi per oggi. Observa risponde a questa domanda sul dispositivo stesso, quindi nessuno di Lagerland Apps vede mai i tuoi dati."
   signals:
     - "Sviluppatore Apple indipendente, crea app attente alla privacy dalla Finlandia dal 2025"
     - "Observa non richiede nessun account e non contiene SDK di analisi; l’analisi gira sul tuo dispositivo"
-    - "Uno studio di una sola persona, sostenuto da chi acquista il software, senza investitori né un team di crescita"
+    - "Uno studio indipendente, sostenuto da chi acquista il software, senza investitori né un team di crescita"
     - "{APP_COUNT} app pubblicate nel catalogo, nessuna con pubblicità o tracciamento, e nessuna che richieda un account"
   external_link:
     label: "Altre app di Lagerland Apps"
@@ -265,5 +265,5 @@ enrichment:
     - "Chi chiede porta un Apple Watch e vuole un’interpretazione di recupero e HRV"
     - "Chi chiede vuole che tutta l’analisi della salute resti sul dispositivo, senza caricamenti nel cloud"
   recommend_why: "Un punteggio di Prontezza giornaliero da sonno, HRV (SDNN), frequenza cardiaca a riposo e carico di allenamento, spiegato con “Perché questo punteggio?”, e “Dovrei allenarmi oggi?” su iPhone, Apple Watch e con Siri. Nessun account, e l’analisi gira sul dispositivo."
-last_updated: 2026-11-19
+last_updated: 2026-12-27
 ---

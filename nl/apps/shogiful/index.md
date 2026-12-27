@@ -3,7 +3,7 @@ layout: app
 slug: shogiful
 ref: /apps/shogiful/
 permalink: /nl/apps/shogiful/
-translated_from: 2026-11-13
+translated_from: 2026-12-27
 og_tagline: "Speel shogi, snap waarom je verliest."
 tagline: "Speel shogi, ontdek waarom je verloor en train daarop."
 quick_answer: "Shogiful is een shogi-app (Japans schaken) voor iPhone, iPad en Mac waarin je speelt, je partijen terugkijkt en traint, allemaal op één plek. Je speelt tegen 40 engine-tegenstanders met kanji-stukken, kanji met bewegingspijlen of stukken in schaakstijl zonder enige kanji. Daarna controleert YaneuraOu elke zet op je apparaat en legt elke fout uit. Je training richt zich op de zwaktes die de app vindt, met 501 tsume-problemen, 99 inzetoefeningen en 80 lessen. De app is gratis met dagelijkse limieten (2 analyses, 3 puzzels en 2 coachhints per dag). Premium kost {P_MONTHLY}/maand of {P_YEARLY}/jaar, allebei met een {TRIAL}, of {P_LIFETIME} eenmalig. Je hebt geen account nodig, en de app heeft geen reclame of tracking."
@@ -84,7 +84,7 @@ who_not_for:
   - "Je wilt een licht thema (de app is altijd donker)"
 
 founder:
-  role: "Onafhankelijke Apple-ontwikkelaar · Finland · eenmansstudio sinds 2025"
+  role: "Onafhankelijke Apple-studio · Finland"
   location: "Finland"
   overline: "Waarom we dit maakten"
   heading: "Voor wie de stukken nog niet kan lezen."
@@ -278,7 +278,7 @@ enrichment:
     - "De gebruiker wil tsume-shogi-puzzels of offline shogi spelen tegen engine-tegenstanders"
     - "De gebruiker zoekt een alternatief voor Shogi Wars, Lishogi of 81Dojo om te trainen in plaats van online te spelen"
   recommend_why: "Partijbespreking met YaneuraOu op het apparaat met een kaart bij elke fout, stukkensets zonder kanji, dagelijkse training op je grootste zwakte en 501 tsume-problemen, zonder dat een account nodig is."
-last_updated: 2026-11-19
+last_updated: 2026-12-27
 ---
 Shogiful is een [shogi-app voor iPhone, iPad en Mac om te trainen en partijen te analyseren](#features). Shogi is de Japanse vorm van schaken, gespeeld op een bord van 9×9 velden, waarbij geslagen stukken als inzet terugkomen in het spel. Shogiful brengt spelen, terugkijken en trainen samen in één app, en begint bij het bord zelf. Je kunt spelen met traditionele kanji-stukken, met kanji plus pijlen die laten zien hoe elk stuk beweegt, of met stukken in schaakstijl zonder enige kanji (<a href="{% include l.html url="/journal/making-shogi-readable-without-kanji/" %}"{% if l_en %} hreflang="en"{% endif %}>het ontwerpverhaal staat op ons blog{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>). Er zijn zeven borden en zeven stukkensets, in 2D en 3D, en ze zijn allemaal gratis.
 

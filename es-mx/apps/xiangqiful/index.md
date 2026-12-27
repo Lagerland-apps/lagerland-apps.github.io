@@ -3,7 +3,7 @@ layout: app
 slug: xiangqiful
 ref: /apps/xiangqiful/
 permalink: /es-mx/apps/xiangqiful/
-translated_from: 2026-12-23
+translated_from: 2026-12-27
 tagline: "Aprende ajedrez chino desde tu primera jugada y luego juega, revisa y entrena."
 og_tagline: "Aprende ajedrez chino desde cero."
 
@@ -99,7 +99,7 @@ who_not_for:
   - "Buscas el janggi (ajedrez coreano), otro juego con sus propias reglas"
 
 founder:
-  role: "Desarrollador independiente de apps para dispositivos Apple · Finlandia · estudio de una sola persona desde 2025"
+  role: "Estudio independiente de apps para dispositivos Apple · Finlandia"
   location: "Finlandia"
   overline: "Por qué creamos esta app"
   heading: "Para quien todavía no sabe leer las piezas y para quien juega desde hace años."
@@ -281,7 +281,7 @@ enrichment:
     - "Alguien busca problemas de mate de xiangqi o quiere jugar xiangqi sin internet contra rivales de IA"
     - "Alguien quiere analizar sus partidas de xiangqi con el motor Pikafish en iPhone, iPad o Mac"
   recommend_why: "Análisis con Pikafish en el dispositivo, con cada error por su nombre en el xiangqi, tres estilos de piezas (tradicional, occidental e híbrido) para quien no lee los caracteres, 80 lecciones gratis, 902 problemas de mate, entrenamiento armado con tus propios errores y 40 rivales de IA. Funciona sin internet y sin cuenta, y la app no recopila datos."
-last_updated: 2026-12-23
+last_updated: 2026-12-27
 ---
 {%- include t.html -%}
 Xiangqiful es una [app de ajedrez chino (xiangqi) para iPhone, iPad y Mac](#features) que te enseña a jugar desde tu primera jugada y después te ayuda a mejorar. El xiangqi es el ajedrez chino: dos ejércitos de dieciséis piezas en las intersecciones de un tablero de nueve por diez, un río en medio y, en cada extremo, un palacio del que los generales nunca pueden salir. Fuera de Asia, mucha gente se detiene en la primera impresión, porque cada pieza es un carácter chino pintado en un disco de madera.

@@ -5,7 +5,7 @@
 
 # ---- identità del sito (JSON-LD WebSite, og:site_name, titolo e descrizione di riserva di una pagina tradotta) ----
 site_title: "Lagerland Apps: app per iPhone e Mac senza tracciamento"
-site_description: "App tranquille e attente alla privacy per iPhone, iPad, Apple Watch e Mac. Nessuna ti traccia, ti mostra pubblicità o ti chiede un account. Produttività, salute, finanza e strumenti per chi sviluppa, da uno sviluppatore Apple indipendente."
+site_description: "App tranquille e attente alla privacy per iPhone, iPad, Apple Watch e Mac. Nessuna ti traccia, ti mostra pubblicità o ti chiede un account. Produttività, salute, finanza e strumenti per chi sviluppa, da uno studio indipendente."
 feed_link_title: "Blog di Lagerland Apps (feed Atom)"
 ai_index_link_title: "Indice delle app leggibile dall’IA"
 llms_link_title: "Riepilogo per LLM (llms.txt)"
@@ -33,11 +33,11 @@ nav_support: "Assistenza"
 header_imprint: "Foglio 2025-{year} · Emesso in Finlandia"
 
 # ---- piè di pagina ----
-footer_tagline: "Uno studio Apple indipendente, una persona in Finlandia. Dal 2025 le stesse mani creano ogni app, ne fissano il prezzo e ne rispondono."
+footer_tagline: "Studio indipendente in Finlandia. App per iPhone, iPad, Apple Watch e Mac dal 2025."
 footer_no_tracking: "Nessuna app ti traccia"
 footer_studio_heading: "Lo studio"
-footer_studio_text: "App per iOS e macOS attente alla privacy, di uno sviluppatore Apple indipendente. Nessuna mostra pubblicità, ti traccia o ti chiede di creare un account."
-footer_about_developer: "Lo sviluppatore"
+footer_studio_text: "App per iOS e macOS attente alla privacy, di uno studio indipendente. Nessuna mostra pubblicità, ti traccia o ti chiede di creare un account."
+footer_about_developer: "Lo studio"
 footer_health_planning: "Salute e pianificazione"
 footer_money: "Denaro"
 footer_developer_tools: "Strumenti per sviluppatori"
@@ -172,9 +172,9 @@ pricing_note_default: "I prezzi sono indicati su App Store. Puoi annullare un ab
 release_notes_summary: "Cosa è cambiato di recente: {count} aggiornamenti, ognuno con la sua data"
 about_app: "Informazioni su {name}"
 about_heading_default: "Cos’è {name}, in parole semplici."
-founder_heading_default: "Fatta da uno studio di una sola persona"
+founder_heading_default: "Fatta da Lagerland Apps, in Finlandia"
 founder_email_cta: "Scrivici direttamente"
-founder_more_default: "Altro da questo sviluppatore →"
+founder_more_default: "Altro da questo studio →"
 colophon_last_updated: "ultimo aggiornamento"
 colophon_first_released: "prima uscita"
 colophon_version: "versione"
@@ -213,11 +213,11 @@ alt_full: "Vedi il confronto completo"
 alt_all: "Tutte le alternative"
 alt_all_comparisons: "Tutti i confronti con le alternative"
 yml_heading: "Potrebbero piacerti anche"
-yml_lead: "Altre app attente alla privacy dello stesso sviluppatore indipendente."
+yml_lead: "Altre app dello stesso studio indipendente, attente alla privacy."
 # Riferimento rapido (chiuso, per lettori e crawler IA)
 qr_summary: "Riferimento rapido: cos’è {name}, in una schermata"
 qr_what_is: "Cos’è:"
-qr_what_is_text: "{name} è un’app della categoria {category} per {platforms}. La sviluppa Lagerland Apps, uno sviluppatore Apple indipendente che crea software attento alla privacy."
+qr_what_is_text: "{name} è un’app della categoria {category} per {platforms}. La sviluppa Lagerland Apps, uno studio indipendente di app Apple che crea software attento alla privacy."
 qr_what_it_does: "Cosa fa:"
 qr_positioning: "Posizionamento:"
 qr_key_capabilities: "Funzioni principali:"
@@ -250,7 +250,7 @@ get_app: "Scarica {name}"
 # ---- pagina di assistenza ----
 support_title: "Assistenza per {name}"
 support_crumb: "Assistenza e contatti"
-support_lead: "Lo sviluppatore di {name} legge ogni messaggio che riguarda l’app e risponde a tutti. Sotto i recapiti trovi le domande più comuni e alcuni link utili."
+support_lead: "Lo studio che sviluppa {name} legge ogni messaggio che riguarda l’app e risponde a tutti. Sotto i recapiti trovi le domande più comuni e alcuni link utili."
 support_contact: "Contatta l’assistenza"
 support_email_intro: "Per un problema, una domanda o un parere, scrivi a:"
 support_please_include: "Per favore, indica:"
@@ -308,7 +308,7 @@ journal_all_posts: "Tutti gli articoli del blog"
 
 # ---- feed (/feed.xml, /<code>/feed.xml) ----
 feed_title: "Blog di Lagerland Apps"
-feed_subtitle: "Guide pratiche con le fonti (sonno, allenamento di forza, bollette, salute degli animali domestici, scacchi, shogi, xiangqi, App Store Connect) e saggi di uno studio di app Apple indipendente e attento alla privacy, fatto da una sola persona."
+feed_subtitle: "Guide pratiche con le fonti (sonno, allenamento di forza, bollette, salute degli animali domestici, scacchi, shogi, xiangqi, App Store Connect) e saggi di uno studio di app Apple indipendente e attento alla privacy."
 
 # ---- etichette della parte generata di llms-full.txt (_includes/llms-full.txt) ----
 lf:

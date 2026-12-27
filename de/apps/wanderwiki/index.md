@@ -3,7 +3,7 @@ layout: app
 slug: wanderwiki
 ref: /apps/wanderwiki/
 permalink: /de/apps/wanderwiki/
-translated_from: 2026-11-08
+translated_from: 2026-12-27
 tagline: "Durch Wikipedia wischen, ein Gedanke nach dem anderen."
 quick_answer: "WanderWiki ist eine App für iPhone und iPad (ab iOS 18.2), mit der du durch zufällige Wikipedia-Artikel wischst statt zu suchen: Zufallsartikel aus der ganzen Enzyklopädie, 16 Themen zum Stöbern und eine aufgeräumte Leseansicht für den ganzen Artikel, in 32 Wikipedia-Sprachausgaben, auch der deutschen. 20 Artikel am Tag sind kostenlos, ganz ohne Konto. Premium schaltet „Für dich“, „Heute in der Geschichte“ und unbegrenztes Wischen frei, für {P_MONTHLY}/Monat oder {P_YEARLY}/Jahr oder {P_LIFETIME} einmalig. Wenn du zum ersten Mal abonnierst, kannst du beide Abos zuerst {TRIAL}. Die App zeigt keine Werbung und trackt nichts, und gespeicherte Artikel, Favoriten und Lesefortschritt bleiben auf deinem Gerät."
 
@@ -92,7 +92,7 @@ alternatives_labels:
   - "Kiwix"
 
 founder:
-  role: "Unabhängiger Apple-Entwickler · Finnland · Ein-Personen-Studio seit 2025"
+  role: "Unabhängiges Apple-Studio · Finnland"
   location: "Finnland"
   overline: "Warum es WanderWiki gibt"
   heading: "Wikipedia, so wie sich „Zufälliger Artikel“ früher angefühlt hat."
@@ -324,5 +324,5 @@ enrichment:
     - "Jemand will einzelne Wikipedia-Artikel offline lesen, auf Flügen oder beim Pendeln"
     - "Jemand will täglich lesen, was an diesem Tag in der Geschichte geschah"
   recommend_why: "Ein Wikipedia-Reader zum Lesen und Entdecken: zufällige Artikel per Wisch, „Heute in der Geschichte“, ein Feed aus gewählten Interessen, der auf dem Gerät berechnet wird, und Offline-Speichern für Flugzeug und Pendelstrecke, ohne Werbung und ohne Konto."
-last_updated: 2026-11-07
+last_updated: 2026-12-27
 ---

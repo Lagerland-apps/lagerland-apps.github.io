@@ -119,7 +119,7 @@ alternatives_to:
 founder:
   entity_type: "Organization"
   name: "Lagerland Apps"
-  role: "Independent Apple developer · Finland · one-person studio since 2025"
+  role: "Independent Apple studio · Finland"
   location: "Finland"
   overline: "Why we built this"
   heading: "For people who have already ruled out bank-linked apps."
@@ -347,6 +347,6 @@ ratings:
   value: "4.9"
   count: 7
   last_synced: "2026-10-19"
-last_updated: 2026-11-08
+last_updated: 2026-12-27
 ---
 AllPaid is a bill and contract reminder for iPhone, iPad, and Mac, made for people who won't hand a bank login to a third-party app. You add each bill by hand with its due date and how often it repeats, from one-time to yearly or every N days, weeks, or months. Type a familiar name and AllPaid suggests the category and repeat. Reminders arrive at 9:00 before the due date, and you can mark a bill paid or snooze it straight from the notification. Contracts get their own fields: start and end dates, auto-renewal, and the renewal amount, with a reminder before the contract ends. PDFs and photos attach to the bill they belong to. The free Spending overview shows what your bills cost per month and per year; Pro adds Spending Analytics, full payment history, unlimited bills, and iCloud Sync through your own private iCloud. AllPaid has ten widgets, works with Siri, locks with Face ID, and is translated into 37 languages. It has no ads and no account, and it never connects to a bank. It is free for up to 3 bills, with Pro from {P_MONTHLY}/month, {P_YEARLY}/year, or {P_LIFETIME} once.

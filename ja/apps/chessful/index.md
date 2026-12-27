@@ -3,7 +3,7 @@ layout: app
 slug: chessful
 ref: /apps/chessful/
 permalink: /ja/apps/chessful/
-translated_from: 2026-12-23
+translated_from: 2026-12-27
 tagline: "ミスの理由を説明し、そのミスで練習できるチェスアプリ。"
 og_tagline: "ミスの理由がわかるチェス。"
 quick_answer: "Chessfulは、棋譜解析と練習ができるiPhone、iPad、Mac向けのチェスアプリです。Stockfishが対局の全手をデバイス上で調べ、ミスの理由をレベルに合ったわかりやすい言葉で説明し、そのミスが毎日のトレーニングの問題になります。初心者にも、上達を目指す人にも向いています。無料のレッスン156本、53テーマの問題15,000問、エンドゲーム96局面、Elo 400〜2400の対戦相手40人を収録し、Chess.comやLichessの対局はユーザー名かPGNファイルで取り込めます。無料版には1日の上限（解析2局、問題3問、コーチのヒント2回）があります。Proは月額{P_MONTHLY}か年額{P_YEARLY}（どちらも{TRIAL}付き）、または{P_LIFETIME}の買い切りです。対局は自分のiCloudを通じてデバイス間で同期されます。アカウントは不要で、広告も解析ツールもトラッキングもありません。"
@@ -86,7 +86,7 @@ who_not_for:
   - "有名プレイヤーのコースを受けたい人（Magnus Trainerはそれが中心ですが、Chessfulにはありません）"
 
 founder:
-  role: "Appleプラットフォームの個人開発者・フィンランド・2025年から一人で営むスタジオ"
+  role: "Appleプラットフォームの独立系スタジオ・フィンランド"
   location: "フィンランド"
   overline: "開発の理由"
   heading: "ミスを言葉で説明してほしい人のために。"
@@ -99,7 +99,7 @@ founder:
   external_link:
     label: "Lagerlandスタジオの成り立ちを読む →"
     href: "/ja/lagerland-apps/"
-  response_time: "サポートへのメールは1つの受信箱に届き、開発者本人が返信します。通常は1日以内です。"
+  response_time: "サポートへのメールは1つの受信箱に届き、スタジオが直接返信します。通常は1日以内です。"
 
 value_points:
   - title: "負けた理由がわかる"
@@ -279,7 +279,7 @@ enrichment:
   pricing_tiers:
     - "無料版：レッスン156本とミス解説、1日あたり解析2局、問題3問、コーチのヒント2回、最初の対戦相手10人、ユーザー名かPGNでの対局の取り込み、iCloud同期"
     - "Pro：解析、問題、ヒントが無制限、対戦相手40人、エンドゲーム96局面、反復練習付きのオープニングレパートリーの全体、「週間比較」と「弱点の傾向」（月額{P_MONTHLY}か年額{P_YEARLY}、どちらも{TRIAL}付き、または{P_LIFETIME}の買い切り）"
-last_updated: 2026-12-24
+last_updated: 2026-12-27
 ---
 {%- include t.html -%}
 Chessfulは、同じような負け方を繰り返しているのに原因がわからない人のための、[iPhone・iPad・Mac向けのチェスの棋譜解析・練習アプリ](#features)です。対局が終わると、Stockfishがデバイス上で全手を調べます。ミスごとのカードには、指した手、最善手、レベルに合わせた短い解説、指した手を咎める手順が載ります。そのミスが[毎日のトレーニング](#how-it-works)の問題になり、解けなかった問題は解けるまで間隔反復で出し直されます。
@@ -288,4 +288,4 @@ Chessfulは、同じような負け方を繰り返しているのに原因がわ
 
 アプリ内の対戦相手は40人で、強さはElo 400〜2400です（段階をどう決めたかは<a href="{% include l.html url="/journal/forty-chess-opponents/" %}"{% if l_en %} hreflang="en"{% endif %}>40人の対戦相手についての記事{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>にあります）。Chess.comやLichessで指した対局を、ユーザー名かPGNファイルで取り込むこともできます。盤は2Dか3Dで、スタイルは9種類です。解析のほかに、盤の見方から始まるレッスン156本、53テーマの問題15,000問、全力のStockfishと指すエンドゲーム96局面、自分の対局から作るオープニングレパートリーがあります。チェスアプリ全体を見比べるなら<a href="{% include l.html url="/guides/best-chess-apps-iphone/" %}"{% if l_en %} hreflang="en"{% endif %}>iPhone向けチェスアプリのおすすめガイド{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>を、Chess.com、Lichess、Magnus Trainer、Chessisとの違いは[比較表](#compare-heading-chessful)をご覧ください。
 
-Chessfulにオンライン対局はなく、対局はデバイスと自分のiCloudに残ります。無料版ではすべてのレッスンと解説が使え、解析は1日2局、問題は1日3問、コーチのヒントは1日2回までです。Proではこの上限がなくなり、対戦相手40人、エンドゲーム96局面、レパートリーの全体が使えます。料金は月額{P_MONTHLY}か年額{P_YEARLY}（どちらも{TRIAL}付き）、または1回払いの[買い切り](#pricing)で{P_LIFETIME}です。<a href="{% include l.html url="/apps/chessful/privacy/" %}"{% if l_en %} hreflang="en"{% endif %}>アカウントは不要で、広告も解析ツールもトラッキングもありません{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>。Lagerland Appsには、将棋の<a href="{% include l.html url="/apps/shogiful/" %}"{% if l_en %} hreflang="en"{% endif %}>Shogiful{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>と、中国将棋（シャンチー）の<a href="{% include l.html url="/apps/xiangqiful/" %}"{% if l_en %} hreflang="en"{% endif %}>Xiangqiful{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>もあります。Chessfulは、フィンランドの個人開発者Lagerland Appsが公開しています。
+Chessfulにオンライン対局はなく、対局はデバイスと自分のiCloudに残ります。無料版ではすべてのレッスンと解説が使え、解析は1日2局、問題は1日3問、コーチのヒントは1日2回までです。Proではこの上限がなくなり、対戦相手40人、エンドゲーム96局面、レパートリーの全体が使えます。料金は月額{P_MONTHLY}か年額{P_YEARLY}（どちらも{TRIAL}付き）、または1回払いの[買い切り](#pricing)で{P_LIFETIME}です。<a href="{% include l.html url="/apps/chessful/privacy/" %}"{% if l_en %} hreflang="en"{% endif %}>アカウントは不要で、広告も解析ツールもトラッキングもありません{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>。Lagerland Appsには、将棋の<a href="{% include l.html url="/apps/shogiful/" %}"{% if l_en %} hreflang="en"{% endif %}>Shogiful{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>と、中国将棋（シャンチー）の<a href="{% include l.html url="/apps/xiangqiful/" %}"{% if l_en %} hreflang="en"{% endif %}>Xiangqiful{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>もあります。Chessfulは、フィンランドの独立系スタジオLagerland Appsが公開しています。

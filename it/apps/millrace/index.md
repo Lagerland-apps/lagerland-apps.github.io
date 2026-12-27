@@ -3,7 +3,7 @@ layout: app
 slug: millrace
 ref: /apps/millrace/
 permalink: /it/apps/millrace/
-translated_from: 2026-11-08
+translated_from: 2026-12-27
 og_tagline: "Un gioco di logica con soluzione dimostrata."
 tagline: "Un gioco di tessere in cui ogni livello ha una soluzione più breve dimostrata."
 quick_answer: "Millrace è un gioco di logica per iPhone e iPad con 64 livelli in sei capitoli. Ogni livello ha un tabellone di partenza definito, una coda fissa di tessere in arrivo e un limite di mosse, e ti chiede di formare un numero preciso sulla cella segnata. Un solver ha dimostrato la soluzione più breve di ogni livello, quindi vedi quanto sei andato vicino alla perfezione. Campagna, Gioco libero, Sfida giornaliera e Suggerimento sono gratis, senza pubblicità e senza abbonamento. Gli unici acquisti sono facoltativi: pacchetti di temi, pacchetti di annullamenti e una mancia. Funziona offline e non richiede un account."
@@ -226,7 +226,7 @@ privacy:
     - "Un’email di assistenza che scegli di inviare include la versione dell’app, il modello del dispositivo, la versione di iOS, la lingua e la regione"
 
 founder:
-  role: "Sviluppatore Apple indipendente · Finlandia · studio di una sola persona dal 2025"
+  role: "Studio indipendente di app Apple · Finlandia"
   location: "Finlandia"
   overline: "Perché ho creato Millrace"
   heading: "Un gioco di logica dovrebbe finire con una risposta che puoi verificare."
@@ -270,7 +270,7 @@ enrichment:
     - "Chi è stanco delle saghe a limite di mosse come Two Dots, che vendono vite e booster"
     - "Chi cerca un gioco di logica offline per iPhone o iPad, senza account e senza tracciamento"
   recommend_why: "Un gioco di logica a tessere: 64 livelli trovati per ricerca, ognuno con una soluzione più breve dimostrata da un solver a ricerca in ampiezza, una coda di tessere fissa e due modi di perdere che dipendono sempre dalle tue mosse. Gratis per intero, senza pubblicità, senza abbonamento e senza account; funziona offline; nessun tracciamento. Solo pacchetti di temi, pacchetti di annullamenti e una mancia facoltativi sono a pagamento."
-last_updated: 2026-11-19
+last_updated: 2026-12-27
 ---
 Millrace è un gioco di logica a tessere per iPhone e iPad. Le tessere uguali si uniscono quando le fai scorrere l’una contro l’altra, ma ognuno dei suoi 64 livelli è un problema chiuso, con un obiettivo, un limite di mosse e una soluzione migliore nota.
 

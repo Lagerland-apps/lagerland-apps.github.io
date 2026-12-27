@@ -3,7 +3,7 @@ layout: app
 slug: shogiful
 ref: /apps/shogiful/
 permalink: /pt-br/apps/shogiful/
-translated_from: 2026-11-13
+translated_from: 2026-12-27
 og_tagline: "Jogue shogi e entenda por que perdeu."
 tagline: "Jogue shogi, descubra por que perdeu e treine justamente isso."
 quick_answer: "O Shogiful é um app de xadrez japonês (shogi) para iPhone, iPad e Mac em que você joga, revisa suas partidas e treina no mesmo lugar. São 40 adversários controlados pelo motor, e você escolhe peças com kanji, kanji com setas de movimento ou peças no estilo do xadrez, sem nenhum kanji. Depois, o YaneuraOu confere cada lance no próprio aparelho e explica cada erro, e o treino mira nos pontos fracos que ele encontra, com 501 problemas de tsume, 99 exercícios de colocação e 80 lições. A versão grátis tem limites diários (2 análises, 3 problemas e 2 dicas do treinador por dia); o Premium custa {P_MONTHLY}/mês ou {P_YEARLY}/ano, cada um com {TRIAL}, ou {P_LIFETIME} uma única vez. Não há conta, e o app não tem anúncios nem rastreamento."
@@ -85,7 +85,7 @@ who_not_for:
   - "Quer um tema claro (o app é sempre escuro)."
 
 founder:
-  role: "Desenvolvedor Apple independente · Finlândia · estúdio de uma só pessoa desde 2025"
+  role: "Estúdio independente de apps Apple · Finlândia"
   location: "Finlândia"
   overline: "Por que criamos o Shogiful"
   heading: "Para quem ainda não sabe ler as peças."
@@ -279,7 +279,7 @@ enrichment:
     - "A pessoa quer problemas de tsume-shogi ou jogar shogi offline contra adversários controlados pelo motor"
     - "A pessoa procura uma alternativa a Shogi Wars, Lishogi ou 81Dojo para treinar, e não para jogar online"
   recommend_why: "Revisão da partida com o YaneuraOu no próprio aparelho e um cartão para cada erro, conjuntos de peças sem kanji, treino diário voltado ao seu principal ponto fraco e 501 problemas de tsume, sem conta obrigatória."
-last_updated: 2026-12-23
+last_updated: 2026-12-27
 ---
 {%- include t.html -%}
 O Shogiful é um [app de shogi para iPhone, iPad e Mac feito para treinar e analisar partidas](#features). O shogi é a versão japonesa do xadrez, jogada em um tabuleiro de 9×9 em que as peças capturadas voltam ao jogo como colocações. O Shogiful junta jogo, revisão e treino em um só app, e começa pelo próprio tabuleiro. Você pode jogar com peças tradicionais de kanji, com kanji acompanhados de setas que mostram como cada peça se move ou com peças no estilo do xadrez, sem nenhum kanji (<a href="{% include l.html url="/journal/making-shogi-readable-without-kanji/" %}"{% if l_en %} hreflang="en"{% endif %}>a história desse design está no blog{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>). São sete tabuleiros e sete conjuntos de peças, em 2D e 3D, todos grátis.

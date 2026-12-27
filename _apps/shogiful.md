@@ -119,7 +119,7 @@ who_not_for:
 founder:
   entity_type: "Organization"
   name: "Lagerland Apps"
-  role: "Independent Apple developer · Finland · one-person studio since 2025"
+  role: "Independent Apple studio · Finland"
   location: "Finland"
   overline: "Why we built this"
   heading: "For the player who can't read the pieces yet."
@@ -333,7 +333,7 @@ ratings:
   count: 22
   last_synced: "2026-12-09"
 related_apps: ["xiangqiful", "chessful"]
-last_updated: 2026-11-13
+last_updated: 2026-12-27
 ---
 Shogiful is a [shogi training and analysis app for iPhone, iPad, and Mac](#features). Shogi is the Japanese form of chess, played on a 9×9 board where captured pieces come back into play as drops. Shogiful puts play, review, and training in one app, and it starts with the board itself. You can play with traditional kanji pieces, with kanji plus arrows that show how each piece moves, or with chess-style pieces that have no kanji at all ([the design story is in the journal](/journal/making-shogi-readable-without-kanji/)). There are seven boards and seven piece sets, in 2D and 3D, and all of them are free.
 

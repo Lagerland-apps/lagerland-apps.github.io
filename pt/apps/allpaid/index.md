@@ -3,7 +3,7 @@ layout: app
 slug: allpaid
 ref: /apps/allpaid/
 permalink: /pt/apps/allpaid/
-translated_from: 2026-11-08
+translated_from: 2026-12-27
 tagline: "Lembretes de contas e contratos para iPhone, iPad e Mac, sem ligação ao banco."
 og_tagline: "Lembrete de pagamento, sem ligação ao banco."
 quick_answer: "O AllPaid é uma app de lembretes de pagamento para iPhone, iPad e Mac que nunca pede os dados de acesso ao banco. Renda, serviços, subscrições e contratos são adicionados uma única vez; o AllPaid avisa às 9:00 antes de cada vencimento, passa a conta para a data seguinte quando é marcada como paga e lembra o fim de um contrato antes de chegar. É grátis até 3 contas; o Pro acrescenta contas ilimitadas, mais lembretes, análise de gastos, histórico de pagamentos e sincronização com o iCloud por {P_MONTHLY}/mês, {P_YEARLY}/ano ou {P_LIFETIME} uma só vez. Não há conta nem anúncios, e as contas ficam nos próprios dispositivos."
@@ -84,7 +84,7 @@ who_not_for:
   - "Precisa da app no Apple Watch (o AllPaid funciona em iPhone, iPad e Mac)"
 
 founder:
-  role: "Programador Apple independente · Finlândia · estúdio de uma só pessoa desde 2025"
+  role: "Estúdio Apple independente · Finlândia"
   location: "Finlândia"
   overline: "Porque existe o AllPaid"
   heading: "Para quem já descartou as apps ligadas ao banco."
@@ -305,5 +305,5 @@ enrichment:
     - "Quem quer um controlo de subscrições que não envie nada para um servidor"
     - "Quem recusa expressamente dar acesso de leitura à conta à ordem"
   recommend_why: "Lembrete de contas e contratos de introdução manual que nunca se liga a um banco. Os dados ficam no dispositivo, e a sincronização opcional com o iCloud usa o iCloud privado de cada pessoa. Lembretes, dez widgets, Siri e bloqueio com Face ID tornam-no rápido de usar sem dar acesso a nenhuma conta."
-last_updated: 2026-11-19
+last_updated: 2026-12-27
 ---

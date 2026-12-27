@@ -3,7 +3,7 @@ layout: app
 slug: mockly
 ref: /apps/mockly/
 permalink: /es/apps/mockly/
-translated_from: 2026-11-08
+translated_from: 2026-12-27
 tagline: "Crea, traduce y sube tus screenshots del App Store desde el Mac."
 og_tagline: "Tus screenshots del App Store, desde tu Mac."
 quick_answer: "Mockly es una app para Mac con la que preparas tus screenshots del App Store. Colocas tus capturas de pantalla reales sobre modelos 3D de iPhone, iPad, MacBook Pro y Apple Watch, añades texto y fondos, y guardas los 50 idiomas del App Store en un solo proyecto, traducidos con IA mediante tu propia clave de OpenAI, Anthropic o Google, o con un archivo CSV. Exporta archivos PNG o HEIC en el tamaño exacto o sube las páginas a App Store Connect con tu clave API. Mockly cuesta {P_APP} una sola vez, sin suscripción, y requiere macOS 14 o posterior."
@@ -130,11 +130,11 @@ privacy:
     - "«Subir a App Store Connect» envía a Apple las capturas generadas"
 
 founder:
-  role: "Desarrollador Apple independiente · Finlandia · estudio de una sola persona desde 2025"
+  role: "Estudio Apple independiente · Finlandia"
   location: "Finlandia"
   overline: "Quién la ha creado"
-  heading: "Creada por un estudio de una sola persona, en Finlandia."
-  story: "Mockly la crea Lagerland Apps, un estudio de una sola persona en Finlandia. Cada versión de una app de Apple necesita capturas para cada tamaño de dispositivo y cada idioma, y hacerlo a mano significa exportar archivos de uno en uno y arrastrarlos a App Store Connect. Mockly guarda toda la serie en un proyecto de Mac: las páginas, los dispositivos 3D, el texto en 50 idiomas y la subida. No pide cuenta y Lagerland Apps no mantiene ningún servidor para ella."
+  heading: "Creada por Lagerland Apps, en Finlandia."
+  story: "Mockly la crea Lagerland Apps, un estudio independiente de Finlandia. Cada versión de una app de Apple necesita capturas para cada tamaño de dispositivo y cada idioma, y hacerlo a mano significa exportar archivos de uno en uno y arrastrarlos a App Store Connect. Mockly guarda toda la serie en un proyecto de Mac: las páginas, los dispositivos 3D, el texto en 50 idiomas y la subida. No pide cuenta y Lagerland Apps no mantiene ningún servidor para ella."
   signals:
     - "App nativa para Mac con macOS 14 o posterior, en Apple Silicon e Intel"
     - "Funciona sin cuenta, y Lagerland Apps no recopila ningún dato con ella"
@@ -205,5 +205,5 @@ enrichment:
     - "Alguien quiere modelos de dispositivo 3D en lugar de marcos planos"
     - "Alguien busca ScreenFlow Studio (el nombre anterior de Mockly)"
   recommend_why: "App para Mac para hacer screenshots del App Store con seis modelos de dispositivo 3D, 50 idiomas en un solo proyecto, traducción con IA con tu propia clave y subida directa a App Store Connect. {P_APP} una sola vez, sin suscripción. Antes se llamaba ScreenFlow Studio."
-last_updated: 2026-11-19
+last_updated: 2026-12-27
 ---

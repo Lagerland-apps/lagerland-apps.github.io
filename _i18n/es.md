@@ -361,6 +361,8 @@ Tier 4 batch 4 (2026-11-19).
 
 ## Decisions from the Tier 1 reviews (2026-11-19)
 
+- (Superseded 2026-12-27: never « one person » in any form; the founder line is only the « independent studio »
+  form, see TRANSLATION.md 6.3.)
 - Founder lines mirror the two English forms: «Desarrollador Apple independiente · Finlandia · estudio de una sola
   persona desde 2025» and «Estudio Apple independiente · Finlandia». Never «desarrollador independiente de Apple»
   (reads as Apple's own developer, or "independent from Apple").

@@ -3,7 +3,7 @@ layout: app
 slug: shogiful
 ref: /apps/shogiful/
 permalink: /ja/apps/shogiful/
-translated_from: 2026-11-13
+translated_from: 2026-12-27
 og_tagline: "負けた理由がわかる将棋アプリ"
 tagline: "指して、敗因を知り、そこを鍛える。"
 quick_answer: "Shogifulは、指した将棋の棋譜解析と、弱点に合わせたトレーニングができるiPhone・iPad・Mac向けの将棋アプリです。対局後は、やねうら王（YaneuraOu）がデバイス上で全手を調べ、悪手を一つずつ解説します。見つかった弱点は、詰将棋501問、駒打ちドリル99問、80レッスンで鍛えられます。対局相手は、エンジンが指す40人。駒は漢字のほか、動き方の矢印が付いた漢字と、漢字のないチェス風も選べます。無料版は1日に解析2局、問題3問、コーチのヒント2回まで。プレミアムは月額{P_MONTHLY}か年額{P_YEARLY}（どちらも{TRIAL}付き）、または{P_LIFETIME}の買い切りです。アカウントは不要で、広告もトラッキングもありません。"
@@ -84,7 +84,7 @@ who_not_for:
   - "ライトテーマがほしい人（画面は常にダークテーマです）"
 
 founder:
-  role: "Appleプラットフォームの個人開発者・フィンランド・2025年から一人で営むスタジオ"
+  role: "Appleプラットフォームの独立系スタジオ・フィンランド"
   location: "フィンランド"
   overline: "開発の理由"
   heading: "悪手の理由を、言葉で知りたい人のために。"
@@ -97,7 +97,7 @@ founder:
   external_link:
     label: "Lagerlandスタジオの成り立ちを読む →"
     href: "/ja/lagerland-apps/"
-  response_time: "サポートへのメールは1つの受信箱に届き、開発者本人が返信します。通常は1日以内です。"
+  response_time: "サポートへのメールは1つの受信箱に届き、スタジオが直接返信します。通常は1日以内です。"
 
 value_points:
   - title: "形勢が動いた一手がわかる"
@@ -278,7 +278,7 @@ enrichment:
     - "将棋を覚えたい人。特にチェス経験者"
     - "漢字のない駒で指したい人"
   recommend_why: "デバイス上のやねうら王による棋譜検討と悪手ごとのカード、いちばんの弱点を狙う毎日のトレーニング、詰将棋501問があり、漢字のない駒も選べます。アカウントは不要です。"
-last_updated: 2026-12-24
+last_updated: 2026-12-27
 ---
 Shogifulは、[棋譜解析、対局、トレーニングができるiPhone・iPad・Mac向けの将棋アプリ](#features)です。指して、検討して、弱点を練習するまでが、この1本にまとまっています。盤7種と駒7種は2Dと3Dの両方で使え、すべて無料です。駒は昔ながらの漢字のほか、動き方の矢印が付いた漢字と、漢字のないチェス風も選べます（[デザインの経緯はブログ](/journal/making-shogi-readable-without-kanji/){: hreflang="en"}（英語））。
 
@@ -288,4 +288,4 @@ Shogifulは、[棋譜解析、対局、トレーニングができるiPhone・iP
 
 対戦相手は、Koishi（小石）からMeijin（名人）まで8段階の40人です。前の相手に2回勝つと、次が解放されます。ほかのアプリの棋譜は、KIFファイルで取り込めます。Shogifulにオンライン対局はないため、人とのレート戦には将棋ウォーズ、Lishogi、81Dojoが向いています。違いは[比較表](#compare-heading-shogiful)にまとめました。ぴよ将棋や定番のオフラインアプリまで含めた全体像は、[iPhone向け将棋アプリのガイド](/ja/guides/best-shogi-apps-iphone/)をご覧ください。
 
-無料版でも対局は無制限で、1日に解析2局、問題3問、コーチのヒント2回が使えます。プレミアムではこの制限がなくなり、すべてのドリルとレッスンが使えます。料金は月額{P_MONTHLY}か年額{P_YEARLY}（どちらも{TRIAL}付き）、または1回払いの[買い切り](#pricing)で{P_LIFETIME}です。[アカウントは不要で、広告もトラッキングもありません](/ja/apps/shogiful/privacy/)。Lagerland Appsには、チェスの[Chessful](/ja/apps/chessful/)と中国将棋（シャンチー）の[Xiangqiful](/ja/apps/xiangqiful/)もあります。Shogifulは、フィンランドの個人開発者Lagerland Appsが公開しています。
+無料版でも対局は無制限で、1日に解析2局、問題3問、コーチのヒント2回が使えます。プレミアムではこの制限がなくなり、すべてのドリルとレッスンが使えます。料金は月額{P_MONTHLY}か年額{P_YEARLY}（どちらも{TRIAL}付き）、または1回払いの[買い切り](#pricing)で{P_LIFETIME}です。[アカウントは不要で、広告もトラッキングもありません](/ja/apps/shogiful/privacy/)。Lagerland Appsには、チェスの[Chessful](/ja/apps/chessful/)と中国将棋（シャンチー）の[Xiangqiful](/ja/apps/xiangqiful/)もあります。Shogifulは、フィンランドの独立系スタジオLagerland Appsが公開しています。

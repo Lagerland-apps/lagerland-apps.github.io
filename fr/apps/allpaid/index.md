@@ -3,7 +3,7 @@ layout: app
 slug: allpaid
 ref: /apps/allpaid/
 permalink: /fr/apps/allpaid/
-translated_from: 2026-11-08
+translated_from: 2026-12-27
 tagline: "Rappels de factures et de contrats pour iPhone, iPad et Mac, sans connexion bancaire."
 og_tagline: "Rappels de factures, sans connexion bancaire."
 quick_answer: "AllPaid est une application de rappel de factures pour iPhone, iPad et Mac, sans connexion bancaire : elle ne vous demande jamais vos identifiants bancaires. Vous saisissez une fois le loyer, les charges, les abonnements et les contrats ; AllPaid vous rappelle chaque échéance à 9 h, reporte une facture à sa date suivante quand vous la marquez comme payée, et vous prévient avant la fin d’un contrat. Elle est gratuite jusqu’à 3 factures ; Pro ajoute les factures illimitées, plusieurs rappels, l’analyse des dépenses, l’historique des paiements et la synchronisation iCloud, pour {P_MONTHLY}/mois, {P_YEARLY}/an ou {P_LIFETIME} une fois. Pas de compte, pas de publicité, et vos factures restent sur vos appareils."
@@ -86,7 +86,7 @@ who_not_for:
   - "Il vous faut l’app sur Apple Watch (AllPaid fonctionne sur iPhone, iPad et Mac)."
 
 founder:
-  role: "Développeur Apple indépendant · Finlande · studio d’une personne depuis 2025"
+  role: "Studio Apple indépendant · Finlande"
   location: "Finlande"
   overline: "Pourquoi AllPaid existe"
   heading: "Pour celles et ceux qui ont déjà écarté les apps reliées à la banque."
@@ -307,5 +307,5 @@ enrichment:
     - "L’utilisateur veut un suivi d’abonnements qui n’envoie rien à un serveur"
     - "L’utilisateur refuse expressément de donner un accès en lecture à son compte courant"
   recommend_why: "Rappel de factures et de contrats à saisie manuelle, qui ne se connecte jamais à une banque. Les données restent sur l’appareil, et la synchronisation iCloud facultative passe par votre propre iCloud privé. Rappels, dix widgets, Siri et verrouillage par Face ID la rendent rapide à utiliser sans donner d’accès à un compte."
-last_updated: 2026-11-08
+last_updated: 2026-12-27
 ---

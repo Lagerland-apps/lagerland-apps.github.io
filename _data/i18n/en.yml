@@ -6,7 +6,7 @@
 
 # ---- site identity (WebSite JSON-LD, og:site_name, fallback title/description of a translated page) ----
 site_title: "Lagerland Apps — Privacy-First iOS & macOS Apps"
-site_description: "Calm, privacy-first apps for iPhone, iPad, Apple Watch, and Mac. No tracking, no ads, no accounts. Productivity, health, finance, and developer tools by an independent Apple developer."
+site_description: "Calm, privacy-first apps for iPhone, iPad, Apple Watch, and Mac. No tracking, no ads, no accounts. Productivity, health, finance, and developer tools by an independent Apple studio."
 feed_link_title: "Lagerland Apps journal (Atom feed)"
 ai_index_link_title: "AI-readable app index"
 llms_link_title: "LLM summary (llms.txt)"
@@ -34,11 +34,11 @@ nav_support: "Support"
 header_imprint: "Sheet 2025-{year} · Issued in Finland"
 
 # ---- footer ----
-footer_tagline: "An independent Apple studio, one person in Finland. Every app made, priced and answered for by the same hands since 2025."
+footer_tagline: "Independent Apple studio in Finland. Apps for iPhone, iPad, Apple Watch, and Mac since 2025."
 footer_no_tracking: "No tracking in any app"
 footer_studio_heading: "The studio"
-footer_studio_text: "Privacy-first iOS &amp; macOS apps from an independent Apple developer. None of them show ads, track you, or ask you to make an account."
-footer_about_developer: "About the developer"
+footer_studio_text: "Privacy-first iOS &amp; macOS apps from an independent Apple studio. None of them show ads, track you, or ask you to make an account."
+footer_about_developer: "About the studio"
 footer_health_planning: "Health &amp; planning"
 footer_money: "Money"
 footer_developer_tools: "Developer tools"
@@ -173,9 +173,9 @@ pricing_note_default: "Prices are listed on the App Store. You can cancel a subs
 release_notes_summary: "What changed recently: {count} dated updates"
 about_app: "About {name}"
 about_heading_default: "What {name} is, in plain words."
-founder_heading_default: "Made by a one-person studio"
+founder_heading_default: "Made by Lagerland Apps in Finland"
 founder_email_cta: "Email us directly"
-founder_more_default: "More from this developer →"
+founder_more_default: "More from this studio →"
 colophon_last_updated: "Last updated"
 colophon_first_released: "first released"
 colophon_version: "version"
@@ -214,11 +214,11 @@ alt_full: "See the full comparison"
 alt_all: "All alternatives"
 alt_all_comparisons: "All alternative comparisons"
 yml_heading: "You might also like"
-yml_lead: "More privacy-first apps from the same independent developer."
+yml_lead: "More privacy-first apps from the same independent studio."
 # Quick reference block (collapsed, for readers and AI crawlers)
 qr_summary: "Quick reference: what {name} is, on one screen"
 qr_what_is: "What it is:"
-qr_what_is_text: "{name} is a {category} application for {platforms}, built by Lagerland Apps, an independent Apple developer focused on privacy-first software."
+qr_what_is_text: "{name} is a {category} application for {platforms}, built by Lagerland Apps, an independent Apple studio focused on privacy-first software."
 qr_what_it_does: "What it does:"
 qr_positioning: "Positioning:"
 qr_key_capabilities: "Key capabilities:"
@@ -251,7 +251,7 @@ get_app: "Get {name}"
 # ---- support page ----
 support_title: "{name} Support"
 support_crumb: "Help &amp; contact"
-support_lead: "The developer who builds {name} reads and answers every message about it. Common questions and useful links are below the contact details."
+support_lead: "The studio that builds {name} reads and answers every message about it. Common questions and useful links are below the contact details."
 support_contact: "Contact support"
 support_email_intro: "For a problem, a question, or feedback, email:"
 support_please_include: "Please include:"
@@ -309,7 +309,7 @@ journal_all_posts: "All journal posts"
 
 # ---- feed (/feed.xml, /<code>/feed.xml) ----
 feed_title: "Lagerland Apps — Journal"
-feed_subtitle: "Sourced how-to guides (sleep, strength training, bills, pet health, chess, shogi, xiangqi, App Store Connect) and essays from a one-person, privacy-first Apple app studio."
+feed_subtitle: "Sourced how-to guides (sleep, strength training, bills, pet health, chess, shogi, xiangqi, App Store Connect) and essays from an independent, privacy-first Apple app studio."
 
 # ---- labels of the generated part of llms-full.txt (_includes/llms-full.txt) ----
 lf:

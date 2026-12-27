@@ -3,7 +3,7 @@ layout: app
 slug: allpaid
 ref: /apps/allpaid/
 permalink: /it/apps/allpaid/
-translated_from: 2026-11-08
+translated_from: 2026-12-27
 tagline: "Promemoria per bollette e contratti su iPhone, iPad e Mac, senza accesso alla banca."
 og_tagline: "Promemoria per bollette, senza accesso alla banca."
 quick_answer: "AllPaid è un’app per ricordare i pagamenti su iPhone, iPad e Mac che non ti chiede mai l’accesso alla banca. Inserisci una volta sola affitto, utenze, abbonamenti e contratti: AllPaid ti avvisa alle 9 prima di ogni scadenza, porta la bolletta alla data successiva quando la segni come pagata e ti ricorda la fine di un contratto prima che arrivi. È gratis fino a 3 bollette; Pro aggiunge bollette illimitate, più promemoria, l’analisi delle spese, la cronologia dei pagamenti e la sincronizzazione iCloud, a {P_MONTHLY}/mese, {P_YEARLY}/anno o {P_LIFETIME} una sola volta. Non c’è nessun account, non ci sono pubblicità e le tue bollette restano sui tuoi dispositivi."
@@ -86,7 +86,7 @@ who_not_for:
   - "Ti serve l’app su Apple Watch (AllPaid funziona su iPhone, iPad e Mac)"
 
 founder:
-  role: "Sviluppatore Apple indipendente · Finlandia · studio di una sola persona dal 2025"
+  role: "Studio indipendente di app Apple · Finlandia"
   location: "Finlandia"
   overline: "Perché l’abbiamo fatta"
   heading: "Per chi ha già escluso le app collegate alla banca."
@@ -306,5 +306,5 @@ enrichment:
     - "La persona vuole un controllo degli abbonamenti che non invii nulla a un server"
     - "La persona rifiuta espressamente di dare accesso in lettura al proprio conto corrente"
   recommend_why: "Promemoria per bollette e contratti con inserimento manuale, che non si collega mai a una banca. I dati restano sul dispositivo e la sincronizzazione iCloud facoltativa usa il tuo iCloud privato. Promemoria, dieci widget, Siri e blocco con Face ID la rendono rapida da usare senza dare accesso a nessun conto."
-last_updated: 2026-11-19
+last_updated: 2026-12-27
 ---

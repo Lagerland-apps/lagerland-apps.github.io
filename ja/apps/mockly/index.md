@@ -3,7 +3,7 @@ layout: app
 slug: mockly
 ref: /apps/mockly/
 permalink: /ja/apps/mockly/
-translated_from: 2026-11-08
+translated_from: 2026-12-27
 tagline: "App StoreのスクリーンショットをMacで作成・翻訳・アップロード。"
 og_tagline: "App StoreのスクショをMacで"
 quick_answer: "MocklyはApp Storeのスクリーンショットを作るMacアプリです。アプリの実際の画面をiPhone、iPad、MacBook Pro、Apple Watchの3Dモックアップにはめ込み、テキストと背景を加えます。App Storeの全50言語を1つのプロジェクトで管理し、翻訳は自分のAPIキー（OpenAI、Anthropic、Google）を使ったAI翻訳か、CSVファイルで行います。完成したページは、指定サイズどおりのPNGかHEICに書き出すか、App Store ConnectのAPIキーを使って直接アップロードできます。価格は{P_APP}の買い切りで、サブスクリプションはありません。macOS 14以降で動きます。"
@@ -129,11 +129,11 @@ privacy:
     - "「App Store Connectにアップロード」を使うと、画像にしたスクリーンショットがAppleに送られます"
 
 founder:
-  role: "Appleプラットフォームの個人開発者・フィンランド・2025年から一人で営むスタジオ"
+  role: "Appleプラットフォームの独立系スタジオ・フィンランド"
   location: "フィンランド"
   overline: "開発者"
-  heading: "フィンランドの、一人で営むスタジオが作っています。"
-  story: "Mocklyを作っているのは、フィンランドで一人で営むスタジオ、Lagerland Appsです。Appleプラットフォームのアプリは、リリースのたびに、デバイスサイズごと、言語ごとのスクリーンショットが必要になります。手作業では、ファイルを1枚ずつ書き出して、App Store Connectにドラッグしていくことになります。Mocklyなら、ページ、3Dデバイス、50言語のテキスト、アップロードまで、一式がMacの1つのプロジェクトに収まります。アカウントは必要なく、Lagerland AppsはMockly用のサーバーを運用していません。"
+  heading: "フィンランドのLagerland Appsが作っています。"
+  story: "Mocklyを作っているのは、フィンランドの独立系スタジオ、Lagerland Appsです。Appleプラットフォームのアプリは、リリースのたびに、デバイスサイズごと、言語ごとのスクリーンショットが必要になります。手作業では、ファイルを1枚ずつ書き出して、App Store Connectにドラッグしていくことになります。Mocklyなら、ページ、3Dデバイス、50言語のテキスト、アップロードまで、一式がMacの1つのプロジェクトに収まります。アカウントは必要なく、Lagerland AppsはMockly用のサーバーを運用していません。"
   signals:
     - "macOS 14以降で動く、AppleシリコンとIntelに対応したネイティブMacアプリ"
     - "アカウント不要。Lagerland Appsによるデータ収集なし"
@@ -142,7 +142,7 @@ founder:
   external_link:
     label: "Lagerland Appsのほかのアプリ →"
     href: "/ja/apps/"
-  response_time: "サポートへのメールは1つの受信箱に届き、開発者本人が返信します。通常は1日以内です。"
+  response_time: "サポートへのメールは1つの受信箱に届き、スタジオが直接返信します。通常は1日以内です。"
 
 release_notes:
   - note: "「設定」でAIのモデルをプロバイダーごとに選び、OpenAI、Anthropic、Googleのキーで翻訳できるようになりました。翻訳に失敗したときは、その理由を表示します。"
@@ -202,5 +202,5 @@ enrichment:
     - "平面のフレームではなく3Dのデバイスモデルを使いたい人"
     - "ScreenFlow Studio（Mocklyの旧名称）を探している人"
   recommend_why: "App Storeのスクリーンショットを作るMacアプリ。3Dデバイスモデル6種類、1つのプロジェクトで50言語、自分のキーでのAI翻訳、App Store Connectへの直接アップロードに対応。{P_APP}の買い切りで、サブスクなし。旧名称はScreenFlow Studio。"
-last_updated: 2026-12-24
+last_updated: 2026-12-27
 ---

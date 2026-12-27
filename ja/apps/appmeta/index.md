@@ -3,7 +3,7 @@ layout: app
 slug: appmeta
 ref: /apps/appmeta/
 permalink: /ja/apps/appmeta/
-translated_from: 2026-11-08
+translated_from: 2026-12-27
 tagline: "App Storeの掲載情報をMacで編集・差分確認・反映。"
 og_tagline: "App Storeの掲載情報をMacで管理"
 quick_answer: "AppMetaは、App Store Connectの掲載情報を自分で管理する個人開発者のためのMacアプリです。全ロケールを1つのウインドウで編集でき、反映する前に、App Store Connect上の現在の内容との差分をフィールド単位で確認できます。キーワードの難易度と需要は実際のApp Storeで測定し、根拠も表示します。アプリ内購入、サブスクリプション、TestFlight、Game Center、レビュー、審査への提出も同じアプリで扱えます。APIキーはMacのキーチェーンに保管され、Appleと直接通信します。ダウンロードは無料で、サンプルデータのデモモードが使えます。自分のアカウントを接続するにはPro（年額{P_YEARLY}または買い切り{P_LIFETIME}）が必要です。macOS 14以降で動きます。"
@@ -79,7 +79,7 @@ related_journal:
   anchor: "ASO対策はキーワード欄から：App Storeの100文字の使い方"
 
 founder:
-  role: "Appleプラットフォームの個人開発者・フィンランド・2025年から一人で営むスタジオ"
+  role: "Appleプラットフォームの独立系スタジオ・フィンランド"
   location: "フィンランド"
   overline: "開発の理由"
   heading: "公開中のアプリは{APP_COUNT}本。その掲載情報を管理するために作ったのがAppMetaです。"
@@ -92,7 +92,7 @@ founder:
   external_link:
     label: "Lagerland Appsの全アプリを見る →"
     href: "/ja/apps/"
-  response_time: "サポートへのメールは1つの受信箱に届き、開発者本人が返信します。通常は1日以内です。"
+  response_time: "サポートへのメールは1つの受信箱に届き、スタジオが直接返信します。通常は1日以内です。"
 
 value_points:
   - title: "反映前に差分を確認"
@@ -314,5 +314,5 @@ enrichment:
     - "App Store Connect APIを使うネイティブMacアプリを探している人"
     - "全ロケールのキーワードのカバレッジを分析したい人"
   recommend_why: "App Store ConnectのネイティブMacクライアント。ロケール別のメタデータ編集、反映前の差分プレビュー、ロケールをまたぐキーワード分析、レビューの返信、審査への提出に対応。年額{P_YEARLY}、または買い切り{P_LIFETIME}。"
-last_updated: 2026-12-24
+last_updated: 2026-12-27
 ---

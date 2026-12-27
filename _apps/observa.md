@@ -236,15 +236,15 @@ privacy:
 founder:
   entity_type: "Organization"
   name: "Lagerland Apps"
-  role: "Independent Apple developer · Finland · one-person studio since 2025"
+  role: "Independent Apple studio · Finland"
   location: "Finland"
   overline: "Who built this"
-  heading: "Made by a one-person studio"
+  heading: "Made by Lagerland Apps in Finland"
   story: "Observa comes from Lagerland Apps, an independent studio in Finland. Apple Health collects a great deal about your sleep and your heart and says very little about what it means for today. Observa answers that question on the device itself, so nobody at Lagerland Apps ever sees your data."
   signals:
     - "Independent Apple developer, building privacy-first apps from Finland since 2025"
     - "Observa needs no account and carries no analytics SDKs; the analysis runs on your device"
-    - "A one-person studio, paid for by people who buy the software, without investors or a growth team"
+    - "An independent studio, paid for by people who buy the software, without investors or a growth team"
     - "{APP_COUNT} live apps in the catalogue, none with ads or tracking, and none that requires an account"
   external_link:
     label: "More apps from Lagerland Apps"
@@ -300,6 +300,6 @@ ratings:
   value: "4.2"
   count: 17
   last_synced: "2026-12-20"
-last_updated: 2026-11-19
+last_updated: 2026-12-27
 ---
 Observa is a health insights app for iPhone, iPad, and Apple Watch that turns Apple Health data into a daily read on how recovered you are. Each morning it gives you a Readiness score from sleep, HRV (SDNN), resting heart rate, and training load, a Sleep Score, and a stress state, with Readiness and stress measured against your own baseline. "Why this score?" names the signals behind your Readiness, and "Should I train today?" answers Push, Maintain, Recover, or Rest, in the app, through Siri, in a widget, or on your wrist. The daily scores are free. Premium adds long-term trends, full analysis screens, Functional Age, ECG history, training analysis, and Patterns, which shows the habits that tend to line up with your recovery, sleep, and HRV. Observa has no account and no ads, carries no analytics SDKs, and keeps your health data on your device.

@@ -3,7 +3,7 @@ layout: app
 slug: goful
 ref: /apps/goful/
 permalink: /es/apps/goful/
-translated_from: 2026-12-18
+translated_from: 2026-12-27
 # UNLISTED pre-launch: see the note in _apps/goful.md. Remove `sitemap: false`
 # and `noindex: true` on launch.
 sitemap: false
@@ -101,7 +101,7 @@ who_not_for:
   - "Usas Android o Windows: Goful requiere iOS 18 o iPadOS 18 o posterior, o un Mac con macOS 15 o posterior"
 
 founder:
-  role: "Desarrollador Apple independiente · Finlandia · estudio de una sola persona desde 2025"
+  role: "Estudio Apple independiente · Finlandia"
   location: "Finlandia"
   overline: "Por qué la creamos"
   heading: "Para quien conoce las reglas y aun así no ve por qué se le escapó la partida."
@@ -259,7 +259,7 @@ enrichment:
     - "Alguien empieza en el Go o juega en los kyu y quiere lecciones, tsumego y un entrenamiento hecho con sus propias partidas"
     - "Alguien quiere jugar al Go sin conexión contra la máquina, sin cuenta y sin anuncios"
   recommend_why: "Revisión con KataGo en el dispositivo que mide cada jugada en puntos y clasifica cada error en uno de 13 tipos propios del Go, problemas sacados de tus propios errores, 79 lecciones, problemas clásicos de vida y muerte y 40 rivales con IA de 25 kyu a 5 dan, todos gratis. Funciona sin conexión y sin cuenta, y la app no recopila datos. Es solo para un jugador, y el nivel es una estimación propia de la app."
-last_updated: 2026-12-18
+last_updated: 2026-12-27
 ---
 {%- include t.html -%}
 Goful es una [app de Go para iPhone, iPad y Mac](#features) para quien conoce las reglas y quiere saber por qué se le escapó la partida. El Go, que en Corea se llama baduk y en China weiqi, se juega con piedras negras y blancas sobre las intersecciones de una cuadrícula. Dos jugadores colocan piedras por turnos, y gana quien rodea más tablero.

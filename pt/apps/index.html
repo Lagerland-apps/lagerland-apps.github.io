@@ -2,9 +2,9 @@
 layout: default
 ref: /apps/
 permalink: /pt/apps/
-translated_from: 2026-11-08
+translated_from: 2026-12-27
 title: "Melhores aplicações para iPhone sem anúncios"
-quick_answer: "A Lagerland Apps tem {APP_COUNT} apps para iPhone, iPad, Apple Watch e Mac, agrupadas aqui pelo que fazem: saúde, sono e treino; planeamento e contagens decrescentes; contas e despesas partilhadas; leitura da Wikipédia; jogos de tabuleiro e puzzles de lógica; ferramentas para programadores da App Store e conversão de ficheiros. Nenhuma mostra anúncios, segue a atividade de quem a usa ou pede para criar uma conta. Todas são feitas por um único programador independente na Finlândia."
+quick_answer: "A Lagerland Apps tem {APP_COUNT} apps para iPhone, iPad, Apple Watch e Mac, agrupadas aqui pelo que fazem: saúde, sono e treino; planeamento e contagens decrescentes; contas e despesas partilhadas; leitura da Wikipédia; jogos de tabuleiro e puzzles de lógica; ferramentas para programadores da App Store e conversão de ficheiros. Nenhuma mostra anúncios, segue a atividade de quem a usa ou pede para criar uma conta. Todas são de um estúdio independente na Finlândia."
 seo:
   title: "Melhores apps iPhone sem anúncios: todas as {APP_COUNT} da Lagerland"
   description: "Melhores apps iPhone sem anúncios nem seguimento, por função: saúde, planeamento, contas, jogos e ferramentas para programadores. Também iPad, Watch e Mac."
@@ -16,7 +16,7 @@ seo:
     - melhores aplicações para ipad
     - apps iphone sem anúncios
     - melhores apps iphone grátis
-last_updated: 2026-11-19
+last_updated: 2026-12-27
 ---
 
 
@@ -87,9 +87,9 @@ last_updated: 2026-11-19
 
 <section class="hero hero--home">
   <div class="hero-left reveal">
-    <p class="overline">{% if pt_apps.size > 0 %}{{ pt_apps.size }} {% if pt_apps.size == 1 %}app{% else %}apps{% endif %} · um só programador · {% endif %}sem anúncios</p>
+    <p class="overline">{% if pt_apps.size > 0 %}{{ pt_apps.size }} {% if pt_apps.size == 1 %}app{% else %}apps{% endif %} · sem criar conta · {% endif %}sem anúncios</p>
     <h1 class="h1">Aplicações sem anúncios para <span class="gradient-text">iPhone, iPad, Watch e Mac.</span></h1>
-    <p class="lead">Todas as apps da Lagerland, agrupadas pelo que fazem. Nenhuma mostra anúncios, segue a atividade de quem a usa ou pede para criar uma conta. Na Finlândia, um único programador independente de apps para a Apple cria-as, define-lhes o preço e dá apoio a todas. Cada cartão indica se a app é grátis, grátis com Pro ou de compra única.</p>
+    <p class="lead">Todas as apps da Lagerland, agrupadas pelo que fazem. Nenhuma mostra anúncios, segue a atividade de quem a usa ou pede para criar uma conta. Abra um cartão para ver os ecrãs da app e em que pode ajudar.</p>
     <div class="actions">
       <a class="btn btn-primary" href="#health">Ver as apps</a>
       <a class="btn btn-secondary" href="{% include l.html url="/#faq" %}"{% if l_en %} hreflang="en"{% endif %}>Como funciona{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
@@ -134,7 +134,7 @@ last_updated: 2026-11-19
   {%- if c_dev.size > 0 -%}
     <div id="developer" class="section reveal">
       <h2 class="h2">Ferramentas para programadores de plataformas Apple</h2>
-      <p class="lead">Editar e comparar a ficha da App Store num Mac, acompanhar receitas, MRR e críticas no iPhone e criar capturas de ecrã da App Store em 3D. São feitas por um programador que também publica na App Store.</p>
+      <p class="lead">Editar e comparar a ficha da App Store num Mac, acompanhar receitas, MRR e críticas no iPhone e criar capturas de ecrã da App Store em 3D. São feitas por um estúdio que publica com elas as suas próprias apps.</p>
       <div class="grid grid-2 stagger">
         {%- for app in c_dev -%}{% include app-card.html app=app %}{%- endfor -%}
       </div>
@@ -179,6 +179,6 @@ last_updated: 2026-11-19
   <p class="lead">Cada comparação coloca uma app da Lagerland ao lado de outra conhecida, função a função, e diz sem rodeios quando a outra app é a melhor escolha.</p>
   <div class="actions">
     <a class="btn btn-primary" href="{% include l.html url="/alternatives/" %}"{% if l_en %} hreflang="en"{% endif %}>Ver as comparações{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
-    <a class="btn btn-secondary" href="{% include l.html url="/lagerland-apps/" %}"{% if l_en %} hreflang="en"{% endif %}>Sobre o programador{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+    <a class="btn btn-secondary" href="{% include l.html url="/lagerland-apps/" %}"{% if l_en %} hreflang="en"{% endif %}>Sobre o estúdio{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
   </div>
 </section>

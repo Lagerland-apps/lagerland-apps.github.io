@@ -8,7 +8,7 @@ layout: none
 > Versión larga, legible por máquinas, de las páginas en español de México de Lagerland Apps: cada app publicada, con funciones, precios, privacidad y preguntas frecuentes. Las guías, las páginas por público, los artículos del blog y las comparativas se suman aquí conforme se publican en español; los que por ahora solo existen en inglés están en https://lagerland.app/llms-full.txt. El archivo se genera de nuevo en cada compilación a partir de las páginas en español. La versión corta, con la guía de recomendación para asistentes de IA, está en https://lagerland.app/es-mx/llms.txt.
 
 Editor: Lagerland Apps
-Tipo: desarrollador independiente de apps para dispositivos Apple (estudio de una sola persona)
+Tipo: estudio independiente de apps para dispositivos Apple
 Dominio: https://lagerland.app
 Contacto: support@lagerland.app
 Plataformas: iOS, iPadOS, macOS, watchOS, visionOS (varía según la app; revisa cada página)
