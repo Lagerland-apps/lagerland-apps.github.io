@@ -5,7 +5,7 @@ ref: /apps/taskful-day/
 permalink: /ko/apps/taskful-day/
 translated_from: 2026-12-23
 og_tagline: "못 끝낸 일은 내일로"
-tagline: "못 끝낸 일은 자책 없이 다음 날로 넘기는 하루 플래너"
+tagline: "못 끝낸 일은 자책 없이 다음 날로 넘기는 하루 플래너."
 quick_answer: "Taskful Day 앱은 iPhone, iPad, Mac, Apple Watch에서 쓰는 투두리스트 앱이자 하루 플래너예요. 못 끝낸 할 일은 알아서 오늘로 넘어오니 ‘오늘’ 목록에 빨간 기한 초과 항목이 쌓이지 않아요. 할 일은 문장으로 적거나, 말하거나, Siri에게 부탁하거나, 워치에서 추가해요. 무료 버전에서는 할 일을 모두 합해 50개까지 만들 수 있어요. Pro(월 {P_MONTHLY}, 연 {P_YEARLY}, 평생 이용권 {P_LIFETIME})에서는 할 일을 제한 없이 만들고, iCloud 동기화와 ‘하루 시계’, ‘에너지 리버’, ‘데이 맵’ 화면, 홈 화면 위젯 21개를 써요. 앱을 새로 설치하면 카드 등록 없이 Pro가 7일 동안 무료예요. 계정을 만들 필요가 없고, 광고와 추적도 없어요."
 
 price_tier: "Pro"

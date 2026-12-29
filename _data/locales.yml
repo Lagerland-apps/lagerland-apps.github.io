@@ -356,7 +356,7 @@ ko:
   og_locale: ko_KR
   dir: ltr
   native_name: "한국어"
-  live: false
+  live: true
   # Checked 2026-12-29 against the Korean App Store (iTunes lookup API, country=kr, lang=ko_kr, and the
   # apps.apple.com/kr pages of all 25 live apps): "￦22,000", "￦5,500" with the full-width won sign (U+FFE6), no space,
   # thousands comma, no decimals; free apps "무료".

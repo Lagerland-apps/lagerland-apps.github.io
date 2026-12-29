@@ -4,7 +4,7 @@ slug: allpaid
 ref: /apps/allpaid/
 permalink: /ko/apps/allpaid/
 translated_from: 2026-12-27
-tagline: "은행 연결 없이 쓰는 iPhone, iPad, Mac 고정지출·계약 알림"
+tagline: "은행 연결 없이 쓰는 iPhone, iPad, Mac 고정지출·계약 알림."
 og_tagline: "은행 연결 없는 고정지출 알림"
 quick_answer: "AllPaid 앱은 은행 로그인 정보를 묻지 않는 iPhone, iPad, Mac용 고정지출 관리 앱이에요. 월세, 공과금, 구독, 계약을 한 번만 적어 두면 납부 기한 전 오전 9시에 알려 주고, 납부 완료로 표시한 청구서는 다음 납부일로 넘어가요. 계약이 끝나기 전에도 알림이 와요. 청구서 3개까지는 무료예요. Pro에서는 청구서를 제한 없이 등록하고 알림을 더 여러 번 받으며, 지출 분석, 납부 내역, iCloud 동기화도 쓸 수 있어요. Pro는 월 {P_MONTHLY}, 연 {P_YEARLY}, 또는 한 번만 결제하는 {P_LIFETIME}이에요. 계정도 광고도 없고, 청구서는 내 기기에 저장돼요."
 price_tier: "Pro"

@@ -5,7 +5,7 @@ ref: /apps/rightsplit/
 permalink: /ko/apps/rightsplit/
 translated_from: 2026-11-08
 og_tagline: "영수증 스캔하고 더치페이"
-tagline: "영수증 스캔하고, 누가 뭘 먹었는지 탭하고, 각자 낼 금액 보내기"
+tagline: "영수증 스캔하고, 누가 뭘 먹었는지 탭하고, 각자 낼 금액 보내기."
 quick_answer: "RightSplit 앱은 계정 없이 쓰는 iPhone용 더치페이 계산기예요. 영수증, 금액, 이름은 iPhone에만 저장돼요. 영수증을 스캔해 누가 어떤 항목을 먹었는지 탭하고, 정확한 금액과 송금 링크를 담은 메시지를 각자에게 보내요(PayPal.me와 Revolut 링크는 금액이 채워져 있고, Venmo와 Wise 링크는 내 프로필을 열어요). 팁을 포함한 균등 분할, 공정한 반올림, 첫 영수증 스캔은 무료예요. Pro+({TRIAL} 후 연 {P_YEARLY}, 또는 한 번만 결제하는 {P_LIFETIME})에서는 무제한 스캔, 항목별 분할, 사람별 금액 조정, 여행 경비와 공동 생활비를 모으는 스페이스, 결제 추적을 쓸 수 있어요."
 price_tier: "Pro+"
 

@@ -10,8 +10,8 @@ Pages are written from the ENGLISH pages, never from another translation.
 |---|---|
 | Setup (config default, locales.yml block, `_data/i18n/ko.yml`, sitemap and feed stubs) | done 2026-12-29 (ko.yml written by a Sonnet agent, reviewed and copy-edited by another model: 96 of 371 values changed; rendered with throwaway home, app, support and privacy pages at 1280 and 320 px) |
 | Keyword research (Tier 1) | 2026-12-29: Google suggest (hl=ko, gl=kr), Daum suggest, Bing (ko-KR), Apple's iTunes Search API (country=kr), "관련 질문" on google.com for 9 queries, Search Console filtered to Korea, our own Korean keyword fields and Korean impressions (AppMeta Pulse). Naver was not read: see "Naver" below. Raw data: `_i18n/ko-keywords.md` |
-| Tier 1 pages | written (Sonnet, one writer per app page) and reviewed by separate agents on another model 2026-12-29/30, no native review yet: home, apps hub, 26 app pages (Goful unlisted), 26 support pages, 26 privacy policies + Clippet terms, about, support hub, transparency (+ `_data/i18n_transparency/ko.yml`), llms.txt, llms-full.txt, 26 OG cards. Home, hub, about and every app page had a blind back-translation check. Gate, commits and go-live still to do |
-| Live | no (`live: false`) |
+| Tier 1 pages | written (Sonnet, one writer per app page) and reviewed by separate agents on another model 2026-12-29/30, no native review yet: home, apps hub, 26 app pages (Goful unlisted), 26 support pages, 26 privacy policies + Clippet terms, about, support hub, transparency (+ `_data/i18n_transparency/ko.yml`), llms.txt, llms-full.txt, 26 OG cards. Home, hub, about and every app page had a blind back-translation check |
+| Live | yes, `live: true` since 2026-12-30 (Tier 1; 81 indexable URLs, Goful's 3 pages unlisted) |
 | Native review | none (NATIVE REVIEWER: none). Every page is logged as "no native review yet" |
 
 ## Market and register

@@ -4,7 +4,7 @@ slug: wanderwiki
 ref: /apps/wanderwiki/
 permalink: /ko/apps/wanderwiki/
 translated_from: 2026-12-27
-tagline: "위키백과를 한 장씩, 넘기면서 읽기"
+tagline: "위키백과를 한 장씩, 넘기면서 읽기."
 quick_answer: "WanderWiki 앱은 글을 카드처럼 한 장씩 넘겨 읽는 iPhone, iPad용 위키백과 앱이에요(iOS 18.2 이상). 백과 전체에서 뽑은 랜덤 글을 넘기거나 16개 주제를 둘러보고, 글 전문은 깔끔한 리더에서 읽어요. 언어판은 한국어를 포함해 32개예요. 계정 없이 하루 글 20개까지 무료예요. 프리미엄에서는 ‘추천’과 ‘역사 속 오늘’을 쓰고 제한 없이 넘겨요. 요금은 월 {P_MONTHLY}, 연 {P_YEARLY}(처음 구독하면 각각 {TRIAL})이고, 한 번만 결제하는 평생 이용권은 {P_LIFETIME}이에요. 광고와 추적이 없고, 저장한 글과 좋아요, 읽던 위치는 기기에 남아요."
 price_lead: "무료(하루 글 20개)"
 price_tier: "프리미엄"
