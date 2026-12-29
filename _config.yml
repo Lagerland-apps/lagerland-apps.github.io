@@ -69,6 +69,10 @@ defaults:
     values:
       lang: ja
   - scope:
+      path: "ko"
+    values:
+      lang: ko
+  - scope:
       path: ""
       type: apps
     values:

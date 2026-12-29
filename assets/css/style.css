@@ -2254,7 +2254,21 @@ span.lang-switch__item { font-weight: 700; border-left-color: var(--ink); }
 /* Table cells may break after any Japanese character, so narrow screens squeezed columns to one character per line: keep a readable width, the table scrolls */
 :lang(ja) :is(.compare-matrix, .compare-table) :is(th, td) { min-width: 7.5em; word-break: auto-phrase; }
 :lang(ja) .prose table :is(th, td) { min-width: 6.5em; word-break: auto-phrase; }
-:lang(ko) body { font-family: "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans CJK KR", "Noto Sans KR", sans-serif; }
+:root:lang(ko) {
+  --font-sans: "Inter", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans CJK KR", "Noto Sans KR", sans-serif;
+  --font-display: "Jost", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans CJK KR", "Noto Sans KR", sans-serif;
+}
+/* Korean syllables are nearly a full em wide: smaller headings, and measures in em instead of ch. Words stay whole (keep-all above) unless one is longer than its box. */
+:lang(ko) :is(h1, h2, h3, .btn, .card-title, .stamp__name, .plan-name) { overflow-wrap: anywhere; }
+:lang(ko) :is(h1, h2, h3, .h1, .h2, .h3) { line-height: 1.3; }
+:lang(ko) :is(h1, .h1) { font-size: clamp(1.75rem, 3.8vw, 3.1rem); }
+:lang(ko) :is(h2, .h2) { font-size: clamp(1.45rem, 2.6vw, 2.15rem); }
+:lang(ko) .hero--leaflet h1 { font-size: clamp(1.75rem, 3.4vw, 3rem); max-width: 15em; }
+:lang(ko) .issue-selvedge h1 { font-size: clamp(1.75rem, 2.75vw, 2.5rem); max-width: none; }
+:lang(ko) .about-strip--split > .h2 { max-width: 15em; }
+:lang(ko) .plan-price { white-space: normal; }
+:lang(ko) :is(.compare-matrix, .compare-table) :is(th, td) { min-width: 7em; }
+:lang(ko) .prose table :is(th, td) { min-width: 6em; }
 :lang(zh) body { font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", "Noto Sans SC", sans-serif; }
 @media (max-width: 1024px) {
   /* With the drawer menu: the switcher sits just left of the menu button */

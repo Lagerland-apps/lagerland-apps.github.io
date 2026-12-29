@@ -51,7 +51,7 @@ PLAN_FACT_KEYS = ("kind", "highlight")
 # `price` is the plan card's display string: tokens plus words ("{P_LIFETIME} once"), so it is translated.
 PLAN_TEXT_KEYS = ("name", "price", "summary", "features", "highlight_label")
 # A currency sign or code left in a price string once its {TOKENS} are removed means a hand-typed price.
-TYPED_PRICE_RE = re.compile(r"[$€£¥₩₺₽₹]|R\$|\bzł\b|\b(?:USD|EUR|GBP|JPY|KRW|CNY|IDR|MXN|BRL|PLN|TRY|RUB|SAR)\b|ر\.س")
+TYPED_PRICE_RE = re.compile(r"[$€£¥₩￦₺₽₹]|\d ?원|R\$|\bzł\b|\b(?:USD|EUR|GBP|JPY|KRW|CNY|IDR|MXN|BRL|PLN|TRY|RUB|SAR)\b|ر\.س")
 APP_TEXT_KEYS = ("tagline", "quick_answer", "who_for", "who_not_for", "value_points", "features", "how_it_works",
                  "faq", "plans_footnote", "pricing_note", "price_lead", "price_tier", "price_override",
                  "about_heading", "comparison_table", "example_insights", "plateau_disclosure",
