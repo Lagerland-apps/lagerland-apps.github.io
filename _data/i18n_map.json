@@ -7,6 +7,7 @@
     "fr": "/fr/",
     "it": "/it/",
     "ja": "/ja/",
+    "ko": "/ko/",
     "nl": "/nl/",
     "pt": "/pt/",
     "pt-br": "/pt-br/"
@@ -890,6 +891,7 @@
     "fr": "/fr/apps/",
     "it": "/it/apps/",
     "ja": "/ja/apps/",
+    "ko": "/ko/apps/",
     "nl": "/nl/apps/",
     "pt": "/pt/apps/",
     "pt-br": "/pt-br/apps/"

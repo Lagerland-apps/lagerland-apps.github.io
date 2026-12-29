@@ -1,0 +1,501 @@
+---
+layout: default
+ref: /
+permalink: /ko/
+translated_from: 2026-12-27
+title: "Lagerland Apps: iPhone·Mac용 광고 없는 앱"
+quick_answer: "Lagerland Apps는 핀란드의 독립 앱 스튜디오로, iPhone, iPad, Apple Watch, Mac에서 쓰는 광고 없는 앱 {APP_COUNT}개를 App Store에 내놓았어요. 건강과 운동, 하루 계획, 청구서, 보드게임과 논리 퍼즐 앱이 있고 App Store 개발자 도구도 있어요. 어떤 앱도 광고 식별자(IDFA)를 요청하거나 계정을 만들라고 하지 않고, 스튜디오 서버로 데이터를 보내지도 않아요."
+seo:
+  title: "광고 없는 아이폰·맥 앱 | Lagerland Apps"
+  description: "내 아이폰, 일상에 더 쓸모 있게. 수면, 운동, 일정, 청구서, 보드게임까지 광고 없는 앱 {APP_COUNT}개. 아이패드, 애플워치, 맥용 앱도 있고 추적은 하지 않아요."
+  keywords:
+    - 광고 없는 앱
+    - 광고 없는 어플
+    - 광고 없는 아이폰 앱
+    - 맥 앱 추천
+    - 애플워치 앱 추천
+    - lagerland apps
+last_updated: 2026-12-30
+---
+{%- include t.html -%}
+
+{%- comment %} ===== Apps with a Korean page, in master order (apps without one are left out) ===== {% endcomment -%}
+{%- assign live_apps = site.apps | where: "status", "live" -%}
+{%- assign ko_apps = "" | split: "" -%}
+{%- for app in live_apps -%}
+  {%- include tx-app.html app=app -%}
+  {%- unless tx_en -%}{%- assign ko_apps = ko_apps | push: app -%}{%- endunless -%}
+{%- endfor -%}
+
+{%- comment %} ===== Structured data: ItemList of the apps with a Korean page + FAQPage ===== {% endcomment -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "@id": "{{ site.url }}/ko/#webpage",
+  "url": "{{ site.url }}/ko/",
+  "name": {{ page.seo.title | jsonify }},
+  "description": {{ page.seo.description | jsonify }},
+  "isPartOf": { "@id": "{{ site.url }}/ko/#website" },
+  "about": { "@id": "{{ site.url }}/#organization" },
+  "inLanguage": "ko",
+  "mainEntity": {
+    "@type": "ItemList",
+    "name": "Lagerland Apps 전체 앱 목록",
+    "numberOfItems": {{ ko_apps.size }},
+    "itemListElement": [
+    {%- for app in ko_apps -%}
+      {%- include tx-app.html app=app -%}
+      {
+        "@type": "ListItem",
+        "position": {{ forloop.index }},
+        "url": "{{ site.url }}{{ tx_app.url }}",
+        "name": {{ app.name | jsonify }},
+        "description": {% capture list_desc %}{% if tx_app.seo and tx_app.seo.description %}{% include app-text.html app=app text=tx_app.seo.description %}{% endif %}{% endcapture %}{{ list_desc | default: tx_app.tagline | jsonify }}
+      }{%- unless forloop.last -%},{%- endunless -%}
+    {%- endfor -%}
+    ]
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "ko",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [".faq-a", ".about-strip p"]
+  },
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Lagerland 앱은 누가 만드나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Lagerland Apps는 핀란드의 독립 앱 스튜디오로, 2025년부터 iPhone, iPad, Apple Watch, Mac용 앱을 내놓고 있어요. 모든 앱을 스튜디오가 직접 설계하고 개발하고 지원해요. 투자자, 광고주, 데이터 브로커는 관여하지 않아요. EU 법을 따르고, GDPR을 기본으로 적용해요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Lagerland 앱이 사용자를 추적하거나 개인정보를 수집하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "아니요. 광고 식별자(IDFA)를 요청하는 앱도, 광고 SDK나 분석 SDK가 들어 있는 앱도 없어요. 스튜디오 서버로 데이터를 보내는 앱도 없어요. 데이터는 내 기기에 남고, 동기화하는 앱은 내 iCloud를 써요. 하는 일 때문에 인터넷에 연결하는 앱도 있어요. WanderWiki 앱은 위키백과에서 글을 불러오고, 개발자 도구는 App Store Connect와 통신해요. AI 키를 직접 추가하면 내가 고른 AI 제공업체와도 통신하고요. 모두 해당 서비스에 직접 연결해요. 앱마다 선언한 내용은 투명성 보고서에 정리돼 있어요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "앱을 쓰려면 계정을 만들거나 로그인해야 하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "아니요. 어떤 앱도 계정을 만들거나 이메일 주소로 가입하라고 하지 않아요. 내려받아서 바로 쓰면 돼요. 개발자 도구(AppMeta, AppMeta Pulse, Mockly의 업로드 기능)는 내가 Apple에서 만든 API 키로 내 App Store Connect 계정에 연결해요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "광고가 없으면 수익은 어떻게 내나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "앱을 쓰는 사람들이 내는 돈으로 운영해요. 대부분의 앱은 무료로 내려받아요. 유료 업그레이드는 선택 사항이고, 앱에 따라 구독이나 1회 결제, 또는 두 가지 모두로 판매해요. 처음부터 유료인 앱은 Mockly와 OneHander 두 개예요. 광고주에게 받는 돈은 없어요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "iPhone, iPad, Mac에서 쓸 수 있나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "거의 모든 앱이 iPhone에서 실행되고, AppMeta와 Mockly는 Mac 앱이에요. AllPaid, AppMeta Pulse, Chessful, Shogiful, Xiangqiful, Taskful Day, MediaKit 앱은 Mac에서도 실행돼요. AfterShift, GymLogger X, Observa, Taskful Day에는 Apple Watch 앱이 있고, EarnLock의 Apple Watch 앱은 Premium에 포함돼요. iPad에서 쓸 수 있는 앱도 많아요. 지원 기기는 앱 페이지마다 적혀 있어요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "추적이 많은 인기 앱 대신 어떤 앱을 쓰면 좋나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "하려는 일부터 고르세요. Taskful Day 앱은 iPhone, iPad, Mac, Apple Watch에서 쓰는 하루 플래너로, 못 끝낸 할 일을 알아서 다음 날로 넘겨 줘요. GymLogger X 앱은 Apple Watch 앱이 함께 있는 근력 운동 기록 앱이고, Pro는 평생 이용권도 있어요. Observa 앱은 Apple 건강 앱 데이터로 매일 준비도 점수를 내고, 분석은 모두 기기 안에서 해요. AllPaid 앱은 은행에 연결하지 않고 청구서 납부일과 계약 갱신일을 알려 줘요. 비교 페이지에서는 Lagerland 앱을 널리 알려진 앱과 나란히 비교해요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "한국어를 지원하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "네, 모든 앱을 한국어로 쓸 수 있어요."
+      }
+    }
+  ]
+}
+</script>
+
+{%- comment %} ===== The sheet: every app with a Korean page, in issue (first-release) order ===== {% endcomment -%}
+{%- assign st_keys = "" | split: "" -%}
+{%- for app in ko_apps -%}
+  {%- capture st_k -%}{{ app.release.first_release | date: "%Y-%m-%d" }}|{{ app.slug }}{%- endcapture -%}
+  {%- assign st_keys = st_keys | push: st_k -%}
+{%- endfor -%}
+{%- assign st_keys = st_keys | sort -%}
+{%- assign sheet_apps = "" | split: "" -%}
+{%- assign series_trail = "" -%}
+{%- for k in st_keys -%}
+  {%- assign st_slug = k | split: "|" | last -%}
+  {%- assign st_app = ko_apps | where: "slug", st_slug | first -%}
+  {%- assign sheet_apps = sheet_apps | push: st_app -%}
+  {%- include series.html app=st_app -%}
+  {%- assign series_trail = series_trail | append: "|" | append: series_key | append: "|" -%}
+{%- endfor -%}
+{%- assign series_trail = series_trail | append: "END" -%}
+{%- assign newest = sheet_apps | last -%}
+{%- assign series_keys = "health,plan,money,games,tools" | split: "," -%}
+
+<!-- ============================
+     THE ISSUE: sheet margin + the sheet of stamps
+     ============================ -->
+<section class="issue bleed" aria-labelledby="issue-title">
+  <div class="issue-selvedge">
+    <h1 id="issue-title">내 iPhone, 일상에 더 쓸모 있게</h1>
+    <p class="issue-lede">야간근무에 맞춰 자고, 헬스장에서 오늘 들 무게를 확인하고, 청구서는 밀리기 전에 챙기고, 체스에서 왜 졌는지도 알아보세요. iPhone, iPad, Apple Watch, Mac용 앱 {{ site.data.catalog.meta.live_app_count }}개가 있어요.</p>
+    <ul class="series-tabs" aria-label="시트에 보일 시리즈 선택">
+      <li><a class="series-tab is-pressed" href="#apps" data-series="all"><i style="background:var(--ink)"></i>시트 전체<b>{{ sheet_apps.size }}</b></a></li>
+      {%- for key in series_keys -%}
+        {%- capture needle -%}|{{ key }}|{%- endcapture -%}
+        {%- assign n = series_trail | split: needle | size | minus: 1 -%}
+      {%- if n > 0 %}
+      <li><a class="series-tab series-{{ key }}" href="#series-{{ key }}" data-series="{{ key }}"><i></i>{{ t.series[key] }}<b>{{ n }}</b></a></li>
+      {%- endif -%}
+      {%- endfor -%}
+    </ul>
+    <div class="issue-imprint" aria-hidden="true"><span>우표 시트 2025-{{ site.time | date: "%Y" }}</span><span>핀란드 발행</span></div>
+    <span class="issue-margin-note" aria-hidden="true">Lagerland Apps · 광고 SDK 없음 · IDFA 없음 · 계정 불필요</span>
+  </div>
+
+  <div class="issue-sheet-wrap">
+    <ul class="sheet" aria-label="출시 순서대로 놓은 전체 앱 {{ sheet_apps.size }}개">
+      {%- for app in sheet_apps -%}
+        {%- if app.slug == newest.slug -%}
+          {%- assign pm_date = app.release.first_release | date: "%y.%m.%d" -%}
+      <li>{% include stamp.html app=app index=forloop.index0 postmark=true postmark_date=pm_date eager=true %}</li>
+        {%- else -%}
+      <li>{% include stamp.html app=app index=forloop.index0 eager=true %}</li>
+        {%- endif -%}
+      {%- endfor -%}
+    </ul>
+
+    {%- if newest -%}
+    {%- include tx-app.html app=newest -%}
+    {%- assign newest_shot = newest.screenshots[0].src | default: newest.screenshots[0] -%}
+    {%- assign sheet_cta = t.sheet_bar_cta | replace: "{name}", newest.name %}
+    <div class="sheet-bar" aria-live="polite" data-cta="{{ t.sheet_bar_cta | escape }}" data-released="{{ t.sheet_bar_released | escape }}">
+      {%- if newest_shot %}<img class="sheet-bar__shot" src="{{ newest_shot }}" alt="" width="60" height="120" loading="lazy" decoding="async">{% endif %}
+      <img class="sheet-bar__icon" src="/assets/icons/sm/{{ newest.slug }}.webp" alt="" width="46" height="46" decoding="async">
+      <div class="sheet-bar__text">
+        <span class="sheet-bar__name">{{ newest.name }}</span>
+        <span class="sheet-bar__tag">{{ tx_app.tagline }}</span>
+        <span class="sheet-bar__note">시트의 최신 앱 · {% include date.html date=newest.release.first_release %} 첫 출시</span>
+      </div>
+      <a class="btn btn-primary" href="{{ newest.app_store_url }}" rel="noopener">{{ sheet_cta }}</a>
+    </div>
+    {%- endif -%}
+  </div>
+</section>
+
+{% include bf-band.html %}
+
+
+{% include quick-answer.html %}
+
+<!-- ============================
+     SHEET NOTES: which app for which situation, then who makes them
+     ============================ -->
+{%- comment %} Weighted-average App Store rating across live apps (same computation as the English page). {% endcomment -%}
+{%- assign sum_w10 = 0 -%}
+{%- assign total_reviews = 0 -%}
+{%- for app in live_apps -%}
+  {%- assign rc = app.ratings.count | default: 0 | plus: 0 -%}
+  {%- if rc > 0 and app.ratings.value -%}
+    {%- assign rv10 = app.ratings.value | times: 10 | round: 0 -%}
+    {%- assign weighted = rv10 | times: rc -%}
+    {%- assign sum_w10 = sum_w10 | plus: weighted -%}
+    {%- assign total_reviews = total_reviews | plus: rc -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- if total_reviews > 0 -%}
+  {%- assign avg10 = sum_w10 | divided_by: total_reviews -%}
+  {%- assign avg_int = avg10 | divided_by: 10 -%}
+  {%- assign avg_intx10 = avg_int | times: 10 -%}
+  {%- assign avg_dec = avg10 | minus: avg_intx10 -%}
+{%- endif -%}
+{%- assign avg_rating = avg10 | default: 0 | divided_by: 10.0 -%}
+
+<section id="about-strip" class="section section--notes reveal">
+  <div class="about-strip">
+    <div>
+      <h2 class="h2">어떤 일을 더 편하게 하고 싶으세요?</h2>
+      <ul class="series-list">
+        {% include need-row.html slug="aftershift" title="야간근무와 교대근무" text="다음 근무 전에 커피는 언제까지 마시고 잘 준비는 언제 시작할지 AfterShift 앱이 알려 줘요." %}
+        {% include need-row.html slug="gymlogger-x" title="헬스장 운동" text="GymLogger X 앱은 지난번에 든 무게를 보여 주고, 기록이 정체된 종목도 일찍 알아채게 도와줘요." %}
+        {% include need-row.html slug="allpaid" title="청구서" text="청구서 납부일이나 계약 갱신일이 다가오면 AllPaid 앱이 미리 알려 줘요." %}
+        {% include need-row.html slug="rightsplit" title="친구들과 저녁 모임" text="RightSplit 앱으로 영수증을 스캔하고 누가 뭘 먹었는지 탭한 다음, 각자 얼마 내면 되는지 친구들에게 보내 주세요." %}
+        {% include need-row.html slug="chessful" title="체스" text="Chessful 앱은 왜 졌는지 보여 주고, 바로 그 실수로 훈련시켜 줘요." %}
+      </ul>
+      <div class="actions"><a class="btn btn-primary" href="#apps">내게 맞는 앱 찾기</a></div>
+      <p>Lagerland Apps는 핀란드의 독립 앱 스튜디오예요. 광고를 띄우거나 사용자를 추적하는 앱은 없고, 계정을 만들라고 하지도 않아요. 데이터는 내 기기나 내 iCloud에 남아요.</p>
+      <p><a href="{% include l.html url="/transparency/" %}"{% if l_en %} hreflang="en"{% endif %}>앱마다 내 데이터를 어떻게 다루는지 보기{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a> · <a href="{% include l.html url="/lagerland-apps/" %}"{% if l_en %} hreflang="en"{% endif %}>스튜디오 소개{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a></p>
+    </div>
+    <dl class="tech" aria-label="스튜디오 기본 정보">
+      <dt>시트에 있는 앱</dt><dd>{{ site.data.catalog.meta.live_app_count }}개, 모두 App Store에 출시</dd>
+      <dt>지원 기기</dt><dd>iPhone, iPad, Apple Watch, Mac</dd>
+      <dt>광고 SDK</dt><dd>어떤 앱에도 없음</dd>
+      <dt>추적(IDFA)</dt><dd>요청하지 않음</dd>
+      <dt>계정</dt><dd>만들 필요 없음</dd>
+      <dt>스튜디오 서버에 있는 내 데이터</dt><dd>없음</dd>
+      {%- if total_reviews > 0 and avg_rating >= site.ratings_min_display %}
+      <dt>App Store 평점</dt><dd>평가 {{ total_reviews }}개, 평균 {{ avg_int }}.{{ avg_dec }}점</dd>
+      {%- endif %}
+      <dt>만든 곳</dt><dd>핀란드(EU) · GDPR 기본 적용</dd>
+    </dl>
+  </div>
+</section>
+
+{%- comment %} Two real quotes from _data/testimonials.yml, shown as written (in English, lang="en"). {% endcomment -%}
+{%- assign q1 = site.data.testimonials.chessful | where: "author", "P." | first -%}
+{%- assign q2 = site.data.testimonials.observa | where: "author", "I.D." | first -%}
+{%- if q1 and q2 -%}
+<section class="section reveal" aria-labelledby="voices-title">
+  <h2 class="h2" id="voices-title">앱을 써 본 사람들의 후기</h2>
+  <div class="grid grid-2 stagger">
+    <figure class="card">
+      <blockquote class="card-text" lang="en">“{{ q1.quote }}”</blockquote>
+      <figcaption class="small">{{ q1.author }}, {{ q1.source }}, <a href="{% include l.html url="/apps/chessful/" %}"{% if l_en %} hreflang="en"{% endif %}>Chessful{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a> 후기(영어 원문)</figcaption>
+    </figure>
+    <figure class="card">
+      <blockquote class="card-text" lang="en">“{{ q2.quote }}”</blockquote>
+      <figcaption class="small">{{ q2.author }}, {{ q2.source }}, <a href="{% include l.html url="/apps/observa/" %}"{% if l_en %} hreflang="en"{% endif %}>Observa{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a> 후기(영어 원문)</figcaption>
+    </figure>
+  </div>
+</section>
+{%- endif -%}
+
+<!-- ============================
+     THE CATALOGUE: every series, with what each app does (SEO + intent)
+     ============================ -->
+<section id="apps" class="section--lg" aria-labelledby="apps-title">
+  <h2 class="h2 reveal" id="apps-title">필요한 일에 맞는 앱 찾기</h2>
+  <p class="lead reveal">수면과 운동부터 개발자 도구까지 다섯 시리즈로 나눴어요. 앱마다 한 가지 일을 맡고, 데이터는 내 손안에 있어요.</p>
+
+  {%- assign series_heads = "건강, 수면, 운동|하루 계획과 읽을거리|돈과 청구서|보드게임과 논리 퍼즐|App Store 개발자 도구, 파일 변환, 더치페이" | split: "|" -%}
+  {%- assign series_leads = "교대근무자를 위한 수면과 회복 관리, Apple 건강 앱 데이터로 매일 내는 준비도 점수, 근력 운동 기록, 반려동물 건강수첩.|못 끝낸 할 일을 다음 날로 넘겨 주는 플래너, 기다리는 날까지 남은 날을 세는 디데이, 몸을 움직이면 잠금이 풀리는 앱 차단, 한 장씩 넘겨 읽는 위키백과.|은행에 연결하지 않고 받는 청구서와 계약 갱신 알림.|기기 안의 엔진이 대국을 분석해 주는 체스, 쇼기(일본 장기), 중국장기(샹치)와 논리 퍼즐 두 가지. 어느 게임에도 광고가 없어요.|App Store Connect의 등록 정보와 매출, 리뷰를 다루는 Mac과 iPhone 도구, App Store 스크린샷 제작, 기기 안에서 하는 파일 변환, 그리고 영수증을 읽어 각자 낼 금액을 알려 주는 더치페이 앱." | split: "|" -%}
+  {%- for key in series_keys -%}
+  {%- capture needle -%}|{{ key }}|{%- endcapture -%}
+  {%- assign n = series_trail | split: needle | size | minus: 1 -%}
+  {%- if n > 0 %}
+  <div class="series-block series-{{ key }} reveal" id="series-{{ key }}">
+    <div class="series-block__head">
+      <span class="series-swatch" aria-hidden="true"></span>
+      <h3>{{ series_heads[forloop.index0] }}</h3>
+      <p>{{ series_leads[forloop.index0] }}</p>
+    </div>
+    <ul class="series-list">
+      {%- for app in sheet_apps -%}
+        {%- include series.html app=app -%}
+        {%- if series_key == key -%}
+          {%- include tx-app.html app=app -%}
+          {%- include app-facts.html app=app text=tx_app -%}
+          {%- if f_app_free == false and f_app_price != "" -%}{%- assign row_denom = t.price_one_time -%}
+          {%- elsif f_has_plans -%}{%- assign row_denom = t.denom_free_pro -%}
+          {%- else -%}{%- assign row_denom = t.price_free -%}{%- endif -%}
+          {%- assign row_plat = f_platforms | join: " · " | replace: "iPadOS", "iPad" | replace: "iOS", "iPhone" | replace: "macOS", "Mac" | replace: "watchOS", "Watch" -%}
+      <li><a class="series-row" href="{{ tx_app.url }}">
+        <span class="mini-stamp" aria-hidden="true"><span class="mini-stamp__paper"><span class="mini-stamp__field"><img src="/assets/icons/sm/{{ app.slug }}.webp" alt="" width="56" height="56" loading="lazy" decoding="async"></span></span></span>
+        <span><span class="series-row__name">{{ app.name }}</span>
+          <span class="series-row__desc">{% if tx_app.seo and tx_app.seo.description %}{% include app-text.html app=app text=tx_app.seo.description %}{% else %}{{ tx_app.tagline }}{% endif %}</span></span>
+        <span class="series-row__meta"><strong>{{ row_denom }}</strong>{{ row_plat }}</span>
+      </a></li>
+        {%- endif -%}
+      {%- endfor -%}
+    </ul>
+  </div>
+  {%- endif -%}
+  {%- endfor -%}
+</section>
+
+<!-- ============================
+     COMPARED-TO: surface /alternatives/ pages from the home page
+     (the comparisons are not translated: the count and links are the English ones)
+     ============================ -->
+<section class="section reveal" aria-labelledby="compare-title">
+  {%- assign comparison_count = site.pages | where: "lang", "en" | where_exp: "p", "p.url contains '/alternatives/'" | size | minus: 1 -%}
+  <h2 class="h2" id="compare-title">익숙한 앱과 비교</h2>
+  <p class="lead">많은 사람이 갈아타기 전에 쓰던 앱과 나란히 비교한 글이 {{ comparison_count }}개 있어요. 상대 앱이 더 나은 경우도 적어 뒀어요. 여기에는 네 개만 싣고, 나머지는 비교 페이지에 모았어요.</p>
+  <div class="pairs stagger">
+    {%- assign pa = site.apps | where: "slug", "gymlogger-x" | first -%}{%- include series.html app=pa -%}
+    <a class="pair series-{{ series_key }}" href="{% include l.html url="/alternatives/strong-workout-app/" %}"{% if l_en %} hreflang="en"{% endif %}>
+      <span class="pair__stamps" aria-hidden="true">
+        <span class="mini-stamp"><span class="mini-stamp__paper"><span class="mini-stamp__field"><img src="/assets/icons/sm/gymlogger-x.webp" alt="" width="56" height="56" loading="lazy" decoding="async"></span></span></span>
+        <span class="pair__vs">{{ t.alt_vs }}</span>
+        <span class="blank-stamp"><span>Strong</span></span>
+      </span>
+      <span class="pair__text"><span class="pair__title">{{ pa.name }} <span class="pair-row__vs">{{ t.alt_vs }}</span> Strong</span>
+      <span class="card-text">iPhone과 Apple Watch에서 계정 없이 세트를 빠르게 기록해요. Pro 인사이트는 내 기록에서 정체기와 피로를 짚어 줘요. Pro는 평생 이용권도 있어요.</span>
+      <span class="pair__go">{{ t.alt_read }}{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</span></span>
+    </a>
+    {%- assign pa = site.apps | where: "slug", "taskful-day" | first -%}{%- include series.html app=pa -%}
+    <a class="pair series-{{ series_key }}" href="{% include l.html url="/alternatives/streaks-app/" %}"{% if l_en %} hreflang="en"{% endif %}>
+      <span class="pair__stamps" aria-hidden="true">
+        <span class="mini-stamp"><span class="mini-stamp__paper"><span class="mini-stamp__field"><img src="/assets/icons/sm/taskful-day.webp" alt="" width="56" height="56" loading="lazy" decoding="async"></span></span></span>
+        <span class="pair__vs">{{ t.alt_vs }}</span>
+        <span class="blank-stamp"><span>Streaks</span></span>
+      </span>
+      <span class="pair__text"><span class="pair__title">{{ pa.name }} <span class="pair-row__vs">{{ t.alt_vs }}</span> Streaks</span>
+      <span class="card-text">iPhone, iPad, Mac, Apple Watch에서 쓰는 하루 플래너예요. 못 끝낸 할 일은 알아서 다음 날로 넘어가고, 연속 기록은 여러 통계 중 하나일 뿐이에요.</span>
+      <span class="pair__go">{{ t.alt_read }}{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</span></span>
+    </a>
+    {%- assign pa = site.apps | where: "slug", "observa" | first -%}{%- include series.html app=pa -%}
+    <a class="pair series-{{ series_key }}" href="{% include l.html url="/alternatives/autosleep/" %}"{% if l_en %} hreflang="en"{% endif %}>
+      <span class="pair__stamps" aria-hidden="true">
+        <span class="mini-stamp"><span class="mini-stamp__paper"><span class="mini-stamp__field"><img src="/assets/icons/sm/observa.webp" alt="" width="56" height="56" loading="lazy" decoding="async"></span></span></span>
+        <span class="pair__vs">{{ t.alt_vs }}</span>
+        <span class="blank-stamp"><span>AutoSleep</span></span>
+      </span>
+      <span class="pair__text"><span class="pair__title">{{ pa.name }} <span class="pair-row__vs">{{ t.alt_vs }}</span> AutoSleep</span>
+      <span class="card-text">Observa 앱은 Apple 건강 앱에 이미 쌓인 수면, 심박변이도(HRV), 회복 데이터를 해석해요. 수면 측정 앱을 대신하지는 않아요.</span>
+      <span class="pair__go">{{ t.alt_read }}{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</span></span>
+    </a>
+    {%- assign pa = site.apps | where: "slug", "appmeta" | first -%}{%- include series.html app=pa -%}
+    <a class="pair series-{{ series_key }}" href="{% include l.html url="/alternatives/app-store-connect-web/" %}"{% if l_en %} hreflang="en"{% endif %}>
+      <span class="pair__stamps" aria-hidden="true">
+        <span class="mini-stamp"><span class="mini-stamp__paper"><span class="mini-stamp__field"><img src="/assets/icons/sm/appmeta.webp" alt="" width="56" height="56" loading="lazy" decoding="async"></span></span></span>
+        <span class="pair__vs">{{ t.alt_vs }}</span>
+        <span class="blank-stamp"><span>App Store Connect(웹)</span></span>
+      </span>
+      <span class="pair__text"><span class="pair__title">{{ pa.name }} <span class="pair-row__vs">{{ t.alt_vs }}</span> App Store Connect(웹)</span>
+      <span class="card-text">App Store Connect용 Mac 네이티브 앱이에요. 모든 언어를 창 하나에서 보고, 올리기 전에 바뀐 부분을 항목별로 비교해요. API 키는 Mac 키체인에 보관돼요.</span>
+      <span class="pair__go">{{ t.alt_read }}{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</span></span>
+    </a>
+  </div>
+  <div class="actions">
+    <a class="btn btn-secondary" href="{% include l.html url="/alternatives/" %}"{% if l_en %} hreflang="en"{% endif %}>비교 {{ comparison_count }}개 모두 보기{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>
+
+<!-- ============================
+     JOURNAL PREVIEW: Korean posts only (renders nothing until one exists)
+     ============================ -->
+{%- assign latest_posts = site.pages | where: "lang", "ko" | where: "layout", "journal" | sort: "date" | reverse | slice: 0, 2 -%}
+{%- if latest_posts.size > 0 -%}
+<section class="section reveal" aria-labelledby="journal-title">
+  <h2 class="h2" id="journal-title">블로그 새 글</h2>
+  <p class="lead">실용 가이드, 업데이트 소식, 앱에 담은 생각.</p>
+  <div class="covers stagger">
+    {%- for post in latest_posts -%}
+      {%- assign pm = post.date | date: "%y.%m.%d" -%}
+      <a class="cover" href="{{ post.url }}">
+        {% include postmark.html date=pm label="블로그" %}
+        <time class="cover__date" datetime="{{ post.date | date: '%Y-%m-%d' }}">{% include date.html date=post.date %}</time>
+        <h3 class="cover__title">{{ post.title }}</h3>
+        {%- if post.lede -%}
+          <p class="card-text">{{ post.lede | strip_html | truncate: 180 }}</p>
+        {%- endif -%}
+        <span class="pair__go">{{ t.read_post }}</span>
+      </a>
+    {%- endfor -%}
+  </div>
+  <div class="actions">
+    <a class="btn btn-secondary" href="{% include l.html url="/journal/" %}"{% if l_en %} hreflang="en"{% endif %}>블로그 둘러보기{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>
+{%- endif -%}
+
+<!-- ============================
+     TRANSPARENCY TABLE: the evidence for the claim
+     ============================ -->
+<section class="section reveal" aria-labelledby="transparency-title">
+  <h2 class="h2" id="transparency-title">투명성 보고서 한눈에 보기</h2>
+  <p class="lead">앱 몇 가지를 예로, ‘추적 없음’이 실제로 무슨 뜻인지 정리했어요. 각 앱의 개인정보 보호 매니페스트(Privacy Manifest)와 코드에서 가져온 내용이에요.</p>
+
+  {%- comment %} Rows come from _data/transparency.yml (facts) and, once it exists, _data/i18n_transparency/ko.yml (words),
+    the same data that drives /ko/transparency/. Until then the analytics cell is derived from the English value. {% endcomment -%}
+  {%- assign sample_slugs = "observa,taskful-day,gymlogger-x,allpaid,mediakit,appmeta" | split: "," -%}
+  <div class="transparency-table-wrap">
+    <table class="transparency-table">
+      <thead>
+        <tr>
+          <th scope="col">앱</th>
+          <th scope="col">추적 도메인</th>
+          <th scope="col">제3자 SDK</th>
+          <th scope="col">계정 필요</th>
+          <th scope="col">분석 도구</th>
+        </tr>
+      </thead>
+      <tbody>
+        {%- for s in sample_slugs -%}
+          {%- assign row = site.data.transparency.apps | where: "slug", s | first -%}
+          {%- assign app = site.apps | where: "slug", s | first -%}
+          {%- assign row_an = site.data.i18n_transparency["ko"].apps[s].analytics -%}
+          {%- if row and app -%}
+        <tr>
+          <th scope="row"><a href="{% include l.html url=app.url %}"{% if l_en %} hreflang="en"{% endif %}>{{ app.name }}{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a></th>
+          <td>{{ row.tracking_domains | default: 0 }}</td>
+          <td>{% if row.third_party_sdks == 0 %}없음{% else %}{{ row.third_party_sdks }}: {{ row.third_party_sdks_list | map: "name" | join: ", " }}{% endif %}</td>
+          <td>{% if row.account_required == false %}{{ t.word_no }}{% else %}Lagerland 계정은 없음. 내 App&nbsp;Store&nbsp;Connect API 키 사용{% endif %}</td>
+          <td>{% if row_an %}{{ row_an }}{% elsif row.analytics == "None." %}없음{% else %}없음. 분석 SDK가 없고 아무것도 업로드하지 않음{% endif %}</td>
+        </tr>
+          {%- endif -%}
+        {%- endfor -%}
+      </tbody>
+    </table>
+  </div>
+  <p class="small transparency-footnote">
+    일부 앱만 뽑은 표예요. 전체 앱 가운데 IDFA를 요청하거나 광고 SDK를 넣은 앱은 하나도 없어요. <a href="{% include l.html url="/transparency/" %}"{% if l_en %} hreflang="en"{% endif %}><strong>앱 {{ site.data.catalog.meta.live_app_count }}개 전체의 개인정보 보호 매니페스트 데이터 보기 →</strong>{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </p>
+</section>
+
+<!-- ============================
+     FAQ: homepage (questions match the FAQPage JSON-LD above)
+     ============================ -->
+<section id="faq" class="section reveal" aria-labelledby="faq-title">
+  <h2 class="h2" id="faq-title">{{ t.faq_heading }}</h2>
+  <div class="faq">
+    <details class="faq-item" open>
+      <summary>Lagerland 앱은 누가 만드나요?</summary>
+      <div class="faq-a">Lagerland Apps는 핀란드의 독립 앱 스튜디오로, 2025년부터 iPhone, iPad, Apple Watch, Mac용 앱을 내놓고 있어요. 모든 앱을 스튜디오가 직접 설계하고 개발하고 지원해요. 투자자, 광고주, 데이터 브로커는 관여하지 않아요. EU 법을 따르고, GDPR을 기본으로 적용해요.</div>
+    </details>
+    <details class="faq-item">
+      <summary>Lagerland 앱이 사용자를 추적하거나 개인정보를 수집하나요?</summary>
+      <div class="faq-a">아니요. 광고 식별자(IDFA)를 요청하는 앱도, 광고 SDK나 분석 SDK가 들어 있는 앱도 없어요. 스튜디오 서버로 데이터를 보내는 앱도 없어요. 데이터는 내 기기에 남고, 동기화하는 앱은 내 iCloud를 써요. 하는 일 때문에 인터넷에 연결하는 앱도 있어요. WanderWiki 앱은 위키백과에서 글을 불러오고, 개발자 도구는 App Store Connect와 통신해요. AI 키를 직접 추가하면 내가 고른 AI 제공업체와도 통신하고요. 모두 해당 서비스에 직접 연결해요. 앱마다 선언한 내용은 <a href="{% include l.html url="/transparency/" %}"{% if l_en %} hreflang="en"{% endif %}>투명성 보고서{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>에 정리돼 있어요.</div>
+    </details>
+    <details class="faq-item">
+      <summary>앱을 쓰려면 계정을 만들거나 로그인해야 하나요?</summary>
+      <div class="faq-a">아니요. 어떤 앱도 계정을 만들거나 이메일 주소로 가입하라고 하지 않아요. 내려받아서 바로 쓰면 돼요. 개발자 도구(AppMeta, AppMeta Pulse, Mockly의 업로드 기능)는 내가 Apple에서 만든 API 키로 내 App Store Connect 계정에 연결해요.</div>
+    </details>
+    <details class="faq-item">
+      <summary>광고가 없으면 수익은 어떻게 내나요?</summary>
+      <div class="faq-a">앱을 쓰는 사람들이 내는 돈으로 운영해요. 대부분의 앱은 무료로 내려받아요. 유료 업그레이드는 선택 사항이고, 앱에 따라 구독이나 1회 결제, 또는 두 가지 모두로 판매해요. 처음부터 유료인 앱은 Mockly와 OneHander 두 개예요. 광고주에게 받는 돈은 없어요.</div>
+    </details>
+    <details class="faq-item">
+      <summary>iPhone, iPad, Mac에서 쓸 수 있나요?</summary>
+      <div class="faq-a">거의 모든 앱이 iPhone에서 실행되고, AppMeta와 Mockly는 Mac 앱이에요. AllPaid, AppMeta Pulse, Chessful, Shogiful, Xiangqiful, Taskful Day, MediaKit 앱은 Mac에서도 실행돼요. AfterShift, GymLogger X, Observa, Taskful Day에는 Apple Watch 앱이 있고, EarnLock의 Apple Watch 앱은 Premium에 포함돼요. iPad에서 쓸 수 있는 앱도 많아요. 지원 기기는 앱 페이지마다 적혀 있어요.</div>
+    </details>
+    <details class="faq-item">
+      <summary>추적이 많은 인기 앱 대신 어떤 앱을 쓰면 좋나요?</summary>
+      <div class="faq-a">하려는 일부터 고르세요. <a href="{% include l.html url="/apps/taskful-day/" %}"{% if l_en %} hreflang="en"{% endif %}>Taskful Day{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a> 앱은 iPhone, iPad, Mac, Apple Watch에서 쓰는 하루 플래너로, 못 끝낸 할 일을 알아서 다음 날로 넘겨 줘요. <a href="{% include l.html url="/apps/gymlogger-x/" %}"{% if l_en %} hreflang="en"{% endif %}>GymLogger X{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a> 앱은 Apple Watch 앱이 함께 있는 근력 운동 기록 앱이고, Pro는 평생 이용권도 있어요. <a href="{% include l.html url="/apps/observa/" %}"{% if l_en %} hreflang="en"{% endif %}>Observa{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a> 앱은 Apple 건강 앱 데이터로 매일 준비도 점수를 내고, 분석은 모두 기기 안에서 해요. <a href="{% include l.html url="/apps/allpaid/" %}"{% if l_en %} hreflang="en"{% endif %}>AllPaid{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a> 앱은 은행에 연결하지 않고 청구서 납부일과 계약 갱신일을 알려 줘요. <a href="{% include l.html url="/alternatives/" %}"{% if l_en %} hreflang="en"{% endif %}>비교 페이지{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>에서는 Lagerland 앱을 널리 알려진 앱과 나란히 비교해요.</div>
+    </details>
+    <details class="faq-item">
+      <summary>한국어를 지원하나요?</summary>
+      <div class="faq-a">네, 모든 앱을 한국어로 쓸 수 있어요.</div>
+    </details>
+  </div>
+</section>
+
+<!-- ============================
+     CLOSE: the sheet's bottom margin
+     ============================ -->
+<section class="cta-section">
+  <h2 class="h2">앞으로 즐겨 쓰게 될 앱이 이 페이지에 있어요</h2>
+  <p class="lead">앱 페이지를 열면 화면과 기능, 데이터를 다루는 방식을 볼 수 있어요.</p>
+  <div class="actions">
+    <a class="btn btn-primary" href="#issue-title">앱 {{ site.data.catalog.meta.live_app_count }}개 모두 보기</a>
+    <a class="btn btn-secondary" href="mailto:support@lagerland.app">궁금한 점 문의하기</a>
+  </div>
+</section>

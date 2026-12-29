@@ -1,0 +1,183 @@
+---
+layout: default
+ref: /apps/
+permalink: /ko/apps/
+translated_from: 2026-12-27
+title: "앱"
+quick_answer: "Lagerland Apps가 만든 앱 {APP_COUNT}개를 쓰임새별로 묶은 아이폰 앱 추천 목록이에요. iPad, Apple Watch, Mac용 앱도 있어요. 건강, 수면, 운동부터 일정과 디데이, 청구서와 더치페이, 위키백과 읽기, 보드게임과 논리 퍼즐, App Store 개발자 도구, 파일 변환까지 있어요. 광고를 띄우거나 사용자를 추적하거나 계정을 만들라고 하는 앱은 없고, 모두 핀란드의 독립 앱 스튜디오 한 곳에서 만들어요."
+seo:
+  title: "아이폰 앱 추천 | Lagerland Apps"
+  description: "아이폰 앱 추천을 찾는다면 광고와 추적 없는 Lagerland 앱을 쓰임새별로 보세요. 건강, 일정, 청구서, 게임, 개발자 도구까지. 아이패드, 애플워치, 맥용도 있어요."
+  keywords:
+    - 아이폰 앱 추천
+    - 아이폰 필수 앱
+    - 아이폰 필수 어플
+    - 아이폰 어플 추천
+    - 아이패드 앱 추천
+    - 맥북 필수 앱
+    - 애플워치 앱 추천
+last_updated: 2026-12-30
+---
+
+{%- include t.html -%}
+{%- assign live_apps = site.apps | where: "status", "live" -%}
+
+{%- comment %} Only apps that have a Korean page (TRANSLATION.md 6.3, writer brief). {% endcomment -%}
+{%- assign ko_apps = '' | split: '' -%}
+{%- for app in live_apps -%}
+  {%- include tx-app.html app=app -%}
+  {%- unless tx_en -%}{%- assign ko_apps = ko_apps | push: app -%}{%- endunless -%}
+{%- endfor -%}
+
+{%- comment %} Clusters, computed up front. {% endcomment -%}
+{%- assign c_health = '' | split: '' -%}
+{%- assign cats = 'health,fitness' | split: ',' -%}
+{%- for cat in cats -%}{%- assign m = ko_apps | where: "category", cat -%}{%- assign c_health = c_health | concat: m -%}{%- endfor -%}
+{%- assign c_plan = '' | split: '' -%}
+{%- assign cats = 'productivity,lifestyle' | split: ',' -%}
+{%- for cat in cats -%}{%- assign m = ko_apps | where: "category", cat -%}{%- assign c_plan = c_plan | concat: m -%}{%- endfor -%}
+{%- assign c_money = ko_apps | where: "category", "finance" -%}
+{%- assign c_dev = '' | split: '' -%}
+{%- assign cats = 'developer-tools,business,graphics' | split: ',' -%}
+{%- for cat in cats -%}{%- assign m = ko_apps | where: "category", cat -%}{%- assign c_dev = c_dev | concat: m -%}{%- endfor -%}
+{%- assign c_read = '' | split: '' -%}
+{%- assign cats = 'education,books' | split: ',' -%}
+{%- for cat in cats -%}{%- assign m = ko_apps | where: "category", cat -%}{%- assign c_read = c_read | concat: m -%}{%- endfor -%}
+{%- assign c_games = ko_apps | where: "category", "games" -%}
+{%- assign c_util = ko_apps | where: "category", "utilities" -%}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "@id": "{{ site.url }}/ko/apps/#webpage",
+  "url": "{{ site.url }}/ko/apps/",
+  "name": {{ page.seo.title | jsonify }},
+  "description": {{ page.seo.description | jsonify }},
+  "isPartOf": { "@id": "{{ site.url }}/ko/#website" },
+  "about": { "@id": "{{ site.url }}/#organization" },
+  "inLanguage": "ko",
+  "breadcrumb": {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Lagerland Apps", "item": "{{ site.url }}/ko/" },
+      { "@type": "ListItem", "position": 2, "name": "앱", "item": "{{ site.url }}/ko/apps/" }
+    ]
+  },
+  "mainEntity": {
+    "@type": "ItemList",
+    "name": "Lagerland Apps 전체 앱",
+    "numberOfItems": {{ ko_apps.size }},
+    "itemListElement": [
+      {%- for app in ko_apps -%}
+      {%- include tx-app.html app=app -%}
+      {
+        "@type": "ListItem",
+        "position": {{ forloop.index }},
+        "url": "{{ site.url }}{{ tx_app.url }}",
+        "name": {{ app.name | jsonify }},
+        "description": {% capture list_desc %}{% include app-text.html app=app text=tx_app.seo.description %}{% endcapture %}{{ list_desc | default: tx_app.tagline | jsonify }}
+      }{%- unless forloop.last -%},{%- endunless -%}
+      {%- endfor -%}
+    ]
+  }
+}
+</script>
+
+<section class="hero hero--home">
+  <div class="hero-left reveal">
+    <p class="overline">{% if ko_apps.size > 0 %}앱 {{ ko_apps.size }}개 · 계정 불필요 · {% endif %}광고 없음</p>
+    <h1 class="h1">광고 없는 아이폰 앱 추천, <span class="gradient-text">iPad·Apple Watch·Mac까지</span></h1>
+    <p class="lead">Lagerland 앱 전체를 쓰임새별로 묶었어요. 광고를 띄우거나 사용자를 추적하는 앱은 하나도 없고, 계정을 만들라고 하지도 않아요. 카드를 열면 실제 화면과 할 수 있는 일이 나와요.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="#health">앱 둘러보기</a>
+      <a class="btn btn-secondary" href="{% include l.html url="/#faq" %}"{% if l_en %} hreflang="en"{% endif %}>자주 묻는 질문 보기{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+    </div>
+  </div>
+</section>
+
+{% include quick-answer.html %}
+
+<section class="section--lg">
+
+  {%- if c_health.size > 0 -%}
+    <div id="health" class="section reveal">
+      <h2 class="h2">건강·수면·회복 앱</h2>
+      <p class="lead">야간근무자를 위해 근무와 근무 사이의 회복을 재는 앱, Apple 건강 앱 데이터로 매일 준비도 점수를 내는 앱, 근력 운동 기록 앱 두 가지, 반려동물 건강 기록 앱이 있어요. 건강 데이터는 내 기기나 내 iCloud에 남아요.</p>
+      <div class="grid grid-2 stagger">
+        {%- for app in c_health -%}{% include app-card.html app=app %}{%- endfor -%}
+      </div>
+    </div>
+  {%- endif -%}
+
+  {%- if c_plan.size > 0 -%}
+    <div id="plan" class="section reveal">
+      <h2 class="h2">플래너·디데이·스크린 타임 앱</h2>
+      <p class="lead">못 끝낸 할 일이 알아서 다음 날로 넘어가는 하루 플래너와 중요한 날까지 남은 날을 세는 디데이 앱이 있어요. 앱 차단 앱은 그날 충분히 움직일 때까지 방해되는 앱을 잠가 둬요.</p>
+      <div class="grid grid-2 stagger">
+        {%- for app in c_plan -%}{% include app-card.html app=app %}{%- endfor -%}
+      </div>
+    </div>
+  {%- endif -%}
+
+  {%- if c_money.size > 0 -%}
+    <div id="money" class="section reveal">
+      <h2 class="h2">돈·청구서·구독 관리 앱</h2>
+      <p class="lead">청구서 납부일과 계약 갱신일을 알려 줘요. 은행에는 연결하지 않고, 계정도 필요 없어요.</p>
+      <div class="grid grid-2 stagger">
+        {%- for app in c_money -%}{% include app-card.html app=app %}{%- endfor -%}
+      </div>
+    </div>
+  {%- endif -%}
+
+  {%- if c_dev.size > 0 -%}
+    <div id="developer" class="section reveal">
+      <h2 class="h2">Apple 플랫폼용 개발자 도구</h2>
+      <p class="lead">Mac에서 App Store 등록 정보를 편집하고 바뀐 부분을 비교해요. iPhone에서는 수익금, MRR, 리뷰를 확인하고, App Store 스크린샷은 3D로 만들어요. Lagerland Apps가 자기 앱을 출시할 때 직접 쓰는 도구예요.</p>
+      <div class="grid grid-2 stagger">
+        {%- for app in c_dev -%}{% include app-card.html app=app %}{%- endfor -%}
+      </div>
+    </div>
+  {%- endif -%}
+
+  {%- if c_read.size > 0 -%}
+    <div id="reading" class="section reveal">
+      <h2 class="h2">새로운 읽을거리를 발견하는 앱</h2>
+      <p class="lead">위키백과 랜덤 글을 카드처럼 한 장씩 넘겨 읽어요. 32개 언어로 볼 수 있고, 저장한 글은 오프라인에서도 열려요.</p>
+      <div class="grid grid-2 stagger">
+        {%- for app in c_read -%}{% include app-card.html app=app %}{%- endfor -%}
+      </div>
+    </div>
+  {%- endif -%}
+
+  {%- if c_games.size > 0 -%}
+    <div id="games" class="section reveal">
+      <h2 class="h2">광고 없는 보드게임과 논리 퍼즐</h2>
+      <p class="lead">체스, 쇼기(일본 장기), 중국장기(샹치)는 기기 안에서 돌아가는 엔진이 대국을 복기해서 흐름이 바뀐 지점을 짚어 줘요. 오프라인에서 할 수 있는 논리 퍼즐도 두 가지 있어요. 어느 게임에도 광고가 없어요.</p>
+      <div class="grid grid-2 stagger">
+        {%- for app in c_games -%}{% include app-card.html app=app %}{%- endfor -%}
+      </div>
+    </div>
+  {%- endif -%}
+
+  {%- if c_util.size > 0 -%}
+    <div id="utilities" class="section reveal">
+      <h2 class="h2">파일 변환과 더치페이</h2>
+      <p class="lead">iPhone과 Mac에서 동영상, 오디오, 이미지, PDF, 압축 파일의 용량을 줄이고 형식을 바꿔요. 식당 밥값은 iPhone에서 영수증대로 나눠요. 둘 다 기기 안에서 처리하니 파일을 웹 변환기에 올릴 일이 없고, 영수증도 iPhone 밖으로 나가지 않아요.</p>
+      <div class="grid grid-2 stagger">
+        {%- for app in c_util -%}{% include app-card.html app=app %}{%- endfor -%}
+      </div>
+    </div>
+  {%- endif -%}
+
+</section>
+
+<section class="cta-section reveal">
+  <p class="overline">어디서부터 볼지 모르겠다면</p>
+  <h2 class="h2">지금 쓰는 앱과 비교해 보기</h2>
+  <p class="lead">비교 페이지마다 Lagerland 앱 하나를 잘 알려진 앱과 기능별로 견줘요. 상대 앱이 더 나을 때는 그렇다고 분명히 적어요.</p>
+  <div class="actions">
+    <a class="btn btn-primary" href="{% include l.html url="/alternatives/" %}"{% if l_en %} hreflang="en"{% endif %}>비교 보기{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+    <a class="btn btn-secondary" href="{% include l.html url="/lagerland-apps/" %}"{% if l_en %} hreflang="en"{% endif %}>스튜디오 소개{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>
