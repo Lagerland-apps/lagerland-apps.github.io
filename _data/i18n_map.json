@@ -904,6 +904,7 @@
     "fr": "/fr/apps/aftershift/",
     "it": "/it/apps/aftershift/",
     "ja": "/ja/apps/aftershift/",
+    "ko": "/ko/apps/aftershift/",
     "nl": "/nl/apps/aftershift/",
     "pt": "/pt/apps/aftershift/",
     "pt-br": "/pt-br/apps/aftershift/"
@@ -940,6 +941,7 @@
     "fr": "/fr/apps/allpaid/",
     "it": "/it/apps/allpaid/",
     "ja": "/ja/apps/allpaid/",
+    "ko": "/ko/apps/allpaid/",
     "nl": "/nl/apps/allpaid/",
     "pt": "/pt/apps/allpaid/",
     "pt-br": "/pt-br/apps/allpaid/"
@@ -976,6 +978,7 @@
     "fr": "/fr/apps/appmeta-pulse/",
     "it": "/it/apps/appmeta-pulse/",
     "ja": "/ja/apps/appmeta-pulse/",
+    "ko": "/ko/apps/appmeta-pulse/",
     "nl": "/nl/apps/appmeta-pulse/",
     "pt": "/pt/apps/appmeta-pulse/",
     "pt-br": "/pt-br/apps/appmeta-pulse/"
@@ -1012,6 +1015,7 @@
     "fr": "/fr/apps/appmeta/",
     "it": "/it/apps/appmeta/",
     "ja": "/ja/apps/appmeta/",
+    "ko": "/ko/apps/appmeta/",
     "nl": "/nl/apps/appmeta/",
     "pt": "/pt/apps/appmeta/",
     "pt-br": "/pt-br/apps/appmeta/"
@@ -1048,6 +1052,7 @@
     "fr": "/fr/apps/chessful/",
     "it": "/it/apps/chessful/",
     "ja": "/ja/apps/chessful/",
+    "ko": "/ko/apps/chessful/",
     "nl": "/nl/apps/chessful/",
     "pt": "/pt/apps/chessful/",
     "pt-br": "/pt-br/apps/chessful/"
@@ -1084,6 +1089,7 @@
     "fr": "/fr/apps/clippet/",
     "it": "/it/apps/clippet/",
     "ja": "/ja/apps/clippet/",
+    "ko": "/ko/apps/clippet/",
     "nl": "/nl/apps/clippet/",
     "pt": "/pt/apps/clippet/",
     "pt-br": "/pt-br/apps/clippet/"
@@ -1132,6 +1138,7 @@
     "fr": "/fr/apps/doesitfit/",
     "it": "/it/apps/doesitfit/",
     "ja": "/ja/apps/doesitfit/",
+    "ko": "/ko/apps/doesitfit/",
     "nl": "/nl/apps/doesitfit/",
     "pt": "/pt/apps/doesitfit/",
     "pt-br": "/pt-br/apps/doesitfit/"
@@ -1168,6 +1175,7 @@
     "fr": "/fr/apps/earnlock/",
     "it": "/it/apps/earnlock/",
     "ja": "/ja/apps/earnlock/",
+    "ko": "/ko/apps/earnlock/",
     "nl": "/nl/apps/earnlock/",
     "pt": "/pt/apps/earnlock/",
     "pt-br": "/pt-br/apps/earnlock/"
@@ -1204,6 +1212,7 @@
     "fr": "/fr/apps/goful/",
     "it": "/it/apps/goful/",
     "ja": "/ja/apps/goful/",
+    "ko": "/ko/apps/goful/",
     "nl": "/nl/apps/goful/",
     "pt": "/pt/apps/goful/",
     "pt-br": "/pt-br/apps/goful/"
@@ -1240,6 +1249,7 @@
     "fr": "/fr/apps/gymlogger-x/",
     "it": "/it/apps/gymlogger-x/",
     "ja": "/ja/apps/gymlogger-x/",
+    "ko": "/ko/apps/gymlogger-x/",
     "nl": "/nl/apps/gymlogger-x/",
     "pt": "/pt/apps/gymlogger-x/",
     "pt-br": "/pt-br/apps/gymlogger-x/"
@@ -1276,6 +1286,7 @@
     "fr": "/fr/apps/liftlog/",
     "it": "/it/apps/liftlog/",
     "ja": "/ja/apps/liftlog/",
+    "ko": "/ko/apps/liftlog/",
     "nl": "/nl/apps/liftlog/",
     "pt": "/pt/apps/liftlog/",
     "pt-br": "/pt-br/apps/liftlog/"
@@ -1312,6 +1323,7 @@
     "fr": "/fr/apps/mediakit/",
     "it": "/it/apps/mediakit/",
     "ja": "/ja/apps/mediakit/",
+    "ko": "/ko/apps/mediakit/",
     "nl": "/nl/apps/mediakit/",
     "pt": "/pt/apps/mediakit/",
     "pt-br": "/pt-br/apps/mediakit/"
@@ -1348,6 +1360,7 @@
     "fr": "/fr/apps/millrace/",
     "it": "/it/apps/millrace/",
     "ja": "/ja/apps/millrace/",
+    "ko": "/ko/apps/millrace/",
     "nl": "/nl/apps/millrace/",
     "pt": "/pt/apps/millrace/",
     "pt-br": "/pt-br/apps/millrace/"
@@ -1384,6 +1397,7 @@
     "fr": "/fr/apps/mockly/",
     "it": "/it/apps/mockly/",
     "ja": "/ja/apps/mockly/",
+    "ko": "/ko/apps/mockly/",
     "nl": "/nl/apps/mockly/",
     "pt": "/pt/apps/mockly/",
     "pt-br": "/pt-br/apps/mockly/"
@@ -1420,6 +1434,7 @@
     "fr": "/fr/apps/observa/",
     "it": "/it/apps/observa/",
     "ja": "/ja/apps/observa/",
+    "ko": "/ko/apps/observa/",
     "nl": "/nl/apps/observa/",
     "pt": "/pt/apps/observa/",
     "pt-br": "/pt-br/apps/observa/"
@@ -1456,6 +1471,7 @@
     "fr": "/fr/apps/onehander/",
     "it": "/it/apps/onehander/",
     "ja": "/ja/apps/onehander/",
+    "ko": "/ko/apps/onehander/",
     "nl": "/nl/apps/onehander/",
     "pt": "/pt/apps/onehander/",
     "pt-br": "/pt-br/apps/onehander/"
@@ -1492,6 +1508,7 @@
     "fr": "/fr/apps/pawza/",
     "it": "/it/apps/pawza/",
     "ja": "/ja/apps/pawza/",
+    "ko": "/ko/apps/pawza/",
     "nl": "/nl/apps/pawza/",
     "pt": "/pt/apps/pawza/",
     "pt-br": "/pt-br/apps/pawza/"
@@ -1528,6 +1545,7 @@
     "fr": "/fr/apps/rightsplit/",
     "it": "/it/apps/rightsplit/",
     "ja": "/ja/apps/rightsplit/",
+    "ko": "/ko/apps/rightsplit/",
     "nl": "/nl/apps/rightsplit/",
     "pt": "/pt/apps/rightsplit/",
     "pt-br": "/pt-br/apps/rightsplit/"
@@ -1564,6 +1582,7 @@
     "fr": "/fr/apps/sabres-and-rails/",
     "it": "/it/apps/sabres-and-rails/",
     "ja": "/ja/apps/sabres-and-rails/",
+    "ko": "/ko/apps/sabres-and-rails/",
     "nl": "/nl/apps/sabres-and-rails/",
     "pt": "/pt/apps/sabres-and-rails/",
     "pt-br": "/pt-br/apps/sabres-and-rails/"
@@ -1600,6 +1619,7 @@
     "fr": "/fr/apps/shogiful/",
     "it": "/it/apps/shogiful/",
     "ja": "/ja/apps/shogiful/",
+    "ko": "/ko/apps/shogiful/",
     "nl": "/nl/apps/shogiful/",
     "pt": "/pt/apps/shogiful/",
     "pt-br": "/pt-br/apps/shogiful/"
@@ -1636,6 +1656,7 @@
     "fr": "/fr/apps/soon/",
     "it": "/it/apps/soon/",
     "ja": "/ja/apps/soon/",
+    "ko": "/ko/apps/soon/",
     "nl": "/nl/apps/soon/",
     "pt": "/pt/apps/soon/",
     "pt-br": "/pt-br/apps/soon/"
@@ -1672,6 +1693,7 @@
     "fr": "/fr/apps/tare/",
     "it": "/it/apps/tare/",
     "ja": "/ja/apps/tare/",
+    "ko": "/ko/apps/tare/",
     "nl": "/nl/apps/tare/",
     "pt": "/pt/apps/tare/",
     "pt-br": "/pt-br/apps/tare/"
@@ -1708,6 +1730,7 @@
     "fr": "/fr/apps/taskful-day/",
     "it": "/it/apps/taskful-day/",
     "ja": "/ja/apps/taskful-day/",
+    "ko": "/ko/apps/taskful-day/",
     "nl": "/nl/apps/taskful-day/",
     "pt": "/pt/apps/taskful-day/",
     "pt-br": "/pt-br/apps/taskful-day/"
@@ -1744,6 +1767,7 @@
     "fr": "/fr/apps/wanderwiki/",
     "it": "/it/apps/wanderwiki/",
     "ja": "/ja/apps/wanderwiki/",
+    "ko": "/ko/apps/wanderwiki/",
     "nl": "/nl/apps/wanderwiki/",
     "pt": "/pt/apps/wanderwiki/",
     "pt-br": "/pt-br/apps/wanderwiki/"
@@ -1780,6 +1804,7 @@
     "fr": "/fr/apps/whileback/",
     "it": "/it/apps/whileback/",
     "ja": "/ja/apps/whileback/",
+    "ko": "/ko/apps/whileback/",
     "nl": "/nl/apps/whileback/",
     "pt": "/pt/apps/whileback/",
     "pt-br": "/pt-br/apps/whileback/"
@@ -1816,6 +1841,7 @@
     "fr": "/fr/apps/xiangqiful/",
     "it": "/it/apps/xiangqiful/",
     "ja": "/ja/apps/xiangqiful/",
+    "ko": "/ko/apps/xiangqiful/",
     "nl": "/nl/apps/xiangqiful/",
     "pt": "/pt/apps/xiangqiful/",
     "pt-br": "/pt-br/apps/xiangqiful/"
