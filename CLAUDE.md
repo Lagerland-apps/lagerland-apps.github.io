@@ -43,8 +43,9 @@ Meta AI). That is part of "done", not a follow-up. Before every commit:
    broken links and images, sitemap completeness and real lastmod dates, robots.txt, and that every app,
    guide and journal post is routed in llms.txt and every URL in llms.txt / llms-full.txt / ai-index.json
    resolves. Fix every ERROR; treat WARNs as todo items.
-7. **After the push**: the IndexNow workflow pings Bing/Yandex automatically (or run
-   `python3 scripts/indexnow-ping.py --changed`). Google needs manual "Request indexing" in Search Console:
+7. **After the push**: the IndexNow workflow waits for the Pages deploy (`scripts/wait-for-pages.py`), then pings
+   Bing/Yandex/Naver automatically (by hand: `python3 scripts/indexnow-ping.py --changed`, only once the pages are
+   live). Google needs manual "Request indexing" in Search Console:
    add the new/changed URLs to a `GSC-submit-<date>.md` list in `~/Downloads/githubcode/` (not in this repo).
 8. **Never put the owner's personal name anywhere** (pages, bylines, schema `author`/`founder`/`Person`
    nodes, feed authors, meta tags, keywords, llms files, alt text). It was removed sitewide on 2026-10-25.
