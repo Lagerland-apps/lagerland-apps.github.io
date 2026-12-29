@@ -917,6 +917,7 @@
     "fr": "/fr/apps/aftershift/privacy/",
     "it": "/it/apps/aftershift/privacy/",
     "ja": "/ja/apps/aftershift/privacy/",
+    "ko": "/ko/apps/aftershift/privacy/",
     "nl": "/nl/apps/aftershift/privacy/",
     "pt": "/pt/apps/aftershift/privacy/",
     "pt-br": "/pt-br/apps/aftershift/privacy/"
@@ -955,6 +956,7 @@
     "fr": "/fr/apps/allpaid/privacy/",
     "it": "/it/apps/allpaid/privacy/",
     "ja": "/ja/apps/allpaid/privacy/",
+    "ko": "/ko/apps/allpaid/privacy/",
     "nl": "/nl/apps/allpaid/privacy/",
     "pt": "/pt/apps/allpaid/privacy/",
     "pt-br": "/pt-br/apps/allpaid/privacy/"
@@ -993,6 +995,7 @@
     "fr": "/fr/apps/appmeta-pulse/privacy/",
     "it": "/it/apps/appmeta-pulse/privacy/",
     "ja": "/ja/apps/appmeta-pulse/privacy/",
+    "ko": "/ko/apps/appmeta-pulse/privacy/",
     "nl": "/nl/apps/appmeta-pulse/privacy/",
     "pt": "/pt/apps/appmeta-pulse/privacy/",
     "pt-br": "/pt-br/apps/appmeta-pulse/privacy/"
@@ -1031,6 +1034,7 @@
     "fr": "/fr/apps/appmeta/privacy/",
     "it": "/it/apps/appmeta/privacy/",
     "ja": "/ja/apps/appmeta/privacy/",
+    "ko": "/ko/apps/appmeta/privacy/",
     "nl": "/nl/apps/appmeta/privacy/",
     "pt": "/pt/apps/appmeta/privacy/",
     "pt-br": "/pt-br/apps/appmeta/privacy/"
@@ -1069,6 +1073,7 @@
     "fr": "/fr/apps/chessful/privacy/",
     "it": "/it/apps/chessful/privacy/",
     "ja": "/ja/apps/chessful/privacy/",
+    "ko": "/ko/apps/chessful/privacy/",
     "nl": "/nl/apps/chessful/privacy/",
     "pt": "/pt/apps/chessful/privacy/",
     "pt-br": "/pt-br/apps/chessful/privacy/"
@@ -1107,6 +1112,7 @@
     "fr": "/fr/apps/clippet/privacy/",
     "it": "/it/apps/clippet/privacy/",
     "ja": "/ja/apps/clippet/privacy/",
+    "ko": "/ko/apps/clippet/privacy/",
     "nl": "/nl/apps/clippet/privacy/",
     "pt": "/pt/apps/clippet/privacy/",
     "pt-br": "/pt-br/apps/clippet/privacy/"
@@ -1132,6 +1138,7 @@
     "fr": "/fr/apps/clippet/terms/",
     "it": "/it/apps/clippet/terms/",
     "ja": "/ja/apps/clippet/terms/",
+    "ko": "/ko/apps/clippet/terms/",
     "nl": "/nl/apps/clippet/terms/",
     "pt": "/pt/apps/clippet/terms/",
     "pt-br": "/pt-br/apps/clippet/terms/"
@@ -1157,6 +1164,7 @@
     "fr": "/fr/apps/doesitfit/privacy/",
     "it": "/it/apps/doesitfit/privacy/",
     "ja": "/ja/apps/doesitfit/privacy/",
+    "ko": "/ko/apps/doesitfit/privacy/",
     "nl": "/nl/apps/doesitfit/privacy/",
     "pt": "/pt/apps/doesitfit/privacy/",
     "pt-br": "/pt-br/apps/doesitfit/privacy/"
@@ -1195,6 +1203,7 @@
     "fr": "/fr/apps/earnlock/privacy/",
     "it": "/it/apps/earnlock/privacy/",
     "ja": "/ja/apps/earnlock/privacy/",
+    "ko": "/ko/apps/earnlock/privacy/",
     "nl": "/nl/apps/earnlock/privacy/",
     "pt": "/pt/apps/earnlock/privacy/",
     "pt-br": "/pt-br/apps/earnlock/privacy/"
@@ -1233,6 +1242,7 @@
     "fr": "/fr/apps/goful/privacy/",
     "it": "/it/apps/goful/privacy/",
     "ja": "/ja/apps/goful/privacy/",
+    "ko": "/ko/apps/goful/privacy/",
     "nl": "/nl/apps/goful/privacy/",
     "pt": "/pt/apps/goful/privacy/",
     "pt-br": "/pt-br/apps/goful/privacy/"
@@ -1271,6 +1281,7 @@
     "fr": "/fr/apps/gymlogger-x/privacy/",
     "it": "/it/apps/gymlogger-x/privacy/",
     "ja": "/ja/apps/gymlogger-x/privacy/",
+    "ko": "/ko/apps/gymlogger-x/privacy/",
     "nl": "/nl/apps/gymlogger-x/privacy/",
     "pt": "/pt/apps/gymlogger-x/privacy/",
     "pt-br": "/pt-br/apps/gymlogger-x/privacy/"
@@ -1309,6 +1320,7 @@
     "fr": "/fr/apps/liftlog/privacy/",
     "it": "/it/apps/liftlog/privacy/",
     "ja": "/ja/apps/liftlog/privacy/",
+    "ko": "/ko/apps/liftlog/privacy/",
     "nl": "/nl/apps/liftlog/privacy/",
     "pt": "/pt/apps/liftlog/privacy/",
     "pt-br": "/pt-br/apps/liftlog/privacy/"
@@ -1347,6 +1359,7 @@
     "fr": "/fr/apps/mediakit/privacy/",
     "it": "/it/apps/mediakit/privacy/",
     "ja": "/ja/apps/mediakit/privacy/",
+    "ko": "/ko/apps/mediakit/privacy/",
     "nl": "/nl/apps/mediakit/privacy/",
     "pt": "/pt/apps/mediakit/privacy/",
     "pt-br": "/pt-br/apps/mediakit/privacy/"
@@ -1385,6 +1398,7 @@
     "fr": "/fr/apps/millrace/privacy/",
     "it": "/it/apps/millrace/privacy/",
     "ja": "/ja/apps/millrace/privacy/",
+    "ko": "/ko/apps/millrace/privacy/",
     "nl": "/nl/apps/millrace/privacy/",
     "pt": "/pt/apps/millrace/privacy/",
     "pt-br": "/pt-br/apps/millrace/privacy/"
@@ -1423,6 +1437,7 @@
     "fr": "/fr/apps/mockly/privacy/",
     "it": "/it/apps/mockly/privacy/",
     "ja": "/ja/apps/mockly/privacy/",
+    "ko": "/ko/apps/mockly/privacy/",
     "nl": "/nl/apps/mockly/privacy/",
     "pt": "/pt/apps/mockly/privacy/",
     "pt-br": "/pt-br/apps/mockly/privacy/"
@@ -1461,6 +1476,7 @@
     "fr": "/fr/apps/observa/privacy/",
     "it": "/it/apps/observa/privacy/",
     "ja": "/ja/apps/observa/privacy/",
+    "ko": "/ko/apps/observa/privacy/",
     "nl": "/nl/apps/observa/privacy/",
     "pt": "/pt/apps/observa/privacy/",
     "pt-br": "/pt-br/apps/observa/privacy/"
@@ -1499,6 +1515,7 @@
     "fr": "/fr/apps/onehander/privacy/",
     "it": "/it/apps/onehander/privacy/",
     "ja": "/ja/apps/onehander/privacy/",
+    "ko": "/ko/apps/onehander/privacy/",
     "nl": "/nl/apps/onehander/privacy/",
     "pt": "/pt/apps/onehander/privacy/",
     "pt-br": "/pt-br/apps/onehander/privacy/"
@@ -1537,6 +1554,7 @@
     "fr": "/fr/apps/pawza/privacy/",
     "it": "/it/apps/pawza/privacy/",
     "ja": "/ja/apps/pawza/privacy/",
+    "ko": "/ko/apps/pawza/privacy/",
     "nl": "/nl/apps/pawza/privacy/",
     "pt": "/pt/apps/pawza/privacy/",
     "pt-br": "/pt-br/apps/pawza/privacy/"
@@ -1575,6 +1593,7 @@
     "fr": "/fr/apps/rightsplit/privacy/",
     "it": "/it/apps/rightsplit/privacy/",
     "ja": "/ja/apps/rightsplit/privacy/",
+    "ko": "/ko/apps/rightsplit/privacy/",
     "nl": "/nl/apps/rightsplit/privacy/",
     "pt": "/pt/apps/rightsplit/privacy/",
     "pt-br": "/pt-br/apps/rightsplit/privacy/"
@@ -1613,6 +1632,7 @@
     "fr": "/fr/apps/sabres-and-rails/privacy/",
     "it": "/it/apps/sabres-and-rails/privacy/",
     "ja": "/ja/apps/sabres-and-rails/privacy/",
+    "ko": "/ko/apps/sabres-and-rails/privacy/",
     "nl": "/nl/apps/sabres-and-rails/privacy/",
     "pt": "/pt/apps/sabres-and-rails/privacy/",
     "pt-br": "/pt-br/apps/sabres-and-rails/privacy/"
@@ -1651,6 +1671,7 @@
     "fr": "/fr/apps/shogiful/privacy/",
     "it": "/it/apps/shogiful/privacy/",
     "ja": "/ja/apps/shogiful/privacy/",
+    "ko": "/ko/apps/shogiful/privacy/",
     "nl": "/nl/apps/shogiful/privacy/",
     "pt": "/pt/apps/shogiful/privacy/",
     "pt-br": "/pt-br/apps/shogiful/privacy/"
@@ -1689,6 +1710,7 @@
     "fr": "/fr/apps/soon/privacy/",
     "it": "/it/apps/soon/privacy/",
     "ja": "/ja/apps/soon/privacy/",
+    "ko": "/ko/apps/soon/privacy/",
     "nl": "/nl/apps/soon/privacy/",
     "pt": "/pt/apps/soon/privacy/",
     "pt-br": "/pt-br/apps/soon/privacy/"
@@ -1727,6 +1749,7 @@
     "fr": "/fr/apps/tare/privacy/",
     "it": "/it/apps/tare/privacy/",
     "ja": "/ja/apps/tare/privacy/",
+    "ko": "/ko/apps/tare/privacy/",
     "nl": "/nl/apps/tare/privacy/",
     "pt": "/pt/apps/tare/privacy/",
     "pt-br": "/pt-br/apps/tare/privacy/"
@@ -1765,6 +1788,7 @@
     "fr": "/fr/apps/taskful-day/privacy/",
     "it": "/it/apps/taskful-day/privacy/",
     "ja": "/ja/apps/taskful-day/privacy/",
+    "ko": "/ko/apps/taskful-day/privacy/",
     "nl": "/nl/apps/taskful-day/privacy/",
     "pt": "/pt/apps/taskful-day/privacy/",
     "pt-br": "/pt-br/apps/taskful-day/privacy/"
@@ -1803,6 +1827,7 @@
     "fr": "/fr/apps/wanderwiki/privacy/",
     "it": "/it/apps/wanderwiki/privacy/",
     "ja": "/ja/apps/wanderwiki/privacy/",
+    "ko": "/ko/apps/wanderwiki/privacy/",
     "nl": "/nl/apps/wanderwiki/privacy/",
     "pt": "/pt/apps/wanderwiki/privacy/",
     "pt-br": "/pt-br/apps/wanderwiki/privacy/"
@@ -1841,6 +1866,7 @@
     "fr": "/fr/apps/whileback/privacy/",
     "it": "/it/apps/whileback/privacy/",
     "ja": "/ja/apps/whileback/privacy/",
+    "ko": "/ko/apps/whileback/privacy/",
     "nl": "/nl/apps/whileback/privacy/",
     "pt": "/pt/apps/whileback/privacy/",
     "pt-br": "/pt-br/apps/whileback/privacy/"
@@ -1879,6 +1905,7 @@
     "fr": "/fr/apps/xiangqiful/privacy/",
     "it": "/it/apps/xiangqiful/privacy/",
     "ja": "/ja/apps/xiangqiful/privacy/",
+    "ko": "/ko/apps/xiangqiful/privacy/",
     "nl": "/nl/apps/xiangqiful/privacy/",
     "pt": "/pt/apps/xiangqiful/privacy/",
     "pt-br": "/pt-br/apps/xiangqiful/privacy/"
