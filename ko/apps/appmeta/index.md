@@ -267,7 +267,7 @@ privacy:
 
 faq:
   - q: "AppMeta는 어떤 앱인가요?"
-    a: "AppMeta는 App Store Connect 메타데이터를 직접 관리하는 인디 개발자를 위한 네이티브 Mac 앱이에요. 모든 로케일을 한 창에서 편집하고, 푸시 전에 게시된 메타데이터와 필드별로 비교해요. 키워드 난이도와 수요는 실제 App Store 데이터로 측정하고, 근거도 함께 보여 줘요. 앱 내 구입, 구독, TestFlight, Game Center, 리뷰, 심사 제출, 매출, 진단도 같은 앱에 있어요. macOS 14 이상에서 실행되고, API 키는 Mac 키체인에 보관하고 Apple과 직접 통신해요. 데모 모드는 무료이고, 내 계정을 연결하려면 Pro가 필요해요. Pro는 연 {P_YEARLY} 또는 평생 이용권 {P_LIFETIME}이에요."
+    a: "AppMeta는 App Store Connect 메타데이터를 직접 관리하는 인디 개발자를 위한 네이티브 Mac 앱이에요. 모든 로케일을 한 창에서 편집하고, 푸시 전에 게시된 메타데이터와 필드별로 비교해요. 키워드 난이도와 수요는 실제 App Store 데이터로 측정하고, 근거도 함께 보여 줘요. 앱 내 구입, 구독, TestFlight, Game Center, 리뷰, 심사 제출, 매출, 진단도 같은 앱에 있어요. macOS 14 이상에서 실행되고, API 키는 Mac 키체인에 보관하고 Apple과 직접 통신해요. 데모 모드는 무료이고, 내 계정을 연결하려면 Pro가 필요해요. Pro는 연 {P_YEARLY} 또는 평생 이용권 {P_LIFETIME}이에요. Mockly, AppMeta Pulse와 나눠 쓰는 방법은 <a href=\"/ko/for/indie-ios-developers/\">iOS 앱 출시 도구 안내</a>에 있어요."
   - q: "AppMeta는 App Store Connect를 대신하나요?"
     a: "아니요, Apple의 App Store Connect API로 연동해 App Store Connect와 함께 쓰는 도구예요. 편집은 AppMeta에서 더 빨라요. 모든 로케일이 한 창에 있고, 필드 하나를 전체 로케일에서 고치고, 푸시 전에 게시된 메타데이터와 비교해요. 웹사이트를 스크래핑하지 않고, 중간에 AppMeta 서버도 없어요. ‘앱이 수집하는 개인정보’ 항목, Game Center 이미지, TestFlight 테스터 추가처럼 여전히 App Store Connect에서 해야 하는 일도 있어요. AppMeta는 서드파티 개발자 도구이고, Apple과 제휴 관계가 없어요."
   - q: "AppMeta와 Fastlane deliver는 어떻게 다른가요?"

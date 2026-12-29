@@ -18,7 +18,6 @@ seo:
     - "더치페이 계산기"
     - "더치페이 앱"
     - "더치페이 어플"
-    - "여행 정산 앱"
     - "모임 정산"
     - "n빵 계산기"
     - "영수증 스캔 앱"
@@ -259,7 +258,7 @@ faq:
   - q: "위젯이 있나요?"
     a: "네, 18개이고 12개는 무료예요. ‘포켓 분할’은 앱을 열지 않고 나누는 홈 화면 숫자 패드이고, 다른 위젯은 마지막 정산, 최근 정산, 분할 통계를 보여 줘요. Pro+에서는 ‘정산하기’와 ‘입금 대기’ 위젯이 아직 안 낸 사람을 보여 주고, 위젯에서 바로 결제 완료로 표시할 수 있어요. Pay Me 위젯은 Pro+ 기능이며, ‘위젯에 표시’를 켜기 전까지는 꺼져 있어요."
   - q: "Splitwise와 뭐가 다른가요?"
-    a: "<a href=\"/alternatives/splitwise/\" hreflang=\"en\">Splitwise</a>(영문)는 룸메이트 생활비, 계속 이어지는 여행 경비, 몇 달씩 쌓이는 빚을 함께 적는 공유 장부예요. 모두가 자기 계정에서 기록하고 잔액을 확인해요. RightSplit 앱은 내 휴대폰에서 쓰는 계산기예요. 계정을 만들거나 친구를 추가하지 않고 영수증 한 장을 스캔해 나누고 금액을 보내요. 여행 경비나 공동 생활비라면 Pro+ 스페이스가 영수증과 지출을 모으고, 각자의 잔액을 관리하고, 송금 횟수가 가장 적은 정산 방법을 계산해요. 스페이스는 동기화 없이 내 휴대폰에만 있어서, 다른 사람은 내가 보낸 내용만 볼 수 있고 실시간 공유 잔액은 볼 수 없어요. <a href=\"/alternatives/splitwise/\" hreflang=\"en\">Splitwise 전체 비교</a>(영문)를 보거나 <a href=\"/alternatives/tab/\" hreflang=\"en\">Tab</a>(영문), <a href=\"/alternatives/tricount/\" hreflang=\"en\">Tricount</a>(영문), <a href=\"/alternatives/settle-up/\" hreflang=\"en\">Settle Up</a>(영문), <a href=\"/alternatives/venmo-split/\" hreflang=\"en\">Venmo Split</a>(영문)과 비교해 보세요."
+    a: "<a href=\"/alternatives/splitwise/\" hreflang=\"en\">Splitwise</a>(영문)는 룸메이트 생활비, 계속 이어지는 여행 경비, 몇 달씩 쌓이는 빚을 함께 적는 공유 장부예요. 모두가 자기 계정에서 기록하고 잔액을 확인해요. RightSplit 앱은 내 휴대폰에서 쓰는 계산기예요. 계정을 만들거나 친구를 추가하지 않고 영수증 한 장을 스캔해 나누고 금액을 보내요. 여행 경비나 공동 생활비라면 Pro+ 스페이스가 영수증과 지출을 모으고, 각자의 잔액을 관리하고, 송금 횟수가 가장 적은 정산 방법을 계산해요. 스페이스는 동기화 없이 내 휴대폰에만 있어서, 다른 사람은 내가 보낸 내용만 볼 수 있고 실시간 공유 잔액은 볼 수 없어요. <a href=\"/alternatives/splitwise/\" hreflang=\"en\">Splitwise 전체 비교</a>(영문)를 보거나 <a href=\"/alternatives/tab/\" hreflang=\"en\">Tab</a>(영문), <a href=\"/alternatives/tricount/\" hreflang=\"en\">Tricount</a>(영문), <a href=\"/alternatives/settle-up/\" hreflang=\"en\">Settle Up</a>(영문), <a href=\"/alternatives/venmo-split/\" hreflang=\"en\">Venmo Split</a>(영문)과 비교해 보세요. 한국 앱까지 함께 비교한 내용은 <a href=\"/ko/guides/bill-splitting-apps/\">여행 경비 정산 가이드</a>에 있어요."
   - q: "한국어를 지원하나요?"
     a: "네, 앱을 한국어로 쓸 수 있어요. 위젯도 한국어이고 Siri 명령은 영어예요. 한국 App Store에는 ‘RightSplit: 더치페이 계산기·모임 정산’이라는 이름으로 올라 있어요."
 

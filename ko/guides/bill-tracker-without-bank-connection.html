@@ -1,0 +1,168 @@
+---
+layout: default
+ref: /guides/bill-tracker-without-bank-connection/
+permalink: /ko/guides/bill-tracker-without-bank-connection/
+translated_from: 2026-11-07
+title: "은행 연동 없이 쓰는 구독 관리 앱"
+quick_answer: "은행 연동 없이 쓸 구독 관리 앱을 찾는다면 Lagerland Apps의 AllPaid 앱이 맞습니다. {PLATFORMS@allpaid}용 앱이며, 구독료와 고정지출을 청구서로 한 번 추가해 두면 납부 기한 전에 알려 줍니다. 익숙한 이름에는 카테고리와 반복 주기를 제안하고, 낸 청구서는 한 번 탭해 납부 완료로 표시합니다. 청구서 3개까지 무료이고, 선택 사항인 Pro는 월 {P_MONTHLY@allpaid}부터입니다. 일상 지출을 적는 가계부 앱은 아니며, 구독을 자동으로 찾아 주지도 않습니다."
+seo:
+  title: "구독 관리 앱 추천: 은행 연동 없이"
+  description: "은행 연동 없이 쓸 구독 관리 앱 추천. 직접 입력하는 AllPaid 앱이 뱅크샐러드, 왓섭, 편한가계부, 위플 가계부와 어떻게 다른지 정리했습니다."
+  keywords:
+    - "구독 관리 앱 추천"
+    - "구독 관리 어플 추천"
+    - "고정지출 관리"
+    - "정기결제 관리"
+    - "고정지출 가계부"
+    - "뱅크샐러드 대체 앱"
+last_updated: 2026-12-30
+---
+{%- include t.html -%}
+{%- assign app = site.apps | where: "slug", "allpaid" | first -%}
+{%- include app-facts.html app=app -%}
+{%- assign ap_devices = f_platforms_and | replace: "iPadOS", "iPad" | replace: "iOS", "iPhone" | replace: "macOS", "Mac" | replace: "watchOS", "Apple Watch" -%}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "{{ site.url }}/ko/guides/bill-tracker-without-bank-connection/#webpage",
+  "url": "{{ site.url }}/ko/guides/bill-tracker-without-bank-connection/",
+  "name": {{ page.seo.title | jsonify }},
+  "description": {{ page.seo.description | jsonify }},
+  "isPartOf": { "@id": "{{ site.url }}/ko/#website" },
+  "about": { "@id": "{{ site.url }}/#organization" },
+  "inLanguage": "ko",
+  "datePublished": "2026-12-30",
+  "dateModified": "{{ page.last_updated | date: '%Y-%m-%d' }}",
+  "breadcrumb": {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Lagerland Apps", "item": "{{ site.url }}/ko/" },
+      { "@type": "ListItem", "position": 2, "name": "가이드", "item": "{{ site.url }}{% include l.html url="/guides/" %}" },
+      { "@type": "ListItem", "position": 3, "name": "은행 연동 없이 쓰는 구독 관리 앱", "item": "{{ site.url }}/ko/guides/bill-tracker-without-bank-connection/" }
+    ]
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "ko",
+  "mainEntity": [
+    { "@type": "Question", "name": "은행 연동 없이 쓰는 구독 관리 앱이 있나요?", "acceptedAnswer": { "@type": "Answer", "text": "네. Lagerland Apps의 AllPaid 앱은 직접 입력한 내용만으로 작동합니다. 은행에 연결하지 않고 계좌 연동 서비스도 쓰지 않습니다. 청구서를 직접 추가하고, 낸 청구서는 납부 완료로 표시합니다. 청구서는 내 기기에 저장되며, iCloud 동기화(Pro)를 켰을 때만 내 iCloud의 비공개 데이터베이스에도 저장됩니다." } },
+    { "@type": "Question", "name": "구독을 자동으로 찾아 주는 앱도 있나요?", "acceptedAnswer": { "@type": "Answer", "text": "네. App Store 설명에 따르면 왓섭은 연동한 결제 수단의 결제 내역에서 이용 중인 구독을 찾아 정리합니다. AllPaid 앱에는 자동 찾기가 없어서 구독을 하나씩 직접 추가해야 합니다. 은행이나 결제 수단을 연결하고 싶지 않다면 직접 입력하는 방법이 있고, AllPaid 앱은 그 방식에 맞춰 만든 앱입니다." } },
+    { "@type": "Question", "name": "직접 입력해도 꾸준히 쓸 수 있나요?", "acceptedAnswer": { "@type": "Answer", "text": "네, 처음 입력만 마치면 그렇습니다. 반복되는 청구서는 대부분 달마다 크게 달라지지 않습니다. Netflix나 Spotify처럼 익숙한 이름을 입력하면 AllPaid 앱이 카테고리와 반복 주기를 제안합니다. 납부 완료는 앱이나 알림에서 한 번 탭해 표시합니다." } },
+    { "@type": "Question", "name": "AllPaid는 가계부 앱인가요?", "acceptedAnswer": { "@type": "Answer", "text": "아니요. AllPaid 앱은 청구서, 구독, 계약을 챙기는 알림 앱이라 일상 지출이나 수입은 기록하지 않습니다. 가계부가 필요하면 편한가계부, 위플 가계부, 뱅크샐러드가 더 맞습니다." } },
+    { "@type": "Question", "name": "AllPaid 앱은 위젯과 Siri를 지원하나요?", "acceptedAnswer": { "@type": "Answer", "text": "네. 위젯 10종이 모두 무료입니다. 홈 화면에는 ‘다음 청구서’, ‘예정된 청구서’, ‘월간 캘린더’ 등을, 잠금 화면에는 잠금 화면용 ‘다음 청구서’를 둘 수 있습니다. Siri에게 “AllPaid에서 마감 예정인 청구서 알려 주세요”라고 말하면 7일 안에 낼 청구서를 읽어 줍니다." } },
+    { "@type": "Question", "name": "AllPaid는 한국어를 지원하나요?", "acceptedAnswer": { "@type": "Answer", "text": "네, 앱을 한국어로 쓸 수 있습니다." } }
+  ]
+}
+</script>
+
+<section class="hero hero--home">
+  <div class="hero-left reveal">
+    <p class="overline">가이드 · 고민과 해결</p>
+    <h1 class="h1">
+      구독 관리 앱 추천<br><span class="gradient-text">은행 연동 없이</span>
+    </h1>
+    <p class="lead">
+      월세, 관리비, 전기, 가스, 수도, 통신비, 보험료, 구독료는 자동이체나 카드 자동결제로 빠져나가는 경우가 많습니다. 그래도 무엇이 언제 나가는지는 알고 있어야 합니다. 계좌를 연결해 내역을 자동으로 가져오는 앱이 있지만, 외부 앱에 은행을 연결하고 싶지 않다면 납부일을 직접 적어 두는 방법도 있습니다.
+    </p>
+    <div class="actions">
+      <a class="btn btn-primary" href="#answer">답부터 보기</a>
+      <a class="btn btn-secondary" href="#faq">자주 묻는 질문</a>
+    </div>
+  </div>
+</section>
+
+{% include quick-answer.html %}
+
+<section class="section reveal">
+  <h2 class="h2">구독 관리 앱과 가계부 앱 네 가지</h2>
+  <p class="lead">각 앱의 App Store 설명을 정리한 내용이며, 직접 써 보고 평가한 것은 아닙니다. 앱 4개 모두 한국어를 지원합니다.</p>
+  <div class="grid grid-2 stagger">
+    <div class="card"><div class="card-title">뱅크샐러드: 자동으로 입력되는 가계부</div><div class="card-text">App Store 설명에 따르면 수입, 지출, 이체 내역을 자동으로 입력해 분류하고, 계좌, 현금, 카드, 대출을 한곳에서 보여 줍니다. 신용카드와 대출 금리를 비교하는 금융 서비스도 있습니다.</div></div>
+    <div class="card"><div class="card-title">왓섭: 결제 내역으로 구독을 찾는 앱</div><div class="card-text">App Store 설명에 따르면 연동한 결제 수단의 결제 내역에서 이용 중인 구독을 찾아 정리하고, 결제 전에 알려 줍니다. 구독 해지를 돕는 기능과 해지 방법 안내도 있습니다.</div></div>
+    <div class="card"><div class="card-title">편한가계부: 예산과 통계가 있는 가계부</div><div class="card-text">App Store 설명에 따르면 금융권 문자를 복사해 붙여넣어 입력할 수 있고, 자동이체와 반복 입력도 설정합니다. 로그인하면 여러 기기에서 동기화되며, 실시간 동기화는 구독하는 동안 제한 없이 쓴다고 안내합니다.</div></div>
+    <div class="card"><div class="card-title">위플 가계부: 직접 적는 가계부</div><div class="card-text">App Store 설명에 따르면 내역을 입력해 월간, 주간, 일간으로 보고, 예산과 자산, 카드별 지출 통계를 관리합니다. 업그레이드하면 광고가 사라집니다.</div></div>
+  </div>
+  <p class="lead" style="margin-top:var(--s-4);">앱 4개 모두 무료로 받을 수 있습니다. 편한가계부 구독은 1개월 ￦2,900, 12개월 ￦24,000입니다. 위플 가계부의 앱 내 구입은 Pro 월간 ￦2,500, Pro 연간 ￦16,000, Weple Money Pro ￦32,000이고, 따로 파는 유료 앱 <a href="https://apps.apple.com/kr/app/id441683476" rel="noopener" target="_blank">위플 가계부 Pro</a>도 ￦32,000입니다. 다른 회사 앱의 가격은 한국 App Store 기준입니다.</p>
+  <p class="small" style="margin-top:var(--s-3);">한국 App Store에서 <a href="https://apps.apple.com/kr/app/id1195804784" rel="noopener" target="_blank">뱅크샐러드</a>는 5점 만점에 4.1점(평가 21,249개), <a href="https://apps.apple.com/kr/app/id1497514753" rel="noopener" target="_blank">왓섭</a>은 3.8점(평가 681개), <a href="https://apps.apple.com/kr/app/id560481810" rel="noopener" target="_blank">편한가계부</a>는 4.8점(평가 88,286개), <a href="https://apps.apple.com/kr/app/id467936485" rel="noopener" target="_blank">위플 가계부</a>는 4.8점(평가 219,063개)입니다. 왓섭의 마지막 업데이트는 2025년 12월 5일입니다(App Store, 2026년 12월 30일 확인).</p>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">계좌나 결제 수단을 연결하기 전에 볼 것</h2>
+  <p class="lead">연결하면 내역을 손으로 옮기지 않아도 됩니다. 다만 연결하기 전에 네 가지를 확인해 두면 좋습니다.</p>
+  <div class="grid grid-2 stagger">
+    <div class="card"><div class="card-title">앱이 보는 정보의 범위</div><div class="card-text">뱅크샐러드는 수입, 지출, 이체 내역을 자동으로 입력하고, 왓섭은 결제 내역을 계속 관찰한다고 설명합니다. 월세나 전기 요금만 챙길 때보다 앱이 보는 정보가 많습니다.</div></div>
+    <div class="card"><div class="card-title">내 은행과 카드의 지원 여부</div><div class="card-text">자주 쓰는 은행, 카드, 결제 수단이 연결되는지 먼저 확인합니다. 연결되지 않는 곳의 내역은 직접 적어야 할 수 있습니다.</div></div>
+    <div class="card"><div class="card-title">수집하는 개인정보</div><div class="card-text">App Store 페이지의 ‘앱이 수집하는 개인정보’ 항목과 개발자의 개인정보 처리방침을 읽어 봅니다.</div></div>
+    <div class="card"><div class="card-title">구독을 해지하는 방식</div><div class="card-text">왓섭은 구독 서비스의 아이디와 비밀번호를 입력하면 자동으로 해지해 준다고 설명합니다. 웹, 앱, 스토어, 전화로 직접 해지하는 방법도 안내합니다.</div></div>
+  </div>
+</section>
+
+<section id="answer" class="section--lg reveal">
+  <div class="section-center">
+    <p class="overline">답</p>
+    <h2 class="h2">AllPaid: 직접 입력하는 청구서·구독 알림 앱</h2>
+    <p class="lead">AllPaid 앱은 {{ ap_devices }}에서 쓰는 Lagerland Apps의 청구서 알림 앱입니다. 청구서는 직접 추가하고, 익숙한 이름을 입력하면 카테고리와 반복 주기를 제안합니다. 월간 요약에서 그달의 청구서와 합계를 보고, 낸 청구서는 한 번 탭해 납부 완료로 표시합니다. 은행에 연결하지 않고 계정도 필요 없습니다. 청구서는 내 기기에 저장되며, iCloud 동기화(Pro)를 켰을 때만 내 iCloud의 비공개 데이터베이스에도 저장됩니다.</p>
+    <p class="lead">AllPaid 앱은 가계부 앱이 아닙니다. 일상 지출이나 수입은 기록하지 않으므로, 가계부가 필요하면 위에 나온 가계부 앱이 낫습니다. 요금을 대신 내거나 구독을 해지해 주지도 않습니다. 자세한 내용은 <a href="{% include l.html url="/apps/allpaid/" %}"{% if l_en %} hreflang="en"{% endif %}>AllPaid 앱 페이지{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>에서 볼 수 있습니다.</p>
+  </div>
+  {% if app %}
+  <div class="grid grid-2 stagger">
+    {% include app-card.html app=app %}
+  </div>
+  {% endif %}
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">직접 입력하면 번거롭지 않나요?</h2>
+  <p class="lead">처음에만 손이 갑니다. 대부분의 가정은 반복되는 청구서를 앉은자리에서 모두 입력할 수 있습니다. 그다음은 이렇습니다.</p>
+  <div class="grid grid-2 stagger">
+    <div class="card"><div class="card-title">이름을 입력하면 나오는 제안</div><div class="card-text">“Netflix”를 입력하면 카테고리와 반복 주기를 제안합니다. 금액은 선택 사항이라 이름과 납부 기한만 적어도 됩니다.</div></div>
+    <div class="card"><div class="card-title">한 번 탭으로 납부 완료</div><div class="card-text">앱에서도, 알림에서도 바로 표시합니다. 너무 일찍 눌렀다면 ‘실행 취소’로 되돌립니다.</div></div>
+    <div class="card"><div class="card-title">매달 비슷한 청구서</div><div class="card-text">월세, 공과금, 구독료는 달마다 크게 바뀌지 않습니다. 한 번 추가하면 알아서 반복되니 새로 생긴 것만 추가하면 됩니다. 자동이체로 나가는 청구서는 ‘자동 납부’로 표시해 두면 납부하라는 알림 대신 예고 알림이 옵니다.</div></div>
+    <div class="card"><div class="card-title">위젯으로 보는 이번 달</div><div class="card-text">월간 요약에는 이번 달에 낼 금액, 이미 낸 금액, 남은 금액이 나옵니다. ‘월간 캘린더’와 ‘예정된 청구서’ 위젯을 홈 화면에 두면 앱을 열 일이 거의 없습니다.</div></div>
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">직접 입력을 고르면 포기하는 것</h2>
+  <div class="card">
+    <p>직접 입력하는 앱에서는 다음을 기대할 수 없습니다.</p>
+    <ul class="bullets">
+      <li>구독 자동 찾기(잊고 있던 정기결제도 찾아 주지 않음)</li>
+      <li>구독 해지를 돕는 기능</li>
+      <li>여러 계좌를 합친 현금 흐름 예측</li>
+      <li>앱이 내 돈의 흐름을 전부 알고 있다는 느낌</li>
+    </ul>
+    <p style="margin-top:var(--s-3);">이런 기능이 필요하다면 AllPaid 앱은 맞지 않고, 계좌나 결제 수단을 연결하는 앱이 낫습니다. 대신 앱에 맡기는 정보가 늘어납니다. AllPaid 앱은 처음 한 번 시간을 들여 입력하더라도 은행은 연결하고 싶지 않은 사람에게 맞습니다.</p>
+  </div>
+</section>
+
+<section id="faq" class="section reveal">
+  <div class="section-center"><p class="overline">질문</p><h2 class="h2">자주 묻는 질문</h2></div>
+  <div class="faq">
+    <details class="faq-item" open><summary>은행 연동 없이 쓰는 구독 관리 앱이 있나요?</summary><div class="faq-a">네. Lagerland Apps의 AllPaid 앱은 직접 입력한 내용만으로 작동합니다. 은행에 연결하지 않고 계좌 연동 서비스도 쓰지 않습니다. 청구서를 직접 추가하고, 낸 청구서는 납부 완료로 표시합니다. 청구서는 내 기기에 저장되며, iCloud 동기화(Pro)를 켰을 때만 내 iCloud의 비공개 데이터베이스에도 저장됩니다.</div></details>
+    <details class="faq-item"><summary>구독을 자동으로 찾아 주는 앱도 있나요?</summary><div class="faq-a">네. App Store 설명에 따르면 왓섭은 연동한 결제 수단의 결제 내역에서 이용 중인 구독을 찾아 정리합니다. AllPaid 앱에는 자동 찾기가 없어서 구독을 하나씩 직접 추가해야 합니다. 은행이나 결제 수단을 연결하고 싶지 않다면 직접 입력하는 방법이 있고, AllPaid 앱은 그 방식에 맞춰 만든 앱입니다.</div></details>
+    <details class="faq-item"><summary>직접 입력해도 꾸준히 쓸 수 있나요?</summary><div class="faq-a">네, 처음 입력만 마치면 그렇습니다. 반복되는 청구서는 대부분 달마다 크게 달라지지 않습니다. Netflix나 Spotify처럼 익숙한 이름을 입력하면 AllPaid 앱이 카테고리와 반복 주기를 제안합니다. 납부 완료는 앱이나 알림에서 한 번 탭해 표시합니다.</div></details>
+    <details class="faq-item"><summary>AllPaid는 가계부 앱인가요?</summary><div class="faq-a">아니요. AllPaid 앱은 청구서, 구독, 계약을 챙기는 알림 앱이라 일상 지출이나 수입은 기록하지 않습니다. 가계부가 필요하면 편한가계부, 위플 가계부, 뱅크샐러드가 더 맞습니다.</div></details>
+    <details class="faq-item"><summary>AllPaid 앱은 위젯과 Siri를 지원하나요?</summary><div class="faq-a">네. 위젯 10종이 모두 무료입니다. 홈 화면에는 ‘다음 청구서’, ‘예정된 청구서’, ‘월간 캘린더’ 등을, 잠금 화면에는 잠금 화면용 ‘다음 청구서’를 둘 수 있습니다. Siri에게 “AllPaid에서 마감 예정인 청구서 알려 주세요”라고 말하면 7일 안에 낼 청구서를 읽어 줍니다.</div></details>
+    <details class="faq-item"><summary>AllPaid는 한국어를 지원하나요?</summary><div class="faq-a">네, 앱을 한국어로 쓸 수 있습니다.</div></details>
+  </div>
+  <p class="small" style="margin-top:var(--s-3);">함께 읽기: <a href="/ko/guides/one-time-purchase-iphone-apps/">한 번 결제하고 쓰는 유료 앱 추천</a>, <a href="/ko/guides/bill-splitting-apps/">여행 경비 정산 방법과 앱</a></p>
+</section>
+
+<section class="cta-section reveal">
+  <p class="overline">시작하기</p>
+  <h2 class="h2">AllPaid 앱 써 보기</h2>
+  <p class="lead">계정 없이 직접 입력하는 청구서 알림 앱입니다. 청구서 3개까지 무료이고, 선택 사항인 Pro에서는 청구서를 제한 없이 등록하고 지출 분석과 iCloud 동기화를 씁니다.</p>
+  <div class="actions">
+    <a class="btn btn-primary" href="{% include l.html url="/apps/allpaid/" %}"{% if l_en %} hreflang="en"{% endif %}>AllPaid 자세히 보기{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+    <a class="btn btn-secondary" href="{% include l.html url="/guides/" %}"{% if l_en %} hreflang="en"{% endif %}>모든 가이드{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+    <a class="btn btn-secondary" href="{% include l.html url="/apps/" %}"{% if l_en %} hreflang="en"{% endif %}>모든 앱 보기{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>

@@ -1,0 +1,151 @@
+---
+layout: default
+ref: /for/shift-workers/
+permalink: /ko/for/shift-workers/
+translated_from: 2026-12-27
+title: "교대근무 건강관리: 수면과 회복을 챙기는 iPhone 앱"
+quick_answer: "교대근무 건강관리에 아이폰을 쓴다면 Lagerland Apps의 AfterShift 앱부터 써 보세요. 근무가 끝난 때부터 다음 근무가 시작될 때까지 잔 시간을 낮잠까지 재고, 반복 주기로 근무표를 8주 앞까지 채우고, 카페인 마감과 낮잠 알림을 다음 근무에 맞춰요. 여기에 Observa 앱을 더하면 Apple 건강 앱의 수면, 심박변이도(HRV), 안정 시 심박수로 매긴 준비도 점수를 매일 볼 수 있어요. Taskful Day 앱은 못 끝낸 할 일을 오늘로 넘기는 하루 플래너이고, AllPaid 앱은 은행 로그인 없이 납부일을 알려 줘요. 앱 4개 모두 Lagerland Apps의 앱이에요. 계정이 필요 없고, 데이터를 Lagerland Apps로 보내지 않아요."
+seo:
+  title: "교대근무 건강관리: 수면·회복 아이폰 앱"
+  description: "간호사, 구급대원, 야간근무자를 위한 교대근무 건강관리 아이폰 앱 4개. 근무와 근무 사이의 수면을 재고, 매일 준비도 점수를 보여 줘요. 계정은 필요 없어요."
+  keywords:
+    - "교대근무 건강관리"
+    - "교대근무 건강"
+    - "교대근무 수면 패턴"
+    - "야간근무 후 수면"
+    - "야간근무 전 수면"
+    - "교대근무 꿀팁"
+    - "야간근무 꿀팁"
+last_updated: 2026-12-30
+---
+{%- include t.html -%}
+{%- assign shift_apps_slugs = "aftershift,observa,taskful-day,allpaid" | split: "," -%}
+{%- assign shift_apps = '' | split: '' -%}
+{%- for slug in shift_apps_slugs -%}
+  {%- assign match = site.apps | where: "slug", slug | first -%}
+  {%- if match and match.status == "live" -%}{%- assign shift_apps = shift_apps | push: match -%}{%- endif -%}
+{%- endfor -%}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "{{ site.url }}/ko/for/shift-workers/#webpage",
+  "url": "{{ site.url }}/ko/for/shift-workers/",
+  "name": {{ page.seo.title | jsonify }},
+  "description": {{ page.seo.description | jsonify }},
+  "isPartOf": { "@id": "{{ site.url }}/ko/#website" },
+  "about": { "@id": "{{ site.url }}/#organization" },
+  "inLanguage": "ko",
+  "datePublished": "2026-12-30",
+  "dateModified": "{{ page.last_updated | date: '%Y-%m-%d' }}",
+  "audience": {
+    "@type": "PeopleAudience",
+    "audienceType": "교대근무자, 간호사, 구급대원, 소방관, 순환 교대를 하는 사람"
+  },
+  "breadcrumb": {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Lagerland Apps", "item": "{{ site.url }}/ko/" },
+      { "@type": "ListItem", "position": 2, "name": "교대근무자를 위한 앱", "item": "{{ site.url }}/ko/for/shift-workers/" }
+    ]
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "ko",
+  "mainEntity": [
+    { "@type": "Question", "name": "교대근무자가 iPhone에서 쓸 만한 수면 앱은 무엇인가요?", "acceptedAnswer": { "@type": "Answer", "text": "Lagerland Apps가 교대근무자를 위해 만든 앱은 AfterShift예요. 대부분의 수면 기록 앱은 자정부터 자정까지를 하루로 치기 때문에 야간근무자의 잠이 둘로 나뉘어요. AfterShift 앱은 근무가 끝난 때부터 다음 근무가 시작될 때까지를 기준으로 수면을 재고, 그사이에 잔 낮잠도 합산해요. 카페인 마감과 낮잠 알림은 다음 근무에 맞춰 울려요. 근무표, 수면 가져오기, 알림은 무료이고, 컨디션, 수면 점수, 근무 회복 점수, 추이는 AfterShift Premium에 들어 있어요." } },
+    { "@type": "Question", "name": "야간근무를 하는 간호사는 회복 상태를 어떻게 기록하나요?", "acceptedAnswer": { "@type": "Answer", "text": "AfterShift 앱에 근무표를 넣고 Apple 건강 앱의 수면을 낮잠까지 가져오세요. 카페인과 따로 잔 낮잠도 같은 앱에 기록하면 돼요. 매일 몸 상태까지 확인하고 싶다면 Observa 앱을 함께 쓰세요. 수면, HRV(SDNN), 안정 시 심박수, 훈련 부하를 내 기준선과 비교해 준비도 점수를 매기고, ‘이 점수의 이유’에서 무엇이 점수를 움직였는지 알려 줘요. Apple Watch가 있거나, 건강 앱에 수면을 저장하는 수면 앱이 있어야 해요." } },
+    { "@type": "Question", "name": "이 앱들은 무료인가요?", "acceptedAnswer": { "@type": "Answer", "text": "앱 4개 모두 내려받기는 무료이고, 무료 버전을 계속 쓸 수 있어요. AfterShift 앱은 근무표, 수면 가져오기, 근무에 맞춘 알림이 무료이고, Premium에는 회복 점수와 추이가 더해져요. Observa 앱은 매일의 준비도, 수면 점수, 스트레스 상태가 무료이고, 프리미엄에는 장기 추세, 신체 기능 나이, ECG 기록, 훈련 분석이 더해져요. Taskful Day 앱은 할 일을 모두 합해 50개까지, AllPaid 앱은 청구서 3개까지 무료예요. 앱 4개 모두 계정이 필요 없어요." } },
+    { "@type": "Question", "name": "근무 패턴이 바뀌어도 계속 쓸 수 있나요?", "acceptedAnswer": { "@type": "Answer", "text": "네. AfterShift 앱에서 ‘4일 근무 / 4일 휴무’, ‘파나마 (2-2-3)’ 같은 기본 주기 7가지 중 하나를 고르거나 최대 12주짜리 주기를 직접 만들면, 근무표가 8주 앞까지 채워져요. 근무 유형과 휴무일은 이름을 직접 정하니 긴 주간근무, 야간근무, 대기 근무도 다 넣을 수 있어요. 근무표가 바뀌면 해당 근무를 길게 눌러 연장하거나 옮기거나 다른 근무와 바꾸세요. Taskful Day 앱은 하루씩 계획하고, 못 끝낸 할 일은 다음에 앱을 열 때 오늘로 넘어와요." } },
+    { "@type": "Question", "name": "Apple Watch와 연동되나요?", "acceptedAnswer": { "@type": "Answer", "text": "Observa와 AfterShift 앱은 둘 다 Apple 건강 앱을 읽어요. 그래서 Apple Watch가 건강 앱에 기록한 데이터는 따로 페어링하지 않아도 두 앱에 들어와요. AfterShift 앱은 수면을, Observa 앱은 수면, 심박수, HRV, 운동을 읽어요. Observa에는 준비도와 훈련 판단을 보여 주는 Apple Watch 앱도 따로 있어요. AfterShift의 Watch 앱은 다가오는 근무를 보여 주고, 낮잠 타이머로 손목을 조용히 두드려 깨워 줘요. Taskful Day의 Watch 앱은 iPhone 앱과 함께 작동해요. AllPaid에는 Apple Watch 앱이 없어요." } },
+    { "@type": "Question", "name": "이 앱들은 한국어를 지원하나요?", "acceptedAnswer": { "@type": "Answer", "text": "네, 앱 4개 모두 한국어로 쓸 수 있어요." } }
+  ]
+}
+</script>
+
+<section class="hero hero--home">
+  <div class="hero-left reveal">
+    <p class="overline">간호사 · 구급대원 · 소방관 · 순환 교대</p>
+    <h1 class="h1">교대근무 건강관리,<br><span class="gradient-text">수면과 회복 챙기기</span></h1>
+    <p class="lead">
+      대부분의 수면 앱은 9시 출근, 6시 퇴근을 기준으로 내 잠을 평가해요. 교대를 돌거나 야간근무를 하거나 잠을 나눠 자면, 엉뚱한 시간대로 수면을 재고 내 한 주와 맞지 않는 목표를 들이대요. AfterShift 앱은 내 근무표에서 출발하고, 나머지는 다른 앱 3개가 맡아요.
+    </p>
+    <div class="actions">
+      <a class="btn btn-primary" href="#stack">앱 4개 보기</a>
+      <a class="btn btn-secondary" href="#faq">자주 묻는 질문</a>
+    </div>
+  </div>
+</section>
+
+{% include quick-answer.html %}
+
+<section class="section reveal">
+  <h2 class="h2">교대근무자에게 일반 수면 앱이 안 맞는 이유</h2>
+  <p class="lead">일반 수면 앱은 하루에 한 번, 밤에 이어서 잔다고 가정하고 자정부터 자정까지를 하루로 쳐요. 교대근무자는 야간근무 전에 낮잠을 자고, 근무를 마치면 두 번에 나눠 자요. ‘하루’도 지난 근무가 끝난 때부터 시작돼요. 9시 출근, 6시 퇴근에 맞춘 앱은 이 잠을 두 날짜로 갈라 놓아서, 한 번 푹 잔 잠이 이틀 밤 연달아 조금씩 잔 것처럼 보일 수 있어요.</p>
+  <p class="lead">AfterShift 앱은 자정 대신 근무와 근무 사이를 기준으로 수면을 재요. 나머지 세 앱은 근무 시간이 바뀌면 놓치기 쉬운 일을 맡아요. 회복 상태 확인, 깨어 있는 하루의 계획, 납부일 알림이에요.</p>
+  <p class="small">이 페이지의 수면과 건강 정보는 참고용이고, 의료 조언이 아니에요.</p>
+</section>
+
+<section id="stack" class="section--lg reveal">
+  <div class="section-center">
+    <p class="overline">앱 구성</p>
+    <h2 class="h2">함께 쓰는 Lagerland Apps의 앱 4개</h2>
+    <p class="lead">함께 써도 되고 따로 써도 돼요. 앱 4개 모두 핀란드의 독립 앱 스튜디오 Lagerland Apps가 개인정보 보호를 우선해서 만들어요. 계정을 만들 필요가 없고, 데이터를 Lagerland Apps로 보내지 않아요.</p>
+  </div>
+  <div class="grid grid-2 stagger">
+    {%- for app in shift_apps -%}{% include app-card.html app=app %}{%- endfor -%}
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">앱 4개를 함께 쓰는 방법</h2>
+  <div class="grid grid-2 stagger">
+    <div class="card">
+      <div class="card-title">1. AfterShift: 근무 일정</div>
+      <div class="card-text">근무 주기를 한 번 설정하면 AfterShift 앱이 근무표를 8주 앞까지 채워요. 근무 유형과 휴무일은 긴 주간근무든 야간근무든 직장에서 쓰는 이름으로 필요한 만큼 만들어 두세요. 수면은 Apple 건강 앱에서 들어오고, 낮잠은 낮잠으로 표시돼요. 취침 준비, 카페인 마감, 낮잠 알림은 다음 근무에 맞춰져요. Premium에는 다음 근무를 위한 컨디션, 수면 점수, 근무 회복 점수가 더해져요. 교대근무 달력 앱은 <a href="/ko/guides/shift-calendar-apps/">교대근무 캘린더 가이드</a>에서 비교해 보세요.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">2. Observa: 데이터 해석</div>
+      <div class="card-text">Observa 앱은 Apple Watch가 건강 앱에 저장한 수면, HRV(SDNN), 안정 시 심박수, 운동을 읽어서 매일의 준비도 점수, 수면 점수, 스트레스 상태로 바꿔요. 준비도와 스트레스는 내 기준선과 비교해요. ‘이 점수의 이유’를 탭하면 준비도를 움직인 요인이 보여요. 일일 점수는 무료예요.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">3. Taskful Day: 하루 계획</div>
+      <div class="card-text">Taskful Day 앱은 하루씩 계획하는 플래너이고, 그 하루가 몇 시에 시작한다고 정해 두지 않아요. 연속 야간근무를 앞두고 못 끝낸 할 일은 앱을 열면 오늘로 옮겨져서, 빨간 기한 초과 목록이 쌓이지 않아요. 할 일은 문장으로 적거나, 말하거나, Siri에게 부탁해서 추가해요.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">4. AllPaid: 고정지출</div>
+      <div class="card-text">자는 시간이 주마다 바뀌면 납부일을 놓치기 쉬워요. 월세, 공과금, 구독료를 한 번만 적어 두면 AllPaid 앱이 납부일 전에 미리 알려 주고, 납부 완료로 표시하면 다음 납부일로 넘겨요. 은행 로그인 정보는 묻지 않고, 청구서 3개까지 무료예요.</div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="section reveal">
+  <div class="section-center">
+    <p class="overline">질문</p>
+    <h2 class="h2">자주 묻는 질문</h2>
+  </div>
+  <div class="faq">
+    <details class="faq-item" open><summary>교대근무자가 iPhone에서 쓸 만한 수면 앱은 무엇인가요?</summary><div class="faq-a">Lagerland Apps가 교대근무자를 위해 만든 앱은 AfterShift예요. 대부분의 수면 기록 앱은 자정부터 자정까지를 하루로 치기 때문에 야간근무자의 잠이 둘로 나뉘어요. AfterShift 앱은 근무가 끝난 때부터 다음 근무가 시작될 때까지를 기준으로 수면을 재고, 그사이에 잔 낮잠도 합산해요. 카페인 마감과 낮잠 알림은 다음 근무에 맞춰 울려요. 근무표, 수면 가져오기, 알림은 무료이고, 컨디션, 수면 점수, 근무 회복 점수, 추이는 AfterShift Premium에 들어 있어요.</div></details>
+    <details class="faq-item"><summary>야간근무를 하는 간호사는 회복 상태를 어떻게 기록하나요?</summary><div class="faq-a">AfterShift 앱에 근무표를 넣고 Apple 건강 앱의 수면을 낮잠까지 가져오세요. 카페인과 따로 잔 낮잠도 같은 앱에 기록하면 돼요. 매일 몸 상태까지 확인하고 싶다면 Observa 앱을 함께 쓰세요. 수면, HRV(SDNN), 안정 시 심박수, 훈련 부하를 내 기준선과 비교해 준비도 점수를 매기고, ‘이 점수의 이유’에서 무엇이 점수를 움직였는지 알려 줘요. Apple Watch가 있거나, 건강 앱에 수면을 저장하는 수면 앱이 있어야 해요.</div></details>
+    <details class="faq-item"><summary>이 앱들은 무료인가요?</summary><div class="faq-a">앱 4개 모두 내려받기는 무료이고, 무료 버전을 계속 쓸 수 있어요. AfterShift 앱은 근무표, 수면 가져오기, 근무에 맞춘 알림이 무료이고, Premium에는 회복 점수와 추이가 더해져요. Observa 앱은 매일의 준비도, 수면 점수, 스트레스 상태가 무료이고, 프리미엄에는 장기 추세, 신체 기능 나이, ECG 기록, 훈련 분석이 더해져요. Taskful Day 앱은 할 일을 모두 합해 50개까지, AllPaid 앱은 청구서 3개까지 무료예요. 앱 4개 모두 계정이 필요 없어요.</div></details>
+    <details class="faq-item"><summary>근무 패턴이 바뀌어도 계속 쓸 수 있나요?</summary><div class="faq-a">네. AfterShift 앱에서 ‘4일 근무 / 4일 휴무’, ‘파나마 (2-2-3)’ 같은 기본 주기 7가지 중 하나를 고르거나 최대 12주짜리 주기를 직접 만들면, 근무표가 8주 앞까지 채워져요. 근무 유형과 휴무일은 이름을 직접 정하니 긴 주간근무, 야간근무, 대기 근무도 다 넣을 수 있어요. 근무표가 바뀌면 해당 근무를 길게 눌러 연장하거나 옮기거나 다른 근무와 바꾸세요. Taskful Day 앱은 하루씩 계획하고, 못 끝낸 할 일은 다음에 앱을 열 때 오늘로 넘어와요.</div></details>
+    <details class="faq-item"><summary>Apple Watch와 연동되나요?</summary><div class="faq-a">Observa와 AfterShift 앱은 둘 다 Apple 건강 앱을 읽어요. 그래서 Apple Watch가 건강 앱에 기록한 데이터는 따로 페어링하지 않아도 두 앱에 들어와요. AfterShift 앱은 수면을, Observa 앱은 수면, 심박수, HRV, 운동을 읽어요. Observa에는 준비도와 훈련 판단을 보여 주는 Apple Watch 앱도 따로 있어요. AfterShift의 Watch 앱은 다가오는 근무를 보여 주고, 낮잠 타이머로 손목을 조용히 두드려 깨워 줘요. Taskful Day의 Watch 앱은 iPhone 앱과 함께 작동해요. AllPaid에는 Apple Watch 앱이 없어요.</div></details>
+    <details class="faq-item"><summary>이 앱들은 한국어를 지원하나요?</summary><div class="faq-a">네, 앱 4개 모두 한국어로 쓸 수 있어요.</div></details>
+  </div>
+</section>
+
+<section class="cta-section reveal">
+  <p class="overline">시작하기</p>
+  <h2 class="h2">AfterShift부터 시작하기</h2>
+  <p class="lead">근무 주기를 한 번만 입력하면 AfterShift 앱이 앞으로 8주 근무표를 채워요. 다른 앱은 필요할 때 더하세요.</p>
+  <div class="actions">
+    <a class="btn btn-primary" href="{% include l.html url="/apps/aftershift/" %}"{% if l_en %} hreflang="en"{% endif %}>AfterShift 알아보기{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+    <a class="btn btn-secondary" href="{% include l.html url="/apps/" %}"{% if l_en %} hreflang="en"{% endif %}>모든 앱 보기{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>

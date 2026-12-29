@@ -304,4 +304,4 @@ Millrace 레벨은 손으로 그리지 않아요. 생성기가 **탐색으로 �
 
 Millrace 앱은 iPhone과 iPad에서 실행되고 iOS 또는 iPadOS 18 이상이 필요해요. 40개 언어·지역 버전으로 나와 있어요.
 
-답을 증명할 수 있는 퍼즐을 좋아한다면 같은 스튜디오의 [Tare](/ko/apps/tare/)도 있어요. 모빌에 추를 걸고 그림 카드를 단서로 숨은 무게를 추리하는 글자 없는 저울 퍼즐이고, 모든 레벨은 정답이 딱 하나인지 검증을 거쳤어요. 두 게임을 Threes, Flow Free, Baba Is You 등과 비교한 글은 [iPhone 논리 퍼즐 게임 추천](/guides/best-logic-puzzle-games-iphone/){: hreflang="en"} (영문)에서 볼 수 있어요.
+답을 증명할 수 있는 퍼즐을 좋아한다면 같은 스튜디오의 [Tare](/ko/apps/tare/)도 있어요. 모빌에 추를 걸고 그림 카드를 단서로 숨은 무게를 추리하는 글자 없는 저울 퍼즐이고, 모든 레벨은 정답이 딱 하나인지 검증을 거쳤어요. 두 게임을 Threes, Flow Free, Baba Is You 등과 비교한 글은 [iPhone 논리 퍼즐 게임 추천](/ko/guides/best-logic-puzzle-games-iphone/)에서 볼 수 있어요.

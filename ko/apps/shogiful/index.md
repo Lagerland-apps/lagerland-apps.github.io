@@ -288,6 +288,6 @@ Shogiful 앱은 [iPhone, iPad, Mac용 쇼기 훈련·분석 앱](#features)이�
 
 이 실수가 [내 훈련을 정해요](#how-it-works). ‘오늘의 훈련’은 내 실력과 가장 큰 약점에 맞춰 짜이고, 틀린 문제는 간격 반복으로 다시 나와요. 훈련 자료로는 쓰메 501문제, 놓기 드릴 99개, 진형 드릴 62개, 정석 드릴 55개, 종반 속도전 62개, 테스지 카드 30장, 접장기 시나리오 40개, 레슨 80개가 있어요. 초반 전법을 이제 시작한다면 [거비차와 진비차 입문 가이드](/journal/shogi-openings-for-beginners/){: hreflang="en"} (영문)를 ‘정석 연구실’과 함께 보세요.
 
-상대는 코이시부터 메이진까지 8개 등급의 40명이고, 앞 상대를 두 번 이기면 다음 상대가 열려요. 다른 앱에서 둔 대국은 KIF 파일로 가져와요. 온라인 대국은 없으니, 사람과 랭크 대국을 하려면 Shogi Wars, Lishogi, 81Dojo가 맞아요. 차이는 [비교표](#compare-heading-shogiful)에 정리했어요. PiyoShogi와 오래된 오프라인 앱까지 모두 보려면 [iPhone 쇼기 앱 추천 가이드](/guides/best-shogi-apps-iphone/){: hreflang="en"} (영문)를 참고하세요.
+상대는 코이시부터 메이진까지 8개 등급의 40명이고, 앞 상대를 두 번 이기면 다음 상대가 열려요. 다른 앱에서 둔 대국은 KIF 파일로 가져와요. 온라인 대국은 없으니, 사람과 랭크 대국을 하려면 Shogi Wars, Lishogi, 81Dojo가 맞아요. 차이는 [비교표](#compare-heading-shogiful)에 정리했어요. PiyoShogi와 오래된 오프라인 앱까지 모두 보려면 [iPhone 쇼기 앱 추천 가이드](/ko/guides/best-shogi-apps-iphone/)를 참고하세요.
 
 무료 버전은 대국에 제한이 없고, 하루에 분석 2번, 문제 3개, 코치 힌트 2번까지예요. 프리미엄에서는 이 한도가 없어지고 모든 드릴과 레슨이 열려요. 프리미엄은 월 {P_MONTHLY} 또는 연 {P_YEARLY}이고 {TRIAL}이 있어요. [평생 이용권](/ko/apps/shogiful/#pricing)은 {P_LIFETIME}이고 한 번만 결제해요. [계정이 필요 없고, 앱에는 광고도 추적도 없어요](/ko/apps/shogiful/privacy/). Lagerland Apps는 체스 앱 [Chessful](/ko/apps/chessful/), 중국장기(샹치) 앱 [Xiangqiful](/ko/apps/xiangqiful/)도 만들어요. Shogiful 앱은 핀란드의 독립 앱 개발사 Lagerland Apps가 출시했어요.

@@ -1,0 +1,123 @@
+---
+layout: default
+ref: /for/indie-ios-developers/
+permalink: /ko/for/indie-ios-developers/
+translated_from: 2026-12-27
+title: "iOS 앱 출시를 돕는 인디 개발자 도구"
+quick_answer: "iOS 앱 출시를 앞둔 인디 개발자라면 App Store Connect에서 시간을 잡아먹는 작업을 Lagerland Apps의 앱 세 개에 맡길 수 있어요. AppMeta(Mac)는 모든 로케일의 스토어 정보를 한 창에서 편집하고, 푸시하기 전에 게시된 값과 달라진 부분을 필드별로 보여 줘요. Mockly(Mac)는 3D 기기 모델에 화면을 얹어 App Store의 50개 언어로 스크린샷을 만들고 App Store Connect에 업로드해요. AppMeta Pulse(iPhone, Mac)는 모든 앱의 수익금, MRR, 구독자, 무료 체험, 리뷰를 보여 주고, Apple의 약 1년 보관 기간이 지나도 매출 기록을 남겨요. API 키는 키체인에 보관되고, 요청은 Apple로 바로 가요."
+seo:
+  title: "iOS 앱 출시를 돕는 인디 개발자 도구"
+  description: "iOS 앱 출시를 준비하는 인디 개발자를 위한 Mac과 iPhone 앱. 스토어 정보를 고쳐 게시된 값과 비교하고, 언어별 스크린샷을 만들고, 매출과 리뷰를 확인해요."
+  keywords:
+    - "ios 앱 출시"
+    - "ios 앱 출시 과정"
+    - "ios 앱 출시 스크린샷"
+    - "애플 앱 출시"
+    - "앱스토어 앱 출시"
+    - "인디 앱 개발자"
+last_updated: 2026-12-30
+---
+{%- include t.html -%}
+{%- assign slugs = "appmeta,appmeta-pulse,mockly" | split: "," -%}
+{%- assign apps_for = '' | split: '' -%}
+{%- for slug in slugs -%}{%- assign m = site.apps | where: "slug", slug | first -%}{%- if m and m.status == "live" -%}{%- assign apps_for = apps_for | push: m -%}{%- endif -%}{%- endfor -%}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "{{ site.url }}/ko/for/indie-ios-developers/#webpage",
+  "url": "{{ site.url }}/ko/for/indie-ios-developers/",
+  "name": {{ page.seo.title | jsonify }},
+  "description": {{ page.seo.description | jsonify }},
+  "isPartOf": { "@id": "{{ site.url }}/ko/#website" },
+  "about": { "@id": "{{ site.url }}/#organization" },
+  "inLanguage": "ko",
+  "datePublished": "2026-12-30",
+  "dateModified": "{{ page.last_updated | date: '%Y-%m-%d' }}",
+  "audience": { "@type": "PeopleAudience", "audienceType": "App Store에 앱을 출시하는 인디 iOS·macOS 개발자" },
+  "breadcrumb": {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Lagerland Apps", "item": "{{ site.url }}/ko/" },
+      { "@type": "ListItem", "position": 2, "name": "인디 iOS 개발자를 위한 앱", "item": "{{ site.url }}/ko/for/indie-ios-developers/" }
+    ]
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "ko",
+  "mainEntity": [
+    { "@type": "Question", "name": "App Store Connect용 네이티브 Mac 앱이 있나요?", "acceptedAnswer": { "@type": "Answer", "text": "네. Lagerland Apps의 AppMeta가 App Store Connect용 Mac 앱이에요. 모든 로케일의 스토어 정보를 한 창에 모으고, 푸시하기 전에 게시된 값과 달라진 부분을 필드별로 보여 줘요. 앱 내 구입, 구독, TestFlight, Game Center, 리뷰, 심사 제출도 같은 앱에서 처리해요. API 키는 Mac 키체인에 보관되고, 요청은 Apple로 바로 가요. 무료로 내려받으면 샘플 데이터를 쓰는 데모 모드가 실행되고, 내 계정을 연결하려면 Pro가 필요해요." } },
+    { "@type": "Question", "name": "iPhone에서 App Store 매출과 구독 현황을 어떻게 확인하나요?", "acceptedAnswer": { "@type": "Answer", "text": "Lagerland Apps의 AppMeta Pulse 앱을 쓰면 돼요. App Store Connect에 있는 모든 앱의 수익금, MRR, 구독자, 무료 체험, 리뷰를 iPhone과 Mac에서 보여 줘요. 가져온 일별 기록은 모두 기기에 남아서, Apple의 약 1년 보관 기간이 지나도 매출 기록이 이어져요. 이번 달 흐름은 iPhone의 홈 화면과 잠금 화면 위젯 12개로 확인해요. ‘관리’(Admin) 역할의 App Store Connect API 키가 필요하고, 이 키는 추가한 기기의 키체인에 보관돼요." } },
+    { "@type": "Question", "name": "App Store 스크린샷을 여러 언어로 가장 빨리 만드는 방법은 뭔가요?", "acceptedAnswer": { "@type": "Answer", "text": "Lagerland Apps의 Mockly가 바로 이 작업을 위해 만든 Mac 앱이에요. App Store의 50개 언어를 모두 프로젝트 하나에 담고, 문구는 내 OpenAI, Anthropic 또는 Google 키를 쓰는 AI로 번역하거나 CSV 파일에서 가져와요. 실제 화면 캡처는 iPhone, iPad, MacBook Pro, Apple Watch 3D 모델에 얹어요. 그런 다음 정확한 크기의 PNG나 HEIC 파일로 내보내거나, 내 API 키로 App Store Connect에 업로드해요. 한 번만 결제하면 되고 구독은 없어요." } },
+    { "@type": "Question", "name": "이 앱들로 Fastlane을 대체할 수 있나요?", "acceptedAnswer": { "@type": "Answer", "text": "아니요, 함께 쓰는 도구예요. Fastlane은 명령줄에서 출시를 자동화해요. AppMeta와 Mockly는 아직 손으로 하는 스토어 정보 편집과 스크린샷 제작에 쓰는 Mac 앱이고, AppMeta Pulse로는 iPhone과 Mac에서 매출과 리뷰를 확인해요. 메타데이터와 스크린샷을 이미 Fastlane이나 CI로 처음부터 끝까지 처리하고 있다면 AppMeta나 Mockly는 필요 없을 수도 있어요." } },
+    { "@type": "Question", "name": "세 앱 모두 한국어를 지원하나요?", "acceptedAnswer": { "@type": "Answer", "text": "네, AppMeta, AppMeta Pulse, Mockly 앱 모두 한국어로 쓸 수 있어요." } }
+  ]
+}
+</script>
+
+<section class="hero hero--home">
+  <div class="hero-left reveal">
+    <p class="overline">인디 개발자의 App Store 출시를 돕는 Mac·iPhone 앱</p>
+    <h1 class="h1">iOS 앱 출시,<br><span class="gradient-text">App Store Connect 탭에 지치지 않게.</span></h1>
+    <p class="lead">출시할 때면 모든 로케일에서 같은 필드를 고치고, 문구 하나가 바뀌면 스크린샷을 다시 내보내고, 팔린 게 있는지 보려고 브라우저에서 App Store Connect를 열게 돼요. 이 일은 Lagerland Apps의 Mac 앱 두 개와 iPhone·Mac 앱 하나에 맡기세요.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="#stack">앱 3개 보기</a>
+      <a class="btn btn-secondary" href="#faq">자주 묻는 질문</a>
+    </div>
+  </div>
+</section>
+
+{% include quick-answer.html %}
+
+<section class="section reveal">
+  <h2 class="h2">독립 앱 스튜디오가 인디 개발자를 위해 만든 도구</h2>
+  <p class="lead">Lagerland Apps는 iOS와 macOS에서 앱 {{ site.data.catalog.meta.live_app_count }}개를 출시했고, 모두 App Store Connect를 거쳤어요. 그 출시에 필요한 스토어 정보 편집, 스크린샷 제작, 매출 확인은 이 세 앱으로 해요.</p>
+</section>
+
+<section id="stack" class="section--lg reveal">
+  <div class="section-center">
+    <p class="overline">앱 구성</p>
+    <h2 class="h2">Mac 앱 두 개와 iPhone·Mac 앱 하나</h2>
+    <p class="lead">Mockly는 한 번만 결제하면 되고, AppMeta와 AppMeta Pulse에는 구독 외에 평생 이용권도 있어요. 이 두 앱은 결제하기 전에 샘플 데이터가 담긴 데모를 열어 볼 수 있어요. App Store Connect API 키는 키체인에 보관되고, 요청은 기기에서 Apple로 바로 가요. 중간에 Lagerland Apps 서버는 없어요.</p>
+  </div>
+  <div class="grid grid-2 stagger">
+    {%- for app in apps_for -%}{% include app-card.html app=app %}{%- endfor -%}
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">인디 iOS 개발자의 작업 순서</h2>
+  <div class="grid grid-2 stagger">
+    <div class="card"><div class="card-title">1. AppMeta(Mac) → 스토어 정보</div><div class="card-text">모든 로케일의 스토어 정보를 한 창에서 편집하거나, 필드 하나를 골라 모든 로케일에서 고쳐요. 푸시하기 전에는 게시된 값에서 무엇이 달라지는지 필드별로 보여 줘요. 설정에서 켜면 키워드 난이도와 수요를 실제 App Store 데이터로 측정하고 근거도 보여 줘요. 앱 내 구입, TestFlight, 심사 제출도 같은 앱에서 처리해요.</div></div>
+    <div class="card"><div class="card-title">2. Mockly(Mac) → 스크린샷</div><div class="card-text">실제 화면 캡처를 iPhone, iPad, MacBook Pro, Apple Watch 3D 모델에 얹고, 문구는 한 번만 써요. App Store의 50개 언어를 모두 프로젝트 하나에 담아요. 내 AI 키나 CSV 파일로 번역한 다음, 정확한 크기의 PNG나 HEIC 파일로 내보내거나 App Store Connect에 바로 업로드해요.</div></div>
+    <div class="card"><div class="card-title">3. AppMeta Pulse(iPhone, Mac) → 매출과 리뷰</div><div class="card-text">모든 앱의 수익금, MRR, 구독자, 무료 체험, 리뷰를 보여 줘요. 가져온 일별 기록은 Apple의 약 1년 보관 기간이 지나도 기기에 남아요. 리뷰 답글은 하나씩, 또는 최대 25개까지 한 번에 달아요. 이번 달 흐름은 iPhone 위젯으로 확인해요.</div></div>
+    <div class="card"><div class="card-title">셋 다, 또는 하나만</div><div class="card-text">세 앱은 서로 독립적이고, 만든 곳만 같아요. 지금 작업에서 가장 골치 아픈 문제를 해결해 줄 앱부터 구입하세요.</div></div>
+  </div>
+</section>
+
+<section id="faq" class="section reveal">
+  <div class="section-center"><p class="overline">궁금한 점</p><h2 class="h2">자주 묻는 질문</h2></div>
+  <div class="faq">
+    <details class="faq-item" open><summary>App Store Connect용 네이티브 Mac 앱이 있나요?</summary><div class="faq-a">네. Lagerland Apps의 AppMeta가 App Store Connect용 Mac 앱이에요. 모든 로케일의 스토어 정보를 한 창에 모으고, 푸시하기 전에 게시된 값과 달라진 부분을 필드별로 보여 줘요. 앱 내 구입, 구독, TestFlight, Game Center, 리뷰, 심사 제출도 같은 앱에서 처리해요. API 키는 Mac 키체인에 보관되고, 요청은 Apple로 바로 가요. 무료로 내려받으면 샘플 데이터를 쓰는 데모 모드가 실행되고, 내 계정을 연결하려면 Pro가 필요해요.</div></details>
+    <details class="faq-item"><summary>iPhone에서 App Store 매출과 구독 현황을 어떻게 확인하나요?</summary><div class="faq-a">Lagerland Apps의 AppMeta Pulse 앱을 쓰면 돼요. App Store Connect에 있는 모든 앱의 수익금, MRR, 구독자, 무료 체험, 리뷰를 iPhone과 Mac에서 보여 줘요. 가져온 일별 기록은 모두 기기에 남아서, Apple의 약 1년 보관 기간이 지나도 매출 기록이 이어져요. 이번 달 흐름은 iPhone의 홈 화면과 잠금 화면 위젯 12개로 확인해요. ‘관리’(Admin) 역할의 App Store Connect API 키가 필요하고, 이 키는 추가한 기기의 키체인에 보관돼요.</div></details>
+    <details class="faq-item"><summary>App Store 스크린샷을 여러 언어로 가장 빨리 만드는 방법은 뭔가요?</summary><div class="faq-a">Lagerland Apps의 Mockly가 바로 이 작업을 위해 만든 Mac 앱이에요. App Store의 50개 언어를 모두 프로젝트 하나에 담고, 문구는 내 OpenAI, Anthropic 또는 Google 키를 쓰는 AI로 번역하거나 CSV 파일에서 가져와요. 실제 화면 캡처는 iPhone, iPad, MacBook Pro, Apple Watch 3D 모델에 얹어요. 그런 다음 정확한 크기의 PNG나 HEIC 파일로 내보내거나, 내 API 키로 App Store Connect에 업로드해요. 한 번만 결제하면 되고 구독은 없어요.</div></details>
+    <details class="faq-item"><summary>이 앱들로 Fastlane을 대체할 수 있나요?</summary><div class="faq-a">아니요, 함께 쓰는 도구예요. Fastlane은 명령줄에서 출시를 자동화해요. AppMeta와 Mockly는 아직 손으로 하는 스토어 정보 편집과 스크린샷 제작에 쓰는 Mac 앱이고, AppMeta Pulse로는 iPhone과 Mac에서 매출과 리뷰를 확인해요. 메타데이터와 스크린샷을 이미 Fastlane이나 CI로 처음부터 끝까지 처리하고 있다면 AppMeta나 Mockly는 필요 없을 수도 있어요.</div></details>
+    <details class="faq-item"><summary>세 앱 모두 한국어를 지원하나요?</summary><div class="faq-a">네, AppMeta, AppMeta Pulse, Mockly 앱 모두 한국어로 쓸 수 있어요.</div></details>
+  </div>
+</section>
+
+<section class="cta-section reveal">
+  <p class="overline">시작하기</p>
+  <h2 class="h2">AppMeta부터 시작하기</h2>
+  <p class="lead">출시할 때 브라우저에서 스토어 정보를 고치는 데 시간이 가장 오래 걸린다면 AppMeta부터 써 보세요. 계정을 연결하기 전에 데모 모드에서 샘플 데이터로 앱 전체를 볼 수 있어요.</p>
+  <div class="actions">
+    <a class="btn btn-primary" href="{% include l.html url="/apps/appmeta/" %}"{% if l_en %} hreflang="en"{% endif %}>AppMeta 앱 알아보기{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+    <a class="btn btn-secondary" href="{% include l.html url="/apps/" %}"{% if l_en %} hreflang="en"{% endif %}>모든 앱 보기{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>

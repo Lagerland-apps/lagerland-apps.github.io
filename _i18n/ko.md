@@ -11,7 +11,9 @@ Pages are written from the ENGLISH pages, never from another translation.
 | Setup (config default, locales.yml block, `_data/i18n/ko.yml`, sitemap and feed stubs) | done 2026-12-29 (ko.yml written by a Sonnet agent, reviewed and copy-edited by another model: 96 of 371 values changed; rendered with throwaway home, app, support and privacy pages at 1280 and 320 px) |
 | Keyword research (Tier 1) | 2026-12-29: Google suggest (hl=ko, gl=kr), Daum suggest, Bing (ko-KR), Apple's iTunes Search API (country=kr), "관련 질문" on google.com for 9 queries, Search Console filtered to Korea, our own Korean keyword fields and Korean impressions (AppMeta Pulse). Naver was not read: see "Naver" below. Raw data: `_i18n/ko-keywords.md` |
 | Tier 1 pages | written (Sonnet, one writer per app page) and reviewed by separate agents on another model 2026-12-29/30, no native review yet: home, apps hub, 26 app pages (Goful unlisted), 26 support pages, 26 privacy policies + Clippet terms, about, support hub, transparency (+ `_data/i18n_transparency/ko.yml`), llms.txt, llms-full.txt, 26 OG cards. Home, hub, about and every app page had a blind back-translation check |
-| Live | yes, `live: true` since 2026-12-30 (Tier 1; 81 indexable URLs, Goful's 3 pages unlisted) |
+| Tier 2 pages | written (Sonnet, one writer per page) and reviewed by nine separate agents on another model 2026-12-30, no native review yet: 6 guides, 6 local-only guides (iphone-screen-time-limits, shift-calendar-apps, iphone-countdown-widget, one-time-purchase-iphone-apps, bill-splitting-apps, iphone-measure-apps), 5 audience pages (for/indie-ios-developers included, as in Japanese), both hubs, 17 llms.txt lines. Tier 2 complete |
+| Tier 3, 4 | not started: comparisons and blog link to English |
+| Live | yes, `live: true` since 2026-12-30 (Tier 1; 81 indexable URLs, 100 with Tier 2, Goful's 3 pages unlisted) |
 | Native review | none (NATIVE REVIEWER: none). Every page is logged as "no native review yet" |
 
 ## Market and register
@@ -22,6 +24,7 @@ Pages are written from the ENGLISH pages, never from another translation.
   journal posts, comparisons' legal notes and the llms files. Never both on one page.** Reasons: the rulebook default; Korean consumer apps (Toss,
   Kakao, 투두메이트) write 해요체; Apple Korea writes 합니다체 with 하십시오, which reads as a manual; our own catalogs are mixed (7,946 sentences in 해요체,
   11,845 in 합니다체), so the apps give no single answer. A quoted app string keeps its own ending inside ‘ ’.
+- **Tier 2:** guides (`/ko/guides/`) in 합니다체, audience pages (`/ko/for/`) in 해요체, because they reuse the app pages' wording. On 합니다체 pages questions still end in ~나요? / ~인가요?, and answers may open with 네 or 아니요.
 - **Shared strings** (header, footer, dates, labels: they print on 해요체 and on 합니다체 pages) are noun phrases without a verb ending.
 - Drop the subject. Never 당신, 고객님, 귀하 or 여러분. Where a contrast needs one: "내" (내 기기, 내 데이터). Third person in policies: "사용자".
 - Instructions: "~를 탭하세요" in 해요체 pages, "~를 탭합니다" in 합니다체 pages. Never 하십시오.
@@ -149,13 +152,13 @@ intent fit: there are no search volumes. `seo.keywords` keep the typed form, 어
 | About | `앱 개발사` (brand page: Lagerland Apps first) | `인디 앱 개발` | weak. `1인 개발자`, `1인 앱 개발` are deep but off limits (owner rule) |
 | Support hub | `아이폰 구독 취소` | `앱스토어 환불`, `아이폰 구독 해지`, `apple.com/bill` | strong |
 | Transparency | `앱 추적 허용` | `앱 추적 금지 요청`, `앱 개인정보 수집`, `sdk 뜻` | strong |
-| AfterShift | `교대근무 앱` | `교대근무 수면`, `교대근무 달력 앱`, `간호사 근무표 어플`, `수면 부채` | strong |
+| AfterShift | `교대근무 앱` | `교대근무 수면`, `간호사 근무표 어플`, `수면 부채` | strong |
 | AllPaid | `고정지출 관리 앱` | `구독 관리 앱`, `정기결제 관리 앱`, `고정지출 관리 어플` | medium to strong |
 | AppMeta | `앱스토어 커넥트` | `app store connect api`, `앱스토어 최적화`, `앱스토어 키워드` | strong (part of it navigational) |
 | AppMeta Pulse | `앱 매출 확인` | `앱스토어 커넥트 앱`, `mrr 뜻`, `앱 매출 분석` | weak |
 | Chessful | `체스 앱` | `체스 분석`, `체스 기보 분석`, `체스 입문`, `체스 퍼즐` | strong |
 | Clippet | `아이폰 클립보드 기록` | `클립보드 앱`, `맥 클립보드 히스토리`, `아이폰 복사 기록` | strong |
-| Does It Fit? | `줄자 앱` | `치수 재는 앱`, `아이폰 측정 앱`, `가구 사이즈 측정` | strong (`가구 배치 앱` wants a room planner: not ours) |
+| Does It Fit? | `줄자 앱` | `치수 재는 앱`, `가구 사이즈 측정` | strong (`가구 배치 앱` wants a room planner: not ours) |
 | EarnLock | `앱 차단` | `스마트폰 중독 방지 앱`, `릴스 차단 앱`, `스크린타임 앱`, `도파민 디톡스 앱` | strong (`만보기 앱` wants paid steps: avoid; no medical claim) |
 | GymLogger X | `애플워치 근력운동` | `애플워치 웨이트 기록`, `운동 기록 앱`, `근력 운동 기록 앱` | medium |
 | LiftLog | `헬스 기록 앱` | `운동일지 앱`, `헬스 루틴 앱`, `5x5 운동`, `무분할 루틴` | strong |
@@ -165,7 +168,7 @@ intent fit: there are no search volumes. `seo.keywords` keep the typed form, 어
 | Observa | `애플워치 심박변이도` | `애플워치 hrv`, `애플워치 스트레스 측정`, `애플워치 수면 점수` | strong (`회복 점수` is anaesthesia and credit scores: avoid) |
 | OneHander | `동영상 브라우저` (tails want downloads: never promise them) | `아이폰 동영상 플레이어`, `아이폰 pip` | weak |
 | Pawza | `반려동물 건강 관리 앱` | `강아지 건강수첩`, `강아지 예방접종 시기`, `강아지 접종 수첩`, `고양이 예방접종` | strong |
-| RightSplit | `더치페이 계산기` | `더치페이 앱`, `여행 정산 앱`, `모임 정산`, `n빵 계산기` | strong |
+| RightSplit | `더치페이 계산기` | `더치페이 앱`, `모임 정산`, `n빵 계산기` | strong |
 | Sabres & Rails | `남북전쟁 게임` | `턴제 전략 게임`, `역사 전략 게임` | medium |
 | Shogiful | `쇼기` (title: 쇼기 앱) | `일본 장기`, `쇼기 룰`, `쇼기 ai`, `박보장기` | strong |
 | Soon. | `디데이 앱` | `아이폰 디데이 위젯`, `디데이 계산기`, `커플 디데이 앱`, `수능 디데이` | strong |
@@ -186,6 +189,34 @@ GymLogger X 1,182, AfterShift 1,131, Taskful Day 839, RightSplit 738, AllPaid 66
 Naver's autocomplete and search hosts tell every automated client to stay out (robots.txt `Disallow: /`, and it names AI retrieval), so they were not read, by any route.
 Real Naver volumes need the owner's account: the keyword tool in Naver Search Ads (searchad.naver.com, 도구 > 키워드 도구) gives monthly searches per query. If an export arrives, check
 the primary queries above against it before Tier 2.
+
+## Tier 2 keywords (2026-12-30)
+
+Research, store data and raw suggestions: `~/Downloads/githubcode/ko-tier2-research-2026-12-30.md`. Briefs: `_i18n/ko-tier2-brief.md`, `_i18n/ko-tier2-review-brief.md`.
+
+| Page | Primary query | Notes |
+|---|---|---|
+| guides/workout-app-without-subscription | `헬스 기록 앱 추천` | "without a subscription" isn't searched: it is the page's angle; 플랜핏, 플릭, 번핏, 짐워크 added |
+| guides/best-chess-apps-iphone | `체스 앱 추천` | 체스 - 채스 온라인 added |
+| guides/best-logic-puzzle-games-iphone | `모바일 퍼즐 게임 추천` | 로직스퀘어 added; nonogram = 네모로직 |
+| guides/bill-tracker-without-bank-connection | `구독 관리 앱 추천` | compares AllPaid with 뱅크샐러드, 왓섭, 편한가계부 and 위플 가계부: Rocket Money, Monarch and Copilot aren't sold in Korea. AllPaid is no 가계부 and the page says so |
+| guides/best-shogi-apps-iphone | `쇼기 앱 추천` | the kanji-barrier angle fits Korean readers |
+| guides/best-xiangqi-apps-iphone | `샹치 게임` | weak demand; 天天象棋 isn't sold in Korea |
+| guides/iphone-screen-time-limits (local-only) | `스크린타임 제한` | iOS 27 calls the app limit 허용 시간; no help with getting round a parent's limit |
+| guides/shift-calendar-apps (local-only) | `교대근무 캘린더` | not for making a staff roster (근무표 짜기) |
+| guides/iphone-countdown-widget (local-only) | `아이폰 디데이 설정` | |
+| guides/one-time-purchase-iphone-apps (local-only) | `아이폰 유료 앱 추천` | apps other than games |
+| guides/bill-splitting-apps (local-only) | `여행 경비 정산` | 더치페이 앱 추천 has no suggestions; the need is settling a trip |
+| guides/iphone-measure-apps (local-only) | `아이폰 줄자` | no twin in any language; Apple's own app first |
+| for/shift-workers | `교대근무 건강관리` | no labour-law, no 수면제, no melatonin advice |
+| for/apple-health-power-users | `애플워치 건강 앱` | our apps only |
+| for/calm-productivity | `생산성 앱` | our apps only: no 추천 |
+| for/offline-games | `아이폰 오프라인 게임` | our games only |
+| for/indie-ios-developers | `ios 앱 출시` | never 1인, 혼자 |
+
+Queue for Tier 4 (how-to queries): 맥북 클립보드 히스토리, heic jpg 변환, 아이폰 동영상 용량 줄이기, 아이폰 사진 용량 줄이기, 4조3교대 근무표, 중국장기 한국장기 차이, 쇼기 룰, 체스 초보 오프닝, 엔빵 계산기, 쇼츠 차단, 유튜브 시간 제한, 앱스토어 심사 기간.
+Competitor prices on guides: typed as in the Korean store (`￦5,500`), read 2026-12-30; a period only where the purchase row names it. Ratings: “5점 만점에 4.8점(평가 27,277개)”.
+Section names: 가이드 (/ko/guides/), 사용자별 안내 (/ko/for/).
 
 ## Content that needs care in Korea
 
@@ -240,8 +271,20 @@ Korean sets already in `assets/screenshots/<slug>/ko/` for 23 apps (placed 2026-
 - Taskful Day's typed quick-add reads only date and time in Korean, Soon.'s automatic type, plan and month search read English words only: both pages say it.
 - `support_words` in ko.yml picks the six questions on each support page. It matches inside words (해지 in 더해지나요, 얼마 in 얼마나): after changing it, compare every support description with the questions shown.
 
+## Tells and rules from the Tier 2 reviews (2026-12-30)
+
+- Words that read wrong: 네 앱 / 네 게임 ("your app": 앱 4개), 아이폰 6가지 (iPhone 6: 앱 6가지), 주간 근무시간 (day-shift hours: 한 주 동안 일한 시간), 수면을 세다 (재다), 근무표 나누기 (공유), 마지막 근무 for "last shift" (지난 근무), 첫 3개월 for in-game time (게임 속 시간으로 첫 3개월: reads as a trial),
+  말 for chess pieces (기물), 클럽 수준 (동호인), 유료 잠금 for "paywall" (유료 기능), 하려는 일 for "job" (목적), 유료판 없음 (유료 앱은 없음).
+- Stiff or translated: 조합 for "stack" (앱 구성), 어떤 주장도 하지 않아요, 이 가이드를 발행하는, 설명에 따르면 …하면 …하면, ~다고 설명합니다 in every card, X의 범위 / X의 방식 as card titles, 이 의견은 ~의 것입니다, 내려 세거나 올려 세는 (카운트다운 / 카운트업), 여기서 시작, ~습니까 in FAQ questions.
+- 데이터가 수집되지 않음 means the developer says it collects no data from the app. It never means that nothing leaves the app.
+- Listings: "none shown" purchase rows never become 결제 없음, and a Korean app whose language line lacks KO is not called "no Korean". Rows without a period stay without one unless the description names it (then attribute it).
+- Not a 가계부 앱 (AllPaid), no 토스 / 카카오페이 / 계좌번호 link (RightSplit), no shared roster or pay (AfterShift): each guide says it in the quick_answer or near the top.
+- 일본 기사들 (= professional players: 일본 사람들), 말판 (a yut board: 기물), 손님 for guest (게스트), 되돌리기 (무르기), 웹 플랫폼 (사이트), 깊이 쓰는 for "power user", 슬라이더를 끌다 (드래그하다), 결이 다르다, 엽니다 for unlocking features, 반복 수익을 줍니다, ~편이 좋습니다 repeated.
+
 ## For a native reader
 
+From Tier 2: 부담 없는 for "low-pressure", 탭에 지치지 않게 (indie H1), 목표를 들이대요, 앉은자리에서, 예고 알림, 절사나 올림 단위 (bills), 동호인, 제격입니다, 스터디 (chess), 도장으로 찍히고, 가장자리 측정선 (measuring), 찍기 게임 (puzzles), 스크린타임 (title, H1) beside Apple's 스크린 타임 in the text, 늦추기 (one sec), 코칭형 앱, 원하는 등급으로 결제, 다리 / 곧 멱, 놓기, 국제식 기물.
+From Tier 1: 
 Home H1 내 iPhone, 일상에 더 쓸모 있게; About H1 귀찮게 굴지 않는 앱; 컨디션 for readiness, 중간 근무 for swing shift (AfterShift); 정체기, 기본 프로그램 (LiftLog); 벼룩 방지약, 이정표 (Whileback, Soon.); 거비차 / 진비차, 종반 속도전 (Shogiful); 승급 for promotion (Chessful);
 포다리, 흐트러진 사 (Xiangqiful); 해외 택배 송장 번호 (Clippet); 평탄화 (MediaKit); 모빌 전체를 잠재우세요 (Tare); 롤링 전환율, 스토어프런트 (Pulse).
 
@@ -252,4 +295,5 @@ Home H1 내 iPhone, 일상에 더 쓸모 있게; About H1 귀찮게 굴지 않�
 ## Review log
 
 - 2026-12-29: ko.yml reviewed by a second model (copy-editing pass, placeholders, endings per place of printing). No native review yet.
+- 2026-12-30: Tier 2 reviewed in nine groups against the English pages, the saved Korean listings and Apple Korea's guide (30 to 86 strings changed per page, meaning on nearly every page; titles and `quick_answer` read once more by the main session). No native review yet.
 - 2026-12-30: Tier 1 reviewed in 14 groups (40 to 170 strings changed per app page, meaning somewhere on nearly every page); H1s, titles and `quick_answer` read once more by the main session. No native review yet.
