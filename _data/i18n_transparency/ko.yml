@@ -1,0 +1,251 @@
+# _data/transparency.yml의 한국어 문구(숫자, 불리언, SDK 이름, 날짜는 원본에 있어요).
+# 키 = 앱 slug, 필드 이름은 영어 파일과 같아요. 목록의 순서와 길이는 원본을 따라요.
+# account_required는 영어 값이 문장일 때만, third_party_sdks_list는 영어 목록이 문장일 때만(pawza) 넣어요.
+# SDK 이름, API 이름, 사유 코드(CA92.1 등)는 번역하지 않아요.
+apps:
+  aftershift:
+    network_calls: "없어요. 기기 내 프레임워크인 HealthKit과 EventKit만 쓰고, 클라우드 동기화도 없어요. Apple Watch 앱은 내 iPhone과만 통신해요."
+    data_leaves_device: "직접 보고서를 내보내거나 의견 이메일을 보낼 때 말고는 iPhone과 Apple Watch 밖으로 나가는 데이터가 없어요."
+    analytics: "없음"
+    collected_data:
+      - "건강 및 피트니스(목적: 앱 기능, 사용자에게 연결되지 않음, 추적에 사용하지 않음)"
+    required_reason_apis:
+      - "UserDefaults(CA92.1: 앱 자체 설정값 읽기 및 쓰기)"
+    permissions:
+      - "캘린더(읽기 전용): 근무 일정 감지"
+      - "HealthKit(수면 읽기): 근무 사이 회복 계산"
+    notes: "캘린더와 건강 데이터는 서버로 보내지 않아요."
+  allpaid:
+    network_calls: "기본 기능인 청구서 관리에는 없어요. iCloud 동기화는 선택 사항이고, 내 iCloud를 써요."
+    data_leaves_device: "동기화를 켰을 때만 내 iCloud로 가요."
+    analytics: "없음"
+    required_reason_apis:
+      - "UserDefaults(CA92.1)"
+    permissions:
+      - "로컬 알림: 청구서 납부일 미리 알림"
+      - "Face ID / Touch ID: 앱 잠금(선택 사항)"
+    notes: "청구서, 구독, 납부일 데이터는 기본적으로 기기에 저장돼요. iCloud 동기화는 직접 켜야 하는 Pro 기능이고, 내 iCloud의 비공개 데이터베이스를 써요. PrivacyInfo.xcprivacy는 아직 배포하지 않아요. 계정, 광고, 추적이 없어요."
+  appmeta:
+    account_required: "내 개발자 계정의 App Store Connect 팀 API 키(Issuer ID, Key ID, .p8)가 필요하고, AppMeta 계정은 없어요. 키는 그 Mac의 macOS 키체인에만 저장되고 Lagerland Apps로 전송되지 않아요."
+    network_calls: "App Store Connect API(api.appstoreconnect.apple.com)와 이 API가 알려 주는 보고서 다운로드 링크에 접속해요. 앱 아이콘, 경쟁 앱 가격, 직접 켠 키워드 조사에는 Apple의 공개 App Store 엔드포인트(apps.apple.com, itunes.apple.com, search.itunes.apple.com, amp-api-edge.apps.apple.com)를 써요. Apple Ads(api.ads.apple.com, appleid.apple.com)에는 연결했을 때만 접속해요. 판매 차트에는 유럽중앙은행(ECB) 환율(data-api.ecb.europa.eu)을 쓰고, AI 제공업체를 선택했다면 그 업체에도 접속해요. Lagerland Apps 서버는 없어요."
+    data_leaves_device: "앱 등록 정보는 내 키로 Apple의 App Store Connect API에만 가요. 조회하는 키워드와 앱 ID는 Apple의 공개 App Store 엔드포인트로, 클라우드 AI 제공업체에 번역이나 분석을 맡긴 텍스트는 그 업체로 가요. Lagerland Apps로 가는 것은 없어요."
+    analytics: "없음"
+    required_reason_apis:
+      - "UserDefaults(CA92.1)"
+    permissions:
+      - "알림: 새 리뷰와 진단 알림(선택 사항)"
+    notes: "App Store Connect용 네이티브 Mac 클라이언트예요. 편집은 Mac에서 하고, 제출은 Apple의 API로 해요."
+  appmeta-pulse:
+    account_required: "Lagerland Apps 계정은 없어요. 내 App Store Connect API 키를 써요."
+    network_calls: "Apple의 App Store Connect API와 이 API가 알려 주는 분석 보고서 다운로드 링크, Apple의 iTunes Lookup과 여기서 알려 주는 앱 아이콘, 유럽중앙은행의 공개 환율 API에 접속해요. 구입에는 App Store를, 리뷰 번역에는 Apple의 Translation 프레임워크를 써요. iCloud 동기화를 켜면 Apple의 iCloud(CloudKit)와 푸시 서비스에도 접속해요."
+    data_leaves_device: "내 키로 App Store Connect에 가고(직접 보내는 리뷰 답글 포함), 내 앱의 ID는 Apple의 iTunes Lookup으로 가요. iCloud 동기화를 켜면 기록, 리뷰, 설정도 내 iCloud의 비공개 데이터베이스로 가지만 .p8 키는 절대 가지 않아요. 이메일을 보내지 않는 한 Lagerland Apps로 가는 것은 없어요."
+    analytics: "없음"
+    required_reason_apis:
+      - "UserDefaults(CA92.1, 1C8F.1)"
+      - "파일 타임스탬프(C617.1)"
+      - "디스크 공간(E174.1)"
+    notes: "앱과 위젯에 개인정보 보호 매니페스트가 들어 있어요. 빌드, 가격, 메타데이터를 바꾸는 기능은 없어요. App Store Connect에 보내는 것은 직접 쓴 리뷰 답글과 분석 보고서 요청뿐이에요."
+  chessful:
+    network_calls: "동기화에 내 iCloud의 비공개 데이터베이스를 써요(iCloud에 로그인하면 켜져 있고, iCloud 설정에서 끌 수 있어요). Chess.com이나 Lichess 사용자 이름을 입력하면 앱이 그 사이트에 내 공개 게임을 요청해요. Stockfish 18 엔진은 기기에서 실행돼요."
+    data_leaves_device: "동기화 데이터는 내 iCloud로 가고, 입력한 사용자 이름은 Chess.com이나 Lichess로만 가요."
+    analytics: "없음"
+    required_reason_apis:
+      - "UserDefaults(CA92.1)"
+    notes: "게임 분석은 앱에 들어 있는 엔진이 기기에서 해요. 클라우드 서비스는 쓰지 않아요."
+  clippet:
+    network_calls: "동기화에 내 iCloud의 비공개 데이터베이스를 써요(기본으로 켜져 있고, 끌 수 있어요). 링크를 저장하면 앱이 그 페이지에 미리보기를 요청하는데, 설정에서 끌 수 있어요. 지도, 웹 검색, 택배사, Google 번역은 해당 액션을 탭할 때만 열려요. Clippet 앱은 자체 서버가 없어요."
+    data_leaves_device: "iCloud 동기화가 켜져 있는 동안 내 iCloud로만 가요."
+    analytics: "없음"
+    required_reason_apis:
+      - "UserDefaults(CA92.1, 1C8F.1)"
+      - "시스템 부팅 시간(35F9.1)"
+      - "디스크 공간(E174.1)"
+      - "파일 타임스탬프(C617.1, 3B52.1)"
+    notes: "앱과 각 확장 프로그램의 PrivacyInfo.xcprivacy에는 NSPrivacyTracking이 false로 선언되어 있고, 추적 도메인도 수집하는 데이터 유형도 없어요. App Store 개인정보 라벨은 ‘데이터가 수집되지 않음’이에요. Clippet 키보드는 네트워크 요청을 하지 않고, 입력 중인 텍스트 필드를 절대 읽지 않아요. 카드 번호가 든 클립은 백업에서 제외되고, 복사한 내용은 2분 뒤 클립보드에서 만료돼요."
+  earnlock:
+    network_calls: "없어요. EarnLock 서버는 없고, HealthKit과 Family Controls는 기기 내 프레임워크예요."
+    data_leaves_device: "없음"
+    analytics: "없음"
+    permissions:
+      - "HealthKit(걸음 수, 활동 에너지, 운동 시간 읽기): 잠금 해제 목표까지의 진행 상황 측정"
+      - "Family Controls / 스크린 타임(.individual 모드): 목표를 채울 때까지 방해되는 앱 차단"
+      - "로컬 알림: 진행 상황 및 잠금 해제 알림"
+    notes: "계정, 분석 도구, 자체 네트워크 연결이 없어요. HealthKit은 읽기 전용이고, 데이터가 기기 밖으로 나가지 않아요. Family Controls는 EarnLock 앱에 내용을 알 수 없는 토큰만 넘기기 때문에, 어떤 앱을 차단했는지 앱은 알 수 없어요. 내 앱 사용을 스스로 제한하기 위한 앱이고, 자녀 보호용이 아니에요. 계정도 서버도 없어요."
+  gymlogger-x:
+    network_calls: "iCloud에 로그인하면 운동 데이터가 내 iCloud(CloudKit 비공개 데이터베이스)로 동기화돼요. 앱은 자체 서버가 없고, 스튜디오 서버에 접속하지 않아요."
+    data_leaves_device: "운동 기록은 내 iCloud로 가고, 허용하면 Apple 건강 앱에도 저장돼요. Lagerland Apps로 가는 것은 없어요."
+    analytics: "없음. 분석 SDK가 없고 아무것도 업로드하지 않음"
+    collected_data:
+      - "건강 및 피트니스(목적: 앱 기능, 사용자에게 연결되지 않음, 추적에 사용하지 않음)"
+    required_reason_apis:
+      - "UserDefaults(CA92.1, 1C8F.1)"
+      - "파일 타임스탬프(C617.1)"
+      - "시스템 부팅 시간(35F9.1)"
+    permissions:
+      - "Apple Watch 연결: iPhone에서 운동을 진행하는 동안 손목에서 세트 기록"
+      - "HealthKit: 운동 저장, 심박수와 활동 에너지 읽기"
+    notes: "운동 1,500개와 프로그램 44개가 앱에 들어 있어요. 설치 ID, 구입 기록, 코치 로그인, 친구 추천 시스템을 없애서 이제 앱이 스튜디오 서버로 보내는 것은 없어요. 개인정보 보호 매니페스트에는 추적 없음과 위의 데이터 유형 하나가 선언되어 있어요."
+  liftlog:
+    network_calls: "운동을 기록할 때는 없어요. 1회 결제를 할 때 StoreKit이 Apple에 연결해요. 클라우드 동기화는 없어요."
+    data_leaves_device: "직접 보내는 것만 나가요. 내보내기를 켜면 운동과 활동 에너지가 Apple 건강 앱으로 가고, 백업 파일과 CSV 파일은 공유할 때만 나가요."
+    analytics: "없음"
+    required_reason_apis:
+      - "UserDefaults(CA92.1)"
+      - "파일 타임스탬프(DDA9.1)"
+      - "디스크 공간(E174.1)"
+      - "시스템 부팅 시간(35F9.1)"
+    permissions:
+      - "햅틱: 세트가 기록되면 진동으로 확인"
+      - "HealthKit(운동 및 활동 에너지, 쓰기 전용): Apple 건강 앱으로 내보내기(선택 사항)"
+      - "로컬 알림: 휴식 종료 알림과 운동 알림(선택 사항)"
+    notes: "사유가 필요한 API는 모두 앱 기능을 위한 표준 범주에 속하고, 기기 식별(핑거프린팅)에는 쓰지 않아요."
+  mediakit:
+    network_calls: "없어요. 파일 변환은 100% 기기에서 해요."
+    data_leaves_device: "없어요. 파일은 기기 밖으로 나가지 않아요."
+    analytics: "없음"
+    permissions:
+      - "사용자가 선택한 파일: 파일을 끌어다 놓을 때만"
+    notes: "동영상, 오디오, 이미지, PDF, 압축 파일을 다루는 네이티브 도구 152개가 모두 기기에서 작동해요."
+  millrace:
+    network_calls: "없어요. 앱에 네트워크 코드가 없고, 레벨, 솔버, 3D 보드, 모든 테마가 기기에서 돌아가요. 선택 사항인 Game Center와 앱 내 구입은 Apple이 처리해요."
+    data_leaves_device: "없음"
+    analytics: "없음"
+    required_reason_apis:
+      - "UserDefaults(CA92.1)"
+    notes: "PrivacyInfo.xcprivacy에는 NSPrivacyTracking이 false로 선언되어 있고, 추적 도메인도 수집하는 데이터 유형도 없어요. 앱에는 광고 SDK도 분석 SDK도 없어요. 앱 권한(entitlement)은 Game Center 하나뿐이고 iCloud, CloudKit, 키체인, App Group은 쓰지 않아요. 진행 상황은 기기에 남아요."
+  observa:
+    network_calls: "앱 자체의 통신은 없어요. 분석은 모두 기기에서 하고, Apple이 처리하는 구입과 직접 여는 링크만 인터넷에 연결돼요."
+    data_leaves_device: "없음"
+    analytics: "없음"
+    collected_data:
+      - "건강(목적: 앱 기능, 사용자에게 연결되지 않음, 추적에 사용하지 않음)"
+    required_reason_apis:
+      - "UserDefaults(CA92.1)"
+    permissions:
+      - "HealthKit(수면, HRV, 심전도, 활동 읽기): 인사이트 생성"
+      - "HealthKit(항목 쓰기): 기록한 물 섭취량과 Apple Watch로 기록한 운동 저장"
+    notes: "패턴은 기기에서 찾아요. Apple 건강 데이터는 기기 밖으로 나가지 않아요."
+  onehander:
+    network_calls: "직접 여는 웹 페이지와 검색뿐이고, 여느 브라우저처럼 WebKit이 불러와요. 검색어는 선택한 검색 엔진(기본값 DuckDuckGo)으로 가요. 앱 자체의 서버도, 네트워크 코드도 없어요."
+    data_leaves_device: "여느 브라우저와 마찬가지로, 방문하는 웹사이트에 보내는 정보만 나가요."
+    analytics: "없음"
+    required_reason_apis:
+      - "UserDefaults(CA92.1)"
+    notes: "PrivacyInfo.xcprivacy에는 NSPrivacyTracking이 false로 선언되어 있고, 추적 도메인도 수집하는 데이터 유형도 없어요. App Store 개인정보 라벨은 ‘데이터가 수집되지 않음’이에요. 방문 기록은 저장하지 않아요. 페이지에서 동영상을 찾는 스크립트는 앱에 들어 있고, 서버에서 내려받거나 업데이트하지 않아요."
+  pawza:
+    third_party_sdks_list:
+      - "ZIPFoundation(내보낼 압축 파일을 기기에서 처리, 네트워크 통신 없음)"
+    network_calls: "앱 자체의 통신은 없어요. 문서 스캔과 AI 추출은 기기에서 해요. 기기가 iCloud에 로그인되어 있으면 기록이 내 CloudKit 비공개 데이터베이스로도 동기화돼요."
+    data_leaves_device: "기기가 iCloud에 로그인되어 있을 때 내 iCloud로만 가요."
+    analytics: "없음"
+    collected_data:
+      - "건강 및 피트니스(예방접종, 투약; 목적: 앱 기능, 사용자에게 연결되지 않음, 추적에 사용하지 않음)"
+      - "사진 또는 비디오(목적: 앱 기능, 사용자에게 연결되지 않음, 추적에 사용하지 않음)"
+      - "기타 사용자 콘텐츠(메모, 스캔한 문서; 목적: 앱 기능, 사용자에게 연결되지 않음, 추적에 사용하지 않음)"
+      - "구입 내역(목적: 앱 기능, 사용자에게 연결되지 않음, 추적에 사용하지 않음)"
+    required_reason_apis:
+      - "UserDefaults(CA92.1: 앱 자체 설정값 읽기 및 쓰기)"
+      - "파일 타임스탬프(C617.1: 앱 컨테이너 안의 파일 타임스탬프 접근)"
+    permissions:
+      - "카메라: 동물병원 서류 스캔"
+      - "사진 보관함: 기존 사진과 문서 첨부"
+      - "로컬 알림: 예방접종, 투약, 검진 알림"
+    notes: "기록, 사진, 스캔한 문서, 메모는 기기에 저장돼요. 문서 스캔(Vision OCR)은 모든 사용자에게 기기 안에서 실행돼요. Apple Intelligence를 쓰는 AI 추출은 Pawza Pro와 iOS 26 이상, 지원 기기가 필요하고, 역시 기기에서 실행돼요. 처리를 위해 문서를 업로드하는 일은 없어요. 기기가 iCloud에 로그인되어 있으면 기록이 내 CloudKit 비공개 데이터베이스로도 동기화돼요."
+  rightsplit:
+    network_calls: "하나 있어요. 통화 환산에 쓰는 유럽중앙은행의 공개 일일 환율 파일(eurofxref-daily.xml)을 하루에 많아야 한 번 받아요. 사용자 데이터는 보내지 않아요. 영수증 스캔과 금액 나누기에는 네트워크 통신이 없고, 공유할 때는 메시지 앱이나 WhatsApp을 써요."
+    data_leaves_device: "직접 공유할 때만 iOS 공유 시트로 나가요."
+    analytics: "없음"
+    required_reason_apis:
+      - "UserDefaults(CA92.1, 1C8F.1)"
+      - "파일 타임스탬프(C617.1)"
+    permissions:
+      - "카메라(영수증을 스캔할 때)"
+      - "알림(결제 알림과 반복 청구서 알림)"
+      - "연락처 선택 화면(연락처에서 사람을 추가할 때)"
+    notes: "영수증 OCR은 기기에서 Vision 프레임워크로 해요. 이미지는 기기 밖으로 나가지 않아요."
+  mockly:
+    account_required: "Lagerland Apps 계정은 없어요. 스크린샷을 업로드할 때만 내 App Store Connect API 키가 필요해요."
+    network_calls: "업로드할 때만 Apple의 App Store Connect API에, 번역을 요청할 때만 선택한 AI 제공업체(OpenAI, Anthropic, Google 중 하나)에 접속해요. 구입은 Apple이 처리해요. Lagerland Apps 서버는 없어요."
+    data_leaves_device: "직접 보내는 것만 나가요. 업로드하면 렌더링한 스크린샷이 Apple로 가고, 번역하면 번역할 텍스트, 대상 언어, 내 AI 키가 선택한 업체로 가요. 키는 macOS 키체인에 저장돼요."
+    analytics: "없음"
+    permissions:
+      - "사용자가 선택한 파일: 스크린샷 열기 및 저장"
+    notes: "렌더링은 Mac에서 해요. 번역과 업로드는 직접 실행할 때만 해요. 이전 이름은 ScreenFlow Studio예요."
+  sabres-and-rails:
+    network_calls: "없어요. 앱에 네트워크 코드가 없고, 지도, 전투, 음악이 모두 기기에 있어요. 앱 내 구입은 Apple이 처리해요."
+    data_leaves_device: "없음"
+    analytics: "없음"
+    required_reason_apis:
+      - "UserDefaults(CA92.1)"
+      - "시스템 부팅 시간(35F9.1)"
+    notes: "PrivacyInfo.xcprivacy에는 NSPrivacyTracking이 false로 선언되어 있고, 추적 도메인도 수집하는 데이터 유형도 없어요. App Store 개인정보 라벨은 ‘데이터가 수집되지 않음’이에요. 진행 중인 전쟁은 기기에 파일 하나로 저장돼요. 의견 보내기, 도움말, 개인정보 처리방침은 탭할 때만 Mail이나 Safari에서 열려요."
+  shogiful:
+    network_calls: "제3자와는 통신하지 않아요. YaneuraOu 엔진은 기기에서 실행되고, 신경망 파일은 Apple의 App Store 서버에서 한 번만 내려받아요(On-Demand Resources)."
+    data_leaves_device: "없어요. iCloud 동기화는 선택 사항이고, 내 iCloud를 써요."
+    analytics: "없음"
+    required_reason_apis:
+      - "UserDefaults(CA92.1)"
+    notes: "대국 분석은 앱에 들어 있는 YaneuraOu 엔진이 기기에서 해요. 클라우드 서비스는 쓰지 않아요."
+  xiangqiful:
+    network_calls: "앱 자체의 통신은 없어요. 앱에 네트워크 코드가 없고, Pikafish 엔진과 53MB 신경망이 앱에 들어 있어 기기에서 실행돼요. 선택 사항인 Game Center와 iCloud 동기화, 그리고 앱 내 구입은 Apple이 처리해요."
+    data_leaves_device: "iCloud 동기화(Premium)를 켰을 때만 내 iCloud로 가요."
+    analytics: "없음"
+    required_reason_apis:
+      - "UserDefaults(CA92.1)"
+      - "파일 타임스탬프(C617.1)"
+      - "시스템 부팅 시간(35F9.1)"
+      - "디스크 공간(E174.1)"
+    notes: "PrivacyInfo.xcprivacy에는 NSPrivacyTracking이 false로 선언되어 있고, 수집하는 데이터 유형이 없어요. App Store 개인정보 라벨은 ‘데이터가 수집되지 않음’이에요. 대국, 분석, 훈련 진행 상황은 SwiftData로 기기에 저장되고, iCloud 동기화가 켜져 있는 동안에만 내 CloudKit 비공개 데이터베이스에도 저장돼요. 외부 코드는 앱에 컴파일해 넣은 Pikafish(GPL-3)뿐이에요."
+  soon:
+    network_calls: "카운트다운에서 날씨를 켰을 때만 Apple WeatherKit에 접속하고, 위치를 고를 때 Apple MapKit을 써요."
+    data_leaves_device: "선택한 카운트다운 목적지의 대략적인 위치만 Apple의 WeatherKit으로 가요."
+    analytics: "없음"
+    permissions:
+      - "캘린더(읽기 전용): 일정을 카운트다운으로 만들기"
+      - "위치(앱을 사용하는 동안): 선택한 카운트다운의 날씨"
+    notes: "날씨와 지도는 Apple이 제공하는 서비스이고, Lagerland Apps 서버를 거치는 것은 없어요."
+  tare:
+    network_calls: "없어요. 앱에 네트워크 코드가 없고, 200개 레벨과 힌트, 그림이 모두 기기에 있어요. 앱 내 구입은 Apple이 처리해요."
+    data_leaves_device: "없음"
+    analytics: "없음"
+    required_reason_apis:
+      - "UserDefaults(CA92.1)"
+    notes: "PrivacyInfo.xcprivacy에는 NSPrivacyTracking이 false로 선언되어 있고, 추적 도메인도 수집하는 데이터 유형도 없어요. App Store 개인정보 라벨은 ‘데이터가 수집되지 않음’이에요. 앱 권한(entitlement)이 하나도 없어서 Game Center, iCloud, CloudKit, 키체인 공유, App Group을 쓰지 않아요. 진행 상황은 기기에 남아요."
+  taskful-day:
+    network_calls: "앱 자체의 통신은 없어요. iCloud 동기화는 선택 사항이고, 내 iCloud를 써요. 음성 캡처는 기기가 내 언어를 지원하지 않고 직접 허용했을 때만 Apple의 음성 서비스를 써요."
+    data_leaves_device: "동기화를 켜면 내 iCloud로 가요. 음성 녹음은 기기가 내 언어를 지원하지 않고 직접 허용했을 때만 Apple의 음성 서비스로 가요."
+    analytics: "없음"
+    required_reason_apis:
+      - "UserDefaults(CA92.1)"
+      - "파일 타임스탬프(C617.1)"
+    permissions:
+      - "마이크(음성 캡처를 쓸 때만): 내 언어가 지원되면 Apple의 음성 인식이 기기에서 실행됨. 지원되지 않으면 직접 허용했을 때만 녹음이 Apple의 음성 서비스로 전송됨"
+    notes: "한 번 구입하면 iPhone, iPad, Mac에서 모두 쓸 수 있어요(Universal Purchase). 음성 캡처는 내 언어가 지원되면 기기에서 처리돼요. 지원되지 않으면 직접 허용했을 때만 녹음이 Apple로 가요."
+  wanderwiki:
+    network_calls: "위키백과의 공개 API(en.wikipedia.org와, 선택에 따라 다른 언어판)와 글에 들어가는 이미지를 받는 위키미디어 이미지 서버(upload.wikimedia.org)에만 접속해요. 계정도, API 키도, 사용자를 식별하는 헤더도 없어요."
+    data_leaves_device: "브라우저로 위키백과를 방문할 때와 똑같이, 글을 불러오는 요청이 위키백과로 가요."
+    analytics: "없음"
+    required_reason_apis:
+      - "UserDefaults(CA92.1)"
+      - "파일 타임스탬프(C617.1)"
+    permissions:
+      - "알림(글을 처음 저장할 때 요청): 하루 한 번 로컬 알림, 설정에서 시간을 바꾸거나 끌 수 있음"
+    notes: "위키백과 클라이언트예요. 웹으로 방문할 때처럼 위키백과의 공개 API에서 글을 가져와요."
+  whileback:
+    network_calls: "앱 자체의 통신은 없어요. 백업 파일은 내 iCloud Drive로 가요. Whileback Pro의 iCloud 동기화는 선택 사항이고, 내 iCloud의 비공개 데이터베이스를 써요. 구입은 Apple이 처리해요."
+    data_leaves_device: "내 iCloud로만 가요. iCloud Drive에 두는 백업 파일과, iCloud 동기화가 켜져 있는 동안의 항목이에요."
+    analytics: "없음"
+    required_reason_apis:
+      - "UserDefaults(CA92.1, 1C8F.1)"
+    permissions:
+      - "알림(첫 미리 알림을 켤 때 요청): 항목의 예상일에 소리 없는 알림 한 번"
+    notes: "앱과 위젯 확장 프로그램의 PrivacyInfo.xcprivacy에는 NSPrivacyTracking이 false로 선언되어 있고, 추적 도메인도 수집하는 데이터 유형도 없어요. App Store 개인정보 라벨은 ‘데이터가 수집되지 않음’이에요. 계정도 Lagerland Apps 서버도 없어요."
+  doesitfit:
+    network_calls: "없어요. 앱에 네트워크 코드가 없어요. 구입은 Apple이 처리해요."
+    data_leaves_device: "없어요. 의견 이메일은 Mail에서 직접 보낼 때만 나가고, 어떤 내용이 담기는지 초안에 모두 보여요."
+    analytics: "없음"
+    required_reason_apis:
+      - "UserDefaults(CA92.1)"
+    permissions:
+      - "카메라(선택 사항, 치수 직접 입력은 항상 가능): AR 또는 카드로 측정, 공간과 물건 사진, 방 미리보기. 카메라 화면은 기기에서 처리되고, 사진은 사진 보관함에 추가되지 않음"
+    notes: "PrivacyInfo.xcprivacy에는 NSPrivacyTracking이 false로 선언되어 있고, 추적 도메인도 수집하는 데이터 유형도 없어요. App Store 개인정보 라벨은 ‘데이터가 수집되지 않음’이에요. 계정도 Lagerland Apps 서버도 없어요."
