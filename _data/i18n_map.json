@@ -929,6 +929,7 @@
     "fr": "/fr/apps/aftershift/support/",
     "it": "/it/apps/aftershift/support/",
     "ja": "/ja/apps/aftershift/support/",
+    "ko": "/ko/apps/aftershift/support/",
     "nl": "/nl/apps/aftershift/support/",
     "pt": "/pt/apps/aftershift/support/",
     "pt-br": "/pt-br/apps/aftershift/support/"
@@ -966,6 +967,7 @@
     "fr": "/fr/apps/allpaid/support/",
     "it": "/it/apps/allpaid/support/",
     "ja": "/ja/apps/allpaid/support/",
+    "ko": "/ko/apps/allpaid/support/",
     "nl": "/nl/apps/allpaid/support/",
     "pt": "/pt/apps/allpaid/support/",
     "pt-br": "/pt-br/apps/allpaid/support/"
@@ -1003,6 +1005,7 @@
     "fr": "/fr/apps/appmeta-pulse/support/",
     "it": "/it/apps/appmeta-pulse/support/",
     "ja": "/ja/apps/appmeta-pulse/support/",
+    "ko": "/ko/apps/appmeta-pulse/support/",
     "nl": "/nl/apps/appmeta-pulse/support/",
     "pt": "/pt/apps/appmeta-pulse/support/",
     "pt-br": "/pt-br/apps/appmeta-pulse/support/"
@@ -1040,6 +1043,7 @@
     "fr": "/fr/apps/appmeta/support/",
     "it": "/it/apps/appmeta/support/",
     "ja": "/ja/apps/appmeta/support/",
+    "ko": "/ko/apps/appmeta/support/",
     "nl": "/nl/apps/appmeta/support/",
     "pt": "/pt/apps/appmeta/support/",
     "pt-br": "/pt-br/apps/appmeta/support/"
@@ -1077,6 +1081,7 @@
     "fr": "/fr/apps/chessful/support/",
     "it": "/it/apps/chessful/support/",
     "ja": "/ja/apps/chessful/support/",
+    "ko": "/ko/apps/chessful/support/",
     "nl": "/nl/apps/chessful/support/",
     "pt": "/pt/apps/chessful/support/",
     "pt-br": "/pt-br/apps/chessful/support/"
@@ -1114,6 +1119,7 @@
     "fr": "/fr/apps/clippet/support/",
     "it": "/it/apps/clippet/support/",
     "ja": "/ja/apps/clippet/support/",
+    "ko": "/ko/apps/clippet/support/",
     "nl": "/nl/apps/clippet/support/",
     "pt": "/pt/apps/clippet/support/",
     "pt-br": "/pt-br/apps/clippet/support/"
@@ -1163,6 +1169,7 @@
     "fr": "/fr/apps/doesitfit/support/",
     "it": "/it/apps/doesitfit/support/",
     "ja": "/ja/apps/doesitfit/support/",
+    "ko": "/ko/apps/doesitfit/support/",
     "nl": "/nl/apps/doesitfit/support/",
     "pt": "/pt/apps/doesitfit/support/",
     "pt-br": "/pt-br/apps/doesitfit/support/"
@@ -1200,6 +1207,7 @@
     "fr": "/fr/apps/earnlock/support/",
     "it": "/it/apps/earnlock/support/",
     "ja": "/ja/apps/earnlock/support/",
+    "ko": "/ko/apps/earnlock/support/",
     "nl": "/nl/apps/earnlock/support/",
     "pt": "/pt/apps/earnlock/support/",
     "pt-br": "/pt-br/apps/earnlock/support/"
@@ -1237,6 +1245,7 @@
     "fr": "/fr/apps/goful/support/",
     "it": "/it/apps/goful/support/",
     "ja": "/ja/apps/goful/support/",
+    "ko": "/ko/apps/goful/support/",
     "nl": "/nl/apps/goful/support/",
     "pt": "/pt/apps/goful/support/",
     "pt-br": "/pt-br/apps/goful/support/"
@@ -1274,6 +1283,7 @@
     "fr": "/fr/apps/gymlogger-x/support/",
     "it": "/it/apps/gymlogger-x/support/",
     "ja": "/ja/apps/gymlogger-x/support/",
+    "ko": "/ko/apps/gymlogger-x/support/",
     "nl": "/nl/apps/gymlogger-x/support/",
     "pt": "/pt/apps/gymlogger-x/support/",
     "pt-br": "/pt-br/apps/gymlogger-x/support/"
@@ -1311,6 +1321,7 @@
     "fr": "/fr/apps/liftlog/support/",
     "it": "/it/apps/liftlog/support/",
     "ja": "/ja/apps/liftlog/support/",
+    "ko": "/ko/apps/liftlog/support/",
     "nl": "/nl/apps/liftlog/support/",
     "pt": "/pt/apps/liftlog/support/",
     "pt-br": "/pt-br/apps/liftlog/support/"
@@ -1348,6 +1359,7 @@
     "fr": "/fr/apps/mediakit/support/",
     "it": "/it/apps/mediakit/support/",
     "ja": "/ja/apps/mediakit/support/",
+    "ko": "/ko/apps/mediakit/support/",
     "nl": "/nl/apps/mediakit/support/",
     "pt": "/pt/apps/mediakit/support/",
     "pt-br": "/pt-br/apps/mediakit/support/"
@@ -1385,6 +1397,7 @@
     "fr": "/fr/apps/millrace/support/",
     "it": "/it/apps/millrace/support/",
     "ja": "/ja/apps/millrace/support/",
+    "ko": "/ko/apps/millrace/support/",
     "nl": "/nl/apps/millrace/support/",
     "pt": "/pt/apps/millrace/support/",
     "pt-br": "/pt-br/apps/millrace/support/"
@@ -1422,6 +1435,7 @@
     "fr": "/fr/apps/mockly/support/",
     "it": "/it/apps/mockly/support/",
     "ja": "/ja/apps/mockly/support/",
+    "ko": "/ko/apps/mockly/support/",
     "nl": "/nl/apps/mockly/support/",
     "pt": "/pt/apps/mockly/support/",
     "pt-br": "/pt-br/apps/mockly/support/"
@@ -1459,6 +1473,7 @@
     "fr": "/fr/apps/observa/support/",
     "it": "/it/apps/observa/support/",
     "ja": "/ja/apps/observa/support/",
+    "ko": "/ko/apps/observa/support/",
     "nl": "/nl/apps/observa/support/",
     "pt": "/pt/apps/observa/support/",
     "pt-br": "/pt-br/apps/observa/support/"
@@ -1496,6 +1511,7 @@
     "fr": "/fr/apps/onehander/support/",
     "it": "/it/apps/onehander/support/",
     "ja": "/ja/apps/onehander/support/",
+    "ko": "/ko/apps/onehander/support/",
     "nl": "/nl/apps/onehander/support/",
     "pt": "/pt/apps/onehander/support/",
     "pt-br": "/pt-br/apps/onehander/support/"
@@ -1533,6 +1549,7 @@
     "fr": "/fr/apps/pawza/support/",
     "it": "/it/apps/pawza/support/",
     "ja": "/ja/apps/pawza/support/",
+    "ko": "/ko/apps/pawza/support/",
     "nl": "/nl/apps/pawza/support/",
     "pt": "/pt/apps/pawza/support/",
     "pt-br": "/pt-br/apps/pawza/support/"
@@ -1570,6 +1587,7 @@
     "fr": "/fr/apps/rightsplit/support/",
     "it": "/it/apps/rightsplit/support/",
     "ja": "/ja/apps/rightsplit/support/",
+    "ko": "/ko/apps/rightsplit/support/",
     "nl": "/nl/apps/rightsplit/support/",
     "pt": "/pt/apps/rightsplit/support/",
     "pt-br": "/pt-br/apps/rightsplit/support/"
@@ -1607,6 +1625,7 @@
     "fr": "/fr/apps/sabres-and-rails/support/",
     "it": "/it/apps/sabres-and-rails/support/",
     "ja": "/ja/apps/sabres-and-rails/support/",
+    "ko": "/ko/apps/sabres-and-rails/support/",
     "nl": "/nl/apps/sabres-and-rails/support/",
     "pt": "/pt/apps/sabres-and-rails/support/",
     "pt-br": "/pt-br/apps/sabres-and-rails/support/"
@@ -1644,6 +1663,7 @@
     "fr": "/fr/apps/shogiful/support/",
     "it": "/it/apps/shogiful/support/",
     "ja": "/ja/apps/shogiful/support/",
+    "ko": "/ko/apps/shogiful/support/",
     "nl": "/nl/apps/shogiful/support/",
     "pt": "/pt/apps/shogiful/support/",
     "pt-br": "/pt-br/apps/shogiful/support/"
@@ -1681,6 +1701,7 @@
     "fr": "/fr/apps/soon/support/",
     "it": "/it/apps/soon/support/",
     "ja": "/ja/apps/soon/support/",
+    "ko": "/ko/apps/soon/support/",
     "nl": "/nl/apps/soon/support/",
     "pt": "/pt/apps/soon/support/",
     "pt-br": "/pt-br/apps/soon/support/"
@@ -1718,6 +1739,7 @@
     "fr": "/fr/apps/tare/support/",
     "it": "/it/apps/tare/support/",
     "ja": "/ja/apps/tare/support/",
+    "ko": "/ko/apps/tare/support/",
     "nl": "/nl/apps/tare/support/",
     "pt": "/pt/apps/tare/support/",
     "pt-br": "/pt-br/apps/tare/support/"
@@ -1755,6 +1777,7 @@
     "fr": "/fr/apps/taskful-day/support/",
     "it": "/it/apps/taskful-day/support/",
     "ja": "/ja/apps/taskful-day/support/",
+    "ko": "/ko/apps/taskful-day/support/",
     "nl": "/nl/apps/taskful-day/support/",
     "pt": "/pt/apps/taskful-day/support/",
     "pt-br": "/pt-br/apps/taskful-day/support/"
@@ -1792,6 +1815,7 @@
     "fr": "/fr/apps/wanderwiki/support/",
     "it": "/it/apps/wanderwiki/support/",
     "ja": "/ja/apps/wanderwiki/support/",
+    "ko": "/ko/apps/wanderwiki/support/",
     "nl": "/nl/apps/wanderwiki/support/",
     "pt": "/pt/apps/wanderwiki/support/",
     "pt-br": "/pt-br/apps/wanderwiki/support/"
@@ -1829,6 +1853,7 @@
     "fr": "/fr/apps/whileback/support/",
     "it": "/it/apps/whileback/support/",
     "ja": "/ja/apps/whileback/support/",
+    "ko": "/ko/apps/whileback/support/",
     "nl": "/nl/apps/whileback/support/",
     "pt": "/pt/apps/whileback/support/",
     "pt-br": "/pt-br/apps/whileback/support/"
@@ -1866,6 +1891,7 @@
     "fr": "/fr/apps/xiangqiful/support/",
     "it": "/it/apps/xiangqiful/support/",
     "ja": "/ja/apps/xiangqiful/support/",
+    "ko": "/ko/apps/xiangqiful/support/",
     "nl": "/nl/apps/xiangqiful/support/",
     "pt": "/pt/apps/xiangqiful/support/",
     "pt-br": "/pt-br/apps/xiangqiful/support/"
@@ -2492,6 +2518,7 @@
     "fr": "/fr/support/",
     "it": "/it/support/",
     "ja": "/ja/support/",
+    "ko": "/ko/support/",
     "nl": "/nl/support/",
     "pt": "/pt/support/",
     "pt-br": "/pt-br/support/"

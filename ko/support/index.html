@@ -1,0 +1,73 @@
+---
+layout: default
+ref: /support/
+permalink: /ko/support/
+translated_from: 2026-10-30
+title: "아이폰 구독 취소 방법과 고객 지원"
+quick_answer: "iPhone이나 iPad에서 구독을 취소하려면 설정 > [사용자 이름] > 구독에서 취소할 구독을 탭하고 ‘구독 취소’를 탭하세요. 구독 관리도 같은 화면에서 해요. Mac에서는 App Store 앱을 사용하면 돼요. App Store에서 구입한 항목의 환불은 Apple이 처리해요. reportaproblem.apple.com에 로그인해 ‘문제 선택’을 탭한 다음 ‘환불 요청’을 선택하세요. Lagerland 앱의 오류, 질문, 의견은 support@lagerland.app으로 보내 주세요. 앱을 만드는 스튜디오가 직접 읽고 답해요."
+seo:
+  title: "아이폰 구독 취소 방법 | Lagerland 고객 지원"
+  description: "아이폰 구독 취소 방법과 앱스토어 환불 요청, Lagerland Apps 문의 이메일, 앱별 고객 지원과 개인정보 처리방침을 안내해요."
+  keywords:
+    - 아이폰 구독 취소
+    - 아이폰 구독 해지
+    - 앱스토어 환불
+    - 앱스토어 구독 취소
+    - 애플 구독 취소
+    - apple.com/bill
+    - lagerland apps
+last_updated: 2026-12-30
+---
+{%- include t.html -%}
+<section class="section">
+  <h1 class="h1">아이폰 구독 취소 방법과 고객 지원</h1>
+  <p class="lead">
+    앱을 쓰다가 도움이 필요하면 이메일을 보내 주세요. 앱을 만드는 스튜디오가 직접 읽고 답해요.
+  </p>
+
+  {% include quick-answer.html %}
+
+  <div class="grid grid-2">
+    <div class="card">
+      <div class="card-title">문의하기</div>
+      <div class="card-text">
+        오류 신고, 질문, 의견을 보낼 주소:
+      </div>
+      <p>
+        <a href="mailto:support@lagerland.app">
+          support@lagerland.app
+        </a>
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="card-title">이메일을 보내기 전에</div>
+      <div class="card-text">
+        다음 내용을 함께 적으면 답변이 더 빨라져요.
+        <ul class="bullets">
+          <li>앱 이름</li>
+          <li>기기 모델</li>
+          <li>iOS, iPadOS 또는 macOS 버전</li>
+          <li>예상한 동작과 실제로 일어난 일</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <h2 class="h2">앱별 고객 지원</h2>
+  <p class="lead">앱마다 자주 묻는 질문을 모은 고객 지원 페이지와 개인정보 처리방침이 있어요.</p>
+  <ul class="bullets">
+  {%- assign support_apps = site.apps | where: "status", "live" | sort: "name" -%}
+  {%- for a in support_apps -%}
+    {%- include tx-app.html app=a -%}
+    {%- unless tx_en -%}
+    {%- capture a_support %}{{ a.url }}support/{% endcapture -%}
+    {%- capture a_privacy %}{{ a.url }}privacy/{% endcapture %}
+    <li><a href="{% include l.html url=a_support %}"{% if l_en %} hreflang="en"{% endif %}>{{ a.name }} 고객 지원{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a> · <a href="{% include l.html url=a_privacy %}"{% if l_en %} hreflang="en"{% endif %}>개인정보 처리방침{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>{% if tx_app.tagline %}: {{ tx_app.tagline }}{% endif %}</li>
+    {%- endunless -%}
+  {%- endfor %}
+  </ul>
+  <p class="small" style="margin-top:16px;">{{ t.support_tip_subscriptions }} {{ t.support_tip_refunds }} 앱별 데이터 처리 방식은 <a href="{% include l.html url="/transparency/" %}"{% if l_en %} hreflang="en"{% endif %}>투명성 보고서{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>에서 확인할 수 있어요.</p>
+</section>
