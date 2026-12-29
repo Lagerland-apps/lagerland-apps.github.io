@@ -150,7 +150,7 @@ SCRIPT_FONTS = {
 }
 # Languages drawn with a font that comes with macOS when their SCRIPT_FONTS file is not in the repo (cards are rendered on
 # the Mac anyway), so nothing has to be downloaded.
-SYSTEM_FONTS = {"ja": "Hiragino Sans"}
+SYSTEM_FONTS = {"ja": "Hiragino Sans", "ko": "Apple SD Gothic Neo"}
 RTL_LANGS = {"ar"}
 LANG_CODES = ("de", "fr", "it", "es", "pt", "zh", "ja", "ko", "id", "es-mx", "pt-br", "pl", "tr", "nl", "ru", "ar")
 # Signs outside Latin-1 that the bundled Inter subset carries (dashes, quotes, ellipsis, euro, bullet).

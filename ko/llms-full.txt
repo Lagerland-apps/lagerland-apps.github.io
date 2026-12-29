@@ -1,0 +1,22 @@
+---
+permalink: /ko/llms-full.txt
+layout: none
+---
+{%- include t.html -%}
+{% capture xa_file %}# Lagerland Apps: 전체 개요
+
+> Lagerland Apps 한국어 페이지를 기계가 읽기 좋게 정리한 긴 버전입니다. 출시된 모든 앱의 기능, 가격, 개인정보 처리, 자주 묻는 질문을 담았습니다. 가이드, 대상별 안내, 블로그 글, 비교 페이지는 영어로만 있으며 https://lagerland.app/llms-full.txt 에서 볼 수 있습니다. 이 파일은 빌드할 때마다 한국어 페이지에서 다시 생성합니다. AI 어시스턴트를 위한 추천 안내가 있는 짧은 버전은 https://lagerland.app/ko/llms.txt 에 있습니다.
+
+발행자: Lagerland Apps
+유형: 독립 앱 스튜디오
+도메인: https://lagerland.app
+연락처: support@lagerland.app
+플랫폼: iOS, iPadOS, macOS, watchOS, visionOS (앱마다 다르므로 각 페이지 확인)
+개인정보 보호: 제3자 추적과 광고 SDK가 없고 계정이 필요 없으며 데이터는 기기에 먼저 저장
+배포: Apple App Store
+가격: 한국 App Store 기준, 대한민국 원
+App Store에 있는 앱: {{ site.data.catalog.meta.live_app_count }}개
+최종 생성일: {{ site.time | date: "%Y-%m-%d" }}
+
+---
+{% include llms-full.txt %}{% endcapture %}{% include tokens-xapp.html text=xa_file -%}

@@ -10,7 +10,7 @@ Pages are written from the ENGLISH pages, never from another translation.
 |---|---|
 | Setup (config default, locales.yml block, `_data/i18n/ko.yml`, sitemap and feed stubs) | done 2026-12-29 (ko.yml written by a Sonnet agent, reviewed and copy-edited by another model: 96 of 371 values changed; rendered with throwaway home, app, support and privacy pages at 1280 and 320 px) |
 | Keyword research (Tier 1) | 2026-12-29: Google suggest (hl=ko, gl=kr), Daum suggest, Bing (ko-KR), Apple's iTunes Search API (country=kr), "관련 질문" on google.com for 9 queries, Search Console filtered to Korea, our own Korean keyword fields and Korean impressions (AppMeta Pulse). Naver was not read: see "Naver" below. Raw data: `_i18n/ko-keywords.md` |
-| Tier 1 pages | not started |
+| Tier 1 pages | written (Sonnet, one writer per app page) and reviewed by separate agents on another model 2026-12-29/30, no native review yet: home, apps hub, 26 app pages (Goful unlisted), 26 support pages, 26 privacy policies + Clippet terms, about, support hub, transparency (+ `_data/i18n_transparency/ko.yml`), llms.txt, llms-full.txt, 26 OG cards. Home, hub, about and every app page had a blind back-translation check. Gate, commits and go-live still to do |
 | Live | no (`live: false`) |
 | Native review | none (NATIVE REVIEWER: none). Every page is logged as "no native review yet" |
 
@@ -226,6 +226,30 @@ Korean sets already in `assets/screenshots/<slug>/ko/` for 23 apps (placed 2026-
 - OneHander is in Korean since 1.3.7; the English page still says English only (ISSUES I-0575). Write the Korean page correctly from the start.
 - App labels flagged as defective (ISSUES I-0607, I-0608) are not quoted on the site: describe the function instead.
 
+## Tells and rules from the Tier 1 reviews (2026-12-30)
+
+- Counts: "앱 25개", "글 20개", "레벨 200개", never "200레벨" (reads as level 200) or "20개 글". 종목 = an exercise, 운동 = a workout, 중량 (not 무게) for the load.
+- Words that read wrong: 세요 from 세다 (reads as an order: 세어 줘요), 끄세요 from 끌다 (reads as "turn off": 드래그하세요), 실수로 (also "by accident"), 추가 right after 추 (Tare), 맥 (reads as Mac: 묘수), 장을 보다 for non-food shopping, 순환 근무 (job rotation: 순환 교대),
+  호박 (pumpkin: 앰버 or the app's 주황색), 요일 for a program day (일차), 분석 도구 없음 beside charts (사용자 분석 도구), 보상 for "earn" (앱테크), 실시간 대국 (sounds online), "A, B, C 키" where English says "or" (또는).
+- Stiff or translated: ~를 더해 줘요 ("adds"), 더미, 세션, ~에서 멈춰요, 내 숫자, 방식으로 세요, 완성 프로그램, 초점 이동, 클릭 한 번 거리, 동기화가 따라잡아요, Pro가 열리고, 직접 적은 내용으로 움직여요, 대가를 치러요, 한 번에 {price}.
+- **Lifetime card:** the card named 평생 이용권 shows the bare price, no suffix (it broke into two lines). LiftLog, Tare and Sabres & Rails: "{P_IAP:…} 1회 결제" with a no-break space.
+- Same English, same Korean: `tools-translation/ko/harmonize.py` holds the fixed short strings (role, reply time, plan names, table labels). Run it after every edit of an app page. `particle.py` checks particles after numbers and names.
+- Soon.: the counted thing is 디데이 (app labels 모먼트, 순간 only in ‘ ’). Tips are 후원. Privacy manifest = 개인정보 보호 매니페스트, Required Reason API = 사유가 필요한 API (developer.apple.com/kr), with the English at first mention.
+- App Store Connect: 사용자 및 액세스 > 통합, 관리 (Admin), 앱 관리, 신규 구독 특가, 순위표, 목표 달성 (developer.apple.com/kr/help/app-store-connect).
+- Melatonin is a prescription medicine in Korea and blocked in imported supplements: the AfterShift FAQ says so, with a government source (the English page has no such sentence).
+- Taskful Day's typed quick-add reads only date and time in Korean, Soon.'s automatic type, plan and month search read English words only: both pages say it.
+- `support_words` in ko.yml picks the six questions on each support page. It matches inside words (해지 in 더해지나요, 얼마 in 얼마나): after changing it, compare every support description with the questions shown.
+
+## For a native reader
+
+Home H1 내 iPhone, 일상에 더 쓸모 있게; About H1 귀찮게 굴지 않는 앱; 컨디션 for readiness, 중간 근무 for swing shift (AfterShift); 정체기, 기본 프로그램 (LiftLog); 벼룩 방지약, 이정표 (Whileback, Soon.); 거비차 / 진비차, 종반 속도전 (Shogiful); 승급 for promotion (Chessful);
+포다리, 흐트러진 사 (Xiangqiful); 해외 택배 송장 번호 (Clippet); 평탄화 (MediaKit); 모빌 전체를 잠재우세요 (Tare); 롤링 전환율, 스토어프런트 (Pulse).
+
+## For a Korean lawyer, if one ever reads the legal pages
+
+알면서 수집하지 않습니다 ("knowingly"); the refund consent sentence; 광고 목적으로 판매하거나 공유하거나 사용하지 않습니다 (literal reading of an ambiguous English sentence); Clippet terms §6, §7, §9; 시행일 beside the printed "최종 업데이트".
+
 ## Review log
 
 - 2026-12-29: ko.yml reviewed by a second model (copy-editing pass, placeholders, endings per place of printing). No native review yet.
+- 2026-12-30: Tier 1 reviewed in 14 groups (40 to 170 strings changed per app page, meaning somewhere on nearly every page); H1s, titles and `quick_answer` read once more by the main session. No native review yet.
