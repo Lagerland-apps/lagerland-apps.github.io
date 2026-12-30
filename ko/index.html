@@ -322,10 +322,10 @@ last_updated: 2026-12-30
 
 <!-- ============================
      COMPARED-TO: surface /alternatives/ pages from the home page
-     (the comparisons are not translated: the count and links are the English ones)
+     (the count is the number of Korean comparisons; a comparison without a translation falls back to English)
      ============================ -->
 <section class="section reveal" aria-labelledby="compare-title">
-  {%- assign comparison_count = site.pages | where: "lang", "en" | where_exp: "p", "p.url contains '/alternatives/'" | size | minus: 1 -%}
+  {%- assign comparison_count = site.pages | where: "lang", "ko" | where_exp: "p", "p.url contains '/alternatives/'" | size | minus: 1 -%}
   <h2 class="h2" id="compare-title">익숙한 앱과 비교</h2>
   <p class="lead">많은 사람이 갈아타기 전에 쓰던 앱과 나란히 비교한 글이 {{ comparison_count }}개 있어요. 상대 앱이 더 나은 경우도 적어 뒀어요. 여기에는 네 개만 싣고, 나머지는 비교 페이지에 모았어요.</p>
   <div class="pairs stagger">

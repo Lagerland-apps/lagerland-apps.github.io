@@ -211,8 +211,8 @@ founder:
     - "API 키는 iPhone의 키체인에 저장, 요청은 HTTPS로 Apple에 직접 전송"
     - "광고나 투자자 없이 앱 판매 수익으로 운영"
   external_link:
-    href: "/alternatives/"
-    label: "AppMeta Pulse와 AppStats, App Sales, Appfigures 비교 보기(영문)"
+    href: "/ko/alternatives/"
+    label: "Lagerland Apps의 앱과 다른 앱 비교 보기"
 
 enrichment:
   use_cases:

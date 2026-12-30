@@ -20,6 +20,7 @@
     "fr": "/fr/alternatives/",
     "it": "/it/alternatives/",
     "ja": "/ja/alternatives/",
+    "ko": "/ko/alternatives/",
     "nl": "/nl/alternatives/",
     "pt": "/pt/alternatives/",
     "pt-br": "/pt-br/alternatives/"
@@ -134,6 +135,7 @@
     "fr": "/fr/alternatives/chess-com/",
     "it": "/it/alternatives/chess-com/",
     "ja": "/ja/alternatives/chess-com/",
+    "ko": "/ko/alternatives/chess-com/",
     "nl": "/nl/alternatives/chess-com/",
     "pt": "/pt/alternatives/chess-com/",
     "pt-br": "/pt-br/alternatives/chess-com/"
@@ -145,6 +147,7 @@
     "es-mx": "/es-mx/alternatives/chessable/",
     "fr": "/fr/alternatives/chessable/",
     "ja": "/ja/alternatives/chessable/",
+    "ko": "/ko/alternatives/chessable/",
     "nl": "/nl/alternatives/chessable/",
     "pt": "/pt/alternatives/chessable/",
     "pt-br": "/pt-br/alternatives/chessable/"
@@ -443,6 +446,7 @@
     "fr": "/fr/alternatives/lichess/",
     "it": "/it/alternatives/lichess/",
     "ja": "/ja/alternatives/lichess/",
+    "ko": "/ko/alternatives/lichess/",
     "nl": "/nl/alternatives/lichess/",
     "pt": "/pt/alternatives/lichess/",
     "pt-br": "/pt-br/alternatives/lichess/"
@@ -566,6 +570,10 @@
     "en": "/alternatives/piyoshogi/",
     "ja": "/ja/alternatives/piyoshogi/"
   },
+  "/alternatives/playok-xiangqi/": {
+    "en": "/alternatives/playok-xiangqi/",
+    "ko": "/ko/alternatives/playok-xiangqi/"
+  },
   "/alternatives/polytopia/": {
     "de": "/de/alternatives/polytopia/",
     "en": "/alternatives/polytopia/",
@@ -574,6 +582,7 @@
     "fr": "/fr/alternatives/polytopia/",
     "it": "/it/alternatives/polytopia/",
     "ja": "/ja/alternatives/polytopia/",
+    "ko": "/ko/alternatives/polytopia/",
     "nl": "/nl/alternatives/polytopia/",
     "pt": "/pt/alternatives/polytopia/",
     "pt-br": "/pt-br/alternatives/polytopia/"
@@ -624,6 +633,7 @@
     "es-mx": "/es-mx/alternatives/risk-global-domination/",
     "fr": "/fr/alternatives/risk-global-domination/",
     "ja": "/ja/alternatives/risk-global-domination/",
+    "ko": "/ko/alternatives/risk-global-domination/",
     "nl": "/nl/alternatives/risk-global-domination/",
     "pt": "/pt/alternatives/risk-global-domination/",
     "pt-br": "/pt-br/alternatives/risk-global-domination/"
@@ -667,7 +677,8 @@
   },
   "/alternatives/shogi-wars/": {
     "en": "/alternatives/shogi-wars/",
-    "ja": "/ja/alternatives/shogi-wars/"
+    "ja": "/ja/alternatives/shogi-wars/",
+    "ko": "/ko/alternatives/shogi-wars/"
   },
   "/alternatives/splitwise/": {
     "de": "/de/alternatives/splitwise/",

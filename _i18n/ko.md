@@ -12,8 +12,9 @@ Pages are written from the ENGLISH pages, never from another translation.
 | Keyword research (Tier 1) | 2026-12-29: Google suggest (hl=ko, gl=kr), Daum suggest, Bing (ko-KR), Apple's iTunes Search API (country=kr), "관련 질문" on google.com for 9 queries, Search Console filtered to Korea, our own Korean keyword fields and Korean impressions (AppMeta Pulse). Naver was not read: see "Naver" below. Raw data: `_i18n/ko-keywords.md` |
 | Tier 1 pages | written (Sonnet, one writer per app page) and reviewed by separate agents on another model 2026-12-29/30, no native review yet: home, apps hub, 26 app pages (Goful unlisted), 26 support pages, 26 privacy policies + Clippet terms, about, support hub, transparency (+ `_data/i18n_transparency/ko.yml`), llms.txt, llms-full.txt, 26 OG cards. Home, hub, about and every app page had a blind back-translation check |
 | Tier 2 pages | written (Sonnet, one writer per page) and reviewed by nine separate agents on another model 2026-12-30, no native review yet: 6 guides, 6 local-only guides (iphone-screen-time-limits, shift-calendar-apps, iphone-countdown-widget, one-time-purchase-iphone-apps, bill-splitting-apps, iphone-measure-apps), 5 audience pages (for/indie-ios-developers included, as in Japanese), both hubs, 17 llms.txt lines. Tier 2 complete |
-| Tier 3, 4 | not started: comparisons and blog link to English |
-| Live | yes, `live: true` since 2026-12-30 (Tier 1; 81 indexable URLs, 100 with Tier 2, Goful's 3 pages unlisted) |
+| Tier 3 pages | written (Sonnet, two to four pages per writer) and reviewed by separate agents on another model 2026-12-30, no native review yet: hub and 11 comparisons in batch 1 (11), incl. 4 Korea-only: duolingo-chess, chess-online-dobest, age-of-history, civilization-6. More batches follow |
+| Tier 4 | not started: the blog links to English |
+| Live | yes, `live: true` since 2026-12-30 (Tier 1; 81 indexable URLs, 100 with Tier 2, 112 with Tier 3 batch 1, Goful's 3 pages unlisted) |
 | Native review | none (NATIVE REVIEWER: none). Every page is logged as "no native review yet" |
 
 ## Market and register
@@ -218,6 +219,26 @@ Queue for Tier 4 (how-to queries): 맥북 클립보드 히스토리, heic jpg �
 Competitor prices on guides: typed as in the Korean store (`￦5,500`), read 2026-12-30; a period only where the purchase row names it. Ratings: “5점 만점에 4.8점(평가 27,277개)”.
 Section names: 가이드 (/ko/guides/), 사용자별 안내 (/ko/for/).
 
+## Tier 3 keywords (2026-12-30)
+
+Research and Korean store data: `~/Downloads/githubcode/ko-tier3-research-2026-12-30.md`. Briefs: `_i18n/ko-tier3-brief.md`, `-review-brief.md`. Comparisons own the queries with another app's name;
+app pages and guides keep theirs. `*` = Korea-only page. Register: 해요체 like the app pages, `llms.reason` lines in 합니다체. Method: the English pages' text was extracted to string files, writers and reviewers edited only the
+strings, and a script built the pages (`~/Downloads/githubcode/tools-translation/ko/tier3/`).
+
+| Page | App | Primary query | Secondary queries |
+|---|---|---|---|
+| alternatives/chess-com | Chessful | `체스닷컴 회원권` | `체스닷컴`, `chess.com 가격`, `chess.com 유료` |
+| alternatives/lichess | Chessful | `리체스 분석` | `lichess 분석`, `리체스`, `리체스 퍼즐` |
+| alternatives/chessable | Chessful | `체서블 한국어` | `체서블`, `chessable`, `체서블 가격` |
+| alternatives/duolingo-chess* | Chessful | `듀오링고 체스` | `듀오링고 체스 무료`, `듀오링고 체스 elo 점수`, `듀오링고 체스 하는법` |
+| alternatives/chess-online-dobest* | Chessful | `체스 채스 온라인` | `체스 온라인`, `채스 온라인`, `체스 앱 광고 제거` |
+| alternatives/shogi-wars | Shogiful | `쇼기워즈` | `쇼기 워즈`, `shogi wars`, `shogi wars english` |
+| alternatives/playok-xiangqi | Xiangqiful | `playok 장기` | `playok`, `playok 중국장기`, `playok 샹치` |
+| alternatives/polytopia | Sabres & Rails | `폴리토피아 같은 게임` | `폴리토피아`, `폴리토피아 부족`, `polytopia` |
+| alternatives/risk-global-domination | Sabres & Rails | `리스크 게임` | `리스크 보드 게임`, `리스크 보드 게임 방법`, `risk global domination` |
+| alternatives/age-of-history* | Sabres & Rails | `에이지 오브 히스토리 3` | `에이지 오브 히스토리2`, `에이지 오브 히스토리`, `age of history 3` |
+| alternatives/civilization-6* | Sabres & Rails | `문명6 모바일` | `문명 모바일`, `문명모바일`, `문명 모바일 pc` |
+
 ## Content that needs care in Korea
 
 - Sabres & Rails: 남북 also means the two Koreas. Title and first mention say 미국 남북전쟁; never 남북 alone, never 북한 / 남한 vocabulary.
@@ -281,8 +302,29 @@ Korean sets already in `assets/screenshots/<slug>/ko/` for 23 apps (placed 2026-
 - Not a 가계부 앱 (AllPaid), no 토스 / 카카오페이 / 계좌번호 link (RightSplit), no shared roster or pay (AfterShift): each guide says it in the quick_answer or near the top.
 - 일본 기사들 (= professional players: 일본 사람들), 말판 (a yut board: 기물), 손님 for guest (게스트), 되돌리기 (무르기), 웹 플랫폼 (사이트), 깊이 쓰는 for "power user", 슬라이더를 끌다 (드래그하다), 결이 다르다, 엽니다 for unlocking features, 반복 수익을 줍니다, ~편이 좋습니다 repeated.
 
+## Tells and rules from the Tier 3 reviews (2026-12-30)
+
+- **Privacy sections:** 신고했어요, 신고돼 있어요 and 개발자 신고 read as reporting someone to the authorities. Write 표시했어요, 밝혔어요 or 개인정보 항목. 연락처 (the address book) and 연락처 정보 (your e-mail and the like) are two different categories in Apple's section; in a sentence say 이메일 주소 같은 연락처 정보. Use the label's own
+  ‘사용자에게 연결된 데이터’, not 신원에 연결되는.
+- **“Alternative” done badly:** 아이폰 대체 앱 (an app that replaces the iPhone: 아이폰에서 쓸 대체 앱), 플래너 대체 앱 where OUR app is the one being replaced, 대신이 될까요?, 대안은 뭘까, 대안 확인. Name what replaces what.
+- **Behind a paywall:** 멤버십 뒤에 있어요, 구독 뒤에 있어요, 유료 기능을 열어요, Pro에서 열려요 (…이 필요해요, … 구독에 들어 있어요).
+- **Listing talk:** 요금이 보여요, 항목이 보여요, 앱 내 구입 항목에서 가져왔어요, 이름에 기간이 적혀 있지 않아 금액만 옮겼어요, App Store에 표시돼요 as a table cell. State the price, or leave the row out.
+- **Roles and closers:** ~를 맡아요, ~만 담당해요, 상황을 맡아요, 맡는 일이 다르다, 갈림길이에요, 갈리는 지점, ~에서 갈려요, 자리가 달라요, ~하는 방식이에요, 강점이에요 as a verdict, a noun stop such as “Jomo예요.”
+- **Headings no Korean writes:** 한눈 비교, 한눈표, 한눈에 보는 차이, 발전 확인, 여기서 담기, question pairs (타이핑이냐 복사 기록이냐), 가격 구조, 개인정보 방식, 움직이는 방식.
+- **Wrong word:** 초기화 for a deload (중량 낮추기), 화면 시간 (스크린 타임), 휴대폰을 멀리하면 (내려놓고 있으면), 푸는 문제 for “problems they solve” (해결하려는 문제), 구매 항목 (구입 항목), 마찰 and 개입 for friction and intervention, 버티다 for “wait out” (기다리다), 체인 for a streak
+  (연속 기록), 책임감을 유지 for “stay accountable”, 기상 창 (wake-up window), 시계 화면 for a watch face (시계 페이스), 암호 (비밀번호), 무료 체험 for using the free version, 큰 일 (reads as trouble), 카드 격자 (카드 화면), 3달 이용권 (3개월), 무료판 (무료 버전), 병원 생활 (being in hospital).
+- **세요 again:** 횟수만 세요 reads as an order; 끊다, 풀리다 and 잠기다 have double meanings on lock pages (잘 안 풀리는 날).
+- **압축** alone is ambiguous on MediaKit pages: ‘PDF 압축’ and 동영상 압축 make a file smaller, 압축 파일 도구 and ZIP 만들기 are the archive tools (Pro).
+- **People in lists:** 사람 or 분, one of them per page; a card titled “~ 사람” never holds items ending in ~분. No full stop in list items. “앱은 네.” is no answer: 네, 앱이라면 ….
+- 붙여 넣어요 is the verb, 붙여넣기 the noun. RightSplit은 / RightSplit과 (받침). WHOOP takes 밴드 or 앱 before its particle. Oura: 오우라링 is the ring, Oura 앱 the app. tricount in lower case, as its store page writes it.
+- Two pages about sister apps get different questions, card titles and table rows: `cross.py` lists shared sentences and similarity.
+
 ## For a native reader
 
+From Tier 3 (comparisons): H1 lines 걸으면 풀리는 잠금, 기다림 대신 걷기, 추천받을까 직접 정할까, 함께 쓸까 혼자 쓸까, 아이러브pdf 무료로 / 쓸까, 구독할까, 슬립사이클 무료?, Way of Life 앱의 / 체인이 버거울 때; 스트레인 for WHOOP's Strain; 준비 상태 (Oura) beside 준비도 (Observa); 회복률 (Athlytic); 스트릭 beside 연속 기록;
+  숨 고르기, 멈춤 화면, 해제 과제 (blockers); 데일리 or 일일과제 in Habitica; 탑세트, 백오프, 3대 합계 (lifting); 타임라인형 플래너; ‘My Day’ and ‘Paste automatically’ (Korean interface names of Microsoft To Do and Maccy unknown); 띵스3, 티모, 트라이카운트 as Hangul names; 신경다양성; 누적 잔액; 도면을 뽑다; 말장난 (opal).
+- Tier 3, facts that rest on the English page alone (no Korean source): Chess.com's Game Review limit and paid narration, Chessable's web and Android, Strong's and Jefit's account requirement and Strong's Pro-only CSV export, StrongLifts on Android, one sec's Strict Block, Jomo's sharing with five family members, Opal's website lifetime plan, Way of Life's skip option,
+  Last Time's Siri, CSV and App Lock, Welltory's server sync, iMazing's « no upload », Raycast's Pro-only sync (raycast.com against its own iOS listing).
 From Tier 2: 부담 없는 for "low-pressure", 탭에 지치지 않게 (indie H1), 목표를 들이대요, 앉은자리에서, 예고 알림, 절사나 올림 단위 (bills), 동호인, 제격입니다, 스터디 (chess), 도장으로 찍히고, 가장자리 측정선 (measuring), 찍기 게임 (puzzles), 스크린타임 (title, H1) beside Apple's 스크린 타임 in the text, 늦추기 (one sec), 코칭형 앱, 원하는 등급으로 결제, 다리 / 곧 멱, 놓기, 국제식 기물.
 From Tier 1: 
 Home H1 내 iPhone, 일상에 더 쓸모 있게; About H1 귀찮게 굴지 않는 앱; 컨디션 for readiness, 중간 근무 for swing shift (AfterShift); 정체기, 기본 프로그램 (LiftLog); 벼룩 방지약, 이정표 (Whileback, Soon.); 거비차 / 진비차, 종반 속도전 (Shogiful); 승급 for promotion (Chessful);
@@ -294,6 +336,7 @@ Home H1 내 iPhone, 일상에 더 쓸모 있게; About H1 귀찮게 굴지 않�
 
 ## Review log
 
+- 2026-12-30: Tier 3 batch 1 reviewed in 21 groups against the English pages, the saved Korean listings and the makers' pages; the hub by one more agent. No native review yet.
 - 2026-12-29: ko.yml reviewed by a second model (copy-editing pass, placeholders, endings per place of printing). No native review yet.
 - 2026-12-30: Tier 2 reviewed in nine groups against the English pages, the saved Korean listings and Apple Korea's guide (30 to 86 strings changed per page, meaning on nearly every page; titles and `quick_answer` read once more by the main session). No native review yet.
 - 2026-12-30: Tier 1 reviewed in 14 groups (40 to 170 strings changed per app page, meaning somewhere on nearly every page); H1s, titles and `quick_answer` read once more by the main session. No native review yet.

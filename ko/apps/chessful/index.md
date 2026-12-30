@@ -232,7 +232,7 @@ faq:
   - q: "체스 퍼즐도 있나요?"
     a: "네, 두 종류예요. 전술 퍼즐은 53가지 테마에 1만 5,000개이고, 포크와 핀부터 이름이 붙은 체크메이트 패턴까지 있어요. Lichess 공개 퍼즐 데이터베이스에서 가져와 엔진으로 검증했어요. ‘오늘의 훈련’에서는 내 게임에서 나온 실수가 퍼즐이 돼요. 무료 버전은 둘을 합쳐 하루에 3개이고, 지난 실수 복습은 여기에 들어가지 않아요. Pro는 무제한이에요."
   - q: "Chess.com이나 Lichess와 무엇이 다른가요?"
-    a: "Chess.com과 Lichess는 사람끼리 두는 온라인 플랫폼이고, Chessful 앱은 훈련용이에요. 앱에 있는 상대 40명과 두거나 두 사이트에서 둔 게임을 가져오면, Stockfish가 기기에서 분석하고 실수마다 말로 설명해요. 훈련도 그 실수를 바탕으로 짜요. 계정은 없어요. 온라인 대국 기능이 없으니, 사람과 둘 때는 Chess.com이나 Lichess 계정을 그대로 쓰고 그 게임을 Chessful 앱에서 복기하면 돼요."
+    a: "Chess.com과 Lichess는 사람끼리 두는 온라인 플랫폼이고, Chessful 앱은 훈련용이에요. 앱에 있는 상대 40명과 두거나 두 사이트에서 둔 게임을 가져오면, Stockfish가 기기에서 분석하고 실수마다 말로 설명해요. 훈련도 그 실수를 바탕으로 짜요. 계정은 없어요. 온라인 대국 기능이 없으니, 사람과 둘 때는 Chess.com이나 Lichess 계정을 그대로 쓰고 그 게임을 Chessful 앱에서 복기하면 돼요. 앱별 비교는 <a href=\"/ko/alternatives/chess-com/\">Chess.com</a>, <a href=\"/ko/alternatives/lichess/\">Lichess</a>, <a href=\"/ko/alternatives/duolingo-chess/\">듀오링고 체스</a>, <a href=\"/ko/alternatives/chess-online-dobest/\">체스 채스 온라인</a> 페이지에 있어요."
   - q: "Magnus Trainer와 어떻게 다른가요?"
     a: "Magnus Trainer는 망누스 칼센(Magnus Carlsen)을 중심으로 만든 강좌와 게임으로 체스를 가르쳐요. Chessful 앱에는 유명인 콘텐츠가 없어요. 내 게임을 분석해 실수마다 설명하고, 그 실수를 바탕으로 훈련을 짜요. 레슨 156개, 퍼즐 1만 5,000개, 엔드게임 96개도 있어요."
   - q: "Chessis와 어떻게 다른가요?"
