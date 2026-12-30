@@ -11658,11 +11658,11 @@
      "q": "App Store Connect의 매출(sales)과 수익금(proceeds)은 어떻게 다른가요?"
     },
     {
-     "a": "공식 <a href=\"https://developer.apple.com/documentation/appstoreconnectapi\" rel=\"noopener\" hreflang=\"en\">App Store Connect API</a> (영문)를 써요. App Store Connect의 사용자 및 액세스 > 통합에서 ‘관리’(Admin) 역할의 API 키를 만들고, .p8 개인 키를 다운로드한 다음, 키 파일과 Key ID, Issuer ID를 AppMeta Pulse 앱에 추가해요. 판매 보고서를 읽으려면 공급업체 번호(Vendor Number)도 필요해요. 키는 내 iPhone의 키체인에 저장돼요. 웹 대시보드는 전혀 읽지 않아요. 정확한 엔드포인트, 키에 필요한 역할, 토큰 서명 방식은 <a href=\"/apps/appmeta-pulse/api-access/\" hreflang=\"en\">API 액세스 페이지</a> (영문)에 있어요.",
+     "a": "공식 <a href=\"https://developer.apple.com/documentation/appstoreconnectapi\" rel=\"noopener\" hreflang=\"en\">App Store Connect API</a> (영문)를 써요. App Store Connect의 사용자 및 액세스 > 통합에서 ‘관리자’(Admin) 역할의 API 키를 만들고, .p8 개인 키를 다운로드한 다음, 키 파일과 Key ID, Issuer ID를 AppMeta Pulse 앱에 추가해요. 판매 보고서를 읽으려면 공급업체 번호(Vendor Number)도 필요해요. 키는 내 iPhone의 키체인에 저장돼요. 웹 대시보드는 전혀 읽지 않아요. 정확한 엔드포인트, 키에 필요한 역할, 토큰 서명 방식은 <a href=\"/apps/appmeta-pulse/api-access/\" hreflang=\"en\">API 액세스 페이지</a> (영문)에 있어요.",
      "q": "App Store Connect API를 쓰나요, 웹 대시보드를 읽나요?"
     },
     {
-     "a": "판매 보고서를 읽을 수 있는 ‘관리’(Admin) 역할의 API 키가 필요해요. ‘앱 관리’(App Manager)나 ‘개발자’(Developer) 역할의 키를 쓰면 Apple에서 403 오류가 돌아와요. AppMeta Pulse 앱은 이 키로 판매 및 구독 보고서, 앱 목록, App Store 분석, 고객 리뷰를 읽어요. App Store Connect에 쓰기 작업을 하는 것은 두 가지뿐이에요. 내가 직접 보내거나 고치거나 삭제하는 리뷰 답글, 그리고 Apple이 노출 수 데이터를 준비하기 전에 요구하는 분석 보고서 요청이에요. 가격, 빌드, 메타데이터는 바꿀 수 없어요. 키는 App Store Connect에서 언제든 무효화할 수 있어요. 역할별 엔드포인트는 <a href=\"/apps/appmeta-pulse/api-access/\" hreflang=\"en\">API 액세스 페이지</a> (영문)에 있어요.",
+     "a": "판매 보고서를 읽을 수 있는 ‘관리자’(Admin) 역할의 API 키가 필요해요. ‘앱 관리’(App Manager)나 ‘개발자’(Developer) 역할의 키를 쓰면 Apple에서 403 오류가 돌아와요. AppMeta Pulse 앱은 이 키로 판매 및 구독 보고서, 앱 목록, App Store 분석, 고객 리뷰를 읽어요. App Store Connect에 쓰기 작업을 하는 것은 두 가지뿐이에요. 내가 직접 보내거나 고치거나 삭제하는 리뷰 답글, 그리고 Apple이 노출 수 데이터를 준비하기 전에 요구하는 분석 보고서 요청이에요. 가격, 빌드, 메타데이터는 바꿀 수 없어요. 키는 App Store Connect에서 언제든 무효화할 수 있어요. 역할별 엔드포인트는 <a href=\"/apps/appmeta-pulse/api-access/\" hreflang=\"en\">API 액세스 페이지</a> (영문)에 있어요.",
      "q": "App Store Connect 계정에서 어떤 권한이 필요한가요?"
     },
     {
@@ -11710,7 +11710,7 @@
      "q": "한국어를 지원하나요?"
     },
     {
-     "a": "App Store에서 앱이나 구독을 팔고, 수치와 기록, 리뷰를 iPhone에서 보고 싶은 인디 개발자와 소규모 스튜디오를 위한 앱이에요. ‘관리’(Admin) 역할의 App Store Connect API 키가 필요해요. 앱을 여러 개 팔면서 한 화면에서 보고 싶을 때 가장 쓸모 있어요.",
+     "a": "App Store에서 앱이나 구독을 팔고, 수치와 기록, 리뷰를 iPhone에서 보고 싶은 인디 개발자와 소규모 스튜디오를 위한 앱이에요. ‘관리자’(Admin) 역할의 App Store Connect API 키가 필요해요. 앱을 여러 개 팔면서 한 화면에서 보고 싶을 때 가장 쓸모 있어요.",
      "q": "AppMeta Pulse는 누구를 위한 앱인가요?"
     },
     {
@@ -12096,7 +12096,7 @@
      "q": "Smart Program Creator는 무엇인가요?"
     },
     {
-     "a": "아니요, 기록할 때는 안 돼요. 세트에는 중량, 횟수, 워밍업 여부가 남고, 세트별 RPE나 RIR 입력란은 없어요. 정체기 상태를 포함한 분석은 중량과 횟수를 바탕으로 해요. 세트마다 RPE나 RIR을 매기는 편이라면, 이 점이 어떤 의미인지 <a href=\"/journal/rpe-and-rir-explained/\" hreflang=\"en\">RPE와 RIR 설명</a> (영문)에 정리해 두었어요.",
+     "a": "아니요, 기록할 때는 안 돼요. 세트에는 중량, 횟수, 워밍업 여부가 남고, 세트별 RPE나 RIR 입력란은 없어요. 정체기 상태를 포함한 분석은 중량과 횟수를 바탕으로 해요. 세트마다 RPE나 RIR을 매기는 편이라면, 이 점이 어떤 의미인지 <a href=\"/ko/journal/rpe-and-rir-explained/\">RPE와 RIR 설명</a>에 정리해 두었어요.",
      "q": "RPE나 RIR도 기록할 수 있나요?"
     },
     {
@@ -12136,6 +12136,10 @@
      "q": "한국어를 지원하나요?"
     }
    ],
+   "related_post": {
+    "lede": "잘 짠 두 프로그램을 같은 사람이 12주 동안 해도 결과는 크게 다르지 않습니다. 12주를 채우느냐, 5주 차에 그만두느냐의 차이가 훨씬 큽니다. 그래서 내 일정에서 끝까지 할 수 있는 분할을 고르도록 비교했습니다.",
+    "title": "헬스 분할 고르는 법: 무분할, 2분할, 3분할, 5/3/1"
+   },
    "seo": {
     "description": "애플워치와 아이폰으로 근력운동을 기록하는 앱. 종목 1,500개, 프로그램 44개, 내 기록에서 찾는 정체기와 피로 신호(Pro). 계정 없이 무료로 시작하세요."
    },

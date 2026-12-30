@@ -254,7 +254,7 @@ Coverage: phone and Mac app catalog 1618/1618, widgets 256/256, AppShortcuts 3/3
 | AI Assistants | AI 어시스턴트 |  |
 | iCloud Sync | iCloud 동기화 |  |
 | Demo Mode / Sample data | 데모 모드 / 샘플 데이터 |  |
-| Admin API key | ‘관리’ 역할의 API 키 |  |
+| Admin API key | ‘관리자’ 역할의 API 키 |  |
 | Vendor Number | 공급업체 번호 |  |
 | Show Amount | 금액 표시 |  |
 | Pace / Ledger / Shape / Where It Moved | 페이스 / 장부 / 패턴 / 변동 요인 | widget names |

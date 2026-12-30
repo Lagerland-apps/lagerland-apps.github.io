@@ -13,7 +13,7 @@ Pages are written from the ENGLISH pages, never from another translation.
 | Tier 1 pages | written (Sonnet, one writer per app page) and reviewed by separate agents on another model 2026-12-29/30, no native review yet: home, apps hub, 26 app pages (Goful unlisted), 26 support pages, 26 privacy policies + Clippet terms, about, support hub, transparency (+ `_data/i18n_transparency/ko.yml`), llms.txt, llms-full.txt, 26 OG cards. Home, hub, about and every app page had a blind back-translation check |
 | Tier 2 pages | written (Sonnet, one writer per page) and reviewed by nine separate agents on another model 2026-12-30, no native review yet: 6 guides, 6 local-only guides (iphone-screen-time-limits, shift-calendar-apps, iphone-countdown-widget, one-time-purchase-iphone-apps, bill-splitting-apps, iphone-measure-apps), 5 audience pages (for/indie-ios-developers included, as in Japanese), both hubs, 17 llms.txt lines. Tier 2 complete |
 | Tier 3 pages | written (Sonnet, two to four pages per writer) and reviewed by separate agents on another model 2026-12-30, no native review yet: hub and 143 comparisons in batches 1 to 4 (11, 30, 36, 66), incl. 76 Korea-only: duolingo-chess, chess-online-dobest, age-of-history, civilization-6, stresswatch, sleep-cycle, pillow, sleep-routine, condi, ringconn, gyodaewang, myduty, today-duty, gyodae-dalryeok, supershift, planfit, fleek, burnfit, gymwork, nike-training-club, freeletics, jamgeul-sigan, turning, lockchest, appblock, yeolpumta, focusflight, todomate, todoist, ticktick, structured, microsoft-to-do, google-tasks, apple-reminders, things-3, tiimo, routinery, my-routine, focus-to-do, thedaybefore, dday-count, daybox, mycle, barabom, intopet, video-compressor, ilovepdf, smallpdf, alpdf, bandizip-mac, the-unarchiver, keka, clipy, copyclip, alfred, naver-smartboard, aloha-browser, firefox-focus, duckduckgo, naver-whale, banksalad, whatssub, pyeonhan-gagyebu, weple, travipocket, toss-split, iphone-measure-app, camtoplan, ohouse-3d, magicplan, block-blast, logic-square, brain-test, lumosity, peak, smpro. Tier 3 complete; what was left out and why: see the research file |
-| Tier 4 | not started: the blog links to English |
+| Tier 4 pages | written (Sonnet, two to four posts per writer) and reviewed by separate agents on another model, 2026-12-30, no native review yet: journal hub and 17 posts in batch 1 (17), 11 of them Korea-only. More batches follow |
 | Live | yes, `live: true` since 2026-12-30 (Tier 1; 81 indexable URLs, 100 with Tier 2, 244 with Tier 3 batches 1 to 4, Goful's 3 pages unlisted) |
 | Native review | none (NATIVE REVIEWER: none). Every page is logged as "no native review yet" |
 
@@ -215,7 +215,6 @@ Research, store data and raw suggestions: `~/Downloads/githubcode/ko-tier2-resea
 | for/offline-games | `아이폰 오프라인 게임` | our games only |
 | for/indie-ios-developers | `ios 앱 출시` | never 1인, 혼자 |
 
-Queue for Tier 4 (how-to queries): 맥북 클립보드 히스토리, heic jpg 변환, 아이폰 동영상 용량 줄이기, 아이폰 사진 용량 줄이기, 4조3교대 근무표, 중국장기 한국장기 차이, 쇼기 룰, 체스 초보 오프닝, 엔빵 계산기, 쇼츠 차단, 유튜브 시간 제한, 앱스토어 심사 기간.
 Competitor prices on guides: typed as in the Korean store (`￦5,500`), read 2026-12-30; a period only where the purchase row names it. Ratings: “5점 만점에 4.8점(평가 27,277개)”.
 Section names: 가이드 (/ko/guides/), 사용자별 안내 (/ko/for/).
 
@@ -370,6 +369,31 @@ strings, and a script built the pages (`~/Downloads/githubcode/tools-translation
 | alternatives/revenuecat | AppMeta Pulse | `revenuecat 가격` | `revenuecat 비용`, `revenuecat 사용법`, `revenuecat 후기` |
 | alternatives/picsew | Mockly | `긴 스크린샷` | `picsew`, `picsew app`, `picsew pro` |
 | alternatives/smpro* | Mockly | `아이폰 목업 앱` | `smpro`, `smpro 목업`, `smpro 가격` |
+
+## Tier 4 keywords (2026-12-30)
+
+Research: `~/Downloads/githubcode/ko-tier4-research-2026-12-30.md` (Google, Bing and Daum for Korea, 1,900 queries). Briefs: `_i18n/ko-tier4-brief.md`, `-review-brief.md`, `-notes.md`. `*` = Korea-only post. Tools: `~/Downloads/githubcode/tools-translation/ko/tier4/`. Register: 합니다체 on every post.
+Queries that moved to a post: `무분할 루틴` (LiftLog page), `쇼기 룰` (Shogiful page), `체스 오프닝` (Chessful page), `중국장기 규칙` (Xiangqiful page), `앱스토어 키워드` (AppMeta page), `앱스토어 스크린샷 사이즈` (Mockly page), `맥북 클립보드` (alternatives/clipy).
+
+| Post | App | Primary query | Secondary queries |
+|---|---|---|---|
+| journal/how-long-to-rest-between-sets | LiftLog | `세트간 휴식시간` | `헬스 세트간 휴식시간`, `세트간 휴식시간 1분`, `세트간 휴식시간 2분` |
+| journal/choosing-a-strength-program-you-will-finish | LiftLog | `헬스 분할` | `헬스 분할 추천`, `헬스 3분할`, `상하체 분할` |
+| journal/when-to-deload | GymLogger X | `디로딩` | `디로딩 뜻`, `디로딩 주기`, `디로딩 기간` |
+| journal/rpe-and-rir-explained | GymLogger X | `rpe 뜻` | `rir 뜻`, `rpe 8 뜻`, `rpe 10 뜻` |
+| journal/how-to-estimate-your-one-rep-max | GymLogger X | `1rm 계산기` | `1rm 계산`, `1rm 계산기 공식`, `벤치프레스 1rm 계산기` |
+| journal/how-many-steps-a-day-to-aim-for | EarnLock | `하루 걷기` | `하루 걷기 권장량`, `하루 권장 걸음수`, `하루 평균 걸음수` |
+| journal/10000-steps-distance-and-time* | EarnLock | `만보 시간` | `만보 걷기 시간`, `만보 거리`, `1만보 거리` |
+| journal/big-three-lifts* | GymLogger X | `3대 500` | `3대 500 뜻`, `3대 500 비율`, `3대 500 현실` |
+| journal/progressive-overload* | LiftLog | `점진적 과부하` | `점진적 과부하 뜻`, `점진적 과부하 방법`, `점진적 과부하의 원리` |
+| journal/full-body-workout-routine* | LiftLog | `무분할 루틴` | `헬스 무분할 루틴`, `무분할 루틴 순서`, `무분할 루틴 추천` |
+| journal/beginner-gym-routine* | LiftLog | `헬스 초보 루틴` | `헬스 초보 일주일 루틴`, `남자 헬스 초보 루틴`, `여자 헬스 초보 루틴` |
+| journal/sets-per-muscle-per-week* | GymLogger X | `헬스 세트수` | `헬스 주당 세트수`, `헬스 부위별 세트수`, `헬스 하루 세트수` |
+| journal/reps-for-muscle-growth* | GymLogger X | `근비대` | `근비대 뜻`, `근비대 스트렝스 차이`, `근비대 횟수` |
+| journal/training-with-sore-muscles* | LiftLog | `근육통 운동` | `근육통 있을때 운동`, `근육통 있을때 운동해도 될까`, `근육통 운동 휴식` |
+| journal/muscle-recovery-time* | GymLogger X | `근육 회복` | `근육 회복 시간`, `근육 회복 빠르게`, `초과회복` |
+| journal/cardio-before-or-after-weights* | GymLogger X | `무산소 유산소` | `무산소 유산소 순서`, `무산소 유산소 차이`, `무산소 유산소 비율` |
+| journal/muscle-loss-after-a-break* | LiftLog | `근손실` | `근손실 기간`, `근손실 2주`, `근손실 언제부터` |
 
 ## Content that needs care in Korea
 

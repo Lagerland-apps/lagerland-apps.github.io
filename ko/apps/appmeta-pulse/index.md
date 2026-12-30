@@ -6,7 +6,7 @@ permalink: /ko/apps/appmeta-pulse/
 translated_from: 2026-11-13
 tagline: "App Store 매출, 구독, 리뷰를 iPhone에서 확인하고 기록은 계속 남겨요."
 og_tagline: "앱 매출과 리뷰를 iPhone에서"
-quick_answer: "AppMeta Pulse는 App Store에서 앱을 파는 인디 개발자를 위한 iPhone 및 Mac 앱이에요. App Store Connect에서 가져온 모든 앱의 매출과 수익금, MRR, 구독자, 무료 체험, 리뷰를 확인할 수 있어요. 한 번 가져온 일별 기록은 Apple의 약 1년 보관 기간이 지나도 기기에 남아요. 리뷰 답글은 하나씩, 또는 최대 25개까지 한 번에 달아요. iOS 26을 쓰는 지원 기종 iPhone에서는 Apple Intelligence가 기기 안에서 영어 초안을 써 줘요. 이번 달 흐름은 iPhone의 홈 화면과 잠금 화면 위젯 12개로 확인해요. 네이티브 Mac 앱(macOS 14 이상)에는 메뉴 막대 패널과 Claude, Cursor 같은 AI 앱을 위한 MCP 서버가 있고, 한 번 구입하면 iPhone과 Mac에서 모두 쓸 수 있어요. ‘관리’(Admin) 역할의 App Store Connect API 키가 필요하고, 키는 기기의 키체인에 보관돼요. 광고, 추적, 제3자 분석 도구는 없어요. 다운로드는 무료이고, 샘플 데이터로 만든 데모가 열려요. 내 앱의 수치를 보려면 구독(월 {P_MONTHLY} 또는 연 {P_YEARLY}, 둘 다 {TRIAL}으로 시작)이나 평생 이용권({P_LIFETIME}, 1회 결제)이 필요해요."
+quick_answer: "AppMeta Pulse는 App Store에서 앱을 파는 인디 개발자를 위한 iPhone 및 Mac 앱이에요. App Store Connect에서 가져온 모든 앱의 매출과 수익금, MRR, 구독자, 무료 체험, 리뷰를 확인할 수 있어요. 한 번 가져온 일별 기록은 Apple의 약 1년 보관 기간이 지나도 기기에 남아요. 리뷰 답글은 하나씩, 또는 최대 25개까지 한 번에 달아요. iOS 26을 쓰는 지원 기종 iPhone에서는 Apple Intelligence가 기기 안에서 영어 초안을 써 줘요. 이번 달 흐름은 iPhone의 홈 화면과 잠금 화면 위젯 12개로 확인해요. 네이티브 Mac 앱(macOS 14 이상)에는 메뉴 막대 패널과 Claude, Cursor 같은 AI 앱을 위한 MCP 서버가 있고, 한 번 구입하면 iPhone과 Mac에서 모두 쓸 수 있어요. ‘관리자’(Admin) 역할의 App Store Connect API 키가 필요하고, 키는 기기의 키체인에 보관돼요. 광고, 추적, 제3자 분석 도구는 없어요. 다운로드는 무료이고, 샘플 데이터로 만든 데모가 열려요. 내 앱의 수치를 보려면 구독(월 {P_MONTHLY} 또는 연 {P_YEARLY}, 둘 다 {TRIAL}으로 시작)이나 평생 이용권({P_LIFETIME}, 1회 결제)이 필요해요."
 
 seo:
   title: "앱 매출 확인, 리뷰 답글 | AppMeta Pulse"
@@ -23,7 +23,7 @@ seo:
 price_lead: "무료 체험"
 price_override: "월 {P_MONTHLY}, 연 {P_YEARLY} 또는 평생 이용권 {P_LIFETIME}"
 
-plans_footnote: "가격은 한국 App Store 기준이에요. 다른 나라에서는 구입할 때 그 나라 통화로 표시돼요. 환불은 Apple이 App Store의 일반 환불 절차에 따라 처리해요. 평생 이용권은 한 번만 결제하고, 자동으로 갱신되지 않아요. App Store Connect API 키(.p8)는 App Store Connect의 사용자 및 액세스 > 통합에서 ‘관리’(Admin) 역할로 직접 만들어요. 만든 키는 추가한 기기의 키체인에 저장돼요. 앱이 호출하는 엔드포인트는 API 액세스 페이지(영문)에 정리돼 있어요."
+plans_footnote: "가격은 한국 App Store 기준이에요. 다른 나라에서는 구입할 때 그 나라 통화로 표시돼요. 환불은 Apple이 App Store의 일반 환불 절차에 따라 처리해요. 평생 이용권은 한 번만 결제하고, 자동으로 갱신되지 않아요. App Store Connect API 키(.p8)는 App Store Connect의 사용자 및 액세스 > 통합에서 ‘관리자’(Admin) 역할로 직접 만들어요. 만든 키는 추가한 기기의 키체인에 저장돼요. 앱이 호출하는 엔드포인트는 API 액세스 페이지(영문)에 정리돼 있어요."
 
 plans:
   - name: "무료 다운로드"
@@ -31,7 +31,7 @@ plans:
     summary: "결제하기 전에 샘플 데이터로 써 볼 수 있어요. 내 앱의 수치를 보려면 구독이나 평생 이용권이 필요해요."
     features:
       - "샘플 앱 5개와 455일치 샘플 데이터가 담긴 데모, 최대 3일간 사용"
-      - "구독하거나 평생 이용권을 구입한 뒤 내 App Store Connect API 키(‘관리’ 역할) 연결"
+      - "구독하거나 평생 이용권을 구입한 뒤 내 App Store Connect API 키(‘관리자’ 역할) 연결"
       - "iPhone(iOS 17 이상)과 Mac(macOS 14 이상)"
   - name: "월간 · 연간"
     price: "월 {P_MONTHLY} · 연 {P_YEARLY}"
@@ -71,7 +71,7 @@ who_for:
 who_not_for:
   - "판매가 생기는 즉시 알림을 받고 싶은 경우(AppMeta Pulse 앱은 알림을 보내지 않음)"
   - "iPad에서 쓰고 싶은 경우(iPhone과 Mac에서만 실행)"
-  - "‘관리’ 역할의 API 키를 만들 수 없는 경우(‘앱 관리’와 ‘개발자’ 역할의 키로는 판매 보고서를 읽을 수 없음)"
+  - "‘관리자’ 역할의 API 키를 만들 수 없는 경우(‘앱 관리’와 ‘개발자’ 역할의 키로는 판매 보고서를 읽을 수 없음)"
   - "스토어 정보, 앱 내 구입, TestFlight를 편집하고 싶은 경우(Lagerland Apps의 Mac 앱 AppMeta로 가능)"
 
 related_journal:
@@ -153,10 +153,10 @@ faq:
     a: "<em>Sales</em>(매출)는 Apple 수수료를 빼기 전에 고객이 낸 총액이에요. <em>Proceeds</em>(수익금)는 Apple 수수료(Small Business Program 15%, 표준 30%)와 Apple이 걷는 부가가치세나 판매세를 뺀, Apple이 개발자에게 지급할 금액이에요. 환전, 원천징수세, 은행 수수료 때문에 통장에 실제로 들어오는 금액은 수익금과 또 다를 수 있어요. AppMeta Pulse 앱에서는 ‘금액 표시’ 설정으로 모든 수치를 수익금 또는 매출 기준으로 바꿔 봐요. 공식 정의는 Apple의 <a href=\"https://developer.apple.com/kr/help/app-store-connect/view-sales-and-trends/view-units-proceeds-sales-and-pre-orders/\" rel=\"noopener\">판매량, 수익금, 매출 도움말</a>을 참고하세요."
 
   - q: "App Store Connect API를 쓰나요, 웹 대시보드를 읽나요?"
-    a: "공식 <a href=\"https://developer.apple.com/documentation/appstoreconnectapi\" rel=\"noopener\" hreflang=\"en\">App Store Connect API</a> (영문)를 써요. App Store Connect의 사용자 및 액세스 > 통합에서 ‘관리’(Admin) 역할의 API 키를 만들고, .p8 개인 키를 다운로드한 다음, 키 파일과 Key ID, Issuer ID를 AppMeta Pulse 앱에 추가해요. 판매 보고서를 읽으려면 공급업체 번호(Vendor Number)도 필요해요. 키는 내 iPhone의 키체인에 저장돼요. 웹 대시보드는 전혀 읽지 않아요. 정확한 엔드포인트, 키에 필요한 역할, 토큰 서명 방식은 <a href=\"/apps/appmeta-pulse/api-access/\" hreflang=\"en\">API 액세스 페이지</a> (영문)에 있어요."
+    a: "공식 <a href=\"https://developer.apple.com/documentation/appstoreconnectapi\" rel=\"noopener\" hreflang=\"en\">App Store Connect API</a> (영문)를 써요. App Store Connect의 사용자 및 액세스 > 통합에서 ‘관리자’(Admin) 역할의 API 키를 만들고, .p8 개인 키를 다운로드한 다음, 키 파일과 Key ID, Issuer ID를 AppMeta Pulse 앱에 추가해요. 판매 보고서를 읽으려면 공급업체 번호(Vendor Number)도 필요해요. 키는 내 iPhone의 키체인에 저장돼요. 웹 대시보드는 전혀 읽지 않아요. 정확한 엔드포인트, 키에 필요한 역할, 토큰 서명 방식은 <a href=\"/apps/appmeta-pulse/api-access/\" hreflang=\"en\">API 액세스 페이지</a> (영문)에 있어요."
 
   - q: "App Store Connect 계정에서 어떤 권한이 필요한가요?"
-    a: "판매 보고서를 읽을 수 있는 ‘관리’(Admin) 역할의 API 키가 필요해요. ‘앱 관리’(App Manager)나 ‘개발자’(Developer) 역할의 키를 쓰면 Apple에서 403 오류가 돌아와요. AppMeta Pulse 앱은 이 키로 판매 및 구독 보고서, 앱 목록, App Store 분석, 고객 리뷰를 읽어요. App Store Connect에 쓰기 작업을 하는 것은 두 가지뿐이에요. 내가 직접 보내거나 고치거나 삭제하는 리뷰 답글, 그리고 Apple이 노출 수 데이터를 준비하기 전에 요구하는 분석 보고서 요청이에요. 가격, 빌드, 메타데이터는 바꿀 수 없어요. 키는 App Store Connect에서 언제든 무효화할 수 있어요. 역할별 엔드포인트는 <a href=\"/apps/appmeta-pulse/api-access/\" hreflang=\"en\">API 액세스 페이지</a> (영문)에 있어요."
+    a: "판매 보고서를 읽을 수 있는 ‘관리자’(Admin) 역할의 API 키가 필요해요. ‘앱 관리’(App Manager)나 ‘개발자’(Developer) 역할의 키를 쓰면 Apple에서 403 오류가 돌아와요. AppMeta Pulse 앱은 이 키로 판매 및 구독 보고서, 앱 목록, App Store 분석, 고객 리뷰를 읽어요. App Store Connect에 쓰기 작업을 하는 것은 두 가지뿐이에요. 내가 직접 보내거나 고치거나 삭제하는 리뷰 답글, 그리고 Apple이 노출 수 데이터를 준비하기 전에 요구하는 분석 보고서 요청이에요. 가격, 빌드, 메타데이터는 바꿀 수 없어요. 키는 App Store Connect에서 언제든 무효화할 수 있어요. 역할별 엔드포인트는 <a href=\"/apps/appmeta-pulse/api-access/\" hreflang=\"en\">API 액세스 페이지</a> (영문)에 있어요."
 
   - q: "데이터는 얼마나 최신인가요? 실시간인가요?"
     a: "실시간은 아니고, Apple이 내놓는 만큼 최신이에요. 하루치 판매 보고서는 다음 날 공개되고, 노출 수 같은 App Store 분석 데이터는 약 이틀 뒤에 들어와요. AppMeta Pulse 앱은 백그라운드에서 약 1시간마다(정확한 시점은 iOS가 정해요), 그리고 앱을 열 때 데이터를 새로 고쳐요. 위젯은 동기화할 때마다 업데이트돼요. Apple이 공개하기 전에 데이터를 먼저 가져올 수는 없어요. 항목별로 최신인지는 ‘대시보드’ 맨 아래에서 확인하세요."
@@ -192,7 +192,7 @@ faq:
     a: "네, 앱을 한국어로 쓸 수 있어요. 영어 외에 독일어, 프랑스어(프랑스, 캐나다), 스페인어(스페인, 멕시코), 이탈리아어, 네덜란드어, 스웨덴어, 포르투갈어(브라질, 포르투갈), 러시아어, 우크라이나어, 튀르키예어, 일본어, 한국어, 중국어(간체, 번체)까지 13개 언어를 지원해요. 위젯과 Siri 문구도 번역돼 있어요. Apple Intelligence의 답글 초안은 영어로 나와요."
 
   - q: "AppMeta Pulse는 누구를 위한 앱인가요?"
-    a: "App Store에서 앱이나 구독을 팔고, 수치와 기록, 리뷰를 iPhone에서 보고 싶은 인디 개발자와 소규모 스튜디오를 위한 앱이에요. ‘관리’(Admin) 역할의 App Store Connect API 키가 필요해요. 앱을 여러 개 팔면서 한 화면에서 보고 싶을 때 가장 쓸모 있어요."
+    a: "App Store에서 앱이나 구독을 팔고, 수치와 기록, 리뷰를 iPhone에서 보고 싶은 인디 개발자와 소규모 스튜디오를 위한 앱이에요. ‘관리자’(Admin) 역할의 App Store Connect API 키가 필요해요. 앱을 여러 개 팔면서 한 화면에서 보고 싶을 때 가장 쓸모 있어요."
 
   - q: "AppMeta Pulse는 데이터를 수집하나요?"
     a: "아니요. 자체 서버도, 분석이나 충돌 보고 SDK도, 광고 식별자도 없어요. App Store Connect 요청은 iPhone에서 Apple로 가고, 앱 아이콘은 Apple의 조회 서비스에서, 환율은 유럽중앙은행에서 받아요. 답글 초안, 감성 분석, 번역은 기기에서 처리해요. iCloud 동기화를 켜면 데이터가 내 iCloud의 비공개 데이터베이스에도 저장되는데, Lagerland Apps는 여기에 접근할 수 없어요."

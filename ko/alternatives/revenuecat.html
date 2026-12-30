@@ -50,7 +50,7 @@ last_updated: 2026-12-30
   "inLanguage": "ko",
   "mainEntity": [
     { "@type": "Question", "name": "RevenueCat 대신 AppMeta Pulse를 써도 되나요?", "acceptedAnswer": { "@type": "Answer", "text": "대시보드로만 쓴다면 그래요. RevenueCat은 SDK, 이용 권한, 페이월, 실험, 외부 서비스 연동, 여러 스토어의 차트를 갖춘 앱 내 구입 백엔드이고, AppMeta Pulse 앱은 Apple 보고서를 읽는 App Store Connect 대시보드예요. 구입 처리를 RevenueCat에 맡기고 있다면 계속 쓰세요. App Store 매출과 구독만 보려고 RevenueCat을 알아보던 중이라면, Pulse 앱은 내 앱에 아무것도 넣지 않고 보여 줘요." } },
-    { "@type": "Question", "name": "AppMeta Pulse를 쓰려면 내 앱에 SDK를 넣어야 하나요?", "acceptedAnswer": { "@type": "Answer", "text": "아니요. App Store Connect에서 직접 만든 ‘관리’ 역할의 키로 App Store Connect API에 접속해 판매 및 추세, 구독, 구독 이벤트 보고서를 읽어요. 내 앱은 바뀌는 것이 없어요. 유료 앱이나 더는 업데이트하지 않는 앱까지 계정에 있는 모든 앱의 수치가 나와요." } },
+    { "@type": "Question", "name": "AppMeta Pulse를 쓰려면 내 앱에 SDK를 넣어야 하나요?", "acceptedAnswer": { "@type": "Answer", "text": "아니요. App Store Connect에서 직접 만든 ‘관리자’ 역할의 키로 App Store Connect API에 접속해 판매 및 추세, 구독, 구독 이벤트 보고서를 읽어요. 내 앱은 바뀌는 것이 없어요. 유료 앱이나 더는 업데이트하지 않는 앱까지 계정에 있는 모든 앱의 수치가 나와요." } },
     { "@type": "Question", "name": "RevenueCat은 SDK 없이도 쓸 수 있나요?", "acceptedAnswer": { "@type": "Answer", "text": "네. RevenueCat 문서에 SDK 없이 연동하는 방법이 나와 있어요. 스토어를 연결하고 App Store 서버 알림을 설정한 다음 새 구입 추적을 켜거나, REST API로 영수증을 보내요. 구입은 받기 시작한 시점부터 추적하고, 그 전의 구입까지 보려면 영수증을 따로 가져와야 해요." } },
     { "@type": "Question", "name": "RevenueCat과 AppMeta Pulse의 매출은 왜 다르게 나오나요?", "acceptedAnswer": { "@type": "Answer", "text": "재는 시점과 기준이 다르기 때문이에요. RevenueCat의 개요는 받은 구입을 바탕으로 스토어 수수료와 세금을 빼기 전 총액을 거의 실시간으로 보여 줘요. AppMeta Pulse 앱은 다음 날 나오는 Apple의 일별 보고서를 읽고, ‘금액 표시’ 설정에 따라 수수료와 세금을 뺀 수익금이나 매출을 보여 줘요. 환율과 환불이 반영되는 시점도 달라요." } },
     { "@type": "Question", "name": "AppMeta Pulse는 Google Play나 Stripe도 지원하나요?", "acceptedAnswer": { "@type": "Answer", "text": "아니요, App Store Connect만 읽어요. Google Play, Stripe, 웹에서도 구독을 판다면 여러 스토어를 한곳에서 보는 RevenueCat이 더 맞아요." } },
@@ -85,7 +85,7 @@ last_updated: 2026-12-30
     </div>
     <div class="card">
       <div class="card-title">설정 방법</div>
-      <div class="card-text"><strong>AppMeta Pulse:</strong> ‘관리’(Admin) 역할의 App Store Connect API 키를 만들고 공급업체 번호를 입력해요. SDK를 넣거나 코드를 고칠 일이 없고, 앱을 새로 출시하지 않아도 돼요.<br><br><strong>RevenueCat:</strong> SDK를 연동해요. SDK 없이 쓰려면 스토어를 연결하고 App Store 서버 알림으로 새 구입 추적을 켜요. RevenueCat 문서에 나온 방법이에요. 설정하기 전의 구입까지 보려면 영수증을 따로 가져와야 해요.<br><br>Pulse 앱은 유료 앱이나 오래된 프로젝트처럼 RevenueCat을 쓴 적 없는 앱의 수치도 보여 줘요.</div>
+      <div class="card-text"><strong>AppMeta Pulse:</strong> ‘관리자’(Admin) 역할의 App Store Connect API 키를 만들고 공급업체 번호를 입력해요. SDK를 넣거나 코드를 고칠 일이 없고, 앱을 새로 출시하지 않아도 돼요.<br><br><strong>RevenueCat:</strong> SDK를 연동해요. SDK 없이 쓰려면 스토어를 연결하고 App Store 서버 알림으로 새 구입 추적을 켜요. RevenueCat 문서에 나온 방법이에요. 설정하기 전의 구입까지 보려면 영수증을 따로 가져와야 해요.<br><br>Pulse 앱은 유료 앱이나 오래된 프로젝트처럼 RevenueCat을 쓴 적 없는 앱의 수치도 보여 줘요.</div>
     </div>
     <div class="card">
       <div class="card-title">보이는 수치</div>
@@ -180,7 +180,7 @@ last_updated: 2026-12-30
   <div class="section-center"><p class="overline">질문</p><h2 class="h2">자주 묻는 질문</h2></div>
   <div class="faq">
     <details class="faq-item" open><summary>RevenueCat 대신 AppMeta Pulse를 써도 되나요?</summary><div class="faq-a">대시보드로만 쓴다면 그래요. RevenueCat은 SDK, 이용 권한, 페이월, 실험, 외부 서비스 연동, 여러 스토어의 차트를 갖춘 앱 내 구입 백엔드이고, AppMeta Pulse 앱은 Apple 보고서를 읽는 App Store Connect 대시보드예요. 구입 처리를 RevenueCat에 맡기고 있다면 계속 쓰세요. App Store 매출과 구독만 보려고 RevenueCat을 알아보던 중이라면, Pulse 앱은 내 앱에 아무것도 넣지 않고 보여 줘요.</div></details>
-    <details class="faq-item"><summary>AppMeta Pulse를 쓰려면 내 앱에 SDK를 넣어야 하나요?</summary><div class="faq-a">아니요. App Store Connect에서 직접 만든 ‘관리’ 역할의 키로 App Store Connect API에 접속해 판매 및 추세, 구독, 구독 이벤트 보고서를 읽어요. 내 앱은 바뀌는 것이 없어요. 유료 앱이나 더는 업데이트하지 않는 앱까지 계정에 있는 모든 앱의 수치가 나와요.</div></details>
+    <details class="faq-item"><summary>AppMeta Pulse를 쓰려면 내 앱에 SDK를 넣어야 하나요?</summary><div class="faq-a">아니요. App Store Connect에서 직접 만든 ‘관리자’ 역할의 키로 App Store Connect API에 접속해 판매 및 추세, 구독, 구독 이벤트 보고서를 읽어요. 내 앱은 바뀌는 것이 없어요. 유료 앱이나 더는 업데이트하지 않는 앱까지 계정에 있는 모든 앱의 수치가 나와요.</div></details>
     <details class="faq-item"><summary>RevenueCat은 SDK 없이도 쓸 수 있나요?</summary><div class="faq-a">네. RevenueCat 문서에 SDK 없이 연동하는 방법이 나와 있어요. 스토어를 연결하고 App Store 서버 알림을 설정한 다음 새 구입 추적을 켜거나, REST API로 영수증을 보내요. 구입은 받기 시작한 시점부터 추적하고, 그 전의 구입까지 보려면 영수증을 따로 가져와야 해요.</div></details>
     <details class="faq-item"><summary>RevenueCat과 AppMeta Pulse의 매출은 왜 다르게 나오나요?</summary><div class="faq-a">재는 시점과 기준이 다르기 때문이에요. RevenueCat의 개요는 받은 구입을 바탕으로 스토어 수수료와 세금을 빼기 전 총액을 거의 실시간으로 보여 줘요. AppMeta Pulse 앱은 다음 날 나오는 Apple의 일별 보고서를 읽고, ‘금액 표시’ 설정에 따라 수수료와 세금을 뺀 수익금이나 매출을 보여 줘요. 환율과 환불이 반영되는 시점도 달라요.</div></details>
     <details class="faq-item"><summary>AppMeta Pulse는 Google Play나 Stripe도 지원하나요?</summary><div class="faq-a">아니요, App Store Connect만 읽어요. Google Play, Stripe, 웹에서도 구독을 판다면 여러 스토어를 한곳에서 보는 RevenueCat이 더 맞아요.</div></details>

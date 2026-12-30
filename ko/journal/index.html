@@ -1,0 +1,161 @@
+---
+layout: default
+ref: /journal/
+permalink: /ko/journal/
+translated_from: 2026-12-27
+title: "블로그"
+quick_answer: "Lagerland Apps 블로그는 생활 속 질문에 글 하나씩 답하고, 근거로 삼은 출처를 밝힙니다. 주제는 헬스, 걷기입니다. 글마다 Lagerland Apps의 앱이 도움이 되는 부분과 하지 못하는 일을 함께 적었습니다. 건강, 반려동물, 법률, 세금 글은 공공기관 자료와 연구를 바탕으로 쓰지만 의사, 수의사, 변호사, 세무사의 조언을 대신하지 않습니다."
+seo:
+  title: "헬스와 걷기 질문에 답하는 블로그"
+  description: "세트간 휴식시간, 분할, 근손실, 하루 걸음 수처럼 자주 묻는 질문에 연구와 공공 자료를 근거로 글 하나씩 답하는 블로그입니다."
+  keywords:
+    - lagerland apps 블로그
+    - 헬스 루틴
+    - 하루 수면시간
+    - 고양이 건강검진
+    - 2027 연휴
+    - 청소 순서
+    - 체스 용어
+last_updated: 2026-12-30
+---
+{%- include t.html -%}
+{%- assign posts = site.pages | where: "lang", "ko" | where: "layout", "journal" | sort: "title" -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Blog",
+  "@id": "{{ site.url }}/ko/journal/#blog",
+  "url": "{{ site.url }}/ko/journal/",
+  "name": "Lagerland Apps 블로그",
+  "description": {{ page.seo.description | jsonify }},
+  "inLanguage": "ko",
+  "publisher": { "@id": "{{ site.url }}/#organization" },
+  "isPartOf": { "@id": "{{ site.url }}/ko/#website" },
+  "blogPost": [
+    {%- for _p in posts -%}{%- assign post = _p -%}
+    {%- assign _img = '/assets/og/default.png' -%}
+    {%- if post.mentioned_apps and post.mentioned_apps.size > 0 -%}{%- assign _img = '/assets/og/ko/' | append: post.mentioned_apps[0] | append: '.png' -%}{%- endif %}
+    {
+      "@type": "BlogPosting",
+      "url": "{{ site.url }}{{ post.url }}",
+      "headline": {{ post.title | jsonify }},
+      "inLanguage": "ko",
+      "datePublished": "{{ post.date | date: '%Y-%m-%d' }}",
+      "dateModified": "{{ post.last_updated | default: post.date | date: '%Y-%m-%d' }}",
+      "image": "{{ site.url }}{{ _img }}",
+      "author": { "@id": "{{ site.url }}/#organization" }
+    }{%- unless forloop.last -%},{%- endunless -%}
+    {%- endfor %}
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "한국어 블로그 글",
+  "numberOfItems": {{ posts.size }},
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "url": "{{ site.url }}/ko/journal/how-long-to-rest-between-sets/", "name": "세트 간 휴식시간은 몇 분? 종목과 목표별 연구 정리" },
+    { "@type": "ListItem", "position": 2, "url": "{{ site.url }}/ko/journal/choosing-a-strength-program-you-will-finish/", "name": "헬스 분할 고르는 법: 무분할, 2분할, 3분할, 5/3/1" },
+    { "@type": "ListItem", "position": 3, "url": "{{ site.url }}/ko/journal/when-to-deload/", "name": "디로딩 뜻과 주기: 신호, 방법, 연구 근거까지" },
+    { "@type": "ListItem", "position": 4, "url": "{{ site.url }}/ko/journal/rpe-and-rir-explained/", "name": "RPE 뜻과 RIR 뜻: 헬스에서 RPE 8과 10 읽는 법" },
+    { "@type": "ListItem", "position": 5, "url": "{{ site.url }}/ko/journal/how-to-estimate-your-one-rep-max/", "name": "1RM 계산기 공식 7가지: 벤치프레스와 스쿼트 최대 중량" },
+    { "@type": "ListItem", "position": 6, "url": "{{ site.url }}/ko/journal/how-many-steps-a-day-to-aim-for/", "name": "하루 걷기 권장량: 몇 보를 걸어야 건강에 좋을까" },
+    { "@type": "ListItem", "position": 7, "url": "{{ site.url }}/ko/journal/10000-steps-distance-and-time/", "name": "만보 시간과 거리: 1만 보는 몇 km, 몇 분일까" },
+    { "@type": "ListItem", "position": 8, "url": "{{ site.url }}/ko/journal/big-three-lifts/", "name": "3대 500 뜻과 비율, 3대 측정 순서와 계산법" },
+    { "@type": "ListItem", "position": 9, "url": "{{ site.url }}/ko/journal/progressive-overload/", "name": "점진적 과부하 뜻과 방법: 더블 프로그레션 예시" },
+    { "@type": "ListItem", "position": 10, "url": "{{ site.url }}/ko/journal/full-body-workout-routine/", "name": "무분할 루틴 짜는 법: 주 3회 예시와 운동 순서" },
+    { "@type": "ListItem", "position": 11, "url": "{{ site.url }}/ko/journal/beginner-gym-routine/", "name": "헬스 초보 루틴: 머신과 덤벨로 짠 A·B 8주 계획" },
+    { "@type": "ListItem", "position": 12, "url": "{{ site.url }}/ko/journal/sets-per-muscle-per-week/", "name": "헬스 세트수는 주당 몇 세트? 부위별 기준" },
+    { "@type": "ListItem", "position": 13, "url": "{{ site.url }}/ko/journal/reps-for-muscle-growth/", "name": "근비대는 몇 회가 좋을까? 중량과 스트렝스 차이" },
+    { "@type": "ListItem", "position": 14, "url": "{{ site.url }}/ko/journal/training-with-sore-muscles/", "name": "근육통 있을 때 운동, 해도 되는 날과 쉬어야 하는 날" },
+    { "@type": "ListItem", "position": 15, "url": "{{ site.url }}/ko/journal/muscle-recovery-time/", "name": "근육 회복 시간은 48시간일까? 연구로 본 답" },
+    { "@type": "ListItem", "position": 16, "url": "{{ site.url }}/ko/journal/cardio-before-or-after-weights/", "name": "무산소 유산소 순서, 목표에 따라 정하기" },
+    { "@type": "ListItem", "position": 17, "url": "{{ site.url }}/ko/journal/muscle-loss-after-a-break/", "name": "근손실 기간: 운동을 쉬면 언제부터 근육이 빠지나" }
+  ]
+}
+</script>
+
+<section class="hero hero--home">
+  <div class="hero-left reveal">
+    <h1 class="h1">생활 속 궁금증,<br><span class="gradient-text">출처와 함께 답합니다</span></h1>
+    <p class="lead">글 하나에 질문 하나씩 다룹니다. 숫자와 규정에는 출처를 달고, Lagerland Apps의 앱이 도움이 되는 부분과 하지 못하는 일을 함께 적습니다.</p>
+  </div>
+</section>
+
+{% include quick-answer.html %}
+
+<section class="section reveal" id="theme-1">
+  <h2 class="h2">헬스와 걷기</h2>
+  <div class="grid grid-2 stagger">
+    <a class="card card-app" href="/ko/journal/how-long-to-rest-between-sets/">
+      <div class="card-title">세트 간 휴식시간은 몇 분? 종목과 목표별 연구 정리</div>
+      <div class="card-text">무거운 복합 운동은 2~3분, 고립 운동과 머신은 60~90초가 기준입니다. 목표별 표와 운동 시간을 줄이는 방법도 있습니다.</div>
+    </a>
+    <a class="card card-app" href="/ko/journal/choosing-a-strength-program-you-will-finish/">
+      <div class="card-title">헬스 분할 고르는 법: 무분할, 2분할, 3분할, 5/3/1</div>
+      <div class="card-text">무분할, 2분할, 3분할, 5/3/1을 주당 일수와 증량 방식, 중간에 그만두게 되는 이유로 비교했습니다.</div>
+    </a>
+    <a class="card card-app" href="/ko/journal/when-to-deload/">
+      <div class="card-title">디로딩 뜻과 주기: 신호, 방법, 연구 근거까지</div>
+      <div class="card-text">디로딩이 필요한 신호와 주기, 세트와 중량을 줄이는 방법, 완전 휴식과의 차이를 연구 결과와 함께 다룹니다.</div>
+    </a>
+    <a class="card card-app" href="/ko/journal/rpe-and-rir-explained/">
+      <div class="card-title">RPE 뜻과 RIR 뜻: 헬스에서 RPE 8과 10 읽는 법</div>
+      <div class="card-text">RPE와 RIR 환산표, 남은 횟수 예측의 정확도, 솔직하게 점수 매기는 법을 담았습니다.</div>
+    </a>
+    <a class="card card-app" href="/ko/journal/how-to-estimate-your-one-rep-max/">
+      <div class="card-title">1RM 계산기 공식 7가지: 벤치프레스와 스쿼트 최대 중량</div>
+      <div class="card-text">1RM을 추정하는 공식 7가지와 작업 중량을 정하는 퍼센트 표, 직접 측정해도 되는 때를 알려 줍니다.</div>
+    </a>
+    <a class="card card-app" href="/ko/journal/how-many-steps-a-day-to-aim-for/">
+      <div class="card-title">하루 걷기 권장량: 몇 보를 걸어야 건강에 좋을까</div>
+      <div class="card-text">대규모 연구 네 편과 국내 지침, 한국인 평균 걸음 수로 하루 목표를 정하는 방법입니다.</div>
+    </a>
+    <a class="card card-app" href="/ko/journal/10000-steps-distance-and-time/">
+      <div class="card-title">만보 시간과 거리: 1만 보는 몇 km, 몇 분일까</div>
+      <div class="card-text">키 170cm인 사람에게 1만 보는 약 6.8~7.7km입니다. 걸리는 시간과 칼로리도 키와 체중별 표로 계산했습니다.</div>
+    </a>
+    <a class="card card-app" href="/ko/journal/big-three-lifts/">
+      <div class="card-title">3대 500 뜻과 비율, 3대 측정 순서와 계산법</div>
+      <div class="card-text">3대 500이 체중의 몇 배인지, 종목별 비율은 어떤지 따져 보고 내 3대 합계를 계산합니다.</div>
+    </a>
+    <a class="card card-app" href="/ko/journal/progressive-overload/">
+      <div class="card-title">점진적 과부하 뜻과 방법: 더블 프로그레션 예시</div>
+      <div class="card-text">중량, 횟수, 세트 가운데 무엇을 언제 늘릴지 벤치프레스 8주 예시로 보여 줍니다.</div>
+    </a>
+    <a class="card card-app" href="/ko/journal/full-body-workout-routine/">
+      <div class="card-title">무분할 루틴 짜는 법: 주 3회 예시와 운동 순서</div>
+      <div class="card-text">A와 B를 번갈아 하는 주 3회 예시와 운동 순서를 안내하고, 분할 루틴과 비교한 연구 결과를 싣습니다.</div>
+    </a>
+    <a class="card card-app" href="/ko/journal/beginner-gym-routine/">
+      <div class="card-title">헬스 초보 루틴: 머신과 덤벨로 짠 A·B 8주 계획</div>
+      <div class="card-text">하루 이상 띄워 주 2~3회 번갈아 하는 계획입니다. 중량을 고르는 법과 올리는 시점을 알려 줍니다.</div>
+    </a>
+    <a class="card card-app" href="/ko/journal/sets-per-muscle-per-week/">
+      <div class="card-title">헬스 세트수는 주당 몇 세트? 부위별 기준</div>
+      <div class="card-text">근비대가 목표라면 부위당 주 10세트 이상이 기준입니다. 18~20세트를 넘을 때의 효과와 하루 배분, 세트 세는 법을 설명합니다.</div>
+    </a>
+    <a class="card card-app" href="/ko/journal/reps-for-muscle-growth/">
+      <div class="card-title">근비대는 몇 회가 좋을까? 중량과 스트렝스 차이</div>
+      <div class="card-text">근비대에 효율적인 횟수와 중량, 스트렝스 훈련과의 차이를 연구 결과로 비교합니다.</div>
+    </a>
+    <a class="card card-app" href="/ko/journal/training-with-sore-muscles/">
+      <div class="card-title">근육통 있을 때 운동, 해도 되는 날과 쉬어야 하는 날</div>
+      <div class="card-text">가벼운 근육통이라면 운동해도 됩니다. 바로 멈추고 병원에 가야 하는 신호는 따로 있습니다.</div>
+    </a>
+    <a class="card card-app" href="/ko/journal/muscle-recovery-time/">
+      <div class="card-title">근육 회복 시간은 48시간일까? 연구로 본 답</div>
+      <div class="card-text">48~72시간 규칙이 어디까지 맞는지, 상체와 하체, 실패 지점, 초과회복으로 나눠 봤습니다.</div>
+    </a>
+    <a class="card card-app" href="/ko/journal/cardio-before-or-after-weights/">
+      <div class="card-title">무산소 유산소 순서, 목표에 따라 정하기</div>
+      <div class="card-text">근력이 목표라면 웨이트를 먼저 하고, 근비대나 체지방이 목표라면 편한 순서로 해도 됩니다.</div>
+    </a>
+    <a class="card card-app" href="/ko/journal/muscle-loss-after-a-break/">
+      <div class="card-title">근손실 기간: 운동을 쉬면 언제부터 근육이 빠지나</div>
+      <div class="card-text">쉰 기간별로 무엇이 줄고, 다시 시작하면 얼마나 빨리 돌아오는지 표로 비교했습니다.</div>
+    </a>
+  </div>
+</section>
