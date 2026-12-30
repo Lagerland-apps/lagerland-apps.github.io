@@ -3,7 +3,7 @@ layout: journal
 slug: webp-to-jpg
 permalink: /ja/journal/webp-to-jpg/
 local_only: true
-last_updated: 2026-12-24
+last_updated: 2026-12-30
 date: 2026-12-24
 title: "WebPをJPGに変換する方法：Macでの一括変換とiPhoneの手順"
 seo:
@@ -17,7 +17,7 @@ seo:
     - webp png 変換
     - webp mac プレビュー
 lede: "Webで保存した画像がWebPで、使いたいアプリや入稿フォームに読み込めないことがあります。Macなら最初から入っている「プレビュー」とFinderで、変換サイトに画像を渡さずにJPGにできます。"
-quick_answer: "WebPをJPGに変換するには、Macの「プレビュー」で画像を開き、「ファイル」＞「書き出す」でJPEGを選びます。複数の画像も、1つのウインドウで開いてサイドバーで選べば一度に変換できます。iPhoneでは、iOS 26以降の「プレビュー」で開いた画像をJPEGに書き出せます。透明な部分はJPGでは残りません。"
+quick_answer: "WebPをJPGに変換するには、Macの「プレビュー」で画像を開き、「ファイル」＞「書き出す」でJPEGを選びます。複数の画像も、1つのウインドウで開いてサイドバーで選べば一度に変換できます。iPhoneでは、「ファイル」アプリに保存したWebPを長押しし、「クイックアクション」＞「画像を変換」でJPEGを選びます。透明な部分はJPGでは残りません。"
 excerpt: "MacとiPhoneでWebPをJPGに変換する手順と、一括変換のやり方、PNGとの使い分けです。"
 faq:
   - q: "WebPとは何ですか？"
@@ -30,7 +30,7 @@ faq:
     a: "JPGは透明に対応していないので残りません。透明のまま使うなら、書き出すときにPNGを選びます。"
 mentioned_apps:
   - mediakit
-read_time: "約4分で読めます"
+read_time: "約5分で読めます"
 ---
 MacでWebPをJPGに変換するなら、「プレビュー」で開いて書き出すのが早道です。複数枚の一括変換もこれでできます。画像はMacの中で変換されるので、変換サイトにアップロードしなくて済みます。
 
@@ -55,14 +55,15 @@ Finderで画像をまとめて選び、「ファイル」＞「このアプリ�
 
 ## iPhoneでWebPをJPGに変換する
 
-iOS 26以降の「プレビュー」は、開いた画像をJPEGやPNGに[書き出せます](https://support.apple.com/ja-jp/guide/iphone/iph61c20afe1/ios)。
+iPhoneでは、「ファイル」アプリの「画像を変換」を使います（iOS 27.3で確認）。
 
-1. 「ファイル」に保存したWebPを「プレビュー」で開きます。
-2. ファイル名の横のアクションメニューボタンをタップし、「書き出す」を選びます。
-3. 「JPEG」を選び、完了ボタンをタップします。
-4. 保存場所を選んで「保存」をタップします。
+1. WebPが写真アプリにある場合は、共有ボタンをタップして「“ファイル”に保存」を選び、保存先を決めて「保存」をタップします。
+2. 「ファイル」アプリでWebPを長押しし、「クイックアクション」＞「画像を変換」をタップします。
+3. 「JPEG」をタップし、画像のサイズを選びます。元のサイズなら、縦横のピクセル数は変わりません。
 
-WebPが開けない場合は、Macに移して変換するか、画像の変換アプリを使います。
+同じ場所に拡張子が.jpegの画像ができ、元のWebPも残ります。iPhoneの「プレビュー」は、iOS 27.3の時点ではWebPを開けないため、この変換には使えません。
+
+「画像を変換」が表示されない場合は、Macに移して変換するか、画像の変換アプリを使います。
 
 ## WindowsでWebPを開くには
 
@@ -102,14 +103,13 @@ WebPは、Webページを速く表示するためにGoogleが開発した画像�
 
 ## 出典
 
-2026年12月24日に確認。
+2026年12月24日に確認。iPhoneの手順は2026年12月30日にiOS 27.3で確認。
 
 - [Macの「プレビュー」で画像のファイルタイプを変換する（Apple）](https://support.apple.com/ja-jp/guide/preview/prvw1012/mac)
 - [Macで「プレビュー」の1つのウインドウに複数のファイルを表示する（Apple）](https://support.apple.com/ja-jp/guide/preview/prvw1085/mac)
 - [Macの「プレビュー」でPDFおよび画像を開く（Apple）](https://support.apple.com/ja-jp/guide/preview/prvw81f73d4e/mac)
 - [MacのFinderでクイックアクションを実行する（Apple）](https://support.apple.com/ja-jp/guide/mac-help/mchl97ff9142/mac)
 - [Macの「ショートカット」の変換アクションについて（Apple）](https://support.apple.com/ja-jp/guide/shortcuts-mac/apd1d9413cfb/mac)
-- [iPhoneの「プレビュー」でPDFや画像を書き出す/圧縮する（Apple）](https://support.apple.com/ja-jp/guide/iphone/iph61c20afe1/ios)
 - [Windowsでフォトビューアーを使って写真を表示する（Microsoft）](https://support.microsoft.com/ja-jp/windows/apps/photos/view-photos-with-photo-viewer)
 - [An image format for the Web（Google）](https://developers.google.com/speed/webp?hl=en){: hreflang="en"}（英語）
 - [よくある質問（WebP、Google）](https://developers.google.com/speed/webp/faq?hl=ja)
