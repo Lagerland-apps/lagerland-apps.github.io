@@ -13,7 +13,7 @@ Pages are written from the ENGLISH pages, never from another translation.
 | Tier 1 pages | written (Sonnet, one writer per app page) and reviewed by separate agents on another model 2026-12-29/30, no native review yet: home, apps hub, 26 app pages (Goful unlisted), 26 support pages, 26 privacy policies + Clippet terms, about, support hub, transparency (+ `_data/i18n_transparency/ko.yml`), llms.txt, llms-full.txt, 26 OG cards. Home, hub, about and every app page had a blind back-translation check |
 | Tier 2 pages | written (Sonnet, one writer per page) and reviewed by nine separate agents on another model 2026-12-30, no native review yet: 6 guides, 6 local-only guides (iphone-screen-time-limits, shift-calendar-apps, iphone-countdown-widget, one-time-purchase-iphone-apps, bill-splitting-apps, iphone-measure-apps), 5 audience pages (for/indie-ios-developers included, as in Japanese), both hubs, 17 llms.txt lines. Tier 2 complete |
 | Tier 3 pages | written (Sonnet, two to four pages per writer) and reviewed by separate agents on another model 2026-12-30, no native review yet: hub and 143 comparisons in batches 1 to 4 (11, 30, 36, 66), incl. 76 Korea-only: duolingo-chess, chess-online-dobest, age-of-history, civilization-6, stresswatch, sleep-cycle, pillow, sleep-routine, condi, ringconn, gyodaewang, myduty, today-duty, gyodae-dalryeok, supershift, planfit, fleek, burnfit, gymwork, nike-training-club, freeletics, jamgeul-sigan, turning, lockchest, appblock, yeolpumta, focusflight, todomate, todoist, ticktick, structured, microsoft-to-do, google-tasks, apple-reminders, things-3, tiimo, routinery, my-routine, focus-to-do, thedaybefore, dday-count, daybox, mycle, barabom, intopet, video-compressor, ilovepdf, smallpdf, alpdf, bandizip-mac, the-unarchiver, keka, clipy, copyclip, alfred, naver-smartboard, aloha-browser, firefox-focus, duckduckgo, naver-whale, banksalad, whatssub, pyeonhan-gagyebu, weple, travipocket, toss-split, iphone-measure-app, camtoplan, ohouse-3d, magicplan, block-blast, logic-square, brain-test, lumosity, peak, smpro. Tier 3 complete; what was left out and why: see the research file |
-| Tier 4 pages | written (Sonnet, two to four posts per writer) and reviewed by separate agents on another model, 2026-12-30, no native review yet: journal hub and 140 posts in batches 1 to 9 (17, 18, 12, 15, 17, 15, 10, 19, 17), 124 of them Korea-only. More batches follow |
+| Tier 4 pages | written (Sonnet, two to four posts per writer) and reviewed by separate agents on another model, 2026-12-30, no native review yet: journal hub and 168 posts in batches 1 to 10 (17, 18, 12, 15, 17, 15, 10, 19, 17, 28), 147 of them Korea-only. More batches follow |
 | Live | yes, `live: true` since 2026-12-30 (Tier 1; 81 indexable URLs, 100 with Tier 2, 244 with Tier 3 batches 1 to 4, Goful's 3 pages unlisted) |
 | Native review | none (NATIVE REVIEWER: none). Every page is logged as "no native review yet" |
 
@@ -517,6 +517,34 @@ Queries that moved to a post: `무분할 루틴` (LiftLog page), `쇼기 룰` (S
 | journal/how-to-stop-procrastinating* | Taskful Day | `미루는 습관` | `미루는 습관 고치는 법`, `미루는 습관 극복하기`, `미루는 습관 adhd` |
 | journal/how-to-plan-your-day* | Taskful Day | `하루 계획표` | `하루 계획표 짜기`, `하루 계획표 만들기`, `하루 계획표 양식` |
 | journal/mandalart* | Taskful Day | `만다라트` | `만다라트 계획표`, `만다라트 뜻`, `만다라트 작성법` |
+| journal/compress-a-video-for-email | MediaKit | `메일 첨부 용량` | `네이버 메일 첨부 용량`, `구글 메일 첨부 용량`, `아웃룩 메일 첨부 용량` |
+| journal/compress-video-without-losing-quality* | MediaKit | `동영상 압축` | `동영상 압축 방법`, `동영상 압축 용량 줄이기`, `화질 저하 없이 동영상 용량 줄이기` |
+| journal/iphone-video-file-size* | MediaKit | `아이폰 동영상 용량` | `아이폰 동영상 용량 줄이기`, `아이폰 동영상 용량 확인`, `아이폰 동영상 용량 압축` |
+| journal/heic-to-jpg-on-iphone* | MediaKit | `아이폰 heic` | `아이폰 heic jpg 변환`, `아이폰 heic jpg 설정`, `아이폰 heic 끄기` |
+| journal/mov-to-mp4* | MediaKit | `mov mp4 변환` | `mov mp4 변환 맥북`, `mov mp4 변환 아이폰`, `mov mp4 변환 무료` |
+| journal/mkv-to-mp4* | MediaKit | `mkv mp4 변환` | `mkv mp4 변환 무료`, `mkv mp4 변환 자막`, `mkv mp4 변환 프로그램` |
+| journal/webp-to-jpg* | MediaKit | `webp jpg 변환` | `webp jpg 변환 방법`, `webp jpg 일괄 변환`, `webp 파일 jpg 변환` |
+| journal/h264-or-h265* | MediaKit | `hevc 코덱` | `h264 h265 차이`, `h264 h265 화질 차이`, `h265 코덱` |
+| journal/extract-audio-from-video* | MediaKit | `동영상 음성 추출` | `동영상 음성 추출 무료`, `동영상 음성 추출 방법`, `동영상 음성 추출 아이폰` |
+| journal/merge-pdfs-on-iphone-and-mac* | MediaKit | `pdf 파일 합치기` | `pdf 파일 합치기 방법`, `pdf 파일 합치기 무료`, `아이폰 pdf 합치기` |
+| journal/split-pdf* | MediaKit | `pdf 나누기` | `pdf 나누기 방법`, `pdf 나누기 무료`, `pdf 분할` |
+| journal/compress-pdf* | MediaKit | `pdf 용량 줄이기` | `pdf 용량 줄이기 방법`, `pdf 용량 줄이기 무료`, `pdf 용량 줄이기 맥` |
+| journal/pdf-password* | MediaKit | `pdf 비밀번호 설정` | `pdf 비밀번호 설정 방법`, `pdf 비밀번호 설정 해제`, `pdf 비밀번호 설정 무료` |
+| journal/photos-to-pdf* | MediaKit | `사진 pdf 변환` | `사진 pdf 변환 방법`, `사진 pdf 변환 무료`, `아이폰 사진 pdf 변환` |
+| journal/compress-images* | MediaKit | `이미지 용량 줄이기` | `이미지 용량 줄이기 아이폰`, `이미지 용량 줄이기 무료`, `이미지 용량 줄이기 50kb` |
+| journal/resize-images* | MediaKit | `사진 크기 조절` | `사진 크기 조절 cm`, `사진 크기 조절 픽셀`, `사진 크기 조절 mm` |
+| journal/remove-photo-metadata* | MediaKit | `사진 위치정보` | `사진 위치정보 삭제`, `사진 위치정보 끄기`, `사진 위치정보 확인` |
+| journal/garbled-korean-file-names* | MediaKit | `맥 자소분리` | `맥 한글 자소분리 해결법`, `맥 자소분리 프로그램`, `맥 윈도우 한글 자소분리` |
+| journal/open-rar-files* | MediaKit | `rar 압축풀기` | `rar 압축풀기 mac`, `rar 압축풀기 맥북`, `rar 압축풀기 모바일` |
+| journal/iphone-clipboard-history | Clippet | `아이폰 클립보드` | `아이폰 클립보드 보는법`, `아이폰 클립보드 내역 보기`, `아이폰 클립보드 히스토리` |
+| journal/mac-clipboard-history | Clippet | `맥북 클립보드` | `맥북 클립보드 보는법`, `맥북 클립보드 히스토리`, `맥북 클립보드 확인` |
+| journal/iphone-paste-permission* | Clippet | `아이폰 붙여넣기` | `아이폰 붙여넣기 허용`, `아이폰 붙여넣기 허용 끄기`, `아이폰 붙여넣기 안됨` |
+| journal/paste-without-formatting* | Clippet | `서식 없이 붙여넣기` | `서식 없이 붙여넣기 단축키`, `서식 없이 붙여넣기 맥`, `맥북 서식 없이 붙여넣기` |
+| journal/mac-screenshots* | Clippet | `맥북 캡쳐` | `맥북 캡쳐 단축키`, `맥북 캡쳐 저장위치`, `맥북 캡쳐 클립보드` |
+| journal/iphone-text-replacement* | Clippet | `아이폰 텍스트 대치` | `아이폰 텍스트 대치 모음`, `아이폰 텍스트 대치 안됨`, `아이폰 텍스트 대치 하는 법` |
+| journal/fullscreen-web-video-on-iphone | OneHander | `유튜브 pip 안됨` | `아이폰 유튜브 pip 안됨`, `유튜브 pip 안됨 아이폰`, `유튜브 pip 모드 안됨` |
+| journal/left-handed-iphone-settings | OneHander | `아이폰 왼손` | `아이폰 왼손잡이`, `아이폰 왼손잡이 설정`, `아이폰 왼손 모드` |
+| journal/one-handed-iphone* | OneHander | `아이폰 한손 모드` | `아이폰 한손 모드 끄기`, `아이폰 한손 모드 하는 법`, `아이폰 한손 모드 사용법` |
 
 ## Content that needs care in Korea
 

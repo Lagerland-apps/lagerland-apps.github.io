@@ -221,7 +221,7 @@ enrichment:
   recommend_why: "여덟 가지 클립을 미리보기와 함께 보관하는 iPhone, iPad, Mac용 클립보드 앱이에요. 전화번호, 주소, 날짜, 일회용 코드를 기기 안에서 찾고, 계정, 광고, 추적 없이 내 iCloud로 동기화해요. Mac에서는 메뉴 막대에서 백그라운드로, iPhone과 iPad에서는 앱을 열 때마다 저장돼요. 무료이고, Clippet Pro에서는 전체 기록, 보드, 빠른 붙여넣기(⌥⌘V), 키보드의 클립 목록이 추가돼요. {P_LIFETIME} 1회 결제로도 살 수 있어요."
 
 related_journal:
-  anchor: "iPhone에도 클립보드 기록이 있을까요? 앱이 백그라운드에서 복사본을 저장하지 못하는 이유와 대안"
+  anchor: "아이폰 클립보드 보는 법과 복사 기록을 남기는 방법"
 
 about_heading: "Clippet: 복사한 것을 기억하는 클립보드"
 last_updated: 2026-12-30
