@@ -620,7 +620,15 @@ layout: default
     <a class="card card-journal" href="{{ rj_url }}"{% if rj_en %} hreflang="en"{% endif %}>
       <h3 class="card-journal-title">{{ page.related_journal.anchor | default: rj_title }}{% if rj_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</h3>
       {%- if rj_lede and rj_en == false -%}
-        <p class="card-text" style="margin-top:var(--s-2);">{{ rj_lede | strip_html | truncate: 220 }}</p>
+        {%- comment -%} a cut in the middle of a {P_...} price token would show the raw token: drop the cut-off piece {%- endcomment -%}
+        {%- assign rj_text = rj_lede | strip_html | truncate: 220 -%}
+        {%- assign rj_tail = rj_text | split: "{" | last -%}
+        {%- if rj_text contains "{" -%}{%- unless rj_tail contains "}" -%}
+          {%- assign rj_cut = "{" | append: rj_tail -%}
+          {%- assign rj_comma = ", " | append: rj_cut -%}
+          {%- assign rj_text = rj_text | replace: rj_comma, "" | replace: rj_cut, "" | strip | append: "..." -%}
+        {%- endunless -%}{%- endif -%}
+        <p class="card-text" style="margin-top:var(--s-2);">{{ rj_text }}</p>
       {%- endif -%}
       <span class="card-journal-cta" style="margin-top:var(--s-3);">{{ t.read_post }}</span>
     </a>
