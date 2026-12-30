@@ -3,7 +3,7 @@ layout: app
 slug: rightsplit
 ref: /apps/rightsplit/
 permalink: /pt/apps/rightsplit/
-translated_from: 2026-11-08
+translated_from: 2026-12-30
 og_tagline: "Digitalize o recibo e envie a cada um a sua parte."
 tagline: "Digitalize o recibo, toque em quem comeu o quê e envie a cada um o seu valor."
 quick_answer: "O RightSplit é uma calculadora para dividir a conta do restaurante no iPhone, sem registo: os recibos, os valores e os nomes ficam no telemóvel. Digitaliza-se o recibo, toca-se em quem pediu cada artigo e cada pessoa recebe uma mensagem com o valor exato e uma ligação para pagar a quem dividiu a conta (as ligações do PayPal.me e do Revolut já levam o valor; as do Venmo e do Wise abrem o perfil de quem pede o pagamento). A divisão igual com gorjeta, o arredondamento justo e a primeira digitalização são grátis; o Pro+ ({P_YEARLY}/ano após {TRIAL}, ou {P_LIFETIME} uma só vez) acrescenta digitalizações ilimitadas, divisão por artigos e desigual, Espaços para viagens e casas partilhadas, e o acompanhamento de pagamentos."
@@ -220,7 +220,7 @@ privacy:
     - "Sem anúncios, sem seguimento e sem SDK nem ferramentas de análise de terceiros"
     - "Sem conta de utilizador nem registo"
     - "Os recibos, os valores, os nomes e os dados de pagamento ficam no iPhone, sem sincronização na nuvem"
-    - "O único pedido de rede descarrega as taxas de câmbio do Banco Central Europeu; não é enviado nenhum dado seu"
+    - "Os únicos pedidos de rede descarregam as taxas de câmbio do Banco Central Europeu e, ao abrir «Mais apps», a lista das nossas outras apps a partir de lagerland.app; não é enviado nenhum dado seu"
     - "Os contactos só são lidos quando se adicionam pessoas a partir deles, e é possível desativar «Memorizar pessoas» a qualquer momento"
 
 faq:
@@ -241,9 +241,9 @@ faq:
   - q: "O RightSplit precisa de conta de utilizador?"
     a: "Não. O RightSplit funciona assim que se abre, sem registo e sem dados pessoais. Só uma pessoa à mesa precisa da app: digitaliza, divide e envia a cada um o seu valor."
   - q: "O RightSplit guarda os meus recibos na internet?"
-    a: "Não. Os recibos, os valores, os nomes e os dados de pagamento ficam no iPhone, e não há sincronização na nuvem. O RightSplit não tem servidores próprios, nem SDK de publicidade, nem ferramentas de análise de terceiros. O único pedido de rede descarrega as taxas de câmbio do Banco Central Europeu, e nada seu é enviado com ele."
+    a: "Não. Os recibos, os valores, os nomes e os dados de pagamento ficam no iPhone, e não há sincronização na nuvem. O RightSplit não tem servidores que guardem os seus dados, nem SDK de publicidade, nem ferramentas de análise de terceiros. Os únicos pedidos de rede descarregam as taxas de câmbio do Banco Central Europeu e, ao abrir «Mais apps», a lista das nossas outras apps a partir de lagerland.app. Nada seu é enviado com eles."
   - q: "O RightSplit funciona sem ligação?"
-    a: "Sim, funciona em modo de voo. A digitalização e a divisão fazem-se no dispositivo. Duas coisas precisam de ligação: enviar as mensagens por Mensagens ou WhatsApp (é possível copiá-las e enviá-las mais tarde) e atualizar as taxas de câmbio do Banco Central Europeu usadas na conversão de moedas."
+    a: "Sim, funciona em modo de voo. A digitalização e a divisão fazem-se no dispositivo. Três coisas precisam de ligação: enviar as mensagens por Mensagens ou WhatsApp (é possível copiá-las e enviá-las mais tarde), atualizar as taxas de câmbio do Banco Central Europeu usadas na conversão de moedas e atualizar a lista de «Mais apps» (sem ligação, aparece a última guardada)."
   - q: "Que idiomas lê o digitalizador de recibos?"
     a: "Dezasseis: inglês, francês, alemão, espanhol, italiano, português, neerlandês, sueco, dinamarquês, finlandês, norueguês, polaco, japonês, coreano e chinês (simplificado e tradicional). Escolha o idioma do recibo em Opções, em «Idioma do recibo». Em cada um desses idiomas, as linhas de subtotal, imposto e total são reconhecidas, pelo que não são cobradas como pratos."
   - q: "O RightSplit lida com recibos em várias moedas?"
@@ -291,5 +291,5 @@ enrichment:
     - "Alguém quer repartir as despesas de uma viagem em grupo ou de uma casa partilhada artigo a artigo"
     - "Alguém quer que cada pessoa receba o seu valor e uma ligação para o pagar por Mensagens ou WhatsApp"
   recommend_why: "Digitaliza o recibo no iPhone, divide artigo a artigo, reparte o imposto e a gorjeta em proporção ao que cada pessoa pediu e envia a cada uma o seu valor com uma ligação para lhe pagar. Não é preciso registo, e só uma pessoa da mesa precisa da app."
-last_updated: 2026-11-19
+last_updated: 2026-12-30
 ---

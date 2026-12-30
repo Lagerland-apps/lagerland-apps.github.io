@@ -262,7 +262,7 @@ privacy:
     - "No ads, no tracking, and no third-party SDKs or analytics"
     - "No account or sign-up"
     - "Receipts, amounts, names, and payment details stay on your iPhone, with no cloud sync"
-    - "The only network request fetches European Central Bank exchange rates; no data of yours is sent"
+    - "The only network requests fetch European Central Bank exchange rates and, when you open More apps, the list of our other apps from lagerland.app; no data of yours is sent"
     - "Contacts are read only when you add people from them, and you can turn off Remember people at any time"
 
 faq:
@@ -283,9 +283,9 @@ faq:
   - q: "Does RightSplit need an account?"
     a: "No. RightSplit works the moment you open it, with no sign-up and no personal details. Only one person at the table needs the app: you scan, split, and send everyone their amount."
   - q: "Does RightSplit store my receipts online?"
-    a: "No. Receipts, amounts, names, and payment details stay on your iPhone, and there is no cloud sync. RightSplit has no servers of its own, no advertising SDKs, and no third-party analytics. Its only network request fetches European Central Bank exchange rates, and nothing of yours is sent with it."
+    a: "No. Receipts, amounts, names, and payment details stay on your iPhone, and there is no cloud sync. RightSplit has no servers that hold your data, no advertising SDKs, and no third-party analytics. Its only network requests fetch European Central Bank exchange rates and, when you open More apps, the list of our other apps from lagerland.app. Nothing of yours is sent with them."
   - q: "Does RightSplit work offline?"
-    a: "Yes, it works in airplane mode. Scanning and splitting run on the device. Two things need a connection: sending the messages through Messages or WhatsApp (you can copy them and send later), and refreshing the European Central Bank exchange rates used for currency conversion."
+    a: "Yes, it works in airplane mode. Scanning and splitting run on the device. Three things need a connection: sending the messages through Messages or WhatsApp (you can copy them and send later), refreshing the European Central Bank exchange rates used for currency conversion, and updating the list in More apps (offline you see the saved copy)."
   - q: "What languages does the receipt scanner read?"
     a: "Sixteen: English, French, German, Spanish, Italian, Portuguese, Dutch, Swedish, Danish, Finnish, Norwegian, Polish, Japanese, Korean, and Chinese (Simplified and Traditional). Pick the receipt's language under Receipt Language in Options. In each of those languages the subtotal, tax, and total lines are recognized, so they aren't billed as dishes."
   - q: "Can RightSplit handle multi-currency receipts?"
@@ -319,7 +319,7 @@ ratings:
   value: "5.0"
   count: 1
   last_synced: "2026-04-15"
-last_updated: 2026-11-08
+last_updated: 2026-12-30
 ---
 RightSplit is a bill-splitting calculator for iPhone. Scan a receipt with the camera, pick a photo, or share one in from another app, and every line becomes an item you can edit. On an iPhone with Apple Intelligence turned on (iOS 26 or later), Apple Intelligence reads the receipt on the device; every other iPhone uses Apple's on-device text recognition. Tap who had each item, split shared dishes between the people who shared them, and RightSplit divides tax and tip in proportion to what each person ordered, with fair rounding so the shares add up to the total. Send Payment Requests then writes each person a message with the place, their exact amount, and a link to pay you: PayPal.me and Revolut links fill in the amount, and Venmo and Wise links open your profile.
 

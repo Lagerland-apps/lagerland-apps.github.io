@@ -154,7 +154,7 @@ apps:
       - "Notifications locales : rappels de vaccins, de médicaments et de contrôles"
     notes: "Les fiches, les photos, les documents scannés et les notes sont stockés sur l’appareil. Le scan de documents (OCR Vision) tourne sur l’appareil pour tout le monde. L’extraction par IA avec Apple Intelligence demande Pawza Pro et iOS 26 ou version ultérieure sur un appareil compatible, et tourne aussi sur l’appareil. Les documents ne sont pas envoyés pour être traités. Quand l’appareil est connecté à iCloud, les fiches se synchronisent aussi via votre propre base privée CloudKit."
   rightsplit:
-    network_calls: "Une seule : le fichier public quotidien des taux de change de la Banque centrale européenne (eurofxref-daily.xml), récupéré au plus une fois par jour pour la conversion de devises. Aucune donnée utilisateur n’est envoyée. Le scan des reçus et la répartition des dépenses ne font aucun appel réseau ; le partage passe par Messages ou WhatsApp."
+    network_calls: "Deux : le fichier public quotidien des taux de change de la Banque centrale européenne (eurofxref-daily.xml), récupéré au plus une fois par jour pour la conversion de devises, et la liste de nos autres apps (lagerland.app/more-apps/6757268612.json, plus l’icône de toute app sortie après la version installée de RightSplit), récupérée uniquement quand vous ouvrez « Autres apps ». Aucune donnée utilisateur n’est envoyée. Le scan des reçus et la répartition des dépenses ne font aucun appel réseau ; le partage passe par Messages ou WhatsApp."
     data_leaves_device: "Uniquement via la feuille de partage d’iOS, quand vous le choisissez."
     analytics: "Aucun."
     required_reason_apis:

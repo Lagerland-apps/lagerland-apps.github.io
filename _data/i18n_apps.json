@@ -1288,11 +1288,11 @@
      "q": "Brauche ich für RightSplit ein Konto oder eine Anmeldung?"
     },
     {
-     "a": "Nein. Belege, Beträge, Namen und Zahlungsdaten bleiben auf deinem iPhone, und es gibt keine Cloud-Synchronisierung. RightSplit hat keine eigenen Server, keine Werbe-SDKs und keine Analyse-Tools von Drittanbietern. Die einzige Netzwerkanfrage lädt die Wechselkurse der Europäischen Zentralbank, und dabei wird nichts von dir gesendet.",
+     "a": "Nein. Belege, Beträge, Namen und Zahlungsdaten bleiben auf deinem iPhone, und es gibt keine Cloud-Synchronisierung. RightSplit hat keine Server, auf denen deine Daten liegen, keine Werbe-SDKs und keine Analyse-Tools von Drittanbietern. Die einzigen Netzwerkanfragen laden die Wechselkurse der Europäischen Zentralbank und, wenn du „Weitere Apps“ öffnest, die Liste unserer anderen Apps von lagerland.app. Dabei wird nichts von dir gesendet.",
      "q": "Speichert RightSplit meine Belege online?"
     },
     {
-     "a": "Ja, auch im Flugmodus. Scannen und Aufteilen laufen auf dem Gerät. Zwei Dinge brauchen eine Verbindung: das Verschicken der Nachrichten über Nachrichten oder WhatsApp (du kannst sie kopieren und später senden) und das Aktualisieren der Wechselkurse der Europäischen Zentralbank für die Währungsumrechnung.",
+     "a": "Ja, auch im Flugmodus. Scannen und Aufteilen laufen auf dem Gerät. Drei Dinge brauchen eine Verbindung: das Verschicken der Nachrichten über Nachrichten oder WhatsApp (du kannst sie kopieren und später senden), das Aktualisieren der Wechselkurse der Europäischen Zentralbank (für die Währungsumrechnung) und das Aktualisieren der Liste unter „Weitere Apps“ (offline siehst du die zuletzt gespeicherte).",
      "q": "Funktioniert RightSplit offline?"
     },
     {
@@ -3192,11 +3192,11 @@
      "q": "¿RightSplit necesita una cuenta de usuario?"
     },
     {
-     "a": "No. Los tickets, los importes, los nombres y los datos de pago se quedan en tu iPhone, y no hay sincronización en la nube. RightSplit no tiene servidores propios, ni SDK de publicidad, ni herramientas de analítica de terceros. Su única petición de red descarga los tipos de cambio del Banco Central Europeo, y con ella no se envía nada tuyo.",
+     "a": "No. Los tickets, los importes, los nombres y los datos de pago se quedan en tu iPhone, y no hay sincronización en la nube. RightSplit no tiene servidores que guarden tus datos, ni SDK de publicidad, ni herramientas de analítica de terceros. Sus únicas peticiones de red descargan los tipos de cambio del Banco Central Europeo y, cuando abres «Más apps», la lista de nuestras otras apps desde lagerland.app. Con ellas no se envía nada tuyo.",
      "q": "¿RightSplit guarda mis tickets en internet?"
     },
     {
-     "a": "Sí, incluso en modo avión. El escaneo y la división se hacen en el dispositivo. Dos cosas necesitan conexión: enviar los mensajes por Mensajes o WhatsApp (puedes copiarlos y enviarlos más tarde) y actualizar los tipos de cambio del Banco Central Europeo que se usan para convertir monedas.",
+     "a": "Sí, incluso en modo avión. El escaneo y la división se hacen en el dispositivo. Tres cosas necesitan conexión: enviar los mensajes por Mensajes o WhatsApp (puedes copiarlos y enviarlos más tarde), actualizar los tipos de cambio del Banco Central Europeo que se usan para convertir monedas, y actualizar la lista de «Más apps» (sin conexión ves la última guardada).",
      "q": "¿RightSplit funciona sin conexión?"
     },
     {
@@ -5088,11 +5088,11 @@
      "q": "¿RightSplit me pide crear una cuenta?"
     },
     {
-     "a": "No. Los tickets, los montos, los nombres y los datos de pago se quedan en tu iPhone, y no hay sincronización en la nube. RightSplit no tiene servidores propios, SDK de publicidad ni analítica de terceros. Su única solicitud de red descarga los tipos de cambio del Banco Central Europeo, y no envía nada tuyo.",
+     "a": "No. Los tickets, los montos, los nombres y los datos de pago se quedan en tu iPhone, y no hay sincronización en la nube. RightSplit no tiene servidores que guarden tus datos, SDK de publicidad ni analítica de terceros. Sus únicas solicitudes de red descargan los tipos de cambio del Banco Central Europeo y, cuando abres “Más apps”, la lista de nuestras otras apps desde lagerland.app. No envían nada tuyo.",
      "q": "¿RightSplit guarda mis tickets en internet?"
     },
     {
-     "a": "Sí, funciona en modo de vuelo. El escaneo y la división se hacen en el dispositivo. Dos cosas necesitan conexión: enviar los mensajes por Mensajes o WhatsApp (puedes copiarlos y mandarlos después) y actualizar los tipos de cambio del Banco Central Europeo que se usan para convertir monedas.",
+     "a": "Sí, funciona en modo de vuelo. El escaneo y la división se hacen en el dispositivo. Tres cosas necesitan conexión: enviar los mensajes por Mensajes o WhatsApp (puedes copiarlos y mandarlos después), actualizar los tipos de cambio del Banco Central Europeo que se usan para convertir monedas, y actualizar la lista de “Más apps” (sin conexión ves la última guardada).",
      "q": "¿RightSplit funciona sin internet?"
     },
     {
@@ -6984,11 +6984,11 @@
      "q": "RightSplit demande-t-il un compte ?"
     },
     {
-     "a": "Non. Les tickets, les montants, les noms et les informations de paiement restent sur votre iPhone, et il n’y a pas de synchronisation cloud. RightSplit n’a pas de serveurs à lui, aucun SDK publicitaire et aucun outil d’analyse tiers. Sa seule requête réseau récupère les taux de change de la Banque centrale européenne, et rien de vous n’est envoyé avec.",
+     "a": "Non. Les tickets, les montants, les noms et les informations de paiement restent sur votre iPhone, et il n’y a pas de synchronisation cloud. RightSplit n’a aucun serveur qui stocke vos données, aucun SDK publicitaire et aucun outil d’analyse tiers. Ses seules requêtes réseau récupèrent les taux de change de la Banque centrale européenne et, quand vous ouvrez « Autres apps », la liste de nos autres apps sur lagerland.app. Elles n’envoient aucune donnée vous concernant.",
      "q": "RightSplit stocke-t-il mes tickets en ligne ?"
     },
     {
-     "a": "Oui, même en mode avion. Le scan et le partage se font sur l’appareil. Deux choses demandent une connexion : l’envoi des messages par Messages ou WhatsApp (vous pouvez les copier et les envoyer plus tard) et l’actualisation des taux de change de la Banque centrale européenne pour la conversion des devises.",
+     "a": "Oui, même en mode avion. Le scan et le partage se font sur l’appareil. Trois choses demandent une connexion : l’envoi des messages par Messages ou WhatsApp (vous pouvez les copier et les envoyer plus tard), l’actualisation des taux de change de la Banque centrale européenne pour la conversion des devises, et la mise à jour de la liste « Autres apps » (hors ligne, vous voyez la dernière enregistrée).",
      "q": "RightSplit fonctionne-t-il hors ligne ?"
     },
     {
@@ -8872,11 +8872,11 @@
      "q": "RightSplit richiede un account?"
     },
     {
-     "a": "No. Scontrini, importi, nomi e dati di pagamento restano sul tuo iPhone e non c’è sincronizzazione cloud. RightSplit non ha server propri, né SDK pubblicitari né strumenti di analisi di terze parti. L’unica richiesta di rete scarica i tassi di cambio della Banca centrale europea, e insieme non viene inviato nulla di tuo.",
+     "a": "No. Scontrini, importi, nomi e dati di pagamento restano sul tuo iPhone e non c’è sincronizzazione cloud. RightSplit non ha server che conservano i tuoi dati, né SDK pubblicitari né strumenti di analisi di terze parti. Le uniche richieste di rete scaricano i tassi di cambio della Banca centrale europea e, quando apri “Altre app”, l’elenco delle nostre altre app da lagerland.app. Con queste richieste non viene inviato nulla di tuo.",
      "q": "RightSplit salva i miei scontrini online?"
     },
     {
-     "a": "Sì, anche in modalità aereo. Scansione e divisione avvengono sul dispositivo. Due cose richiedono una connessione: l’invio dei messaggi con Messaggi o WhatsApp (puoi copiarli e inviarli più tardi) e l’aggiornamento dei tassi di cambio della Banca centrale europea usati per la conversione delle valute.",
+     "a": "Sì, anche in modalità aereo. Scansione e divisione avvengono sul dispositivo. Tre cose richiedono una connessione: l’invio dei messaggi con Messaggi o WhatsApp (puoi copiarli e inviarli più tardi), l’aggiornamento dei tassi di cambio della Banca centrale europea usati per la conversione delle valute, e l’aggiornamento dell’elenco in “Altre app” (offline vedi l’ultimo salvato).",
      "q": "RightSplit funziona offline?"
     },
     {
@@ -10776,11 +10776,11 @@
      "q": "アカウントは必要ですか？"
     },
     {
-     "a": "いいえ。レシート、金額、名前、支払い方法の情報はiPhoneの中に残り、クラウド同期はありません。RightSplitには独自のサーバーも、広告SDKも、第三者の解析ツールもありません。通信するのは欧州中央銀行の為替レートを取得するときだけで、そのときもユーザーのデータは送りません。",
+     "a": "いいえ。レシート、金額、名前、支払い方法の情報はiPhoneの中に残り、クラウド同期はありません。RightSplitには、ユーザーのデータを保存するサーバーも、広告SDKも、第三者の解析ツールもありません。通信するのは、欧州中央銀行の為替レートを取得するときと、「その他のアプリ」を開いて当スタジオの他のアプリの一覧をlagerland.appから取得するときだけです。どちらの場合も、ユーザーのデータは送りません。",
      "q": "レシートはオンラインに保存されますか？"
     },
     {
-     "a": "はい。機内モードでも使えます。スキャンも割り勘の計算もデバイス上で動きます。通信が必要なのは、「メッセージ」やWhatsAppで送るとき（コピーしておいて、あとで送ることもできます）と、通貨換算に使う欧州中央銀行の為替レートを更新するときの2つです。",
+     "a": "はい。機内モードでも使えます。スキャンも割り勘の計算もデバイス上で動きます。通信が必要なのは、「メッセージ」やWhatsAppで送るとき（コピーしておいて、あとで送ることもできます）、通貨換算に使う欧州中央銀行の為替レートを更新するとき、「その他のアプリ」の一覧を更新するとき（オフラインでは保存済みの一覧を表示します）の3つです。",
      "q": "オフラインでも使えますか？"
     },
     {
@@ -12676,11 +12676,11 @@
      "q": "계정이 필요한가요?"
     },
     {
-     "a": "아니요. 영수증, 금액, 이름, 결제 정보는 iPhone에만 저장되고 클라우드 동기화는 없어요. 자체 서버도, 광고 SDK도, 제3자 분석 도구도 없어요. 네트워크 요청은 유럽중앙은행 환율을 가져오는 것 하나뿐이고, 내 데이터는 함께 전송되지 않아요.",
+     "a": "아니요. 영수증, 금액, 이름, 결제 정보는 iPhone에만 저장되고 클라우드 동기화는 없어요. 내 데이터를 보관하는 서버도, 광고 SDK도, 제3자 분석 도구도 없어요. 네트워크 요청은 두 가지뿐이에요. 유럽중앙은행 환율을 가져올 때와, ‘다른 앱’을 열어 lagerland.app에서 Lagerland Apps의 다른 앱 목록을 받을 때예요. 어느 쪽에서도 내 데이터는 전송되지 않아요.",
      "q": "영수증이 온라인에 저장되나요?"
     },
     {
-     "a": "네, 에어플레인 모드에서도 작동해요. 스캔과 분할은 기기에서 처리해요. 연결이 필요한 때는 두 가지예요. 메시지 앱이나 WhatsApp으로 보낼 때(복사해 두고 나중에 보내도 돼요)와 통화 환산에 쓰는 유럽중앙은행 환율을 새로 받을 때예요.",
+     "a": "네, 에어플레인 모드에서도 작동해요. 스캔과 분할은 기기에서 처리해요. 연결이 필요한 때는 세 가지예요. 메시지 앱이나 WhatsApp으로 보낼 때(복사해 두고 나중에 보내도 돼요), 통화 환산에 쓰는 유럽중앙은행 환율을 새로 받을 때, 그리고 ‘다른 앱’의 목록을 업데이트할 때예요(오프라인에서는 저장된 목록이 보여요).",
      "q": "오프라인에서도 쓸 수 있나요?"
     },
     {
@@ -14572,11 +14572,11 @@
      "q": "Heeft RightSplit een account nodig?"
     },
     {
-     "a": "Nee. Bonnen, bedragen, namen en betaalgegevens blijven op je iPhone, en er is geen cloudsynchronisatie. RightSplit heeft geen eigen servers, geen advertentie-SDK’s en geen analysetools van derden. Het enige netwerkverzoek haalt wisselkoersen van de Europese Centrale Bank op, en daarbij wordt niets van jou meegestuurd.",
+     "a": "Nee. Bonnen, bedragen, namen en betaalgegevens blijven op je iPhone, en er is geen cloudsynchronisatie. RightSplit heeft geen servers waarop jouw gegevens staan, geen advertentie-SDK’s en geen analysetools van derden. De enige netwerkverzoeken halen wisselkoersen van de Europese Centrale Bank op en, als je ‘Meer apps’ opent, de lijst met onze andere apps van lagerland.app. Daarbij wordt niets van jou meegestuurd.",
      "q": "Slaat RightSplit mijn bonnen online op?"
     },
     {
-     "a": "Ja, ook in de vliegtuigmodus. Scannen en splitsen draaien op het apparaat. Twee dingen hebben een verbinding nodig: de berichten versturen via Berichten of WhatsApp (je kunt ze kopiëren en later versturen) en het verversen van de wisselkoersen van de Europese Centrale Bank voor het omrekenen van valuta.",
+     "a": "Ja, ook in de vliegtuigmodus. Scannen en splitsen draaien op het apparaat. Drie dingen hebben een verbinding nodig: de berichten versturen via Berichten of WhatsApp (je kunt ze kopiëren en later versturen), het verversen van de wisselkoersen van de Europese Centrale Bank voor het omrekenen van valuta, en het bijwerken van de lijst onder ‘Meer apps’ (offline zie je de laatst opgeslagen lijst).",
      "q": "Werkt RightSplit offline?"
     },
     {
@@ -16448,11 +16448,11 @@
      "q": "O RightSplit precisa de conta de utilizador?"
     },
     {
-     "a": "Não. Os recibos, os valores, os nomes e os dados de pagamento ficam no iPhone, e não há sincronização na nuvem. O RightSplit não tem servidores próprios, nem SDK de publicidade, nem ferramentas de análise de terceiros. O único pedido de rede descarrega as taxas de câmbio do Banco Central Europeu, e nada seu é enviado com ele.",
+     "a": "Não. Os recibos, os valores, os nomes e os dados de pagamento ficam no iPhone, e não há sincronização na nuvem. O RightSplit não tem servidores que guardem os seus dados, nem SDK de publicidade, nem ferramentas de análise de terceiros. Os únicos pedidos de rede descarregam as taxas de câmbio do Banco Central Europeu e, ao abrir «Mais apps», a lista das nossas outras apps a partir de lagerland.app. Nada seu é enviado com eles.",
      "q": "O RightSplit guarda os meus recibos na internet?"
     },
     {
-     "a": "Sim, funciona em modo de voo. A digitalização e a divisão fazem-se no dispositivo. Duas coisas precisam de ligação: enviar as mensagens por Mensagens ou WhatsApp (é possível copiá-las e enviá-las mais tarde) e atualizar as taxas de câmbio do Banco Central Europeu usadas na conversão de moedas.",
+     "a": "Sim, funciona em modo de voo. A digitalização e a divisão fazem-se no dispositivo. Três coisas precisam de ligação: enviar as mensagens por Mensagens ou WhatsApp (é possível copiá-las e enviá-las mais tarde), atualizar as taxas de câmbio do Banco Central Europeu usadas na conversão de moedas e atualizar a lista de «Mais apps» (sem ligação, aparece a última guardada).",
      "q": "O RightSplit funciona sem ligação?"
     },
     {
@@ -18324,11 +18324,11 @@
      "q": "O RightSplit precisa de cadastro?"
     },
     {
-     "a": "Não. Recibos, valores, nomes e dados de pagamento ficam no seu iPhone, e não há sincronização na nuvem. O RightSplit não tem servidores próprios, SDKs de publicidade nem ferramentas de análise de terceiros. A única conexão de rede busca as cotações do Banco Central Europeu, e nada seu vai junto.",
+     "a": "Não. Recibos, valores, nomes e dados de pagamento ficam no seu iPhone, e não há sincronização na nuvem. O RightSplit não tem servidores que guardem seus dados, SDKs de publicidade nem ferramentas de análise de terceiros. As únicas conexões de rede buscam as cotações do Banco Central Europeu e, quando você abre “Mais apps”, a lista dos nossos outros apps em lagerland.app. Nada seu vai junto.",
      "q": "O RightSplit guarda meus recibos na internet?"
     },
     {
-     "a": "Sim, funciona até no modo avião. O escaneamento e a divisão acontecem no aparelho. Duas coisas precisam de conexão: enviar as mensagens pelo Mensagens ou pelo WhatsApp (dá para copiar e mandar depois) e atualizar as cotações do Banco Central Europeu usadas na conversão de moedas.",
+     "a": "Sim, funciona até no modo avião. O escaneamento e a divisão acontecem no aparelho. Três coisas precisam de conexão: enviar as mensagens pelo Mensagens ou pelo WhatsApp (dá para copiar e mandar depois), atualizar as cotações do Banco Central Europeu usadas na conversão de moedas e atualizar a lista de “Mais apps” (sem conexão, aparece a última salva).",
      "q": "O RightSplit funciona sem internet?"
     },
     {

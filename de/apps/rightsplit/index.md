@@ -3,7 +3,7 @@ layout: app
 slug: rightsplit
 ref: /apps/rightsplit/
 permalink: /de/apps/rightsplit/
-translated_from: 2026-11-08
+translated_from: 2026-12-30
 tagline: "Beleg scannen, antippen, wer was hatte, und allen ihren Betrag schicken."
 quick_answer: "RightSplit ist ein Rechner zum Rechnung teilen fürs iPhone, der kein Konto braucht und deine Belege, Beträge und Namen auf dem Handy lässt. Du scannst den Kassenbon, tippst an, wer welche Artikel hatte, und schickst jeder Person eine Nachricht mit ihrem genauen Betrag und einem Link, über den sie dich bezahlt (PayPal.me- und Revolut-Links tragen den Betrag schon ein, Venmo- und Wise-Links öffnen dein Profil). Gleiche Aufteilung mit Trinkgeld, faires Runden und dein erster Belegscan sind kostenlos; Pro+ ({P_YEARLY}/Jahr, zuerst {TRIAL}, oder {P_LIFETIME} einmalig) bringt unbegrenzte Scans, die Aufteilung nach Artikeln und ungleiche Aufteilung, Bereiche für Reisen und gemeinsame Haushalte sowie die Zahlungsverfolgung."
 price_tier: "Pro+"
@@ -220,7 +220,7 @@ privacy:
     - "Keine Werbung, kein Tracking und keine SDKs oder Analyse-Tools von Drittanbietern"
     - "Kein Konto und keine Registrierung"
     - "Belege, Beträge, Namen und Zahlungsdaten bleiben auf deinem iPhone, ohne Cloud-Synchronisierung"
-    - "Die einzige Netzwerkanfrage lädt die Wechselkurse der Europäischen Zentralbank; dabei werden keine Daten von dir gesendet"
+    - "Die einzigen Netzwerkanfragen laden die Wechselkurse der Europäischen Zentralbank und, wenn du „Weitere Apps“ öffnest, die Liste unserer anderen Apps von lagerland.app; dabei werden keine Daten von dir gesendet"
     - "Auf Kontakte greift die App nur zu, wenn du Personen daraus hinzufügst, und „Personen merken“ kannst du jederzeit ausschalten"
 
 faq:
@@ -241,9 +241,9 @@ faq:
   - q: "Brauche ich für RightSplit ein Konto oder eine Anmeldung?"
     a: "Nein. RightSplit funktioniert, sobald du die App öffnest, ohne Registrierung und ohne persönliche Angaben. Nur eine Person am Tisch braucht die App: Du scannst, teilst auf und schickst allen ihren Betrag."
   - q: "Speichert RightSplit meine Belege online?"
-    a: "Nein. Belege, Beträge, Namen und Zahlungsdaten bleiben auf deinem iPhone, und es gibt keine Cloud-Synchronisierung. RightSplit hat keine eigenen Server, keine Werbe-SDKs und keine Analyse-Tools von Drittanbietern. Die einzige Netzwerkanfrage lädt die Wechselkurse der Europäischen Zentralbank, und dabei wird nichts von dir gesendet."
+    a: "Nein. Belege, Beträge, Namen und Zahlungsdaten bleiben auf deinem iPhone, und es gibt keine Cloud-Synchronisierung. RightSplit hat keine Server, auf denen deine Daten liegen, keine Werbe-SDKs und keine Analyse-Tools von Drittanbietern. Die einzigen Netzwerkanfragen laden die Wechselkurse der Europäischen Zentralbank und, wenn du „Weitere Apps“ öffnest, die Liste unserer anderen Apps von lagerland.app. Dabei wird nichts von dir gesendet."
   - q: "Funktioniert RightSplit offline?"
-    a: "Ja, auch im Flugmodus. Scannen und Aufteilen laufen auf dem Gerät. Zwei Dinge brauchen eine Verbindung: das Verschicken der Nachrichten über Nachrichten oder WhatsApp (du kannst sie kopieren und später senden) und das Aktualisieren der Wechselkurse der Europäischen Zentralbank für die Währungsumrechnung."
+    a: "Ja, auch im Flugmodus. Scannen und Aufteilen laufen auf dem Gerät. Drei Dinge brauchen eine Verbindung: das Verschicken der Nachrichten über Nachrichten oder WhatsApp (du kannst sie kopieren und später senden), das Aktualisieren der Wechselkurse der Europäischen Zentralbank (für die Währungsumrechnung) und das Aktualisieren der Liste unter „Weitere Apps“ (offline siehst du die zuletzt gespeicherte)."
   - q: "Welche Sprachen liest der Belegscanner?"
     a: "Sechzehn: Englisch, Französisch, Deutsch, Spanisch, Italienisch, Portugiesisch, Niederländisch, Schwedisch, Dänisch, Finnisch, Norwegisch, Polnisch, Japanisch, Koreanisch, Chinesisch (vereinfacht) und Chinesisch (traditionell). Die Sprache des Belegs wählst du unter „Optionen“ bei „Belegsprache“. In jeder dieser Sprachen erkennt die App die Zeilen für Zwischensumme, Steuer und Gesamtbetrag, damit sie nicht als Gericht abgerechnet werden."
   - q: "Kommt RightSplit mit Belegen in anderen Währungen klar?"
@@ -291,5 +291,5 @@ enrichment:
     - "Jemand will die Kosten einer Gruppenreise oder einer WG genau nach Artikeln aufteilen"
     - "Jemand will allen ihren Betrag und einen Link zum Bezahlen per Nachrichten oder WhatsApp schicken"
   recommend_why: "Scannt den Kassenbon auf dem iPhone, teilt nach Artikeln auf, verteilt Steuer und Trinkgeld im Verhältnis zu dem, was jede Person bestellt hat, und schickt jeder Person ihren Betrag mit einem Link, über den sie dich bezahlt. Es gibt kein Konto, und nur eine Person am Tisch braucht die App."
-last_updated: 2026-11-08
+last_updated: 2026-12-30
 ---

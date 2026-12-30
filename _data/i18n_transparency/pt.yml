@@ -154,7 +154,7 @@ apps:
       - "Notificações locais: lembretes de vacinas, medicação e consultas de revisão"
     notes: "Os registos, as fotografias, os documentos digitalizados e as notas ficam guardados no dispositivo. A digitalização de documentos (OCR do Vision) corre no dispositivo para todos os utilizadores. A extração com IA do Apple Intelligence requer o Pawza Pro e o iOS 26 ou posterior num dispositivo compatível, e também corre no dispositivo. Os documentos não são enviados para serem processados. Com a sessão iniciada no iCloud no dispositivo, os registos sincronizam-se também através da base de dados privada do CloudKit do próprio utilizador."
   rightsplit:
-    network_calls: "Uma só: o ficheiro público diário de taxas de câmbio do Banco Central Europeu (eurofxref-daily.xml), descarregado no máximo uma vez por dia para converter moedas. Não é enviado nenhum dado do utilizador. A leitura de talões e a divisão de despesas não fazem nenhuma chamada de rede; para partilhar usa-se a app Mensagens ou o WhatsApp."
+    network_calls: "Duas: o ficheiro público diário de taxas de câmbio do Banco Central Europeu (eurofxref-daily.xml), descarregado no máximo uma vez por dia para converter moedas, e a lista das nossas outras apps (lagerland.app/more-apps/6757268612.json, mais o ícone de qualquer app lançada depois da versão instalada do RightSplit), descarregada só ao abrir «Mais apps». Não é enviado nenhum dado do utilizador. A leitura de talões e a divisão de despesas não fazem nenhuma chamada de rede; para partilhar usa-se a app Mensagens ou o WhatsApp."
     data_leaves_device: "Só através do menu Partilhar do iOS, quando o utilizador o escolhe."
     analytics: "Nenhuma."
     required_reason_apis:

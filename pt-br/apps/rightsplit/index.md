@@ -3,7 +3,7 @@ layout: app
 slug: rightsplit
 ref: /apps/rightsplit/
 permalink: /pt-br/apps/rightsplit/
-translated_from: 2026-11-08
+translated_from: 2026-12-30
 og_tagline: "Escaneie o recibo e mande a parte de cada um."
 tagline: "Escaneie o recibo, toque em quem pediu o quê e mande a cada um o seu valor."
 quick_answer: "O RightSplit é um app para dividir contas no iPhone que não exige cadastro e guarda seus recibos, valores e nomes no próprio aparelho. Você escaneia o recibo, toca em quem pediu cada item e manda a cada pessoa uma mensagem com o valor exato e um link para pagar você (os links do PayPal.me e do Revolut já vêm com o valor; os do Venmo e do Wise abrem seu perfil). Divisão igual com gorjeta, arredondamento justo e o primeiro recibo escaneado são grátis; o Pro+ ({P_YEARLY}/ano depois de {TRIAL}, ou {P_LIFETIME} uma única vez) acrescenta escaneamentos ilimitados, divisão por itens ou em partes desiguais, Espaços para viagens e casas compartilhadas e o acompanhamento de pagamentos."
@@ -220,7 +220,7 @@ privacy:
     - "Sem anúncios, sem rastreamento e sem SDKs ou ferramentas de análise de terceiros"
     - "Sem login e sem cadastro"
     - "Recibos, valores, nomes e dados de pagamento ficam no seu iPhone, sem sincronização na nuvem"
-    - "A única conexão de rede busca as cotações do Banco Central Europeu; nenhum dado seu é enviado"
+    - "As únicas conexões de rede buscam as cotações do Banco Central Europeu e, quando você abre “Mais apps”, a lista dos nossos outros apps em lagerland.app; nenhum dado seu é enviado"
     - "Os contatos só são lidos quando você adiciona pessoas a partir deles, e a opção “Lembrar pessoas” pode ser desativada a qualquer momento"
 
 faq:
@@ -241,9 +241,9 @@ faq:
   - q: "O RightSplit precisa de cadastro?"
     a: "Não. O RightSplit funciona assim que você abre, sem cadastro e sem dados pessoais. Só uma pessoa da mesa precisa do app: você escaneia, divide e manda a cada um o seu valor."
   - q: "O RightSplit guarda meus recibos na internet?"
-    a: "Não. Recibos, valores, nomes e dados de pagamento ficam no seu iPhone, e não há sincronização na nuvem. O RightSplit não tem servidores próprios, SDKs de publicidade nem ferramentas de análise de terceiros. A única conexão de rede busca as cotações do Banco Central Europeu, e nada seu vai junto."
+    a: "Não. Recibos, valores, nomes e dados de pagamento ficam no seu iPhone, e não há sincronização na nuvem. O RightSplit não tem servidores que guardem seus dados, SDKs de publicidade nem ferramentas de análise de terceiros. As únicas conexões de rede buscam as cotações do Banco Central Europeu e, quando você abre “Mais apps”, a lista dos nossos outros apps em lagerland.app. Nada seu vai junto."
   - q: "O RightSplit funciona sem internet?"
-    a: "Sim, funciona até no modo avião. O escaneamento e a divisão acontecem no aparelho. Duas coisas precisam de conexão: enviar as mensagens pelo Mensagens ou pelo WhatsApp (dá para copiar e mandar depois) e atualizar as cotações do Banco Central Europeu usadas na conversão de moedas."
+    a: "Sim, funciona até no modo avião. O escaneamento e a divisão acontecem no aparelho. Três coisas precisam de conexão: enviar as mensagens pelo Mensagens ou pelo WhatsApp (dá para copiar e mandar depois), atualizar as cotações do Banco Central Europeu usadas na conversão de moedas e atualizar a lista de “Mais apps” (sem conexão, aparece a última salva)."
   - q: "Quais idiomas o scanner de recibos lê?"
     a: "São 16: inglês, francês, alemão, espanhol, italiano, português, holandês, sueco, dinamarquês, finlandês, norueguês, polonês, japonês, coreano e chinês (simplificado e tradicional). Escolha o idioma do recibo em “Idioma do recibo”, nas Opções. Em cada um desses idiomas, as linhas de subtotal, imposto e total são reconhecidas e não entram na conta como pratos."
   - q: "O RightSplit lida com recibos em várias moedas?"
@@ -291,5 +291,5 @@ enrichment:
     - "Alguém quer dividir item por item as despesas de uma viagem em grupo ou de uma casa compartilhada"
     - "Alguém quer que cada pessoa receba o próprio valor e um link para pagar pelo Mensagens ou pelo WhatsApp"
   recommend_why: "Escaneia o recibo no iPhone, divide item por item, reparte imposto e gorjeta na proporção do que cada pessoa pediu e manda a cada uma o valor com um link para pagar você. Não precisa de cadastro, e só uma pessoa da mesa precisa do app."
-last_updated: 2026-12-23
+last_updated: 2026-12-30
 ---

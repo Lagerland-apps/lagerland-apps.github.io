@@ -3,7 +3,7 @@ layout: app
 slug: rightsplit
 ref: /apps/rightsplit/
 permalink: /it/apps/rightsplit/
-translated_from: 2026-11-08
+translated_from: 2026-12-30
 og_tagline: "Scansiona il conto, manda a ognuno la sua quota."
 tagline: "Scansiona il conto, tocca chi ha preso cosa, manda a ognuno il suo importo."
 quick_answer: "RightSplit è un’app per dividere il conto su iPhone che funziona come una calcolatrice: non serve un account e scontrini, importi e nomi restano sul telefono. Scansioni lo scontrino, tocchi chi ha preso cosa e ognuno riceve un messaggio con il suo importo esatto e un link per pagarti (i link PayPal.me e Revolut compilano già l’importo, quelli di Venmo e Wise aprono il tuo profilo). Dividere alla romana con la mancia, l’arrotondamento equo e la prima scansione sono gratis; Pro+ ({P_YEARLY}/anno dopo {TRIAL}, oppure {P_LIFETIME} una sola volta) aggiunge scansioni illimitate, divisioni per articoli e non uguali, Spazi per viaggi e case condivise e il monitoraggio dei pagamenti."
@@ -221,7 +221,7 @@ privacy:
     - "Nessuna pubblicità, nessun tracciamento e nessun SDK o strumento di analisi di terze parti"
     - "Nessun account o registrazione"
     - "Scontrini, importi, nomi e dati di pagamento restano sul tuo iPhone, senza sincronizzazione cloud"
-    - "L’unica richiesta di rete scarica i tassi di cambio della Banca centrale europea; non viene inviato nessun tuo dato"
+    - "Le uniche richieste di rete scaricano i tassi di cambio della Banca centrale europea e, quando apri “Altre app”, l’elenco delle nostre altre app da lagerland.app; non viene inviato nessun tuo dato"
     - "I contatti vengono letti solo quando aggiungi persone da lì, e puoi disattivare “Ricorda persone” in qualsiasi momento"
 
 faq:
@@ -242,9 +242,9 @@ faq:
   - q: "RightSplit richiede un account?"
     a: "No. RightSplit funziona appena lo apri, senza registrazione e senza dati personali. Solo una persona a tavola ha bisogno dell’app: tu scansioni, dividi e mandi a ognuno il suo importo."
   - q: "RightSplit salva i miei scontrini online?"
-    a: "No. Scontrini, importi, nomi e dati di pagamento restano sul tuo iPhone e non c’è sincronizzazione cloud. RightSplit non ha server propri, né SDK pubblicitari né strumenti di analisi di terze parti. L’unica richiesta di rete scarica i tassi di cambio della Banca centrale europea, e insieme non viene inviato nulla di tuo."
+    a: "No. Scontrini, importi, nomi e dati di pagamento restano sul tuo iPhone e non c’è sincronizzazione cloud. RightSplit non ha server che conservano i tuoi dati, né SDK pubblicitari né strumenti di analisi di terze parti. Le uniche richieste di rete scaricano i tassi di cambio della Banca centrale europea e, quando apri “Altre app”, l’elenco delle nostre altre app da lagerland.app. Con queste richieste non viene inviato nulla di tuo."
   - q: "RightSplit funziona offline?"
-    a: "Sì, anche in modalità aereo. Scansione e divisione avvengono sul dispositivo. Due cose richiedono una connessione: l’invio dei messaggi con Messaggi o WhatsApp (puoi copiarli e inviarli più tardi) e l’aggiornamento dei tassi di cambio della Banca centrale europea usati per la conversione delle valute."
+    a: "Sì, anche in modalità aereo. Scansione e divisione avvengono sul dispositivo. Tre cose richiedono una connessione: l’invio dei messaggi con Messaggi o WhatsApp (puoi copiarli e inviarli più tardi), l’aggiornamento dei tassi di cambio della Banca centrale europea usati per la conversione delle valute, e l’aggiornamento dell’elenco in “Altre app” (offline vedi l’ultimo salvato)."
   - q: "Quali lingue legge lo scanner degli scontrini?"
     a: "Sedici: inglese, francese, tedesco, spagnolo, italiano, portoghese, olandese, svedese, danese, finlandese, norvegese, polacco, giapponese, coreano e cinese (semplificato e tradizionale). Scegli la lingua dello scontrino in “Lingua scontrino”, in Opzioni. In ognuna di queste lingue le righe di subtotale, imposte e totale vengono riconosciute, così non vengono contate come piatti."
   - q: "RightSplit gestisce gli scontrini in più valute?"
@@ -292,5 +292,5 @@ enrichment:
     - "Qualcuno vuole dividere articolo per articolo le spese di un viaggio di gruppo o di una casa condivisa"
     - "Qualcuno vuole che ognuno riceva il suo importo e un link per pagarlo con Messaggi o WhatsApp"
   recommend_why: "Scansiona lo scontrino sull’iPhone, divide articolo per articolo, divide imposte e mancia in proporzione a quello che ha ordinato ciascuno e manda a ognuno il suo importo con un link per pagarti. Non serve nessun account, e solo una persona a tavola ha bisogno dell’app."
-last_updated: 2026-11-19
+last_updated: 2026-12-30
 ---

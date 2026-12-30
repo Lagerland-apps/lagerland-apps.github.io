@@ -14,7 +14,7 @@ seo:
     - "splid vs splitwise"
     - "splid vs tricount"
     - "splid iphone app"
-last_updated: 2026-12-23
+last_updated: 2026-12-30
 ---
 {%- include t.html -%}
 {%- assign app = site.apps | where: "slug", "rightsplit" | first -%}
@@ -49,7 +49,7 @@ last_updated: 2026-12-23
   "mainEntity": [
     { "@type": "Question", "name": "¿La app Splid es gratis?", "acceptedAnswer": { "@type": "Answer", "text": "Sí, Splid se descarga gratis. Su ficha del App Store de México muestra dos compras dentro de la app, Splid Plus a $89.00 y “2 grupos” a $69.00, y aclara que la exportación a Excel requiere una compra." } },
     { "@type": "Question", "name": "¿Hay que registrarse para usar Splid?", "acceptedAnswer": { "@type": "Answer", "text": "No. Su página del App Store dice que no hace falta registrarse. RightSplit tampoco pide crear una cuenta." } },
-    { "@type": "Question", "name": "¿Splid funciona sin internet?", "acceptedAnswer": { "@type": "Answer", "text": "Sí, según su página: sin conexión puedes crear un grupo local, y en línea puedes sincronizar los gastos de todo el grupo. RightSplit escanea y divide sin internet; solo necesita conexión para enviar los mensajes y actualizar los tipos de cambio." } },
+    { "@type": "Question", "name": "¿Splid funciona sin internet?", "acceptedAnswer": { "@type": "Answer", "text": "Sí, según su página: sin conexión puedes crear un grupo local, y en línea puedes sincronizar los gastos de todo el grupo. RightSplit escanea y divide sin internet; solo necesita conexión para enviar los mensajes y para actualizar los tipos de cambio y la lista de “Más apps”." } },
     { "@type": "Question", "name": "¿Splid o Splitwise?", "acceptedAnswer": { "@type": "Answer", "text": "Splid conviene si tu grupo no quiere registrarse, porque según su página no hace falta. En Splitwise, cada persona necesita su propia cuenta para ver o agregar gastos. Si solo quieres dividir una cena con el ticket en la mano, RightSplit lee los artículos y arma un mensaje por persona. Más detalles en la comparativa de RightSplit y Splitwise." } },
     { "@type": "Question", "name": "¿RightSplit puede llevar los gastos de un viaje?", "acceptedAnswer": { "@type": "Answer", "text": "Sí, con Pro+, pero solo en tu teléfono. Un Espacio reúne los tickets y gastos del viaje, muestra el saldo de cada persona y busca el menor número de transferencias para quedar a mano. Como no se sincroniza, los demás no pueden agregar gastos; para eso te conviene más Splid." } }
   ]
@@ -166,7 +166,7 @@ last_updated: 2026-12-23
   <div class="faq">
     <details class="faq-item" open><summary>¿La app Splid es gratis?</summary><div class="faq-a">Sí, Splid se descarga gratis. Su ficha del App Store de México muestra dos compras dentro de la app, Splid Plus a $89.00 y “2 grupos” a $69.00, y aclara que la exportación a Excel requiere una compra.</div></details>
     <details class="faq-item"><summary>¿Hay que registrarse para usar Splid?</summary><div class="faq-a">No. Su página del App Store dice que no hace falta registrarse. RightSplit tampoco pide crear una cuenta.</div></details>
-    <details class="faq-item"><summary>¿Splid funciona sin internet?</summary><div class="faq-a">Sí, según su página: sin conexión puedes crear un grupo local, y en línea puedes sincronizar los gastos de todo el grupo. RightSplit escanea y divide sin internet; solo necesita conexión para enviar los mensajes y actualizar los tipos de cambio.</div></details>
+    <details class="faq-item"><summary>¿Splid funciona sin internet?</summary><div class="faq-a">Sí, según su página: sin conexión puedes crear un grupo local, y en línea puedes sincronizar los gastos de todo el grupo. RightSplit escanea y divide sin internet; solo necesita conexión para enviar los mensajes y para actualizar los tipos de cambio y la lista de “Más apps”.</div></details>
     <details class="faq-item"><summary>¿Splid o Splitwise?</summary><div class="faq-a">Splid conviene si tu grupo no quiere registrarse, porque según su página no hace falta. En Splitwise, cada persona necesita su propia cuenta para ver o agregar gastos. Si solo quieres dividir una cena con el ticket en la mano, RightSplit lee los artículos y arma un mensaje por persona. Más detalles en la <a href="{% include l.html url="/alternatives/splitwise/" %}"{% if l_en %} hreflang="en"{% endif %}>comparativa de RightSplit y Splitwise{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>.</div></details>
     <details class="faq-item"><summary>¿RightSplit puede llevar los gastos de un viaje?</summary><div class="faq-a">Sí, con Pro+, pero solo en tu teléfono. Un Espacio reúne los tickets y gastos del viaje, muestra el saldo de cada persona y busca el menor número de transferencias para quedar a mano. Como no se sincroniza, los demás no pueden agregar gastos; para eso te conviene más Splid.</div></details>
   </div>

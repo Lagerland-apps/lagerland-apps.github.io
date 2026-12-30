@@ -3,7 +3,7 @@ layout: app
 slug: rightsplit
 ref: /apps/rightsplit/
 permalink: /es/apps/rightsplit/
-translated_from: 2026-11-08
+translated_from: 2026-12-30
 og_tagline: "Escanea la cuenta y envía a cada uno su parte."
 tagline: "Escanea la cuenta, toca quién tomó qué y envía a cada uno su importe."
 quick_answer: "RightSplit es una calculadora de iPhone para dividir cuentas, como la del restaurante, sin crear una cuenta de usuario: tus tickets, importes y nombres se quedan en el móvil. Escaneas el ticket, tocas quién tomó cada cosa y cada persona recibe un mensaje con su importe exacto y un enlace para pagarte (los enlaces de PayPal.me y Revolut ya llevan el importe; los de Venmo y Wise abren tu perfil). Dividir a partes iguales con propina, el redondeo justo y tu primer escaneo son gratis; Pro+ ({P_YEARLY}/año tras {TRIAL}, o {P_LIFETIME} una sola vez) añade escaneos ilimitados, división por artículos y desigual, Espacios para viajes y pisos compartidos, y el seguimiento de pagos."
@@ -221,7 +221,7 @@ privacy:
     - "Sin anuncios, sin rastreo y sin SDK ni herramientas de analítica de terceros"
     - "Sin cuenta de usuario ni registro"
     - "Los tickets, los importes, los nombres y los datos de pago se quedan en tu iPhone, sin sincronización en la nube"
-    - "La única petición de red descarga los tipos de cambio del Banco Central Europeo; no se envía ningún dato tuyo"
+    - "Las únicas peticiones de red descargan los tipos de cambio del Banco Central Europeo y, cuando abres «Más apps», la lista de nuestras otras apps desde lagerland.app; no se envía ningún dato tuyo"
     - "Los contactos solo se leen cuando añades personas desde ellos, y puedes desactivar «Recordar personas» en cualquier momento"
 
 faq:
@@ -242,9 +242,9 @@ faq:
   - q: "¿RightSplit necesita una cuenta de usuario?"
     a: "No. RightSplit funciona en cuanto lo abres, sin registro y sin dar datos personales. Solo una persona de la mesa necesita la app: tú escaneas, divides y envías a cada uno su importe."
   - q: "¿RightSplit guarda mis tickets en internet?"
-    a: "No. Los tickets, los importes, los nombres y los datos de pago se quedan en tu iPhone, y no hay sincronización en la nube. RightSplit no tiene servidores propios, ni SDK de publicidad, ni herramientas de analítica de terceros. Su única petición de red descarga los tipos de cambio del Banco Central Europeo, y con ella no se envía nada tuyo."
+    a: "No. Los tickets, los importes, los nombres y los datos de pago se quedan en tu iPhone, y no hay sincronización en la nube. RightSplit no tiene servidores que guarden tus datos, ni SDK de publicidad, ni herramientas de analítica de terceros. Sus únicas peticiones de red descargan los tipos de cambio del Banco Central Europeo y, cuando abres «Más apps», la lista de nuestras otras apps desde lagerland.app. Con ellas no se envía nada tuyo."
   - q: "¿RightSplit funciona sin conexión?"
-    a: "Sí, incluso en modo avión. El escaneo y la división se hacen en el dispositivo. Dos cosas necesitan conexión: enviar los mensajes por Mensajes o WhatsApp (puedes copiarlos y enviarlos más tarde) y actualizar los tipos de cambio del Banco Central Europeo que se usan para convertir monedas."
+    a: "Sí, incluso en modo avión. El escaneo y la división se hacen en el dispositivo. Tres cosas necesitan conexión: enviar los mensajes por Mensajes o WhatsApp (puedes copiarlos y enviarlos más tarde), actualizar los tipos de cambio del Banco Central Europeo que se usan para convertir monedas, y actualizar la lista de «Más apps» (sin conexión ves la última guardada)."
   - q: "¿Qué idiomas lee el escáner de tickets?"
     a: "Dieciséis: inglés, francés, alemán, español, italiano, portugués, neerlandés, sueco, danés, finés, noruego, polaco, japonés, coreano y chino (simplificado y tradicional). Elige el idioma del ticket en Opciones, en «Idioma del recibo». En cada uno de esos idiomas se reconocen las líneas de subtotal, impuestos y total, para que no se cuenten como platos."
   - q: "¿RightSplit gestiona tickets en varias monedas?"
@@ -292,5 +292,5 @@ enrichment:
     - "Alguien quiere repartir los gastos de un viaje en grupo o de un piso compartido artículo por artículo"
     - "Alguien quiere que cada persona reciba su importe y un enlace para pagarlo por Mensajes o WhatsApp"
   recommend_why: "Escanea el ticket en el iPhone, divide artículo por artículo, reparte los impuestos y la propina en proporción a lo que pidió cada persona y envía a cada una su importe con un enlace para pagarte. No hace falta cuenta de usuario, y solo una persona de la mesa necesita la app."
-last_updated: 2026-11-19
+last_updated: 2026-12-30
 ---

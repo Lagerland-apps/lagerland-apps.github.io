@@ -150,7 +150,7 @@ apps:
       - "Lokale Mitteilungen: Erinnerungen an Impfungen, Medikamente und Kontrolltermine"
     notes: "Akten, Fotos, gescannte Dokumente und Notizen werden auf dem Gerät gespeichert. Der Dokumentenscan (Texterkennung mit Vision) läuft für alle auf dem Gerät. Das KI-Auslesen mit Apple Intelligence braucht Pawza Pro und iOS 26 oder neuer auf einem geeigneten Gerät und läuft ebenfalls auf dem Gerät. Dokumente werden zur Verarbeitung nicht hochgeladen. Ist das Gerät bei iCloud angemeldet, werden die Einträge auch über deine eigene private CloudKit-Datenbank synchronisiert."
   rightsplit:
-    network_calls: "Eine: die öffentliche Datei mit den täglichen Wechselkursen der Europäischen Zentralbank (eurofxref-daily.xml), höchstens einmal am Tag abgerufen, um Währungen umzurechnen. Nutzerdaten werden dabei nicht gesendet. Belege scannen und aufteilen kommt ohne Netzwerk aus; geteilt wird über Nachrichten oder WhatsApp."
+    network_calls: "Zwei: die öffentliche Datei mit den täglichen Wechselkursen der Europäischen Zentralbank (eurofxref-daily.xml), höchstens einmal am Tag abgerufen, um Währungen umzurechnen, und die Liste unserer anderen Apps (lagerland.app/more-apps/6757268612.json, dazu das Symbol jeder App, die nach der installierten RightSplit-Version erschienen ist), nur abgerufen, wenn du „Weitere Apps“ öffnest. Nutzerdaten werden dabei nicht gesendet. Belege scannen und aufteilen kommt ohne Netzwerk aus; geteilt wird über Nachrichten oder WhatsApp."
     data_leaves_device: "Nur über das Menü „Teilen“ von iOS, wenn du es so willst."
     analytics: "Keine."
     required_reason_apis:

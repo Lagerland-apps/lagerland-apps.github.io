@@ -154,7 +154,7 @@ apps:
       - "Lokale meldingen: herinneringen voor vaccinaties, medicijnen en controles"
     notes: "Dossiers, foto’s, gescande documenten en notities worden op het apparaat bewaard. Het scannen van documenten (Vision-OCR) draait voor iedereen op het apparaat. AI-extractie met Apple Intelligence vereist Pawza Pro en iOS 26 of nieuwer op een geschikt apparaat, en draait ook op het apparaat. Documenten worden niet geüpload om te worden verwerkt. Als het apparaat bij iCloud is ingelogd, synchroniseren de gegevens ook via je eigen privé-database in CloudKit."
   rightsplit:
-    network_calls: "Eén: het openbare dagelijkse bestand met wisselkoersen van de Europese Centrale Bank (eurofxref-daily.xml), hoogstens één keer per dag opgehaald voor de omrekening van valuta. Er worden geen gebruikersgegevens verstuurd. Het scannen van bonnetjes en het splitsen maken geen netwerkverbindingen; delen gaat via Berichten of WhatsApp."
+    network_calls: "Twee: het openbare dagelijkse bestand met wisselkoersen van de Europese Centrale Bank (eurofxref-daily.xml), hoogstens één keer per dag opgehaald voor de omrekening van valuta, en de lijst met onze andere apps (lagerland.app/more-apps/6757268612.json, plus het icoon van elke app die na de geïnstalleerde versie van RightSplit is uitgekomen), alleen opgehaald als je ‘Meer apps’ opent. Er worden geen gebruikersgegevens verstuurd. Het scannen van bonnetjes en het splitsen maken geen netwerkverbindingen; delen gaat via Berichten of WhatsApp."
     data_leaves_device: "Alleen via het deelmenu van iOS, als jij dat kiest."
     analytics: "Geen."
     required_reason_apis:

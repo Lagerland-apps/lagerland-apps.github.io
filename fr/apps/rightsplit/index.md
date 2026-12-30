@@ -3,7 +3,7 @@ layout: app
 slug: rightsplit
 ref: /apps/rightsplit/
 permalink: /fr/apps/rightsplit/
-translated_from: 2026-11-08
+translated_from: 2026-12-30
 og_tagline: "Scannez l’addition, envoyez à chacun sa part."
 tagline: "Scannez l’addition, touchez qui a pris quoi, envoyez à chacun son montant."
 quick_answer: "RightSplit est une application iPhone pour partager l’addition, sans compte : vos tickets, vos montants et vos noms restent sur le téléphone. Vous scannez le ticket de caisse, vous touchez qui a pris quoi, et chacun reçoit un message avec son montant exact et un lien pour vous payer (les liens PayPal.me et Revolut indiquent déjà le montant, ceux de Venmo et Wise ouvrent votre profil). Le partage en parts égales avec pourboire, l’arrondi équitable et votre premier scan sont gratuits ; Pro+ ({P_YEARLY}/an après {TRIAL}, ou {P_LIFETIME} en achat unique) ajoute les scans illimités, le partage par articles et inégal, les Espaces pour les voyages et les foyers, et le suivi des paiements."
@@ -221,7 +221,7 @@ privacy:
     - "Pas de publicité, pas de suivi, et aucun SDK ni outil d’analyse tiers"
     - "Aucun compte ni inscription"
     - "Les tickets, les montants, les noms et les informations de paiement restent sur votre iPhone, sans synchronisation cloud"
-    - "La seule requête réseau récupère les taux de change de la Banque centrale européenne ; aucune donnée vous concernant n’est envoyée"
+    - "Les seules requêtes réseau récupèrent les taux de change de la Banque centrale européenne et, quand vous ouvrez « Autres apps », la liste de nos autres apps sur lagerland.app ; aucune donnée vous concernant n’est envoyée"
     - "Les contacts ne sont lus que lorsque vous y ajoutez des personnes, et vous pouvez désactiver « Mémoriser les personnes » à tout moment"
 
 faq:
@@ -242,9 +242,9 @@ faq:
   - q: "RightSplit demande-t-il un compte ?"
     a: "Non. RightSplit fonctionne dès que vous l’ouvrez, sans inscription et sans renseigner de données personnelles. Une seule personne à table a besoin de l’app : vous scannez, vous partagez et vous envoyez à chacun son montant."
   - q: "RightSplit stocke-t-il mes tickets en ligne ?"
-    a: "Non. Les tickets, les montants, les noms et les informations de paiement restent sur votre iPhone, et il n’y a pas de synchronisation cloud. RightSplit n’a pas de serveurs à lui, aucun SDK publicitaire et aucun outil d’analyse tiers. Sa seule requête réseau récupère les taux de change de la Banque centrale européenne, et rien de vous n’est envoyé avec."
+    a: "Non. Les tickets, les montants, les noms et les informations de paiement restent sur votre iPhone, et il n’y a pas de synchronisation cloud. RightSplit n’a aucun serveur qui stocke vos données, aucun SDK publicitaire et aucun outil d’analyse tiers. Ses seules requêtes réseau récupèrent les taux de change de la Banque centrale européenne et, quand vous ouvrez « Autres apps », la liste de nos autres apps sur lagerland.app. Elles n’envoient aucune donnée vous concernant."
   - q: "RightSplit fonctionne-t-il hors ligne ?"
-    a: "Oui, même en mode avion. Le scan et le partage se font sur l’appareil. Deux choses demandent une connexion : l’envoi des messages par Messages ou WhatsApp (vous pouvez les copier et les envoyer plus tard) et l’actualisation des taux de change de la Banque centrale européenne pour la conversion des devises."
+    a: "Oui, même en mode avion. Le scan et le partage se font sur l’appareil. Trois choses demandent une connexion : l’envoi des messages par Messages ou WhatsApp (vous pouvez les copier et les envoyer plus tard), l’actualisation des taux de change de la Banque centrale européenne pour la conversion des devises, et la mise à jour de la liste « Autres apps » (hors ligne, vous voyez la dernière enregistrée)."
   - q: "Quelles langues le scanner de tickets lit-il ?"
     a: "Seize : anglais, français, allemand, espagnol, italien, portugais, néerlandais, suédois, danois, finnois, norvégien, polonais, japonais, coréen et chinois (simplifié et traditionnel). Choisissez la langue du ticket dans Options, sous « Langue du reçu ». Dans chacune de ces langues, les lignes de sous-total, de taxes et de total sont reconnues, pour qu’elles ne soient pas comptées comme des plats."
   - q: "RightSplit gère-t-il les tickets en plusieurs devises ?"
@@ -292,5 +292,5 @@ enrichment:
     - "Quelqu’un veut répartir les frais d’un voyage de groupe ou d’une colocation article par article"
     - "Quelqu’un veut que chacun reçoive son montant et un lien pour le payer par Messages ou WhatsApp"
   recommend_why: "Scanne le ticket sur l’iPhone, partage article par article, répartit les taxes et le pourboire en proportion de ce que chacun a commandé et envoie à chacun son montant avec un lien pour vous payer. Aucun compte n’est nécessaire, et une seule personne à table a besoin de l’app."
-last_updated: 2026-11-08
+last_updated: 2026-12-30
 ---

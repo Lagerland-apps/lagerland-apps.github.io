@@ -287,7 +287,7 @@ apps:
     third_party_sdks: 0
     third_party_sdks_list: []
     account_required: false
-    network_calls: "One: the European Central Bank's public daily exchange-rate file (eurofxref-daily.xml), fetched at most once a day for currency conversion. No user data is sent. Receipt scanning and splitting make no network calls; sharing uses Messages/WhatsApp."
+    network_calls: "Two: the European Central Bank's public daily exchange-rate file (eurofxref-daily.xml), fetched at most once a day for currency conversion, and the list of our other apps (lagerland.app/more-apps/6757268612.json, plus the icon of any app released after the installed version of RightSplit), fetched only when you open More apps. No user data is sent. Receipt scanning and splitting make no network calls; sharing uses Messages/WhatsApp."
     data_leaves_device: "Only via the iOS share sheet, when you choose."
     analytics: "None."
     collected_data: []

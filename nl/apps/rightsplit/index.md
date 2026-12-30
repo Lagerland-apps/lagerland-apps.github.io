@@ -3,7 +3,7 @@ layout: app
 slug: rightsplit
 ref: /apps/rightsplit/
 permalink: /nl/apps/rightsplit/
-translated_from: 2026-11-08
+translated_from: 2026-12-30
 og_tagline: "Scan de rekening, stuur iedereen zijn deel."
 tagline: "Scan de bon, tik aan wie wat had, stuur iedereen zijn bedrag."
 quick_answer: "RightSplit is een app om de rekening te splitsen op de iPhone, die werkt als een rekenmachine: je hebt geen account nodig en bonnen, bedragen en namen blijven op je telefoon. Je scant de bon, tikt aan wie wat had en iedereen krijgt een bericht met zijn exacte bedrag en een link om jou te betalen (links van PayPal.me en Revolut vullen het bedrag al in, links van Venmo en Wise openen je profiel). Gelijk splitsen met fooi, eerlijk afronden en je eerste bonscan zijn gratis; Pro+ ({P_YEARLY}/jaar na een {TRIAL}, of eenmalig {P_LIFETIME}) voegt onbeperkt scannen, splitsen per artikel en ongelijk splitsen, Ruimtes voor reizen en gedeelde huizen en een betaaloverzicht toe."
@@ -221,7 +221,7 @@ privacy:
     - "Geen advertenties, geen tracking en geen SDK’s of analysetools van derden"
     - "Geen account of registratie"
     - "Bonnen, bedragen, namen en betaalgegevens blijven op je iPhone, zonder cloudsynchronisatie"
-    - "Het enige netwerkverzoek haalt wisselkoersen van de Europese Centrale Bank op; er worden geen gegevens van jou verzonden"
+    - "De enige netwerkverzoeken halen wisselkoersen van de Europese Centrale Bank op en, als je ‘Meer apps’ opent, de lijst met onze andere apps van lagerland.app; er worden geen gegevens van jou verzonden"
     - "Contacten worden alleen gelezen als je er personen uit toevoegt, en je kunt Personen onthouden altijd uitzetten"
 
 faq:
@@ -242,9 +242,9 @@ faq:
   - q: "Heeft RightSplit een account nodig?"
     a: "Nee. RightSplit werkt zodra je de app opent, zonder registratie en zonder persoonsgegevens. Slechts één persoon aan tafel heeft de app nodig: jij scant, splitst en stuurt iedereen zijn bedrag."
   - q: "Slaat RightSplit mijn bonnen online op?"
-    a: "Nee. Bonnen, bedragen, namen en betaalgegevens blijven op je iPhone, en er is geen cloudsynchronisatie. RightSplit heeft geen eigen servers, geen advertentie-SDK’s en geen analysetools van derden. Het enige netwerkverzoek haalt wisselkoersen van de Europese Centrale Bank op, en daarbij wordt niets van jou meegestuurd."
+    a: "Nee. Bonnen, bedragen, namen en betaalgegevens blijven op je iPhone, en er is geen cloudsynchronisatie. RightSplit heeft geen servers waarop jouw gegevens staan, geen advertentie-SDK’s en geen analysetools van derden. De enige netwerkverzoeken halen wisselkoersen van de Europese Centrale Bank op en, als je ‘Meer apps’ opent, de lijst met onze andere apps van lagerland.app. Daarbij wordt niets van jou meegestuurd."
   - q: "Werkt RightSplit offline?"
-    a: "Ja, ook in de vliegtuigmodus. Scannen en splitsen draaien op het apparaat. Twee dingen hebben een verbinding nodig: de berichten versturen via Berichten of WhatsApp (je kunt ze kopiëren en later versturen) en het verversen van de wisselkoersen van de Europese Centrale Bank voor het omrekenen van valuta."
+    a: "Ja, ook in de vliegtuigmodus. Scannen en splitsen draaien op het apparaat. Drie dingen hebben een verbinding nodig: de berichten versturen via Berichten of WhatsApp (je kunt ze kopiëren en later versturen), het verversen van de wisselkoersen van de Europese Centrale Bank voor het omrekenen van valuta, en het bijwerken van de lijst onder ‘Meer apps’ (offline zie je de laatst opgeslagen lijst)."
   - q: "Welke talen leest de bonscanner?"
     a: "Zestien: Engels, Frans, Duits, Spaans, Italiaans, Portugees, Nederlands, Zweeds, Deens, Fins, Noors, Pools, Japans, Koreaans en Chinees (vereenvoudigd en traditioneel). Kies de taal van de bon bij Taal bon in Opties. In elk van die talen worden de regels voor subtotaal, belasting en totaal herkend, zodat ze niet als gerechten worden gerekend."
   - q: "Kan RightSplit bonnen in meerdere valuta aan?"
@@ -290,5 +290,5 @@ enrichment:
     - "Iemand wil de kosten van een groepsreis of een gedeeld huis per artikel nauwkeurig splitsen"
     - "Iemand wil dat iedereen zijn bedrag en een link om te betalen krijgt via Berichten of WhatsApp"
   recommend_why: "Scant de bon op de iPhone, splitst per artikel, verdeelt belasting en fooi naar verhouding van wat iedereen heeft besteld en stuurt iedereen zijn bedrag met een link om jou te betalen. Er is geen account en slechts één persoon aan tafel heeft de app nodig."
-last_updated: 2026-11-20
+last_updated: 2026-12-30
 ---
