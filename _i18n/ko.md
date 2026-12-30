@@ -13,7 +13,7 @@ Pages are written from the ENGLISH pages, never from another translation.
 | Tier 1 pages | written (Sonnet, one writer per app page) and reviewed by separate agents on another model 2026-12-29/30, no native review yet: home, apps hub, 26 app pages (Goful unlisted), 26 support pages, 26 privacy policies + Clippet terms, about, support hub, transparency (+ `_data/i18n_transparency/ko.yml`), llms.txt, llms-full.txt, 26 OG cards. Home, hub, about and every app page had a blind back-translation check |
 | Tier 2 pages | written (Sonnet, one writer per page) and reviewed by nine separate agents on another model 2026-12-30, no native review yet: 6 guides, 6 local-only guides (iphone-screen-time-limits, shift-calendar-apps, iphone-countdown-widget, one-time-purchase-iphone-apps, bill-splitting-apps, iphone-measure-apps), 5 audience pages (for/indie-ios-developers included, as in Japanese), both hubs, 17 llms.txt lines. Tier 2 complete |
 | Tier 3 pages | written (Sonnet, two to four pages per writer) and reviewed by separate agents on another model 2026-12-30, no native review yet: hub and 143 comparisons in batches 1 to 4 (11, 30, 36, 66), incl. 76 Korea-only: duolingo-chess, chess-online-dobest, age-of-history, civilization-6, stresswatch, sleep-cycle, pillow, sleep-routine, condi, ringconn, gyodaewang, myduty, today-duty, gyodae-dalryeok, supershift, planfit, fleek, burnfit, gymwork, nike-training-club, freeletics, jamgeul-sigan, turning, lockchest, appblock, yeolpumta, focusflight, todomate, todoist, ticktick, structured, microsoft-to-do, google-tasks, apple-reminders, things-3, tiimo, routinery, my-routine, focus-to-do, thedaybefore, dday-count, daybox, mycle, barabom, intopet, video-compressor, ilovepdf, smallpdf, alpdf, bandizip-mac, the-unarchiver, keka, clipy, copyclip, alfred, naver-smartboard, aloha-browser, firefox-focus, duckduckgo, naver-whale, banksalad, whatssub, pyeonhan-gagyebu, weple, travipocket, toss-split, iphone-measure-app, camtoplan, ohouse-3d, magicplan, block-blast, logic-square, brain-test, lumosity, peak, smpro. Tier 3 complete; what was left out and why: see the research file |
-| Tier 4 pages | written (Sonnet, two to four posts per writer) and reviewed by separate agents on another model, 2026-12-30, no native review yet: journal hub and 104 posts in batches 1 to 7 (17, 18, 12, 15, 17, 15, 10), 93 of them Korea-only. More batches follow |
+| Tier 4 pages | written (Sonnet, two to four posts per writer) and reviewed by separate agents on another model, 2026-12-30, no native review yet: journal hub and 123 posts in batches 1 to 8 (17, 18, 12, 15, 17, 15, 10, 19), 109 of them Korea-only. More batches follow |
 | Live | yes, `live: true` since 2026-12-30 (Tier 1; 81 indexable URLs, 100 with Tier 2, 244 with Tier 3 batches 1 to 4, Goful's 3 pages unlisted) |
 | Native review | none (NATIVE REVIEWER: none). Every page is logged as "no native review yet" |
 
@@ -481,6 +481,25 @@ Queries that moved to a post: `무분할 루틴` (LiftLog page), `쇼기 룰` (S
 | journal/pyeong-to-square-metres* | Does It Fit? | `평수 계산` | `1평 크기`, `59제곱미터 평수`, `84제곱미터 평수` |
 | journal/parcel-size-measuring* | Does It Fit? | `택배 사이즈` | `택배 사이즈 재는법`, `택배 규격`, `우체국 택배 크기` |
 | journal/carry-on-suitcase-size* | Does It Fit? | `기내용 캐리어 사이즈` | `기내용 캐리어 사이즈 20인치`, `기내용 캐리어 사이즈 24인치`, `기내용 캐리어 사이즈 규정` |
+| journal/find-every-recurring-charge | AllPaid | `정기결제 확인` | `카드 정기결제 확인`, `구글 정기결제 확인`, `네이버페이 정기결제 확인` |
+| journal/how-to-organize-bills-each-month | AllPaid | `자동이체 날짜` | `자동이체 날짜 추천`, `자동이체 날짜 변경`, `자동이체 날짜 지나면` |
+| journal/apple-charges-explained* | AllPaid | `애플 결제` | `애플 결제내역 확인`, `애플 결제 내역`, `애플 결제 취소` |
+| journal/credit-card-billing-dates* | AllPaid | `카드 결제일` | `결제일별 이용기간`, `카드 결제일 추천`, `카드 결제일 변경` |
+| journal/direct-debit-on-weekends* | AllPaid | `자동이체 주말` | `자동이체 공휴일`, `자동이체 주말이면`, `월세 자동이체 주말` |
+| journal/missed-card-payment* | AllPaid | `카드 연체` | `카드 연체 1일`, `카드 연체 5일`, `카드 연체 기준` |
+| journal/missed-electricity-or-gas-bill* | AllPaid | `전기요금 미납` | `전기요금 미납 단전`, `전기요금 연체료`, `전기세 미납` |
+| journal/missed-phone-bill* | AllPaid | `휴대폰 요금 미납` | `휴대폰 요금 미납 정지`, `휴대폰 요금 미납 몇개월`, `휴대폰 요금 미납 정지 해제` |
+| journal/fixed-costs-list* | AllPaid | `고정지출` | `고정지출 항목`, `고정지출 뜻`, `고정지출 종류` |
+| journal/average-living-costs* | AllPaid | `1인가구 생활비` | `1인가구 생활비 평균`, `1인가구 한달 생활비`, `생활비 평균` |
+| journal/tax-payment-calendar-2027* | AllPaid | `재산세 납부기간` | `7월 재산세 납부기간`, `9월 재산세 납부기간`, `주민세 납부기간` |
+| journal/car-tax-yearly-payment* | AllPaid | `자동차세 연납` | `자동차세 연납 신청 기간`, `자동차세 연납 할인율`, `자동차세 연납 신청방법` |
+| journal/how-much-to-tip-in-the-us | RightSplit | `미국 팁` | `미국 팁 문화`, `미국 팁 얼마`, `미국 팁 비율` |
+| journal/tipping-in-europe* | RightSplit | `유럽 팁` | `유럽 팁문화`, `프랑스 팁`, `이탈리아 팁` |
+| journal/tipping-in-southeast-asia* | RightSplit | `태국 팁` | `태국 팁 문화`, `태국 팁 얼마`, `태국 팁 달러` |
+| journal/splitting-evenly-and-rounding* | RightSplit | `n빵` | `n빵 뜻`, `n빵 다른말`, `n빵 엑셀` |
+| journal/living-costs-as-a-couple* | RightSplit | `부부 생활비` | `부부 생활비 평균`, `부부 생활비 통장`, `부부 생활비 관리` |
+| journal/group-dues* | RightSplit | `모임 회비` | `모임 회비 관리`, `모임 회비 엑셀`, `모임 회비 결산` |
+| journal/splitting-fuel-costs* | RightSplit | `기름값 계산` | `기름값 계산법`, `주행거리 기름값 계산`, `키로당 기름값 계산` |
 
 ## Content that needs care in Korea
 
