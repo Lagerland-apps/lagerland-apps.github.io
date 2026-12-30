@@ -1,0 +1,205 @@
+---
+layout: default
+local_only: true
+permalink: /ko/alternatives/gyodaewang/
+title: "교대왕 앱 사용법, 회사 검색부터 광고 제거까지"
+quick_answer: "교대왕 앱은 설정 > 회사 검색에서 회사를 골라 근무표를 달력과 위젯으로 보는 교대근무 앱이에요. Lagerland Apps가 만든 AfterShift는 달력보다 근무와 근무 사이의 수면과 회복에 집중하는 앱이고, 근무표 공유나 급여 계산은 하지 않아요. 회사 근무표와 연차를 관리하려면 교대왕이 맞아요. 야간근무 뒤의 잠도 살피고 싶다면 교대왕은 그대로 두고 AfterShift를 더해 보세요."
+seo:
+  title: "교대왕 앱 광고 제거와 사용법 | AfterShift"
+  description: "교대왕 앱에서 회사 근무표를 찾는 법, 대근과 연차 기록, 광고 제거 가격을 정리했어요. 근무 사이의 수면을 재는 AfterShift 앱과도 비교해 보세요."
+  keywords:
+    - "교대왕"
+    - "교대왕 어플"
+    - "교대왕 앱"
+    - "교대왕 사용법"
+    - "교대왕 광고 제거"
+    - "교대왕 위젯"
+last_updated: 2026-12-30
+---
+{%- include t.html -%}
+{%- assign app = site.apps | where: "slug", "aftershift" | first -%}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "{{ site.url }}/ko/alternatives/gyodaewang/#webpage",
+  "url": "{{ site.url }}/ko/alternatives/gyodaewang/",
+  "name": {{ page.seo.title | jsonify }},
+  "description": {{ page.seo.description | jsonify }},
+  "isPartOf": { "@id": "{{ site.url }}/ko/#website" },
+  "about": { "@id": "{{ site.url }}/#organization" },
+  "inLanguage": "ko",
+  "breadcrumb": {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Lagerland Apps", "item": "{{ site.url }}/ko/" },
+      { "@type": "ListItem", "position": 2, "name": "비교", "item": "{{ site.url }}/ko/alternatives/" },
+      { "@type": "ListItem", "position": 3, "name": "교대왕 비교", "item": "{{ site.url }}/ko/alternatives/gyodaewang/" }
+    ]
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "ko",
+  "mainEntity": [
+    { "@type": "Question", "name": "교대왕 광고 제거는 얼마인가요?", "acceptedAnswer": { "@type": "Answer", "text": "하단 배너 광고만 없애는 항목은 ￦3,300이에요. 광고 제거와 보기 제한 해제를 묶은 항목은 ￦6,600, 위젯 제한 해제까지 더한 항목은 ￦11,000이에요. 앱은 무료로 내려받아요." } },
+    { "@type": "Question", "name": "교대왕에 우리 회사 근무표가 없으면 어떻게 하나요?", "acceptedAnswer": { "@type": "Answer", "text": "근무표를 직접 만들면 돼요. 동료 근무까지 입력하고 ‘개발자에게 전송’을 체크하면 개발자가 회사 근무표 목록에 추가해 준다고 안내해요. 근무 주기가 일정하지 않은 회사도 근무표 정보를 보내면 추가해 준다고 해요." } },
+    { "@type": "Question", "name": "교대왕은 애플워치에서도 쓸 수 있나요?", "acceptedAnswer": { "@type": "Answer", "text": "네, watchOS 10 이상인 Apple Watch를 지원해요. iPhone과 iPad에는 각각 iOS 17.6, iPadOS 17.6 이상이 필요해요. AfterShift의 Watch 앱은 watchOS 26 이상에서 다음 근무를 보여 주고 낮잠 시간을 재요." } },
+    { "@type": "Question", "name": "교대왕 대신 AfterShift를 써도 되나요?", "acceptedAnswer": { "@type": "Answer", "text": "회사 근무표 검색이나 연차 계산을 쓰고 있다면 교대왕을 계속 쓰는 편이 나아요. AfterShift에도 근무표는 있지만 반복 주기를 직접 넣어야 하고, 급여 계산과 근무표 공유는 없어요. 다른 달력 앱은 교대근무 캘린더 앱 가이드에서 비교해 보세요." } },
+    { "@type": "Question", "name": "AfterShift 앱은 어디까지 무료인가요?", "acceptedAnswer": { "@type": "Answer", "text": "근무표, 건강 앱의 수면 가져오기, 다음 근무에 맞춘 알림까지 무료예요. 컨디션과 수면 점수가 있는 Premium은 월 {P_MONTHLY@aftershift}, 연 {P_YEARLY@aftershift}, 또는 평생 이용권 {P_LIFETIME@aftershift}이에요. 월간과 연간은 {TRIAL@aftershift}으로 시작해요. 점수는 참고용이고 의료 조언이 아니에요." } }
+  ]
+}
+</script>
+
+<section class="hero hero--home">
+  <div class="hero-left reveal">
+    <p class="overline">회사 근무표 검색 · 대근과 연차 · 광고 제거</p>
+    <h1 class="h1">교대왕 앱 사용법<br><span class="gradient-text">회사 검색부터 위젯까지</span></h1>
+    <p class="lead">교대왕은 회사 근무표를 달력에 올려 두는 앱이고, AfterShift는 그 근무와 근무 사이에 얼마나 잤는지 보는 앱이에요. 쓰임이 달라서 교대왕을 지우지 않고 함께 쓰면 돼요.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="{% include l.html url="/apps/aftershift/" %}"{% if l_en %} hreflang="en"{% endif %}>AfterShift 앱 보기{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+      <a class="btn btn-secondary" href="#compare">차이 보기</a>
+    </div>
+  </div>
+</section>
+
+{% include quick-answer.html %}
+
+<section id="compare" class="section reveal">
+  <h2 class="h2">근무표를 보는 앱, 잠을 챙기는 앱</h2>
+  <p class="lead">교대왕의 기능은 한국 App Store에 실린 설명을 정리했어요.</p>
+  <div class="grid grid-2 stagger">
+    <div class="card">
+      <div class="card-title">근무표 만들기</div>
+      <div class="card-text"><strong>AfterShift:</strong> ‘3교대’, ‘파나마 (2-2-3)’ 같은 기본 주기를 고르거나 최대 12주짜리 주기를 직접 만들어요. 근무표는 8주 앞까지 채워져요.<br><br><strong>교대왕:</strong> 설정 > 회사 검색에서 회사를 고르면 근무표를 바로 써요. 등록된 회사 근무표는 3,000개 이상이고, 찾는 회사가 없으면 직접 만들어요.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">대근과 근무 변경</div>
+      <div class="card-text"><strong>AfterShift:</strong> 근무를 길게 눌러 연장하거나 옮기거나 다른 근무와 바꿔요. 초과 근무 기록은 Premium 기능이에요.<br><br><strong>교대왕:</strong> 휴가, 대근, 바뀐 근무를 근무표에 반영해요. 날짜를 누르면 메모와 초과 근무 시간을 적을 수 있고, 연차도 계산해 줘요.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">주기가 없는 근무</div>
+      <div class="card-text"><strong>AfterShift:</strong> 반복 주기 없이 근무를 하나씩 추가해도 돼요. 근무 유형과 휴무일 이름은 직장에서 쓰는 말로 정해요.<br><br><strong>교대왕:</strong> 간호사처럼 근무가 불규칙하면 설정 > 새로 만들기에서 ‘직접입력타입’을 골라요. 그러면 메인 화면에서 근무를 직접 입력해요.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">위젯</div>
+      <div class="card-text"><strong>AfterShift:</strong> 위젯 7개 중 ‘다음 근무’, ‘근무 계획’, ‘근무표’는 무료예요. 컨디션과 수면 부채를 보여 주는 위젯은 Premium이에요.<br><br><strong>교대왕:</strong> 홈 화면에서 근무 일정을 바로 확인해요. ‘위젯제한해제’는 ￦6,600짜리 앱 내 구입이에요.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">캘린더와 공휴일</div>
+      <div class="card-text"><strong>AfterShift:</strong> 직장 캘린더에서 근무를 찾아 주고, 검토한 뒤 추가해요. 무료 버전은 캘린더 1개를 14일 앞까지 읽어요.<br><br><strong>교대왕:</strong> 기본 캘린더의 일정을 가져오고, 공휴일과 음력도 함께 표시해요.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">매일 보는 화면</div>
+      <div class="card-text"><strong>AfterShift:</strong> 건강 앱의 수면을 낮잠까지 가져와 근무 사이에 잔 시간을 보여 줘요. 취침 준비와 카페인 마감 알림은 다음 근무를 따라가요.<br><br><strong>교대왕:</strong> 근무 일정을 달력이나 표로 봐요. 근무마다 원하는 색을 정할 수도 있어요.</div>
+    </div>
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">교대왕과 AfterShift 비교표</h2>
+  <p class="lead">기능과 요금을 짧게 모았어요.</p>
+  <div class="card" style="overflow-x:auto;padding:0;">
+    <table class="compare-matrix" style="width:100%;border-collapse:collapse;font-size:var(--text-sm);">
+      <thead>
+        <tr style="text-align:left;">
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">기능</th>
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">AfterShift</th>
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">교대왕</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>주된 일</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">근무 사이 수면·회복</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">근무표 달력</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>근무표 넣기</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">반복 주기 설정</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">회사 검색, 직접 입력</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>대근·근무 변경</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">근무 옮기기·바꾸기</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">근무표에 반영</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>캘린더</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">무료는 1개, 14일 앞까지</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">기본 캘린더 일정, 공휴일</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>위젯</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">무료 3개, Premium 4개</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">홈 화면 위젯</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>광고</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">없음</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">배너 광고 제거 ￦3,300</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>기기</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">iPhone, Apple Watch</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">iPhone, iPad, Apple Watch</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>요금</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">무료, Premium 선택</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">무료, 앱 내 구입</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);"><strong>맞는 사람</strong></td><td style="padding:var(--s-3) var(--s-4);">근무 뒤 잠이 고민인 사람</td><td style="padding:var(--s-3) var(--s-4);">회사 근무표가 필요한 사람</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="testimonials-footnote" style="margin-top:var(--s-3);">가격과 평점은 한국 App Store 기준이에요(2026년 12월 30일 확인). 교대왕의 평점은 5점 만점에 4.8점(평가 27,277개)이에요. 가격과 기능은 바뀔 수 있어요.</p>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">교대왕만 쓸까, AfterShift를 더할까</h2>
+  <div class="grid grid-2 stagger">
+    <div class="card">
+      <div class="card-title">AfterShift 앱이 맞는 사람</div>
+      <ul class="bullets">
+        <li>야간근무 뒤에 낮잠까지 합쳐 얼마나 잤는지 보고 싶은 사람</li>
+        <li>카페인 마감과 취침 준비 알림을 다음 근무에 맞추려는 사람</li>
+        <li>광고와 계정이 없는 앱을 찾는 사람</li>
+        <li>Apple Watch나 수면 앱으로 수면을 기록하는 사람</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="card-title">교대왕 앱이 맞는 사람</div>
+      <ul class="bullets">
+        <li>회사 근무표를 검색해 바로 쓰려는 사람</li>
+        <li>대근, 휴가, 연차를 근무표에서 관리하는 사람</li>
+        <li>음력과 공휴일을 근무와 함께 보는 사람</li>
+        <li>iPad에서도 근무표를 보는 사람</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+{% if app %}
+<section class="section reveal">
+  <h2 class="h2">AfterShift 앱 소개</h2>
+  <div class="grid grid-2 stagger">
+    {% include app-card.html app=app %}
+  </div>
+</section>
+{% endif %}
+
+<section id="faq" class="section reveal">
+  <div class="section-center"><p class="overline">질문</p><h2 class="h2">자주 묻는 질문</h2></div>
+  <div class="faq">
+    <details class="faq-item" open><summary>교대왕 광고 제거는 얼마인가요?</summary><div class="faq-a">하단 배너 광고만 없애는 항목은 ￦3,300이에요. 광고 제거와 보기 제한 해제를 묶은 항목은 ￦6,600, 위젯 제한 해제까지 더한 항목은 ￦11,000이에요. 앱은 무료로 내려받아요.</div></details>
+    <details class="faq-item"><summary>교대왕에 우리 회사 근무표가 없으면 어떻게 하나요?</summary><div class="faq-a">근무표를 직접 만들면 돼요. 동료 근무까지 입력하고 ‘개발자에게 전송’을 체크하면 개발자가 회사 근무표 목록에 추가해 준다고 안내해요. 근무 주기가 일정하지 않은 회사도 근무표 정보를 보내면 추가해 준다고 해요.</div></details>
+    <details class="faq-item"><summary>교대왕은 애플워치에서도 쓸 수 있나요?</summary><div class="faq-a">네, watchOS 10 이상인 Apple Watch를 지원해요. iPhone과 iPad에는 각각 iOS 17.6, iPadOS 17.6 이상이 필요해요. AfterShift의 Watch 앱은 watchOS 26 이상에서 다음 근무를 보여 주고 낮잠 시간을 재요.</div></details>
+    <details class="faq-item"><summary>교대왕 대신 AfterShift를 써도 되나요?</summary><div class="faq-a">회사 근무표 검색이나 연차 계산을 쓰고 있다면 교대왕을 계속 쓰는 편이 나아요. AfterShift에도 근무표는 있지만 반복 주기를 직접 넣어야 하고, 급여 계산과 근무표 공유는 없어요. 다른 달력 앱은 <a href="/ko/guides/shift-calendar-apps/">교대근무 캘린더 앱 가이드</a>에서 비교해 보세요.</div></details>
+    <details class="faq-item"><summary>AfterShift 앱은 어디까지 무료인가요?</summary><div class="faq-a">근무표, 건강 앱의 수면 가져오기, 다음 근무에 맞춘 알림까지 무료예요. 컨디션과 수면 점수가 있는 Premium은 월 {P_MONTHLY@aftershift}, 연 {P_YEARLY@aftershift}, 또는 평생 이용권 {P_LIFETIME@aftershift}이에요. 월간과 연간은 {TRIAL@aftershift}으로 시작해요. 점수는 참고용이고 의료 조언이 아니에요.</div></details>
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">다른 교대근무 앱 비교</h2>
+  <p class="lead">근무표 앱을 고르는 중이라면 이어서 보세요.</p>
+  <div class="grid grid-3 stagger">
+    <a class="card" href="/ko/alternatives/myduty/">
+      <div class="card-title">마이듀티 사용법과 근무표 공유, 그룹 만들기</div>
+      <div class="card-text">병동 동료와 근무표를 공유하려면 마이듀티를 쓰세요. 나이트 뒤에 얼마나 자고 회복했는지는 AfterShift 앱이 알려 줘요.</div>
+    </a>
+    <a class="card" href="/ko/alternatives/today-duty/">
+      <div class="card-title">오늘근무 앱의 급여 계산, 근무 알람, 캘린더 연동</div>
+      <div class="card-text">오늘근무는 급여를 계산하고 그룹으로 근무표를 공유하는 앱이에요. AfterShift 앱에는 두 기능이 없고, 근무 사이의 수면과 회복을 챙겨요.</div>
+    </a>
+    <a class="card" href="/ko/alternatives/gyodae-dalryeok/">
+      <div class="card-title">교대달력 앱, 회사 근무표와 잔업시간 관리</div>
+      <div class="card-text">교대달력에서는 회사 근무일과 누적 잔업시간을 관리해요. 퇴근한 뒤 충분히 잤는지 궁금할 때는 AfterShift 앱을 보면 돼요.</div>
+    </a>
+  </div>
+  <div class="actions" style="margin-top:var(--s-4);justify-content:center;">
+    <a class="btn btn-secondary" href="{% include l.html url="/alternatives/" %}"{% if l_en %} hreflang="en"{% endif %}>{{ t.alt_all_comparisons }}{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>
+
+<section class="cta-section reveal">
+  <p class="overline">사용해 보기</p>
+  <h2 class="h2">달력은 그대로, 잠만 더하기</h2>
+  <p class="lead">근무 주기를 한 번 넣고 건강 앱의 수면을 가져와 보세요. 여기까지는 무료예요.</p>
+  <div class="actions">
+    <a class="btn btn-primary" href="{% include l.html url="/apps/aftershift/" %}"{% if l_en %} hreflang="en"{% endif %}>AfterShift 자세히 보기{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>

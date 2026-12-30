@@ -185,7 +185,7 @@ faq:
   - q: "GymLogger X는 어떤 앱인가요?"
     a: "iPhone용 근력 운동 기록 앱이고, Apple Watch 앱도 함께 있어요. 지난번 수치가 이미 적힌 세트 줄에 기록하고, 기본 프로그램 44개 중 하나나 Smart Program Creator가 짠 프로그램을 따라 해요. Pro에서는 내 기록에서 나오는 정체기, 피로, 근육 밸런스 신호를 볼 수 있어요. 종목은 1,500개(동작 애니메이션은 Pro)이고 40개 언어를 지원해요. 핵심 기능은 무료예요. Pro는 월 {P_MONTHLY} 또는 연 {P_YEARLY}(각각 {TRIAL}으로 시작)이고, 1회 결제하는 평생 이용권은 {P_LIFETIME}이에요."
   - q: "Strong, Hevy, Fitbod와는 뭐가 다른가요?"
-    a: "GymLogger X 앱은 계정이 필요 없어요. 2026년 5월 13일에 확인했을 때 Strong, Hevy, Fitbod는 모두 가입을 요구했어요. Apple Watch 앱은 무료이고, 심박수가 회복되면 알려 줄 수 있는 휴식 타이머가 있어요. Pro는 구독으로도, 1회 결제하는 평생 이용권으로도 살 수 있어요. 코칭은 정해진 규칙에 따라 내 기록으로 iPhone에서 계산하고, 챗봇은 없어요. 자세한 비교는 <a href=\"/alternatives/strong-workout-app/\" hreflang=\"en\">Strong</a> (영문), <a href=\"/alternatives/fitbod/\" hreflang=\"en\">Fitbod</a> (영문) 페이지에 있어요."
+    a: "GymLogger X 앱은 계정이 필요 없어요. 2026년 5월 13일에 확인했을 때 Strong, Hevy, Fitbod는 모두 가입을 요구했어요. Apple Watch 앱은 무료이고, 심박수가 회복되면 알려 줄 수 있는 휴식 타이머가 있어요. Pro는 구독으로도, 1회 결제하는 평생 이용권으로도 살 수 있어요. 코칭은 정해진 규칙에 따라 내 기록으로 iPhone에서 계산하고, 챗봇은 없어요. 자세한 비교는 <a href=\"/ko/alternatives/strong-workout-app/\">Strong</a>, <a href=\"/ko/alternatives/fitbod/\">Fitbod</a> 페이지에 있어요. <a href=\"/ko/alternatives/gymwork/\">짐워크</a>, <a href=\"/ko/alternatives/jefit/\">Jefit</a>, <a href=\"/ko/alternatives/stronglifts-5x5/\">StrongLifts 5x5</a>와 비교한 글도 있어요."
   - q: "Smart Program Creator는 무엇인가요?"
     a: "장비, 목표, 부상, 일정, 선호에 맞춰 프로그램을 짜 주는 단계별 설정 도구예요. 분할(무분할, 상체/하체, 밀기/당기기/하체, 밀기/당기기, 아놀드 스플릿, 브로 스플릿), 주당 일수, 운동 시간, 기간(4주, 8주, 12주 또는 기한 없음), 주기화(선형, 비선형, 블록, 웨이브)를 골라요. 부상은 신체 부위와 피할 동작으로 입력해요. 시작 전에 미리보기에서 디로드 주, 부상 예방 워밍업, 부상 부위에 맞춘 조정을 확인하고, 종목을 바꾸거나 다시 생성할 수 있어요. 무료로 쓸 수 있고, 무료 버전에서는 프로그램을 한 번에 하나만 둬요."
   - q: "RPE나 RIR도 기록할 수 있나요?"

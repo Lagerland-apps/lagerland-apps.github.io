@@ -12,9 +12,9 @@ Pages are written from the ENGLISH pages, never from another translation.
 | Keyword research (Tier 1) | 2026-12-29: Google suggest (hl=ko, gl=kr), Daum suggest, Bing (ko-KR), Apple's iTunes Search API (country=kr), "관련 질문" on google.com for 9 queries, Search Console filtered to Korea, our own Korean keyword fields and Korean impressions (AppMeta Pulse). Naver was not read: see "Naver" below. Raw data: `_i18n/ko-keywords.md` |
 | Tier 1 pages | written (Sonnet, one writer per app page) and reviewed by separate agents on another model 2026-12-29/30, no native review yet: home, apps hub, 26 app pages (Goful unlisted), 26 support pages, 26 privacy policies + Clippet terms, about, support hub, transparency (+ `_data/i18n_transparency/ko.yml`), llms.txt, llms-full.txt, 26 OG cards. Home, hub, about and every app page had a blind back-translation check |
 | Tier 2 pages | written (Sonnet, one writer per page) and reviewed by nine separate agents on another model 2026-12-30, no native review yet: 6 guides, 6 local-only guides (iphone-screen-time-limits, shift-calendar-apps, iphone-countdown-widget, one-time-purchase-iphone-apps, bill-splitting-apps, iphone-measure-apps), 5 audience pages (for/indie-ios-developers included, as in Japanese), both hubs, 17 llms.txt lines. Tier 2 complete |
-| Tier 3 pages | written (Sonnet, two to four pages per writer) and reviewed by separate agents on another model 2026-12-30, no native review yet: hub and 11 comparisons in batch 1 (11), incl. 4 Korea-only: duolingo-chess, chess-online-dobest, age-of-history, civilization-6. More batches follow |
+| Tier 3 pages | written (Sonnet, two to four pages per writer) and reviewed by separate agents on another model 2026-12-30, no native review yet: hub and 41 comparisons in batches 1 to 2 (11, 30), incl. 21 Korea-only: duolingo-chess, chess-online-dobest, age-of-history, civilization-6, stresswatch, sleep-cycle, pillow, sleep-routine, condi, ringconn, gyodaewang, myduty, today-duty, gyodae-dalryeok, supershift, planfit, fleek, burnfit, gymwork, nike-training-club, freeletics. More batches follow |
 | Tier 4 | not started: the blog links to English |
-| Live | yes, `live: true` since 2026-12-30 (Tier 1; 81 indexable URLs, 100 with Tier 2, 112 with Tier 3 batch 1, Goful's 3 pages unlisted) |
+| Live | yes, `live: true` since 2026-12-30 (Tier 1; 81 indexable URLs, 100 with Tier 2, 142 with Tier 3 batches 1 to 2, Goful's 3 pages unlisted) |
 | Native review | none (NATIVE REVIEWER: none). Every page is logged as "no native review yet" |
 
 ## Market and register
@@ -238,6 +238,36 @@ strings, and a script built the pages (`~/Downloads/githubcode/tools-translation
 | alternatives/risk-global-domination | Sabres & Rails | `리스크 게임` | `리스크 보드 게임`, `리스크 보드 게임 방법`, `risk global domination` |
 | alternatives/age-of-history* | Sabres & Rails | `에이지 오브 히스토리 3` | `에이지 오브 히스토리2`, `에이지 오브 히스토리`, `age of history 3` |
 | alternatives/civilization-6* | Sabres & Rails | `문명6 모바일` | `문명 모바일`, `문명모바일`, `문명 모바일 pc` |
+| alternatives/whoop | Observa | `whoop 구독료` | `whoop 가격`, `whoop 구독`, `whoop 밴드` |
+| alternatives/oura | Observa | `오우라링 구독료` | `오우라링 구독`, `오우라링 가격`, `오우라링 구독 가격` |
+| alternatives/autosleep | Observa | `오토슬립 사용법` | `오토슬립`, `오토슬립 앱`, `애플워치 오토슬립` |
+| alternatives/bevel | Observa | `bevel 앱` | `bevel 가격`, `bevel 구독`, `bevel 대체 앱` |
+| alternatives/athlytic | Observa | `athlytic` | `athlytic app`, `athlytic price`, `athlytic app cost` |
+| alternatives/welltory | Observa | `웰토리` | `welltory`, `welltory app`, `welltory garmin` |
+| alternatives/gentler-streak | Observa | `gentler streak 후기` | `gentler streak`, `gentler streak app`, `gentler streak review` |
+| alternatives/stresswatch* | Observa | `스트레스워치 후기` | `stresswatch 후기`, `애플워치 스트레스워치`, `스트레스워치 앱` |
+| alternatives/sleep-cycle* | Observa | `슬립사이클 무료` | `슬립사이클 가격`, `슬립사이클 후기`, `슬립사이클 애플워치` |
+| alternatives/pillow* | Observa | `필로우 앱` | `pillow 앱`, `필로우 수면 앱`, `pillow 수면 추적` |
+| alternatives/sleep-routine* | Observa | `슬립루틴 후기` | `슬립루틴 앱`, `슬립루틴`, `에이슬립 슬립루틴` |
+| alternatives/condi* | Observa | `컨디 앱` | `애플워치 스트레스`, `condi 앱`, `컨디 앱 가격` |
+| alternatives/ringconn* | Observa | `링콘 링` | `링콘 스마트링`, `ringconn`, `ringconn app` |
+| alternatives/gyodaewang* | AfterShift | `교대왕 어플` | `교대왕`, `교대왕 앱`, `교대왕 사용법` |
+| alternatives/myduty* | AfterShift | `마이듀티 사용법` | `마이듀티`, `마이듀티 앱`, `마이듀티 공유` |
+| alternatives/today-duty* | AfterShift | `오늘근무 어플` | `오늘근무`, `오늘근무 앱`, `오늘근무 사용법` |
+| alternatives/gyodae-dalryeok* | AfterShift | `교대달력 어플` | `교대달력`, `교대달력 앱`, `포스코 교대달력` |
+| alternatives/supershift* | AfterShift | `슈퍼시프트` | `supershift`, `supershift calendar`, `supershift app free` |
+| alternatives/rise-sleep-tracker | AfterShift | `rise 수면 앱` | `rise 앱`, `rise sleep`, `rise sleep tracker` |
+| alternatives/hevy | LiftLog | `hevy 앱` | `헤비 앱`, `hevy 구독`, `hevy 어플` |
+| alternatives/strong-workout-app | GymLogger X | `스트롱 앱` | `strong 앱`, `스트롱 앱 대체`, `스트롱 앱 가격` |
+| alternatives/fitbod | GymLogger X | `fitbod 후기` | `fitbod`, `fitbod app`, `fitbod price` |
+| alternatives/jefit | GymLogger X | `jefit` | `jefit app`, `jefit apple watch`, `jefit vs hevy` |
+| alternatives/stronglifts-5x5 | GymLogger X | `스트롱리프트 5x5 어플` | `스트롱리프트 5x5 루틴`, `스트롱리프트 5x5 후기`, `스트롱리프트 5x5` |
+| alternatives/planfit* | LiftLog | `플랜핏 유료 무료 차이` | `플랜핏 가격`, `플랜핏 무료 유료 차이`, `플랜핏 프리미엄 가격` |
+| alternatives/fleek* | LiftLog | `플릭 운동 앱` | `플릭 앱`, `플릭 pro 가격`, `플릭 운동 기록` |
+| alternatives/burnfit* | LiftLog | `번핏 가격` | `번핏 프로 가격`, `번핏 구독`, `번핏 대체` |
+| alternatives/gymwork* | GymLogger X | `짐워크 무료 유료 차이` | `짐워크 가격`, `짐워크 환불`, `짐워크 프로 가격` |
+| alternatives/nike-training-club* | LiftLog | `나이키 트레이닝 클럽 후기` | `나이키 트레이닝 클럽 앱`, `나이키 트레이닝 클럽`, `나이키 트레이닝 클럽(ntc)` |
+| alternatives/freeletics* | LiftLog | `프리레틱스 후기` | `프리레틱스 루틴`, `프리레틱스`, `프리레틱스 프로그램` |
 
 ## Content that needs care in Korea
 
@@ -336,7 +366,7 @@ Home H1 내 iPhone, 일상에 더 쓸모 있게; About H1 귀찮게 굴지 않�
 
 ## Review log
 
-- 2026-12-30: Tier 3 batch 1 reviewed in 21 groups against the English pages, the saved Korean listings and the makers' pages; the hub by one more agent. No native review yet.
+- 2026-12-30: Tier 3 batches 1 to 2 reviewed in 21 groups against the English pages, the saved Korean listings and the makers' pages; the hub by one more agent. No native review yet.
 - 2026-12-29: ko.yml reviewed by a second model (copy-editing pass, placeholders, endings per place of printing). No native review yet.
 - 2026-12-30: Tier 2 reviewed in nine groups against the English pages, the saved Korean listings and Apple Korea's guide (30 to 86 strings changed per page, meaning on nearly every page; titles and `quick_answer` read once more by the main session). No native review yet.
 - 2026-12-30: Tier 1 reviewed in 14 groups (40 to 170 strings changed per app page, meaning somewhere on nearly every page); H1s, titles and `quick_answer` read once more by the main session. No native review yet.

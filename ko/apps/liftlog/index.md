@@ -184,8 +184,8 @@ comparison_table:
     - feature: "결제를 멈춘 뒤의 운동 기록"
       values:
         - "한 번도 구입하지 않아도 보기와 내보내기 가능"
-        - "Pro가 없으면 읽기 전용"
-        - "Pro가 없으면 읽기 전용"
+        - "무료 버전으로 계속 저장, 내 루틴은 3개까지"
+        - "무료 버전으로 계속 기록, 전체 운동 기록은 Pro"
         - "구독이 끝나면 사라짐"
   footnote: "다른 앱 정보는 2026년 기준으로 공개된 자료에 나온 기능이에요. 요금 방식은 2026년 10월 29일에 미국 App Store에서 확인했어요. LiftLog 앱은 {P_IAP:Minimum} 기본, {P_IAP:Suggested} 표준, {P_IAP:Supporter} 후원, {P_IAP:Patron} 패트런 중 한 등급을 한 번만 골라요. 현재 가격은 App Store에 표시된 가격이 기준이에요."
 
@@ -253,7 +253,7 @@ faq:
   - q: "같은 앱인데 왜 구매 등급이 네 가지인가요?"
     a: "LiftLog는 적당하다고 생각하는 만큼 내는 앱이에요. 네 등급 모두 똑같은 앱이 열리고, 더 낸 금액은 개발비에 보태져요. 이렇게 정한 이유는 <a href=\"/journal/liftlog-pay-what-you-can/\" hreflang=\"en\">출시 블로그 글</a> (영문)에 있어요."
   - q: "GymLogger X와는 뭐가 다른가요?"
-    a: "둘 다 Lagerland Apps의 근력 운동 기록 앱이에요. LiftLog 앱은 iPhone 전용이고, 7일 체험 뒤 1회 결제로 써요. 기본 프로그램 40개, ‘스마트 무게 추천’, 위젯 10개가 있어요. GymLogger X는 Apple Watch 앱을 따로 갖춘 별개의 앱이에요. 손목에서 세트를 기록하고 싶다면 GymLogger X를 고르세요. 기능과 가격은 GymLogger X 페이지에 있어요."
+    a: "둘 다 Lagerland Apps의 근력 운동 기록 앱이에요. LiftLog 앱은 iPhone 전용이고, 7일 체험 뒤 1회 결제로 써요. 기본 프로그램 40개, ‘스마트 무게 추천’, 위젯 10개가 있어요. GymLogger X는 Apple Watch 앱을 따로 갖춘 별개의 앱이에요. 손목에서 세트를 기록하고 싶다면 GymLogger X를 고르세요. 기능과 가격은 GymLogger X 페이지에 있어요. 다른 회사 앱과의 비교는 <a href=\"/ko/alternatives/hevy/\">Hevy</a>, <a href=\"/ko/alternatives/planfit/\">플랜핏</a>, <a href=\"/ko/alternatives/fleek/\">플릭</a>, <a href=\"/ko/alternatives/burnfit/\">번핏</a>, <a href=\"/ko/alternatives/nike-training-club/\">Nike Training Club</a>, <a href=\"/ko/alternatives/freeletics/\">Freeletics</a> 페이지에 있어요."
   - q: "LiftLog를 Apple Watch에서 쓸 수 있나요?"
     a: "아니요. LiftLog 앱은 iPhone 전용이고 Apple Watch 앱이 없어요. 건강 앱 내보내기를 켜면 끝낸 운동이 Apple 건강 앱에 저장되고 활동 링에도 반영돼요."
   - q: "어떤 프로그램이 들어 있나요?"
