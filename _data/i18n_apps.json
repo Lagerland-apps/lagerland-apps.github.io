@@ -11942,7 +11942,7 @@
      "q": "EarnLock 앱은 어떤 앱인가요?"
     },
     {
-     "a": "이런 앱은 앱을 열기 전에 잠깐 멈추게 하거나, 타이머를 두거나, 한 번 더 탭하게 해요. EarnLock 앱은 그 자리에 Apple 건강 앱으로 재는 하루 활동 목표를 둬요. 절반을 채우면 앱 일부가 하루 한 번 약 1시간 열리고, 목표를 다 채우면 자정까지 모두 열려 있어요. 시작은 섀도우 위크예요. 아무것도 막지 않고 원래라면 몇 번 막혔을지만 기록해서, 첫 잠금을 내 습관에 맞출 수 있어요. 계정은 필요 없고, 앱 하나를 잠그는 기능은 계속 무료예요. Premium은 월간, 연간, {P_LIFETIME} 1회 결제 중에서 고르면 돼요. iPhone의 스크린 타임 설정 방법과 다른 차단 앱은 <a href=\"/ko/guides/iphone-screen-time-limits/\">스크린 타임 제한 가이드</a>에 정리했어요.",
+     "a": "이런 앱은 앱을 열기 전에 잠깐 멈추게 하거나, 타이머를 두거나, 한 번 더 탭하게 해요. EarnLock 앱은 그 자리에 Apple 건강 앱으로 재는 하루 활동 목표를 둬요. 절반을 채우면 앱 일부가 하루 한 번 약 1시간 열리고, 목표를 다 채우면 자정까지 모두 열려 있어요. 시작은 섀도우 위크예요. 아무것도 막지 않고 원래라면 몇 번 막혔을지만 기록해서, 첫 잠금을 내 습관에 맞출 수 있어요. 계정은 필요 없고, 앱 하나를 잠그는 기능은 계속 무료예요. Premium은 월간, 연간, {P_LIFETIME} 1회 결제 중에서 고르면 돼요. iPhone의 스크린 타임 설정 방법과 다른 차단 앱은 <a href=\"/ko/guides/iphone-screen-time-limits/\">스크린 타임 제한 가이드</a>에 정리했어요. <a href=\"/ko/alternatives/jamgeul-sigan/\">잠글시간</a>, <a href=\"/ko/alternatives/turning/\">터닝</a>, <a href=\"/ko/alternatives/lockchest/\">락체스트</a>, <a href=\"/ko/alternatives/appblock/\">AppBlock</a>, <a href=\"/ko/alternatives/yeolpumta/\">열품타</a>, <a href=\"/ko/alternatives/focusflight/\">FocusFlight</a>와 비교한 글도 있어요.",
      "q": "Opal, one sec, ScreenZen, Forest 앱과 무엇이 다른가요?"
     },
     {
@@ -12599,7 +12599,7 @@
      "q": "홈 화면에서나 Siri로 돌봄을 기록할 수 있나요?"
     },
     {
-     "a": "파일로 옮길 수 있어요. Pawza 백업(JSON)과 CSV 파일을 가져올 수 있고, 미리보기가 나오며, 가져오기는 언제나 무료예요. 다른 앱과 직접 연결하는 기능은 없어요. 쓰던 앱에서 기록을 PDF로 내보낼 수 있으면 ‘과거 기록 가져오기’로 그 파일도 읽을 수 있어요.",
+     "a": "파일로 옮길 수 있어요. Pawza 백업(JSON)과 CSV 파일을 가져올 수 있고, 미리보기가 나오며, 가져오기는 언제나 무료예요. 다른 앱과 직접 연결하는 기능은 없어요. 쓰던 앱에서 기록을 PDF로 내보낼 수 있으면 ‘과거 기록 가져오기’로 그 파일도 읽을 수 있어요. <a href=\"/ko/alternatives/barabom/\">바라봄</a>, <a href=\"/ko/alternatives/intopet/\">인투펫</a>과의 차이는 앱별 비교 페이지에 있어요.",
      "q": "다른 반려동물 앱의 기록을 옮길 수 있나요?"
     },
     {
@@ -12851,7 +12851,7 @@
   "soon": {
    "faq": [
     {
-     "a": "iPhone과 iPad에서 쓰는 디데이 앱이에요. 여행, 결혼식, 생일, 시험, 출산 예정일처럼 기다리는 날을 추가하면 디데이마다 내 사진과 시작용 체크리스트, 타임라인이 생기고, 홈 화면, 잠금 화면, 스탠바이 위젯 26종에 띄울 수 있어요. 지난 날짜부터 며칠 됐는지도 세어 주고, 끝난 디데이는 추억으로 보관해요.",
+     "a": "iPhone과 iPad에서 쓰는 디데이 앱이에요. 여행, 결혼식, 생일, 시험, 출산 예정일처럼 기다리는 날을 추가하면 디데이마다 내 사진과 시작용 체크리스트, 타임라인이 생기고, 홈 화면, 잠금 화면, 스탠바이 위젯 26종에 띄울 수 있어요. 지난 날짜부터 며칠 됐는지도 세어 주고, 끝난 디데이는 추억으로 보관해요. 다른 디데이 앱과의 차이는 <a href=\"/ko/alternatives/thedaybefore/\">TheDayBefore</a>, <a href=\"/ko/alternatives/dday-count/\">디데이 카운트</a>, <a href=\"/ko/alternatives/daybox/\">DAYBOX</a> 비교에 정리했어요.",
      "q": "Soon. 앱은 어떤 앱인가요?"
     },
     {
@@ -13009,7 +13009,7 @@
      "q": "Apple Watch에서도 쓸 수 있나요?"
     },
     {
-     "a": "투두리스트 앱은 대개 쌓이는 목록을 그대로 두고 놓친 일을 표시해요. Taskful Day 앱은 하루씩 계획하고, 못 끝낸 일을 오늘로 자동으로 옮기며, ‘오늘’ 목록에 기한 초과 표시를 하지 않아요. 하루를 시계, 타임라인, 지도로 볼 수 있고, 계정 없이 iPhone, iPad, Mac, Apple Watch에서 써요. 함께 쓰기 좋은 앱은 <a href=\"/ko/for/calm-productivity/\">연속 기록 압박 없는 생산성 앱 안내</a>에 있어요.",
+     "a": "투두리스트 앱은 대개 쌓이는 목록을 그대로 두고 놓친 일을 표시해요. Taskful Day 앱은 하루씩 계획하고, 못 끝낸 일을 오늘로 자동으로 옮기며, ‘오늘’ 목록에 기한 초과 표시를 하지 않아요. 하루를 시계, 타임라인, 지도로 볼 수 있고, 계정 없이 iPhone, iPad, Mac, Apple Watch에서 써요. 함께 쓰기 좋은 앱은 <a href=\"/ko/for/calm-productivity/\">연속 기록 압박 없는 생산성 앱 안내</a>에 있어요. 앱별 비교는 <a href=\"/ko/alternatives/todomate/\">투두메이트</a>, <a href=\"/ko/alternatives/todoist/\">Todoist</a>, <a href=\"/ko/alternatives/ticktick/\">TickTick</a>, <a href=\"/ko/alternatives/structured/\">Structured</a>, <a href=\"/ko/alternatives/apple-reminders/\">미리 알림</a>, <a href=\"/ko/alternatives/my-routine/\">마이루틴</a> 페이지에 있어요.",
      "q": "다른 투두리스트 앱과 무엇이 다른가요?"
     },
     {
@@ -13135,7 +13135,7 @@
      "q": "Whileback 앱은 무료인가요?"
     },
     {
-     "a": "아니요. 연속 기록, 목표, 점수, 하루 할당량이 없고, 안 한 일을 세지도 않아요. 날짜가 정해지지 않은 일을 한 지 얼마나 됐는지 알고 싶을 때 쓰는 앱이에요. 평소보다 늦어지면 타일에 ‘조금 지났어요’라고 뜨고, 할 때까지 기다려요.",
+     "a": "아니요. 연속 기록, 목표, 점수, 하루 할당량이 없고, 안 한 일을 세지도 않아요. 날짜가 정해지지 않은 일을 한 지 얼마나 됐는지 알고 싶을 때 쓰는 앱이에요. 평소보다 늦어지면 타일에 ‘조금 지났어요’라고 뜨고, 할 때까지 기다려요. 비슷한 기록 앱 <a href=\"/ko/alternatives/last-time-tracker/\">Last Time</a>과 차량 관리 앱 <a href=\"/ko/alternatives/mycle/\">마이클</a>은 따로 비교했어요.",
      "q": "Whileback 앱은 습관 앱인가요?"
     },
     {

@@ -1,0 +1,199 @@
+---
+layout: default
+local_only: true
+permalink: /ko/alternatives/apple-reminders/
+title: "아이폰 미리 알림 사용법, 만들기부터 위치 알림까지"
+quick_answer: "아이폰 미리 알림의 기본 사용법은 ‘새로운 미리 알림’ 버튼을 탭해 제목, 날짜, 시간을 넣고 ‘완료’를 탭하는 거예요. 매일이나 매주 반복하기, 집에 도착할 때 알림 받기, 목록 공유도 돼요. 무료 기본 앱이라 알림과 목록만 필요하다면 이것으로 충분해요. 못 끝낸 일이 알아서 다음 날로 넘어가는 하루 플래너까지 필요하면 Lagerland Apps가 만든 Taskful Day 앱을 더해 보세요."
+seo:
+  title: "아이폰 미리알림 사용법과 반복 알림 설정"
+  description: "아이폰 미리알림 사용법을 만들기, 반복, 위치 알림, 목록 정리 순서로 설명해요. 하루 플래너가 더 필요한 경우도 짚었어요."
+  keywords:
+    - "아이폰 미리알림 사용법"
+    - "아이폰 미리알림"
+    - "아이폰 미리알림 활용"
+    - "아이폰 미리알림 반복"
+    - "아이폰 미리알림 위젯"
+    - "아이폰 미리알림 앱"
+    - "아이폰 미리알림 설정"
+    - "아이폰 미리알림 루틴"
+last_updated: 2026-12-30
+---
+{%- include t.html -%}
+{%- assign app = site.apps | where: "slug", "taskful-day" | first -%}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "{{ site.url }}/ko/alternatives/apple-reminders/#webpage",
+  "url": "{{ site.url }}/ko/alternatives/apple-reminders/",
+  "name": {{ page.seo.title | jsonify }},
+  "description": {{ page.seo.description | jsonify }},
+  "isPartOf": { "@id": "{{ site.url }}/ko/#website" },
+  "about": { "@id": "{{ site.url }}/#organization" },
+  "inLanguage": "ko",
+  "breadcrumb": {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Lagerland Apps", "item": "{{ site.url }}/ko/" },
+      { "@type": "ListItem", "position": 2, "name": "비교", "item": "{{ site.url }}/ko/alternatives/" },
+      { "@type": "ListItem", "position": 3, "name": "미리 알림 비교", "item": "{{ site.url }}/ko/alternatives/apple-reminders/" }
+    ]
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "ko",
+  "mainEntity": [
+    { "@type": "Question", "name": "아이폰 미리알림 반복은 어떻게 설정하나요?", "acceptedAnswer": { "@type": "Answer", "text": "미리 알림을 만들 때 매일, 매주 또는 직접 정한 주기를 고르면 돼요. iOS 27 이상에서 Apple Intelligence를 켠 iPhone 15 Pro, 15 Pro Max, iPhone 16 이상 모델은 ‘매일 오후 5시에 고양이 밥 주기’라고만 적어도 시간과 반복을 채워 줘요." } },
+    { "@type": "Question", "name": "아이폰 미리알림 위젯은 어디에 추가하나요?", "acceptedAnswer": { "@type": "Answer", "text": "iPhone과 iPad는 홈 화면, Mac은 알림 센터에 추가해요. 위젯에서 미리 알림을 보고 바로 완료할 수 있어요." } },
+    { "@type": "Question", "name": "지운 미리 알림을 되살릴 수 있나요?", "acceptedAnswer": { "@type": "Answer", "text": "네, 30일 안이라면 목록 보기의 ‘최근 삭제된 항목’에서 항목을 탭하고 ‘복구’를 탭하세요. 30일이 지나면 영구적으로 삭제돼요." } },
+    { "@type": "Question", "name": "캘린더 앱에서도 미리 알림을 볼 수 있나요?", "acceptedAnswer": { "@type": "Answer", "text": "네. 캘린더 앱에서 ‘캘린더’ 버튼을 탭하고 ‘예정된 미리 알림’을 선택하면 돼요. 캘린더에서 새로 만들고, 완료하고, 편집할 수도 있어요." } },
+    { "@type": "Question", "name": "미리 알림의 할 일을 Taskful Day로 가져올 수 있나요?", "acceptedAnswer": { "@type": "Answer", "text": "네, 완료하지 않은 항목을 한 방향으로 가져오고 중복은 건너뛰어요. 가져온 항목도 무료 한도 50개에 들어가고, 나중에 다시 가져오는 기능은 Pro예요. 두 앱이 계속 동기화되지는 않아요." } }
+  ]
+}
+</script>
+
+<section class="hero hero--home">
+  <div class="hero-left reveal">
+    <p class="overline">기본 앱 · 반복과 위치 알림 · 목록 공유</p>
+    <h1 class="h1">아이폰 미리 알림<br><span class="gradient-text">사용법과 활용</span></h1>
+    <p class="lead">미리 알림은 Apple의 무료 기본 앱이라 따로 살 것이 없어요. 아래 다섯 가지를 익히면 바로 쓸 수 있어요. 하루 계획까지 세우고 싶어지면 그때 <a href="{% include l.html url="/apps/taskful-day/" %}"{% if l_en %} hreflang="en"{% endif %}>Taskful Day{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a> 앱을 더하세요.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="{% include l.html url="/apps/taskful-day/" %}"{% if l_en %} hreflang="en"{% endif %}>Taskful Day 앱 보기{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+      <a class="btn btn-secondary" href="#compare">차이 보기</a>
+    </div>
+  </div>
+</section>
+
+{% include quick-answer.html %}
+
+<section id="compare" class="section reveal">
+  <h2 class="h2">다섯 가지로 익히는 미리 알림</h2>
+  <p class="lead">같은 일을 Taskful Day 앱에서는 어떻게 하는지도 함께 적었어요.</p>
+  <div class="grid grid-2 stagger">
+    <div class="card">
+      <div class="card-title">1. 만들기</div>
+      <div class="card-text"><strong>미리 알림:</strong> 앱에서 ‘새로운 미리 알림’ 버튼을 탭하고 제목, 날짜, 시간을 넣은 뒤 ‘완료’를 탭하세요. Siri에게 “장보기 목록에 양파를 추가해”라고 말해도 돼요. 제어 센터에 미리 알림 버튼을 넣어 두면 어느 화면에서나 바로 적을 수 있어요.<br><br><strong>Taskful Day:</strong> 문장으로 적으면 날짜와 시각이 알아서 채워져요. 음성, Siri, 제어 센터로도 기록해요.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">2. 반복하기</div>
+      <div class="card-text"><strong>미리 알림:</strong> 매일, 매주 또는 직접 정한 주기로 알림을 받아요. ‘격일로 아침 조깅’처럼 말하듯 적어도 반복되는 미리 알림이 만들어져요.<br><br><strong>Taskful Day:</strong> 반복되는 할 일은 다음 날로 넘어가도 원래 주기를 지켜요. 무료 버전에서는 새로 반복되는 할 일도 한도 50개에 들어가요.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">3. 시간과 장소로 알림 받기</div>
+      <div class="card-text"><strong>미리 알림:</strong> 날짜와 시간을 정하거나, 집이나 직장에 도착할 때, 차에 탈 때 알림이 오게 해요. 사람을 태그해 두면 메시지 앱에서 그 사람과 대화할 때 알려 줘요.<br><br><strong>Taskful Day:</strong> 정한 시각에 알림이 오고, 알림은 뒤로 미룰 수 있어요. 위치를 기준으로 한 알림은 없어요.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">4. 목록 정리와 공유</div>
+      <div class="card-text"><strong>미리 알림:</strong> 목록을 만들어 태그와 섹션으로 정리하고, 자주 쓰는 목록은 템플릿으로 저장해요. 식료품 목록은 항목을 종류별로 묶어 줘요. 목록을 공유하면 함께 쓰는 사람에게 항목을 할당할 수도 있어요.<br><br><strong>Taskful Day:</strong> ‘오늘’ 목록을 시간대나 카테고리로 묶어요. 혼자 쓰는 플래너라 공유 목록은 없어요.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">5. 기한이 지난 일</div>
+      <div class="card-text"><strong>미리 알림:</strong> 설정 > 앱 > 미리 알림에 ‘기한 지난 항목으로 표시’가 있어요. 켜 두면 시간 없이 날짜만 정한 미리 알림이 기한을 넘겼을 때 날짜가 빨간색으로 바뀌어요.<br><br><strong>Taskful Day:</strong> 다음에 앱을 열면 어제 못 끝낸 일이 오늘로 옮겨져 있어요. ‘오늘’ 목록에는 기한 초과 표시가 없어요.</div>
+    </div>
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">플래너까지 필요한지 따져 보기</h2>
+  <p class="lead">겹치는 기능과 다른 기능을 골라 나란히 놓았어요.</p>
+  <div class="card" style="overflow-x:auto;padding:0;">
+    <table class="compare-matrix" style="width:100%;border-collapse:collapse;font-size:var(--text-sm);">
+      <thead>
+        <tr style="text-align:left;">
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">기능</th>
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">미리 알림</th>
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">Taskful Day</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>요금</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">무료</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">무료(할 일 누적 50개까지), Pro 월 {P_MONTHLY@taskful-day}, 평생 {P_LIFETIME@taskful-day}</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>알림 기준</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">시간, 위치, 메시지 상대</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">시각</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>목록 공유</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">공유와 항목 할당</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">공유 목록 없음</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>하루 보기</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">스마트 목록 ‘오늘’, 캘린더 앱</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">시계, 타임라인, 지도(Pro)</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>못 끝낸 일</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">날짜를 빨간색으로(설정에서 선택)</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">오늘로 자동 이월</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>동기화</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">iCloud</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Pro, 내 iCloud</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);"><strong>맞는 사람</strong></td><td style="padding:var(--s-3) var(--s-4);">알림과 목록이 중심인 사람</td><td style="padding:var(--s-3) var(--s-4);">하루 계획을 세우는 사람</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="testimonials-footnote" style="margin-top:var(--s-3);">사용법은 Apple의 한국어 iPhone 사용 설명서와 App Store 설명을 따랐어요(2026년 12월 30일 확인). 한국 App Store 평점은 5점 만점에 4.8점(평가 35,600개)이에요. 일부 기능은 언어와 지역에 따라 다르고, iCloud가 아닌 계정에서는 지원되지 않는 기능이 있어요.</p>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">미리 알림이면 충분할까</h2>
+  <div class="grid grid-2 stagger">
+    <div class="card">
+      <div class="card-title">Taskful Day 앱을 더할 만한 사람</div>
+      <ul class="bullets">
+        <li>밀린 일이 빨갛게 쌓이는 화면이 부담스러운 사람</li>
+        <li>하루를 24시간 시계에 놓고 보고 싶은 사람(Pro)</li>
+        <li>미리 알림에 남은 항목을 가져와 하루씩 계획하려는 사람</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="card-title">미리 알림이 맞는 사람</div>
+      <ul class="bullets">
+        <li>특정 장소에 도착할 때 알림이 필요한 사람</li>
+        <li>가족과 장보기 목록을 함께 쓰는 사람</li>
+        <li>기본 앱 하나로 끝내고 싶은 사람</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+{% if app %}
+<section class="section reveal">
+  <h2 class="h2">Taskful Day 앱 소개</h2>
+  <div class="grid grid-2 stagger">
+    {% include app-card.html app=app %}
+  </div>
+</section>
+{% endif %}
+
+<section id="faq" class="section reveal">
+  <div class="section-center"><p class="overline">질문</p><h2 class="h2">자주 묻는 질문</h2></div>
+  <div class="faq">
+    <details class="faq-item" open><summary>아이폰 미리알림 반복은 어떻게 설정하나요?</summary><div class="faq-a">미리 알림을 만들 때 매일, 매주 또는 직접 정한 주기를 고르면 돼요. iOS 27 이상에서 Apple Intelligence를 켠 iPhone 15 Pro, 15 Pro Max, iPhone 16 이상 모델은 ‘매일 오후 5시에 고양이 밥 주기’라고만 적어도 시간과 반복을 채워 줘요.</div></details>
+    <details class="faq-item"><summary>아이폰 미리알림 위젯은 어디에 추가하나요?</summary><div class="faq-a">iPhone과 iPad는 홈 화면, Mac은 알림 센터에 추가해요. 위젯에서 미리 알림을 보고 바로 완료할 수 있어요.</div></details>
+    <details class="faq-item"><summary>지운 미리 알림을 되살릴 수 있나요?</summary><div class="faq-a">네, 30일 안이라면 목록 보기의 ‘최근 삭제된 항목’에서 항목을 탭하고 ‘복구’를 탭하세요. 30일이 지나면 영구적으로 삭제돼요.</div></details>
+    <details class="faq-item"><summary>캘린더 앱에서도 미리 알림을 볼 수 있나요?</summary><div class="faq-a">네. 캘린더 앱에서 ‘캘린더’ 버튼을 탭하고 ‘예정된 미리 알림’을 선택하면 돼요. 캘린더에서 새로 만들고, 완료하고, 편집할 수도 있어요.</div></details>
+    <details class="faq-item"><summary>미리 알림의 할 일을 Taskful Day로 가져올 수 있나요?</summary><div class="faq-a">네, 완료하지 않은 항목을 한 방향으로 가져오고 중복은 건너뛰어요. 가져온 항목도 무료 한도 50개에 들어가고, 나중에 다시 가져오는 기능은 Pro예요. 두 앱이 계속 동기화되지는 않아요.</div></details>
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">기본 앱으로 부족할 때</h2>
+  <p class="lead">프로젝트, AI 계획, 루틴처럼 더 필요한 것이 있다면 이 비교를 보세요.</p>
+  <div class="grid grid-3 stagger">
+    <a class="card" href="/ko/alternatives/things-3/">
+      <div class="card-title">Things 3 가격: iPhone·iPad·Mac 따로 구매</div>
+      <div class="card-text">영역과 프로젝트로 큰 목표를 관리하려면 Things 3가 맞지만, 한국어가 없고 기기마다 따로 사야 해요. Taskful Day 앱은 한국어로 쓰는 하루 플래너예요.</div>
+    </a>
+    <a class="card" href="/ko/alternatives/tiimo/">
+      <div class="card-title">Tiimo 가격 정리, AI 플래너와 하루 플래너 비교</div>
+      <div class="card-text">Tiimo 앱에서는 AI와 함께 계획하고 가족과 프로필을 나눠 써요. Taskful Day 앱은 혼자 쓰는 플래너이고, 못 끝낸 일이 저절로 넘어가요.</div>
+    </a>
+    <a class="card" href="/ko/alternatives/routinery/">
+      <div class="card-title">루티너리 가격과 무료 플랜, 하루 플래너와 비교</div>
+      <div class="card-text">정해진 순서를 단계별 타이머와 음성으로 따라가려면 루티너리 앱을, 날마다 바뀌는 할 일을 계획하려면 Taskful Day 앱을 고르세요.</div>
+    </a>
+  </div>
+  <div class="actions" style="margin-top:var(--s-4);justify-content:center;">
+    <a class="btn btn-secondary" href="{% include l.html url="/alternatives/" %}"{% if l_en %} hreflang="en"{% endif %}>{{ t.alt_all_comparisons }}{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>
+
+<section class="cta-section reveal">
+  <p class="overline">사용해 보기</p>
+  <h2 class="h2">하루 계획이 필요해졌다면</h2>
+  <p class="lead">Taskful Day 앱을 새로 설치하면 카드 등록 없이 Pro 기능을 7일 동안 무료로 써요. 미리 알림에 남은 할 일부터 가져와 보세요.</p>
+  <div class="actions">
+    <a class="btn btn-primary" href="{% include l.html url="/apps/taskful-day/" %}"{% if l_en %} hreflang="en"{% endif %}>Taskful Day 자세히 보기{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>

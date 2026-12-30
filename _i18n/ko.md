@@ -12,9 +12,9 @@ Pages are written from the ENGLISH pages, never from another translation.
 | Keyword research (Tier 1) | 2026-12-29: Google suggest (hl=ko, gl=kr), Daum suggest, Bing (ko-KR), Apple's iTunes Search API (country=kr), "관련 질문" on google.com for 9 queries, Search Console filtered to Korea, our own Korean keyword fields and Korean impressions (AppMeta Pulse). Naver was not read: see "Naver" below. Raw data: `_i18n/ko-keywords.md` |
 | Tier 1 pages | written (Sonnet, one writer per app page) and reviewed by separate agents on another model 2026-12-29/30, no native review yet: home, apps hub, 26 app pages (Goful unlisted), 26 support pages, 26 privacy policies + Clippet terms, about, support hub, transparency (+ `_data/i18n_transparency/ko.yml`), llms.txt, llms-full.txt, 26 OG cards. Home, hub, about and every app page had a blind back-translation check |
 | Tier 2 pages | written (Sonnet, one writer per page) and reviewed by nine separate agents on another model 2026-12-30, no native review yet: 6 guides, 6 local-only guides (iphone-screen-time-limits, shift-calendar-apps, iphone-countdown-widget, one-time-purchase-iphone-apps, bill-splitting-apps, iphone-measure-apps), 5 audience pages (for/indie-ios-developers included, as in Japanese), both hubs, 17 llms.txt lines. Tier 2 complete |
-| Tier 3 pages | written (Sonnet, two to four pages per writer) and reviewed by separate agents on another model 2026-12-30, no native review yet: hub and 41 comparisons in batches 1 to 2 (11, 30), incl. 21 Korea-only: duolingo-chess, chess-online-dobest, age-of-history, civilization-6, stresswatch, sleep-cycle, pillow, sleep-routine, condi, ringconn, gyodaewang, myduty, today-duty, gyodae-dalryeok, supershift, planfit, fleek, burnfit, gymwork, nike-training-club, freeletics. More batches follow |
+| Tier 3 pages | written (Sonnet, two to four pages per writer) and reviewed by separate agents on another model 2026-12-30, no native review yet: hub and 77 comparisons in batches 1 to 3 (11, 30, 36), incl. 45 Korea-only: duolingo-chess, chess-online-dobest, age-of-history, civilization-6, stresswatch, sleep-cycle, pillow, sleep-routine, condi, ringconn, gyodaewang, myduty, today-duty, gyodae-dalryeok, supershift, planfit, fleek, burnfit, gymwork, nike-training-club, freeletics, jamgeul-sigan, turning, lockchest, appblock, yeolpumta, focusflight, todomate, todoist, ticktick, structured, microsoft-to-do, google-tasks, apple-reminders, things-3, tiimo, routinery, my-routine, focus-to-do, thedaybefore, dday-count, daybox, mycle, barabom, intopet. More batches follow |
 | Tier 4 | not started: the blog links to English |
-| Live | yes, `live: true` since 2026-12-30 (Tier 1; 81 indexable URLs, 100 with Tier 2, 142 with Tier 3 batches 1 to 2, Goful's 3 pages unlisted) |
+| Live | yes, `live: true` since 2026-12-30 (Tier 1; 81 indexable URLs, 100 with Tier 2, 178 with Tier 3 batches 1 to 3, Goful's 3 pages unlisted) |
 | Native review | none (NATIVE REVIEWER: none). Every page is logged as "no native review yet" |
 
 ## Market and register
@@ -268,6 +268,42 @@ strings, and a script built the pages (`~/Downloads/githubcode/tools-translation
 | alternatives/gymwork* | GymLogger X | `짐워크 무료 유료 차이` | `짐워크 가격`, `짐워크 환불`, `짐워크 프로 가격` |
 | alternatives/nike-training-club* | LiftLog | `나이키 트레이닝 클럽 후기` | `나이키 트레이닝 클럽 앱`, `나이키 트레이닝 클럽`, `나이키 트레이닝 클럽(ntc)` |
 | alternatives/freeletics* | LiftLog | `프리레틱스 후기` | `프리레틱스 루틴`, `프리레틱스`, `프리레틱스 프로그램` |
+| alternatives/forest | EarnLock | `포레스트 앱 유료` | `포레스트 앱 사용법`, `포레스트 같은 앱`, `포레스트 앱 가격` |
+| alternatives/one-sec | EarnLock | `one sec 앱` | `one sec 대체 앱`, `one sec 가격`, `one sec 무료` |
+| alternatives/opal | EarnLock | `opal 앱 후기` | `opal 앱`, `opal 가격`, `opal 대체 앱` |
+| alternatives/screenzen | EarnLock | `스크린젠 사용법` | `스크린젠`, `screenzen`, `screenzen app store` |
+| alternatives/jomo | EarnLock | `jomo 앱` | `jomo`, `jomo 대체 앱`, `jomo 가격` |
+| alternatives/jamgeul-sigan* | EarnLock | `잠글시간 가격` | `잠글시간 유료`, `잠글시간 무료`, `잠글시간 후기` |
+| alternatives/turning* | EarnLock | `터닝 앱 후기` | `터닝 앱 사용법`, `터닝 앱`, `터닝 앱 잠금` |
+| alternatives/lockchest* | EarnLock | `락체스트 앱` | `락체스트`, `락체스트 가격`, `락체스트 후기` |
+| alternatives/appblock* | EarnLock | `앱블록 가격` | `앱블록 사용법`, `앱블록 유료`, `앱블록 후기` |
+| alternatives/yeolpumta* | EarnLock | `열품타 사용법` | `열품타 가격`, `열품타 무료`, `열품타 프리미엄 가격` |
+| alternatives/focusflight* | EarnLock | `포커스플라이트 유료` | `포커스플라이트 가격`, `포커스플라이트 후기`, `focus flight 비슷한 앱` |
+| alternatives/habitica | Taskful Day | `해비티카 사용법` | `해비티카 한글`, `해비티카`, `habitica 같은 앱` |
+| alternatives/streaks-app | Taskful Day | `streaks 앱` | `스트릭스 앱`, `streaks 대체 앱`, `streaks 가격` |
+| alternatives/productive | Taskful Day | `productive 앱` | `productive 가격`, `productive 대체 앱`, `productive 습관 앱` |
+| alternatives/way-of-life | Taskful Day | `way of life 앱` | `way of life 습관 트래커`, `way of life 대체 앱`, `way of life 가격` |
+| alternatives/todomate* | Taskful Day | `투두메이트 유료` | `투두메이트 프리미엄 가격`, `투두메이트 대체`, `투두메이트 pc` |
+| alternatives/todoist* | Taskful Day | `todoist 무료 유료 차이` | `todoist 가격`, `투두이스트 사용법`, `todoist 무료` |
+| alternatives/ticktick* | Taskful Day | `ticktick 유료 무료 차이` | `ticktick 가격`, `ticktick 대체`, `ticktick 사용법` |
+| alternatives/structured* | Taskful Day | `structured 앱 후기` | `structured 앱`, `스트럭처드 앱`, `structured 앱 pc` |
+| alternatives/microsoft-to-do* | Taskful Day | `마이크로소프트 투두 사용법` | `ms to do 사용법`, `마이크로소프트 투두`, `ms 투두` |
+| alternatives/google-tasks* | Taskful Day | `구글 tasks 사용법` | `구글 tasks`, `구글 할일`, `구글 태스크` |
+| alternatives/apple-reminders* | Taskful Day | `아이폰 미리알림 사용법` | `아이폰 미리알림`, `아이폰 미리알림 활용`, `아이폰 미리알림 반복` |
+| alternatives/things-3* | Taskful Day | `things 3 가격` | `things 3 후기`, `things 3 사용법`, `things 3 앱` |
+| alternatives/tiimo* | Taskful Day | `tiimo 가격` | `tiimo 후기`, `tiimo 앱`, `tiimo 무료` |
+| alternatives/routinery* | Taskful Day | `루티너리 가격` | `루티너리 무료`, `루티너리 유료`, `루티너리 구독` |
+| alternatives/my-routine* | Taskful Day | `마이루틴 유료` | `마이루틴 가격`, `마이루틴 평생 구독`, `마이루틴 무료` |
+| alternatives/focus-to-do* | Taskful Day | `포커스 투두 사용법` | `focus to-do 사용법`, `focus to do 유료`, `focus to do 후기` |
+| alternatives/countdown-star | Soon. | `카운트다운 스타` | `카운트다운 앱`, `디데이 카운트다운 앱`, `카운트다운 스타 대체` |
+| alternatives/days-matter | Soon. | `days matter app` | `days matter`, `days matter widget`, `days matter change language` |
+| alternatives/thedaybefore* | Soon. | `더데이비포` | `thedaybefore`, `더데이비포 디데이`, `더데이비포 위젯` |
+| alternatives/dday-count* | Soon. | `디데이 카운트 앱` | `디데이 카운트`, `디데이 카운트다운`, `디데이카운트다운` |
+| alternatives/daybox* | Soon. | `데이박스` | `daybox`, `d day box`, `데이박스 앱` |
+| alternatives/last-time-tracker | Whileback | `마지막으로 언제 앱` | `마지막으로 언제 했지 앱`, `last time 앱`, `last time 마지막으로 언제` |
+| alternatives/mycle* | Whileback | `마이클 앱 엔진오일` | `마이클 차계부`, `마이클 앱 후기`, `차계부 앱 추천` |
+| alternatives/barabom* | Pawza | `반려동물 건강수첩` | `바라봄`, `바라봄 반려동물`, `바라봄 구독` |
+| alternatives/intopet* | Pawza | `인투펫` | `인투펫 등록방법`, `인투펫 ai리포트`, `인투펫 앱` |
 
 ## Content that needs care in Korea
 
@@ -366,7 +402,7 @@ Home H1 내 iPhone, 일상에 더 쓸모 있게; About H1 귀찮게 굴지 않�
 
 ## Review log
 
-- 2026-12-30: Tier 3 batches 1 to 2 reviewed in 21 groups against the English pages, the saved Korean listings and the makers' pages; the hub by one more agent. No native review yet.
+- 2026-12-30: Tier 3 batches 1 to 3 reviewed in 21 groups against the English pages, the saved Korean listings and the makers' pages; the hub by one more agent. No native review yet.
 - 2026-12-29: ko.yml reviewed by a second model (copy-editing pass, placeholders, endings per place of printing). No native review yet.
 - 2026-12-30: Tier 2 reviewed in nine groups against the English pages, the saved Korean listings and Apple Korea's guide (30 to 86 strings changed per page, meaning on nearly every page; titles and `quick_answer` read once more by the main session). No native review yet.
 - 2026-12-30: Tier 1 reviewed in 14 groups (40 to 170 strings changed per app page, meaning somewhere on nearly every page); H1s, titles and `quick_answer` read once more by the main session. No native review yet.

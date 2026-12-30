@@ -1,0 +1,202 @@
+---
+layout: default
+local_only: true
+permalink: /ko/alternatives/microsoft-to-do/
+title: "마이크로소프트 투두 사용법과 Taskful Day 비교"
+quick_answer: "마이크로소프트 투두(Microsoft To Do) 사용법은 목록에 할 일을 적고, 기한과 미리 알림을 정한 뒤, ‘My Day’에서 오늘 할 일을 챙기는 순서예요. 무료 앱이고 목록 공유와 Outlook 작업 동기화도 지원해서, 목록 관리만 필요하다면 이 앱으로 충분해요. 못 끝낸 일이 알아서 다음 날로 넘어가는 하루 플래너를 찾는다면 Lagerland Apps가 만든 Taskful Day 앱이 맞아요."
+seo:
+  title: "마이크로소프트 투두 사용법 | Taskful Day"
+  description: "마이크로소프트 투두 사용법을 My Day, 기한, 목록 공유 중심으로 정리했어요. 하루 플래너 Taskful Day 앱과 다른 점도 비교해요."
+  keywords:
+    - "마이크로소프트 투두 사용법"
+    - "ms to do 사용법"
+    - "마이크로소프트 투두"
+    - "ms 투두"
+    - "마이크로소프트 투두 목록 공유"
+    - "마이크로소프트 투두 알림 설정"
+    - "ms to do app"
+last_updated: 2026-12-30
+---
+{%- include t.html -%}
+{%- assign app = site.apps | where: "slug", "taskful-day" | first -%}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "{{ site.url }}/ko/alternatives/microsoft-to-do/#webpage",
+  "url": "{{ site.url }}/ko/alternatives/microsoft-to-do/",
+  "name": {{ page.seo.title | jsonify }},
+  "description": {{ page.seo.description | jsonify }},
+  "isPartOf": { "@id": "{{ site.url }}/ko/#website" },
+  "about": { "@id": "{{ site.url }}/#organization" },
+  "inLanguage": "ko",
+  "breadcrumb": {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Lagerland Apps", "item": "{{ site.url }}/ko/" },
+      { "@type": "ListItem", "position": 2, "name": "비교", "item": "{{ site.url }}/ko/alternatives/" },
+      { "@type": "ListItem", "position": 3, "name": "Microsoft To Do 비교", "item": "{{ site.url }}/ko/alternatives/microsoft-to-do/" }
+    ]
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "ko",
+  "mainEntity": [
+    { "@type": "Question", "name": "마이크로소프트 투두 사용법은 어떻게 되나요?", "acceptedAnswer": { "@type": "Answer", "text": "목록을 만들어 할 일을 적는 것부터 시작해요. 필요한 작업에는 기한, 미리 알림, 노트를 붙이고, 오래 걸리는 일은 단계로 나눠요. 날마다 ‘My Day’에서 오늘 할 일을 확인하면 돼요." } },
+    { "@type": "Question", "name": "마이크로소프트 투두 목록 공유가 되나요?", "acceptedAnswer": { "@type": "Answer", "text": "네, 목록과 작업을 친구, 가족, 동료와 공유할 수 있어요. Taskful Day 앱에는 공유 목록이 없으니 함께 쓸 목록이 필요하면 To Do를 고르세요." } },
+    { "@type": "Question", "name": "마이크로소프트 투두 알림 설정은 어떻게 하나요?", "acceptedAnswer": { "@type": "Answer", "text": "작업마다 기한과 미리 알림을 정하면 돼요. 한 번만 받을 수도 있고, 되풀이해서 받을 수도 있어요." } },
+    { "@type": "Question", "name": "마이크로소프트 투두는 PC에서도 쓸 수 있나요?", "acceptedAnswer": { "@type": "Answer", "text": "App Store 설명은 모든 기기에서 목록을 볼 수 있다고 안내해요. PC에 설치하는 방법은 Microsoft의 To Do 사이트(to-do.microsoft.com)에서 확인하세요. Taskful Day 앱은 Mac에서 쓸 수 있고, Windows와 웹 버전은 없어요." } },
+    { "@type": "Question", "name": "마이크로소프트 투두는 무료인가요?", "acceptedAnswer": { "@type": "Answer", "text": "네, App Store 설명에 따르면 모든 기기에서 무료로 쓸 수 있어요." } },
+    { "@type": "Question", "name": "Taskful Day 앱도 무료로 쓸 수 있나요?", "acceptedAnswer": { "@type": "Answer", "text": "네, 할 일을 모두 합해 50개까지 무료로 만들어요. 지워도 개수는 줄지 않아요. 새로 설치하면 카드 등록 없이 Pro를 7일 동안 먼저 써요." } }
+  ]
+}
+</script>
+
+<section class="hero hero--home">
+  <div class="hero-left reveal">
+    <p class="overline">My Day · 기한과 미리 알림 · 목록 공유</p>
+    <h1 class="h1">마이크로소프트 투두<br><span class="gradient-text">사용법과 고르는 기준</span></h1>
+    <p class="lead">할 일을 적고, 오늘 할 일을 고르고, 목록을 나누는 순서로 Microsoft To Do 앱을 설명해요. 못 끝낸 일이 자꾸 밀려서 고민이라면 <a href="{% include l.html url="/apps/taskful-day/" %}"{% if l_en %} hreflang="en"{% endif %}>Taskful Day{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a> 앱도 함께 보세요.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="{% include l.html url="/apps/taskful-day/" %}"{% if l_en %} hreflang="en"{% endif %}>Taskful Day 앱 보기{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+      <a class="btn btn-secondary" href="#compare">차이 보기</a>
+    </div>
+  </div>
+</section>
+
+{% include quick-answer.html %}
+
+<section id="compare" class="section reveal">
+  <h2 class="h2">쓰는 순서대로 비교</h2>
+  <p class="lead">Microsoft To Do 앱의 기능은 App Store 설명에서 가져왔어요.</p>
+  <div class="grid grid-2 stagger">
+    <div class="card">
+      <div class="card-title">목록 만들기</div>
+      <div class="card-text"><strong>Microsoft To Do:</strong> 목록을 색으로 구분해 만들고, 작업을 단계로 나누거나 노트를 붙여요.<br><br><strong>Taskful Day:</strong> 워크스페이스 안에 할 일을 적고, 언제 할지 모를 생각은 ‘인박스’에 넣어 둬요. 무료 버전의 워크스페이스는 1개예요.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">오늘 할 일 고르기</div>
+      <div class="card-text"><strong>Microsoft To Do:</strong> 일일 플래너 ‘My Day’가 추천 작업을 보여 줘요. 여기서 오늘 할 일에 집중해요.<br><br><strong>Taskful Day:</strong> ‘오늘’ 목록이 앱의 중심이에요. 시간대나 카테고리로 묶고, 할 순서대로 끌어서 놓아요.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">기한과 알림</div>
+      <div class="card-text"><strong>Microsoft To Do:</strong> 기한과 미리 알림을 한 번만, 또는 되풀이해서 설정해요.<br><br><strong>Taskful Day:</strong> 문장에 날짜와 시각을 넣어 적으면 알아서 채워져요. 알림은 뒤로 미룰 수 있어요. 반복되는 할 일도 무료 버전에서 만들지만, 반복될 때마다 한도 50개에 하나씩 더해져요.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">함께 쓰기</div>
+      <div class="card-text"><strong>Microsoft To Do:</strong> 목록과 작업을 친구, 가족, 동료와 공유해요.<br><br><strong>Taskful Day:</strong> 혼자 쓰는 플래너예요. 목록을 공유하거나 담당자를 지정하는 기능은 없어요.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">파일과 연동</div>
+      <div class="card-text"><strong>Microsoft To Do:</strong> Outlook과 작업을 동기화하고, 작업에 25MB까지 파일을 첨부해요.<br><br><strong>Taskful Day:</strong> Apple 미리 알림에서 완료하지 않은 항목을 한 방향으로 가져와요. Apple 캘린더 이벤트는 Pro의 ‘일정’ 그리드에서 읽기 전용으로 봐요.</div>
+    </div>
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">Microsoft To Do와 Taskful Day의 차이</h2>
+  <p class="lead">요금부터 연동까지 고를 때 갈리는 항목이에요.</p>
+  <div class="card" style="overflow-x:auto;padding:0;">
+    <table class="compare-matrix" style="width:100%;border-collapse:collapse;font-size:var(--text-sm);">
+      <thead>
+        <tr style="text-align:left;">
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">기능</th>
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">Microsoft To Do</th>
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">Taskful Day</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>요금</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">무료</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">무료(할 일 누적 50개까지), Pro 월 {P_MONTHLY@taskful-day}, 평생 {P_LIFETIME@taskful-day}</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>오늘 화면</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">‘My Day’와 추천 작업</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">‘오늘’ 목록</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>일 나누기</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">단계</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">체크리스트(무료는 할 일당 1개)</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>목록 공유</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">친구, 가족, 동료</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">공유 목록 없음</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>연동</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Outlook 작업 동기화</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Apple 캘린더 읽기(Pro)</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>Apple Watch</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">지원</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">지원</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>한국어</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">지원</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">지원</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);"><strong>맞는 사람</strong></td><td style="padding:var(--s-3) var(--s-4);">목록을 함께 쓰는 사람</td><td style="padding:var(--s-3) var(--s-4);">하루 단위로 계획하는 사람</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="testimonials-footnote" style="margin-top:var(--s-3);">가격과 평점은 한국 App Store 기준이에요(2026년 12월 30일 확인). Microsoft To Do 평점은 5점 만점에 4.8점(평가 13,610개)이에요. 가격과 기능은 바뀔 수 있어요.</p>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">함께 쓸까, 혼자 계획할까</h2>
+  <div class="grid grid-2 stagger">
+    <div class="card">
+      <div class="card-title">Taskful Day 앱이 맞는 사람</div>
+      <ul class="bullets">
+        <li>어제 남은 일이 알아서 오늘로 넘어오길 바라는 사람</li>
+        <li>하루를 24시간 시계나 타임라인으로 보고 싶은 사람(Pro)</li>
+        <li>계정을 만들지 않고 쓰고 싶은 사람</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="card-title">Microsoft To Do 앱이 맞는 사람</div>
+      <ul class="bullets">
+        <li>요금 없이 목록 앱을 쓰고 싶은 사람</li>
+        <li>가족이나 팀과 같은 목록을 보는 사람</li>
+        <li>Outlook 작업을 휴대폰에서도 관리하는 사람</li>
+        <li>작업에 파일을 붙여 두는 사람</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+{% if app %}
+<section class="section reveal">
+  <h2 class="h2">Taskful Day 앱 소개</h2>
+  <div class="grid grid-2 stagger">
+    {% include app-card.html app=app %}
+  </div>
+</section>
+{% endif %}
+
+<section id="faq" class="section reveal">
+  <div class="section-center"><p class="overline">질문</p><h2 class="h2">자주 묻는 질문</h2></div>
+  <div class="faq">
+    <details class="faq-item" open><summary>마이크로소프트 투두 사용법은 어떻게 되나요?</summary><div class="faq-a">목록을 만들어 할 일을 적는 것부터 시작해요. 필요한 작업에는 기한, 미리 알림, 노트를 붙이고, 오래 걸리는 일은 단계로 나눠요. 날마다 ‘My Day’에서 오늘 할 일을 확인하면 돼요.</div></details>
+    <details class="faq-item"><summary>마이크로소프트 투두 목록 공유가 되나요?</summary><div class="faq-a">네, 목록과 작업을 친구, 가족, 동료와 공유할 수 있어요. Taskful Day 앱에는 공유 목록이 없으니 함께 쓸 목록이 필요하면 To Do를 고르세요.</div></details>
+    <details class="faq-item"><summary>마이크로소프트 투두 알림 설정은 어떻게 하나요?</summary><div class="faq-a">작업마다 기한과 미리 알림을 정하면 돼요. 한 번만 받을 수도 있고, 되풀이해서 받을 수도 있어요.</div></details>
+    <details class="faq-item"><summary>마이크로소프트 투두는 PC에서도 쓸 수 있나요?</summary><div class="faq-a">App Store 설명은 모든 기기에서 목록을 볼 수 있다고 안내해요. PC에 설치하는 방법은 Microsoft의 To Do 사이트(to-do.microsoft.com)에서 확인하세요. Taskful Day 앱은 Mac에서 쓸 수 있고, Windows와 웹 버전은 없어요.</div></details>
+    <details class="faq-item"><summary>마이크로소프트 투두는 무료인가요?</summary><div class="faq-a">네, App Store 설명에 따르면 모든 기기에서 무료로 쓸 수 있어요.</div></details>
+    <details class="faq-item"><summary>Taskful Day 앱도 무료로 쓸 수 있나요?</summary><div class="faq-a">네, 할 일을 모두 합해 50개까지 무료로 만들어요. 지워도 개수는 줄지 않아요. 새로 설치하면 카드 등록 없이 Pro를 7일 동안 먼저 써요.</div></details>
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">다른 투두리스트 앱 비교</h2>
+  <p class="lead">목록 앱과 플래너 사이에서 고민이라면 함께 보세요.</p>
+  <div class="grid grid-3 stagger">
+    <a class="card" href="/ko/alternatives/google-tasks/">
+      <div class="card-title">Gmail과 PC에서 함께 쓰는 구글 Tasks 사용법</div>
+      <div class="card-text">Google Tasks에서는 Gmail로 받은 이메일을 바로 할 일로 만들어요. 남은 일을 넘기며 하루를 계획하고 싶을 때는 Taskful Day 앱이 맞아요.</div>
+    </a>
+    <a class="card" href="/ko/alternatives/apple-reminders/">
+      <div class="card-title">아이폰 미리 알림 사용법, 만들기부터 위치 알림까지</div>
+      <div class="card-text">알림과 공유 목록만 쓴다면 기본 앱인 미리 알림으로 충분해요. 하루 계획까지 세우고 싶어지면 Taskful Day 앱을 더해 보세요.</div>
+    </a>
+    <a class="card" href="/ko/alternatives/things-3/">
+      <div class="card-title">Things 3 가격: iPhone·iPad·Mac 따로 구매</div>
+      <div class="card-text">영역과 프로젝트로 큰 목표를 관리하려면 Things 3가 맞지만, 한국어가 없고 기기마다 따로 사야 해요. Taskful Day 앱은 한국어로 쓰는 하루 플래너예요.</div>
+    </a>
+  </div>
+  <div class="actions" style="margin-top:var(--s-4);justify-content:center;">
+    <a class="btn btn-secondary" href="{% include l.html url="/alternatives/" %}"{% if l_en %} hreflang="en"{% endif %}>{{ t.alt_all_comparisons }}{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>
+
+<section class="cta-section reveal">
+  <p class="overline">사용해 보기</p>
+  <h2 class="h2">남은 일이 쌓이지 않는 하루</h2>
+  <p class="lead">Taskful Day 앱을 새로 설치하면 카드 등록 없이 Pro를 7일 동안 써 볼 수 있어요. 그 뒤에도 할 일 누적 50개까지는 무료예요.</p>
+  <div class="actions">
+    <a class="btn btn-primary" href="{% include l.html url="/apps/taskful-day/" %}"{% if l_en %} hreflang="en"{% endif %}>Taskful Day 자세히 보기{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>

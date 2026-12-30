@@ -17,7 +17,7 @@ plans:
     price: "{P_ZERO}"
     summary: "할 일을 모두 합해 50개까지 만드는 플래너예요. 새로 설치하면 카드 등록 없이 Pro 7일부터 시작해요."
     features:
-      - "할 일 50개까지 만들기(누적 개수라서 지워도 줄지 않음)"
+      - "할 일 50개까지 만들기(누적 개수라서 지워도 줄지 않고, 반복되는 할 일은 반복될 때마다 1개씩 늘어남)"
       - "문장 입력, ‘인박스’, Siri, iPhone과 iPad의 음성 캡처"
       - "자동 이월, 반복되는 할 일, 미룰 수 있는 알림"
       - "일기와 주간 ‘분석’ 화면"
@@ -94,13 +94,13 @@ comparison_table:
     - feature: "연속 기록이 앱의 중심"
       values: ["아니요, ‘분석’의 통계 하나", "예, 연속 기록이 핵심", "아니요", "배지와 업적", "아니요"]
     - feature: "내장 집중 타이머"
-      values: ["예, ‘집중 모드’(Pro)", "아니요", "아니요", "예, 프리미엄 요금제", "예"]
+      values: ["예, ‘집중 모드’(Pro)", "아니요", "아니요", "예, 포모도로 타이머", "예"]
     - feature: "iPhone, iPad, Mac 모두 지원"
-      values: ["예, Apple Watch 앱도 있음", "iOS / iPad / Watch", "플랫폼별 따로 구매", "계정으로 여러 플랫폼", "예, Apple Watch와 Apple Vision도"]
+      values: ["예, Apple Watch 앱도 있음", "예, Apple Watch와 Apple Vision도", "플랫폼별 따로 구매", "계정으로 여러 플랫폼", "예, Apple Watch와 Apple Vision도"]
     - feature: "한 번 결제하는 평생 이용권"
       values: ["평생 이용권 {P_LIFETIME}", "1회 결제(iOS)", "플랫폼별 1회 결제", "구독만 가능", "구독, 1회 결제도 가능"]
     - feature: "계정 불필요"
-      values: ["예, 내 iCloud 동기화는 선택 사항(Pro)", "예", "예, iCloud 동기화", "계정 필요", "스토어 설명에 명시 없음"]
+      values: ["예, 내 iCloud 동기화는 선택 사항(Pro)", "예", "자체 서비스 Things Cloud로 동기화", "계정 필요", "스토어 설명에 명시 없음"]
     - feature: "제3자 추적·분석 SDK"
       values: ["없음", "App Store의 ‘앱이 수집하는 개인정보’ 참고", "App Store의 ‘앱이 수집하는 개인정보’ 참고", "App Store의 ‘앱이 수집하는 개인정보’ 참고", "App Store의 ‘앱이 수집하는 개인정보’ 참고"]
   footnote: "다른 앱의 가격과 기능은 2026년 5월 각 앱의 공개 소개 페이지와 App Store 설명 기준이에요. Structured 앱의 기기와 계정 항목은 2026년 12월 23일에 확인했어요. 앱은 자주 바뀌니 갈아타기 전에 App Store에서 현재 가격을 확인하세요."
@@ -186,7 +186,7 @@ faq:
   - q: "Apple Watch에서도 쓸 수 있나요?"
     a: "네. 워치 앱은 ‘지금’, ‘오늘’, ‘내일’을 보여 주고, 밀어서 완료하거나 미루고, 받아쓰기나 손글씨로 새 할 일을 기록해요. iPhone 앱이 설치돼 있어야 해요. 인박스 정리, 워크스페이스 전환, ‘이월’과 ‘저널 연속 기록’ 컴플리케이션은 Pro이고, ‘오늘’ 컴플리케이션은 무료예요."
   - q: "다른 투두리스트 앱과 무엇이 다른가요?"
-    a: "투두리스트 앱은 대개 쌓이는 목록을 그대로 두고 놓친 일을 표시해요. Taskful Day 앱은 하루씩 계획하고, 못 끝낸 일을 오늘로 자동으로 옮기며, ‘오늘’ 목록에 기한 초과 표시를 하지 않아요. 하루를 시계, 타임라인, 지도로 볼 수 있고, 계정 없이 iPhone, iPad, Mac, Apple Watch에서 써요. 함께 쓰기 좋은 앱은 <a href=\"/ko/for/calm-productivity/\">연속 기록 압박 없는 생산성 앱 안내</a>에 있어요."
+    a: "투두리스트 앱은 대개 쌓이는 목록을 그대로 두고 놓친 일을 표시해요. Taskful Day 앱은 하루씩 계획하고, 못 끝낸 일을 오늘로 자동으로 옮기며, ‘오늘’ 목록에 기한 초과 표시를 하지 않아요. 하루를 시계, 타임라인, 지도로 볼 수 있고, 계정 없이 iPhone, iPad, Mac, Apple Watch에서 써요. 함께 쓰기 좋은 앱은 <a href=\"/ko/for/calm-productivity/\">연속 기록 압박 없는 생산성 앱 안내</a>에 있어요. 앱별 비교는 <a href=\"/ko/alternatives/todomate/\">투두메이트</a>, <a href=\"/ko/alternatives/todoist/\">Todoist</a>, <a href=\"/ko/alternatives/ticktick/\">TickTick</a>, <a href=\"/ko/alternatives/structured/\">Structured</a>, <a href=\"/ko/alternatives/apple-reminders/\">미리 알림</a>, <a href=\"/ko/alternatives/my-routine/\">마이루틴</a> 페이지에 있어요."
   - q: "집중 타이머가 있나요?"
     a: "네, Pro에 있어요. ‘집중 모드’는 할 일 하나와 체크리스트 항목을 보여 주고, Pro에서는 10분, 25분, 45분이나 5분에서 120분 사이로 타이머를 맞춰요. iPhone에서는 남은 시간이 잠금 화면과 Dynamic Island에도 실시간 현황으로 표시돼요."
   - q: "Taskful Day는 무료인가요?"

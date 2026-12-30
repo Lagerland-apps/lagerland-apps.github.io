@@ -215,13 +215,15 @@
     "en": "/alternatives/countdown-star/",
     "es-mx": "/es-mx/alternatives/countdown-star/",
     "ja": "/ja/alternatives/countdown-star/",
+    "ko": "/ko/alternatives/countdown-star/",
     "nl": "/nl/alternatives/countdown-star/",
     "pt": "/pt/alternatives/countdown-star/",
     "pt-br": "/pt-br/alternatives/countdown-star/"
   },
   "/alternatives/days-matter/": {
     "en": "/alternatives/days-matter/",
-    "ja": "/ja/alternatives/days-matter/"
+    "ja": "/ja/alternatives/days-matter/",
+    "ko": "/ko/alternatives/days-matter/"
   },
   "/alternatives/days-since-app/": {
     "de": "/de/alternatives/days-since-app/",
@@ -286,6 +288,7 @@
     "fr": "/fr/alternatives/forest/",
     "it": "/it/alternatives/forest/",
     "ja": "/ja/alternatives/forest/",
+    "ko": "/ko/alternatives/forest/",
     "nl": "/nl/alternatives/forest/",
     "pt": "/pt/alternatives/forest/",
     "pt-br": "/pt-br/alternatives/forest/"
@@ -309,6 +312,7 @@
     "fr": "/fr/alternatives/habitica/",
     "it": "/it/alternatives/habitica/",
     "ja": "/ja/alternatives/habitica/",
+    "ko": "/ko/alternatives/habitica/",
     "pt": "/pt/alternatives/habitica/",
     "pt-br": "/pt-br/alternatives/habitica/"
   },
@@ -399,6 +403,7 @@
     "es-mx": "/es-mx/alternatives/jomo/",
     "fr": "/fr/alternatives/jomo/",
     "ja": "/ja/alternatives/jomo/",
+    "ko": "/ko/alternatives/jomo/",
     "nl": "/nl/alternatives/jomo/",
     "pt": "/pt/alternatives/jomo/",
     "pt-br": "/pt-br/alternatives/jomo/"
@@ -441,6 +446,7 @@
     "fr": "/fr/alternatives/last-time-tracker/",
     "it": "/it/alternatives/last-time-tracker/",
     "ja": "/ja/alternatives/last-time-tracker/",
+    "ko": "/ko/alternatives/last-time-tracker/",
     "nl": "/nl/alternatives/last-time-tracker/",
     "pt": "/pt/alternatives/last-time-tracker/",
     "pt-br": "/pt-br/alternatives/last-time-tracker/"
@@ -505,6 +511,7 @@
     "fr": "/fr/alternatives/one-sec/",
     "it": "/it/alternatives/one-sec/",
     "ja": "/ja/alternatives/one-sec/",
+    "ko": "/ko/alternatives/one-sec/",
     "nl": "/nl/alternatives/one-sec/",
     "pt": "/pt/alternatives/one-sec/",
     "pt-br": "/pt-br/alternatives/one-sec/"
@@ -517,6 +524,7 @@
     "fr": "/fr/alternatives/opal/",
     "it": "/it/alternatives/opal/",
     "ja": "/ja/alternatives/opal/",
+    "ko": "/ko/alternatives/opal/",
     "nl": "/nl/alternatives/opal/",
     "pt": "/pt/alternatives/opal/",
     "pt-br": "/pt-br/alternatives/opal/"
@@ -600,6 +608,7 @@
     "en": "/alternatives/productive/",
     "es-mx": "/es-mx/alternatives/productive/",
     "ja": "/ja/alternatives/productive/",
+    "ko": "/ko/alternatives/productive/",
     "nl": "/nl/alternatives/productive/",
     "pt": "/pt/alternatives/productive/",
     "pt-br": "/pt-br/alternatives/productive/"
@@ -666,6 +675,7 @@
     "es-mx": "/es-mx/alternatives/screenzen/",
     "fr": "/fr/alternatives/screenzen/",
     "ja": "/ja/alternatives/screenzen/",
+    "ko": "/ko/alternatives/screenzen/",
     "nl": "/nl/alternatives/screenzen/",
     "pt": "/pt/alternatives/screenzen/",
     "pt-br": "/pt-br/alternatives/screenzen/"
@@ -711,6 +721,7 @@
     "es-mx": "/es-mx/alternatives/streaks-app/",
     "fr": "/fr/alternatives/streaks-app/",
     "ja": "/ja/alternatives/streaks-app/",
+    "ko": "/ko/alternatives/streaks-app/",
     "nl": "/nl/alternatives/streaks-app/",
     "pt": "/pt/alternatives/streaks-app/",
     "pt-br": "/pt-br/alternatives/streaks-app/"
@@ -831,6 +842,7 @@
     "en": "/alternatives/way-of-life/",
     "es-mx": "/es-mx/alternatives/way-of-life/",
     "ja": "/ja/alternatives/way-of-life/",
+    "ko": "/ko/alternatives/way-of-life/",
     "nl": "/nl/alternatives/way-of-life/",
     "pt-br": "/pt-br/alternatives/way-of-life/"
   },
