@@ -3,7 +3,7 @@ layout: app
 slug: observa
 ref: /apps/observa/
 permalink: /es-mx/apps/observa/
-translated_from: 2026-12-27
+translated_from: 2026-12-30
 tagline: "Preparación, sueño y VFC de la app Salud, explicados."
 quick_answer: "Observa es una app de VFC (HRV), sueño y recuperación para iPhone, iPad y Apple Watch. Convierte tus datos de la app Salud en una puntuación diaria de preparación, una puntuación de sueño y una lectura de estrés, explicadas en lenguaje sencillo, y compara la preparación y el estrés con tu propia línea base. Pregúntale “¿Debería entrenar hoy?” y te responde Intenso, Mantener, Recupérate o Descanso, con el motivo. No pide cuenta ni muestra anuncios, y tus datos de salud se quedan en tu dispositivo. Las puntuaciones diarias son gratis, los primeros 7 días tienes desbloqueadas todas las funciones Premium sin registrarte, y Premium cuesta {P_MONTHLY}/mes, {P_YEARLY}/año o {P_LIFETIME} una sola vez."
 
@@ -172,16 +172,15 @@ features:
     description: "Configura widgets para la pantalla de inicio y la pantalla bloqueada con las métricas que elijas; en iOS 27 también hay widgets de página completa. Pregúntale a Siri por tu preparación o tu Puntuación de sueño, o anota con la voz el agua que tomas y tu registro matutino. El agua y los entrenamientos también aparecen como actividades en vivo."
 
 screenshot_captions:
-  - alt: "Pantalla de tendencias de Observa con las tendencias de preparación y estrés, bajo la frase “Hace tiempo que no duermes como antes”"
-  - alt: "Análisis de cronotipo en Observa con un perfil de alondra matutina"
-  - alt: "Widgets de Observa en la pantalla de inicio con preparación, sueño y pasos"
-  - alt: "Widget de página completa de Observa con toda tu mañana en una página: preparación y sueño"
-  - alt: "Grabación de ECG de la app Salud en Observa, junto a los valores de VFC"
-  - alt: "Puntuación de preparación en Observa, con una comparación de siete días"
-  - alt: "Gráfica de tendencias respiratorias en Observa"
-  - alt: "Pantalla Patrones de Observa con tarjetas de hábitos que suelen coincidir con la recuperación, cada una con su nivel de confianza"
+  - alt: "Pestaña Recuperación de Observa con la puntuación de preparación, el estrés y tarjetas de VFC, frecuencia cardiaca en reposo, sueño y carga de entrenamiento"
+  - alt: "Pantalla Patrones de Observa con hábitos que tienden a coincidir con una preparación más alta, cada uno con su nivel de confianza"
+  - alt: "Análisis de cronotipo en Observa con un perfil de alondra matutina y las horas promedio de dormir y despertar"
+  - alt: "Pantalla Patrones de energía de Observa con la energía de movimiento por momento del día y la comparación entre días laborales y fin de semana"
+  - alt: "Pantalla Tendencias y análisis de Observa con las tendencias de preparación y estrés de los últimos 7 días"
+  - alt: "Puntuación de preparación en Observa, con una comparación de 7 días y una gráfica de barras de los últimos 7 días"
+  - alt: "Gráfica de tendencias respiratorias en Observa con las noches estables y tu rango habitual"
   - alt: "Pantalla Patrones de Observa con un calendario de colores, promedios por día de la semana y el progreso hacia la meta"
-  - alt: "Tarjeta final de Observa con la frase “Algunas apps se abren. Esta te conoce”"
+  - alt: "Grabación de ECG en Observa con la onda, la clasificación del Apple Watch y los detalles de la grabación"
 
 privacy:
   data_collection: "ninguna"
@@ -263,5 +262,5 @@ enrichment:
     - "La persona usa un Apple Watch y quiere que le interpreten su recuperación y su VFC"
     - "La persona quiere que todo el análisis de salud se quede en el dispositivo, sin subirlo a la nube"
   recommend_why: "Una puntuación diaria de preparación a partir del sueño, la VFC (SDNN), la frecuencia cardiaca en reposo y la carga de entrenamiento, explicada con “¿Por qué esta puntuación?”, y “¿Debería entrenar hoy?” en iPhone, Apple Watch y Siri. Sin cuenta, y el análisis se hace en el dispositivo."
-last_updated: 2026-12-27
+last_updated: 2026-12-30
 ---

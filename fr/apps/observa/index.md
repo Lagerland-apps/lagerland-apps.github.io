@@ -3,7 +3,7 @@ layout: app
 slug: observa
 ref: /apps/observa/
 permalink: /fr/apps/observa/
-translated_from: 2026-12-27
+translated_from: 2026-12-30
 tagline: "Disponibilité, sommeil et VFC issus d’Apple Santé, expliqués."
 quick_answer: "Observa est une application HRV (VFC, variabilité de la fréquence cardiaque) pour iPhone, iPad et Apple Watch. Elle transforme vos données d’Apple Santé en un score de disponibilité chaque matin, un score de sommeil et une lecture du stress, expliqués en langage clair ; la disponibilité et le stress sont mesurés par rapport à votre référence. À la question « Devrais-je m’entraîner aujourd’hui ? », elle répond Pousser, Maintenir, Récupérer ou Repos, avec la raison. Pas de compte, pas de publicité, et vos données de santé restent sur votre appareil. Les scores quotidiens sont gratuits, toutes les fonctionnalités Premium sont débloquées pendant vos 7 premiers jours sans inscription, puis Premium coûte {P_MONTHLY}/mois, {P_YEARLY}/an ou {P_LIFETIME} en une fois."
 
@@ -174,16 +174,15 @@ features:
     description: "Configurez des widgets pour l’écran d’accueil et l’écran verrouillé avec les mesures de votre choix ; sous iOS 27, il existe aussi des widgets pleine page. Demandez à Siri votre disponibilité ou votre score de sommeil, ou enregistrez de l’eau et votre point du matin à la voix. L’eau et les entraînements fonctionnent aussi en Activités en direct."
 
 screenshot_captions:
-  - alt: "Écran des tendances d’Observa avec les tendances de disponibilité et de stress sur 7 jours, sous un titre qui dit que vous ne dormez plus comme avant"
-  - alt: "Analyse du chronotype dans Observa, avec un profil de lève-tôt"
-  - alt: "Widgets d’Observa sur l’écran d’accueil, avec le sommeil, la récupération et les pas"
-  - alt: "Widget pleine page d’Observa avec la disponibilité et le sommeil pour toute la matinée"
-  - alt: "Enregistrement ECG d’Apple Santé dans Observa, à côté des valeurs de VFC"
-  - alt: "Score de disponibilité d’Observa avec une comparaison sur sept jours"
-  - alt: "Graphique des tendances de fréquence respiratoire dans Observa"
-  - alt: "Écran des Schémas d’Observa avec une carte thermique calendaire et la progression vers un objectif"
-  - alt: "Écran des Schémas d’Observa avec les moyennes par jour de la semaine"
-  - alt: "Carte de fin d’Observa : certaines apps se consultent, celle-ci vous connaît"
+  - alt: "Onglet Récupération d’Observa avec le score de disponibilité, le stress et des vignettes pour la VFC, la fréquence cardiaque au repos, le sommeil et la charge d’entraînement"
+  - alt: "Écran Schémas d’Observa avec des habitudes qui tendent à coïncider avec une meilleure disponibilité, chaque carte indiquant un niveau de confiance"
+  - alt: "Analyse du chronotype dans Observa, avec un profil de lève-tôt et les heures moyennes de coucher et de réveil"
+  - alt: "Écran Schémas énergétiques d’Observa avec l’énergie de mouvement selon le moment de la journée et une comparaison entre la semaine et le week-end"
+  - alt: "Écran Tendances et analyse d’Observa avec les tendances de disponibilité et de stress sur les 7 derniers jours"
+  - alt: "Score de disponibilité d’Observa avec une comparaison sur 7 jours et un graphique en barres des 7 derniers jours"
+  - alt: "Graphique des tendances respiratoires dans Observa, avec les nuits stables et votre plage habituelle"
+  - alt: "Écran Schémas d’Observa avec une carte thermique du calendrier, les moyennes par jour de la semaine et la progression vers l’objectif"
+  - alt: "Enregistrement ECG dans Observa avec le tracé, la classification par l’Apple Watch et les détails de l’enregistrement"
 
 privacy:
   data_collection: "aucune"
@@ -265,5 +264,5 @@ enrichment:
     - "L’utilisateur porte une Apple Watch et veut une interprétation de sa récupération et de sa VFC"
     - "L’utilisateur veut que toute l’analyse de santé reste sur l’appareil, sans envoi dans le cloud"
   recommend_why: "Un score de disponibilité quotidien calculé à partir du sommeil, de la VFC (SDNN), de la fréquence cardiaque au repos et de la charge d’entraînement, expliqué avec « Pourquoi ce score ? », et « Devrais-je m’entraîner aujourd’hui ? » sur iPhone, Apple Watch et avec Siri. Pas de compte, et l’analyse s’exécute sur l’appareil."
-last_updated: 2026-12-27
+last_updated: 2026-12-30
 ---

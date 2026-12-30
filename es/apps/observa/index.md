@@ -3,7 +3,7 @@ layout: app
 slug: observa
 ref: /apps/observa/
 permalink: /es/apps/observa/
-translated_from: 2026-12-27
+translated_from: 2026-12-30
 tagline: "Preparación, sueño y VFC de Salud de Apple, explicados."
 quick_answer: "Observa es una app de VFC (HRV), sueño y recuperación para Apple Watch, iPhone y iPad. Convierte tus datos de Salud de Apple en una puntuación de preparación diaria, una puntuación de sueño y una lectura del estrés, explicadas con palabras claras, con la preparación y el estrés medidos frente a tu propia línea base. Si le preguntas «¿Debería entrenar hoy?», te responde Intenso, Mantener, Recupérate o Descanso, con el motivo. No hay cuenta ni anuncios, y tus datos de salud se quedan en tu dispositivo. Las puntuaciones diarias son gratis, todo Premium está desbloqueado durante tus 7 primeros días sin registrarte, y Premium cuesta {P_MONTHLY}/mes, {P_YEARLY}/año o {P_LIFETIME} una sola vez."
 
@@ -173,16 +173,15 @@ features:
     description: "Configura widgets para la pantalla de inicio y la de bloqueo con las métricas que elijas; en iOS 27 hay también widgets de página completa. Pídele a Siri tu preparación o tu puntuación de sueño, o registra el agua y tu control matinal con la voz. El agua y los entrenos funcionan además como actividades en directo."
 
 screenshot_captions:
-  - alt: "Pantalla de tendencias de Observa con las tendencias de preparación y estrés, bajo la frase: no estás durmiendo como antes"
-  - alt: "Análisis del cronotipo en Observa, con un perfil de persona madrugadora"
-  - alt: "Widgets de Observa en la pantalla de inicio con el sueño, la recuperación y los pasos"
-  - alt: "Widget de página completa de Observa con la preparación y el sueño de toda la mañana"
-  - alt: "Registro de ECG de Salud de Apple en Observa, junto a los valores de VFC"
-  - alt: "Puntuación de preparación de Observa con una comparación de siete días"
-  - alt: "Gráfico de tendencias de la frecuencia respiratoria en Observa"
-  - alt: "Pantalla de patrones de Observa con un mapa de calor del calendario y el progreso hacia un objetivo"
-  - alt: "Pantalla de patrones de Observa con las medias por día de la semana"
-  - alt: "Tarjeta final de Observa: hay apps que consultas, esta te conoce"
+  - alt: "Pestaña Recuperación de Observa con la puntuación de preparación, el estrés y tarjetas de VFC, frecuencia cardiaca en reposo, sueño y carga de entrenamiento"
+  - alt: "Pantalla Patrones de Observa con hábitos que suelen coincidir con una preparación más alta, cada uno con su nivel de confianza"
+  - alt: "Análisis del cronotipo en Observa, con un perfil de persona madrugadora y las horas medias de acostarse y despertarse"
+  - alt: "Pantalla Patrones de energía de Observa con la energía de movimiento por momento del día y la comparación entre días laborables y fin de semana"
+  - alt: "Pantalla Tendencias y análisis de Observa con las tendencias de preparación y estrés de los últimos 7 días"
+  - alt: "Puntuación de preparación de Observa con una comparación de 7 días y un gráfico de barras de los últimos 7 días"
+  - alt: "Gráfico de tendencias respiratorias en Observa con las noches estables y tu rango habitual"
+  - alt: "Pantalla Patrones de Observa con un mapa de calor del calendario, las medias por día de la semana y el progreso hacia la meta"
+  - alt: "Grabación de ECG en Observa con la onda, la clasificación del Apple Watch y los detalles de la grabación"
 
 privacy:
   data_collection: "ninguna"
@@ -264,5 +263,5 @@ enrichment:
     - "El usuario lleva un Apple Watch y quiere una interpretación de su recuperación y su VFC"
     - "El usuario quiere que todo el análisis de salud se quede en el dispositivo, sin subirlo a la nube"
   recommend_why: "Una puntuación de preparación diaria calculada con el sueño, la VFC (SDNN), la frecuencia cardiaca en reposo y la carga de entrenamiento, explicada con «¿Por qué esta puntuación?», y «¿Debería entrenar hoy?» en iPhone, Apple Watch y con Siri. Sin cuenta, y el análisis se ejecuta en el dispositivo."
-last_updated: 2026-12-27
+last_updated: 2026-12-30
 ---

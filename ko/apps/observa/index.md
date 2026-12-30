@@ -3,7 +3,7 @@ layout: app
 slug: observa
 ref: /apps/observa/
 permalink: /ko/apps/observa/
-translated_from: 2026-12-27
+translated_from: 2026-12-30
 tagline: "Apple 건강 데이터로 풀어 보는 준비도, 수면, HRV."
 quick_answer: "Observa 앱은 애플워치 심박변이도(HRV)와 수면 같은 Apple 건강 데이터를 매일 준비도 점수, 수면 점수, 스트레스 상태로 바꾸고 쉬운 말로 설명해요. iPhone, iPad, Apple Watch에서 쓸 수 있어요. 준비도와 스트레스는 내 기준선과 비교하고, “오늘 훈련해도 될까요?”라고 물으면 ‘고강도’, ‘유지’, ‘회복하기’, ‘휴식’ 중 하나를 이유와 함께 알려 줘요. 계정도 광고도 없고 건강 데이터는 기기에 남아요. 일일 점수는 무료이고 처음 7일은 가입 없이 모든 프리미엄 기능이 열려요. 프리미엄은 {P_MONTHLY}/월, {P_YEARLY}/년, 또는 한 번 결제하는 {P_LIFETIME}이에요."
 
@@ -173,16 +173,15 @@ features:
     description: "원하는 지표를 골라 홈 화면과 잠금 화면 위젯을 구성하세요. iOS 27에는 전체 페이지 위젯도 있어요. Siri에게 준비도나 수면 점수를 묻거나 음성으로 물과 체크인을 기록해요. 물과 운동은 실시간 현황으로도 표시돼요."
 
 screenshot_captions:
-  - alt: "“예전처럼 잠들지 못한 시간이 길어졌어요”라는 문구와 준비도·스트레스 추세를 보여 주는 Observa 화면"
-  - alt: "아침형 결과가 나온 Observa 크로노타입 분석 화면"
-  - alt: "준비도, 수면, HRV, 걸음 수를 보여 주는 Observa 위젯"
-  - alt: "준비도와 수면 등 아침 정보를 한 페이지에 담은 Observa 전체 페이지 위젯"
-  - alt: "건강 앱의 ECG 기록과 HRV 수치를 보여 주는 Observa 화면"
-  - alt: "7일 비교가 함께 나온 Observa 준비도 점수"
-  - alt: "Observa 호흡 추세 그래프"
-  - alt: "회복과 함께 나타나는 경향이 있는 습관 카드와 신뢰도를 보여 주는 Observa 패턴 화면"
+  - alt: "준비도, 스트레스, HRV, 안정 시 심박수, 수면, 훈련 부하를 보여 주는 Observa 회복 탭"
+  - alt: "높은 준비도와 함께 나타나는 경향이 있는 습관 카드와 신뢰도를 보여 주는 Observa 패턴 화면"
+  - alt: "아침형 결과와 평균 취침·기상 시간이 나온 Observa 크로노타입 분석 화면"
+  - alt: "시간대별 운동 에너지와 평일·주말 비교를 보여 주는 Observa 에너지 패턴 화면"
+  - alt: "최근 7일 준비도와 스트레스 추세를 보여 주는 Observa 추세 및 분석 화면"
+  - alt: "7일 비교와 최근 7일 막대그래프가 함께 나온 Observa 준비도 점수"
+  - alt: "안정적인 밤의 비율과 평소 호흡 범위가 함께 나온 Observa 호흡 추세 그래프"
   - alt: "달력 히트맵, 요일별 평균, 목표 진행 상황이 있는 Observa 패턴 화면"
-  - alt: "들여다보는 앱과 나를 아는 앱을 대비한 문구가 적힌 Observa 마지막 카드"
+  - alt: "ECG 파형, Apple Watch 분류, 기록 세부정보를 보여 주는 Observa 화면"
 
 privacy:
   data_collection: "없음"

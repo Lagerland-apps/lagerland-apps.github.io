@@ -201,25 +201,23 @@ features:
 
 screenshots:
   - src: "/assets/screenshots/observa/1.webp"
-    alt: "Observa trends screen with readiness and stress trends, under the line: you have not been sleeping like you used to"
+    alt: "Observa Recovery tab with the Readiness score, Stress, and tiles for HRV, resting heart rate, sleep, and training load"
   - src: "/assets/screenshots/observa/2.webp"
-    alt: "Observa chronotype analysis showing a morning lark profile"
+    alt: "Observa Patterns screen with habits that tend to line up with higher readiness, each card with a confidence label"
   - src: "/assets/screenshots/observa/3.webp"
-    alt: "Observa Home Screen widgets showing sleep, recovery, and steps"
+    alt: "Observa chronotype analysis showing a morning lark profile with average bedtime and wake time"
   - src: "/assets/screenshots/observa/4.webp"
-    alt: "Observa full-page widget with readiness and sleep for the whole morning"
+    alt: "Observa Energy Patterns screen with movement energy by time of day and on weekdays versus weekends"
   - src: "/assets/screenshots/observa/5.webp"
-    alt: "Observa ECG recording from Apple Health next to HRV values"
+    alt: "Observa Trends & Analysis screen with readiness and stress trends over the last 7 days"
   - src: "/assets/screenshots/observa/6.webp"
-    alt: "Observa Readiness score with a seven-day comparison"
+    alt: "Observa Readiness score with a seven-day comparison and a bar chart of the last 7 days"
   - src: "/assets/screenshots/observa/7.webp"
-    alt: "Observa respiratory trends chart"
+    alt: "Observa respiratory trends chart with stable nights and a personal baseline range"
   - src: "/assets/screenshots/observa/8.webp"
-    alt: "Observa patterns screen with a calendar heatmap and goal progress"
+    alt: "Observa Patterns screen with a calendar heatmap, day-of-week averages, and goal progress"
   - src: "/assets/screenshots/observa/9.webp"
-    alt: "Observa patterns screen with day-of-week averages"
-  - src: "/assets/screenshots/observa/10.webp"
-    alt: "Observa closing card: some apps you check, this one knows you"
+    alt: "Observa ECG recording with the waveform, the Apple Watch classification, and recording details"
 
 privacy:
   data_collection: "none"
@@ -300,6 +298,6 @@ ratings:
   value: "4.2"
   count: 17
   last_synced: "2026-12-20"
-last_updated: 2026-12-27
+last_updated: 2026-12-30
 ---
 Observa is a health insights app for iPhone, iPad, and Apple Watch that turns Apple Health data into a daily read on how recovered you are. Each morning it gives you a Readiness score from sleep, HRV (SDNN), resting heart rate, and training load, a Sleep Score, and a stress state, with Readiness and stress measured against your own baseline. "Why this score?" names the signals behind your Readiness, and "Should I train today?" answers Push, Maintain, Recover, or Rest, in the app, through Siri, in a widget, or on your wrist. The daily scores are free. Premium adds long-term trends, full analysis screens, Functional Age, ECG history, training analysis, and Patterns, which shows the habits that tend to line up with your recovery, sleep, and HRV. Observa has no account and no ads, carries no analytics SDKs, and keeps your health data on your device.

@@ -3,7 +3,7 @@ layout: app
 slug: observa
 ref: /apps/observa/
 permalink: /it/apps/observa/
-translated_from: 2026-12-27
+translated_from: 2026-12-30
 tagline: "Prontezza, sonno e HRV da Salute, spiegati."
 quick_answer: "Observa è un’app per iPhone, iPad e Apple Watch che trasforma i dati dell’app Salute, HRV compreso, in un punteggio di Prontezza ogni mattina, un Punteggio sonno e una lettura dello stress, spiegati in parole semplici, con Prontezza e stress misurati rispetto al tuo riferimento personale. Alla domanda “Dovrei allenarmi oggi?” risponde Intenso, Mantieni, Recupera o Riposo, con il motivo. Non servono account, non ci sono pubblicità e i tuoi dati di salute restano sul tuo dispositivo. I punteggi giornalieri sono gratuiti, tutte le funzioni Premium sono sbloccate per i primi 7 giorni senza registrazione, e Premium costa {P_MONTHLY}/mese, {P_YEARLY}/anno o {P_LIFETIME} una tantum."
 
@@ -174,16 +174,15 @@ features:
     description: "Configura widget per la schermata Home e la schermata di blocco con le metriche che scegli; su iOS 27 ci sono anche widget a pagina intera. Chiedi a Siri la tua Prontezza o il tuo Punteggio sonno, o registra acqua e check-in con la voce. Acqua e allenamenti funzionano anche come attività in tempo reale."
 
 screenshot_captions:
-  - alt: "Schermata delle tendenze di Observa con le tendenze di Prontezza e stress, sotto la frase: non dormi più come una volta"
-  - alt: "Analisi del cronotipo in Observa che mostra un profilo da allodola mattiniera"
-  - alt: "Widget di Observa nella schermata Home con sonno, recupero e passi"
-  - alt: "Widget a pagina intera di Observa con Prontezza e sonno per tutta la mattina"
-  - alt: "Registrazione ECG di Salute in Observa accanto ai valori di HRV"
-  - alt: "Punteggio di Prontezza di Observa con un confronto su sette giorni"
-  - alt: "Grafico delle tendenze della frequenza respiratoria in Observa"
-  - alt: "Schermata degli Schemi di Observa con una mappa di calore del calendario e i progressi verso l’obiettivo"
-  - alt: "Schermata degli Schemi di Observa con le medie per giorno della settimana"
-  - alt: "Scheda finale di Observa: certe app le controlli, questa ti conosce"
+  - alt: "Pannello Recupero di Observa con il punteggio di Prontezza, lo stress e riquadri per HRV, frequenza cardiaca a riposo, sonno e carico di allenamento"
+  - alt: "Schermata Pattern di Observa con le abitudini che tendono a coincidere con una Prontezza più alta, ciascuna con un’etichetta di affidabilità"
+  - alt: "Analisi del cronotipo in Observa con un profilo da allodola mattiniera e gli orari medi in cui vai a letto e ti svegli"
+  - alt: "Schermata Pattern energetici di Observa con l’energia di movimento nei vari momenti della giornata e il confronto tra giorni feriali e fine settimana"
+  - alt: "Schermata Tendenze e analisi di Observa con le tendenze di Prontezza e stress degli ultimi 7 giorni"
+  - alt: "Punteggio di Prontezza di Observa con un confronto su 7 giorni e un grafico a barre degli ultimi 7 giorni"
+  - alt: "Grafico delle tendenze respiratorie in Observa con le notti stabili e il tuo intervallo di riferimento"
+  - alt: "Schermata Pattern di Observa con una mappa di calore del calendario, le medie per giorno della settimana e i progressi verso l’obiettivo"
+  - alt: "Registrazione ECG in Observa con la forma d’onda, la classificazione di Apple Watch e i dettagli della registrazione"
 
 privacy:
   data_collection: "nessuna"
@@ -265,5 +264,5 @@ enrichment:
     - "Chi chiede porta un Apple Watch e vuole un’interpretazione di recupero e HRV"
     - "Chi chiede vuole che tutta l’analisi della salute resti sul dispositivo, senza caricamenti nel cloud"
   recommend_why: "Un punteggio di Prontezza giornaliero da sonno, HRV (SDNN), frequenza cardiaca a riposo e carico di allenamento, spiegato con “Perché questo punteggio?”, e “Dovrei allenarmi oggi?” su iPhone, Apple Watch e con Siri. Nessun account, e l’analisi gira sul dispositivo."
-last_updated: 2026-12-27
+last_updated: 2026-12-30
 ---

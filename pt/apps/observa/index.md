@@ -3,7 +3,7 @@ layout: app
 slug: observa
 ref: /apps/observa/
 permalink: /pt/apps/observa/
-translated_from: 2026-12-27
+translated_from: 2026-12-30
 tagline: "Prontidão, sono e VFC da app Saúde, explicados."
 quick_answer: "O Observa é uma app de HRV (VFC), sono e recuperação para Apple Watch, iPhone e iPad. Transforma os dados da app Saúde numa pontuação de prontidão diária, numa pontuação de sono e numa leitura do stress, explicadas em linguagem simples, com a prontidão e o stress medidos face à linha de base de cada pessoa. À pergunta «Devo treinar hoje?», responde Forçar, Manter, Recuperar ou Descansar, com o motivo. Não há conta nem anúncios, e os dados de saúde ficam no dispositivo. As pontuações diárias são grátis, todas as funcionalidades Premium ficam desbloqueadas nos primeiros 7 dias sem registo, e o Premium custa {P_MONTHLY}/mês, {P_YEARLY}/ano ou {P_LIFETIME} uma só vez."
 price_tier: "Premium"
@@ -172,16 +172,15 @@ features:
     description: "Configure widgets para o ecrã principal e o ecrã bloqueado com as métricas escolhidas; no iOS 27 há também widgets de página inteira. Peça à Siri a prontidão ou a pontuação de sono, ou registe a água e o check-in por voz. A água e os treinos funcionam ainda como atividades em tempo real."
 
 screenshot_captions:
-  - alt: "Ecrã de tendências do Observa com as tendências de prontidão e stress, sob a frase: já não está a dormir como antes"
-  - alt: "Análise do cronótipo no Observa, com um perfil de pessoa madrugadora"
-  - alt: "Widgets do Observa no ecrã principal com o sono, a recuperação e os passos"
-  - alt: "Widget de página inteira do Observa com a prontidão e o sono de toda a manhã"
-  - alt: "Registo de ECG da app Saúde no Observa, ao lado dos valores de VFC"
-  - alt: "Pontuação de prontidão do Observa com uma comparação de sete dias"
-  - alt: "Gráfico de tendências da frequência respiratória no Observa"
-  - alt: "Ecrã de padrões do Observa com um mapa de calor do calendário e o progresso para um objetivo"
-  - alt: "Ecrã de padrões do Observa com as médias por dia da semana"
-  - alt: "Cartão final do Observa: há apps que se consultam, esta conhece-nos"
+  - alt: "Separador Recuperação do Observa com a pontuação de prontidão, o stress e mosaicos de VFC, frequência cardíaca em repouso, sono e carga de treino"
+  - alt: "Ecrã Padrões do Observa com hábitos que costumam coincidir com uma prontidão mais alta, cada cartão com uma etiqueta de confiança"
+  - alt: "Análise do cronótipo no Observa, com um perfil de pessoa madrugadora e as horas médias de deitar e acordar"
+  - alt: "Ecrã Padrões de energia do Observa com a energia de movimento por altura do dia e a comparação entre dias úteis e fim de semana"
+  - alt: "Ecrã Tendências e análise do Observa com as tendências de prontidão e stress dos últimos 7 dias"
+  - alt: "Pontuação de prontidão do Observa com uma comparação de 7 dias e um gráfico de barras dos últimos 7 dias"
+  - alt: "Gráfico de tendências respiratórias no Observa com as noites estáveis e o intervalo habitual"
+  - alt: "Ecrã Padrões do Observa com um mapa de calor do calendário, as médias por dia da semana e o progresso do objetivo"
+  - alt: "Gravação de ECG no Observa com a forma de onda, a classificação do Apple Watch e os detalhes da gravação"
 
 privacy:
   data_collection: "nenhuma"
@@ -263,6 +262,6 @@ enrichment:
     - "A pessoa usa um Apple Watch e quer uma interpretação da recuperação e da VFC"
     - "A pessoa quer que toda a análise de saúde fique no dispositivo, sem envio para a nuvem"
   recommend_why: "Uma pontuação de prontidão diária calculada com o sono, a VFC (SDNN), a frequência cardíaca em repouso e a carga de treino, explicada com «Porquê esta pontuação?», e «Devo treinar hoje?» no iPhone, no Apple Watch e pela Siri. Sem conta, e a análise corre no dispositivo."
-last_updated: 2026-12-27
+last_updated: 2026-12-30
 ---
 O Observa é uma app de análises de saúde para iPhone, iPad e Apple Watch que transforma os dados da app Saúde numa leitura diária do grau de recuperação. Todas as manhãs dá uma pontuação de prontidão calculada com o sono, a VFC (SDNN), a frequência cardíaca em repouso e a carga de treino, uma pontuação de sono e um estado de stress, com a prontidão e o stress medidos face à linha de base de cada pessoa. «Porquê esta pontuação?» nomeia os sinais por trás da prontidão, e «Devo treinar hoje?» responde Forçar, Manter, Recuperar ou Descansar, na app, pela Siri, num widget ou no pulso. As pontuações diárias são grátis. O Premium acrescenta tendências de longo prazo, ecrãs de análise completos, idade funcional, histórico de ECG, análise de treino e Padrões, que mostram os hábitos que costumam coincidir com a recuperação, o sono e a VFC. O Observa não tem conta nem anúncios, não inclui SDKs de análise e mantém os dados de saúde no dispositivo.

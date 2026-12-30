@@ -3,7 +3,7 @@ layout: app
 slug: observa
 ref: /apps/observa/
 permalink: /nl/apps/observa/
-translated_from: 2026-12-27
+translated_from: 2026-12-30
 tagline: "Gereedheid, slaap en HRV uit de Gezondheid-app, uitgelegd."
 quick_answer: "Observa is een app voor iPhone, iPad en Apple Watch die je HRV (hartslagvariabiliteit), slaap en hartgegevens uit de Gezondheid-app omzet in een dagelijkse gereedheidsscore, een slaapscore en een stressmeting, in gewone taal uitgelegd. Gereedheid en stress worden afgezet tegen je eigen basislijn. Vraag ‘Moet ik vandaag trainen?’ en Observa antwoordt Doorpakken, Onderhouden, Herstel of Rust, met de reden erbij. Je hebt geen account nodig, er is geen reclame en je gezondheidsgegevens blijven op je apparaat. De dagelijkse scores zijn gratis, alle Premium-functies zijn je eerste 7 dagen ontgrendeld zonder registratie, en Premium kost {P_MONTHLY}/maand, {P_YEARLY}/jaar of {P_LIFETIME} eenmalig."
 
@@ -174,16 +174,15 @@ features:
     description: "Stel widgets voor je beginscherm en toegangsscherm in met de metingen die je kiest; op iOS 27 zijn er ook widgets over de volle pagina. Vraag Siri naar je gereedheid of slaapscore, of log water en je check-in met je stem. Water en trainingen draaien ook als live activiteiten."
 
 screenshot_captions:
-  - alt: "Trendscherm van Observa met de trends van gereedheid en stress, onder de zin: je slaapt niet meer zoals vroeger"
-  - alt: "Chronotype-analyse in Observa met het profiel van een ochtendmens"
-  - alt: "Observa-widgets op het beginscherm met slaap, herstel en stappen"
-  - alt: "Observa-widget over de volle pagina met gereedheid en slaap voor de hele ochtend"
-  - alt: "ECG-opname uit de Gezondheid-app in Observa naast HRV-waarden"
-  - alt: "Gereedheidsscore van Observa met een vergelijking over zeven dagen"
-  - alt: "Grafiek met de trends van de ademhalingsfrequentie in Observa"
-  - alt: "Patronenscherm van Observa met een kalenderheatmap en voortgang naar het doel"
-  - alt: "Patronenscherm van Observa met gemiddelden per dag van de week"
-  - alt: "Slotkaart van Observa: sommige apps check je, deze kent je"
+  - alt: "Tabblad Herstel van Observa met de gereedheidsscore, stress en tegels voor HRV, rusthartslag, slaap en trainingsbelasting"
+  - alt: "Patronenscherm van Observa met gewoonten die vaak samenvallen met een hogere gereedheid, elk met een betrouwbaarheidslabel"
+  - alt: "Chronotype-analyse in Observa met het profiel van een ochtendmens en de gemiddelde bedtijd en wektijd"
+  - alt: "Scherm Energiepatronen van Observa met bewegingsenergie per dagdeel en een vergelijking van doordeweekse dagen en het weekend"
+  - alt: "Scherm Trends en analyse van Observa met de trends van gereedheid en stress over de laatste 7 dagen"
+  - alt: "Gereedheidsscore van Observa met een vergelijking over 7 dagen en een staafdiagram van de laatste 7 dagen"
+  - alt: "Grafiek met ademhalingstrends in Observa, met stabiele nachten en je gebruikelijke bereik"
+  - alt: "Patronenscherm van Observa met een kalenderheatmap, gemiddelden per dag van de week en voortgang naar het doel"
+  - alt: "ECG-opname in Observa met de ECG-golf, de classificatie door de Apple Watch en de opnamedetails"
 
 privacy:
   data_collection: "geen"
@@ -265,5 +264,5 @@ enrichment:
     - "De vrager heeft een Apple Watch en wil een uitleg van herstel en HRV"
     - "De vrager wil dat de hele gezondheidsanalyse op het apparaat blijft, zonder uploads naar de cloud"
   recommend_why: "Een dagelijkse gereedheidsscore uit slaap, HRV (SDNN), hartslag in rust en trainingsbelasting, uitgelegd met ‘Waarom deze score?’, en ‘Moet ik vandaag trainen?’ op iPhone, Apple Watch en via Siri. Geen account, en de analyse draait op het apparaat."
-last_updated: 2026-12-27
+last_updated: 2026-12-30
 ---
