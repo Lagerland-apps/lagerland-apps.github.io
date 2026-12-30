@@ -13,7 +13,7 @@ Pages are written from the ENGLISH pages, never from another translation.
 | Tier 1 pages | written (Sonnet, one writer per app page) and reviewed by separate agents on another model 2026-12-29/30, no native review yet: home, apps hub, 26 app pages (Goful unlisted), 26 support pages, 26 privacy policies + Clippet terms, about, support hub, transparency (+ `_data/i18n_transparency/ko.yml`), llms.txt, llms-full.txt, 26 OG cards. Home, hub, about and every app page had a blind back-translation check |
 | Tier 2 pages | written (Sonnet, one writer per page) and reviewed by nine separate agents on another model 2026-12-30, no native review yet: 6 guides, 6 local-only guides (iphone-screen-time-limits, shift-calendar-apps, iphone-countdown-widget, one-time-purchase-iphone-apps, bill-splitting-apps, iphone-measure-apps), 5 audience pages (for/indie-ios-developers included, as in Japanese), both hubs, 17 llms.txt lines. Tier 2 complete |
 | Tier 3 pages | written (Sonnet, two to four pages per writer) and reviewed by separate agents on another model 2026-12-30, no native review yet: hub and 143 comparisons in batches 1 to 4 (11, 30, 36, 66), incl. 76 Korea-only: duolingo-chess, chess-online-dobest, age-of-history, civilization-6, stresswatch, sleep-cycle, pillow, sleep-routine, condi, ringconn, gyodaewang, myduty, today-duty, gyodae-dalryeok, supershift, planfit, fleek, burnfit, gymwork, nike-training-club, freeletics, jamgeul-sigan, turning, lockchest, appblock, yeolpumta, focusflight, todomate, todoist, ticktick, structured, microsoft-to-do, google-tasks, apple-reminders, things-3, tiimo, routinery, my-routine, focus-to-do, thedaybefore, dday-count, daybox, mycle, barabom, intopet, video-compressor, ilovepdf, smallpdf, alpdf, bandizip-mac, the-unarchiver, keka, clipy, copyclip, alfred, naver-smartboard, aloha-browser, firefox-focus, duckduckgo, naver-whale, banksalad, whatssub, pyeonhan-gagyebu, weple, travipocket, toss-split, iphone-measure-app, camtoplan, ohouse-3d, magicplan, block-blast, logic-square, brain-test, lumosity, peak, smpro. Tier 3 complete; what was left out and why: see the research file |
-| Tier 4 pages | written (Sonnet, two to four posts per writer) and reviewed by separate agents on another model, 2026-12-30, no native review yet: journal hub and 62 posts in batches 1 to 4 (17, 18, 12, 15), 52 of them Korea-only. More batches follow |
+| Tier 4 pages | written (Sonnet, two to four posts per writer) and reviewed by separate agents on another model, 2026-12-30, no native review yet: journal hub and 79 posts in batches 1 to 5 (17, 18, 12, 15, 17), 68 of them Korea-only. More batches follow |
 | Live | yes, `live: true` since 2026-12-30 (Tier 1; 81 indexable URLs, 100 with Tier 2, 244 with Tier 3 batches 1 to 4, Goful's 3 pages unlisted) |
 | Native review | none (NATIVE REVIEWER: none). Every page is logged as "no native review yet" |
 
@@ -439,6 +439,23 @@ Queries that moved to a post: `무분할 루틴` (LiftLog page), `쇼기 룰` (S
 | journal/dog-and-cat-breathing-rate* | Pawza | `강아지 호흡` | `강아지 호흡수`, `강아지 정상 호흡수`, `강아지 호흡수 40회` |
 | journal/dog-and-cat-ideal-weight* | Pawza | `강아지 몸무게` | `강아지 적정 몸무게`, `강아지 평균 몸무게`, `강아지 몸무게 예측` |
 | journal/vet-fees-in-korea* | Pawza | `동물병원 진료비` | `동물병원 진료비 공개`, `동물병원 진료비 비교`, `동물병원 진료비 게시` |
+| journal/how-often-to-change-sheets-and-air-filters | Whileback | `청소 주기` | `청소 주기표`, `수건 세탁 주기`, `에어컨 필터 교체 주기` |
+| journal/how-often-to-wash-bedding* | Whileback | `이불 빨래` | `이불 빨래 주기`, `이불 빨래 하는법`, `이불 빨래 세탁기 용량` |
+| journal/air-conditioner-filter-cleaning* | Whileback | `에어컨 필터 청소` | `에어컨 필터 청소 방법`, `에어컨 필터 청소 주기`, `에어컨 필터 청소 안하면` |
+| journal/washing-machine-drum-cleaning* | Whileback | `세탁조 청소` | `세탁조 청소 방법`, `세탁조 청소 과탄산소다`, `세탁조 청소 주기` |
+| journal/humidifier-cleaning* | Whileback | `가습기 청소` | `가습기 청소 방법`, `가습기 청소 주기`, `가습기 청소 구연산` |
+| journal/dryer-and-dishwasher-cleaning* | Whileback | `건조기 청소` | `건조기 청소 방법`, `건조기 필터 청소`, `건조기 열교환기 청소` |
+| journal/bathroom-and-drain-cleaning* | Whileback | `화장실 청소` | `화장실 청소 방법`, `화장실 청소 순서`, `화장실 청소 주기` |
+| journal/sharing-housework* | Whileback | `집안일 분담` | `집안일 분담 표`, `집안일 분담 비율`, `집안일 리스트` |
+| journal/appliance-lifespan* | Whileback | `에어컨 수명` | `시스템 에어컨 수명`, `냉장고 수명`, `김치냉장고 수명` |
+| journal/smoke-alarm-and-extinguisher-replacement* | Whileback | `소화기 유효기간` | `소화기 유효기간 지나면`, `소화기 유효기간 연장`, `소화기 폐기` |
+| journal/engine-oil-change-interval* | Whileback | `엔진오일 교환주기` | `엔진오일 교환주기 1년`, `엔진오일 교환주기 가혹조건`, `엔진오일 교환주기 하이브리드` |
+| journal/tyre-replacement* | Whileback | `타이어 교체주기` | `타이어 교체주기 km`, `타이어 교체주기 5년`, `타이어 제조일자 보는법` |
+| journal/car-parts-replacement* | Whileback | `자동차 소모품` | `자동차 소모품 교체주기표`, `자동차 배터리 교체주기`, `와이퍼 교체주기` |
+| journal/water-and-air-filter-replacement* | Whileback | `정수기 필터 교체` | `정수기 필터 교체 주기`, `정수기 필터 교체 안하면`, `정수기 필터 교체 방법` |
+| journal/when-to-replace-household-items* | Whileback | `수세미 교체` | `수세미 교체 주기`, `수세미 교체 시기`, `설거지 수세미 교체 주기` |
+| journal/cosmetics-expiry-dates* | Whileback | `화장품 유통기한` | `화장품 유통기한 지난거`, `화장품 유통기한 확인`, `화장품 유통기한 보는법` |
+| journal/houseplant-watering* | Whileback | `화분 물주기` | `화분 물주기 표`, `화분 물주기 방법`, `화분 물주기 수돗물` |
 
 ## Content that needs care in Korea
 
