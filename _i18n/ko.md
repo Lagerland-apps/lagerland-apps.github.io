@@ -13,7 +13,7 @@ Pages are written from the ENGLISH pages, never from another translation.
 | Tier 1 pages | written (Sonnet, one writer per app page) and reviewed by separate agents on another model 2026-12-29/30, no native review yet: home, apps hub, 26 app pages (Goful unlisted), 26 support pages, 26 privacy policies + Clippet terms, about, support hub, transparency (+ `_data/i18n_transparency/ko.yml`), llms.txt, llms-full.txt, 26 OG cards. Home, hub, about and every app page had a blind back-translation check |
 | Tier 2 pages | written (Sonnet, one writer per page) and reviewed by nine separate agents on another model 2026-12-30, no native review yet: 6 guides, 6 local-only guides (iphone-screen-time-limits, shift-calendar-apps, iphone-countdown-widget, one-time-purchase-iphone-apps, bill-splitting-apps, iphone-measure-apps), 5 audience pages (for/indie-ios-developers included, as in Japanese), both hubs, 17 llms.txt lines. Tier 2 complete |
 | Tier 3 pages | written (Sonnet, two to four pages per writer) and reviewed by separate agents on another model 2026-12-30, no native review yet: hub and 143 comparisons in batches 1 to 4 (11, 30, 36, 66), incl. 76 Korea-only: duolingo-chess, chess-online-dobest, age-of-history, civilization-6, stresswatch, sleep-cycle, pillow, sleep-routine, condi, ringconn, gyodaewang, myduty, today-duty, gyodae-dalryeok, supershift, planfit, fleek, burnfit, gymwork, nike-training-club, freeletics, jamgeul-sigan, turning, lockchest, appblock, yeolpumta, focusflight, todomate, todoist, ticktick, structured, microsoft-to-do, google-tasks, apple-reminders, things-3, tiimo, routinery, my-routine, focus-to-do, thedaybefore, dday-count, daybox, mycle, barabom, intopet, video-compressor, ilovepdf, smallpdf, alpdf, bandizip-mac, the-unarchiver, keka, clipy, copyclip, alfred, naver-smartboard, aloha-browser, firefox-focus, duckduckgo, naver-whale, banksalad, whatssub, pyeonhan-gagyebu, weple, travipocket, toss-split, iphone-measure-app, camtoplan, ohouse-3d, magicplan, block-blast, logic-square, brain-test, lumosity, peak, smpro. Tier 3 complete; what was left out and why: see the research file |
-| Tier 4 pages | written (Sonnet, two to four posts per writer) and reviewed by separate agents on another model, 2026-12-30, no native review yet: journal hub and 35 posts in batches 1 to 2 (17, 18), 28 of them Korea-only. More batches follow |
+| Tier 4 pages | written (Sonnet, two to four posts per writer) and reviewed by separate agents on another model, 2026-12-30, no native review yet: journal hub and 47 posts in batches 1 to 3 (17, 18, 12), 39 of them Korea-only. More batches follow |
 | Live | yes, `live: true` since 2026-12-30 (Tier 1; 81 indexable URLs, 100 with Tier 2, 244 with Tier 3 batches 1 to 4, Goful's 3 pages unlisted) |
 | Native review | none (NATIVE REVIEWER: none). Every page is logged as "no native review yet" |
 
@@ -412,6 +412,18 @@ Queries that moved to a post: `무분할 루틴` (LiftLog page), `쇼기 룰` (S
 | journal/sleep-debt* | AfterShift | `수면부채` | `수면부채 뜻`, `수면부채 갚는 법`, `수면부채란` |
 | journal/how-long-to-nap* | AfterShift | `낮잠 시간` | `낮잠 시간별 효과`, `낮잠 적정시간`, `최적의 낮잠 시간` |
 | journal/how-long-caffeine-lasts* | AfterShift | `카페인 지속시간` | `카페인 반감기`, `커피 카페인 지속시간`, `카페인 100mg 지속시간` |
+| journal/how-to-sleep-after-a-night-shift | AfterShift | `야간근무 잠` | `야간근무 잠 안올때`, `야간근무 낮잠`, `야간근무 커피` |
+| journal/4-crew-3-shift-schedule* | AfterShift | `4조3교대` | `4조3교대 근무표`, `4조3교대 근무시간`, `4조3교대 근무패턴` |
+| journal/4-crew-2-shift-schedule* | AfterShift | `4조2교대` | `4조2교대 근무표`, `4조2교대 근무시간`, `4조2교대 근무방식` |
+| journal/3-crew-2-shift-schedule* | AfterShift | `3조2교대` | `3조2교대 근무표`, `3조2교대 근무시간`, `3조2교대 장단점` |
+| journal/day-night-off-rotation* | AfterShift | `주야비휴` | `주야비휴 뜻`, `주야비휴 근무표`, `주야비휴 근무시간` |
+| journal/2-crew-and-5-crew-shifts* | AfterShift | `2조2교대` | `2조2교대 근무시간`, `2조2교대 근무표`, `2조2교대 3조2교대 차이` |
+| journal/nurse-shift-hours* | AfterShift | `간호사 근무시간` | `간호사 3교대 근무시간`, `간호사 데이 근무시간`, `간호사 이브닝 근무시간` |
+| journal/night-work-hours-and-pay* | AfterShift | `야간수당` | `야간수당 계산법`, `야간수당 기준`, `야간수당 몇시부터` |
+| journal/break-times-at-work* | AfterShift | `휴게시간` | `휴게시간 기준`, `휴게시간 근로시간 포함`, `근로기준법 휴게시간` |
+| journal/night-work-health-check* | AfterShift | `야간작업 특수건강진단` | `야간작업 특수건강진단 대상`, `야간작업 특수건강진단 주기`, `야간작업 특수건강진단 항목` |
+| journal/is-night-work-bad-for-you* | AfterShift | `야간근무 건강` | `야간근무 수명`, `밤낮 바뀌면 암`, `밤낮 바뀌면 수명` |
+| journal/reset-your-body-clock* | AfterShift | `수면패턴 바꾸기` | `수면패턴 바꾸기 밤샘`, `밤낮 바뀜`, `생체시계` |
 
 ## Content that needs care in Korea
 
