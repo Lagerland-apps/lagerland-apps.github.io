@@ -13,7 +13,7 @@ Pages are written from the ENGLISH pages, never from another translation.
 | Tier 1 pages | written (Sonnet, one writer per app page) and reviewed by separate agents on another model 2026-12-29/30, no native review yet: home, apps hub, 26 app pages (Goful unlisted), 26 support pages, 26 privacy policies + Clippet terms, about, support hub, transparency (+ `_data/i18n_transparency/ko.yml`), llms.txt, llms-full.txt, 26 OG cards. Home, hub, about and every app page had a blind back-translation check |
 | Tier 2 pages | written (Sonnet, one writer per page) and reviewed by nine separate agents on another model 2026-12-30, no native review yet: 6 guides, 6 local-only guides (iphone-screen-time-limits, shift-calendar-apps, iphone-countdown-widget, one-time-purchase-iphone-apps, bill-splitting-apps, iphone-measure-apps), 5 audience pages (for/indie-ios-developers included, as in Japanese), both hubs, 17 llms.txt lines. Tier 2 complete |
 | Tier 3 pages | written (Sonnet, two to four pages per writer) and reviewed by separate agents on another model 2026-12-30, no native review yet: hub and 143 comparisons in batches 1 to 4 (11, 30, 36, 66), incl. 76 Korea-only: duolingo-chess, chess-online-dobest, age-of-history, civilization-6, stresswatch, sleep-cycle, pillow, sleep-routine, condi, ringconn, gyodaewang, myduty, today-duty, gyodae-dalryeok, supershift, planfit, fleek, burnfit, gymwork, nike-training-club, freeletics, jamgeul-sigan, turning, lockchest, appblock, yeolpumta, focusflight, todomate, todoist, ticktick, structured, microsoft-to-do, google-tasks, apple-reminders, things-3, tiimo, routinery, my-routine, focus-to-do, thedaybefore, dday-count, daybox, mycle, barabom, intopet, video-compressor, ilovepdf, smallpdf, alpdf, bandizip-mac, the-unarchiver, keka, clipy, copyclip, alfred, naver-smartboard, aloha-browser, firefox-focus, duckduckgo, naver-whale, banksalad, whatssub, pyeonhan-gagyebu, weple, travipocket, toss-split, iphone-measure-app, camtoplan, ohouse-3d, magicplan, block-blast, logic-square, brain-test, lumosity, peak, smpro. Tier 3 complete; what was left out and why: see the research file |
-| Tier 4 pages | written (Sonnet, two to four posts per writer) and reviewed by separate agents on another model, 2026-12-30, no native review yet: journal hub and 186 posts in batches 1 to 11 (17, 18, 12, 15, 17, 15, 10, 19, 17, 28, 18), 162 of them Korea-only. More batches follow |
+| Tier 4 pages | written (Sonnet, two to four posts per writer) and reviewed by separate agents on another model, 2026-12-30, no native review yet: journal hub and 195 posts in batches 1 to 12 (17, 18, 12, 15, 17, 15, 10, 19, 17, 28, 18, 9), 168 of them Korea-only. More batches follow |
 | Live | yes, `live: true` since 2026-12-30 (Tier 1; 81 indexable URLs, 100 with Tier 2, 244 with Tier 3 batches 1 to 4, Goful's 3 pages unlisted) |
 | Native review | none (NATIVE REVIEWER: none). Every page is logged as "no native review yet" |
 
@@ -563,6 +563,15 @@ Queries that moved to a post: `무분할 루틴` (LiftLog page), `쇼기 룰` (S
 | journal/chess-rating* | Chessful | `체스 레이팅` | `체스 레이팅 수준`, `체스 레이팅 1000 수준`, `체스 레이팅 1500 수준` |
 | journal/chess-notation* | Chessful | `체스 기보` | `체스 기보 표기법`, `체스 기보 읽는법`, `체스 기보법` |
 | journal/xiangqi-rules-for-chess-players | Xiangqiful | `중국장기 규칙` | `중국장기 룰`, `중국장기 한국장기 차이`, `중국장기 두는법` |
+| journal/logic-quiz* | Tare | `논리 퀴즈` | `논리 퀴즈 모음`, `어려운 논리 퀴즈`, `논리 퀴즈 푸는 법` |
+| journal/river-crossing-puzzles* | Tare | `강건너기` | `강건너기 문제`, `강건너기 게임`, `강건너기 게임 정답` |
+| journal/tower-of-hanoi* | Millrace | `하노이의 탑` | `하노이의 탑 공식`, `하노이의 탑 규칙`, `하노이의 탑 64개` |
+| journal/puzzle-games-without-ads-or-lives | Millrace | `광고 없는 게임` | `광고없는 게임 추천`, `광고 없는 무료 게임`, `아이폰 광고 없는 게임` |
+| journal/offline-strategy-games-iphone-no-ads | Sabres & Rails | `턴제 게임 추천` | `턴제 게임 추천 모바일`, `모바일 턴제 게임 추천`, `턴제 전략 게임 추천` |
+| journal/american-civil-war* | Sabres & Rails | `미국 남북전쟁` | `미국 남북전쟁 요약`, `미국 남북전쟁 원인`, `미국 남북전쟁 기간` |
+| journal/gettysburg* | Sabres & Rails | `게티즈버그` | `게티즈버그 연설`, `게티즈버그 전투`, `게티즈버그 연설문` |
+| journal/civil-war-and-shinmiyangyo* | Sabres & Rails | `신미양요` | `신미양요 원인`, `신미양요 결과`, `신미양요 병인양요` |
+| journal/how-to-find-interesting-wikipedia-articles | WanderWiki | `재미있는 상식` | `재미있는 상식 이야기`, `재미있는 과학 상식`, `알면 재미있는 상식` |
 
 ## Content that needs care in Korea
 
