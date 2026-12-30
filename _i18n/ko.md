@@ -13,7 +13,7 @@ Pages are written from the ENGLISH pages, never from another translation.
 | Tier 1 pages | written (Sonnet, one writer per app page) and reviewed by separate agents on another model 2026-12-29/30, no native review yet: home, apps hub, 26 app pages (Goful unlisted), 26 support pages, 26 privacy policies + Clippet terms, about, support hub, transparency (+ `_data/i18n_transparency/ko.yml`), llms.txt, llms-full.txt, 26 OG cards. Home, hub, about and every app page had a blind back-translation check |
 | Tier 2 pages | written (Sonnet, one writer per page) and reviewed by nine separate agents on another model 2026-12-30, no native review yet: 6 guides, 6 local-only guides (iphone-screen-time-limits, shift-calendar-apps, iphone-countdown-widget, one-time-purchase-iphone-apps, bill-splitting-apps, iphone-measure-apps), 5 audience pages (for/indie-ios-developers included, as in Japanese), both hubs, 17 llms.txt lines. Tier 2 complete |
 | Tier 3 pages | written (Sonnet, two to four pages per writer) and reviewed by separate agents on another model 2026-12-30, no native review yet: hub and 143 comparisons in batches 1 to 4 (11, 30, 36, 66), incl. 76 Korea-only: duolingo-chess, chess-online-dobest, age-of-history, civilization-6, stresswatch, sleep-cycle, pillow, sleep-routine, condi, ringconn, gyodaewang, myduty, today-duty, gyodae-dalryeok, supershift, planfit, fleek, burnfit, gymwork, nike-training-club, freeletics, jamgeul-sigan, turning, lockchest, appblock, yeolpumta, focusflight, todomate, todoist, ticktick, structured, microsoft-to-do, google-tasks, apple-reminders, things-3, tiimo, routinery, my-routine, focus-to-do, thedaybefore, dday-count, daybox, mycle, barabom, intopet, video-compressor, ilovepdf, smallpdf, alpdf, bandizip-mac, the-unarchiver, keka, clipy, copyclip, alfred, naver-smartboard, aloha-browser, firefox-focus, duckduckgo, naver-whale, banksalad, whatssub, pyeonhan-gagyebu, weple, travipocket, toss-split, iphone-measure-app, camtoplan, ohouse-3d, magicplan, block-blast, logic-square, brain-test, lumosity, peak, smpro. Tier 3 complete; what was left out and why: see the research file |
-| Tier 4 pages | written (Sonnet, two to four posts per writer) and reviewed by separate agents on another model, 2026-12-30, no native review yet: journal hub and 17 posts in batch 1 (17), 11 of them Korea-only. More batches follow |
+| Tier 4 pages | written (Sonnet, two to four posts per writer) and reviewed by separate agents on another model, 2026-12-30, no native review yet: journal hub and 35 posts in batches 1 to 2 (17, 18), 28 of them Korea-only. More batches follow |
 | Live | yes, `live: true` since 2026-12-30 (Tier 1; 81 indexable URLs, 100 with Tier 2, 244 with Tier 3 batches 1 to 4, Goful's 3 pages unlisted) |
 | Native review | none (NATIVE REVIEWER: none). Every page is logged as "no native review yet" |
 
@@ -394,6 +394,24 @@ Queries that moved to a post: `무분할 루틴` (LiftLog page), `쇼기 룰` (S
 | journal/muscle-recovery-time* | GymLogger X | `근육 회복` | `근육 회복 시간`, `근육 회복 빠르게`, `초과회복` |
 | journal/cardio-before-or-after-weights* | GymLogger X | `무산소 유산소` | `무산소 유산소 순서`, `무산소 유산소 차이`, `무산소 유산소 비율` |
 | journal/muscle-loss-after-a-break* | LiftLog | `근손실` | `근손실 기간`, `근손실 2주`, `근손실 언제부터` |
+| journal/apple-watch-hrv-without-a-baseline | Observa | `hrv 수치` | `hrv 수치 해석`, `hrv 정상 수치`, `hrv 수치 낮으면` |
+| journal/resting-heart-rate-by-age* | Observa | `안정시 심박수` | `안정시 심박수 평균`, `안정시 심박수 측정 방법`, `안정시 심박수 50` |
+| journal/heart-rate-while-sleeping* | Observa | `수면 심박수` | `수면 심박수 평균`, `수면 심박수 40`, `수면 심박수 50` |
+| journal/max-heart-rate-formula* | Observa | `최대심박수` | `최대심박수 계산`, `최대심박수 공식`, `최대심박수 공식 220-나이` |
+| journal/heart-rate-zones* | Observa | `존2 심박수` | `존2 심박수 계산`, `존2 러닝`, `존2 심박수 140` |
+| journal/blood-oxygen-normal-range* | Observa | `산소포화도 정상` | `산소포화도 정상 범위`, `산소포화도 95`, `산소포화도 낮으면` |
+| journal/vo2-max-by-age* | Observa | `최대산소섭취량` | `최대산소섭취량 평균`, `최대산소섭취량 늘리기`, `최대산소섭취량 계산` |
+| journal/apple-watch-sleep-tracking* | Observa | `애플워치 수면` | `애플워치 수면측정`, `애플워치 수면 측정 안됨`, `애플워치 수면 측정 오류` |
+| journal/apple-watch-blood-pressure* | Observa | `애플워치 혈압` | `애플워치 혈압측정`, `애플워치 혈압 측정 방법`, `애플워치 혈압 정확도` |
+| journal/apple-watch-ecg* | Observa | `애플워치 심전도` | `애플워치 심전도 측정`, `애플워치 심전도 측정 안됨`, `애플워치 심전도 양호하지 않은 기록` |
+| journal/core-sleep* | Observa | `코어수면` | `코어수면 뜻`, `코어수면 깊은수면 차이`, `코어수면 렘수면 깊은수면` |
+| journal/deep-sleep* | Observa | `깊은수면` | `깊은수면 시간`, `깊은수면 비율`, `깊은수면 늘리는법` |
+| journal/rem-sleep* | Observa | `렘수면` | `렘수면 뜻`, `렘수면 주기`, `렘수면 시간` |
+| journal/sleep-duration-by-age* | Observa | `적정 수면시간` | `나이별 권장 수면시간`, `청소년 권장 수면시간`, `적정 수면시간 6시간` |
+| journal/average-sleep-time-in-korea* | Observa | `평균 수면시간` | `한국인 평균 수면시간`, `평균 수면시간 통계`, `청소년 평균 수면시간` |
+| journal/sleep-debt* | AfterShift | `수면부채` | `수면부채 뜻`, `수면부채 갚는 법`, `수면부채란` |
+| journal/how-long-to-nap* | AfterShift | `낮잠 시간` | `낮잠 시간별 효과`, `낮잠 적정시간`, `최적의 낮잠 시간` |
+| journal/how-long-caffeine-lasts* | AfterShift | `카페인 지속시간` | `카페인 반감기`, `커피 카페인 지속시간`, `카페인 100mg 지속시간` |
 
 ## Content that needs care in Korea
 
