@@ -1,0 +1,28 @@
+{%- comment -%}
+  Small RSS 2.0 feed of one language's newest journal posts, for services that refuse the Atom feed. Naver Search
+  Advisor does (RSS 제출, 2026-12-31), and it wants every URL in a feed on the verified domain and the feed small, so
+  this carries the lede and no post body. The full feed for readers is still /<code>/feed.xml (_includes/feed.xml).
+{%- endcomment -%}
+{%- assign fd_t = site.data.i18n[include.lang] -%}
+{%- assign fd_loc = site.data.locales[include.lang] -%}
+{%- assign fd_pre = "/" | append: include.lang -%}
+{%- assign posts = site.pages | where: "lang", include.lang | where: "layout", "journal" | sort: "date" | reverse -%}
+{% capture xa_file %}<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0">
+<channel>
+  <title>{{ fd_t.feed_title | xml_escape }}</title>
+  <link>{{ site.url }}{{ fd_pre }}/journal/</link>
+  <description>{{ fd_t.feed_subtitle | xml_escape }}</description>
+  <language>{{ fd_loc.html_lang }}</language>
+{%- for _p in posts limit: 50 %}{% assign post = _p %}
+  <item>
+    <title>{{ post.title | xml_escape }}</title>
+    <link>{{ site.url }}{{ post.url }}</link>
+    <guid isPermaLink="true">{{ site.url }}{{ post.url }}</guid>
+    <pubDate>{{ post.date | date_to_rfc822 }}</pubDate>
+    <description>{{ post.lede | default: post.seo.description | strip_html | normalize_whitespace | xml_escape }}</description>
+  </item>
+{%- endfor %}
+</channel>
+</rss>
+{% endcapture %}{% include tokens-xapp.html text=xa_file -%}

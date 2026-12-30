@@ -1,0 +1,5 @@
+---
+permalink: /ko/rss.xml
+layout: none
+---
+{% include rss.xml lang="ko" %}

@@ -485,6 +485,8 @@ Done 2026-10-26. Build time: 9.9 s before, about 12.5 s after, for the same 277 
   - `<code>/sitemap.xml`: front matter `layout: none`, `permalink: /<code>/sitemap.xml`, `sitemap: false`; body
     as root sitemap.xml with `{%- include sitemap-urls.xml lang="<code>" %}`.
   - `<code>/feed.xml`: `permalink: /<code>/feed.xml`, `layout: none`; body `{% include feed.xml lang="<code>" %}`.
+  - `ko/rss.xml` (Korean only): the 50 newest posts as RSS 2.0 without post bodies, for Naver, which refused the
+    Atom feed. Body `{% include rss.xml lang="ko" %}`.
   - `<code>/llms-full.txt`: as root llms-full.txt, with the preamble written in the language.
   - `<code>/llms.txt`: hand-written in the language, with `{% include llms-catalog.txt %}` for the catalogue and
     the language's own AI recommendation guide.
