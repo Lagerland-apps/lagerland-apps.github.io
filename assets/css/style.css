@@ -1540,6 +1540,10 @@ a.card:hover, .card-app:hover {
 .prose table { width: 100%; border-collapse: collapse; font-size: var(--text-sm); margin: var(--s-4) 0; display: block; overflow-x: auto; background: var(--paper-white); }
 .prose table th, .prose table td { text-align: left; padding: 10px 14px; border-bottom: 1px solid var(--rule); vertical-align: top; }
 .prose table thead th { font-family: var(--font-display); font-size: var(--text-sm); font-weight: 700; color: var(--ink); border-bottom: 2px solid var(--ink); }
+/* Code in posts scrolls inside its own box on a phone instead of being cut off; long addresses may break */
+.prose pre { overflow-x: auto; scrollbar-width: thin; scrollbar-color: var(--ink-3) transparent; }
+.prose pre code { display: inline-block; min-width: 100%; box-sizing: border-box; padding: 0.6em 0.8em; }
+.prose :not(pre) > code { overflow-wrap: anywhere; }
 .prose li { margin-bottom: var(--s-1); }
 .prose li::marker { color: var(--ink); }
 
