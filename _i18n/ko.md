@@ -13,7 +13,7 @@ Pages are written from the ENGLISH pages, never from another translation.
 | Tier 1 pages | written (Sonnet, one writer per app page) and reviewed by separate agents on another model 2026-12-29/30, no native review yet: home, apps hub, 26 app pages (Goful unlisted), 26 support pages, 26 privacy policies + Clippet terms, about, support hub, transparency (+ `_data/i18n_transparency/ko.yml`), llms.txt, llms-full.txt, 26 OG cards. Home, hub, about and every app page had a blind back-translation check |
 | Tier 2 pages | written (Sonnet, one writer per page) and reviewed by nine separate agents on another model 2026-12-30, no native review yet: 6 guides, 6 local-only guides (iphone-screen-time-limits, shift-calendar-apps, iphone-countdown-widget, one-time-purchase-iphone-apps, bill-splitting-apps, iphone-measure-apps), 5 audience pages (for/indie-ios-developers included, as in Japanese), both hubs, 17 llms.txt lines. Tier 2 complete |
 | Tier 3 pages | written (Sonnet, two to four pages per writer) and reviewed by separate agents on another model 2026-12-30, no native review yet: hub and 143 comparisons in batches 1 to 4 (11, 30, 36, 66), incl. 76 Korea-only: duolingo-chess, chess-online-dobest, age-of-history, civilization-6, stresswatch, sleep-cycle, pillow, sleep-routine, condi, ringconn, gyodaewang, myduty, today-duty, gyodae-dalryeok, supershift, planfit, fleek, burnfit, gymwork, nike-training-club, freeletics, jamgeul-sigan, turning, lockchest, appblock, yeolpumta, focusflight, todomate, todoist, ticktick, structured, microsoft-to-do, google-tasks, apple-reminders, things-3, tiimo, routinery, my-routine, focus-to-do, thedaybefore, dday-count, daybox, mycle, barabom, intopet, video-compressor, ilovepdf, smallpdf, alpdf, bandizip-mac, the-unarchiver, keka, clipy, copyclip, alfred, naver-smartboard, aloha-browser, firefox-focus, duckduckgo, naver-whale, banksalad, whatssub, pyeonhan-gagyebu, weple, travipocket, toss-split, iphone-measure-app, camtoplan, ohouse-3d, magicplan, block-blast, logic-square, brain-test, lumosity, peak, smpro. Tier 3 complete; what was left out and why: see the research file |
-| Tier 4 pages | written (Sonnet, two to four posts per writer) and reviewed by separate agents on another model, 2026-12-30, no native review yet: journal hub and 123 posts in batches 1 to 8 (17, 18, 12, 15, 17, 15, 10, 19), 109 of them Korea-only. More batches follow |
+| Tier 4 pages | written (Sonnet, two to four posts per writer) and reviewed by separate agents on another model, 2026-12-30, no native review yet: journal hub and 140 posts in batches 1 to 9 (17, 18, 12, 15, 17, 15, 10, 19, 17), 124 of them Korea-only. More batches follow |
 | Live | yes, `live: true` since 2026-12-30 (Tier 1; 81 indexable URLs, 100 with Tier 2, 244 with Tier 3 batches 1 to 4, Goful's 3 pages unlisted) |
 | Native review | none (NATIVE REVIEWER: none). Every page is logged as "no native review yet" |
 
@@ -500,6 +500,23 @@ Queries that moved to a post: `무분할 루틴` (LiftLog page), `쇼기 룰` (S
 | journal/living-costs-as-a-couple* | RightSplit | `부부 생활비` | `부부 생활비 평균`, `부부 생활비 통장`, `부부 생활비 관리` |
 | journal/group-dues* | RightSplit | `모임 회비` | `모임 회비 관리`, `모임 회비 엑셀`, `모임 회비 결산` |
 | journal/splitting-fuel-costs* | RightSplit | `기름값 계산` | `기름값 계산법`, `주행거리 기름값 계산`, `키로당 기름값 계산` |
+| journal/what-an-iphone-app-can-actually-block | EarnLock | `아이폰 앱 제한` | `아이폰 앱 제한 시간`, `아이폰 앱 제한 설정`, `아이폰 앱 제한 기능` |
+| journal/average-screen-time* | EarnLock | `스마트폰 사용시간` | `스마트폰 사용시간 평균`, `스마트폰 사용시간 통계`, `청소년 평균 스마트폰 사용시간` |
+| journal/smartphone-dependency-scale* | EarnLock | `스마트폰 과의존 척도` | `스마트폰 과의존 검사`, `스마트폰 과의존 척도 결과`, `스마트폰 과의존 척도 고위험 사용자군` |
+| journal/screen-time-not-working* | EarnLock | `스크린타임 비밀번호` | `스크린타임 비밀번호 분실`, `스크린타임 비밀번호 변경`, `스크린타임 비밀번호 재설정` |
+| journal/digital-detox* | EarnLock | `디지털 디톡스` | `디지털 디톡스 뜻`, `디지털 디톡스 방법`, `디지털 디톡스 효과` |
+| journal/dopamine-detox* | EarnLock | `도파민 디톡스` | `도파민 디톡스 뜻`, `도파민 디톡스 방법`, `도파민 디톡스 효과` |
+| journal/short-videos-and-the-brain* | EarnLock | `숏폼 중독` | `숏폼 중독 뇌`, `숏폼 중독 해결`, `숏폼 중독 문제점` |
+| journal/youtube-tiktok-instagram-time-limits* | EarnLock | `유튜브 시간 제한` | `유튜브 시간 제한 해제`, `유튜브 시간 제한 설정`, `유튜브 쇼츠 시간 제한` |
+| journal/iphone-grayscale* | EarnLock | `아이폰 흑백` | `아이폰 흑백모드`, `아이폰 흑백모드 해제`, `아이폰 흑백 설정` |
+| journal/resolutions-and-the-fitness-app-trap | Taskful Day | `새해 목표` | `새해 목표 세우기`, `새해 목표 예시`, `새해 목표 리스트` |
+| journal/eisenhower-matrix* | Taskful Day | `아이젠하워 매트릭스` | `아이젠하워 매트릭스 예시`, `아이젠하워 매트릭스 뜻`, `아이젠하워 매트릭스 사용법` |
+| journal/how-long-to-form-a-habit* | Taskful Day | `습관 만들기` | `습관 만들기 기간`, `습관 만들기 표`, `습관 21일` |
+| journal/how-to-make-a-to-do-list* | Taskful Day | `투두리스트` | `투두리스트 작성법`, `투두리스트 양식`, `투두리스트 뜻` |
+| journal/time-boxing* | Taskful Day | `타임박스` | `타임박스 플래너`, `타임박스 플래너 사용법`, `타임박스 플래너 양식` |
+| journal/how-to-stop-procrastinating* | Taskful Day | `미루는 습관` | `미루는 습관 고치는 법`, `미루는 습관 극복하기`, `미루는 습관 adhd` |
+| journal/how-to-plan-your-day* | Taskful Day | `하루 계획표` | `하루 계획표 짜기`, `하루 계획표 만들기`, `하루 계획표 양식` |
+| journal/mandalart* | Taskful Day | `만다라트` | `만다라트 계획표`, `만다라트 뜻`, `만다라트 작성법` |
 
 ## Content that needs care in Korea
 

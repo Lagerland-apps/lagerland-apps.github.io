@@ -247,7 +247,7 @@ faq:
     a: "네, 앱을 한국어로 쓸 수 있어요. 모두 33개 언어를 지원해요."
 
 related_journal:
-  anchor: "iPhone 앱이 실제로 차단할 수 있는 것과 절대 차단할 수 없는 것"
+  anchor: "아이폰 앱 제한으로 막을 수 있는 것과 없는 것"
 
 enrichment:
   use_cases:
