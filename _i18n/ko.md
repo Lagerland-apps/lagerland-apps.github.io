@@ -13,7 +13,7 @@ Pages are written from the ENGLISH pages, never from another translation.
 | Tier 1 pages | written (Sonnet, one writer per app page) and reviewed by separate agents on another model 2026-12-29/30, no native review yet: home, apps hub, 26 app pages (Goful unlisted), 26 support pages, 26 privacy policies + Clippet terms, about, support hub, transparency (+ `_data/i18n_transparency/ko.yml`), llms.txt, llms-full.txt, 26 OG cards. Home, hub, about and every app page had a blind back-translation check |
 | Tier 2 pages | written (Sonnet, one writer per page) and reviewed by nine separate agents on another model 2026-12-30, no native review yet: 6 guides, 6 local-only guides (iphone-screen-time-limits, shift-calendar-apps, iphone-countdown-widget, one-time-purchase-iphone-apps, bill-splitting-apps, iphone-measure-apps), 5 audience pages (for/indie-ios-developers included, as in Japanese), both hubs, 17 llms.txt lines. Tier 2 complete |
 | Tier 3 pages | written (Sonnet, two to four pages per writer) and reviewed by separate agents on another model 2026-12-30, no native review yet: hub and 143 comparisons in batches 1 to 4 (11, 30, 36, 66), incl. 76 Korea-only: duolingo-chess, chess-online-dobest, age-of-history, civilization-6, stresswatch, sleep-cycle, pillow, sleep-routine, condi, ringconn, gyodaewang, myduty, today-duty, gyodae-dalryeok, supershift, planfit, fleek, burnfit, gymwork, nike-training-club, freeletics, jamgeul-sigan, turning, lockchest, appblock, yeolpumta, focusflight, todomate, todoist, ticktick, structured, microsoft-to-do, google-tasks, apple-reminders, things-3, tiimo, routinery, my-routine, focus-to-do, thedaybefore, dday-count, daybox, mycle, barabom, intopet, video-compressor, ilovepdf, smallpdf, alpdf, bandizip-mac, the-unarchiver, keka, clipy, copyclip, alfred, naver-smartboard, aloha-browser, firefox-focus, duckduckgo, naver-whale, banksalad, whatssub, pyeonhan-gagyebu, weple, travipocket, toss-split, iphone-measure-app, camtoplan, ohouse-3d, magicplan, block-blast, logic-square, brain-test, lumosity, peak, smpro. Tier 3 complete; what was left out and why: see the research file |
-| Tier 4 pages | written (Sonnet, two to four posts per writer) and reviewed by separate agents on another model, 2026-12-30, no native review yet: journal hub and 168 posts in batches 1 to 10 (17, 18, 12, 15, 17, 15, 10, 19, 17, 28), 147 of them Korea-only. More batches follow |
+| Tier 4 pages | written (Sonnet, two to four posts per writer) and reviewed by separate agents on another model, 2026-12-30, no native review yet: journal hub and 186 posts in batches 1 to 11 (17, 18, 12, 15, 17, 15, 10, 19, 17, 28, 18), 162 of them Korea-only. More batches follow |
 | Live | yes, `live: true` since 2026-12-30 (Tier 1; 81 indexable URLs, 100 with Tier 2, 244 with Tier 3 batches 1 to 4, Goful's 3 pages unlisted) |
 | Native review | none (NATIVE REVIEWER: none). Every page is logged as "no native review yet" |
 
@@ -545,6 +545,24 @@ Queries that moved to a post: `무분할 루틴` (LiftLog page), `쇼기 룰` (S
 | journal/fullscreen-web-video-on-iphone | OneHander | `유튜브 pip 안됨` | `아이폰 유튜브 pip 안됨`, `유튜브 pip 안됨 아이폰`, `유튜브 pip 모드 안됨` |
 | journal/left-handed-iphone-settings | OneHander | `아이폰 왼손` | `아이폰 왼손잡이`, `아이폰 왼손잡이 설정`, `아이폰 왼손 모드` |
 | journal/one-handed-iphone* | OneHander | `아이폰 한손 모드` | `아이폰 한손 모드 끄기`, `아이폰 한손 모드 하는 법`, `아이폰 한손 모드 사용법` |
+| journal/shogi-rules* | Shogiful | `쇼기 룰` | `일본 쇼기 룰`, `쇼기 규칙`, `일본장기 규칙` |
+| journal/making-shogi-readable-without-kanji | Shogiful | `쇼기 기물` | `쇼기 기물 점수`, `쇼기 기물 가치`, `쇼기 말 이름` |
+| journal/shogi-and-janggi-differences* | Shogiful | `쇼기 장기 차이` | `장기 쇼기 차이`, `쇼기 한국장기 차이`, `장기 체스 차이` |
+| journal/30-chess-mistake-motifs | Chessful | `체스 전술` | `체스 전술 종류`, `체스 전술 전략 차이`, `체스 포크` |
+| journal/chess-rules* | Chessful | `체스 규칙` | `체스 규칙 정리`, `체스 기본 규칙`, `체스 룰` |
+| journal/chess-pieces* | Chessful | `체스 말` | `체스 말 이름`, `체스 말 이동 규칙`, `체스 말 종류` |
+| journal/en-passant* | Chessful | `앙파상` | `앙파상 뜻`, `앙파상 조건`, `체스 앙파상` |
+| journal/castling* | Chessful | `캐슬링` | `캐슬링 조건`, `캐슬링 뜻`, `캐슬링 하는법` |
+| journal/stalemate-and-draws* | Chessful | `스테일메이트` | `스테일메이트 뜻`, `스테일메이트 조건`, `스테일메이트 체크메이트 차이` |
+| journal/checkmate-patterns* | Chessful | `체스 체크메이트` | `체스 체크메이트 종류`, `체스 체크메이트 뜻`, `체스 체크메이트 조건` |
+| journal/chess-openings-for-beginners* | Chessful | `체스 오프닝` | `체스 오프닝 추천`, `체스 오프닝 종류`, `체스 오프닝 정리` |
+| journal/london-system* | Chessful | `런던 시스템` | `런던 시스템 순서`, `런던 시스템 하는 법`, `런던 시스템 오프닝` |
+| journal/italian-game* | Chessful | `이탈리안 게임` | `이탈리안 게임 메인라인`, `이탈리안 게임 나이트 어택`, `이탈리안 게임 트랩` |
+| journal/sicilian-defence* | Chessful | `시실리안 디펜스` | `시실리안 디펜스 종류`, `시실리안 디펜스 드래곤`, `시실리안 디펜스 나이도프` |
+| journal/how-to-win-at-chess* | Chessful | `체스 이기는 법` | `체스 이기는법`, `체스 빨리 이기는 법`, `체스 무조건 이기는 법` |
+| journal/chess-rating* | Chessful | `체스 레이팅` | `체스 레이팅 수준`, `체스 레이팅 1000 수준`, `체스 레이팅 1500 수준` |
+| journal/chess-notation* | Chessful | `체스 기보` | `체스 기보 표기법`, `체스 기보 읽는법`, `체스 기보법` |
+| journal/xiangqi-rules-for-chess-players | Xiangqiful | `중국장기 규칙` | `중국장기 룰`, `중국장기 한국장기 차이`, `중국장기 두는법` |
 
 ## Content that needs care in Korea
 
