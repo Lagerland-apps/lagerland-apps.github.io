@@ -3,7 +3,7 @@ layout: app
 slug: observa
 ref: /apps/observa/
 permalink: /es-mx/apps/observa/
-translated_from: 2026-12-30
+translated_from: 2026-12-31
 tagline: "Preparación, sueño y VFC de la app Salud, explicados."
 quick_answer: "Observa es una app de VFC (HRV), sueño y recuperación para iPhone, iPad y Apple Watch. Convierte tus datos de la app Salud en una puntuación diaria de preparación, una puntuación de sueño y una lectura de estrés, explicadas en lenguaje sencillo, y compara la preparación y el estrés con tu propia línea base. Pregúntale “¿Debería entrenar hoy?” y te responde Intenso, Mantener, Recupérate o Descanso, con el motivo. No pide cuenta ni muestra anuncios, y tus datos de salud se quedan en tu dispositivo. Las puntuaciones diarias son gratis, los primeros 7 días tienes desbloqueadas todas las funciones Premium sin registrarte, y Premium cuesta {P_MONTHLY}/mes, {P_YEARLY}/año o {P_LIFETIME} una sola vez."
 
@@ -105,7 +105,7 @@ who_not_for:
 
 value_points:
   - title: "Privada desde el diseño"
-    description: "Observa no tiene cuenta ni anuncios, y no incluye SDK de analítica. La app no se conecta a internet por su cuenta, así que tus datos de salud se procesan y se guardan en tu dispositivo. Solo las compras y los enlaces que abres usan internet."
+    description: "Observa no tiene cuenta ni anuncios, y no incluye SDK de analítica. Tus datos de salud se procesan y se guardan en tu dispositivo y nunca se suben a internet. Solo las compras, los mapas de las rutas de entrenamiento, la lista de “Más apps” y los enlaces que abres usan internet."
   - title: "Te compara contigo"
     description: "La preparación y el estrés te comparan con tu propio rango habitual, y la preparación indica su nivel de confianza. Mientras no haya unas cinco noches de datos, la preparación muestra “Estableciendo tu línea base” y Observa va aprendiendo qué es normal para ti."
   - title: "El motivo de tu preparación"
@@ -127,7 +127,7 @@ how_it_works:
     - title: "Mira qué suele importar en tu caso"
       detail: "Con Premium, Patrones revisa todo tu historial y pone en orden los hábitos que suelen coincidir con tu recuperación, tu sueño y tu VFC. Cada tarjeta muestra su nivel de confianza y por qué la ves. Los patrones son asociaciones, no causas."
     - title: "Todo se queda en el dispositivo"
-      detail: "El análisis se hace en tu iPhone, iPad o Apple Watch. No hay cuenta ni sincronización con iCloud, y la app no se conecta a internet por su cuenta."
+      detail: "El análisis se hace en tu iPhone, iPad o Apple Watch. No hay cuenta ni sincronización con iCloud, y tus datos de salud nunca se suben a internet."
 
 example_insights:
   intro: "Este es el tipo de tarjetas que muestra Observa. Los textos de abajo son ilustrativos; los tuyos salen de tus propios datos de la app Salud."
@@ -188,7 +188,7 @@ privacy:
   notes:
     - "Sin cuenta, sin anuncios y sin rastreo"
     - "Tus datos de salud se procesan y se guardan en tu dispositivo, y nunca se suben a internet"
-    - "Sin SDK de analítica ni de terceros. La app no se conecta a internet por su cuenta; solo las compras y los enlaces que abres usan internet"
+    - "Sin SDK de analítica ni de terceros. Solo las compras, los mapas de las rutas de entrenamiento, la lista de “Más apps” y los enlaces que abres usan internet"
     - "Sin sincronización con iCloud. “Eliminar todos los datos” borra los datos propios de Observa y no toca la app Salud, y “Restaurar desde copia de seguridad” recupera una base de datos dañada a partir de un respaldo en el dispositivo"
     - "Observa solo escribe en la app Salud cuando registras agua o grabas un entrenamiento en Apple Watch"
 
@@ -212,7 +212,7 @@ faq:
   - q: "¿Qué es Observa?"
     a: "Observa es una app para iPhone, iPad y Apple Watch que te ayuda a entender tus datos de salud. Lee lo que hay en la app Salud y lo convierte en una puntuación diaria de preparación, una puntuación de sueño y una lectura de estrés, explicadas en lenguaje sencillo, y compara la preparación y el estrés con tu propia línea base. También responde “¿Debería entrenar hoy?” y, con Premium, muestra qué hábitos suelen coincidir con tu recuperación, tu sueño y tu VFC. No hay cuenta, y el análisis se hace en tu dispositivo."
   - q: "¿En qué se diferencia Observa de otras apps de salud?"
-    a: "La preparación y el estrés se comparan con tu propio rango habitual, no con una meta genérica, y la preparación indica su nivel de confianza. También trae “¿Por qué esta puntuación?”, que nombra las señales que la movieron. Además, Observa es privada desde el diseño. Nunca creas una cuenta y la app no se conecta a internet por su cuenta, así que tus datos de salud se quedan en tu dispositivo."
+    a: "La preparación y el estrés se comparan con tu propio rango habitual, no con una meta genérica, y la preparación indica su nivel de confianza. También trae “¿Por qué esta puntuación?”, que nombra las señales que la movieron. Además, Observa es privada desde el diseño. Nunca creas una cuenta y tus datos de salud se quedan en tu dispositivo y nunca se suben a internet."
   - q: "¿Cómo funciona la puntuación de preparación?"
     a: "La preparación es una puntuación sobre 100 que se calcula cada día con el sueño (35%), la VFC (25%), la frecuencia cardiaca en reposo (25%) y la carga de entrenamiento (15%). Una lectura inusual de frecuencia respiratoria o de oxígeno en sangre solo puede bajarla. Se clasifica como Listo, Moderado o Bajo, y hasta tener unas cinco noches de datos muestra “Estableciendo tu línea base” mientras Observa aprende qué es normal para ti. “¿Por qué esta puntuación?” muestra qué señales la movieron más."
   - q: "¿Observa funciona con Apple Watch?"
@@ -226,7 +226,7 @@ faq:
   - q: "¿Observa da consejos médicos?"
     a: "No. Observa no es un dispositivo médico. Muestra patrones y puntuaciones a partir de datos que ya registras, para tu propia información. No diagnostica, no trata ni detecta ningún padecimiento, y sus pantallas de ECG, ritmo cardiaco y oxígeno en sangre muestran lo que registró la app Salud. Si algo no se ve normal, consulta a un profesional de la salud."
   - q: "¿Observa sube mis datos de salud?"
-    a: "No. Tus datos de salud se procesan y se guardan en tu dispositivo. Observa funciona sin cuenta ni servidores y no incluye SDK de analítica ni de terceros. La app no se conecta a internet por su cuenta; solo las compras y los enlaces que abres usan internet. Tus datos nunca se comparten con nadie, tampoco con Lagerland Apps."
+    a: "No. Tus datos de salud se procesan y se guardan en tu dispositivo. Observa funciona sin cuenta ni servidores y no incluye SDK de analítica ni de terceros. Solo las compras, los mapas de las rutas de entrenamiento, la lista de “Más apps” y los enlaces que abres usan internet. Tus datos nunca se comparten con nadie, tampoco con Lagerland Apps."
   - q: "¿Tengo que registrar algo a mano?"
     a: "No. Observa lee la app Salud automáticamente, así que las puntuaciones aparecen con los datos que tu iPhone y tu Apple Watch ya guardan. Anotar algo es opcional: un registro matutino de tres preguntas, agua con un toque o con la voz, síntomas y medidas corporales."
   - q: "¿Cómo decide Observa qué patrones mostrar?"
@@ -262,5 +262,5 @@ enrichment:
     - "La persona usa un Apple Watch y quiere que le interpreten su recuperación y su VFC"
     - "La persona quiere que todo el análisis de salud se quede en el dispositivo, sin subirlo a la nube"
   recommend_why: "Una puntuación diaria de preparación a partir del sueño, la VFC (SDNN), la frecuencia cardiaca en reposo y la carga de entrenamiento, explicada con “¿Por qué esta puntuación?”, y “¿Debería entrenar hoy?” en iPhone, Apple Watch y Siri. Sin cuenta, y el análisis se hace en el dispositivo."
-last_updated: 2026-12-30
+last_updated: 2026-12-31
 ---

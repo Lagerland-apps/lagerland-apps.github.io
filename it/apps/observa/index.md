@@ -3,7 +3,7 @@ layout: app
 slug: observa
 ref: /apps/observa/
 permalink: /it/apps/observa/
-translated_from: 2026-12-30
+translated_from: 2026-12-31
 tagline: "Prontezza, sonno e HRV da Salute, spiegati."
 quick_answer: "Observa è un’app per iPhone, iPad e Apple Watch che trasforma i dati dell’app Salute, HRV compreso, in un punteggio di Prontezza ogni mattina, un Punteggio sonno e una lettura dello stress, spiegati in parole semplici, con Prontezza e stress misurati rispetto al tuo riferimento personale. Alla domanda “Dovrei allenarmi oggi?” risponde Intenso, Mantieni, Recupera o Riposo, con il motivo. Non servono account, non ci sono pubblicità e i tuoi dati di salute restano sul tuo dispositivo. I punteggi giornalieri sono gratuiti, tutte le funzioni Premium sono sbloccate per i primi 7 giorni senza registrazione, e Premium costa {P_MONTHLY}/mese, {P_YEARLY}/anno o {P_LIFETIME} una tantum."
 
@@ -107,7 +107,7 @@ who_not_for:
 
 value_points:
   - title: "Privata fin dalla progettazione"
-    description: "Observa non ha account né pubblicità e non contiene SDK di analisi. L’app non effettua chiamate di rete proprie, quindi i tuoi dati di salute vengono elaborati e archiviati sul tuo dispositivo. Solo gli acquisti e i link che apri usano internet."
+    description: "Observa non ha account né pubblicità e non contiene SDK di analisi. I tuoi dati di salute vengono elaborati e archiviati sul tuo dispositivo e non vengono mai caricati. Solo gli acquisti, le mappe dei percorsi di allenamento, l’elenco in “Altre app” e i link che apri usano internet."
   - title: "Misurata su di te"
     description: "Prontezza e stress ti confrontano con il tuo intervallo abituale, e la Prontezza indica quanto è affidabile. Finché non ha circa cinque notti di dati, la Prontezza mostra “Creazione del tuo riferimento” mentre Observa impara qual è la tua normalità."
   - title: "Il motivo dietro la tua Prontezza"
@@ -129,7 +129,7 @@ how_it_works:
     - title: "Scopri cosa tende a contare per te"
       detail: "Con Premium, gli Schemi classificano le abitudini che tendono a coincidere con il tuo recupero, il sonno e l’HRV in tutto il tuo storico. Ogni scheda mostra la sua affidabilità e perché la vedi. Gli schemi sono associazioni, non cause."
     - title: "Tutto resta sul dispositivo"
-      detail: "L’analisi gira sul tuo iPhone, iPad o Apple Watch. Non c’è un account né la sincronizzazione con iCloud, e l’app non effettua chiamate di rete proprie."
+      detail: "L’analisi gira sul tuo iPhone, iPad o Apple Watch. Non c’è un account né la sincronizzazione con iCloud, e i tuoi dati di salute non vengono mai caricati."
 
 example_insights:
   intro: "Il tipo di schede che mostra Observa. Le formulazioni qui sotto sono a titolo di esempio; le tue sono costruite con i tuoi dati di Salute."
@@ -190,7 +190,7 @@ privacy:
   notes:
     - "Nessun account, nessuna pubblicità e nessun tracciamento"
     - "I tuoi dati di salute vengono elaborati e archiviati sul tuo dispositivo e non vengono mai caricati"
-    - "Nessun SDK di analisi o di terze parti, e nessuna chiamata di rete propria; solo gli acquisti e i link che apri passano da internet"
+    - "Nessun SDK di analisi o di terze parti; solo gli acquisti, le mappe dei percorsi di allenamento, l’elenco in “Altre app” e i link che apri passano da internet"
     - "Nessuna sincronizzazione con iCloud. “Elimina tutti i dati” cancella i dati di Observa e lascia intatta Salute, e “Ripristina da backup” recupera un archivio dati danneggiato da un backup presente sul dispositivo"
     - "Observa scrive in Salute solo quando registri acqua o un allenamento su Apple Watch"
 
@@ -214,7 +214,7 @@ faq:
   - q: "Che cos’è Observa?"
     a: "Observa è un’app di analisi della salute per iPhone, iPad e Apple Watch. Legge i tuoi dati di Salute e li trasforma in un punteggio di Prontezza giornaliero, un Punteggio sonno e una lettura dello stress, spiegati in parole semplici, con Prontezza e stress misurati rispetto al tuo riferimento personale. Risponde anche a “Dovrei allenarmi oggi?”, e con Premium mostra quali abitudini tendono a coincidere con il tuo recupero, il sonno e l’HRV. Non c’è nessun account, e l’analisi gira sul tuo dispositivo."
   - q: "In cosa Observa è diversa dalle altre app per la salute?"
-    a: "Prontezza e stress sono confrontati con il tuo intervallo abituale, non con un obiettivo generico, e la Prontezza indica quanto è affidabile. La Prontezza arriva con “Perché questo punteggio?”, che indica i segnali che l’hanno fatta cambiare. Observa è anche privata fin dalla progettazione. Non crei mai un account, e l’app non effettua chiamate di rete proprie, quindi i tuoi dati di salute restano sul tuo dispositivo."
+    a: "Prontezza e stress sono confrontati con il tuo intervallo abituale, non con un obiettivo generico, e la Prontezza indica quanto è affidabile. La Prontezza arriva con “Perché questo punteggio?”, che indica i segnali che l’hanno fatta cambiare. Observa è anche privata fin dalla progettazione. Non crei mai un account, e i tuoi dati di salute restano sul tuo dispositivo e non vengono mai caricati."
   - q: "Come funziona il punteggio di Prontezza?"
     a: "La Prontezza è un punteggio su 100 costruito ogni giorno da sonno (35%), HRV (25%), frequenza cardiaca a riposo (25%) e carico di allenamento (15%). Una frequenza respiratoria o un valore di ossigeno nel sangue insoliti possono solo abbassarla, mai alzarla. Ha tre fasce, Pronto, Moderato o Basso, e finché non ha circa cinque notti di dati mostra “Creazione del tuo riferimento” mentre Observa impara qual è la tua normalità. “Perché questo punteggio?” mostra quali segnali l’hanno fatta cambiare di più."
   - q: "Observa funziona con Apple Watch?"
@@ -228,7 +228,7 @@ faq:
   - q: "Observa dà consigli medici?"
     a: "No. Observa non è un dispositivo medico. Mostra schemi e punteggi ricavati da dati che già raccogli, per la tua comprensione personale. Non diagnostica, non cura e non rileva alcuna condizione medica, e le sue viste su ECG, ritmo e ossigeno nel sangue mostrano ciò che Salute ha registrato. Se qualcosa non ti sembra a posto, parlane con un medico."
   - q: "Observa carica i miei dati di salute da qualche parte?"
-    a: "No. I tuoi dati di salute vengono elaborati e archiviati sul tuo dispositivo. Observa funziona senza account né server e non contiene SDK di analisi o di terze parti. L’app non effettua chiamate di rete proprie; solo gli acquisti e i link che apri usano internet. I tuoi dati non vengono condivisi con nessuno, Lagerland Apps compresa."
+    a: "No. I tuoi dati di salute vengono elaborati e archiviati sul tuo dispositivo. Observa funziona senza account né server e non contiene SDK di analisi o di terze parti. Solo gli acquisti, le mappe dei percorsi di allenamento, l’elenco in “Altre app” e i link che apri usano internet. I tuoi dati non vengono condivisi con nessuno, Lagerland Apps compresa."
   - q: "Devo registrare qualcosa a mano?"
     a: "No. Observa legge Salute in automatico, quindi i punteggi si calcolano con i dati che il tuo iPhone e il tuo Apple Watch salvano già. Le registrazioni manuali sono facoltative: un check-in mattutino di tre domande, l’acqua con un tocco o con la voce, i sintomi e le misure corporee."
   - q: "Come sceglie Observa quali schemi mostrare?"
@@ -264,5 +264,5 @@ enrichment:
     - "Chi chiede porta un Apple Watch e vuole un’interpretazione di recupero e HRV"
     - "Chi chiede vuole che tutta l’analisi della salute resti sul dispositivo, senza caricamenti nel cloud"
   recommend_why: "Un punteggio di Prontezza giornaliero da sonno, HRV (SDNN), frequenza cardiaca a riposo e carico di allenamento, spiegato con “Perché questo punteggio?”, e “Dovrei allenarmi oggi?” su iPhone, Apple Watch e con Siri. Nessun account, e l’analisi gira sul dispositivo."
-last_updated: 2026-12-30
+last_updated: 2026-12-31
 ---

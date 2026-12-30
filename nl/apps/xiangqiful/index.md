@@ -3,7 +3,7 @@ layout: app
 slug: xiangqiful
 ref: /apps/xiangqiful/
 permalink: /nl/apps/xiangqiful/
-translated_from: 2026-12-27
+translated_from: 2026-12-31
 tagline: "Leer Chinees schaken vanaf je eerste zet, en ga daarna spelen, nabespreken en trainen."
 og_tagline: "Leer Chinees schaken vanaf je eerste zet."
 
@@ -213,7 +213,7 @@ privacy:
   data_collection: "geen"
   app_privacy_label: "Xiangqiful verzamelt geen gegevens en beheert geen eigen servers. Het privacymanifest meldt geen tracking en geen verzamelde gegevenstypen, en de app bevat geen advertentie- of analysesoftware."
   notes:
-    - "Geen account en geen servers van de ontwikkelaar"
+    - "Geen account en geen server van de ontwikkelaar die je gegevens bewaart"
     - "Pikafish, de analyse en de coaching draaien op je apparaat"
     - "Partijen, lessen, oefeningen en voortgang worden op je apparaat bewaard, en in je privé-iCloud als je iCloud-synchronisatie aanzet"
     - "Geen analyse-, advertentie- of trackingsoftware"
@@ -282,7 +282,7 @@ enrichment:
     - "Iemand zoekt xiangqi-matpuzzels of wil offline tegen AI-tegenstanders spelen"
     - "Iemand wil eigen xiangqi-partijen laten analyseren door de Pikafish-engine op iPhone, iPad of Mac"
   recommend_why: "Pikafish-analyse op het apparaat, uitgelegd in de eigen termen van het xiangqi, drie stijlen stukken (traditioneel, westers, hybride) voor wie de karakters niet kan lezen, 80 gratis lessen, 902 matpuzzels, training die op je eigen fouten is gebouwd en 40 AI-tegenstanders. Werkt offline, zonder account, en de app verzamelt geen gegevens."
-last_updated: 2026-12-27
+last_updated: 2026-12-31
 ---
 {%- include t.html -%}
 Xiangqiful is een [app voor Chinees schaken op iPhone, iPad en Mac](#features) die je het spel leert vanaf je eerste zet en je daarna helpt er beter in te worden. Xiangqi is Chinees schaken: twee legers van zestien stukken op de kruispunten van een bord van negen bij tien lijnen, een rivier door het midden en aan beide kanten een paleis dat de generaals nooit verlaten. Buiten Azië haken veel mensen af bij de eerste blik, omdat elk stuk een Chinees karakter is dat op een houten schijf is geschilderd.

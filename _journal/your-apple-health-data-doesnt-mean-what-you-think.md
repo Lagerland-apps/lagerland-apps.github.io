@@ -21,14 +21,14 @@ faq:
   - q: "Is HRV of 38 ms good or bad?"
     a: "There is no universal answer. A 38 ms HRV reading means nothing until you know whether your personal baseline is 32 or 56. Observa compares your HRV (SDNN, as Apple Health records it) with your own typical range instead of population norms, so the trend you see reflects your physiology and not a stranger's."
   - q: "Does Observa upload my health data to a server?"
-    a: "No. Observa processes and stores your health data on your device. It has no account and no analytics SDKs, and the app makes no network calls of its own; only purchases and the links you open use the internet. The analysis is simpler than a cloud service could run, and in exchange your data never reaches a server."
+    a: "No. Observa processes and stores your health data on your device. It has no account and no analytics SDKs, and only purchases, workout route maps, the More apps list, and links you open use the internet. The analysis is simpler than a cloud service could run, and in exchange your data never reaches a server."
   - q: "Is Observa a medical diagnostic tool?"
     a: "No. Observa is an interpretation layer, not a diagnostic tool. It will not detect sleep apnoea, cardiac issues, or autoimmune conditions, and it doesn't pretend to. It produces the three or four plain-language sentences a thoughtful coach might say after reading a year of your Apple Health data carefully."
 mentioned_apps:
   - observa
 read_time: "6 min read"
 excerpt: "Apple Health shows hundreds of metrics with no story attached. This post explains the interpretation gap that led to Observa, why correlation analysis beats raw charts, and what ‘plain-language insights’ look like in a privacy-first app."
-last_updated: 2026-11-08
+last_updated: 2026-12-31
 ---
 
 I have worn an Apple Watch since 2018. By the time I started building [Observa](/apps/observa/), Apple Health had eight years of my data: sleep, heart rate, HRV, ECG readings, mindfulness minutes, workout sessions, blood oxygen, walking steadiness, the lot.

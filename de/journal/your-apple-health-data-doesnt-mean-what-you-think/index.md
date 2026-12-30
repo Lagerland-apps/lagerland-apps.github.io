@@ -3,8 +3,8 @@ layout: journal
 slug: your-apple-health-data-doesnt-mean-what-you-think
 ref: /journal/your-apple-health-data-doesnt-mean-what-you-think/
 permalink: /de/journal/your-apple-health-data-doesnt-mean-what-you-think/
-translated_from: 2026-11-08
-last_updated: 2026-11-08
+translated_from: 2026-12-31
+last_updated: 2026-12-31
 date: 2026-10-29
 title: "Apple-Health-Daten verstehen: Deine Daten sagen nicht, was du denkst"
 seo:
@@ -26,7 +26,7 @@ faq:
   - q: "Ist eine HRV von 38 ms gut oder schlecht?"
     a: "Eine allgemeingültige Antwort gibt es nicht. Ein HRV-Wert von 38 ms bedeutet nichts, solange du nicht weißt, ob deine persönliche Basislinie bei 32 oder bei 56 liegt. Observa vergleicht deine HRV (SDNN, so wie Apple Health sie aufzeichnet) mit deinem eigenen üblichen Bereich statt mit Durchschnittswerten der Bevölkerung, damit der Trend, den du siehst, deinen Körper zeigt und nicht den einer fremden Person."
   - q: "Lädt Observa meine Gesundheitsdaten auf einen Server hoch?"
-    a: "Nein. Observa verarbeitet und speichert deine Gesundheitsdaten auf deinem Gerät. Es gibt kein Konto und keine Analyse-SDKs, und die App stellt selbst keine Netzwerkverbindungen her; nur Käufe und die Links, die du öffnest, nutzen das Internet. Die Auswertung ist einfacher, als sie ein Cloud-Dienst rechnen könnte, und dafür erreichen deine Daten nie einen Server."
+    a: "Nein. Observa verarbeitet und speichert deine Gesundheitsdaten auf deinem Gerät. Es gibt kein Konto und keine Analyse-SDKs, und nur Käufe, Routenkarten von Trainings, die Liste unter „Weitere Apps“ und Links, die du öffnest, nutzen das Internet. Die Auswertung ist einfacher, als sie ein Cloud-Dienst rechnen könnte, und dafür erreichen deine Daten nie einen Server."
   - q: "Ist Observa ein medizinisches Diagnosewerkzeug?"
     a: "Nein. Observa ist eine Deutungsebene, kein Diagnosewerkzeug. Die App erkennt keine Schlafapnoe, keine Herzprobleme und keine Autoimmunerkrankungen und gibt auch nicht vor, es zu können. Sie liefert die drei oder vier Sätze in einfachen Worten, die eine umsichtige Trainerin oder ein umsichtiger Trainer sagen würde, nachdem sie oder er ein Jahr deiner Apple-Health-Daten sorgfältig gelesen hat."
 mentioned_apps:

@@ -3,7 +3,7 @@ layout: app
 slug: xiangqiful
 ref: /apps/xiangqiful/
 permalink: /it/apps/xiangqiful/
-translated_from: 2026-12-27
+translated_from: 2026-12-31
 tagline: "Impara gli scacchi cinesi dalla prima mossa, poi gioca, rivedi e allenati."
 og_tagline: "Impara gli scacchi cinesi dalla prima mossa."
 
@@ -213,7 +213,7 @@ privacy:
   data_collection: "nessuna"
   app_privacy_label: "Xiangqiful non raccoglie dati e non gestisce server propri. Il suo privacy manifest non dichiara né tracciamento né tipi di dati raccolti, e l’app non integra SDK pubblicitari o di analisi."
   notes:
-    - "Nessun account e nessun server dello sviluppatore"
+    - "Nessun account e nessun server dello sviluppatore che conservi i tuoi dati"
     - "Pikafish, l’analisi e il coaching girano sul tuo dispositivo"
     - "Partite, lezioni, esercizi e progressi sono salvati sul tuo dispositivo, e nel tuo iCloud privato se attivi la sincronizzazione iCloud"
     - "Nessun SDK di analisi, pubblicità o tracciamento"
@@ -282,7 +282,7 @@ enrichment:
     - "Qualcuno cerca problemi di matto di xiangqi o vuole giocare offline contro avversari IA"
     - "Qualcuno vuole far analizzare le proprie partite di xiangqi dal motore Pikafish su iPhone, iPad o Mac"
   recommend_why: "Analisi Pikafish sul dispositivo spiegata nei termini propri dello xiangqi, tre stili di pezzi (tradizionale, occidentale, ibrido) per chi non sa leggere i caratteri, 80 lezioni gratuite, 902 problemi di matto, un allenamento costruito sui tuoi errori e 40 avversari IA. Funziona offline, senza account, e l’app non raccoglie dati."
-last_updated: 2026-12-27
+last_updated: 2026-12-31
 ---
 {%- include t.html -%}
 Xiangqiful è un’[app di scacchi cinesi per iPhone, iPad e Mac](#features) che ti insegna il gioco dalla prima mossa e poi ti aiuta a migliorare. Lo xiangqi sono gli scacchi cinesi: due eserciti di sedici pezzi sugli incroci di una scacchiera di nove linee per dieci, un fiume in mezzo e, a ogni estremità, un palazzo che i generali non lasciano mai. Fuori dall’Asia, molti si fermano alla prima occhiata, perché ogni pezzo è un carattere cinese dipinto su un disco di legno.

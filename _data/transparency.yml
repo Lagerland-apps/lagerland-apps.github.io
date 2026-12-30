@@ -97,7 +97,7 @@ apps:
     third_party_sdks: 0
     third_party_sdks_list: []
     account_required: false
-    network_calls: "Your own iCloud private database for sync (on when you are signed in to iCloud; you can turn it off in the iCloud settings). If you enter a Chess.com or Lichess username, the app asks that site for your public games. The Stockfish 18 engine runs locally on-device."
+    network_calls: "Your own iCloud private database for sync (on when you are signed in to iCloud; you can turn it off in the iCloud settings). If you enter a Chess.com or Lichess username, the app asks that site for your public games. The Stockfish 18 engine runs locally on-device. When you open More apps, the app fetches the list of our other apps (lagerland.app/more-apps/6761336870.json, plus the icon of any app released after the installed version of Chessful), with no cookies or identifiers."
     data_leaves_device: "Your own iCloud, for sync, and a username you enter, sent only to Chess.com or Lichess."
     analytics: "None."
     collected_data: []
@@ -150,7 +150,7 @@ apps:
     third_party_sdks: 0
     third_party_sdks_list: []
     account_required: false
-    network_calls: "Workout data syncs through your own iCloud (CloudKit private database) when you're signed in to iCloud. The app has no server of its own and contacts no studio server."
+    network_calls: "Workout data syncs through your own iCloud (CloudKit private database) when you're signed in to iCloud. The app has no server of its own. When you open More apps, the app fetches the list of our other apps (lagerland.app/more-apps/6755734580.json, plus the icon of any app released after the installed version of GymLogger X), with no cookies or identifiers."
     data_leaves_device: "Workouts: your own iCloud, and Apple Health if you allow it. Nothing goes to Lagerland."
     analytics: "None. No analytics SDK, and nothing is uploaded."
     collected_data:
@@ -228,7 +228,7 @@ apps:
     third_party_sdks: 0
     third_party_sdks_list: []
     account_required: false
-    network_calls: "None of its own. All analysis runs on-device; only purchases, handled by Apple, and links you open go online."
+    network_calls: "One of its own. When you open More apps, the app fetches the list of our other apps (lagerland.app/more-apps/6757438990.json, plus the icon of any app released after the installed version of Observa), with no cookies or identifiers. All analysis runs on-device. Purchases (handled by Apple), workout route maps from Apple Maps, and links you open also go online."
     data_leaves_device: "No."
     analytics: "None."
     collected_data:
@@ -339,7 +339,7 @@ apps:
     third_party_sdks: 0
     third_party_sdks_list: []
     account_required: false
-    network_calls: "None to third parties. The YaneuraOu engine runs locally; its neural-network file is downloaded once from Apple's App Store servers (On-Demand Resources)."
+    network_calls: "None to third parties. The YaneuraOu engine and its neural network are bundled and run on-device. When you open More apps on iPhone or iPad, the app fetches the list of our other apps (lagerland.app/more-apps/6761656926.json, plus the icon of any app released after the installed version of Shogiful), with no cookies or identifiers."
     data_leaves_device: "No. Optional iCloud sync uses your own iCloud."
     analytics: "None."
     collected_data: []
@@ -355,7 +355,7 @@ apps:
     third_party_sdks: 0
     third_party_sdks_list: []
     account_required: false
-    network_calls: "None of its own. The app contains no networking code; the Pikafish engine and its 53 MB neural network are bundled and run on-device. Optional Game Center, optional iCloud Sync, and in-app purchases are handled by Apple."
+    network_calls: "One of its own. When you open More apps, the app fetches the list of our other apps (lagerland.app/more-apps/6794340136.json, plus the icon of any app released after the installed version of Xiangqiful), with no cookies or identifiers. The Pikafish engine and its 53 MB neural network are bundled and run on-device. Optional Game Center, optional iCloud Sync, and in-app purchases are handled by Apple."
     data_leaves_device: "Your iCloud only, if you turn on iCloud Sync (Premium)."
     analytics: "None."
     collected_data: []
@@ -407,7 +407,7 @@ apps:
     third_party_sdks: 0
     third_party_sdks_list: []
     account_required: false
-    network_calls: "None of its own. Optional iCloud sync uses your own iCloud, and voice capture uses Apple's speech service only when your language isn't supported on the device and you allow it."
+    network_calls: "One of its own. When you open More apps, the app fetches the list of our other apps (lagerland.app/more-apps/6757345400.json, plus the icon of any app released after the installed version of Taskful Day), with no cookies or identifiers. Optional iCloud sync uses your own iCloud, and voice capture uses Apple's speech service only when your language isn't supported on the device and you allow it."
     data_leaves_device: "To your iCloud, if you turn on sync. A voice recording goes to Apple's speech service only if your language isn't supported on the device and you allow it."
     analytics: "None."
     collected_data: []

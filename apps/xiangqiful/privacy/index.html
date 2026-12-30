@@ -6,7 +6,7 @@ layout: privacy
 #
 # iCloud Sync added 2026-12-23 (live since 1.4.2, 2026-12-12; blueprint §6, §9, §10).
 # Every other statement below is checked against the app's source (main, 2026-09-24):
-# no networking code of its own (no URLSession anywhere), PrivacyInfo.xcprivacy
+# one request of its own since 1.4.3 (the More apps list from lagerland.app), PrivacyInfo.xcprivacy
 # with no collected data types and no tracking, SwiftData mirrored to the
 # player's private CloudKit database only while iCloud Sync is on, Game Center that never presents its sign-in sheet
 # (Opponents/GameCenterManager.swift), and four outbound links
@@ -25,13 +25,13 @@ seo:
 
 title: "Privacy Policy"
 app_name: "Xiangqiful"
-last_updated: 2026-12-23
+last_updated: 2026-12-31
 
 overview: >
   Xiangqiful is a xiangqi (Chinese chess) training app for iPhone, iPad and Mac.
   Privacy here is not a setting you switch on — it is how the app is built.
   Xiangqiful has no account system, no servers of its own, no analytics and no
-  advertising, and it contains no networking code of its own: the engine that
+  advertising. The engine that
   plays and analyzes your games, Pikafish, runs entirely on your device. This
   policy explains exactly what Xiangqiful keeps on your device, what Apple
   handles when you choose to use its services, and what happens when you
@@ -93,6 +93,9 @@ third_parties: >
   Pikafish project on GitHub, and Settings can open Apple's subscription
   management page. Once you follow one of them, that website's own privacy
   practices apply.
+  When you open More apps, Xiangqiful downloads the list of our other apps from our website,
+  lagerland.app, and the icon of any app released after your version of Xiangqiful; those requests
+  contain no game data, cookies, or identifiers.
 
 sensitive_data: >
   Xiangqiful asks for no permissions. It does not access your camera, photos,

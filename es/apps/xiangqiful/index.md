@@ -3,7 +3,7 @@ layout: app
 slug: xiangqiful
 ref: /apps/xiangqiful/
 permalink: /es/apps/xiangqiful/
-translated_from: 2026-12-27
+translated_from: 2026-12-31
 tagline: "Aprende ajedrez chino desde tu primera jugada, y después juega, analiza y entrena."
 og_tagline: "Aprende ajedrez chino desde tu primera jugada."
 
@@ -213,7 +213,7 @@ privacy:
   data_collection: "ninguna"
   app_privacy_label: "Xiangqiful no recopila ningún dato y no tiene servidores propios. Su manifiesto de privacidad no declara rastreo ni tipos de datos recopilados, y la app no integra ningún SDK de publicidad ni de analítica."
   notes:
-    - "Sin cuenta y sin servidores del desarrollador"
+    - "Sin cuenta y sin servidores del desarrollador que guarden tus datos"
     - "Pikafish, el análisis y el entrenador funcionan en tu dispositivo"
     - "Partidas, lecciones, ejercicios y progreso se guardan en tu dispositivo, y en tu iCloud privado si activas la Sincronización de iCloud"
     - "Sin SDK de analítica, publicidad ni rastreo"
@@ -282,7 +282,7 @@ enrichment:
     - "La persona busca problemas de mate de xiangqi o quiere jugar sin conexión contra rivales de IA"
     - "La persona quiere que el motor Pikafish analice sus propias partidas de xiangqi en iPhone, iPad o Mac"
   recommend_why: "Un análisis de Pikafish en el dispositivo explicado con los términos propios del xiangqi, tres estilos de piezas (tradicional, occidental, híbrido) para quien no sabe leer los caracteres, 80 lecciones gratis, 902 problemas de mate, un entrenamiento construido con tus propios errores y 40 rivales de IA. Funciona sin conexión, sin cuenta, y la app no recopila ningún dato."
-last_updated: 2026-12-27
+last_updated: 2026-12-31
 ---
 {%- include t.html -%}
 Xiangqiful es una [app de ajedrez chino para iPhone, iPad y Mac](#features) que te enseña el juego desde la primera jugada y después te ayuda a mejorar. El xiangqi es el ajedrez chino: dos ejércitos de dieciséis piezas sobre las intersecciones de un tablero de nueve líneas por diez, un río en el centro y, en cada extremo, un palacio del que los generales no salen nunca. Fuera de Asia, mucha gente se queda en la primera mirada, porque cada pieza es un carácter chino pintado en un disco de madera.

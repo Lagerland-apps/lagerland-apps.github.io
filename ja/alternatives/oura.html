@@ -2,7 +2,7 @@
 layout: default
 ref: /alternatives/oura/
 permalink: /ja/alternatives/oura/
-translated_from: 2026-12-30
+translated_from: 2026-12-31
 title: "オーラリングの代わりになるアプリ"
 quick_answer: "Apple Watchを使っているなら、当スタジオのアプリObservaがオーラリング（Oura Ring）の代わりになります。指輪を買う必要はありません。Ouraは有料メンバーシップ付きの指輪で、コンディションスコアは専用アプリとクラウドで算出されます。Observaは、Apple Watchがヘルスケアに保存した睡眠、HRV（SDNN）、安静時心拍数、ワークアウトを読み取り、自分のベースラインと比べた100点満点のレディネスを毎日示します。「このスコアの理由」でスコアの根拠がわかり、「強め」「維持」「回復する」「休息」の判断も出ます。iPhone、iPad、Apple Watchで使え、アカウントは不要で、分析はデバイス上で行います。毎日のスコアは無料、プレミアムは月額{P_MONTHLY@observa}、年額{P_YEARLY@observa}、買い切り{P_LIFETIME@observa}です。"
 seo:
@@ -15,7 +15,7 @@ seo:
     - "オーラリング アップルウォッチ 比較"
     - "オーラリング 日本語"
     - "オーラリング メンバーシップ 料金"
-last_updated: 2026-12-30
+last_updated: 2026-12-31
 ---
 {%- include t.html -%}
 {%- assign app = site.apps | where: "slug", "observa" | first -%}
@@ -52,7 +52,7 @@ last_updated: 2026-12-30
     { "@type": "Question", "name": "Observaでオーラリングのデータは読めますか？Apple Watchは必要ですか？", "acceptedAnswer": { "@type": "Answer", "text": "Ouraはアプリから一部のデータをヘルスケアに書き込め、Observaはどのデバイスやアプリが保存したデータでもヘルスケアから読み取ります。ただし、Ouraのデータでの動作は確認していないため、すべてのスコアが出るとは限りません。記録元にはApple Watchをおすすめします。指輪だけを使っている場合は、Observaに頼る前に、睡眠と心臓のどの指標が届いているか、ヘルスケアで確かめてください。" } },
     { "@type": "Question", "name": "オーラリングをやめてObservaに替えられますか？", "acceptedAnswer": { "@type": "Answer", "text": "Apple Watchを使っていて、指輪そのものよりレディネスの答えがほしいなら、替えられます。Observaはセンサーを増やしません。Apple Watchがヘルスケアに保存する睡眠、HRV、安静時心拍数、トレーニング負荷からレディネスを出し、スコアの理由を説明して、トレーニング判断を手首に表示します。寝るときは指輪を着けたい人や、夜間の体表温も測りたい人には、オーラリングのほうが合います。Observaは体温のデータを使いません。" } },
     { "@type": "Question", "name": "オーラリングの料金は？サブスクは必要ですか？", "acceptedAnswer": { "@type": "Answer", "text": "指輪の購入が必要で、すべてのインサイトを使うには月払いか年払いのメンバーシップもかかります。Observaは、すでに持っているApple Watchを使います。毎日のスコアは無料で、プレミアムは月額{P_MONTHLY@observa}、年額{P_YEARLY@observa}、買い切り{P_LIFETIME@observa}です。" } },
-    { "@type": "Question", "name": "健康データの保存先はOuraとどう違いますか？", "acceptedAnswer": { "@type": "Answer", "text": "Observaにはアカウントも解析用のSDKもなく、アプリ自体はネットワーク通信をしないため、健康データの処理と保存はデバイス上で行います。Ouraはアカウントとクラウドを使うサービスで、データを自社のサーバーに保存します。" } },
+    { "@type": "Question", "name": "健康データの保存先はOuraとどう違いますか？", "acceptedAnswer": { "@type": "Answer", "text": "Observaにはアカウントも解析用のSDKもなく、健康データの処理と保存はデバイス上で行い、アップロードはしません。Ouraはアカウントとクラウドを使うサービスで、データを自社のサーバーに保存します。" } },
     { "@type": "Question", "name": "オーラリングのコンディションスコアにあたるものはありますか？", "acceptedAnswer": { "@type": "Answer", "text": "レディネスがあります。100点満点で、比重は睡眠35%、HRV 25%、安静時心拍数25%、トレーニング負荷15%です。自分のふだんの範囲と比べて採点し、「良好」「中程度」「低」で示します。点数を動かした指標は「このスコアの理由」でわかります。最初の約5晩は「ベースラインを構築中」と表示されます。計算方法がOuraと違うため、数値は一致しません。" } },
     { "@type": "Question", "name": "Observaを使うのに、指輪のような機器はいりますか？", "acceptedAnswer": { "@type": "Answer", "text": "いりません。Appleのヘルスケアにすでにあるデータを読み取ります。ただし、睡眠ステージ、HRV、血中酸素、ECG、最大酸素摂取量（VO2 max）はデバイスが記録しないと表示されないため、Apple Watchをおすすめします。対応デバイスはiPhone、iPad、Apple Watchです。" } }
   ]
@@ -147,7 +147,7 @@ last_updated: 2026-12-30
     <details class="faq-item"><summary>Observaでオーラリングのデータは読めますか？Apple Watchは必要ですか？</summary><div class="faq-a">Ouraは一部のデータをヘルスケアに書き込め、Observaはどのデバイスが保存したデータでもヘルスケアから読み取ります。ただし、Ouraのデータでの動作は確認していないため、すべてのスコアが出るとは限りません。記録元にはApple Watchをおすすめします。先にヘルスケアを開いて、指輪が何を保存しているか確かめてください。</div></details>
     <details class="faq-item"><summary>オーラリングをやめてObservaに替えられますか？</summary><div class="faq-a">Apple Watchを使っていて、指輪そのものよりレディネスの答えがほしいなら、替えられます。Observaはセンサーを増やさず、Apple Watchがヘルスケアに保存したデータを使います。夜は腕時計より指輪がよい人や、夜間の体表温も測りたい人は、指輪を続けてください。Observaは体温のデータを使いません。</div></details>
     <details class="faq-item"><summary>オーラリングの料金は？サブスクは必要ですか？</summary><div class="faq-a">指輪の購入が必要で、すべてのインサイトを使うには月払いか年払いのメンバーシップもかかります。Observaは毎日のスコアが無料で、プレミアムは月額{P_MONTHLY@observa}、年額{P_YEARLY@observa}、買い切り{P_LIFETIME@observa}です。</div></details>
-    <details class="faq-item"><summary>健康データの保存先はOuraとどう違いますか？</summary><div class="faq-a">Observaにはアカウントも解析用のSDKもなく、アプリ自体はネットワーク通信をしないため、健康データはデバイスの中に残ります。Ouraはアカウントとクラウドを使うサービスです。</div></details>
+    <details class="faq-item"><summary>健康データの保存先はOuraとどう違いますか？</summary><div class="faq-a">Observaにはアカウントも解析用のSDKもなく、健康データはデバイスの中に残り、アップロードされません。Ouraはアカウントとクラウドを使うサービスです。</div></details>
     <details class="faq-item"><summary>オーラリングのコンディションスコアにあたるものはありますか？</summary><div class="faq-a">レディネスがあります。睡眠、HRV、安静時心拍数、トレーニング負荷を自分のふだんの範囲と比べて100点満点で採点し、「良好」「中程度」「低」で示します。点数を動かした指標は「このスコアの理由」でわかります。計算方法がOuraと違うため、数値は一致しません。</div></details>
     <details class="faq-item"><summary>Observaを使うのに、指輪のような機器はいりますか？</summary><div class="faq-a">いりません。Appleのヘルスケアにすでにあるデータを読み取ります。ただし、睡眠ステージとHRVはデバイスが記録しないと表示されないため、Apple Watchをおすすめします。対応デバイスはiPhone、iPad、Apple Watchです。</div></details>
   </div>

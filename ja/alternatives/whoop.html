@@ -2,7 +2,7 @@
 layout: default
 ref: /alternatives/whoop/
 permalink: /ja/alternatives/whoop/
-translated_from: 2026-11-08
+translated_from: 2026-12-31
 title: "WHOOPの料金と、専用バンドのいらない代わりのアプリ"
 quick_answer: "WHOOPの料金は、専用バンド、ストレインスコア、クラウドのコーチングを含む年単位のメンバーシップ制です。すでにApple Watchを使っているなら、当スタジオのObservaで、バンドもメンバーシップも増やさずにWHOOPのような朝の回復チェックができます。Observaはソフトウェアだけのアプリです。Apple Watchがヘルスケアに保存した睡眠、HRV（SDNN）、安静時心拍数、ワークアウトを読み取り、自分のベースラインと比べた100点満点のレディネスを毎日出します。「このスコアの理由」と、「強め」「維持」「回復する」「休息」のトレーニング判断も付きます。iPhone、iPad、Apple Watchで使え、アカウントは不要で、分析はデバイス上で行います。毎日のスコアは無料、プレミアムは月額{P_MONTHLY@observa}、年額{P_YEARLY@observa}、買い切り{P_LIFETIME@observa}です。"
 seo:
@@ -16,7 +16,7 @@ seo:
     - "whoop 評判"
     - "whoop 比較"
     - "whoop アプリ 日本語"
-last_updated: 2026-12-24
+last_updated: 2026-12-31
 ---
 {%- include t.html -%}
 {%- assign app = site.apps | where: "slug", "observa" | first -%}
@@ -53,7 +53,7 @@ last_updated: 2026-12-24
     { "@type": "Question", "name": "ObservaにApple Watchは必要ですか？WHOOPのデータは使えますか？", "acceptedAnswer": { "@type": "Answer", "text": "記録元にはApple Watchをおすすめします。Observaは、どのデバイスやアプリが保存したデータでもAppleのヘルスケアから読み取ります。WHOOPもアプリから一部の指標をヘルスケアに共有できますが、ObservaはWHOOPのデータでの動作を確認していないため、すべてのスコアが出るとは限りません。バンドしか使っていない場合は、Observaに頼る前に、睡眠と心臓のどの指標がヘルスケアに届いているかを確認してください。" } },
     { "@type": "Question", "name": "ObservaはWHOOPのバンドの代わりになりますか？", "acceptedAnswer": { "@type": "Answer", "text": "Apple Watchを使っていて、2台目の機器なしで回復の状態を知りたい人なら、代わりになります。WHOOPのバンドは専用センサーで心拍数を高頻度に計測し続けるため、いちばん細かい生体データではバンドが上です。Observaはセンサーを増やしません。Apple Watchがヘルスケアに保存するデータからレディネスを出し、どの指標がスコアを動かしたかを説明して、トレーニング判断を手首に表示します。" } },
     { "@type": "Question", "name": "WHOOPの料金はどんな仕組みですか？", "acceptedAnswer": { "@type": "Answer", "text": "バンドが含まれる年単位のメンバーシップ制です。App Storeの説明によると、初めての人はバンドとアプリを1か月無料で試せます（条件あり）。当スタジオのObservaは、すでに持っているApple Watchを使います。毎日のスコアは無料で、プレミアムは月額{P_MONTHLY@observa}、年額{P_YEARLY@observa}、買い切り{P_LIFETIME@observa}です。" } },
-    { "@type": "Question", "name": "WHOOPとObservaでは、健康データの扱いがどう違いますか？", "acceptedAnswer": { "@type": "Answer", "text": "Observaは健康データをデバイス上で処理し、保存します。アカウントも解析用のSDKもなく、アプリ自体はネットワーク通信をしません。WHOOPはアカウントとクラウドを使うサービスで、コーチングのために生体データを自社のサーバーに保存します。" } },
+    { "@type": "Question", "name": "WHOOPとObservaでは、健康データの扱いがどう違いますか？", "acceptedAnswer": { "@type": "Answer", "text": "Observaは健康データをデバイス上で処理し、保存します。アカウントも解析用のSDKもなく、健康データはアップロードされません。WHOOPはアカウントとクラウドを使うサービスで、コーチングのために生体データを自社のサーバーに保存します。" } },
     { "@type": "Question", "name": "WHOOPのような回復スコアは出ますか？", "acceptedAnswer": { "@type": "Answer", "text": "出ます。Observaのレディネスは100点満点で、睡眠35%、HRV 25%、安静時心拍数25%、トレーニング負荷15%の比重で、自分のふだんの範囲と比べます。結果は「良好」「中程度」「低」に分かれ、どの指標がスコアを動かしたかは「このスコアの理由」でわかります。WHOOPのストレインスコアにあたる部分では、直近7日間と28日間のトレーニング負荷を比べ、各ワークアウトに0〜100のエフォートスコアを付けます。計算方法がWHOOPと違うため、数値は一致しません。" } },
     { "@type": "Question", "name": "追加の機器は必要ですか？", "acceptedAnswer": { "@type": "Answer", "text": "不要です。バンドの代わりに、すでに使っているApple Watchがヘルスケアに保存したデータを読み取ります。睡眠ステージ、HRV、血中酸素、ECG、最大酸素摂取量（VO2 max）はデバイスが記録した場合にだけ表示されるので、Apple Watchをおすすめします。ObservaはiPhone、iPad、Apple Watchで使えます。" } }
   ]
@@ -148,7 +148,7 @@ last_updated: 2026-12-24
     <details class="faq-item"><summary>ObservaにApple Watchは必要ですか？WHOOPのデータは使えますか？</summary><div class="faq-a">記録元にはApple Watchをおすすめします。Observaは、どのデバイスが保存したデータでもAppleのヘルスケアから読み取ります。WHOOPも一部の指標をヘルスケアに共有できますが、ObservaはWHOOPのデータでの動作を確認していないため、すべてのスコアが出るとは限りません。まずヘルスケアで、バンドが何を保存しているかを確認してください。</div></details>
     <details class="faq-item"><summary>ObservaはWHOOPのバンドの代わりになりますか？</summary><div class="faq-a">Apple Watchを使っていて、2台目の機器なしで回復の状態を知りたい人なら、代わりになります。細かく高頻度なセンサーデータでは、WHOOPのバンドが上です。Observaはセンサーを増やさず、Apple Watchのデータからレディネスを出して理由を説明し、トレーニング判断を手首に表示します。</div></details>
     <details class="faq-item"><summary>WHOOPの料金はどんな仕組みですか？</summary><div class="faq-a">バンドが含まれる年単位のメンバーシップ制です。App Storeの説明によると、初めての人はバンドとアプリを1か月無料で試せます（条件あり）。Observaは毎日のスコアが無料で、プレミアムは月額{P_MONTHLY@observa}、年額{P_YEARLY@observa}、買い切り{P_LIFETIME@observa}です。</div></details>
-    <details class="faq-item"><summary>WHOOPとObservaでは、健康データの扱いがどう違いますか？</summary><div class="faq-a">Observaの健康データはデバイスの中に残ります。アカウントも解析用のSDKもなく、アプリ自体はネットワーク通信をしません。WHOOPはアカウントとクラウドを前提としたサービスです。</div></details>
+    <details class="faq-item"><summary>WHOOPとObservaでは、健康データの扱いがどう違いますか？</summary><div class="faq-a">Observaの健康データはデバイスの中に残ります。アカウントも解析用のSDKもなく、健康データはアップロードされません。WHOOPはアカウントとクラウドを前提としたサービスです。</div></details>
     <details class="faq-item"><summary>WHOOPのような回復スコアは出ますか？</summary><div class="faq-a">出ます。Observaのレディネスは、睡眠、HRV、安静時心拍数、トレーニング負荷を自分のふだんの範囲と比べた100点満点のスコアで、「良好」「中程度」「低」に分かれます。何がスコアを動かしたかは「このスコアの理由」でわかります。ストレインスコアの代わりに、直近7日と28日のトレーニング負荷を比べ、ワークアウトごとにエフォートスコアを付けます。計算方法がWHOOPと違うため、数値は一致しません。</div></details>
     <details class="faq-item"><summary>追加の機器は必要ですか？</summary><div class="faq-a">不要です。バンドの代わりに、すでに使っているApple Watchがヘルスケアに保存したデータを読み取ります。睡眠ステージとHRVはデバイスが記録した場合にだけ表示されるので、Apple Watchをおすすめします。iPhone、iPad、Apple Watchで使えます。</div></details>
   </div>

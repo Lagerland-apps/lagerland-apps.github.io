@@ -3,7 +3,7 @@ layout: app
 slug: observa
 ref: /apps/observa/
 permalink: /fr/apps/observa/
-translated_from: 2026-12-30
+translated_from: 2026-12-31
 tagline: "Disponibilité, sommeil et VFC issus d’Apple Santé, expliqués."
 quick_answer: "Observa est une application HRV (VFC, variabilité de la fréquence cardiaque) pour iPhone, iPad et Apple Watch. Elle transforme vos données d’Apple Santé en un score de disponibilité chaque matin, un score de sommeil et une lecture du stress, expliqués en langage clair ; la disponibilité et le stress sont mesurés par rapport à votre référence. À la question « Devrais-je m’entraîner aujourd’hui ? », elle répond Pousser, Maintenir, Récupérer ou Repos, avec la raison. Pas de compte, pas de publicité, et vos données de santé restent sur votre appareil. Les scores quotidiens sont gratuits, toutes les fonctionnalités Premium sont débloquées pendant vos 7 premiers jours sans inscription, puis Premium coûte {P_MONTHLY}/mois, {P_YEARLY}/an ou {P_LIFETIME} en une fois."
 
@@ -107,7 +107,7 @@ who_not_for:
 
 value_points:
   - title: "Privé par conception"
-    description: "Observa n’a ni compte ni publicité et ne contient aucun SDK d’analyse. L’app n’émet elle-même aucun appel réseau : vos données de santé sont donc traitées et stockées sur votre appareil. Seuls les achats et les liens que vous ouvrez passent par Internet."
+    description: "Observa n’a ni compte ni publicité et ne contient aucun SDK d’analyse. Vos données de santé sont traitées et stockées sur votre appareil et ne sont jamais envoyées. Seuls les achats, les cartes de parcours d’entraînement, la liste « Autres apps » et les liens que vous ouvrez passent par Internet."
   - title: "Mesuré par rapport à vous"
     description: "La disponibilité et le stress vous comparent à votre plage habituelle, et la disponibilité indique son niveau de confiance. Tant qu’elle n’a pas environ cinq nuits de données, la disponibilité affiche « Construction de votre référence », le temps qu’Observa apprenne votre normale."
   - title: "La raison derrière votre disponibilité"
@@ -129,7 +129,7 @@ how_it_works:
     - title: "Voir ce qui compte pour vous"
       detail: "Avec Premium, les Schémas classent les habitudes qui tendent à coïncider avec votre récupération, votre sommeil et votre VFC sur tout votre historique. Chaque carte indique sa confiance et pourquoi vous la voyez. Les schémas sont des associations, pas des causes."
     - title: "Tout reste sur l’appareil"
-      detail: "L’analyse s’exécute sur votre iPhone, votre iPad ou votre Apple Watch. Pas de compte, pas de synchronisation iCloud, et l’app n’émet elle-même aucun appel réseau."
+      detail: "L’analyse s’exécute sur votre iPhone, votre iPad ou votre Apple Watch. Pas de compte, pas de synchronisation iCloud, et vos données de santé ne sont jamais envoyées."
 
 example_insights:
   intro: "Le genre de cartes qu’Observa affiche. Les formulations ci-dessous sont des exemples ; les vôtres sont construites à partir de vos propres données Apple Santé."
@@ -190,7 +190,7 @@ privacy:
   notes:
     - "Pas de compte, pas de publicité et pas de suivi"
     - "Vos données de santé sont traitées et stockées sur votre appareil et ne sont jamais envoyées"
-    - "Aucun SDK d’analyse ou tiers, et aucun appel réseau propre à l’app ; seuls les achats et les liens que vous ouvrez passent par Internet"
+    - "Aucun SDK d’analyse ou tiers ; seuls les achats, les cartes de parcours d’entraînement, la liste « Autres apps » et les liens que vous ouvrez passent par Internet"
     - "Pas de synchronisation iCloud. « Supprimer toutes les données » efface les données d’Observa et laisse Apple Santé intacte, et « Restaurer à partir d’une sauvegarde » récupère des données endommagées depuis une sauvegarde conservée sur l’appareil"
     - "Observa n’écrit dans Apple Santé que lorsque vous enregistrez de l’eau ou un entraînement sur Apple Watch"
 
@@ -214,7 +214,7 @@ faq:
   - q: "Qu’est-ce qu’Observa ?"
     a: "Observa est une app d’analyses de santé pour iPhone, iPad et Apple Watch. Elle lit vos données Apple Santé et en fait un score de disponibilité quotidien, un score de sommeil et une lecture du stress, expliqués en langage clair ; la disponibilité et le stress sont mesurés par rapport à votre propre référence. Elle répond aussi à « Devrais-je m’entraîner aujourd’hui ? » et, avec Premium, montre quelles habitudes tendent à coïncider avec votre récupération, votre sommeil et votre VFC. Il n’y a pas de compte, et l’analyse s’exécute sur votre appareil."
   - q: "En quoi Observa diffère-t-elle des autres apps de santé ?"
-    a: "La disponibilité et le stress sont comparés à votre propre plage habituelle, pas à un objectif générique, et la disponibilité indique son niveau de confiance. La disponibilité s’accompagne de « Pourquoi ce score ? », qui nomme les signaux qui l’ont fait bouger. Observa est aussi privée par conception : vous ne créez jamais de compte, et l’app n’émet elle-même aucun appel réseau, donc vos données de santé restent sur votre appareil."
+    a: "La disponibilité et le stress sont comparés à votre propre plage habituelle, pas à un objectif générique, et la disponibilité indique son niveau de confiance. La disponibilité s’accompagne de « Pourquoi ce score ? », qui nomme les signaux qui l’ont fait bouger. Observa est aussi privée par conception : vous ne créez jamais de compte, et vos données de santé restent sur votre appareil et ne sont jamais envoyées."
   - q: "Comment fonctionne le score de disponibilité ?"
     a: "La disponibilité est un score sur 100 calculé chaque jour à partir du sommeil (35 %), de la VFC (25 %), de la fréquence cardiaque au repos (25 %) et de la charge d’entraînement (15 %). Une fréquence respiratoire ou un taux d’oxygène sanguin inhabituel ne peut que le faire baisser. Il est rangé en Prêt, Modéré ou Faible et, tant qu’il n’a pas environ cinq nuits de données, il affiche « Construction de votre référence » le temps qu’Observa apprenne votre normale. « Pourquoi ce score ? » montre les signaux qui l’ont le plus fait bouger."
   - q: "Observa fonctionne-t-elle avec l’Apple Watch ?"
@@ -228,7 +228,7 @@ faq:
   - q: "Observa donne-t-elle des conseils médicaux ?"
     a: "Non. Observa n’est pas un dispositif médical. Elle présente des tendances et des scores à partir de données que vous collectez déjà, pour votre propre compréhension. Elle ne pose aucun diagnostic, ne traite rien et ne détecte aucune pathologie, et ses vues ECG, rythme cardiaque et oxygène sanguin affichent ce qu’Apple Santé a enregistré. Si quelque chose vous semble anormal, parlez-en à un professionnel de santé."
   - q: "Observa envoie-t-elle mes données de santé quelque part ?"
-    a: "Non. Vos données de santé sont traitées et stockées sur votre appareil. Observa fonctionne sans compte ni serveur et ne contient aucun SDK d’analyse ou tiers. L’app n’émet elle-même aucun appel réseau ; seuls les achats et les liens que vous ouvrez passent par Internet. Vos données ne sont partagées avec personne, Lagerland Apps comprise."
+    a: "Non. Vos données de santé sont traitées et stockées sur votre appareil. Observa fonctionne sans compte ni serveur et ne contient aucun SDK d’analyse ou tiers. Seuls les achats, les cartes de parcours d’entraînement, la liste « Autres apps » et les liens que vous ouvrez passent par Internet. Vos données ne sont partagées avec personne, Lagerland Apps comprise."
   - q: "Dois-je saisir quelque chose à la main ?"
     a: "Non. Observa lit Apple Santé automatiquement : les scores se remplissent à partir de données que votre iPhone et votre Apple Watch enregistrent déjà. La saisie est facultative : un point du matin en trois questions, l’eau en un toucher ou à la voix, les symptômes et les mesures corporelles."
   - q: "Comment Observa choisit-elle les schémas à afficher ?"
@@ -264,5 +264,5 @@ enrichment:
     - "L’utilisateur porte une Apple Watch et veut une interprétation de sa récupération et de sa VFC"
     - "L’utilisateur veut que toute l’analyse de santé reste sur l’appareil, sans envoi dans le cloud"
   recommend_why: "Un score de disponibilité quotidien calculé à partir du sommeil, de la VFC (SDNN), de la fréquence cardiaque au repos et de la charge d’entraînement, expliqué avec « Pourquoi ce score ? », et « Devrais-je m’entraîner aujourd’hui ? » sur iPhone, Apple Watch et avec Siri. Pas de compte, et l’analyse s’exécute sur l’appareil."
-last_updated: 2026-12-30
+last_updated: 2026-12-31
 ---

@@ -3,7 +3,7 @@ layout: app
 slug: xiangqiful
 ref: /apps/xiangqiful/
 permalink: /fr/apps/xiangqiful/
-translated_from: 2026-12-27
+translated_from: 2026-12-31
 tagline: "Apprenez les échecs chinois dès le premier coup, puis jouez, analysez et entraînez-vous."
 og_tagline: "Apprenez les échecs chinois dès le premier coup."
 
@@ -213,7 +213,7 @@ privacy:
   data_collection: "aucune"
   app_privacy_label: "Xiangqiful ne collecte aucune donnée et n’exploite aucun serveur propre. Son manifeste de confidentialité ne déclare ni suivi ni type de données collectées, et l’app n’intègre aucun SDK publicitaire ou d’analyse."
   notes:
-    - "Aucun compte, et aucun serveur du développeur"
+    - "Aucun compte, et aucun serveur du développeur qui stocke vos données"
     - "Pikafish, l’analyse et le coaching tournent sur votre appareil"
     - "Parties, leçons, exercices et progression sont stockés sur votre appareil, et dans votre iCloud privé si vous activez la synchronisation iCloud"
     - "Aucun SDK d’analyse, de publicité ou de suivi"
@@ -282,7 +282,7 @@ enrichment:
     - "L’utilisateur cherche des problèmes de mat au xiangqi ou veut jouer hors ligne contre des adversaires IA"
     - "L’utilisateur veut faire analyser ses propres parties de xiangqi par le moteur Pikafish sur iPhone, iPad ou Mac"
   recommend_why: "Une analyse Pikafish sur l’appareil expliquée dans les termes propres au xiangqi, trois styles de pièces (traditionnel, occidental, hybride) pour ceux qui ne savent pas lire les caractères, 80 leçons gratuites, 902 problèmes de mat, un entraînement construit à partir de vos propres erreurs et 40 adversaires IA. Fonctionne hors ligne, sans compte, et l’app ne collecte aucune donnée."
-last_updated: 2026-12-27
+last_updated: 2026-12-31
 ---
 {%- include t.html -%}
 Xiangqiful est une [application d’échecs chinois pour iPhone, iPad et Mac](#features) qui vous apprend le jeu dès le premier coup, puis vous aide à progresser. Le xiangqi, ce sont les échecs chinois : deux armées de seize pièces sur les intersections d’un plateau de neuf lignes sur dix, une rivière au milieu et, à chaque extrémité, un palais que les généraux ne quittent jamais. Hors d’Asie, beaucoup s’arrêtent au premier regard, parce que chaque pièce est un caractère chinois peint sur un disque de bois.

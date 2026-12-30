@@ -3,7 +3,7 @@ layout: journal
 slug: hrv-verbeteren
 permalink: /nl/journal/hrv-verbeteren/
 local_only: true
-last_updated: 2026-11-20
+last_updated: 2026-12-31
 date: 2026-11-20
 title: "HRV verbeteren: wat onderzoek zegt over bewegen, slaap, alcohol en ademhaling"
 seo:
@@ -97,7 +97,7 @@ Deze studies beschrijven groepen en gemiddelden, en de meeste meten een andere m
 
 [Observa](/nl/apps/observa/) is een app van Lagerland Apps voor iPhone, iPad en Apple Watch. De app leest de HRV (SDNN) uit de Gezondheid-app en zet die af tegen je eigen basislijn. Een trend over 7 dagen is gratis, trends over 30, 90 en 365 dagen horen bij Premium. HRV telt voor 25% mee in je dagelijkse gereedheidsscore, en ‘Waarom deze score?’ laat zien welke signalen je gereedheid het meest veranderden, dus ook of je HRV daarbij hoorde.
 
-Met Premium zie je bovendien Patronen: de gewoonten die vaak samenvallen met je herstel, slaap en HRV, elk met een label dat aangeeft hoe betrouwbaar het patroon is. Het gaat om verbanden, en de app zegt er ook bij dat het geen oorzaken zijn. De analyse draait op je apparaat, je hebt geen account nodig en de app maakt zelf geen netwerkverbindingen. Observa toont wat de Gezondheid-app heeft vastgelegd en spoort geen aandoeningen op. De prijzen en de proefperiode staan op [de pagina van de app](/nl/apps/observa/).
+Met Premium zie je bovendien Patronen: de gewoonten die vaak samenvallen met je herstel, slaap en HRV, elk met een label dat aangeeft hoe betrouwbaar het patroon is. Het gaat om verbanden, en de app zegt er ook bij dat het geen oorzaken zijn. De analyse draait op je apparaat, je hebt geen account nodig en je gezondheidsgegevens worden nooit geüpload. Observa toont wat de Gezondheid-app heeft vastgelegd en spoort geen aandoeningen op. De prijzen en de proefperiode staan op [de pagina van de app](/nl/apps/observa/).
 
 ## Bronnen, geraadpleegd op 19 november 2026
 

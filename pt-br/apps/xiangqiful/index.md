@@ -3,7 +3,7 @@ layout: app
 slug: xiangqiful
 ref: /apps/xiangqiful/
 permalink: /pt-br/apps/xiangqiful/
-translated_from: 2026-12-27
+translated_from: 2026-12-31
 tagline: "Aprenda xadrez chinês desde o primeiro lance, depois jogue, revise e treine."
 og_tagline: "Aprenda xadrez chinês desde o primeiro lance."
 
@@ -213,7 +213,7 @@ privacy:
   data_collection: "nenhuma"
   app_privacy_label: "O Xiangqiful não coleta dados e não tem servidores próprios. O manifesto de privacidade declara que não há rastreamento nem tipos de dados coletados, e o app não inclui SDKs de publicidade ou de análise de uso."
   notes:
-    - "Sem conta e sem servidores do desenvolvedor"
+    - "Sem conta e sem servidores do desenvolvedor que guardem seus dados"
     - "O Pikafish, a análise e o treinador rodam no seu aparelho"
     - "Partidas, lições, exercícios e progresso ficam no seu aparelho e, se você ativar a Sincronização do iCloud, no seu iCloud privado"
     - "Sem SDKs de análise de uso, publicidade ou rastreamento"
@@ -282,7 +282,7 @@ enrichment:
     - "A pessoa procura problemas de mate de xiangqi ou quer jogar offline contra adversários de IA"
     - "A pessoa quer que o motor Pikafish analise as próprias partidas de xiangqi no iPhone, iPad ou Mac"
   recommend_why: "Uma análise do Pikafish no aparelho explicada com os termos do próprio xiangqi, três estilos de peças (tradicional, ocidental e híbrido) para quem não lê os caracteres, 80 lições grátis, 902 problemas de mate, um treino montado com os próprios erros e 40 adversários de IA. Funciona offline e sem conta, e o app não coleta dados."
-last_updated: 2026-12-27
+last_updated: 2026-12-31
 ---
 {%- include t.html -%}
 O Xiangqiful é um [app de xadrez chinês para iPhone, iPad e Mac](#features) que ensina o jogo desde o primeiro lance e depois ajuda você a melhorar. Xiangqi é o xadrez chinês: dois exércitos de dezesseis peças nas interseções de um tabuleiro de nove por dez, um rio no meio e, em cada ponta, um palácio de onde os generais nunca saem. Fora da Ásia, muita gente desiste no primeiro olhar, porque cada peça é um caractere chinês pintado num disco de madeira.

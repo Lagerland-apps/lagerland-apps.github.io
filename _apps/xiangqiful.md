@@ -270,7 +270,7 @@ privacy:
   account_required: false
   app_privacy_label: "Xiangqiful collects no data and runs no servers of its own. Its privacy manifest declares no tracking and no collected data types, and the app links no advertising or analytics SDKs."
   notes:
-    - "No account, and no servers of the developer"
+    - "No account, and no developer server that holds your data"
     - "Pikafish, the analysis, and the coaching all run on your device"
     - "Games, lessons, drills, and progress are stored on your device, and in your private iCloud if you turn on iCloud Sync"
     - "No analytics, advertising, or tracking SDKs"
@@ -338,7 +338,7 @@ ratings:
   value: "5.0"
   count: 4
   last_synced: "2026-11-16"
-last_updated: 2026-12-27
+last_updated: 2026-12-31
 ---
 Xiangqiful is a [xiangqi app for iPhone, iPad, and Mac](#features) that teaches the game from your first move and then helps you get better at it. Xiangqi is Chinese chess: two armies of sixteen pieces on the intersections of a nine-by-ten board, a river across the middle, and a palace at each end that the generals may never leave. Outside Asia, many people stop at the first look, because every piece is a Chinese character painted on a wooden disc.
 

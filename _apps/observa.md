@@ -133,7 +133,7 @@ alternatives_to:
 
 value_points:
   - title: "Private by construction"
-    description: "Observa has no account and no ads, and it carries no analytics SDKs. The app makes no network calls of its own, so your health data is processed and stored on your device. Only purchases and the links you open use the internet."
+    description: "Observa has no account and no ads, and it carries no analytics SDKs. Your health data is processed and stored on your device and never uploaded. Only purchases, workout route maps, the More apps list, and links you open use the internet."
   - title: "Measured against you"
     description: "Readiness and Stress compare you with your own typical range, and Readiness shows how confident it is. Until it has about five nights of data, Readiness says \"Building your baseline\" while Observa learns your normal."
   - title: "The reason behind your Readiness"
@@ -155,7 +155,7 @@ how_it_works:
     - title: "See what tends to matter for you"
       detail: "With Premium, Patterns ranks the habits that tend to line up with your recovery, sleep, and HRV across your whole history. Each card shows its confidence and why you're seeing it. Patterns are associations, not causes."
     - title: "Everything stays on the device"
-      detail: "The analysis runs on your iPhone, iPad, or Apple Watch. There is no account and no iCloud sync, and the app makes no network calls of its own."
+      detail: "The analysis runs on your iPhone, iPad, or Apple Watch. There is no account and no iCloud sync, and your health data is never uploaded."
 
 example_insights:
   intro: "The kinds of cards Observa shows. The wording below is illustrative; yours is built from your own Apple Health data."
@@ -227,7 +227,7 @@ privacy:
   notes:
     - "No account, no ads, and no tracking"
     - "Your health data is processed and stored on your device and never uploaded"
-    - "No analytics or third-party SDKs, and no network calls of its own; only purchases and links you open go online"
+    - "No analytics or third-party SDKs; only purchases, workout route maps, the More apps list, and links you open go online"
     - "No iCloud sync. Delete All Data clears Observa's own data and leaves Apple Health untouched, and Restore from Backup recovers a damaged data store from a backup on the device"
     - "Observa writes to Apple Health only when you log water or record a workout on Apple Watch"
 
@@ -254,7 +254,7 @@ faq:
   - q: "What is Observa?"
     a: "Observa is a health insights app for iPhone, iPad, and Apple Watch. It reads your Apple Health data and turns it into a daily Readiness score, a Sleep Score, and a stress read, explained in plain language, with Readiness and stress measured against your own baseline. It also answers \"Should I train today?\", and with Premium it shows which habits tend to line up with your recovery, sleep, and HRV. There is no account, and the analysis runs on your device."
   - q: "How is Observa different from other health apps?"
-    a: "Readiness and stress are compared with your own typical range, not a generic target, and Readiness shows how confident it is. Readiness comes with \"Why this score?\", which names the signals that moved it. Observa is also private by construction. You never create an account, and the app makes no network calls of its own, so your health data stays on your device."
+    a: "Readiness and stress are compared with your own typical range, not a generic target, and Readiness shows how confident it is. Readiness comes with \"Why this score?\", which names the signals that moved it. Observa is also private by construction. You never create an account, and your health data stays on your device and is never uploaded."
   - q: "How does the Readiness score work?"
     a: "Readiness is a score out of 100 built each day from sleep (35%), HRV (25%), resting heart rate (25%), and training load (15%). An unusual breathing rate or blood oxygen reading can only lower it. It is banded Ready, Moderate, or Low, and until it has about five nights of data it shows \"Building your baseline\" while Observa learns your normal. \"Why this score?\" shows which signals moved it most."
   - q: "Does Observa work with Apple Watch?"
@@ -268,7 +268,7 @@ faq:
   - q: "Does Observa give medical advice?"
     a: "No. Observa is not a medical device. It shows patterns and scores from data you already collect, for your own understanding. It does not diagnose, treat, or detect any condition, and its ECG, rhythm, and blood oxygen views display what Apple Health recorded. If something looks off, talk to a clinician."
   - q: "Does Observa upload my health data?"
-    a: "No. Your health data is processed and stored on your device. Observa works without an account or servers and carries no analytics or third-party SDKs. The app makes no network calls of its own; only purchases and the links you open use the internet. Your data is never shared with anyone, Lagerland Apps included."
+    a: "No. Your health data is processed and stored on your device. Observa works without an account or servers and carries no analytics or third-party SDKs. Only purchases, workout route maps, the More apps list, and links you open use the internet. Your data is never shared with anyone, Lagerland Apps included."
   - q: "Do I need to log anything manually?"
     a: "No. Observa reads Apple Health automatically, so the scores fill in from data your iPhone and Apple Watch already save. Logging is optional: a three-question morning check-in, water in one tap or by voice, symptoms, and body measurements."
   - q: "How does Observa decide which patterns to show?"
@@ -298,6 +298,6 @@ ratings:
   value: "4.2"
   count: 17
   last_synced: "2026-12-20"
-last_updated: 2026-12-30
+last_updated: 2026-12-31
 ---
 Observa is a health insights app for iPhone, iPad, and Apple Watch that turns Apple Health data into a daily read on how recovered you are. Each morning it gives you a Readiness score from sleep, HRV (SDNN), resting heart rate, and training load, a Sleep Score, and a stress state, with Readiness and stress measured against your own baseline. "Why this score?" names the signals behind your Readiness, and "Should I train today?" answers Push, Maintain, Recover, or Rest, in the app, through Siri, in a widget, or on your wrist. The daily scores are free. Premium adds long-term trends, full analysis screens, Functional Age, ECG history, training analysis, and Patterns, which shows the habits that tend to line up with your recovery, sleep, and HRV. Observa has no account and no ads, carries no analytics SDKs, and keeps your health data on your device.

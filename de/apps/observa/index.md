@@ -3,7 +3,7 @@ layout: app
 slug: observa
 ref: /apps/observa/
 permalink: /de/apps/observa/
-translated_from: 2026-12-30
+translated_from: 2026-12-31
 tagline: "Bereitschaft, Schlaf und HRV aus Apple Health, verständlich erklärt."
 quick_answer: "Observa ist eine HRV-App für iPhone, iPad und Apple Watch. Sie macht aus deinen Daten in Apple Health jeden Morgen einen Bereitschaftswert, einen Schlafwert und eine Einschätzung deines Stresses, in einfachen Worten erklärt; Bereitschaft und Stress misst sie an deiner eigenen Basislinie. Auf „Soll ich heute trainieren?“ antwortet sie mit Steigern, Halten, Erholen oder Ruhen, samt Begründung. Es gibt kein Konto und keine Werbung, und deine Gesundheitsdaten bleiben auf deinem Gerät. Die täglichen Werte sind kostenlos, in den ersten 7 Tagen sind alle Premium-Funktionen ohne Anmeldung freigeschaltet, und Premium kostet {P_MONTHLY}/Monat, {P_YEARLY}/Jahr oder {P_LIFETIME} einmalig."
 
@@ -107,7 +107,7 @@ who_not_for:
 
 value_points:
   - title: "Privat von Grund auf"
-    description: "Observa kommt ohne Konto und ohne Werbung aus und enthält keine Analyse-SDKs. Die App baut selbst keine Netzwerkverbindungen auf, deine Gesundheitsdaten werden also auf deinem Gerät verarbeitet und gespeichert. Nur Käufe und Links, die du öffnest, gehen ins Internet."
+    description: "Observa kommt ohne Konto und ohne Werbung aus und enthält keine Analyse-SDKs. Deine Gesundheitsdaten werden auf deinem Gerät verarbeitet und gespeichert und nie hochgeladen. Nur Käufe, Routenkarten von Trainings, die Liste unter „Weitere Apps“ und Links, die du öffnest, gehen ins Internet."
   - title: "Gemessen an dir"
     description: "Bereitschaft und Stress vergleichen dich mit deinem eigenen üblichen Bereich, und die Bereitschaft zeigt, wie sicher sie ist. Bis etwa fünf Nächte erfasst sind, lernt Observa noch, was für dich normal ist, und die Bereitschaft zeigt an, dass deine Basislinie entsteht."
   - title: "Der Grund hinter deiner Bereitschaft"
@@ -129,7 +129,7 @@ how_it_works:
     - title: "Sehen, was bei dir eine Rolle spielt"
       detail: "Mit Premium ordnet „Muster“ die Gewohnheiten, die über deinen gesamten Verlauf oft mit deiner Erholung, deinem Schlaf und deiner HRV zusammenhängen. Jede Karte zeigt ihre Sicherheit und warum du sie siehst. Muster sind Zusammenhänge, keine Ursachen."
     - title: "Alles bleibt auf dem Gerät"
-      detail: "Die Auswertung läuft auf deinem iPhone, iPad oder deiner Apple Watch. Es gibt kein Konto und keine iCloud-Synchronisierung, und die App baut selbst keine Netzwerkverbindungen auf."
+      detail: "Die Auswertung läuft auf deinem iPhone, iPad oder deiner Apple Watch. Es gibt kein Konto und keine iCloud-Synchronisierung, und deine Gesundheitsdaten werden nie hochgeladen."
 
 example_insights:
   intro: "So sehen die Karten in Observa aus. Die Formulierungen hier sind Beispiele; deine Karten entstehen aus deinen eigenen Daten in Apple Health."
@@ -190,7 +190,7 @@ privacy:
   notes:
     - "Kein Konto, keine Werbung und kein Tracking"
     - "Deine Gesundheitsdaten werden auf deinem Gerät verarbeitet und gespeichert und nie hochgeladen"
-    - "Keine Analyse-SDKs oder SDKs von Dritten und keine eigenen Netzwerkverbindungen; nur Käufe und Links, die du öffnest, gehen ins Internet"
+    - "Keine Analyse-SDKs oder SDKs von Dritten; nur Käufe, Routenkarten von Trainings, die Liste unter „Weitere Apps“ und Links, die du öffnest, gehen ins Internet"
     - "Keine iCloud-Synchronisierung. „Alle Daten löschen“ entfernt die Daten von Observa und lässt Apple Health unangetastet, und „Aus Sicherung wiederherstellen“ holt einen beschädigten Datenbestand aus einer Sicherung auf dem Gerät zurück"
     - "Observa schreibt nur dann in Apple Health, wenn du Wasser einträgst oder ein Training auf der Apple Watch aufzeichnest"
 
@@ -214,7 +214,7 @@ faq:
   - q: "Was ist Observa?"
     a: "Observa ist eine App für Gesundheitsauswertungen auf iPhone, iPad und Apple Watch. Sie liest deine Daten aus Apple Health und macht daraus jeden Morgen einen Bereitschaftswert, einen Schlafwert und eine Einschätzung deines Stresses, in einfachen Worten erklärt; Bereitschaft und Stress misst sie an deiner eigenen Basislinie. Außerdem beantwortet sie „Soll ich heute trainieren?“, und mit Premium zeigt sie, welche Gewohnheiten mit deiner Erholung, deinem Schlaf und deiner HRV zusammenhängen. Ein Konto gibt es nicht, und die Auswertung läuft auf deinem Gerät."
   - q: "Was unterscheidet Observa von anderen Gesundheits-Apps?"
-    a: "Bereitschaft und Stress werden mit deinem eigenen üblichen Bereich verglichen statt mit einem allgemeinen Zielwert, und die Bereitschaft zeigt, wie sicher sie ist. Zur Bereitschaft gibt es „Warum dieser Wert?“ mit den Signalen, die sie bewegt haben. Außerdem ist Observa privat von Grund auf: Du legst nie ein Konto an, und die App baut selbst keine Netzwerkverbindungen auf, deine Gesundheitsdaten bleiben also auf deinem Gerät."
+    a: "Bereitschaft und Stress werden mit deinem eigenen üblichen Bereich verglichen statt mit einem allgemeinen Zielwert, und die Bereitschaft zeigt, wie sicher sie ist. Zur Bereitschaft gibt es „Warum dieser Wert?“ mit den Signalen, die sie bewegt haben. Außerdem ist Observa privat von Grund auf: Du legst nie ein Konto an, und deine Gesundheitsdaten bleiben auf deinem Gerät und werden nie hochgeladen."
   - q: "Wie funktioniert der Bereitschaftswert?"
     a: "Die Bereitschaft ist ein Wert auf einer Skala bis 100, der jeden Tag aus Schlaf (35 %), HRV (25 %), Ruheherzfrequenz (25 %) und Trainingsbelastung (15 %) entsteht. Eine ungewöhnliche Atemfrequenz oder ein ungewöhnlicher Blutsauerstoffwert kann ihn nur senken. Er ist in drei Stufen eingeteilt, und bis etwa fünf Nächte erfasst sind, zeigt er an, dass deine Basislinie noch entsteht, während Observa lernt, was für dich normal ist. „Warum dieser Wert?“ zeigt, welche Signale ihn am stärksten bewegt haben."
   - q: "Funktioniert Observa mit der Apple Watch?"
@@ -228,7 +228,7 @@ faq:
   - q: "Gibt Observa medizinische Ratschläge?"
     a: "Nein. Observa ist kein Medizinprodukt. Die App zeigt Muster und Werte aus Daten, die du ohnehin sammelst, damit du dich selbst besser verstehst. Sie stellt keine Diagnosen, empfiehlt keine Behandlung und erkennt keine Erkrankungen, und ihre Ansichten zu EKG, Herzrhythmus und Blutsauerstoff zeigen an, was Apple Health aufgezeichnet hat. Wenn dir etwas seltsam vorkommt, sprich mit einer Ärztin oder einem Arzt."
   - q: "Lädt Observa meine Gesundheitsdaten hoch?"
-    a: "Nein. Deine Gesundheitsdaten werden auf deinem Gerät verarbeitet und gespeichert. Observa funktioniert ohne Konto und ohne Server und enthält keine Analyse-SDKs oder SDKs von Dritten. Die App baut selbst keine Netzwerkverbindungen auf; nur Käufe und Links, die du öffnest, gehen ins Internet. Deine Daten werden mit niemandem geteilt, auch nicht mit Lagerland Apps."
+    a: "Nein. Deine Gesundheitsdaten werden auf deinem Gerät verarbeitet und gespeichert. Observa funktioniert ohne Konto und ohne Server und enthält keine Analyse-SDKs oder SDKs von Dritten. Nur Käufe, Routenkarten von Trainings, die Liste unter „Weitere Apps“ und Links, die du öffnest, gehen ins Internet. Deine Daten werden mit niemandem geteilt, auch nicht mit Lagerland Apps."
   - q: "Muss ich etwas von Hand eintragen?"
     a: "Nein. Observa liest automatisch aus Apple Health, die Werte füllen sich also aus den Daten, die dein iPhone und deine Apple Watch ohnehin speichern. Eintragen ist freiwillig: ein Morgen-Check-in mit drei Fragen, Wasser mit einem Tippen oder per Sprache, Symptome und Körpermaße."
   - q: "Wie entscheidet Observa, welche Muster es zeigt?"
@@ -263,5 +263,5 @@ enrichment:
     - "Jemand trägt eine Apple Watch und will jeden Morgen wissen, ob Training oder Erholung dran ist"
     - "Jemand will, dass alle Gesundheitsauswertungen ohne Cloud-Upload auf dem Gerät bleiben"
   recommend_why: "Ein täglicher Bereitschaftswert aus Schlaf, HRV (SDNN), Ruheherzfrequenz und Trainingsbelastung, mit „Warum dieser Wert?“ erklärt, dazu „Soll ich heute trainieren?“ auf iPhone, Apple Watch und über Siri. Ohne Konto, ohne Werbung, die Auswertung läuft auf dem Gerät."
-last_updated: 2026-12-30
+last_updated: 2026-12-31
 ---

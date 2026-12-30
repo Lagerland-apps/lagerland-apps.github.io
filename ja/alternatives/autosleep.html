@@ -2,7 +2,7 @@
 layout: default
 ref: /alternatives/autosleep/
 permalink: /ja/alternatives/autosleep/
-translated_from: 2026-12-30
+translated_from: 2026-12-31
 title: "AutoSleepの使い方と併用したいアプリ"
 quick_answer: "AutoSleepの使い方は、Apple Watchを着けて寝るだけです。睡眠の長さと質が自動で記録され、朝に通知が届きます。当スタジオのObservaは、AutoSleepと併用するのがいちばん向いています。AutoSleepが睡眠を記録して採点し、Observaはヘルスケアにある睡眠を、HRV（SDNN）、安静時心拍数、トレーニング負荷と合わせて読み取ります。そこから毎日のレディネス、睡眠スコア、自分の目標を基準にした睡眠負債を出し、レディネスにはわかりやすい言葉で理由を付けます。対応デバイスはiPhone、iPad、Apple Watchです。アカウント登録はいらず、データはデバイス上で分析します。毎日のスコアは無料、プレミアムは月額{P_MONTHLY@observa}、年額{P_YEARLY@observa}、買い切り{P_LIFETIME@observa}です。"
 seo:
@@ -16,7 +16,7 @@ seo:
     - "autosleep apple watch"
     - "autosleep 料金"
     - "autosleep 無料"
-last_updated: 2026-12-30
+last_updated: 2026-12-31
 ---
 {%- include t.html -%}
 {%- assign app = site.apps | where: "slug", "observa" | first -%}
@@ -51,7 +51,7 @@ last_updated: 2026-12-30
   "mainEntity": [
     { "@type": "Question", "name": "AutoSleepの使い方はそのままで、一緒に使えるアプリはありますか？", "acceptedAnswer": { "@type": "Answer", "text": "Observaがあります。AutoSleepの記録を続けながら、毎晩の眠りが今日にどう関わるかの説明を加えられます。AutoSleepが保存した分も含めてヘルスケアの睡眠を読み、HRV、安静時心拍数、トレーニング負荷と合わせて、毎日のレディネス、睡眠スコア、自分の目標を基準にした睡眠負債を出します。レディネスを動かした指標は「このスコアの理由」でわかります。AutoSleepの代わりにするより、併用に向いています。" } },
     { "@type": "Question", "name": "Observaも睡眠を記録しますか？", "acceptedAnswer": { "@type": "Answer", "text": "記録はしません。Apple WatchやAutoSleepなど、どのデバイスやアプリが保存した睡眠でも、Appleのヘルスケアから読み取ります。睡眠時間、睡眠効率、目が覚めた回数、睡眠ステージからひと晩ごとに採点します。深い睡眠、レム睡眠、コア睡眠、覚醒の時間も表示し、自分で設定した睡眠目標を基準に睡眠負債を計算します。" } },
-    { "@type": "Question", "name": "Observaを使うと、健康データはアップロードされますか？", "acceptedAnswer": { "@type": "Answer", "text": "されません。健康データはデバイス上で処理して保存します。Observaにはアカウントも解析用のSDKもなく、アプリ自体はネットワーク通信をしません。インターネットを使うのは、購入と、自分で開いたリンクだけです。" } },
+    { "@type": "Question", "name": "Observaを使うと、健康データはアップロードされますか？", "acceptedAnswer": { "@type": "Answer", "text": "されません。健康データはデバイス上で処理して保存します。Observaにはアカウントも解析用のSDKもありません。インターネットを使うのは、購入、ワークアウトの経路の地図、「その他のアプリ」の一覧、自分で開いたリンクだけです。" } },
     { "@type": "Question", "name": "AutoSleepの記録はObservaに反映されますか？", "acceptedAnswer": { "@type": "Answer", "text": "反映されます。AutoSleepが睡眠を記録してヘルスケアに保存し、ObservaがそれをHRV、安静時心拍数、ワークアウト、活動と一緒に読み取るので、アプリ同士が直接やり取りする必要はありません。睡眠の記録はAutoSleep、レディネス、トレーニング判断、プレミアムの「パターン」はObservaで確認できます。" } }
   ]
 }
@@ -110,7 +110,7 @@ last_updated: 2026-12-30
   <div class="faq">
     <details class="faq-item" open><summary>AutoSleepの使い方はそのままで、一緒に使えるアプリはありますか？</summary><div class="faq-a">Observaがあります。AutoSleepの記録を続けながら、毎晩の眠りが今日にどう関わるかの説明を加えられます。AutoSleepが保存した分も含めてヘルスケアの睡眠を読み、HRV、安静時心拍数、トレーニング負荷と合わせて、レディネス、睡眠スコア、自分の目標を基準にした睡眠負債を出します。レディネスを動かした指標は「このスコアの理由」でわかります。</div></details>
     <details class="faq-item"><summary>Observaも睡眠を記録しますか？</summary><div class="faq-a">記録はしません。Apple WatchやAutoSleepなど、どのデバイスやアプリが保存した睡眠でも、Appleのヘルスケアから読み取ります。ひと晩ごとに採点して睡眠ステージを表示し、自分で設定した目標を基準に睡眠負債を計算します。</div></details>
-    <details class="faq-item"><summary>Observaを使うと、健康データはアップロードされますか？</summary><div class="faq-a">されません。健康データはデバイス上で処理して保存します。Observaにはアカウントも解析用のSDKもなく、アプリ自体はネットワーク通信をしません。</div></details>
+    <details class="faq-item"><summary>Observaを使うと、健康データはアップロードされますか？</summary><div class="faq-a">されません。健康データはデバイス上で処理して保存します。Observaにはアカウントも解析用のSDKもありません。</div></details>
     <details class="faq-item"><summary>AutoSleepの記録はObservaに反映されますか？</summary><div class="faq-a">反映されます。AutoSleepが睡眠をヘルスケアに保存し、ObservaがそれをHRV、安静時心拍数、ワークアウト、活動と一緒に読み取ります。睡眠の記録はAutoSleep、レディネス、トレーニング判断、プレミアムの「パターン」はObservaで確認できます。</div></details>
   </div>
 </section>

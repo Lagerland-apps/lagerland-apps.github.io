@@ -30,7 +30,7 @@ mentioned_apps:
   - chessful
 read_time: "7 min read"
 excerpt: "The design note for Chessful's adaptive training: how an on-device Stockfish review becomes 10 types of explained mistakes, how those mistakes feed five skill bars, and how they come back as daily training and spaced review built from your own games instead of a generic puzzle pool."
-last_updated: 2026-12-23
+last_updated: 2026-12-31
 ---
 
 When a chess app says "adaptive training," it usually means one of two things: "we have a difficulty slider," or "we have a recommendation algorithm over a fixed puzzle library." Chessful does neither.
@@ -41,7 +41,7 @@ This is the design note for how that works, organised around the five steps betw
 
 ## Step 1: Stockfish on your device
 
-When a game ends, Game Review runs Stockfish on the same device. There is no cloud call; the app has no networking code of its own. Stockfish checks every move and rates it: Best move, Great move, Good, Book, Inaccuracy, Mistake, or Blunder. You get an accuracy figure, the key moments, an evaluation view, and the best line, which you can step through.
+When a game ends, Game Review runs Stockfish on the same device. There is no cloud call. Stockfish checks every move and rates it: Best move, Great move, Good, Book, Inaccuracy, Mistake, or Blunder. You get an accuracy figure, the key moments, an evaluation view, and the best line, which you can step through.
 
 This part looks like every other chess analyser, and it's a commodity. In Chessful the engine output is the **input** to the next step and not the thing you're left with. A centipawn graph on its own tells you where a game turned, and it doesn't tell you what to practise.
 

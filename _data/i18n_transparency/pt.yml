@@ -55,7 +55,7 @@ apps:
       - "Espaço em disco (E174.1)"
     notes: "Os manifestos de privacidade vêm incluídos na app e no respetivo widget. Não há controlos de compilações, preços nem metadados; as únicas alterações que a app envia ao App Store Connect são as respostas a críticas do utilizador e os pedidos de relatórios de análise."
   chessful:
-    network_calls: "A base de dados privada do iCloud do próprio utilizador, para a sincronização (ativa quando há sessão iniciada no iCloud; pode ser desativada nas definições do iCloud). Se o utilizador introduzir um nome de utilizador do Chess.com ou do Lichess, a app pede a esse site as suas partidas públicas. O motor Stockfish 18 corre localmente no dispositivo."
+    network_calls: "A base de dados privada do iCloud do próprio utilizador, para a sincronização (ativa quando há sessão iniciada no iCloud; pode ser desativada nas definições do iCloud). Se o utilizador introduzir um nome de utilizador do Chess.com ou do Lichess, a app pede a esse site as suas partidas públicas. O motor Stockfish 18 corre localmente no dispositivo. Ao abrir «Mais apps», a app descarrega a lista das nossas outras apps (lagerland.app/more-apps/6761336870.json, mais o ícone de qualquer app lançada depois da versão instalada do Chessful), sem cookies nem identificadores."
     data_leaves_device: "Para o iCloud do próprio utilizador, na sincronização; um nome de utilizador introduzido é enviado apenas para o Chess.com ou o Lichess."
     analytics: "Nenhuma."
     required_reason_apis:
@@ -81,7 +81,7 @@ apps:
       - "Notificações locais: avisos de progresso e de desbloqueio"
     notes: "Sem conta, sem análise de dados e sem ligações de rede próprias. O HealthKit é só de leitura e nunca sai do dispositivo; o Family Controls entrega ao EarnLock identificadores opacos, pelo que a app não consegue ver que apps foram bloqueadas. Serve para o utilizador se limitar a si próprio, nunca como controlo parental, e não tem conta nem servidor."
   gymlogger-x:
-    network_calls: "Os dados de treino sincronizam-se através do iCloud do próprio utilizador (base de dados privada do CloudKit) quando a sessão do iCloud está iniciada. A app não tem servidor próprio e não contacta nenhum servidor do estúdio."
+    network_calls: "Os dados de treino sincronizam-se através do iCloud do próprio utilizador (base de dados privada do CloudKit) quando a sessão do iCloud está iniciada. A app não tem servidor próprio. Ao abrir «Mais apps», a app descarrega a lista das nossas outras apps (lagerland.app/more-apps/6755734580.json, mais o ícone de qualquer app lançada depois da versão instalada do GymLogger X), sem cookies nem identificadores."
     data_leaves_device: "Treinos: o iCloud do próprio utilizador e a app Saúde, se o permitir. Nada vai para a Lagerland."
     analytics: "Nenhuma. Sem SDK de análise e sem enviar nada."
     collected_data:
@@ -123,7 +123,7 @@ apps:
       - "UserDefaults (CA92.1)"
     notes: "O PrivacyInfo.xcprivacy declara NSPrivacyTracking como false, sem domínios de seguimento e sem tipos de dados recolhidos, e a app não integra nenhum SDK de publicidade nem de análise. O único entitlement é o Game Center; sem iCloud, sem CloudKit, sem porta-chaves e sem App Group. O progresso fica no dispositivo."
   observa:
-    network_calls: "Nenhuma própria. Toda a análise corre no dispositivo; só saem para a internet as compras, geridas pela Apple, e as ligações que o utilizador abre."
+    network_calls: "Uma própria. Ao abrir «Mais apps», a app descarrega a lista das nossas outras apps (lagerland.app/more-apps/6757438990.json, mais o ícone de qualquer app lançada depois da versão instalada do Observa), sem cookies nem identificadores. Toda a análise corre no dispositivo. Também saem para a internet as compras, geridas pela Apple, os mapas dos percursos de treino (Mapas da Apple) e as ligações que o utilizador abre."
     data_leaves_device: "Não."
     analytics: "Nenhuma."
     collected_data:
@@ -174,14 +174,14 @@ apps:
       - "Ficheiro selecionado pelo utilizador: abrir e guardar capturas de ecrã"
     notes: "A composição das imagens é feita no Mac. A tradução e o envio só acontecem quando o utilizador os pede. Antes chamava-se ScreenFlow Studio."
   shogiful:
-    network_calls: "Nenhuma com terceiros. O motor YaneuraOu corre localmente; o ficheiro da rede neuronal é descarregado uma só vez dos servidores da App Store da Apple (On-Demand Resources)."
+    network_calls: "Nenhuma com terceiros. O motor YaneuraOu e a respetiva rede neuronal vêm incluídos e correm no dispositivo. Ao abrir «Mais apps» no iPhone ou no iPad, a app descarrega a lista das nossas outras apps (lagerland.app/more-apps/6761656926.json, mais o ícone de qualquer app lançada depois da versão instalada do Shogiful), sem cookies nem identificadores."
     data_leaves_device: "Não. A sincronização opcional com o iCloud usa o iCloud do próprio utilizador."
     analytics: "Nenhuma."
     required_reason_apis:
       - "UserDefaults (CA92.1)"
     notes: "A análise das partidas é feita pelo motor YaneuraOu incluído na app, não por um serviço na nuvem."
   xiangqiful:
-    network_calls: "Nenhuma própria. A app não contém código de rede; o motor Pikafish e a respetiva rede neuronal de 53 MB vêm incluídos e correm no dispositivo. O Game Center (opcional), a Sincronização do iCloud (opcional) e as compras integradas são geridos pela Apple."
+    network_calls: "Uma própria. Ao abrir «Mais apps», a app descarrega a lista das nossas outras apps (lagerland.app/more-apps/6794340136.json, mais o ícone de qualquer app lançada depois da versão instalada do Xiangqiful), sem cookies nem identificadores. O motor Pikafish e a respetiva rede neuronal de 53 MB vêm incluídos e correm no dispositivo. O Game Center (opcional), a Sincronização do iCloud (opcional) e as compras integradas são geridos pela Apple."
     data_leaves_device: "Apenas para o iCloud do utilizador, se ativar a Sincronização do iCloud (Premium)."
     analytics: "Nenhuma."
     required_reason_apis:
@@ -206,7 +206,7 @@ apps:
       - "UserDefaults (CA92.1)"
     notes: "O PrivacyInfo.xcprivacy declara NSPrivacyTracking como false, sem domínios de seguimento e sem tipos de dados recolhidos, e a secção «Privacidade da app» da App Store indica «Dados não recolhidos». A app não tem nenhum entitlement: sem Game Center, sem iCloud, sem CloudKit, sem porta-chaves partilhado e sem App Group. O progresso fica no dispositivo."
   taskful-day:
-    network_calls: "Nenhuma própria. A sincronização opcional com o iCloud usa o iCloud do próprio utilizador, e o registo por voz usa o serviço de reconhecimento de fala da Apple apenas quando o idioma não é suportado no dispositivo e o utilizador o permite."
+    network_calls: "Uma própria. Ao abrir «Mais apps», a app descarrega a lista das nossas outras apps (lagerland.app/more-apps/6757345400.json, mais o ícone de qualquer app lançada depois da versão instalada do Taskful Day), sem cookies nem identificadores. A sincronização opcional com o iCloud usa o iCloud do próprio utilizador, e o registo por voz usa o serviço de reconhecimento de fala da Apple apenas quando o idioma não é suportado no dispositivo e o utilizador o permite."
     data_leaves_device: "Para o iCloud do utilizador, se ativar a sincronização. Uma gravação de voz só vai para o serviço de reconhecimento de fala da Apple se o idioma não for suportado no dispositivo e o utilizador o permitir."
     analytics: "Nenhuma."
     required_reason_apis:

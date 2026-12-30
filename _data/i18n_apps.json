@@ -1025,7 +1025,7 @@
      "q": "Was ist Observa?"
     },
     {
-     "a": "Bereitschaft und Stress werden mit deinem eigenen üblichen Bereich verglichen statt mit einem allgemeinen Zielwert, und die Bereitschaft zeigt, wie sicher sie ist. Zur Bereitschaft gibt es „Warum dieser Wert?“ mit den Signalen, die sie bewegt haben. Außerdem ist Observa privat von Grund auf: Du legst nie ein Konto an, und die App baut selbst keine Netzwerkverbindungen auf, deine Gesundheitsdaten bleiben also auf deinem Gerät.",
+     "a": "Bereitschaft und Stress werden mit deinem eigenen üblichen Bereich verglichen statt mit einem allgemeinen Zielwert, und die Bereitschaft zeigt, wie sicher sie ist. Zur Bereitschaft gibt es „Warum dieser Wert?“ mit den Signalen, die sie bewegt haben. Außerdem ist Observa privat von Grund auf: Du legst nie ein Konto an, und deine Gesundheitsdaten bleiben auf deinem Gerät und werden nie hochgeladen.",
      "q": "Was unterscheidet Observa von anderen Gesundheits-Apps?"
     },
     {
@@ -1053,7 +1053,7 @@
      "q": "Gibt Observa medizinische Ratschläge?"
     },
     {
-     "a": "Nein. Deine Gesundheitsdaten werden auf deinem Gerät verarbeitet und gespeichert. Observa funktioniert ohne Konto und ohne Server und enthält keine Analyse-SDKs oder SDKs von Dritten. Die App baut selbst keine Netzwerkverbindungen auf; nur Käufe und Links, die du öffnest, gehen ins Internet. Deine Daten werden mit niemandem geteilt, auch nicht mit Lagerland Apps.",
+     "a": "Nein. Deine Gesundheitsdaten werden auf deinem Gerät verarbeitet und gespeichert. Observa funktioniert ohne Konto und ohne Server und enthält keine Analyse-SDKs oder SDKs von Dritten. Nur Käufe, Routenkarten von Trainings, die Liste unter „Weitere Apps“ und Links, die du öffnest, gehen ins Internet. Deine Daten werden mit niemandem geteilt, auch nicht mit Lagerland Apps.",
      "q": "Lädt Observa meine Gesundheitsdaten hoch?"
     },
     {
@@ -2945,7 +2945,7 @@
      "q": "¿Qué es Observa?"
     },
     {
-     "a": "La preparación y el estrés se comparan con tu propio rango habitual, no con un objetivo genérico, y la preparación indica su nivel de confianza. Además, la preparación viene con «¿Por qué esta puntuación?», que nombra las señales que la han movido. Observa también es privada por diseño: nunca creas una cuenta y la app no hace por sí misma ninguna llamada de red, así que tus datos de salud se quedan en tu dispositivo.",
+     "a": "La preparación y el estrés se comparan con tu propio rango habitual, no con un objetivo genérico, y la preparación indica su nivel de confianza. Además, la preparación viene con «¿Por qué esta puntuación?», que nombra las señales que la han movido. Observa también es privada por diseño: nunca creas una cuenta y tus datos de salud se quedan en tu dispositivo y nunca se suben.",
      "q": "¿En qué se diferencia Observa de otras apps de salud?"
     },
     {
@@ -2973,7 +2973,7 @@
      "q": "¿Observa da consejos médicos?"
     },
     {
-     "a": "No. Tus datos de salud se procesan y se guardan en tu dispositivo. Observa funciona sin cuenta ni servidores y no incluye ningún SDK de analítica ni de terceros. La app no hace por sí misma ninguna llamada de red; solo las compras y los enlaces que abres usan internet. Tus datos no se comparten con nadie, tampoco con Lagerland Apps.",
+     "a": "No. Tus datos de salud se procesan y se guardan en tu dispositivo. Observa funciona sin cuenta ni servidores y no incluye ningún SDK de analítica ni de terceros. Solo las compras, los mapas de las rutas de entreno, la lista de «Más apps» y los enlaces que abres usan internet. Tus datos no se comparten con nadie, tampoco con Lagerland Apps.",
      "q": "¿Observa sube mis datos de salud a algún sitio?"
     },
     {
@@ -4841,7 +4841,7 @@
      "q": "¿Qué es Observa?"
     },
     {
-     "a": "La preparación y el estrés se comparan con tu propio rango habitual, no con una meta genérica, y la preparación indica su nivel de confianza. También trae “¿Por qué esta puntuación?”, que nombra las señales que la movieron. Además, Observa es privada desde el diseño. Nunca creas una cuenta y la app no se conecta a internet por su cuenta, así que tus datos de salud se quedan en tu dispositivo.",
+     "a": "La preparación y el estrés se comparan con tu propio rango habitual, no con una meta genérica, y la preparación indica su nivel de confianza. También trae “¿Por qué esta puntuación?”, que nombra las señales que la movieron. Además, Observa es privada desde el diseño. Nunca creas una cuenta y tus datos de salud se quedan en tu dispositivo y nunca se suben a internet.",
      "q": "¿En qué se diferencia Observa de otras apps de salud?"
     },
     {
@@ -4869,7 +4869,7 @@
      "q": "¿Observa da consejos médicos?"
     },
     {
-     "a": "No. Tus datos de salud se procesan y se guardan en tu dispositivo. Observa funciona sin cuenta ni servidores y no incluye SDK de analítica ni de terceros. La app no se conecta a internet por su cuenta; solo las compras y los enlaces que abres usan internet. Tus datos nunca se comparten con nadie, tampoco con Lagerland Apps.",
+     "a": "No. Tus datos de salud se procesan y se guardan en tu dispositivo. Observa funciona sin cuenta ni servidores y no incluye SDK de analítica ni de terceros. Solo las compras, los mapas de las rutas de entrenamiento, la lista de “Más apps” y los enlaces que abres usan internet. Tus datos nunca se comparten con nadie, tampoco con Lagerland Apps.",
      "q": "¿Observa sube mis datos de salud?"
     },
     {
@@ -6733,7 +6733,7 @@
      "q": "Qu’est-ce qu’Observa ?"
     },
     {
-     "a": "La disponibilité et le stress sont comparés à votre propre plage habituelle, pas à un objectif générique, et la disponibilité indique son niveau de confiance. La disponibilité s’accompagne de « Pourquoi ce score ? », qui nomme les signaux qui l’ont fait bouger. Observa est aussi privée par conception : vous ne créez jamais de compte, et l’app n’émet elle-même aucun appel réseau, donc vos données de santé restent sur votre appareil.",
+     "a": "La disponibilité et le stress sont comparés à votre propre plage habituelle, pas à un objectif générique, et la disponibilité indique son niveau de confiance. La disponibilité s’accompagne de « Pourquoi ce score ? », qui nomme les signaux qui l’ont fait bouger. Observa est aussi privée par conception : vous ne créez jamais de compte, et vos données de santé restent sur votre appareil et ne sont jamais envoyées.",
      "q": "En quoi Observa diffère-t-elle des autres apps de santé ?"
     },
     {
@@ -6761,7 +6761,7 @@
      "q": "Observa donne-t-elle des conseils médicaux ?"
     },
     {
-     "a": "Non. Vos données de santé sont traitées et stockées sur votre appareil. Observa fonctionne sans compte ni serveur et ne contient aucun SDK d’analyse ou tiers. L’app n’émet elle-même aucun appel réseau ; seuls les achats et les liens que vous ouvrez passent par Internet. Vos données ne sont partagées avec personne, Lagerland Apps comprise.",
+     "a": "Non. Vos données de santé sont traitées et stockées sur votre appareil. Observa fonctionne sans compte ni serveur et ne contient aucun SDK d’analyse ou tiers. Seuls les achats, les cartes de parcours d’entraînement, la liste « Autres apps » et les liens que vous ouvrez passent par Internet. Vos données ne sont partagées avec personne, Lagerland Apps comprise.",
      "q": "Observa envoie-t-elle mes données de santé quelque part ?"
     },
     {
@@ -8625,7 +8625,7 @@
      "q": "Che cos’è Observa?"
     },
     {
-     "a": "Prontezza e stress sono confrontati con il tuo intervallo abituale, non con un obiettivo generico, e la Prontezza indica quanto è affidabile. La Prontezza arriva con “Perché questo punteggio?”, che indica i segnali che l’hanno fatta cambiare. Observa è anche privata fin dalla progettazione. Non crei mai un account, e l’app non effettua chiamate di rete proprie, quindi i tuoi dati di salute restano sul tuo dispositivo.",
+     "a": "Prontezza e stress sono confrontati con il tuo intervallo abituale, non con un obiettivo generico, e la Prontezza indica quanto è affidabile. La Prontezza arriva con “Perché questo punteggio?”, che indica i segnali che l’hanno fatta cambiare. Observa è anche privata fin dalla progettazione. Non crei mai un account, e i tuoi dati di salute restano sul tuo dispositivo e non vengono mai caricati.",
      "q": "In cosa Observa è diversa dalle altre app per la salute?"
     },
     {
@@ -8653,7 +8653,7 @@
      "q": "Observa dà consigli medici?"
     },
     {
-     "a": "No. I tuoi dati di salute vengono elaborati e archiviati sul tuo dispositivo. Observa funziona senza account né server e non contiene SDK di analisi o di terze parti. L’app non effettua chiamate di rete proprie; solo gli acquisti e i link che apri usano internet. I tuoi dati non vengono condivisi con nessuno, Lagerland Apps compresa.",
+     "a": "No. I tuoi dati di salute vengono elaborati e archiviati sul tuo dispositivo. Observa funziona senza account né server e non contiene SDK di analisi o di terze parti. Solo gli acquisti, le mappe dei percorsi di allenamento, l’elenco in “Altre app” e i link che apri usano internet. I tuoi dati non vengono condivisi con nessuno, Lagerland Apps compresa.",
      "q": "Observa carica i miei dati di salute da qualche parte?"
     },
     {
@@ -10525,7 +10525,7 @@
      "q": "Observaとはどんなアプリですか？"
     },
     {
-     "a": "レディネスとストレスは、一律の目標値を使わず、自分のふだんの範囲と比べます。レディネスには信頼度が表示され、「このスコアの理由」で、レディネスを動かした指標もわかります。プライバシーも設計の段階から重視しています。アカウントを作ることはなく、アプリ自体はネットワーク通信をしないため、健康データはデバイスの中に保存され、外に送られることはありません。Observaと組み合わせて使えるアプリは、<a href=\"/ja/for/apple-health-power-users/\">Apple Watchで健康管理をする人向けのページ</a>で紹介しています。<a href=\"/ja/alternatives/stresswatch/\">StressWatch</a>、<a href=\"/ja/alternatives/stress-scan/\">ストレススキャン</a>、<a href=\"/ja/alternatives/otterlife/\">OtterLife</a>、<a href=\"/ja/alternatives/ringconn/\">RingConn</a>、<a href=\"/ja/alternatives/sleep-cycle/\">Sleep Cycle</a>、<a href=\"/ja/alternatives/jukusui-alarm/\">熟睡アラーム</a>、<a href=\"/ja/alternatives/sleep-meister/\">Sleep Meister</a>との違いは、それぞれの比較ページで説明しています。",
+     "a": "レディネスとストレスは、一律の目標値を使わず、自分のふだんの範囲と比べます。レディネスには信頼度が表示され、「このスコアの理由」で、レディネスを動かした指標もわかります。プライバシーも設計の段階から重視しています。アカウントを作ることはなく、健康データはデバイスの中に保存され、外に送られることはありません。Observaと組み合わせて使えるアプリは、<a href=\"/ja/for/apple-health-power-users/\">Apple Watchで健康管理をする人向けのページ</a>で紹介しています。<a href=\"/ja/alternatives/stresswatch/\">StressWatch</a>、<a href=\"/ja/alternatives/stress-scan/\">ストレススキャン</a>、<a href=\"/ja/alternatives/otterlife/\">OtterLife</a>、<a href=\"/ja/alternatives/ringconn/\">RingConn</a>、<a href=\"/ja/alternatives/sleep-cycle/\">Sleep Cycle</a>、<a href=\"/ja/alternatives/jukusui-alarm/\">熟睡アラーム</a>、<a href=\"/ja/alternatives/sleep-meister/\">Sleep Meister</a>との違いは、それぞれの比較ページで説明しています。",
      "q": "ほかの健康アプリとの違いは何ですか？"
     },
     {
@@ -10553,7 +10553,7 @@
      "q": "医療上の助言はしてくれますか？"
     },
     {
-     "a": "いいえ。健康データはデバイス上で処理して保存します。Observaはアカウントもサーバーも使わず、解析用や第三者のSDKも入っていません。アプリ自体はネットワーク通信をせず、インターネットを使うのは、購入と、自分で開いたリンクだけです。データを誰かと共有することはなく、Lagerland Appsにも届きません。",
+     "a": "いいえ。健康データはデバイス上で処理して保存します。Observaはアカウントもサーバーも使わず、解析用や第三者のSDKも入っていません。インターネットを使うのは、購入、ワークアウトの経路の地図、「その他のアプリ」の一覧、自分で開いたリンクだけです。データを誰かと共有することはなく、Lagerland Appsにも届きません。",
      "q": "健康データはアップロードされますか？"
     },
     {
@@ -12425,7 +12425,7 @@
      "q": "Observa 앱은 어떤 앱인가요?"
     },
     {
-     "a": "준비도와 스트레스를 일반적인 목표치 대신 내 평소 범위와 비교하고, 준비도에는 신뢰도가 표시돼요. 준비도의 ‘이 점수의 이유’에서는 어떤 신호가 점수를 움직였는지 하나하나 짚어 줘요. 설계 단계부터 개인정보를 지킨다는 점도 달라요. 계정을 만들 일이 없고 앱이 스스로 네트워크에 접속하지 않아서 건강 데이터가 기기에 남아요. Observa와 함께 쓰기 좋은 앱은 <a href=\"/ko/for/apple-health-power-users/\">Apple 건강 앱 사용자를 위한 안내</a>에 있어요. 앱별 비교는 <a href=\"/ko/alternatives/stresswatch/\">StressWatch</a>, <a href=\"/ko/alternatives/condi/\">컨디</a>, <a href=\"/ko/alternatives/sleep-cycle/\">Sleep Cycle</a>, <a href=\"/ko/alternatives/pillow/\">Pillow</a>, <a href=\"/ko/alternatives/sleep-routine/\">슬립루틴</a>, <a href=\"/ko/alternatives/ringconn/\">RingConn</a> 페이지에 있어요.",
+     "a": "준비도와 스트레스를 일반적인 목표치 대신 내 평소 범위와 비교하고, 준비도에는 신뢰도가 표시돼요. 준비도의 ‘이 점수의 이유’에서는 어떤 신호가 점수를 움직였는지 하나하나 짚어 줘요. 설계 단계부터 개인정보를 지킨다는 점도 달라요. 계정을 만들 일이 없고, 건강 데이터는 기기에 남으며 업로드되지 않아요. Observa와 함께 쓰기 좋은 앱은 <a href=\"/ko/for/apple-health-power-users/\">Apple 건강 앱 사용자를 위한 안내</a>에 있어요. 앱별 비교는 <a href=\"/ko/alternatives/stresswatch/\">StressWatch</a>, <a href=\"/ko/alternatives/condi/\">컨디</a>, <a href=\"/ko/alternatives/sleep-cycle/\">Sleep Cycle</a>, <a href=\"/ko/alternatives/pillow/\">Pillow</a>, <a href=\"/ko/alternatives/sleep-routine/\">슬립루틴</a>, <a href=\"/ko/alternatives/ringconn/\">RingConn</a> 페이지에 있어요.",
      "q": "다른 건강 앱과 무엇이 다른가요?"
     },
     {
@@ -12453,7 +12453,7 @@
      "q": "의료 조언을 해 주나요?"
     },
     {
-     "a": "아니요. 건강 데이터는 기기에서 처리하고 저장해요. 계정이나 서버 없이 작동하고 분석 도구나 제3자 SDK도 없어요. 앱이 스스로 네트워크에 접속하지 않고, 인터넷은 구입할 때와 링크를 직접 열 때만 써요. 데이터는 Lagerland Apps를 포함해 누구에게도 공유되지 않아요.",
+     "a": "아니요. 건강 데이터는 기기에서 처리하고 저장해요. 계정이나 서버 없이 작동하고 분석 도구나 제3자 SDK도 없어요. 인터넷은 구입할 때, 운동 경로 지도를 볼 때, ‘다른 앱’을 열 때, 링크를 직접 열 때만 써요. 데이터는 Lagerland Apps를 포함해 누구에게도 공유되지 않아요.",
      "q": "건강 데이터를 업로드하나요?"
     },
     {
@@ -14325,7 +14325,7 @@
      "q": "Wat is Observa?"
     },
     {
-     "a": "Gereedheid en stress worden vergeleken met je eigen gebruikelijke bereik, niet met een algemeen streefcijfer, en bij gereedheid zie je hoe betrouwbaar de score is. Bij gereedheid hoort ‘Waarom deze score?’, dat de signalen noemt die de score veranderden. Daarnaast is Observa vanaf de basis privé opgezet. Je maakt nooit een account aan en de app maakt zelf geen netwerkverbindingen, dus je gezondheidsgegevens blijven op je apparaat.",
+     "a": "Gereedheid en stress worden vergeleken met je eigen gebruikelijke bereik, niet met een algemeen streefcijfer, en bij gereedheid zie je hoe betrouwbaar de score is. Bij gereedheid hoort ‘Waarom deze score?’, dat de signalen noemt die de score veranderden. Daarnaast is Observa vanaf de basis privé opgezet. Je maakt nooit een account aan en je gezondheidsgegevens blijven op je apparaat en worden nooit geüpload.",
      "q": "Wat maakt Observa anders dan andere gezondheidsapps?"
     },
     {
@@ -14353,7 +14353,7 @@
      "q": "Geeft Observa medisch advies?"
     },
     {
-     "a": "Nee. Je gezondheidsgegevens worden op je apparaat verwerkt en opgeslagen. Observa werkt zonder account of servers en bevat geen analyse-SDK’s of SDK’s van derden. De app maakt zelf geen netwerkverbindingen; alleen aankopen en de links die je opent gebruiken internet. Je gegevens worden met niemand gedeeld, ook niet met Lagerland Apps.",
+     "a": "Nee. Je gezondheidsgegevens worden op je apparaat verwerkt en opgeslagen. Observa werkt zonder account of servers en bevat geen analyse-SDK’s of SDK’s van derden. Alleen aankopen, routekaarten van trainingen, de lijst onder ‘Meer apps’ en de links die je opent gebruiken internet. Je gegevens worden met niemand gedeeld, ook niet met Lagerland Apps.",
      "q": "Uploadt Observa mijn gezondheidsgegevens?"
     },
     {
@@ -16197,7 +16197,7 @@
      "q": "O que é o Observa?"
     },
     {
-     "a": "A prontidão e o stress são comparados com o intervalo habitual de cada pessoa, e não com um valor genérico, e a prontidão indica o seu nível de confiança. A prontidão vem com «Porquê esta pontuação?», que nomeia os sinais que a fizeram mexer. O Observa é também privado por construção. Nunca se cria uma conta, e a app não faz chamadas de rede por si própria, por isso os dados de saúde ficam no dispositivo.",
+     "a": "A prontidão e o stress são comparados com o intervalo habitual de cada pessoa, e não com um valor genérico, e a prontidão indica o seu nível de confiança. A prontidão vem com «Porquê esta pontuação?», que nomeia os sinais que a fizeram mexer. O Observa é também privado por construção. Nunca se cria uma conta, e os dados de saúde ficam no dispositivo e nunca são enviados.",
      "q": "Em que é que o Observa se distingue de outras apps de saúde?"
     },
     {
@@ -16225,7 +16225,7 @@
      "q": "O Observa dá aconselhamento médico?"
     },
     {
-     "a": "Não. Os dados de saúde são processados e guardados no dispositivo. O Observa funciona sem conta e sem servidores e não inclui análise nem SDKs de terceiros. A app não faz chamadas de rede por si própria; só as compras e as ligações abertas usam a internet. Os dados nunca são partilhados com ninguém, nem com a Lagerland Apps.",
+     "a": "Não. Os dados de saúde são processados e guardados no dispositivo. O Observa funciona sem conta e sem servidores e não inclui análise nem SDKs de terceiros. Só as compras, os mapas dos percursos de treino, a lista de «Mais apps» e as ligações abertas usam a internet. Os dados nunca são partilhados com ninguém, nem com a Lagerland Apps.",
      "q": "O Observa envia os meus dados de saúde para algum lado?"
     },
     {
@@ -18077,7 +18077,7 @@
      "q": "O que é o Observa?"
     },
     {
-     "a": "A prontidão e o estresse são comparados com a sua própria faixa típica, não com uma meta genérica, e a prontidão mostra o nível de confiança. Ela vem com “Por que esta pontuação?”, que aponta os sinais responsáveis pela mudança. O Observa também é privado desde a base: não há conta para criar, e o app não faz chamadas de rede próprias, então seus dados de saúde ficam no seu dispositivo.",
+     "a": "A prontidão e o estresse são comparados com a sua própria faixa típica, não com uma meta genérica, e a prontidão mostra o nível de confiança. Ela vem com “Por que esta pontuação?”, que aponta os sinais responsáveis pela mudança. O Observa também é privado desde a base: não há conta para criar, e seus dados de saúde ficam no seu dispositivo e nunca são enviados a um servidor.",
      "q": "Qual é a diferença entre o Observa e outros apps de saúde?"
     },
     {
@@ -18105,7 +18105,7 @@
      "q": "O Observa dá orientação médica?"
     },
     {
-     "a": "Não. Seus dados de saúde são processados e armazenados no seu dispositivo. O Observa funciona sem conta nem servidores e não inclui SDKs de análise nem de terceiros. O app não faz chamadas de rede próprias; só as compras e os links que você abre usam a internet. Seus dados nunca são compartilhados com ninguém, nem com a Lagerland Apps.",
+     "a": "Não. Seus dados de saúde são processados e armazenados no seu dispositivo. O Observa funciona sem conta nem servidores e não inclui SDKs de análise nem de terceiros. Só as compras, os mapas de percurso dos treinos, a lista de “Mais apps” e os links que você abre usam a internet. Seus dados nunca são compartilhados com ninguém, nem com a Lagerland Apps.",
      "q": "O Observa envia meus dados de saúde para algum lugar?"
     },
     {

@@ -55,7 +55,7 @@ apps:
       - "Schijfruimte (E174.1)"
     notes: "Privacymanifesten zitten in de app en in de widget. Geen opties voor builds, prijzen of metadata: het enige wat naar App Store Connect wordt geschreven, zijn antwoorden op recensies die je verstuurt en aanvragen voor analyserapporten."
   chessful:
-    network_calls: "Je eigen privédatabase in iCloud voor synchronisatie (aan als je bij iCloud bent ingelogd; uit te zetten in de iCloud-instellingen). Voer je een Chess.com- of Lichess-gebruikersnaam in, dan vraagt de app die site om je openbare partijen. De Stockfish 18-engine draait lokaal op je apparaat."
+    network_calls: "Je eigen privédatabase in iCloud voor synchronisatie (aan als je bij iCloud bent ingelogd; uit te zetten in de iCloud-instellingen). Voer je een Chess.com- of Lichess-gebruikersnaam in, dan vraagt de app die site om je openbare partijen. De Stockfish 18-engine draait lokaal op je apparaat. Als je ‘Meer apps’ opent, haalt de app de lijst met onze andere apps op (lagerland.app/more-apps/6761336870.json, plus het icoon van elke app die na de geïnstalleerde versie van Chessful is uitgekomen), zonder cookies of identificatoren."
     data_leaves_device: "Naar je eigen iCloud, voor synchronisatie. Een gebruikersnaam die je invoert, gaat alleen naar Chess.com of Lichess."
     analytics: "Geen."
     required_reason_apis:
@@ -81,7 +81,7 @@ apps:
       - "Lokale meldingen: meldingen over voortgang en ontgrendeling"
     notes: "Geen account, geen analytics en geen eigen netwerkverbindingen. HealthKit is alleen-lezen en verlaat je apparaat nooit; Family Controls geeft EarnLock alleen ondoorzichtige tokens, dus de app kan niet zien welke apps je hebt geblokkeerd. De app is bedoeld om jezelf te beperken, nooit voor ouderlijk toezicht, en heeft geen account en geen server."
   gymlogger-x:
-    network_calls: "Trainingsgegevens synchroniseren via je eigen iCloud (de privé-database van CloudKit) als je bent ingelogd bij iCloud. De app heeft geen eigen server en maakt geen verbinding met een server van de studio."
+    network_calls: "Trainingsgegevens synchroniseren via je eigen iCloud (de privé-database van CloudKit) als je bent ingelogd bij iCloud. De app heeft geen eigen server. Als je ‘Meer apps’ opent, haalt de app de lijst met onze andere apps op (lagerland.app/more-apps/6755734580.json, plus het icoon van elke app die na de geïnstalleerde versie van GymLogger X is uitgekomen), zonder cookies of identificatoren."
     data_leaves_device: "Trainingen: je eigen iCloud en de Gezondheid-app, als je dat toestaat. Niets gaat naar Lagerland."
     analytics: "Geen. Geen analyse-SDK en er wordt niets geüpload."
     collected_data:
@@ -123,7 +123,7 @@ apps:
       - "UserDefaults (CA92.1)"
     notes: "PrivacyInfo.xcprivacy zet NSPrivacyTracking op false, zonder trackingdomeinen en zonder verzamelde gegevenstypen, en de app bevat geen advertentie- of analyse-SDK’s. De enige entitlement is Game Center; geen iCloud, CloudKit, sleutelhanger of App Group. Je voortgang blijft op het apparaat."
   observa:
-    network_calls: "Geen eigen verbindingen. Alle analyse draait op je apparaat; alleen aankopen, die Apple afhandelt, en links die je opent, gaan online."
+    network_calls: "Eén eigen verbinding. Als je ‘Meer apps’ opent, haalt de app de lijst met onze andere apps op (lagerland.app/more-apps/6757438990.json, plus het icoon van elke app die na de geïnstalleerde versie van Observa is uitgekomen), zonder cookies of identificatoren. Alle analyse draait op je apparaat. Aankopen, die Apple afhandelt, routekaarten van trainingen (Apple Kaarten) en links die je opent, gaan ook online."
     data_leaves_device: "Nee."
     analytics: "Geen."
     collected_data:
@@ -174,14 +174,14 @@ apps:
       - "Door jou gekozen bestand: screenshots openen en bewaren"
     notes: "Het renderen gebeurt op je Mac. Vertalen en uploaden starten alleen als jij dat zelf doet. Voorheen ScreenFlow Studio."
   shogiful:
-    network_calls: "Geen naar derden. De YaneuraOu-engine draait lokaal; het bestand met het neurale netwerk wordt één keer gedownload van de App Store-servers van Apple (On-Demand Resources)."
+    network_calls: "Geen naar derden. De YaneuraOu-engine en het neurale netwerk zitten in de app en draaien op je apparaat. Als je op iPhone of iPad ‘Meer apps’ opent, haalt de app de lijst met onze andere apps op (lagerland.app/more-apps/6761656926.json, plus het icoon van elke app die na de geïnstalleerde versie van Shogiful is uitgekomen), zonder cookies of identificatoren."
     data_leaves_device: "Nee. Optionele iCloud-synchronisatie gebruikt je eigen iCloud."
     analytics: "Geen."
     required_reason_apis:
       - "UserDefaults (CA92.1)"
     notes: "De analyse van je partijen doet de YaneuraOu-engine die in de app zit, niet een clouddienst."
   xiangqiful:
-    network_calls: "Geen eigen verbindingen. De app bevat geen netwerkcode; de Pikafish-engine en zijn neurale netwerk van 53 MB zitten in de app en draaien op je apparaat. Game Center (optioneel), iCloud-synchronisatie (optioneel) en in-app aankopen worden door Apple afgehandeld."
+    network_calls: "Eén eigen verbinding. Als je ‘Meer apps’ opent, haalt de app de lijst met onze andere apps op (lagerland.app/more-apps/6794340136.json, plus het icoon van elke app die na de geïnstalleerde versie van Xiangqiful is uitgekomen), zonder cookies of identificatoren. De Pikafish-engine en zijn neurale netwerk van 53 MB zitten in de app en draaien op je apparaat. Game Center (optioneel), iCloud-synchronisatie (optioneel) en in-app aankopen worden door Apple afgehandeld."
     data_leaves_device: "Alleen naar je iCloud, als je iCloud-synchronisatie (Premium) aanzet."
     analytics: "Geen."
     required_reason_apis:
@@ -206,7 +206,7 @@ apps:
       - "UserDefaults (CA92.1)"
     notes: "PrivacyInfo.xcprivacy zet NSPrivacyTracking op false, zonder trackingdomeinen en zonder verzamelde gegevenstypen, en het privacylabel in de App Store zegt ‘Er worden geen gegevens verzameld’. De app heeft helemaal geen entitlements: geen Game Center, iCloud, CloudKit, delen van de sleutelhanger of App Group. Je voortgang blijft op het apparaat."
   taskful-day:
-    network_calls: "Geen eigen verbindingen. Optionele iCloud-synchronisatie gebruikt je eigen iCloud, en spraakinvoer gebruikt de spraakdienst van Apple alleen als je taal niet op het apparaat wordt ondersteund en je dat toestaat."
+    network_calls: "Eén eigen verbinding. Als je ‘Meer apps’ opent, haalt de app de lijst met onze andere apps op (lagerland.app/more-apps/6757345400.json, plus het icoon van elke app die na de geïnstalleerde versie van Taskful Day is uitgekomen), zonder cookies of identificatoren. Optionele iCloud-synchronisatie gebruikt je eigen iCloud, en spraakinvoer gebruikt de spraakdienst van Apple alleen als je taal niet op het apparaat wordt ondersteund en je dat toestaat."
     data_leaves_device: "Naar je iCloud, als je synchronisatie aanzet. Een spraakopname gaat alleen naar de spraakdienst van Apple als je taal niet op het apparaat wordt ondersteund en je dat toestaat."
     analytics: "Geen."
     required_reason_apis:

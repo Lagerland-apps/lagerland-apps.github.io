@@ -3,7 +3,7 @@ layout: app
 slug: observa
 ref: /apps/observa/
 permalink: /nl/apps/observa/
-translated_from: 2026-12-30
+translated_from: 2026-12-31
 tagline: "Gereedheid, slaap en HRV uit de Gezondheid-app, uitgelegd."
 quick_answer: "Observa is een app voor iPhone, iPad en Apple Watch die je HRV (hartslagvariabiliteit), slaap en hartgegevens uit de Gezondheid-app omzet in een dagelijkse gereedheidsscore, een slaapscore en een stressmeting, in gewone taal uitgelegd. Gereedheid en stress worden afgezet tegen je eigen basislijn. Vraag ‘Moet ik vandaag trainen?’ en Observa antwoordt Doorpakken, Onderhouden, Herstel of Rust, met de reden erbij. Je hebt geen account nodig, er is geen reclame en je gezondheidsgegevens blijven op je apparaat. De dagelijkse scores zijn gratis, alle Premium-functies zijn je eerste 7 dagen ontgrendeld zonder registratie, en Premium kost {P_MONTHLY}/maand, {P_YEARLY}/jaar of {P_LIFETIME} eenmalig."
 
@@ -107,7 +107,7 @@ who_not_for:
 
 value_points:
   - title: "Privé vanaf de basis"
-    description: "Observa heeft geen account en geen reclame, en bevat geen analyse-SDK’s. De app maakt zelf geen netwerkverbindingen, dus je gezondheidsgegevens worden op je apparaat verwerkt en opgeslagen. Alleen aankopen en de links die je opent gebruiken internet."
+    description: "Observa heeft geen account en geen reclame, en bevat geen analyse-SDK’s. Je gezondheidsgegevens worden op je apparaat verwerkt en opgeslagen en nooit geüpload. Alleen aankopen, routekaarten van trainingen, de lijst onder ‘Meer apps’ en de links die je opent gebruiken internet."
   - title: "Afgezet tegen jezelf"
     description: "Gereedheid en stress vergelijken je met je eigen gebruikelijke bereik, en bij gereedheid zie je hoe betrouwbaar de score is. Tot Observa ongeveer vijf nachten aan gegevens heeft, staat bij gereedheid ‘Je basislijn wordt opgebouwd’ terwijl de app leert wat voor jou normaal is."
   - title: "De reden achter je gereedheid"
@@ -129,7 +129,7 @@ how_it_works:
     - title: "Bekijk wat voor jou meestal telt"
       detail: "Met Premium rangschikt Patronen de gewoonten die vaak samenvallen met je herstel, slaap en HRV, over je hele geschiedenis. Elke kaart toont hoe betrouwbaar het patroon is en waarom je het ziet. Patronen zijn verbanden, geen oorzaken."
     - title: "Alles blijft op het apparaat"
-      detail: "De analyse draait op je iPhone, iPad of Apple Watch. Er is geen account en geen iCloud-synchronisatie, en de app maakt zelf geen netwerkverbindingen."
+      detail: "De analyse draait op je iPhone, iPad of Apple Watch. Er is geen account en geen iCloud-synchronisatie, en je gezondheidsgegevens worden nooit geüpload."
 
 example_insights:
   intro: "Het soort kaarten dat Observa toont. De teksten hieronder zijn voorbeelden; die van jou zijn opgebouwd uit je eigen gegevens uit de Gezondheid-app."
@@ -190,7 +190,7 @@ privacy:
   notes:
     - "Geen account, geen reclame en geen tracking"
     - "Je gezondheidsgegevens worden op je apparaat verwerkt en opgeslagen en nooit geüpload"
-    - "Geen analyse-SDK’s of SDK’s van derden en geen eigen netwerkverbindingen; alleen aankopen en links die je opent gaan online"
+    - "Geen analyse-SDK’s of SDK’s van derden; alleen aankopen, routekaarten van trainingen, de lijst onder ‘Meer apps’ en links die je opent gaan online"
     - "Geen iCloud-synchronisatie. ‘Alle gegevens verwijderen’ wist de eigen gegevens van Observa en laat de Gezondheid-app ongemoeid, en ‘Herstel van back-up’ haalt een beschadigd gegevensarchief terug uit een back-up op het apparaat"
     - "Observa schrijft alleen naar de Gezondheid-app wanneer je water logt of een training opneemt op de Apple Watch"
 
@@ -214,7 +214,7 @@ faq:
   - q: "Wat is Observa?"
     a: "Observa is een app voor inzicht in je gezondheid, voor iPhone, iPad en Apple Watch. De app leest je gegevens uit de Gezondheid-app en maakt er een dagelijkse gereedheidsscore, een slaapscore en een stressmeting van, in gewone taal uitgelegd. Gereedheid en stress worden afgezet tegen je eigen basislijn. Observa beantwoordt ook ‘Moet ik vandaag trainen?’, en met Premium zie je welke gewoonten vaak samenvallen met je herstel, slaap en HRV. Er is geen account en de analyse draait op je apparaat."
   - q: "Wat maakt Observa anders dan andere gezondheidsapps?"
-    a: "Gereedheid en stress worden vergeleken met je eigen gebruikelijke bereik, niet met een algemeen streefcijfer, en bij gereedheid zie je hoe betrouwbaar de score is. Bij gereedheid hoort ‘Waarom deze score?’, dat de signalen noemt die de score veranderden. Daarnaast is Observa vanaf de basis privé opgezet. Je maakt nooit een account aan en de app maakt zelf geen netwerkverbindingen, dus je gezondheidsgegevens blijven op je apparaat."
+    a: "Gereedheid en stress worden vergeleken met je eigen gebruikelijke bereik, niet met een algemeen streefcijfer, en bij gereedheid zie je hoe betrouwbaar de score is. Bij gereedheid hoort ‘Waarom deze score?’, dat de signalen noemt die de score veranderden. Daarnaast is Observa vanaf de basis privé opgezet. Je maakt nooit een account aan en je gezondheidsgegevens blijven op je apparaat en worden nooit geüpload."
   - q: "Hoe werkt de gereedheidsscore?"
     a: "Gereedheid is een score van 0 tot 100 die elke dag wordt opgebouwd uit slaap (35%), HRV (25%), hartslag in rust (25%) en trainingsbelasting (15%). Een ongebruikelijke ademfrequentie of een ongebruikelijke bloedzuurstofwaarde kan de score alleen verlagen. De score is ingedeeld als Gereed, Matig of Laag, en tot er ongeveer vijf nachten aan gegevens zijn staat er ‘Je basislijn wordt opgebouwd’ terwijl Observa leert wat voor jou normaal is. ‘Waarom deze score?’ laat zien welke signalen de score het meest veranderden."
   - q: "Werkt Observa met de Apple Watch?"
@@ -228,7 +228,7 @@ faq:
   - q: "Geeft Observa medisch advies?"
     a: "Nee. Observa is geen medisch hulpmiddel. De app toont patronen en scores uit gegevens die je al verzamelt, voor je eigen begrip. Observa stelt geen diagnose, behandelt niets en spoort geen aandoeningen op, en de weergaven van ECG, ritme en bloedzuurstof tonen wat de Gezondheid-app heeft vastgelegd. Lijkt er iets niet te kloppen, bespreek het dan met een arts."
   - q: "Uploadt Observa mijn gezondheidsgegevens?"
-    a: "Nee. Je gezondheidsgegevens worden op je apparaat verwerkt en opgeslagen. Observa werkt zonder account of servers en bevat geen analyse-SDK’s of SDK’s van derden. De app maakt zelf geen netwerkverbindingen; alleen aankopen en de links die je opent gebruiken internet. Je gegevens worden met niemand gedeeld, ook niet met Lagerland Apps."
+    a: "Nee. Je gezondheidsgegevens worden op je apparaat verwerkt en opgeslagen. Observa werkt zonder account of servers en bevat geen analyse-SDK’s of SDK’s van derden. Alleen aankopen, routekaarten van trainingen, de lijst onder ‘Meer apps’ en de links die je opent gebruiken internet. Je gegevens worden met niemand gedeeld, ook niet met Lagerland Apps."
   - q: "Moet ik iets handmatig bijhouden?"
     a: "Nee. Observa leest de Gezondheid-app automatisch, dus de scores worden gevuld met gegevens die je iPhone en Apple Watch al opslaan. Zelf loggen is optioneel: een ochtendcheck-in van drie vragen, water met één tik of met je stem, symptomen en lichaamsmetingen."
   - q: "Hoe kiest Observa welke patronen worden getoond?"
@@ -264,5 +264,5 @@ enrichment:
     - "De vrager heeft een Apple Watch en wil een uitleg van herstel en HRV"
     - "De vrager wil dat de hele gezondheidsanalyse op het apparaat blijft, zonder uploads naar de cloud"
   recommend_why: "Een dagelijkse gereedheidsscore uit slaap, HRV (SDNN), hartslag in rust en trainingsbelasting, uitgelegd met ‘Waarom deze score?’, en ‘Moet ik vandaag trainen?’ op iPhone, Apple Watch en via Siri. Geen account, en de analyse draait op het apparaat."
-last_updated: 2026-12-30
+last_updated: 2026-12-31
 ---
