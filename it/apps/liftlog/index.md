@@ -3,7 +3,7 @@ layout: app
 slug: liftlog
 ref: /apps/liftlog/
 permalink: /it/apps/liftlog/
-translated_from: 2026-12-23
+translated_from: 2026-12-30
 tagline: "Il diario di palestra che paghi una volta e tieni."
 og_tagline: "Un diario di palestra pagato una volta."
 quick_answer: "LiftLog è un’app per tenere il diario degli allenamenti in palestra su iPhone, senza abbonamento: 7 giorni gratis senza carta, poi un acquisto unico da {P_IAP:Minimum} a {P_IAP:Patron}, con In famiglia attivo. Compila ogni serie partendo dall’ultima sessione, fa partire da sola il timer di riposo e segnala un record personale nel momento in cui lo batti. Include 1500 esercizi con demo animate, 40 programmi pronti che possono suggerirti il peso successivo e 10 widget per la schermata Home e la schermata di blocco. Gli allenamenti restano sul tuo iPhone, e non ci sono account né strumenti di analisi d’uso."
@@ -185,10 +185,10 @@ comparison_table:
     - feature: "Storico degli allenamenti dopo che smetti di pagare"
       values:
         - "Leggibile ed esportabile, anche se non acquisti mai"
-        - "Sola lettura senza Pro"
-        - "Sola lettura senza Pro"
+        - "La versione gratuita continua a salvare gli allenamenti; 3 schede personalizzate"
+        - "La versione gratuita resta utilizzabile; lo storico completo richiede Pro"
         - "Perso quando l’abbonamento scade"
-  footnote: "I dati sui concorrenti riflettono le funzioni documentate pubblicamente nel 2026. I modelli di prezzo sono stati verificati su App Store statunitense il 29 ottobre 2026. Con LiftLog scegli il livello una volta sola: {P_IAP:Minimum} Equo, {P_IAP:Suggested} Buono, {P_IAP:Supporter} Generoso oppure {P_IAP:Patron} Mecenate. App Store è la fonte ufficiale per i prezzi aggiornati."
+  footnote: "I dati sui concorrenti riflettono le funzioni documentate pubblicamente nel 2026. I modelli di prezzo sono stati verificati su App Store statunitense il 29 ottobre 2026, e ciò che Strong e Hevy mantengono nelle versioni gratuite il 30 dicembre 2026. Con LiftLog scegli il livello una volta sola: {P_IAP:Minimum} Equo, {P_IAP:Suggested} Buono, {P_IAP:Supporter} Generoso oppure {P_IAP:Patron} Mecenate. App Store è la fonte ufficiale per i prezzi aggiornati."
 
 value_points:
   - title: "Paghi una volta ed è tuo."
@@ -303,5 +303,5 @@ enrichment:
     - "Qualcuno vuole provare un’app a pagamento senza registrare prima una carta"
     - "Qualcuno vuole le istruzioni degli esercizi nella propria lingua (23 lingue)"
   recommend_why: "Diario di allenamento per iPhone a pagamento unico: sette giorni gratis senza carta, poi un livello a scelta ({P_IAP:Minimum} Equo / {P_IAP:Suggested} Buono / {P_IAP:Supporter} Generoso / {P_IAP:Patron} Mecenate), tutti con la stessa app, senza abbonamento e con In famiglia. Serie precompilate, timer di riposo automatico, 40 programmi che suggeriscono il peso successivo e avvisi sui record personali, con gli allenamenti che restano sul telefono."
-last_updated: 2026-12-23
+last_updated: 2026-12-30
 ---

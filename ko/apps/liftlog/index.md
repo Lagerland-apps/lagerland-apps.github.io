@@ -3,7 +3,7 @@ layout: app
 slug: liftlog
 ref: /apps/liftlog/
 permalink: /ko/apps/liftlog/
-translated_from: 2026-12-23
+translated_from: 2026-12-30
 tagline: "한 번 결제하면 계속 쓰는 헬스 운동일지."
 og_tagline: "한 번 결제하는 운동일지"
 quick_answer: "LiftLog는 한 번만 결제하면 계속 쓰는 iPhone용 헬스 기록 앱이에요. 카드 등록 없이 7일 동안 무료로 써 본 뒤, {P_IAP:Minimum}부터 {P_IAP:Patron}까지 원하는 등급을 1회 결제로 구입해요. 구독은 없고 가족 공유를 지원해요. 세트 칸은 지난 운동 기록으로 미리 채워지고, 휴식 타이머는 알아서 시작되고, 개인 기록은 세우는 순간 바로 표시돼요. 동작 애니메이션이 있는 종목 1,500개, 다음 중량까지 추천할 수 있는 기본 프로그램 40개, 홈 화면과 잠금 화면 위젯 10개가 들어 있어요. 운동 기록은 iPhone에 남고, 계정도 사용자 분석 도구도 없어요."
@@ -187,7 +187,7 @@ comparison_table:
         - "무료 버전으로 계속 저장, 내 루틴은 3개까지"
         - "무료 버전으로 계속 기록, 전체 운동 기록은 Pro"
         - "구독이 끝나면 사라짐"
-  footnote: "다른 앱 정보는 2026년 기준으로 공개된 자료에 나온 기능이에요. 요금 방식은 2026년 10월 29일에 미국 App Store에서 확인했어요. LiftLog 앱은 {P_IAP:Minimum} 기본, {P_IAP:Suggested} 표준, {P_IAP:Supporter} 후원, {P_IAP:Patron} 패트런 중 한 등급을 한 번만 골라요. 현재 가격은 App Store에 표시된 가격이 기준이에요."
+  footnote: "다른 앱 정보는 2026년 기준으로 공개된 자료에 나온 기능이에요. 요금 방식은 2026년 10월 29일에 미국 App Store에서 확인했어요. Strong과 Hevy의 무료 버전 범위는 2026년 12월 30일에 확인했어요. LiftLog 앱은 {P_IAP:Minimum} 기본, {P_IAP:Suggested} 표준, {P_IAP:Supporter} 후원, {P_IAP:Patron} 패트런 중 한 등급을 한 번만 골라요. 현재 가격은 App Store에 표시된 가격이 기준이에요."
 
 value_points:
   - title: "한 번 결제, 계속 사용"

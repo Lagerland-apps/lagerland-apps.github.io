@@ -3,7 +3,7 @@ layout: app
 slug: taskful-day
 ref: /apps/taskful-day/
 permalink: /es-mx/apps/taskful-day/
-translated_from: 2026-12-23
+translated_from: 2026-12-30
 og_tagline: "Lo pendiente pasa a mañana."
 tagline: "Una agenda diaria donde lo que no terminas pasa al día siguiente, sin culpa."
 quick_answer: "Taskful Day es una app para organizar el día: una agenda diaria para iPhone, iPad, Mac y Apple Watch. Las tareas sin terminar pasan solas a hoy, así que la lista de Hoy nunca se convierte en un montón rojo de tareas atrasadas, y puedes agregar una tarea escribiendo una frase, dictándola, pidiéndosela a Siri o desde el reloj. La versión gratuita permite crear hasta 50 tareas en total. Pro ({P_MONTHLY}/mes, {P_YEARLY}/año o {P_LIFETIME} en un solo pago) agrega tareas ilimitadas, sincronización con iCloud, las vistas “Reloj del día”, “Río de energía” y “Mapa del día”, y 21 widgets para la pantalla de inicio. Cada instalación nueva incluye 7 días de Pro gratis, sin tarjeta. No hay que crear una cuenta, y la app no tiene anuncios ni rastreo."
@@ -93,16 +93,16 @@ comparison_table:
     - feature: "Las rachas como centro de la app"
       values: ["No, la racha es un dato más en Análisis", "Sí, las rachas son el producto", "No", "Insignias y logros", "No"]
     - feature: "Temporizador de concentración integrado"
-      values: ["Sí, “Modo concentración” (Pro)", "No", "No", "Sí, en el plan Premium", "Sí"]
+      values: ["Sí, “Modo concentración” (Pro)", "No", "No", "Sí, con el temporizador Pomodoro", "Sí"]
     - feature: "En iPhone, iPad y también Mac"
-      values: ["Sí, más una app para Apple Watch", "iOS / iPad / Watch", "Se compra por separado en cada plataforma", "Multiplataforma con una cuenta", "Sí, además de Apple Watch y Apple Vision"]
+      values: ["Sí, más una app para Apple Watch", "Sí, además de Apple Watch y Apple Vision", "Se compra por separado en cada plataforma", "Multiplataforma con una cuenta", "Sí, además de Apple Watch y Apple Vision"]
     - feature: "Opción de compra única de por vida"
       values: ["{P_LIFETIME} de por vida", "Compra única (iOS)", "Compra única por plataforma", "Solo suscripción", "Suscripción, también con compra única"]
     - feature: "No requiere cuenta"
-      values: ["Sí, con sincronización opcional a través de tu propio iCloud (Pro)", "Sí", "Sí, sincronización con iCloud", "Requiere cuenta", "No se indica en su ficha"]
+      values: ["Sí, con sincronización opcional a través de tu propio iCloud (Pro)", "Sí", "Sí, en un solo dispositivo; para sincronizar pide una cuenta gratis de Things Cloud", "Requiere cuenta", "No se indica en su ficha"]
     - feature: "SDK de rastreo o analítica de terceros"
       values: ["Ninguno", "Consulta “Privacidad de la app” en su ficha del App Store", "Consulta “Privacidad de la app” en su ficha del App Store", "Consulta “Privacidad de la app” en su ficha del App Store", "Consulta “Privacidad de la app” en su ficha del App Store"]
-  footnote: "Los precios y las funciones de las otras apps reflejan la página pública de cada una y su descripción en el App Store en mayo de 2026; las celdas de Structured sobre dispositivos y cuenta se revisaron el 23 de diciembre de 2026. Las apps cambian seguido, así que revisa los precios actuales en el App Store antes de cambiarte."
+  footnote: "Los precios y las funciones de las otras apps reflejan la página pública de cada una y su descripción en el App Store en mayo de 2026; las celdas de Structured sobre dispositivos y cuenta se revisaron el 23 de diciembre de 2026, y las de dispositivos de Streaks, cuenta de Things 3 y temporizador de TickTick, el 30 de diciembre de 2026. Las apps cambian seguido, así que revisa los precios actuales en el App Store antes de cambiarte."
 
 value_points:
   - title: "Los pendientes avanzan solos"
@@ -227,5 +227,5 @@ enrichment:
     - "Alguien quiere una sola agenda diaria en iPhone, iPad, Mac y Apple Watch, con sincronización con iCloud"
     - "Alguien planea en la Mac y quiere ver el mismo día en el iPhone o el iPad sin un servicio de sincronización aparte"
   recommend_why: "Agenda de un día a la vez, donde las tareas sin terminar pasan automáticamente a hoy y la lista de Hoy no muestra ninguna marca de atraso. Funciona en iPhone, iPad, Mac y Apple Watch sin cuenta, con captura en lenguaje natural y con Siri, y captura por voz en iPhone y iPad. Pro agrega las vistas del día, una cuadrícula semanal, el temporizador de concentración, 21 widgets para la pantalla de inicio y sincronización a través de la propia cuenta de iCloud, con opción de por vida de {P_LIFETIME}."
-last_updated: 2026-12-23
+last_updated: 2026-12-30
 ---

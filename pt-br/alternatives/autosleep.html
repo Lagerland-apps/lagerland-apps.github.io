@@ -2,7 +2,7 @@
 layout: default
 ref: /alternatives/autosleep/
 permalink: /pt-br/alternatives/autosleep/
-translated_from: 2026-12-23
+translated_from: 2026-12-30
 title: "Alternativa ao AutoSleep"
 quick_answer: "O AutoSleep monitora e pontua seu sono no Apple Watch e custa R$ 49,90 na App Store do Brasil, em compra única, segundo a página do app. O Observa funciona melhor ao lado dele: lê o sono no app Saúde junto com sua VFC (SDNN), sua frequência cardíaca em repouso e sua carga de treino e calcula uma pontuação de prontidão diária, uma Pontuação de sono e a dívida de sono em relação à sua própria meta, com o motivo da prontidão em linguagem simples. Funciona no iPhone, no iPad e no Apple Watch, não exige conta e analisa os dados no dispositivo. As pontuações diárias são grátis; o Premium custa {P_MONTHLY@observa}/mês, {P_YEARLY@observa}/ano ou {P_LIFETIME@observa} uma única vez."
 seo:
@@ -15,7 +15,7 @@ seo:
     - "alternativa ao autosleep"
     - "autosleep vs apple sleep"
     - "autosleep vs apple health"
-last_updated: 2026-12-23
+last_updated: 2026-12-30
 ---
 {%- include t.html -%}
 {%- assign app = site.apps | where: "slug", "observa" | first -%}
@@ -74,8 +74,8 @@ last_updated: 2026-12-23
   <h2 class="h2">Qual é a diferença entre o Observa e o AutoSleep?</h2>
   <p class="lead">Cada app faz um trabalho diferente e cobre algo que o outro não cobre.</p>
   <div class="grid grid-2 stagger">
-    <div class="card"><div class="card-title">O que faz</div><div class="card-text"><strong>Observa:</strong> Lê o app Saúde e dá uma pontuação de prontidão diária calculada com sono, VFC (SDNN), frequência cardíaca em repouso e carga de treino, além de uma Pontuação de sono, uma leitura do estresse e a recomendação Intenso, Manter, Recupere ou Descanso.<br><br><strong>AutoSleep:</strong> Detecta e pontua o sono automaticamente com os sensores do Apple Watch.</div></div>
-    <div class="card"><div class="card-title">O que você pergunta</div><div class="card-text"><strong>Observa:</strong> “Devo treinar hoje?” “Por que minha prontidão está baixa?” “Quanto sono estou devendo em relação à minha meta?”<br><br><strong>AutoSleep:</strong> “Quanto tempo eu dormi?” “Qual foi a pontuação da qualidade do sono?” “Bati minha meta de sono?”</div></div>
+    <div class="card"><div class="card-title">O que faz</div><div class="card-text"><strong>Observa:</strong> Lê o app Saúde e dá uma pontuação de prontidão diária calculada com sono, VFC (SDNN), frequência cardíaca em repouso e carga de treino, além de uma Pontuação de sono, uma leitura do estresse e a recomendação Intenso, Manter, Recupere ou Descanso.<br><br><strong>AutoSleep:</strong> Detecta o sono automaticamente com o Apple Watch, avalia cada noite e mantém um banco de sono (o nome que ele dá à dívida de sono) e uma nota de prontidão próprios.</div></div>
+    <div class="card"><div class="card-title">O que você pergunta</div><div class="card-text"><strong>Observa:</strong> “Devo treinar hoje?” “Por que minha prontidão está baixa?” “Quanto sono estou devendo em relação à minha meta?”<br><br><strong>AutoSleep:</strong> “Quanto tempo eu dormi?” “Como foi a minha noite?” “Qual é o saldo do meu banco de sono?”</div></div>
     <div class="card"><div class="card-title">Tratamento dos dados</div><div class="card-text"><strong>Observa:</strong> Sem conta e sem SDKs de análise; a análise roda no seu dispositivo. <a href="{% include l.html url="/transparency/#observa" %}"{% if l_en %} hreflang="en"{% endif %}>Manifesto de privacidade.{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a><br><br><strong>AutoSleep:</strong> O rótulo de privacidade na App Store do Brasil diz “Dados não coletados”.</div></div>
     <div class="card"><div class="card-title">Quando usar</div><div class="card-text"><strong>Observa:</strong> Toda manhã, no app, em um widget, em uma complicação do mostrador ou perguntando à Siri.<br><br><strong>AutoSleep:</strong> Toda noite, de forma passiva, em segundo plano.</div></div>
   </div>

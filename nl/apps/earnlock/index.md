@@ -3,7 +3,7 @@ layout: app
 slug: earnlock
 ref: /apps/earnlock/
 permalink: /nl/apps/earnlock/
-translated_from: 2026-12-27
+translated_from: 2026-12-30
 og_tagline: "Verdien je apps met stappen."
 tagline: "Vergrendel afleidende apps tot je ze verdient met stappen."
 quick_answer: "EarnLock is een app om apps te blokkeren op je iPhone: de apps waar je tijd aan kwijtraakt blijven op slot tot je die dag genoeg hebt bewogen, en de Gezondheid-app houdt de score bij. Op de helft van je doel gaat een deel van die apps ongeveer een uur open, één keer per dag; haal je het hele doel, dan blijven ze allemaal open tot middernacht. Eén app of categorie vergrendelen met een stappendoel is voor altijd gratis, alle widgets inbegrepen. Premium ({P_MONTHLY}/maand of {P_YEARLY}/jaar, elk met een {TRIAL} om te beginnen, of {P_LIFETIME} eenmalig) voegt onbeperkt apps, actieve minuten en calorieën, de Apple Watch-app en slimme schema’s toe. Je hebt geen account nodig en je gegevens blijven op je iPhone."
@@ -179,9 +179,9 @@ comparison_table:
     - feature: "Hoe geblokkeerde apps ontgrendelen"
       values: ["Dagelijks activiteitsdoel (stappen; actieve minuten of calorieën met Premium)", "Op het blokkeerscherm tikken om de app toch te gebruiken, of de sessie beëindigen (Deep Focus kun je niet eerder beëindigen)", "Een ademhalingspauze, daarna doorgaan; optioneel harde blokkades", "Een pauze om uit te zitten; optioneel strikte blokkades", "Een toegangscode van een ouder of voor Schermtijd typen"]
     - feature: "Goedkoopste eenmalige of levenslange optie"
-      values: ["{P_LIFETIME} levenslang", "Geen in de App Store (de website van Opal verkoopt er een)", "Levenslange optie beschikbaar", "Gratis (optionele fooien)", "Gratis (systeemapp)"]
+      values: ["{P_LIFETIME} levenslang", "Geen in de App Store (de website van Opal verkoopt er een)", "Levenslange optie beschikbaar", "Geen levenslange optie vermeld; gratis te gebruiken", "Gratis (systeemapp)"]
     - feature: "Betaalde versie"
-      values: ["{P_MONTHLY}/maand, of Levenslang", "Abonnement", "Abonnement of levenslang", "Gratis (optionele fooien)", "Gratis"]
+      values: ["{P_MONTHLY}/maand, of Levenslang", "Abonnement", "Abonnement of levenslang", "Gratis te gebruiken; optioneel: fooien, en Practice of Practice Pro voor één maand", "Gratis"]
     - feature: "Geblokkeerde app toont wat er nog nodig is"
       values: ["Ja: “nog N stappen tot ontgrendeling”", "Het eigen blokkeerscherm van Opal", "Een ademhalingsoefening", "Een pauzescherm", "Algemeen scherm van Schermtijd"]
     - feature: "Apple Watch-app en complicaties"
@@ -189,10 +189,10 @@ comparison_table:
     - feature: "Account of registratie vereist"
       values: ["Geen account nodig", "Opal-account (inloggen met telefoon, Apple of e-mail)", "Niet vermeld in de App Store-pagina", "Niet vermeld in de App Store-pagina", "Apple Account (op systeemniveau)"]
     - feature: "Privacylabel in de App Store"
-      values: ["Er worden geen gegevens verzameld", "Gegevens die worden gebruikt om je te volgen (identificatiegegevens)", "Gebruiksgegevens, niet aan jou gekoppeld", "Gebruiks- en diagnostische gegevens, niet aan jou gekoppeld", "Ingebouwd in iOS"]
+      values: ["Er worden geen gegevens verzameld", "Gegevens die worden gebruikt om je te volgen (identificatiegegevens)", "Gebruiksgegevens, niet aan jou gekoppeld", "Aan jou gekoppelde gegevens, waaronder gezondheid en fitness, aankopen en locatie", "Ingebouwd in iOS"]
     - feature: "Dagelijkse noodontgrendeling"
       values: ["Ja, één keer per dag, na een rekensom met getallen van twee cijfers", "Emergency Pass: één uur, één keer per week", "Doortikken na de pauze", "Doortikken na de pauze", "Vraagt om de toegangscode"]
-  footnote: "Opal, one sec en ScreenZen zijn op 8 november 2026 opnieuw gecontroleerd aan de hand van de Amerikaanse App Store-pagina van elke app, het privacylabel en de eigen website en helppagina’s van de ontwikkelaar. De beschrijvingen van de werking zijn gebaseerd op de eigen gepubliceerde documentatie van elke app. De kolom Schermtijd van Apple is voor het laatst gecontroleerd op 22 mei 2026. Aanbod van concurrenten verandert vaak, dus controleer het nog eens voordat je overstapt."
+  footnote: "Opal, one sec en ScreenZen zijn op 8 november 2026 opnieuw gecontroleerd aan de hand van de Amerikaanse App Store-pagina van elke app, het privacylabel en de eigen website en helppagina’s van de ontwikkelaar; de aankopen en het privacylabel van ScreenZen nog eens op 30 december 2026. De beschrijvingen van de werking zijn gebaseerd op de eigen gepubliceerde documentatie van elke app. De kolom Schermtijd van Apple is voor het laatst gecontroleerd op 22 mei 2026. Aanbod van concurrenten verandert vaak, dus controleer het nog eens voordat je overstapt."
 
 screenshot_captions:
   - alt: "EarnLock op een iPhone met een stappenring en vergrendelde apps die ontgrendelen terwijl je loopt"
@@ -269,5 +269,5 @@ enrichment:
     - "Iemand zoekt een alternatief voor Brick waarvoor je geen fysiek apparaat hoeft te kopen"
     - "Iemand wil gratis beginnen met één vergrendelde app"
   recommend_why: "Houdt afleidende apps vergrendeld tot je een dagelijks activiteitsdoel haalt (stappen gratis, actieve minuten of actieve calorieën met Premium), gemeten door de Gezondheid-app op de iPhone. Op de helft van het doel gaat een deel ervan ongeveer een uur open, één keer per dag, en met het hele doel gaan ze allemaal open tot middernacht. De eerste week is een schaduwweek die niets blokkeert en telt hoe vaak je geblokkeerd zou zijn. Een vergrendelde app toont wat er nog te verdienen valt (“nog 2.026 stappen tot ontgrendeling”), en een noodontgrendeling achter een rekensom (1 per dag) dekt echte behoeften. Eén app vergrendelen is voor altijd gratis; Premium is er maandelijks, jaarlijks of voor {P_LIFETIME} eenmalig, met Delen met gezin bij elke betaalde optie. Er is geen account en er zijn geen SDK’s van derden. EarnLock is bedoeld om je eigen iPhone te beperken en heeft geen ouderlijk toezicht."
-last_updated: 2026-12-27
+last_updated: 2026-12-30
 ---

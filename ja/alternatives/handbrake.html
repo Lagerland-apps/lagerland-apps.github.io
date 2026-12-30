@@ -2,7 +2,7 @@
 layout: default
 ref: /alternatives/handbrake/
 permalink: /ja/alternatives/handbrake/
-translated_from: 2026-12-23
+translated_from: 2026-12-30
 title: "HandBrakeの代わりになるアプリ"
 quick_answer: "動画を小さくしたり形式を変えたりするだけなら、HandBrakeの代わりに当スタジオのMediaKitを使えます。目標サイズを指定して圧縮でき、そのサイズを超えることはありません。実行前に出力サイズの予測、実行後に減った容量と左右の比較が表示されます。動画のほか、音声、画像、PDFなどにも使える150以上のツールがあり、処理はすべてデバイス上で行います。動画の圧縮はずっと無料で、1回の購入でiPhone、iPad、Macに対応します。エンコードを細かく調整したい人、WindowsやLinuxを使う人、無料のオープンソースソフトがよい人には、HandBrakeが向いています。"
 seo:
@@ -16,7 +16,7 @@ seo:
     - "handbrake とは"
     - "handbrake 無料"
     - "handbrake 比較"
-last_updated: 2026-12-24
+last_updated: 2026-12-30
 ---
 {%- include t.html -%}
 {%- assign app = site.apps | where: "slug", "mediakit" | first -%}
@@ -49,10 +49,10 @@ last_updated: 2026-12-24
   "@type": "FAQPage",
   "inLanguage": "ja",
   "mainEntity": [
-    { "@type": "Question", "name": "HandBrakeの代わりになるMac用アプリはありますか？", "acceptedAnswer": { "@type": "Answer", "text": "動画を小さくする、別の形式に変えるといった用途なら、MediaKitが代わりになります。エンコーダの知識は要りません。動画を入れて「圧縮」を選び、画質プリセット、目標サイズ、ビットレートのどれかを指定します。実行前にツール画面で出力サイズの予測を確認でき、実行後は減った容量と左右の比較が表示されます。Mac、iPhone、iPadで使え、どのツールもデバイス上で動きます。" } },
+    { "@type": "Question", "name": "HandBrakeの代わりになるMac用アプリはありますか？", "acceptedAnswer": { "@type": "Answer", "text": "動画を小さくする、別の形式に変えるといった用途なら、MediaKitが代わりになります。エンコーダの知識は要りません。動画を入れて「圧縮」を選び、画質プリセットか目標サイズを指定します。実行前にツール画面で出力サイズの予測を確認でき、実行後は減った容量と左右の比較が表示されます。Mac、iPhone、iPadで使え、どのツールもデバイス上で動きます。" } },
     { "@type": "Question", "name": "HandBrakeの安全性は？動画はサーバーに送られますか？", "acceptedAnswer": { "@type": "Answer", "text": "サーバーには送られません。HandBrakeは有志が開発するオープンソースソフトで、変換は手元のパソコンで行います。MediaKitも、すべてのツールがiPhone、iPad、Macの上で動き、アプリが自ら通信することはありません。通信が発生するのは、AppleのApp Storeが購入を処理するときだけです。アカウントはなく、解析SDKも入っていません。ファイルを外に送らない点では、どちらも同じです。" } },
     { "@type": "Question", "name": "MediaKitはiPhoneでも使えますか？", "acceptedAnswer": { "@type": "Answer", "text": "はい、iPhoneでも使えます。iOS 18以降のiPhone、iPadOS 18以降のiPad、macOS 14.6以降のMacで使え、1回の購入で3つすべてに対応します。HandBrakeはWindows、Mac、Linux用で、iPhoneでは動きません。スマホでも動画を圧縮するなら、MediaKitを選んでください。" } },
-    { "@type": "Question", "name": "HandBrakeで扱える形式に、MediaKitも対応していますか？", "acceptedAnswer": { "@type": "Answer", "text": "普段の作業で使う形式なら、おおむね対応しています。動画の圧縮、変換、カット、切り抜き、サイズ変更、フレームレートの変更ができ、MKVはそのまま開けて、ProResは.movで書き出します。WebMには対応していません。HandBrakeのような細かいエンコーダ設定もありません。その代わり、HandBrakeでは扱わない音声、画像、PDF、アーカイブ、電子書籍のツールがあります。" } },
+    { "@type": "Question", "name": "HandBrakeで扱える形式に、MediaKitも対応していますか？", "acceptedAnswer": { "@type": "Answer", "text": "普段の作業で使う形式なら、おおむね対応しています。動画の圧縮、変換、カット、切り抜き、サイズ変更、フレームレートの変更ができ、MKVはそのまま開けて、ProResは.movで書き出します。WebMには対応していません。HandBrakeのような細かいエンコーダ設定もありません。そのほか、画像、PDF、アーカイブ、電子書籍のツールや、音声ファイル単体を扱うツールもあります。" } },
     { "@type": "Question", "name": "MediaKitの料金はいくらですか？", "acceptedAnswer": { "@type": "Answer", "text": "動画の圧縮を含む5つのツールは、1ファイルずつならずっと無料です。最初の3日間は、ほかの全ツールも1ファイルずつなら支払いなしで使えます。Proでは全ツールと一括処理が使え、書き出しも無制限になります。料金は月額{P_MONTHLY@mediakit}か年額{P_YEARLY@mediakit}（どちらも{TRIAL@mediakit}から始まります）、または買い切り{P_LIFETIME@mediakit}です。HandBrakeは無料のオープンソースソフトです。" } }
   ]
 }
@@ -84,7 +84,7 @@ last_updated: 2026-12-24
     </div>
     <div class="card">
       <div class="card-title">サイズ上限に収める方法</div>
-      <div class="card-text"><strong>MediaKit：</strong>画質プリセット、目標サイズ、ビットレートのどれかを選んで圧縮します。目標サイズを超えることはなく、そこまで小さくできないときはエラーを出して停止します。実行前に予測サイズ、実行後に減った容量が表示されます。<br><br><strong>HandBrake：</strong>固定品質か平均ビットレートを選んでエンコードします。詳細設定やフィルタで細かく調整できます。</div>
+      <div class="card-text"><strong>MediaKit：</strong>画質プリセットか目標サイズを選んで圧縮します。目標サイズを超えることはなく、そこまで小さくできないときはエラーを出して停止します。実行前に予測サイズ、実行後に減った容量が表示されます。<br><br><strong>HandBrake：</strong>固定品質か平均ビットレートを選んでエンコードします。詳細設定やフィルタで細かく調整できます。</div>
     </div>
     <div class="card">
       <div class="card-title">対応する環境</div>
@@ -134,10 +134,10 @@ last_updated: 2026-12-24
 <section id="faq" class="section reveal">
   <div class="section-center"><p class="overline">質問</p><h2 class="h2">よくある質問</h2></div>
   <div class="faq">
-    <details class="faq-item" open><summary>HandBrakeの代わりになるMac用アプリはありますか？</summary><div class="faq-a">動画を小さくする、別の形式に変えるといった用途なら、MediaKitが代わりになります。エンコーダの知識は要りません。動画を入れて「圧縮」を選び、画質プリセット、目標サイズ、ビットレートのどれかを指定します。実行前にツール画面で出力サイズの予測を確認でき、実行後は減った容量と左右の比較が表示されます。Mac、iPhone、iPadで使え、どのツールもデバイス上で動きます。</div></details>
+    <details class="faq-item" open><summary>HandBrakeの代わりになるMac用アプリはありますか？</summary><div class="faq-a">動画を小さくする、別の形式に変えるといった用途なら、MediaKitが代わりになります。エンコーダの知識は要りません。動画を入れて「圧縮」を選び、画質プリセットか目標サイズを指定します。実行前にツール画面で出力サイズの予測を確認でき、実行後は減った容量と左右の比較が表示されます。Mac、iPhone、iPadで使え、どのツールもデバイス上で動きます。</div></details>
     <details class="faq-item"><summary>HandBrakeの安全性は？動画はサーバーに送られますか？</summary><div class="faq-a">サーバーには送られません。HandBrakeは有志が開発するオープンソースソフトで、変換は手元のパソコンで行います。MediaKitも、すべてのツールがiPhone、iPad、Macの上で動き、アプリが自ら通信することはありません。通信が発生するのは、AppleのApp Storeが購入を処理するときだけです。アカウントはなく、解析SDKも入っていません。ファイルを外に送らない点では、どちらも同じです。</div></details>
     <details class="faq-item"><summary>MediaKitはiPhoneでも使えますか？</summary><div class="faq-a">はい、iPhoneでも使えます。iOS 18以降のiPhone、iPadOS 18以降のiPad、macOS 14.6以降のMacで使え、1回の購入で3つすべてに対応します。HandBrakeはWindows、Mac、Linux用で、iPhoneでは動きません。スマホでも動画を圧縮するなら、MediaKitを選んでください。</div></details>
-    <details class="faq-item"><summary>HandBrakeで扱える形式に、MediaKitも対応していますか？</summary><div class="faq-a">普段の作業で使う形式なら、おおむね対応しています。動画の圧縮、変換、カット、切り抜き、サイズ変更、フレームレートの変更ができ、MKVはそのまま開けて、ProResは.movで書き出します。WebMには対応していません。HandBrakeのような細かいエンコーダ設定もありません。その代わり、HandBrakeでは扱わない音声、画像、PDF、アーカイブ、電子書籍のツールがあります。</div></details>
+    <details class="faq-item"><summary>HandBrakeで扱える形式に、MediaKitも対応していますか？</summary><div class="faq-a">普段の作業で使う形式なら、おおむね対応しています。動画の圧縮、変換、カット、切り抜き、サイズ変更、フレームレートの変更ができ、MKVはそのまま開けて、ProResは.movで書き出します。WebMには対応していません。HandBrakeのような細かいエンコーダ設定もありません。そのほか、画像、PDF、アーカイブ、電子書籍のツールや、音声ファイル単体を扱うツールもあります。</div></details>
     <details class="faq-item"><summary>MediaKitの料金はいくらですか？</summary><div class="faq-a">動画の圧縮を含む5つのツールは、1ファイルずつならずっと無料です。最初の3日間は、ほかの全ツールも1ファイルずつなら支払いなしで使えます。Proでは全ツールと一括処理が使え、書き出しも無制限になります。料金は月額{P_MONTHLY@mediakit}か年額{P_YEARLY@mediakit}（どちらも{TRIAL@mediakit}から始まります）、または買い切り{P_LIFETIME@mediakit}です。HandBrakeは無料のオープンソースソフトです。</div></details>
   </div>
 </section>

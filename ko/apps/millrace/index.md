@@ -3,7 +3,7 @@ layout: app
 slug: millrace
 ref: /apps/millrace/
 permalink: /ko/apps/millrace/
-translated_from: 2026-12-27
+translated_from: 2026-12-30
 og_tagline: "최단 해법이 검증된 퍼즐"
 tagline: "모든 레벨의 최단 해법이 검증된 타일 퍼즐이에요."
 quick_answer: "Millrace 앱은 iPhone과 iPad에서 하는 광고 없는 타일 퍼즐 게임이에요. 여섯 챕터에 64개 레벨이 있어요. 레벨마다 보드, 타일이 도착하는 순서, 이동 제한이 정해져 있고, 표시된 칸에 정해진 숫자를 정확히 만들면 돼요. 모든 레벨의 최단 해법을 풀이 프로그램이 검증해 두어서, 내 풀이가 최선에 얼마나 가까웠는지 알 수 있어요. 캠페인, 자유 모드, 데일리 챌린지, 힌트는 무료이고 구독도 없어요. 살 수 있는 것은 테마 팩, 되돌리기 묶음, 후원뿐이고 모두 선택 사항이에요. 오프라인에서도 되고, 계정이 필요 없어요."

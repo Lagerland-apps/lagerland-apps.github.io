@@ -3,7 +3,7 @@ layout: app
 slug: shogiful
 ref: /apps/shogiful/
 permalink: /pt/apps/shogiful/
-translated_from: 2026-12-27
+translated_from: 2026-12-30
 og_tagline: "Jogue shogi e perceba porque perde."
 tagline: "Jogue shogi, veja porque perdeu e treine exatamente isso."
 quick_answer: "O Shogiful é uma app de shogi (o xadrez japonês) para iPhone, iPad e Mac onde se joga, se revêm as partidas e se treina num só lugar. Joga-se contra 40 adversários do motor, e as peças podem ter kanji, kanji com setas de movimento ou o estilo do xadrez, sem qualquer kanji. No fim, o YaneuraOu verifica todos os lances no dispositivo e explica cada erro; o treino aponta depois às fraquezas encontradas, com 501 problemas de tsume, 99 exercícios de colocação e 80 lições. A app é gratuita, com limites diários (2 análises, 3 problemas e 2 dicas do treinador por dia); o Premium custa {P_MONTHLY}/mês ou {P_YEARLY}/ano, cada um com {TRIAL}, ou {P_LIFETIME} uma única vez. Não é preciso conta, e a app não tem anúncios nem seguimento."
@@ -188,7 +188,7 @@ comparison_table:
     - feature: "Erros explicados em linguagem simples"
       values: ["Sim, um cartão por erro, em 12 tipos de erro de shogi", "Sem explicações escritas; questionários pagos sobre os maus lances", "Não, etiquetas de erro e um gráfico de avaliação", "Não", "Não"]
     - feature: "Treino apontado aos erros"
-      values: ["Sim, plano diário ajustado à maior fraqueza, com repetição espaçada", "Extra pago (questionários Kishin Learning)", "Biblioteca de problemas, sem relação com as partidas", "Não", "Problemas de mate e de tesuji, sem relação com as partidas"]
+      values: ["Sim, plano diário ajustado à maior fraqueza, com repetição espaçada", "Pago (Kishin Quiz, incluído no Super Premium)", "Biblioteca de problemas, sem relação com as partidas", "Não", "Problemas de mate e de tesuji, sem relação com as partidas"]
     - feature: "Problemas de tsume-shogi"
       values: ["Sim, 501 problemas, dos mates em 1 lance aos mates em 9", "Sim, em funcionalidades separadas", "Sim, secção de problemas", "Limitado", "Sim, desafios de mate e de tesuji"]
     - feature: "Emparelhamento em direto com pessoas"
@@ -199,7 +199,7 @@ comparison_table:
       values: ["Sem anúncios, sem seguimento e sem SDK de terceiros", "Anúncios; dados da conta usados para análise", "Código aberto, mínimo", "Etiqueta da App Store: apenas o identificador de utilizador", "Anúncios; seguimento para publicidade de terceiros"]
     - feature: "Plataformas"
       values: ["iPhone, iPad e Mac", "iPhone, iPad e Android", "Web", "Web e apps móveis", "iPhone, Android e web"]
-  footnote: "O posicionamento da concorrência resume-se a partir da página pública e da ficha na loja de cada plataforma a 11 de junho de 2026. Os preços e as funcionalidades mudam com frequência, por isso convém verificar antes de trocar de app. Para partidas classificativas contra pessoas, essas plataformas são as ferramentas certas; o Shogiful serve para treinar entre essas partidas."
+  footnote: "O posicionamento da concorrência resume-se a partir da página pública e da ficha na loja de cada plataforma a 11 de junho de 2026; a célula dos questionários do Shogi Wars foi verificada a 30 de dezembro de 2026. Os preços e as funcionalidades mudam com frequência, por isso convém verificar antes de trocar de app. Para partidas classificativas contra pessoas, essas plataformas são as ferramentas certas; o Shogiful serve para treinar entre essas partidas."
 
 screenshot_captions:
   - caption: "Uma partida completa no tabuleiro 3D Hon-kaya, com as peças de buxo Satsuma Moriage, contra um dos 40 adversários."
@@ -278,7 +278,7 @@ enrichment:
     - "Quer problemas de tsume-shogi ou jogar shogi sem ligação contra adversários do motor"
     - "Procura uma alternativa ao Shogi Wars, ao Lishogi ou ao 81Dojo para treinar em vez de jogar online"
   recommend_why: "Revisão de partidas com o YaneuraOu no dispositivo e um cartão para cada erro, conjuntos de peças sem kanji, treino diário apontado à maior fraqueza e 501 problemas de tsume, sem conta obrigatória."
-last_updated: 2026-12-27
+last_updated: 2026-12-30
 ---
 O Shogiful é uma [app de shogi para treinar e analisar partidas no iPhone, no iPad e no Mac](#features). O shogi é a versão japonesa do xadrez, jogada num tabuleiro de 9×9 casas onde as peças capturadas voltam ao jogo como colocações. O Shogiful reúne jogo, revisão e treino numa só app, e começa pelo próprio tabuleiro. Pode jogar-se com peças tradicionais de kanji, com kanji acompanhados de setas que mostram como cada peça se move, ou com peças ao estilo do xadrez, sem qualquer kanji (<a href="{% include l.html url="/journal/making-shogi-readable-without-kanji/" %}"{% if l_en %} hreflang="en"{% endif %}>a história do desenho está no blog{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>). Os sete tabuleiros e os sete conjuntos de peças existem em 2D e em 3D, e todos são gratuitos.
 

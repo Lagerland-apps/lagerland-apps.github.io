@@ -17,7 +17,7 @@ seo:
     - ADHD planner app
     - minimal planner iPhone
     - Streaks app replacement
-last_updated: 2026-11-08
+last_updated: 2026-12-30
 ---
 
 {%- assign app = site.apps | where: "slug", "taskful-day" | first -%}
@@ -79,7 +79,7 @@ last_updated: 2026-11-08
   <div class="grid grid-2 stagger">
     <div class="card">
       <div class="card-title">Core mechanic</div>
-      <div class="card-text"><strong>Taskful Day:</strong> Plan the day and finish what you can. Unfinished tasks carry forward to today, and a recurring task that slips keeps its original rhythm.<br><br><strong>Streaks:</strong> Maintain an unbroken daily streak. Missing a day resets the counter.</div>
+      <div class="card-text"><strong>Taskful Day:</strong> Plan the day and finish what you can. Unfinished tasks carry forward to today, and a recurring task that slips keeps its original rhythm.<br><br><strong>Streaks:</strong> Keep a streak unbroken. Missing a day when a habit is due resets the counter.</div>
     </div>
     <div class="card">
       <div class="card-title">How progress is shown</div>
@@ -87,11 +87,11 @@ last_updated: 2026-11-08
     </div>
     <div class="card">
       <div class="card-title">Capture</div>
-      <div class="card-text"><strong>Taskful Day:</strong> Type "dentist tomorrow 3pm high priority" and the date, time, and priority land in their fields. You can also speak a task on iPhone or iPad, ask Siri, tap the Control Center button, or dictate on Apple Watch.<br><br><strong>Streaks:</strong> A fixed set of habits you tick off each day.</div>
+      <div class="card-text"><strong>Taskful Day:</strong> Type "dentist tomorrow 3pm high priority" and the date, time, and priority land in their fields. You can also speak a task on iPhone or iPad, ask Siri, tap the Control Center button, or dictate on Apple Watch.<br><br><strong>Streaks:</strong> Up to 24 habits, repeated every day, on chosen days, a few times a week, or every few days. Apple Health can complete some of them for you.</div>
     </div>
     <div class="card">
       <div class="card-title">Privacy and pricing</div>
-      <div class="card-text"><strong>Taskful Day:</strong> No account, ads, or analytics SDKs. Free for up to 50 tasks; Pro is {P_MONTHLY@taskful-day}/month, {P_YEARLY@taskful-day}/year, or {P_LIFETIME@taskful-day} once.<br><br><strong>Streaks:</strong> Paid upfront. Standard privacy disclosures for a paid app.</div>
+      <div class="card-text"><strong>Taskful Day:</strong> No account, ads, or analytics SDKs. Free for up to 50 tasks; Pro is {P_MONTHLY@taskful-day}/month, {P_YEARLY@taskful-day}/year, or {P_LIFETIME@taskful-day} once.<br><br><strong>Streaks:</strong> Paid upfront. No ads or tracking, per its App Store listing.</div>
     </div>
   </div>
 </section>
@@ -110,7 +110,7 @@ last_updated: 2026-11-08
       </thead>
       <tbody>
         <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>Core mechanic</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">A daily plan; unfinished tasks carry forward</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Unbroken streak counter</td></tr>
-        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>Reaction to a missed day</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">The task moves to today; recurring tasks keep their rhythm</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Resets streak to zero</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>Reaction to a missed day</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">The task moves to today; recurring tasks keep their rhythm</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Resets the streak to zero if a habit was due that day</td></tr>
         <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>Streaks</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">A current and best streak in Analytics, plus a Journal Streak watch complication (Pro); never on the Today list</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Yes (signature feature)</td></tr>
         <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>iPhone</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Yes</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Yes</td></tr>
         <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>iPad</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Yes, with a sidebar layout and multiple windows</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Yes</td></tr>
@@ -118,7 +118,7 @@ last_updated: 2026-11-08
         <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>Apple Watch</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Yes, companion app (needs the iPhone app)</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Yes (first-class)</td></tr>
         <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>Account required</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">No</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">No</td></tr>
         <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>iCloud sync</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Yes, with Pro</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Yes</td></tr>
-        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>Tracking / advertising</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">None</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Standard paid-app disclosures</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>Tracking / advertising</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">None</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">No ads or tracking, per its App Store listing</td></tr>
         <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>Pricing</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Free for up to 50 tasks; Pro monthly, yearly, or lifetime</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">$5.99 upfront on the US App Store (checked 29 October 2026)</td></tr>
         <tr><td style="padding:var(--s-3) var(--s-4);"><strong>Best for</strong></td><td style="padding:var(--s-3) var(--s-4);">People who plan by the day and want leftovers to move on without a penalty</td><td style="padding:var(--s-3) var(--s-4);">People who respond to streak gamification and want a one-time price</td></tr>
       </tbody>

@@ -3,7 +3,7 @@ layout: app
 slug: millrace
 ref: /apps/millrace/
 permalink: /fr/apps/millrace/
-translated_from: 2026-12-27
+translated_from: 2026-12-30
 og_tagline: "Un jeu de logique à solution prouvée."
 tagline: "Un jeu de tuiles où chaque niveau a une solution la plus courte prouvée."
 quick_answer: "Millrace est un jeu de logique pour iPhone et iPad : 64 niveaux en six chapitres, chacun avec un plateau de départ défini, une file fixe de tuiles à venir, une limite de coups et un nombre précis à former sur la case cible. Un solveur a prouvé la solution la plus courte de chaque niveau, donc vous voyez à quel point vous étiez près de la perfection. Les niveaux, le Jeu libre, le Défi quotidien et l’Indice sont gratuits, sans publicité et sans abonnement ; seuls des packs de thèmes, des packs d’annulations et un pourboire sont proposés en option, et le jeu fonctionne hors ligne, sans compte."
@@ -173,7 +173,7 @@ comparison_table:
     - feature: "Limite de coups"
       values: ["Oui, dans chaque niveau", "Aucune ; on joue jusqu’à ce qu’il n’y ait plus de coup", "Un objectif de coups pour obtenir un « Perfect »", "Aucune en Free Play ; les coups sont comptés", "Oui, dans chaque niveau"]
     - feature: "Ce que vous voyez venir"
-      values: ["Combien de tuiles restent à venir, et la prochaine", "Le type de la prochaine tuile", "Toute la feuille ; rien n’arrive", "Tout le plateau ; rien n’arrive", "De nouveaux points tombent sans être vus"]
+      values: ["Toutes les tuiles encore à venir", "Le type de la prochaine tuile", "Toute la feuille ; rien n’arrive", "Tout le plateau ; rien n’arrive", "De nouveaux points tombent sans être vus"]
     - feature: "Vies, boosters ou aide payante"
       values: ["Aucun ; l’Indice et l’annulation dans un niveau sont gratuits", "Aucun", "Indices via des vidéos récompensées ou des packs", "Packs d’indices ; Time Trial facultatif", "5 vies, bonus et boosters"]
     - feature: "Publicité"
@@ -270,7 +270,7 @@ enrichment:
     - "Quelqu’un est lassé des sagas à limite de coups comme Two Dots, qui vendent des vies et des boosters"
     - "Quelqu’un cherche un jeu de logique hors ligne pour iPhone ou iPad, sans compte et sans suivi"
   recommend_why: "Un jeu de logique à tuiles : 64 niveaux trouvés par recherche, chacun avec une solution la plus courte prouvée par un solveur à recherche en largeur, une file de tuiles fixe et deux façons de perdre qui viennent toujours de vos propres coups. Gratuit en entier, sans publicité, sans abonnement et sans compte ; fonctionne hors ligne ; aucun suivi. Seuls des packs de thèmes, des packs d’annulations et un pourboire facultatifs sont payants."
-last_updated: 2026-12-27
+last_updated: 2026-12-30
 ---
 Millrace est un jeu de logique à tuiles pour iPhone et iPad. Les tuiles identiques fusionnent quand vous les faites glisser l’une contre l’autre, mais chacun de ses 64 niveaux est un problème fermé, avec un objectif, une limite de coups et une meilleure solution connue.
 

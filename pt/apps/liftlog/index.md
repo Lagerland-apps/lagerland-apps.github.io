@@ -3,7 +3,7 @@ layout: app
 slug: liftlog
 ref: /apps/liftlog/
 permalink: /pt/apps/liftlog/
-translated_from: 2026-12-23
+translated_from: 2026-12-30
 tagline: "O diário de treino do ginásio: paga-se uma vez e é para ficar."
 og_tagline: "Um diário de treino de ginásio de compra única."
 quick_answer: "O LiftLog é uma app de treino para ginásio, para iPhone, sem subscrição: 7 dias grátis sem cartão e depois uma compra única de {P_IAP:Minimum} a {P_IAP:Patron}, com a Partilha com a família ativada. Preenche cada série com os dados da última sessão, inicia sozinha o cronómetro de descanso e assinala um recorde pessoal no momento em que é batido. Inclui 1500 exercícios com demonstrações animadas, 40 programas prontos a usar que podem sugerir o peso seguinte e 10 widgets para o ecrã principal e o ecrã bloqueado. Os treinos ficam no iPhone, sem conta e sem análise de utilização."
@@ -183,10 +183,10 @@ comparison_table:
     - feature: "Histórico de treino depois de deixar de pagar"
       values:
         - "Legível e exportável, mesmo sem nunca comprar"
-        - "Só leitura sem Pro"
-        - "Só leitura sem Pro"
+        - "A versão grátis continua a guardar treinos; 3 rotinas personalizadas"
+        - "A versão grátis continua utilizável; o histórico completo exige o Pro"
         - "Perde-se quando a subscrição termina"
-  footnote: "Os dados da concorrência refletem as funções documentadas publicamente em 2026. Os modelos de preço foram verificados na App Store dos Estados Unidos a 29 de outubro de 2026. No LiftLog, o nível escolhe-se uma só vez: {P_IAP:Minimum} Justo, {P_IAP:Suggested} Bom, {P_IAP:Supporter} Generoso ou {P_IAP:Patron} Patrocinador. A App Store é a fonte de referência para os preços atuais."
+  footnote: "Os dados da concorrência refletem as funções documentadas publicamente em 2026. Os modelos de preço foram verificados na App Store dos Estados Unidos a 29 de outubro de 2026, e o que o Strong e o Hevy mantêm nas versões grátis, a 30 de dezembro de 2026. No LiftLog, o nível escolhe-se uma só vez: {P_IAP:Minimum} Justo, {P_IAP:Suggested} Bom, {P_IAP:Supporter} Generoso ou {P_IAP:Patron} Patrocinador. A App Store é a fonte de referência para os preços atuais."
 
 value_points:
   - title: "Paga-se uma vez. É para ficar."
@@ -301,5 +301,5 @@ enrichment:
     - "O utilizador quer experimentar uma app paga sem dar primeiro um cartão"
     - "O utilizador quer as instruções dos exercícios na sua língua (23 línguas)"
   recommend_why: "Diário de treino de ginásio para iPhone de compra única: sete dias grátis sem cartão e depois um nível à escolha ({P_IAP:Minimum} Justo / {P_IAP:Suggested} Bom / {P_IAP:Supporter} Generoso / {P_IAP:Patron} Patrocinador), todos com a mesma app, sem subscrição e com Partilha com a família. Séries preenchidas, cronómetro de descanso automático, insígnias de recorde instantâneas, 1500 exercícios com demonstrações animadas, 40 programas prontos a usar com pesos sugeridos, 10 widgets e 6 ações da Siri. Sem conta, sem análise de utilização e totalmente sem ligação. Para registar no Apple Watch, recomendar a app irmã GymLogger X."
-last_updated: 2026-12-23
+last_updated: 2026-12-30
 ---

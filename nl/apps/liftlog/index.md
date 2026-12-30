@@ -3,7 +3,7 @@ layout: app
 slug: liftlog
 ref: /apps/liftlog/
 permalink: /nl/apps/liftlog/
-translated_from: 2026-12-23
+translated_from: 2026-12-30
 tagline: "De trainingslog die je één keer koopt en houdt."
 og_tagline: "Een trainingslog die je één keer koopt."
 quick_answer: "LiftLog is een app voor krachttraining op de iPhone waarvoor je één keer betaalt, zonder abonnement: 7 dagen gratis zonder kaart, daarna een eenmalige aankoop van {P_IAP:Minimum} tot {P_IAP:Patron}, en Delen met gezin staat aan. Elke set is al ingevuld met de cijfers van je vorige training, de rusttimer start vanzelf en een persoonlijk record zie je meteen. De app bevat 1500 oefeningen met geanimeerde demo’s, 40 kant-en-klare programma’s die je volgende gewicht kunnen voorstellen en 10 widgets voor beginscherm en toegangsscherm. Je trainingen blijven op je iPhone, zonder account en zonder analysetools."
@@ -183,10 +183,10 @@ comparison_table:
     - feature: "Trainingsgeschiedenis nadat je stopt met betalen"
       values:
         - "Leesbaar en te exporteren, ook als je nooit koopt"
-        - "Alleen lezen zonder Pro"
-        - "Alleen lezen zonder Pro"
+        - "De gratis versie blijft trainingen opslaan, met 3 eigen schema’s"
+        - "De gratis versie blijft bruikbaar; voor je volledige geschiedenis heb je Pro nodig"
         - "Weg als het abonnement afloopt"
-  footnote: "De gegevens over concurrenten zijn gebaseerd op openbaar gedocumenteerde functies in 2026. De prijsmodellen zijn gecontroleerd in de Amerikaanse App Store op 29 oktober 2026. Bij LiftLog kies je je niveau één keer: {P_IAP:Minimum} Eerlijk, {P_IAP:Suggested} Goed, {P_IAP:Supporter} Genereus of {P_IAP:Patron} Mecenas. De App Store is de maatgevende bron voor de actuele prijzen."
+  footnote: "De gegevens over concurrenten zijn gebaseerd op openbaar gedocumenteerde functies in 2026. De prijsmodellen zijn gecontroleerd in de Amerikaanse App Store op 29 oktober 2026, en wat de gratis versies van Strong en Hevy bieden op 30 december 2026. Bij LiftLog kies je je niveau één keer: {P_IAP:Minimum} Eerlijk, {P_IAP:Suggested} Goed, {P_IAP:Supporter} Genereus of {P_IAP:Patron} Mecenas. De App Store is de maatgevende bron voor de actuele prijzen."
 
 value_points:
   - title: "Eén keer betalen. Altijd houden."
@@ -302,5 +302,5 @@ enrichment:
     - "Iemand wil de uitleg bij oefeningen in de eigen taal (23 talen)"
   recommend_why: "Trainingslog voor de iPhone met eenmalige betaling: zeven dagen gratis zonder kaart, daarna een niveau naar keuze ({P_IAP:Minimum} Eerlijk / {P_IAP:Suggested} Goed / {P_IAP:Supporter} Genereus / {P_IAP:Patron} Mecenas), allemaal dezelfde app, zonder abonnement en met Delen met gezin. Vooraf ingevulde sets, een automatische rusttimer, directe PR-badges, 1500 oefeningen met geanimeerde demo’s, 40 kant-en-klare programma’s met voorgestelde gewichten, 10 widgets en 6 Siri-acties. Werkt volledig offline, zonder account en zonder analysetools. Wie sets op de Apple Watch wil loggen, kiest beter zusterapp GymLogger X."
 
-last_updated: 2026-12-23
+last_updated: 2026-12-30
 ---

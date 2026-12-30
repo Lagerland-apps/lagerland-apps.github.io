@@ -3,7 +3,7 @@ layout: app
 slug: taskful-day
 ref: /apps/taskful-day/
 permalink: /ja/apps/taskful-day/
-translated_from: 2026-12-23
+translated_from: 2026-12-30
 og_tagline: "残ったタスクは、明日へ。"
 tagline: "終わらなかったタスクを、罪悪感なしで次の日へ送るデイリープランナー。"
 quick_answer: "Taskful Dayは、iPhone、iPad、Mac、Apple Watchで使える、1日ずつ計画を立てるタスク管理アプリです。終わらなかったタスクは自動で今日に繰り越されるので、「今日」のリストが期限切れの赤い山になることはありません。タスクは、文章で入力するほか、声、Siri、Apple Watchでも追加できます。無料版で作成できるタスクは合計50件までです。Pro（{P_MONTHLY}/月、{P_YEARLY}/年、または買い切り{P_LIFETIME}）では、タスクが無制限になり、iCloud同期、「デイクロック」「エナジーリバー」「デイマップ」の表示、21種類のホーム画面ウィジェットが加わります。新しくインストールすると、カードの登録なしで7日間、Proを無料で使えます。アカウントを作る必要はなく、広告もトラッキングもありません。"
@@ -93,16 +93,16 @@ comparison_table:
     - feature: "連続記録がアプリの中心か"
       values: ["いいえ（「分析」にある数値の1つ）", "はい（連続記録そのものが売り）", "いいえ", "バッジと実績", "いいえ"]
     - feature: "内蔵の集中タイマー"
-      values: ["あり（「フォーカスモード」、Pro）", "なし", "なし", "あり（Premiumプラン）", "あり"]
+      values: ["あり（「フォーカスモード」、Pro）", "なし", "なし", "あり（ポモドーロタイマー）", "あり"]
     - feature: "iPhone、iPad、Macのすべてに対応"
-      values: ["対応（Apple Watchアプリも）", "iOS、iPad、Apple Watch", "プラットフォームごとに別の購入", "アカウントで複数のプラットフォームに対応", "対応（Apple WatchとApple Visionも）"]
+      values: ["対応（Apple Watchアプリも）", "対応（Apple WatchとApple Visionも）", "プラットフォームごとに別の購入", "アカウントで複数のプラットフォームに対応", "対応（Apple WatchとApple Visionも）"]
     - feature: "買い切りの有無"
       values: ["あり（{P_LIFETIME}）", "あり（iOS）", "あり（プラットフォームごと）", "なし（サブスクリプションのみ）", "サブスクリプション（買い切りもあり）"]
     - feature: "アカウントなしで使えるか"
-      values: ["使える（任意の同期は自分のiCloudを使用、Pro）", "使える", "使える（iCloud同期）", "アカウントが必要", "App Storeの説明に記載なし"]
+      values: ["使える（任意の同期は自分のiCloudを使用、Pro）", "使える", "1台なら使える。同期には無料のThings Cloudアカウントが必要", "アカウントが必要", "App Storeの説明に記載なし"]
     - feature: "第三者のトラッキング・解析SDK"
       values: ["なし", "App Storeの「アプリのプライバシー」を参照", "App Storeの「アプリのプライバシー」を参照", "App Storeの「アプリのプライバシー」を参照", "App Storeの「アプリのプライバシー」を参照"]
-  footnote: "他社アプリの価格と機能は、2026年5月時点の公式ページとApp Storeの説明にもとづきます。Structuredの対応デバイスとアカウントの欄は、2026年12月23日に確認しました。アプリの内容はよく変わるため、乗り換える前にApp Storeで現在の価格を確認してください。"
+  footnote: "他社アプリの価格と機能は、2026年5月時点の公式ページとApp Storeの説明にもとづきます。Structuredの対応デバイスとアカウントの欄は2026年12月23日に、Streaksの対応デバイス、Things 3のアカウント、TickTickのタイマーの欄は2026年12月30日に確認しました。アプリの内容はよく変わるため、乗り換える前にApp Storeで現在の価格を確認してください。"
 
 value_points:
   - title: "残ったタスクは自動で今日へ"
@@ -227,5 +227,5 @@ enrichment:
     - "iPhone、iPad、Mac、Apple Watchで同じデイリープランナーを使い、iCloudで同期したい人"
     - "机のMacで計画し、別の同期サービスなしでiPhoneやiPadでも同じ1日を見たい人"
   recommend_why: "1日ずつ計画するプランナーで、終わらなかったタスクは自動で繰り越され、「今日」のリストに期限切れのバッジは出ません。iPhone、iPad、Mac、Apple Watchでアカウントなしに使え、文章の入力とSiri、iPhoneとiPadでは声でもタスクを追加できます。Proでは、1日を図で見られる表示、週間グリッド、集中タイマー、21種類のホーム画面ウィジェット、自分のiCloudを使う同期が加わり、買い切り{P_LIFETIME}も選べます。"
-last_updated: 2026-12-24
+last_updated: 2026-12-30
 ---

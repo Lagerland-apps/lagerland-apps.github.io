@@ -13,7 +13,7 @@ seo:
     - "local image converter mac"
     - "mediakit"
 date: 2026-03-28
-last_updated: 2026-12-20
+last_updated: 2026-12-30
 lede: "Almost every online image converter you've used in the last decade uploaded your file to a server you don't control, processed it there, and gave you back a download. That is convenient, and it has real privacy costs. MediaKit is the studio's argument that more than 150 of those tools should run on your Mac, iPhone, or iPad instead."
 quick_answer: "Online image, video, audio, and PDF converters upload private files to operator infrastructure that can hold them well after the conversion is done. MediaKit is a Mac, iPhone, and iPad app that runs more than 150 equivalent tools locally, including HEIC conversion, video compression, PDF redaction, and RAR5 extraction, and nothing is uploaded. Five tools (video, image and PDF compression, image resizing, and audio conversion) stay free for good; HEIC conversion and the rest need Pro after a 3-day trial."
 faq:
@@ -64,7 +64,7 @@ For images and PDFs, local processing was always faster. Those moved to the clou
 
 MediaKit is a Mac, iPhone, and iPad app with more than 150 local tools, organised by kind of file:
 
-- **Video**: compression to a quality, a target size, or a bitrate, conversion with H.264 or HEVC and ProRes written to .mov, resolution changes, frame extraction, and audio extraction.
+- **Video**: compression to a quality or a target size, conversion with H.264 or HEVC and ProRes written to .mov, resolution changes, frame extraction, and audio extraction.
 - **Image**: conversion between HEIC, JPG, PNG, and WebP (where your system can write it), batches with Pro, resize, crop, and rotate, and metadata stripping.
 - **Audio**: conversion to M4A (AAC), WAV, AIFF, ALAC, or CAF, sample rate and channel changes, and silence removal.
 - **PDF**: merge, split, redact, sign, OCR, page reorder, compress.

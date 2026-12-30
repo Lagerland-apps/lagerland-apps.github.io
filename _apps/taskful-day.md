@@ -131,16 +131,16 @@ comparison_table:
     - feature: "Streaks at the center of the app"
       values: ["No, a streak is one stat in Analytics", "Yes, streaks are the product", "No", "Badges and achievements", "No"]
     - feature: "Built-in focus timer"
-      values: ["Yes, Focus Mode (Pro)", "No", "No", "Yes, Premium tier", "Yes"]
+      values: ["Yes, Focus Mode (Pro)", "No", "No", "Yes, the Pomo Timer", "Yes"]
     - feature: "On iPhone, iPad, AND Mac"
-      values: ["Yes, plus an Apple Watch app", "iOS / iPad / Watch", "Separate purchase per platform", "Cross-platform via account", "Yes, plus Apple Watch and Apple Vision"]
+      values: ["Yes, plus an Apple Watch app", "Yes, plus Apple Watch and Apple Vision", "Separate purchase per platform", "Cross-platform via account", "Yes, plus Apple Watch and Apple Vision"]
     - feature: "One-time lifetime purchase option"
       values: ["{P_LIFETIME} lifetime", "One-time purchase (iOS)", "One-time purchase per platform", "Subscription only", "Subscription, one-time also available"]
     - feature: "No account required"
-      values: ["Yes, optional sync through your own iCloud (Pro)", "Yes", "Yes, iCloud sync", "Account required", "Not stated in its listing"]
+      values: ["Yes, optional sync through your own iCloud (Pro)", "Yes", "Yes on one device; sync needs a free Things Cloud account", "Account required", "Not stated in its listing"]
     - feature: "Third-party tracking or analytics SDKs"
       values: ["None", "See its App Store privacy label", "See its App Store privacy label", "See its App Store privacy label", "See its App Store privacy label"]
-  footnote: "Competitor pricing and features reflect each app's public landing page and App Store description on 2026-05; the Structured device and account cells were checked on 2026-12-23. Apps change often, so check current pricing on the App Store before switching."
+  footnote: "Competitor pricing and features reflect each app's public landing page and App Store description on 2026-05; the Structured device and account cells were checked on 2026-12-23, and the Streaks device, Things 3 account, and TickTick timer cells on 2026-12-30. Apps change often, so check current pricing on the App Store before switching."
 
 value_points:
   - title: "Leftovers move on by themselves"
@@ -270,6 +270,6 @@ ratings:
   value: "5.0"
   count: 5
   last_synced: "2026-11-23"
-last_updated: 2026-12-23
+last_updated: 2026-12-30
 ---
 Taskful Day is a day planner for iPhone, iPad, Mac, and Apple Watch. You plan one day at a time, and whatever you don't finish moves to the next day on its own. Add tasks by typing a sentence, speaking, asking Siri, or using your watch. With Pro, see the day as a clock, a timeline, or a map, block out the week on a grid, and keep it on your Home Screen with 21 widgets. There's no account to create, and your tasks stay on your device or in your own iCloud.

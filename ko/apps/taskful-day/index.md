@@ -3,7 +3,7 @@ layout: app
 slug: taskful-day
 ref: /apps/taskful-day/
 permalink: /ko/apps/taskful-day/
-translated_from: 2026-12-23
+translated_from: 2026-12-30
 og_tagline: "못 끝낸 일은 내일로"
 tagline: "못 끝낸 일은 자책 없이 다음 날로 넘기는 하루 플래너."
 quick_answer: "Taskful Day 앱은 iPhone, iPad, Mac, Apple Watch에서 쓰는 투두리스트 앱이자 하루 플래너예요. 못 끝낸 할 일은 알아서 오늘로 넘어오니 ‘오늘’ 목록에 빨간 기한 초과 항목이 쌓이지 않아요. 할 일은 문장으로 적거나, 말하거나, Siri에게 부탁하거나, 워치에서 추가해요. 무료 버전에서는 할 일을 모두 합해 50개까지 만들 수 있어요. Pro(월 {P_MONTHLY}, 연 {P_YEARLY}, 평생 이용권 {P_LIFETIME})에서는 할 일을 제한 없이 만들고, iCloud 동기화와 ‘하루 시계’, ‘에너지 리버’, ‘데이 맵’ 화면, 홈 화면 위젯 21개를 써요. 앱을 새로 설치하면 카드 등록 없이 Pro가 7일 동안 무료예요. 계정을 만들 필요가 없고, 광고와 추적도 없어요."
@@ -100,10 +100,10 @@ comparison_table:
     - feature: "한 번 결제하는 평생 이용권"
       values: ["평생 이용권 {P_LIFETIME}", "1회 결제(iOS)", "플랫폼별 1회 결제", "구독만 가능", "구독, 1회 결제도 가능"]
     - feature: "계정 불필요"
-      values: ["예, 내 iCloud 동기화는 선택 사항(Pro)", "예", "자체 서비스 Things Cloud로 동기화", "계정 필요", "스토어 설명에 명시 없음"]
+      values: ["예, 내 iCloud 동기화는 선택 사항(Pro)", "예", "기기 한 대에서는 예, 동기화에는 무료 Things Cloud 계정 필요", "계정 필요", "스토어 설명에 명시 없음"]
     - feature: "제3자 추적·분석 SDK"
       values: ["없음", "App Store의 ‘앱이 수집하는 개인정보’ 참고", "App Store의 ‘앱이 수집하는 개인정보’ 참고", "App Store의 ‘앱이 수집하는 개인정보’ 참고", "App Store의 ‘앱이 수집하는 개인정보’ 참고"]
-  footnote: "다른 앱의 가격과 기능은 2026년 5월 각 앱의 공개 소개 페이지와 App Store 설명 기준이에요. Structured 앱의 기기와 계정 항목은 2026년 12월 23일에 확인했어요. 앱은 자주 바뀌니 갈아타기 전에 App Store에서 현재 가격을 확인하세요."
+  footnote: "다른 앱의 가격과 기능은 2026년 5월 각 앱의 공개 소개 페이지와 App Store 설명 기준이에요. Structured 앱의 기기와 계정 항목은 2026년 12월 23일에, Streaks의 기기, Things 3의 계정, TickTick의 타이머 항목은 2026년 12월 30일에 확인했어요. 앱은 자주 바뀌니 갈아타기 전에 App Store에서 현재 가격을 확인하세요."
 
 value_points:
   - title: "저절로 넘어가는 남은 일"

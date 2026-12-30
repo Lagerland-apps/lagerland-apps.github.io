@@ -199,7 +199,7 @@ comparison_table:
     - feature: "Move limit"
       values: ["Yes, on every level", "None; play until no move is left", "A move target for a 'Perfect'", "None in Free Play; moves are counted", "Yes, on every level"]
     - feature: "What you can see coming"
-      values: ["How many tiles are still to arrive, and the next one", "The kind of tile that comes next", "The whole sheet; nothing arrives", "The whole board; nothing arrives", "New dots drop in unseen"]
+      values: ["Every tile still to arrive", "The kind of tile that comes next", "The whole sheet; nothing arrives", "The whole board; nothing arrives", "New dots drop in unseen"]
     - feature: "Lives, boosters or paid help"
       values: ["None; Hint and puzzle undo are free", "None", "Hints from reward videos or packs", "Hint packs; optional Time Trial", "5 lives, power-ups and boosters"]
     - feature: "Ads"
@@ -291,7 +291,7 @@ release:
 
 show_body: true
 about_heading: "What Millrace is: a tile puzzle with a proven answer"
-last_updated: 2026-12-27
+last_updated: 2026-12-30
 ---
 
 Millrace is a tile logic puzzle for iPhone and iPad. Equal tiles merge when you slide them together, but each of its 64 levels is a closed problem with a goal, a move limit, and a known best solution.

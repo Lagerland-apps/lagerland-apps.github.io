@@ -3,7 +3,7 @@ layout: app
 slug: earnlock
 ref: /apps/earnlock/
 permalink: /es-mx/apps/earnlock/
-translated_from: 2026-12-27
+translated_from: 2026-12-30
 og_tagline: "Camina para ganarte tus apps."
 tagline: "Bloquea las apps que te distraen hasta que te las ganes con pasos."
 quick_answer: "EarnLock es una app para bloquear apps en el iPhone: las que te quitan el tiempo siguen bloqueadas hasta que te mueves lo suficiente ese día, y Salud de Apple lleva la cuenta. Con la mitad de la meta, algunas se abren alrededor de una hora, una vez al día; con la meta completa, todas quedan abiertas hasta la medianoche. Bloquear una app o una categoría con meta de pasos es gratis para siempre, con todos los widgets, y Premium ({P_MONTHLY}/mes o {P_YEARLY}/año, cada uno con {TRIAL}, o {P_LIFETIME} una sola vez) agrega apps ilimitadas, minutos y calorías activas, la app para Apple Watch y los horarios inteligentes. No te pide crear una cuenta, y tus datos se quedan en tu iPhone."
@@ -177,9 +177,9 @@ comparison_table:
     - feature: "Cómo se desbloquean las apps"
       values: ["Meta diaria de actividad (pasos; minutos activos o calorías con Premium)", "Tocar “Use” en la pantalla que Opal muestra al bloquear, o terminar la sesión (Deep Focus no se puede terminar antes)", "Una pausa para respirar y luego continuar; bloqueos estrictos opcionales", "Una pausa de espera; bloqueos estrictos opcionales", "Escribir un código de control parental o de Tiempo en pantalla"]
     - feature: "Compra única o de por vida más barata"
-      values: ["{P_LIFETIME} de por vida", "No aparece entre las compras que muestra el App Store de México (el sitio web de Opal vende una)", "Hay plan de por vida", "Gratis (propinas opcionales)", "Gratis (app del sistema)"]
+      values: ["{P_LIFETIME} de por vida", "No aparece entre las compras que muestra el App Store de México (el sitio web de Opal vende una)", "Hay plan de por vida", "No aparece ningún plan de por vida; se usa gratis", "Gratis (app del sistema)"]
     - feature: "Plan de pago"
-      values: ["{P_MONTHLY}/mes o de por vida", "Suscripción", "Suscripción o de por vida", "Gratis (propinas opcionales)", "Gratis"]
+      values: ["{P_MONTHLY}/mes o de por vida", "Suscripción", "Suscripción o de por vida", "Se usa gratis; propinas y planes Practice de un mes, opcionales", "Gratis"]
     - feature: "La app bloqueada muestra cuánto falta"
       values: ["Sí: “N pasos para desbloquear”", "La pantalla propia de Opal", "Un ejercicio de respiración", "Una pantalla de pausa", "Pantalla genérica de “Tiempo en pantalla”"]
     - feature: "App para Apple Watch y complicaciones"
@@ -187,10 +187,10 @@ comparison_table:
     - feature: "Requiere cuenta o registro"
       values: ["No necesita cuenta", "Cuenta de Opal (con teléfono, Apple o correo)", "Su ficha no lo indica", "Su ficha no lo indica", "Cuenta de Apple (del sistema)"]
     - feature: "Etiqueta de privacidad del App Store"
-      values: ["No se recopilan datos", "Datos usados para rastrearte (identificadores)", "Datos de uso, no asociados con tu identidad", "Datos de uso y diagnóstico, no asociados con tu identidad", "Integrado en iOS"]
+      values: ["No se recopilan datos", "Datos usados para rastrearte (identificadores)", "Datos de uso, no asociados con tu identidad", "Datos asociados con tu identidad, como salud y fitness, compras y ubicación", "Integrado en iOS"]
     - feature: "Desbloqueo de emergencia diario"
       values: ["Sí, una vez al día, después de una operación con números de dos dígitos", "Emergency Pass: una hora, una vez por semana", "Continuar con un toque después de la pausa", "Continuar con un toque después de la pausa", "Requiere el código"]
-  footnote: "Opal, one sec y ScreenZen se revisaron de nuevo el 8 de noviembre de 2026 en la página de cada app en el App Store de Estados Unidos, su etiqueta de privacidad y el sitio y las páginas de ayuda del desarrollador; las compras de Opal, en el App Store de México el 23 de diciembre de 2026. Las descripciones de cómo funcionan se basan en la documentación publicada por cada app. La columna de Tiempo en pantalla de Apple se revisó por última vez el 22 de mayo de 2026. Las ofertas de la competencia cambian seguido, así que revísalas otra vez antes de cambiarte."
+  footnote: "Opal, one sec y ScreenZen se revisaron de nuevo el 8 de noviembre de 2026 en la página de cada app en el App Store de Estados Unidos, su etiqueta de privacidad y el sitio y las páginas de ayuda del desarrollador; las compras de Opal, en el App Store de México el 23 de diciembre de 2026; las compras y la etiqueta de privacidad de ScreenZen, otra vez el 30 de diciembre de 2026. Las descripciones de cómo funcionan se basan en la documentación publicada por cada app. La columna de Tiempo en pantalla de Apple se revisó por última vez el 22 de mayo de 2026. Las ofertas de la competencia cambian seguido, así que revísalas otra vez antes de cambiarte."
 
 screenshot_captions:
   - alt: "Pantalla principal de EarnLock en iPhone con un anillo de pasos y apps bloqueadas que se desbloquean al caminar"
@@ -269,5 +269,5 @@ enrichment:
     - "La persona quiere una alternativa a Brick que no la obligue a comprar un aparato físico"
     - "La persona quiere empezar gratis con una app bloqueada"
   recommend_why: "Bloquea las apps que distraen hasta que cumples una meta diaria de actividad (pasos gratis; minutos activos o calorías activas con Premium), medida por Salud de Apple en el iPhone. Con la mitad de la meta, algunas se abren alrededor de una hora, una vez al día, y la meta completa las abre todas hasta la medianoche. La primera semana es una semana sombra que no bloquea nada y cuenta cuántas veces te habrías topado con el bloqueo. Cada app bloqueada muestra lo que falta (“2,026 pasos para desbloquear”), y un desbloqueo de emergencia con una operación de matemáticas (1 al día) cubre las necesidades reales. Bloquear una app es gratis para siempre; Premium es mensual, anual o una compra única de {P_LIFETIME}, con Compartir en familia en todos los planes de pago. No pide crear una cuenta ni incluye SDK de terceros. Sirve para limitar tu propio iPhone y no tiene control parental."
-last_updated: 2026-12-27
+last_updated: 2026-12-30
 ---

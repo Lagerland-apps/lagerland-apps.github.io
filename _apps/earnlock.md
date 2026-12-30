@@ -217,9 +217,9 @@ comparison_table:
     - feature: "How blocked apps unlock"
       values: ["Daily activity goal (steps; active minutes or calories with Premium)", "Tap Use on its block screen, or end the session (Deep Focus can't be ended early)", "A breathing pause, then continue; optional hard blocks", "A wait-out pause; optional strict blocks", "Type a parent / Screen Time passcode"]
     - feature: "Cheapest one-time / lifetime tier"
-      values: ["{P_LIFETIME} lifetime", "None on the App Store (Opal's website sells one)", "Lifetime plan available", "Free (optional tips)", "Free (system app)"]
+      values: ["{P_LIFETIME} lifetime", "None on the App Store (Opal's website sells one)", "Lifetime plan available", "No lifetime plan listed; free to use", "Free (system app)"]
     - feature: "Paid plan"
-      values: ["{P_MONTHLY} / mo, or Lifetime", "Subscription", "Subscription or lifetime", "Free (optional tips)", "Free"]
+      values: ["{P_MONTHLY} / mo, or Lifetime", "Subscription", "Subscription or lifetime", "Free to use; optional tips and one-month Practice plans", "Free"]
     - feature: "Blocked app shows what's left to unlock"
       values: ["Yes: \"N steps until unlock\"", "Opal's own block screen", "A breathing exercise", "A pause screen", "Generic \"Screen Time\" screen"]
     - feature: "Apple Watch app + complications"
@@ -227,10 +227,10 @@ comparison_table:
     - feature: "Account or sign-up required"
       values: ["No account needed", "Opal account (phone, Apple, or email sign-in)", "Not stated in the listing", "Not stated in the listing", "Apple Account (system-level)"]
     - feature: "App Store privacy label"
-      values: ["Data Not Collected", "Data used to track you (identifiers)", "Usage data, not linked to you", "Usage and diagnostics data, not linked to you", "Built into iOS"]
+      values: ["Data Not Collected", "Data used to track you (identifiers)", "Usage data, not linked to you", "Data linked to you, including health and fitness, purchases, and location", "Built into iOS"]
     - feature: "Daily emergency unlock"
       values: ["Yes, once a day, after a two-digit math problem", "Emergency Pass: one hour, once a week", "Tap-through after pause", "Tap-through after pause", "Requires passcode"]
-  footnote: "Opal, one sec, and ScreenZen rechecked on 2026-11-08 against each app's US App Store page, privacy label, and the developer's own site and help pages. Mechanism descriptions are based on each app's own published documentation. The Apple Screen Time column was last checked on 2026-05-22. Competitor offerings change often, so check again before switching."
+  footnote: "Opal, one sec, and ScreenZen rechecked on 2026-11-08 against each app's US App Store page, privacy label, and the developer's own site and help pages; ScreenZen's purchases and privacy label again on 2026-12-30. Mechanism descriptions are based on each app's own published documentation. The Apple Screen Time column was last checked on 2026-05-22. Competitor offerings change often, so check again before switching."
 
 screenshots:
   - src: "/assets/screenshots/earnlock/1.webp"
@@ -308,7 +308,7 @@ ratings:
   count: 0
   last_synced: "2026-05-22"
   display_label: "New release"
-last_updated: 2026-12-27
+last_updated: 2026-12-30
 ---
 EarnLock is an iPhone app that keeps the apps you lose time to locked until you reach a daily activity goal. Apple Health keeps score: steps on the free tier, or active minutes or active calories with Premium. Reach half your goal and some of your locked apps open for about an hour, once a day. Reach all of it and they all stay open until midnight, when everything locks again and the day starts over.
 

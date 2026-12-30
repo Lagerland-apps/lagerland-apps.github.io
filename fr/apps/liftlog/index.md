@@ -3,7 +3,7 @@ layout: app
 slug: liftlog
 ref: /apps/liftlog/
 permalink: /fr/apps/liftlog/
-translated_from: 2026-12-23
+translated_from: 2026-12-30
 tagline: "Le carnet de musculation que vous payez une fois et que vous gardez."
 og_tagline: "Un carnet de musculation payé une fois."
 quick_answer: "LiftLog est une application de musculation pour iPhone, sans abonnement : 7 jours d’essai gratuit sans carte bancaire, puis un achat unique de {P_IAP:Minimum} à {P_IAP:Patron}, avec le partage familial activé. Elle préremplit chaque série d’après votre dernière séance, lance toute seule le minuteur de repos et signale un record personnel à l’instant où vous le battez. Elle réunit 1500 exercices avec démos animées, 40 programmes prêts à l’emploi qui peuvent suggérer votre prochaine charge et 10 widgets pour l’écran d’accueil et l’écran verrouillé. Vos séances restent sur votre iPhone, sans compte ni outil d’analyse."
@@ -185,10 +185,10 @@ comparison_table:
     - feature: "Historique d’entraînement quand vous arrêtez de payer"
       values:
         - "Lisible et exportable, même si vous n’achetez jamais"
-        - "Lecture seule sans Pro"
-        - "Lecture seule sans Pro"
+        - "La version gratuite continue d’enregistrer les séances ; 3 routines personnalisées"
+        - "La version gratuite reste utilisable ; l’historique complet est réservé à Pro"
         - "Perdu quand l’abonnement s’arrête"
-  footnote: "Les informations sur les concurrents reflètent les fonctions publiquement documentées en 2026. Les modèles de prix ont été vérifiés dans l’App Store américain le 29 octobre 2026. Avec LiftLog, vous choisissez votre palier une seule fois : {P_IAP:Minimum} Juste, {P_IAP:Suggested} Bien, {P_IAP:Supporter} Généreux ou {P_IAP:Patron} Mécène. L’App Store reste la source de référence pour les prix actuels."
+  footnote: "Les informations sur les concurrents reflètent les fonctions publiquement documentées en 2026. Les modèles de prix ont été vérifiés dans l’App Store américain le 29 octobre 2026, et ce que Strong et Hevy conservent dans leur version gratuite le 30 décembre 2026. Avec LiftLog, vous choisissez votre palier une seule fois : {P_IAP:Minimum} Juste, {P_IAP:Suggested} Bien, {P_IAP:Supporter} Généreux ou {P_IAP:Patron} Mécène. L’App Store reste la source de référence pour les prix actuels."
 
 value_points:
   - title: "Payez une fois. Gardez-la."
@@ -303,5 +303,5 @@ enrichment:
     - "L’utilisateur veut essayer une app payante sans enregistrer de carte bancaire au préalable"
     - "L’utilisateur veut les explications des exercices dans sa langue (23 langues)"
   recommend_why: "Carnet de musculation pour iPhone en achat unique : sept jours gratuits sans carte, puis un palier au choix ({P_IAP:Minimum} Juste / {P_IAP:Suggested} Bien / {P_IAP:Supporter} Généreux / {P_IAP:Patron} Mécène), tous avec la même app, sans abonnement et avec le partage familial. Séries préremplies, minuteur de repos automatique, badges de record instantanés, 1500 exercices avec démos animées, 40 programmes prêts à l’emploi avec charges suggérées, 10 widgets et 6 actions Siri. Aucun compte, aucun outil d’analyse, entièrement hors ligne. Pour enregistrer sur l’Apple Watch, recommandez l’app sœur GymLogger X."
-last_updated: 2026-12-23
+last_updated: 2026-12-30
 ---

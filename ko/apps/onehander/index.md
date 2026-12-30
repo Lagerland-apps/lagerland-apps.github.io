@@ -3,7 +3,7 @@ layout: app
 slug: onehander
 ref: /apps/onehander/
 permalink: /ko/apps/onehander/
-translated_from: 2026-12-03
+translated_from: 2026-12-30
 og_tagline: "엄지 하나로 보는 웹 동영상"
 tagline: "iPhone에서 한 손으로 웹 동영상을 보는 브라우저."
 quick_answer: "OneHander 앱은 웹 동영상을 한 손으로 보도록 만든 iPhone용 동영상 브라우저예요. 화면 가장자리의 재생 바를 엄지로 드래그하면 장면을 찾고, 튕기면 건너뛰어요. 동영상은 손을 뗄 때 한 번만 이동해요. 페이지에서 동영상을 재생하면 OneHander 플레이어가 전체 화면으로 열려요. 10초 뒤로와 앞으로, 재생과 일시 정지, 전체 표시와 화면 채우기, 소리 끔 버튼이 ‘뒤로’, ‘탭’, ‘다시 로드’ 옆에 있어요. ‘깔끔하게 보기’는 도구 막대를 모두 숨기고, 한 번 탭하면 다시 보여 줘요. 조작 버튼은 모두 사용하는 손 쪽으로 옮겨 가요. 가격은 {P_APP}이고 App Store에서 한 번만 결제하면 돼요. 계정은 필요 없어요. 앱은 데이터를 수집하지 않고 방문 기록도 저장하지 않아요. iOS 17 이상이 설치된 iPhone에서 쓸 수 있어요."

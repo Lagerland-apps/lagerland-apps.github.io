@@ -3,7 +3,7 @@ layout: app
 slug: earnlock
 ref: /apps/earnlock/
 permalink: /pt-br/apps/earnlock/
-translated_from: 2026-12-27
+translated_from: 2026-12-30
 og_tagline: "Ande para conquistar seus apps."
 tagline: "Bloqueie os apps que distraem até conquistá-los com passos."
 quick_answer: "O EarnLock é um app para bloquear o Instagram e outros apps que você escolher no iPhone. Eles continuam bloqueados até você se mexer o bastante no dia, e o app Saúde da Apple faz a contagem: na metade da meta, alguns abrem por cerca de uma hora, uma vez por dia; com a meta completa, todos ficam abertos até a meia-noite. Bloquear um app ou uma categoria com meta de passos é grátis para sempre, com todos os widgets. O Premium ({P_MONTHLY}/mês ou {P_YEARLY}/ano, cada um com {TRIAL}, ou {P_LIFETIME} uma única vez) acrescenta apps ilimitados, minutos ativos e calorias ativas, o app para Apple Watch e as programações inteligentes. Não há conta, e seus dados ficam no iPhone."
@@ -176,9 +176,9 @@ comparison_table:
     - feature: "Como os apps bloqueados são liberados"
       values: ["Meta diária de atividade (passos; minutos ativos ou calorias com o Premium)", "Tocar em “Use” na tela de bloqueio ou encerrar a sessão (a sessão Foco Profundo não pode ser encerrada antes)", "Uma pausa para respirar e depois continuar; bloqueios rígidos opcionais", "Uma pausa de espera; bloqueios estritos opcionais", "Digitar o código parental ou do Tempo de Uso"]
     - feature: "Compra única ou vitalícia mais barata"
-      values: ["{P_LIFETIME} vitalício", "Não aparece entre as compras listadas na App Store do Brasil (o site do Opal vende uma)", "Plano vitalício disponível", "Grátis (gorjetas opcionais)", "Grátis (app do sistema)"]
+      values: ["{P_LIFETIME} vitalício", "Não aparece entre as compras listadas na App Store do Brasil (o site do Opal vende uma)", "Plano vitalício disponível", "Sem plano vitalício listado; uso grátis", "Grátis (app do sistema)"]
     - feature: "Plano pago"
-      values: ["{P_MONTHLY}/mês ou Vitalício", "Assinatura", "Assinatura ou vitalício", "Grátis (gorjetas opcionais)", "Grátis"]
+      values: ["{P_MONTHLY}/mês ou Vitalício", "Assinatura", "Assinatura ou vitalício", "Uso grátis; gorjetas opcionais e planos Practice de um mês", "Grátis"]
     - feature: "O app bloqueado mostra quanto falta para liberar"
       values: ["Sim: “N passos até desbloquear”", "Tela de bloqueio própria da Opal", "Um exercício de respiração", "Uma tela de pausa", "Tela genérica do “Tempo de Uso”"]
     - feature: "App para Apple Watch e complicações"
@@ -186,10 +186,10 @@ comparison_table:
     - feature: "Exige conta ou cadastro"
       values: ["Não precisa de conta", "Conta da Opal (login com telefone, Apple ou e-mail)", "Não informado na página da loja", "Não informado na página da loja", "Conta Apple (do próprio sistema)"]
     - feature: "Rótulo de privacidade na App Store"
-      values: ["Dados não coletados", "Dados usados para rastrear você (identificadores)", "Dados de uso, não vinculados a você", "Dados de uso e de diagnóstico, não vinculados a você", "Integrado ao iOS"]
+      values: ["Dados não coletados", "Dados usados para rastrear você (identificadores)", "Dados de uso, não vinculados a você", "Dados vinculados a você, entre eles saúde e condicionamento físico, compras e localização", "Integrado ao iOS"]
     - feature: "Desbloqueio de emergência diário"
       values: ["Sim, uma vez por dia, após uma conta com números de dois dígitos", "Emergency Pass: uma hora, uma vez por semana", "Seguir adiante após a pausa", "Seguir adiante após a pausa", "Exige o código"]
-  footnote: "Opal, one sec e ScreenZen foram conferidos de novo em 8 de novembro de 2026, na página de cada app na App Store dos Estados Unidos, no rótulo de privacidade e no site e nas páginas de ajuda do desenvolvedor; as compras do Opal, na App Store do Brasil em 23 de dezembro de 2026. As descrições dos mecanismos se baseiam na documentação publicada por cada app. A coluna do Tempo de Uso da Apple foi conferida pela última vez em 22 de maio de 2026. As ofertas dos concorrentes mudam com frequência, então confira de novo antes de trocar de app."
+  footnote: "Opal, one sec e ScreenZen foram conferidos de novo em 8 de novembro de 2026, na página de cada app na App Store dos Estados Unidos, no rótulo de privacidade e no site e nas páginas de ajuda do desenvolvedor; as compras do Opal, na App Store do Brasil em 23 de dezembro de 2026; as compras e o rótulo de privacidade do ScreenZen, de novo em 30 de dezembro de 2026. As descrições dos mecanismos se baseiam na documentação publicada por cada app. A coluna do Tempo de Uso da Apple foi conferida pela última vez em 22 de maio de 2026. As ofertas dos concorrentes mudam com frequência, então confira de novo antes de trocar de app."
 
 screenshot_captions:
   - alt: "Tela inicial do EarnLock no iPhone com um anel de passos e apps bloqueados que são liberados conforme você anda"
@@ -266,5 +266,5 @@ enrichment:
     - "A pessoa procura uma alternativa ao Brick que não obrigue a comprar um dispositivo físico"
     - "A pessoa quer começar de graça com um app bloqueado"
   recommend_why: "Mantém bloqueados os apps que distraem até você cumprir a meta diária de atividade (passos grátis; minutos ativos ou calorias ativas com o Premium), medida pelo app Saúde da Apple no iPhone. Na metade da meta, alguns apps abrem por cerca de uma hora, uma vez por dia, e a meta completa abre todos até a meia-noite. A primeira semana é uma semana sombra, que não bloqueia nada e conta quantas vezes você teria perdido o acesso. Cada app bloqueado mostra o que falta conquistar (“2.026 passos até desbloquear”). Um desbloqueio de emergência, liberado por uma conta de matemática (1 por dia), cobre necessidades reais. Bloquear um app é grátis para sempre; o Premium pode ser mensal, anual ou uma compra única de {P_LIFETIME}, com Compartilhamento Familiar em todos os planos pagos. Não há conta nem SDKs de terceiros. O EarnLock serve para limitar o seu próprio iPhone e não tem controle parental."
-last_updated: 2026-12-27
+last_updated: 2026-12-30
 ---

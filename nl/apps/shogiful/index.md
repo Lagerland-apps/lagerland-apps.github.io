@@ -3,7 +3,7 @@ layout: app
 slug: shogiful
 ref: /apps/shogiful/
 permalink: /nl/apps/shogiful/
-translated_from: 2026-12-27
+translated_from: 2026-12-30
 og_tagline: "Speel shogi, snap waarom je verliest."
 tagline: "Speel shogi, ontdek waarom je verloor en train daarop."
 quick_answer: "Shogiful is een shogi-app (Japans schaken) voor iPhone, iPad en Mac waarin je speelt, je partijen terugkijkt en traint, allemaal op één plek. Je speelt tegen 40 engine-tegenstanders met kanji-stukken, kanji met bewegingspijlen of stukken in schaakstijl zonder enige kanji. Daarna controleert YaneuraOu elke zet op je apparaat en legt elke fout uit. Je training richt zich op de zwaktes die de app vindt, met 501 tsume-problemen, 99 inzetoefeningen en 80 lessen. De app is gratis met dagelijkse limieten (2 analyses, 3 puzzels en 2 coachhints per dag). Premium kost {P_MONTHLY}/maand of {P_YEARLY}/jaar, allebei met een {TRIAL}, of {P_LIFETIME} eenmalig. Je hebt geen account nodig, en de app heeft geen reclame of tracking."
@@ -188,7 +188,7 @@ comparison_table:
     - feature: "Fouten in gewone taal uitgelegd"
       values: ["Ja, een kaart per fout in 12 shogi-foutsoorten", "Geen geschreven uitleg; betaalde quizzen over je slechte zetten", "Nee, foutlabels en een evaluatiegrafiek", "Nee", "Nee"]
     - feature: "Training op jouw fouten"
-      values: ["Ja, dagplan afgestemd op je grootste zwakte, met gespreide herhaling", "Betaalde uitbreiding (Kishin Learning-quizzen)", "Bibliotheek met puzzels, niet gehaald uit je partijen", "Nee", "Mat- en tesuji-puzzels, niet gehaald uit je partijen"]
+      values: ["Ja, dagplan afgestemd op je grootste zwakte, met gespreide herhaling", "Betaald (Kishin Quiz, onderdeel van Super Premium)", "Bibliotheek met puzzels, niet gehaald uit je partijen", "Nee", "Mat- en tesuji-puzzels, niet gehaald uit je partijen"]
     - feature: "Tsume-shogi-puzzels"
       values: ["Ja, 501 problemen van mat in 1 zet tot mat in 9 zetten", "Ja, in aparte functies", "Ja, aparte puzzelsectie", "Beperkt", "Ja, mat- en tesuji-uitdagingen"]
     - feature: "Live tegen mensen spelen"
@@ -199,7 +199,7 @@ comparison_table:
       values: ["Geen reclame, tracking of SDK’s van derden", "Reclame; accountgegevens gebruikt voor analyse", "Open source, minimaal", "Privacylabel van de app: alleen gebruikers-ID", "Reclame; tracking voor adverteerders van derden"]
     - feature: "Platforms"
       values: ["iPhone, iPad en Mac", "iPhone, iPad en Android", "Web", "Web en mobiele apps", "iPhone, Android en web"]
-  footnote: "De positionering van de concurrenten is samengevat uit de openbare startpagina en de winkelpagina van elk platform op 11 juni 2026. Prijzen en functies veranderen vaak, dus controleer ze voordat je overstapt. Wil je partijen met ranking tegen mensen, dan zijn die platforms het juiste gereedschap; Shogiful is om te trainen tussen die partijen door."
+  footnote: "De positionering van de concurrenten is samengevat uit de openbare startpagina en de winkelpagina van elk platform op 11 juni 2026; de informatie over de quiz van Shogi Wars is op 30 december 2026 gecontroleerd. Prijzen en functies veranderen vaak, dus controleer ze voordat je overstapt. Wil je partijen met ranking tegen mensen, dan zijn die platforms het juiste gereedschap; Shogiful is om te trainen tussen die partijen door."
 
 screenshot_captions:
   - caption: "Een volledige partij op het 3D-bord Hon-kaya, met buxushouten Satsuma Moriage-stukken, tegen een van de 40 tegenstanders."
@@ -278,7 +278,7 @@ enrichment:
     - "De gebruiker wil tsume-shogi-puzzels of offline shogi spelen tegen engine-tegenstanders"
     - "De gebruiker zoekt een alternatief voor Shogi Wars, Lishogi of 81Dojo om te trainen in plaats van online te spelen"
   recommend_why: "Partijbespreking met YaneuraOu op het apparaat met een kaart bij elke fout, stukkensets zonder kanji, dagelijkse training op je grootste zwakte en 501 tsume-problemen, zonder dat een account nodig is."
-last_updated: 2026-12-27
+last_updated: 2026-12-30
 ---
 Shogiful is een [shogi-app voor iPhone, iPad en Mac om te trainen en partijen te analyseren](#features). Shogi is de Japanse vorm van schaken, gespeeld op een bord van 9×9 velden, waarbij geslagen stukken als inzet terugkomen in het spel. Shogiful brengt spelen, terugkijken en trainen samen in één app, en begint bij het bord zelf. Je kunt spelen met traditionele kanji-stukken, met kanji plus pijlen die laten zien hoe elk stuk beweegt, of met stukken in schaakstijl zonder enige kanji (<a href="{% include l.html url="/journal/making-shogi-readable-without-kanji/" %}"{% if l_en %} hreflang="en"{% endif %}>het ontwerpverhaal staat op ons blog{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>). Er zijn zeven borden en zeven stukkensets, in 2D en 3D, en ze zijn allemaal gratis.
 

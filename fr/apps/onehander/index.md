@@ -3,7 +3,7 @@ layout: app
 slug: onehander
 ref: /apps/onehander/
 permalink: /fr/apps/onehander/
-translated_from: 2026-12-03
+translated_from: 2026-12-30
 og_tagline: "Regardez des vidéos web d’un seul pouce."
 tagline: "Un navigateur web pour regarder des vidéos d’une seule main sur iPhone."
 quick_answer: "OneHander est un navigateur web pour iPhone conçu pour regarder des vidéos web d’une seule main. Une réglette (le scrubber) longe le bord de l’écran : faites-la glisser avec le pouce pour vous déplacer dans la vidéo, lancez-la d’un geste vif pour sauter, et la vidéo ne se repositionne qu’une fois, quand vous relâchez. Démarrez une vidéo sur une page et elle s’ouvre en plein écran dans le lecteur de OneHander, avec le recul et l’avance de 10 secondes, la lecture et la pause, Fit ou Fill (adapter ou remplir l’écran) et la coupure du son, à côté de Back, Tabs et Reload (retour, onglets, actualiser). Clear view (affichage épuré) masque toutes les barres, et un seul toucher les fait revenir. Chaque commande passe du côté de la main que vous utilisez. OneHander coûte {P_APP} en achat unique sur l’App Store et fonctionne sans compte. L’app ne collecte aucune donnée et ne conserve aucun historique de navigation. Elle demande un iPhone sous iOS 17 ou version ultérieure."
@@ -81,7 +81,7 @@ features:
   - title: "Réglette pour le pouce"
     description: "Une réglette verticale graduée à la seconde, sur le bord gauche ou droit. Faites-la glisser pour vous déplacer dans la vidéo, lancez-la d’un geste vif pour sauter, et suivez sur le bord de l’écran la partie déjà chargée et une ligne de progression. Hors plein écran, elle n’apparaît que lorsqu’une vidéo est à l’écran ou en cours de lecture."
   - title: "Commandes du lecteur plein écran"
-    description: "Recul de 10 secondes, lecture et pause, avance de 10 secondes, Fit ou Fill, coupure du son et sortie du plein écran. En portrait, la position actuelle s’affiche en grands chiffres ambrés, avec à côté le temps restant et le titre de la page."
+    description: "Recul de 10 secondes, lecture et pause, avance de 10 secondes, Fit ou Fill, coupure du son et sortie du plein écran. En portrait, la position actuelle s’affiche en grands chiffres ambrés, avec à côté le temps restant et l’adresse du site."
   - title: "One-Hand Side et Portrait Controls"
     description: "Changez de main depuis la barre de navigation ou dans les réglages, et toutes les commandes suivent : la réglette, les colonnes de touches et le bouton Clear view. En portrait, choisissez les touches en bas ou en une seule colonne sur le côté."
   - title: "Clear view et Fill"
@@ -146,7 +146,7 @@ related_journal:
   anchor: "Comment regarder une vidéo web d’une seule main sur iPhone"
 
 about_heading: "Ce qu’est OneHander : un navigateur qui se transforme en lecteur"
-last_updated: 2026-12-03
+last_updated: 2026-12-30
 ---
 {%- include t.html -%}
 OneHander est un navigateur web pour iPhone conçu pour une seule tâche : regarder des vidéos web d’une seule main. Dans la plupart des navigateurs de téléphone, la vidéo et le navigateur se relaient. Le plein écran masque les boutons retour et onglets, et la barre de lecture est une fine ligne à l’opposé de votre pouce.

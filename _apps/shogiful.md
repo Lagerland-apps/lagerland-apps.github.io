@@ -236,7 +236,7 @@ comparison_table:
     - feature: "Plain-language mistake explanations"
       values: ["Yes, a card per mistake in 12 shogi mistake types", "No written explanations; paid quizzes on your bad moves", "No, mistake labels and an evaluation graph", "No", "No"]
     - feature: "Training aimed at your mistakes"
-      values: ["Yes, daily plan tuned to your top weakness, with spaced repetition", "Paid add-on (Kishin Learning quizzes)", "Puzzle library, not drawn from your games", "No", "Mate and tesuji puzzles, not drawn from your games"]
+      values: ["Yes, daily plan tuned to your top weakness, with spaced repetition", "Paid (Kishin Quiz, part of Super Premium)", "Puzzle library, not drawn from your games", "No", "Mate and tesuji puzzles, not drawn from your games"]
     - feature: "Tsume-shogi puzzles"
       values: ["Yes, 501 problems from 1-move to 9-move", "Yes, separate features", "Yes, puzzle section", "Limited", "Yes, mate and tesuji challenges"]
     - feature: "Live human matchmaking"
@@ -247,7 +247,7 @@ comparison_table:
       values: ["No ads, tracking, or third-party SDKs", "Ads; account data used for analytics", "Open source, minimal", "App label: user ID only", "Ads; tracking for third-party advertising"]
     - feature: "Platforms"
       values: ["iPhone + iPad + Mac", "iPhone + iPad + Android", "Web", "Web + mobile apps", "iPhone + Android + web"]
-  footnote: "Competitor positioning summarised from each platform's public landing page and store listing on 2026-06-11. Pricing and features change often, so check before switching. If you want ranked play against humans, those platforms are the right tools; Shogiful is for training between those games."
+  footnote: "Competitor positioning summarised from each platform's public landing page and store listing on 2026-06-11; the Shogi Wars quiz cell was checked on 2026-12-30. Pricing and features change often, so check before switching. If you want ranked play against humans, those platforms are the right tools; Shogiful is for training between those games."
 
 screenshots:
   - src: "/assets/screenshots/shogiful/1.webp"
@@ -333,7 +333,7 @@ ratings:
   count: 22
   last_synced: "2026-12-09"
 related_apps: ["xiangqiful", "chessful"]
-last_updated: 2026-12-27
+last_updated: 2026-12-30
 ---
 Shogiful is a [shogi training and analysis app for iPhone, iPad, and Mac](#features). Shogi is the Japanese form of chess, played on a 9×9 board where captured pieces come back into play as drops. Shogiful puts play, review, and training in one app, and it starts with the board itself. You can play with traditional kanji pieces, with kanji plus arrows that show how each piece moves, or with chess-style pieces that have no kanji at all ([the design story is in the journal](/journal/making-shogi-readable-without-kanji/)). There are seven boards and seven piece sets, in 2D and 3D, and all of them are free.
 

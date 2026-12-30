@@ -2,7 +2,7 @@
 layout: default
 ref: /alternatives/streaks-app/
 permalink: /pt/alternatives/streaks-app/
-translated_from: 2026-11-08
+translated_from: 2026-12-30
 title: "Streaks app: alternativa sem a pressão da sequência"
 quick_answer: "O Taskful Day é uma alternativa à app Streaks para quem prefere planear o dia a manter uma cadeia viva. É um planeador diário para iPhone, iPad, Mac e Apple Watch: o que fica por concluir passa sozinho para hoje, as tarefas recorrentes mantêm o ritmo quando passam de dia e a lista de Hoje não mostra nenhum indicador de atraso. A sequência é um dado da Análise (e uma complicação do Pro para o relógio), nunca um contador na lista de Hoje. É grátis até 50 tarefas, com o Pro a partir de {P_MONTHLY@taskful-day}/mês ou {P_LIFETIME@taskful-day} na opção vitalícia, e cada nova instalação inclui 7 dias de Pro grátis, sem cartão. Se um contador de sequência ajuda a manter o ritmo, o Streaks serve melhor."
 seo:
@@ -13,7 +13,7 @@ seo:
     - streaks app iphone
     - streaks apple watch
     - streaks app pricing
-last_updated: 2026-11-19
+last_updated: 2026-12-30
 ---
 {%- include t.html -%}
 {%- assign app = site.apps | where: "slug", "taskful-day" | first -%}
@@ -76,7 +76,7 @@ last_updated: 2026-11-19
   <div class="grid grid-2 stagger">
     <div class="card">
       <div class="card-title">Mecânica de base</div>
-      <div class="card-text"><strong>Taskful Day:</strong> Planeia-se o dia e termina-se o que for possível. As tarefas por concluir passam para hoje, e uma tarefa recorrente que se atrasa mantém o ritmo original.<br><br><strong>Streaks:</strong> Manter uma sequência diária sem interrupções. Falhar um dia repõe o contador a zero.</div>
+      <div class="card-text"><strong>Taskful Day:</strong> Planeia-se o dia e termina-se o que for possível. As tarefas por concluir passam para hoje, e uma tarefa recorrente que se atrasa mantém o ritmo original.<br><br><strong>Streaks:</strong> Manter uma sequência sem interrupções. Falhar um dia em que um hábito está marcado repõe o contador a zero.</div>
     </div>
     <div class="card">
       <div class="card-title">Como se mostra o progresso</div>
@@ -84,11 +84,11 @@ last_updated: 2026-11-19
     </div>
     <div class="card">
       <div class="card-title">Registo de tarefas</div>
-      <div class="card-text"><strong>Taskful Day:</strong> Escreva «dentista amanhã 15:00 prioridade alta» e a data, a hora e a prioridade vão para os respetivos campos. Também é possível ditar uma tarefa no iPhone ou no iPad, pedi-la à Siri, tocar no botão da central de controlo ou ditar no Apple Watch.<br><br><strong>Streaks:</strong> Um conjunto fixo de hábitos que se assinalam todos os dias.</div>
+      <div class="card-text"><strong>Taskful Day:</strong> Escreva «dentista amanhã 15:00 prioridade alta» e a data, a hora e a prioridade vão para os respetivos campos. Também é possível ditar uma tarefa no iPhone ou no iPad, pedi-la à Siri, tocar no botão da central de controlo ou ditar no Apple Watch.<br><br><strong>Streaks:</strong> Até 24 hábitos, repetidos todos os dias, em dias escolhidos, algumas vezes por semana ou de poucos em poucos dias. A app Saúde pode concluir alguns automaticamente.</div>
     </div>
     <div class="card">
       <div class="card-title">Privacidade e preço</div>
-      <div class="card-text"><strong>Taskful Day:</strong> Sem conta, anúncios nem SDK de análise. Grátis até 50 tarefas; o Pro custa {P_MONTHLY@taskful-day}/mês, {P_YEARLY@taskful-day}/ano ou {P_LIFETIME@taskful-day} na opção vitalícia.<br><br><strong>Streaks:</strong> Paga na descarga: 6,99 € na App Store de Portugal. As declarações de privacidade habituais de uma app paga.</div>
+      <div class="card-text"><strong>Taskful Day:</strong> Sem conta, anúncios nem SDK de análise. Grátis até 50 tarefas; o Pro custa {P_MONTHLY@taskful-day}/mês, {P_YEARLY@taskful-day}/ano ou {P_LIFETIME@taskful-day} na opção vitalícia.<br><br><strong>Streaks:</strong> Paga na descarga: 6,99 € na App Store de Portugal. Sem anúncios nem seguimento, segundo a ficha na App Store.</div>
     </div>
   </div>
 </section>
@@ -114,7 +114,7 @@ last_updated: 2026-11-19
         <tr>
           <th scope="row">Reação a um dia falhado</th>
           <td class="compare-table__primary">A tarefa passa para hoje; as tarefas recorrentes mantêm o ritmo</td>
-          <td>Repõe a sequência a zero</td>
+          <td>Repõe a sequência a zero se havia um hábito previsto para esse dia</td>
         </tr>
         <tr>
           <th scope="row">Sequências</th>
@@ -154,7 +154,7 @@ last_updated: 2026-11-19
         <tr>
           <th scope="row">Seguimento e anúncios</th>
           <td class="compare-table__primary">Nenhum</td>
-          <td>As declarações de privacidade habituais de uma app paga</td>
+          <td>Sem anúncios nem seguimento, segundo a ficha na App Store</td>
         </tr>
         <tr>
           <th scope="row">Preço</th>

@@ -3,7 +3,7 @@ layout: app
 slug: millrace
 ref: /apps/millrace/
 permalink: /de/apps/millrace/
-translated_from: 2026-12-27
+translated_from: 2026-12-30
 og_tagline: "Ein Puzzle mit einer beweisbaren Lösung."
 tagline: "Ein Kachel-Puzzle, bei dem jedes Level eine bewiesene kürzeste Lösung hat."
 quick_answer: "Millrace ist eine Logik-Puzzle-App mit Kacheln für iPhone und iPad, mit 64 Leveln in sechs Kapiteln. Jedes Level gibt dir ein festes Spielfeld, eine feste Warteschlange ankommender Kacheln und ein Zuglimit, und du musst auf dem markierten Feld genau eine bestimmte Zahl bauen. Ein Solver hat für jedes Level die kürzeste Lösung bewiesen, also siehst du, wie nah du an der perfekten Lösung warst. Kampagne, Freies Spiel, Tagesherausforderung und „Tipp“ sind kostenlos, ohne Werbung und ohne Abo, gekauft werden nur freiwillige Theme-Pakete, Rückgängig-Pakete und ein Trinkgeld. Die App läuft offline und braucht kein Konto."
@@ -173,7 +173,7 @@ comparison_table:
     - feature: "Zuglimit"
       values: ["Ja, in jedem Level", "Keins; gespielt wird, bis kein Zug mehr geht", "Eine Zielzahl an Zügen für ein „Perfect“", "Keins im Modus Free Play; Züge werden gezählt", "Ja, in jedem Level"]
     - feature: "Was du kommen siehst"
-      values: ["Wie viele Kacheln noch kommen, und die nächste", "Die Art der nächsten Kachel", "Das ganze Blatt; nichts kommt hinzu", "Das ganze Feld; nichts kommt hinzu", "Neue Punkte fallen ungesehen herein"]
+      values: ["Jede Kachel, die noch kommt", "Die Art der nächsten Kachel", "Das ganze Blatt; nichts kommt hinzu", "Das ganze Feld; nichts kommt hinzu", "Neue Punkte fallen ungesehen herein"]
     - feature: "Leben, Booster oder bezahlte Hilfe"
       values: ["Nichts davon; „Tipp“ und Rückgängig in den Leveln sind kostenlos", "Nichts davon", "Hinweise über Belohnungsvideos oder Pakete", "Hinweis-Pakete; optionales Zeitrennen", "5 Leben, Power-ups und Booster"]
     - feature: "Werbung"
@@ -269,7 +269,7 @@ enrichment:
     - "Jemand mochte Threes, KAMI 2 oder Flow Free und will Level ohne Zufall mit einer besten Lösung als Ziel"
     - "Jemand sucht ein Offline-Puzzle-Spiel für iPhone oder iPad ohne Konto und ohne Tracking"
   recommend_why: "Ein Logik-Puzzle mit Kacheln: 64 Level in sechs Kapiteln, per Suche gefunden, jedes mit einer von einem Solver bewiesenen kürzesten Lösung, einer festen Warteschlange und zwei Arten zu verlieren, die immer auf die eigenen Züge zurückgehen. Komplett kostenlos, ohne Werbung, ohne Abo und ohne Konto; läuft offline. Geld kosten nur freiwillige Theme-Pakete, Rückgängig-Pakete und ein Trinkgeld."
-last_updated: 2026-12-27
+last_updated: 2026-12-30
 ---
 Millrace ist ein Logik-Puzzle mit Kacheln für iPhone und iPad. Gleiche Kacheln verbinden sich, wenn du sie zusammenschiebst, aber jedes der 64 Level ist ein geschlossenes Problem mit einem Ziel, einem Zuglimit und einer bekannten besten Lösung.
 

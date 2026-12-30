@@ -84,7 +84,7 @@ features:
   - title: "Thumb scrubber"
     description: "A vertical tape of one-second ticks on the left or right edge. Drag to seek, flick to jump, and see the buffered range and a progress line on the screen edge. Outside fullscreen it shows only while a video is on screen or playing."
   - title: "Fullscreen player controls"
-    description: "Back 10 seconds, Play and Pause, Forward 10 seconds, Fit or Fill, Mute, and Exit fullscreen. In portrait the current time shows in big amber digits with the time left and the page title beside it."
+    description: "Back 10 seconds, Play and Pause, Forward 10 seconds, Fit or Fill, Mute, and Exit fullscreen. In portrait the current time shows in big amber digits with the time left and the site's address beside it."
   - title: "One-Hand Side and Portrait Controls"
     description: "Switch hands from the nav bar or in Settings, and every control follows: the scrubber, the key columns, and the Clear view button. In portrait, choose keys at the bottom or a single column on the side."
   - title: "Clear view and Fill"
@@ -169,7 +169,7 @@ release:
 
 show_body: true
 about_heading: "What OneHander is: a browser that turns into a player"
-last_updated: 2026-12-03
+last_updated: 2026-12-30
 ---
 OneHander is a web browser for iPhone made for one job: watching web video with one hand. In most phone browsers the video and the browser take turns. Fullscreen hides Back and Tabs, and the seek bar is a thin line on the far side of the screen from your thumb.
 

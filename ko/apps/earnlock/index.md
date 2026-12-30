@@ -3,7 +3,7 @@ layout: app
 slug: earnlock
 ref: /apps/earnlock/
 permalink: /ko/apps/earnlock/
-translated_from: 2026-12-27
+translated_from: 2026-12-30
 og_tagline: "걸으면 풀리는 앱 잠금"
 tagline: "목표 걸음 수를 채울 때까지 방해되는 앱을 잠가 둬요."
 quick_answer: "EarnLock 앱은 그날 충분히 움직일 때까지 시간을 잡아먹는 앱을 잠가 두는 iPhone용 앱 차단 앱이에요. 활동량은 Apple 건강 앱으로 재요. 목표의 절반을 채우면 잠긴 앱 일부가 하루 한 번 약 1시간 열리고, 목표를 다 채우면 자정까지 모두 열려 있어요. 걸음 수 목표로 앱이나 카테고리 하나를 잠그는 기능과 모든 위젯은 계속 무료예요. Premium에서는 앱을 개수 제한 없이 잠그고 운동 시간과 활동 칼로리 목표, Apple Watch 앱, 스마트 스케줄도 쓸 수 있어요. 요금은 {P_MONTHLY}/월 또는 {P_YEARLY}/년이고 각각 {TRIAL}으로 시작하며, {P_LIFETIME}을 한 번만 결제하는 평생 이용권도 있어요. 계정은 필요 없고 데이터는 iPhone에만 저장돼요."
@@ -179,9 +179,9 @@ comparison_table:
     - feature: "차단된 앱을 여는 방법"
       values: ["하루 활동 목표(걸음 수, Premium은 운동 시간과 칼로리도)", "차단 화면에서 ‘Use’를 탭하거나 세션 종료(Deep Focus는 일찍 끝낼 수 없음)", "숨 고르기 후 계속 진행. 강제 차단은 선택 사항", "기다리면 넘어가는 멈춤 화면. 엄격한 차단은 선택 사항", "부모 암호 또는 스크린 타임 암호 입력"]
     - feature: "가장 저렴한 1회 결제·평생 요금"
-      values: ["{P_LIFETIME} 평생 이용권", "App Store에는 없음(Opal 웹사이트에서 판매)", "평생 요금제 있음", "무료(후원과 ‘Practice’ 구입 항목은 별도)", "무료(기본 앱)"]
+      values: ["{P_LIFETIME} 평생 이용권", "App Store에는 없음(Opal 웹사이트에서 판매)", "평생 요금제 있음", "표시된 평생 요금제 없음, 무료로 쓸 수 있음", "무료(기본 앱)"]
     - feature: "유료 요금제"
-      values: ["{P_MONTHLY}/월 또는 평생 이용권", "구독", "구독 또는 평생 이용권", "무료, ‘Practice’와 ‘Practice Pro’ 1개월 구입 항목 있음", "무료"]
+      values: ["{P_MONTHLY}/월 또는 평생 이용권", "구독", "구독 또는 평생 이용권", "무료로 쓸 수 있음. 후원과 1개월짜리 ‘Practice’ 구입 항목은 선택", "무료"]
     - feature: "차단 화면에 남은 양 표시"
       values: ["있음: ‘잠금 해제까지 N 걸음’", "Opal 자체 차단 화면", "호흡 운동", "멈춤 화면", "일반 ‘스크린 타임’ 화면"]
     - feature: "Apple Watch 앱과 컴플리케이션"

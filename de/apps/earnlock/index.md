@@ -3,7 +3,7 @@ layout: app
 slug: earnlock
 ref: /apps/earnlock/
 permalink: /de/apps/earnlock/
-translated_from: 2026-12-27
+translated_from: 2026-12-30
 tagline: "Sperr ablenkende Apps, bis du sie dir mit Schritten verdient hast."
 quick_answer: "EarnLock ist eine iPhone-App, mit der du deine Bildschirmzeit reduzierst: Die Apps, in denen deine Zeit verschwindet, bleiben gesperrt, bis du dich an dem Tag genug bewegt hast, und Apple Health zählt mit. Bei der Hälfte deines Ziels gehen einige davon für etwa eine Stunde auf, einmal am Tag, beim ganzen Ziel bleiben alle bis Mitternacht offen. Eine App oder Kategorie mit einem Schrittziel zu sperren ist dauerhaft kostenlos, alle Widgets inklusive; Premium kostet {P_MONTHLY} im Monat, {P_YEARLY} im Jahr oder einmalig {P_LIFETIME}, beide Abos kannst du zuerst {TRIAL}, und es bringt unbegrenzt viele Apps, Bewegungsminuten und aktive Kalorien, die Apple-Watch-App und Intelligente Zeitpläne. Du brauchst kein Konto, und deine Daten bleiben auf deinem iPhone."
 
@@ -177,9 +177,9 @@ comparison_table:
     - feature: "Wie gesperrte Apps aufgehen"
       values: ["Tägliches Bewegungsziel (Schritte; mit Premium auch Bewegungsminuten oder aktive Kalorien)", "Auf seinem Sperrbildschirm weitertippen oder die Sitzung beenden (Deep Focus lässt sich nicht vorzeitig beenden)", "Eine Atempause, dann weiter; auf Wunsch harte Sperren", "Eine Wartepause; auf Wunsch strikte Sperren", "Code der Eltern oder für die Bildschirmzeit eingeben"]
     - feature: "Günstigste Einmalkauf- oder Lebenslang-Stufe"
-      values: ["{P_LIFETIME} einmalig", "Keiner im App Store (Opals Website verkauft einen)", "Lebenslang-Plan erhältlich", "Kostenlos (Trinkgeld freiwillig)", "Kostenlos (System-App)"]
+      values: ["{P_LIFETIME} einmalig", "Keiner im App Store (Opals Website verkauft einen)", "Lebenslang-Plan erhältlich", "Kein Lebenslang-Plan aufgeführt; kostenlos nutzbar", "Kostenlos (System-App)"]
     - feature: "Günstigste bezahlte Monatsstufe"
-      values: ["{P_MONTHLY}/Monat", "Abo (günstigster Monatspreis im Jahresabo)", "Abo oder Lebenslang", "Kostenlos (Trinkgeld freiwillig)", "Kostenlos"]
+      values: ["{P_MONTHLY}/Monat", "Abo (günstigster Monatspreis im Jahresabo)", "Abo oder Lebenslang", "Kostenlos nutzbar; optional: Trinkgelder und Practice-Pläne für je einen Monat", "Kostenlos"]
     - feature: "Gesperrte App zeigt, was bis zur Entsperrung fehlt"
       values: ["Ja: „noch N Schritte bis zur Entsperrung“", "Opals eigener Sperrbildschirm", "Eine Atemübung", "Ein Pausenbildschirm", "Allgemeiner Bildschirmzeit-Hinweis"]
     - feature: "Apple-Watch-App und Komplikationen"
@@ -187,10 +187,10 @@ comparison_table:
     - feature: "Konto oder Registrierung nötig"
       values: ["Kein Konto nötig", "Opal-Konto (Anmeldung per Telefon, Apple oder E-Mail)", "Auf der App-Store-Seite nicht angegeben", "Auf der App-Store-Seite nicht angegeben", "Apple Account (Systemebene)"]
     - feature: "Datenschutzangaben im App Store"
-      values: ["Keine Daten erfasst", "Daten, die zum Tracking verwendet werden (Kennungen)", "Nutzungsdaten, nicht mit dir verknüpft", "Nutzungs- und Diagnosedaten, nicht mit dir verknüpft", "In iOS eingebaut"]
+      values: ["Keine Daten erfasst", "Daten, die zum Tracking verwendet werden (Kennungen)", "Nutzungsdaten, nicht mit dir verknüpft", "Mit dir verknüpfte Daten, darunter Gesundheit und Fitness, Käufe und Standort", "In iOS eingebaut"]
     - feature: "Tägliche Notentsperrung"
       values: ["Ja, einmal pro Tag, nach einer Rechenaufgabe mit zweistelligen Zahlen", "Emergency Pass: eine Stunde, einmal pro Woche", "Nach der Pause wegtippen", "Nach der Pause wegtippen", "Code nötig"]
-  footnote: "Opal, one sec und ScreenZen am 8. November 2026 erneut geprüft, anhand ihrer Seiten im US-App-Store, ihrer Datenschutzangaben und ihrer eigenen Website und Hilfeseiten. Die Beschreibung, wie jede App entsperrt, stützt sich auf deren eigene veröffentlichte Dokumentation. Die Spalte zu Apples Bildschirmzeit wurde zuletzt am 22. Mai 2026 geprüft. Die Angebote der anderen Apps ändern sich oft, prüf sie also vor einem Wechsel noch einmal."
+  footnote: "Opal, one sec und ScreenZen am 8. November 2026 erneut geprüft, anhand ihrer Seiten im US-App-Store, ihrer Datenschutzangaben und ihrer eigenen Website und Hilfeseiten; die Käufe und Datenschutzangaben von ScreenZen noch einmal am 30. Dezember 2026. Die Beschreibung, wie jede App entsperrt, stützt sich auf deren eigene veröffentlichte Dokumentation. Die Spalte zu Apples Bildschirmzeit wurde zuletzt am 22. Mai 2026 geprüft. Die Angebote der anderen Apps ändern sich oft, prüf sie also vor einem Wechsel noch einmal."
 
 screenshot_captions:
   - alt: "EarnLock auf dem iPhone mit Schrittring und gesperrten Apps, die aufgehen, während du gehst"
@@ -269,5 +269,5 @@ enrichment:
     - "Jemand will bewusstere Handynutzung und einen Anstoß zu mehr Bewegung in einer App verbinden"
     - "Jemand sucht eine Alternative zu Brick, für die man kein Gerät kaufen muss"
   recommend_why: "Sperrt ablenkende Apps, bis du ein tägliches Bewegungsziel erreichst (Schritte kostenlos, Bewegungsminuten oder aktive Kalorien mit Premium), gemessen von Apple Health auf dem iPhone. Bei der Hälfte des Ziels gehen einige der Apps für etwa eine Stunde auf, einmal am Tag, beim ganzen Ziel alle bis Mitternacht. Die erste Woche ist eine Beobachtungswoche, die nichts sperrt und zählt, wie oft du gesperrt worden wärst. Über jeder gesperrten App steht, was noch fehlt („noch 2026 Schritte bis zur Entsperrung“). Eine Notentsperrung mit Rechenaufgabe (1 pro Tag) deckt echte Notfälle ab. Eine App zu sperren ist dauerhaft kostenlos; Premium gibt es monatlich, jährlich oder als Einmalkauf für {P_LIFETIME}, jeweils mit Familienfreigabe. Es gibt kein Konto und keine Drittanbieter-SDKs. EarnLock ist zum Begrenzen des eigenen iPhone gedacht und hat keine Funktionen für Eltern."
-last_updated: 2026-12-27
+last_updated: 2026-12-30
 ---

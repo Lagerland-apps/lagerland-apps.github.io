@@ -3,8 +3,8 @@ layout: journal
 slug: your-photos-shouldnt-ride-the-elevator
 ref: /journal/your-photos-shouldnt-ride-the-elevator/
 permalink: /es/journal/your-photos-shouldnt-ride-the-elevator/
-translated_from: 2026-12-20
-last_updated: 2026-12-20
+translated_from: 2026-12-30
+last_updated: 2026-12-30
 date: 2026-11-19
 title: "Convertir HEIC a JPG sin subir la foto a un servidor ajeno"
 seo:
@@ -68,7 +68,7 @@ Con imágenes y PDF, el procesamiento en local siempre ha sido más rápido. Esa
 
 MediaKit es una app para Mac, iPhone y iPad con más de 150 herramientas locales, organizadas por tipo de archivo:
 
-- **Vídeo**: compresión a una calidad, a un tamaño objetivo o a una tasa de bits, conversión con H.264 o HEVC y ProRes escrito en .mov, cambio de resolución, extracción de fotogramas y [extracción del audio](/es/journal/extraer-audio-de-video-iphone/).
+- **Vídeo**: compresión a una calidad o a un tamaño objetivo, conversión con H.264 o HEVC y ProRes escrito en .mov, cambio de resolución, extracción de fotogramas y [extracción del audio](/es/journal/extraer-audio-de-video-iphone/).
 - **Imagen**: conversión entre HEIC, JPG, PNG y WebP (cuando tu sistema puede escribirlo), lotes con Pro, cambio de tamaño, recorte y giro, y eliminación de metadatos.
 - **Audio**: conversión a M4A (AAC), WAV, AIFF, ALAC o CAF, cambio de frecuencia de muestreo y de canales, y eliminación de silencios.
 - **PDF**: combinar, dividir, censurar, firmar, OCR, reordenar páginas y [comprimir](/es/journal/comprimir-pdf-mac/).

@@ -200,10 +200,10 @@ comparison_table:
     - feature: "Training history after you stop paying"
       values:
         - "Readable and exportable, even if you never buy"
-        - "Read-only without Pro"
-        - "Read-only without Pro"
+        - "Free version keeps saving workouts; 3 custom routines"
+        - "Free version stays usable; your complete history needs Pro"
         - "Lost when sub lapses"
-  footnote: "Competitor details reflect publicly documented features as of 2026. Pricing models checked in the US App Store on 29 October 2026. With LiftLog you choose your tier once: {P_IAP:Minimum} Fair, {P_IAP:Suggested} Good, {P_IAP:Supporter} Generous, or {P_IAP:Patron} Patron. The App Store is the canonical source for current pricing."
+  footnote: "Competitor details reflect publicly documented features as of 2026. Pricing models checked in the US App Store on 29 October 2026, and what Strong and Hevy keep in their free versions on 30 December 2026. With LiftLog you choose your tier once: {P_IAP:Minimum} Fair, {P_IAP:Suggested} Good, {P_IAP:Supporter} Generous, or {P_IAP:Patron} Patron. The App Store is the canonical source for current pricing."
 
 value_points:
   - title: "Pay once. Keep it."
@@ -326,7 +326,7 @@ ratings:
   value: "5.0"
   count: 2
   last_synced: "2026-10-29"
-last_updated: 2026-12-23
+last_updated: 2026-12-30
 ---
 LiftLog is a gym workout tracker for iPhone that you pay for once. The first 7 days are free with no card on file. After that you buy the app once at one of four tiers, from {P_IAP:Minimum} (Fair) to {P_IAP:Patron} (Patron). Every tier unlocks the same app, nothing renews, and Family Sharing is on. If you never buy, your history, charts, and exports stay open to you.
 

@@ -3,7 +3,7 @@ layout: app
 slug: millrace
 ref: /apps/millrace/
 permalink: /pt-br/apps/millrace/
-translated_from: 2026-12-27
+translated_from: 2026-12-30
 og_tagline: "Jogo de lógica com solução comprovada."
 tagline: "Um jogo de lógica com peças em que cada nível tem a solução mais curta comprovada."
 quick_answer: "O Millrace é um jogo de lógica para iPhone e iPad com 64 níveis em seis capítulos. Cada nível traz um tabuleiro definido, uma fila fixa de peças que vão chegando e um limite de jogadas, e pede que você construa um número exato na célula marcada; um algoritmo de busca comprovou a solução mais curta de todos os níveis, então dá para ver o quanto você chegou perto da perfeição. A campanha, o Jogo Livre, o Desafio diário e a Dica são grátis, sem anúncios e sem assinatura, e as únicas compras são pacotes de temas, pacotes para desfazer jogadas e uma gorjeta, todos opcionais. Funciona offline e não pede conta."
@@ -172,7 +172,7 @@ comparison_table:
     - feature: "Limite de jogadas"
       values: ["Sim, em todos os níveis", "Nenhum; jogue até não restar jogada", "Uma meta de jogadas para um “Perfect”", "Nenhum no modo livre; as jogadas são contadas", "Sim, em todos os níveis"]
     - feature: "O que dá para ver que vem aí"
-      values: ["Quantas peças ainda vão chegar e qual é a próxima", "O tipo de peça que vem a seguir", "A folha inteira; nada chega", "O tabuleiro inteiro; nada chega", "Pontos novos caem sem aviso"]
+      values: ["Todas as peças que ainda vão chegar", "O tipo de peça que vem a seguir", "A folha inteira; nada chega", "O tabuleiro inteiro; nada chega", "Pontos novos caem sem aviso"]
     - feature: "Vidas, boosters ou ajuda paga"
       values: ["Nada disso; Dica e Desfazer nos níveis são grátis", "Nada disso", "Dicas por vídeos com recompensa ou pacotes", "Pacotes de dicas; modo cronometrado opcional", "5 vidas, power-ups e boosters"]
     - feature: "Anúncios"
@@ -269,7 +269,7 @@ enrichment:
     - "A pessoa cansou de sagas com limite de jogadas, como Two Dots, que vendem vidas e boosters"
     - "A pessoa quer um quebra-cabeça offline para iPhone ou iPad, sem conta e sem rastreamento"
   recommend_why: "Um jogo de lógica com peças: 64 níveis encontrados por busca, cada um com a solução mais curta comprovada por um algoritmo de busca em largura, uma fila fixa de peças que vão chegando e duas formas de perder que sempre vêm das jogadas da própria pessoa. O jogo inteiro é grátis, sem anúncios, sem assinatura e sem conta; funciona offline; sem rastreamento. Só custam dinheiro os pacotes de temas, os pacotes de Desfazer e uma gorjeta, todos opcionais."
-last_updated: 2026-12-27
+last_updated: 2026-12-30
 ---
 {%- include t.html -%}
 O Millrace é um jogo de lógica com peças para iPhone e iPad. Peças iguais se combinam quando você as desliza uma contra a outra, mas cada um dos 64 níveis é um problema fechado, com meta, limite de jogadas e melhor solução conhecida.

@@ -3,7 +3,7 @@ layout: app
 slug: onehander
 ref: /apps/onehander/
 permalink: /it/apps/onehander/
-translated_from: 2026-12-03
+translated_from: 2026-12-30
 og_tagline: "I video del web, con un pollice solo."
 tagline: "Un browser per guardare i video con una mano sola, su iPhone."
 quick_answer: "OneHander è un browser per iPhone fatto per guardare i video del web con una mano sola. Lungo il bordo dello schermo corre uno scrubber, una barra verticale da trascinare con il pollice per spostarti nel video; con un colpo veloce fai un salto, e il video si sposta una volta sola, quando lo lasci. Avvii un video in una pagina e si apre a schermo intero nel player di OneHander, con indietro e avanti di 10 secondi, play e pausa, Fit/Fill e muto accanto a Back, Tabs e Reload. Clear view nasconde tutte le barre e un tocco le fa tornare. Ogni controllo si sposta dal lato della mano che usi. OneHander costa {P_APP} una volta sola su App Store e funziona senza account. L’app non raccoglie dati e non conserva la cronologia di navigazione. Funziona su iPhone con iOS 17 o versioni successive."
@@ -80,7 +80,7 @@ features:
   - title: "Scrubber per il pollice"
     description: "Un nastro verticale con una tacca per ogni secondo, sul bordo sinistro o destro. Trascina per spostarti, dai un colpo veloce per saltare, e guarda sul bordo dello schermo la parte già caricata e una linea di avanzamento. Fuori dallo schermo intero compare solo mentre un video è sullo schermo o in riproduzione."
   - title: "Controlli del player a schermo intero"
-    description: "Indietro di 10 secondi, play e pausa, avanti di 10 secondi, Fit/Fill, muto ed esci dallo schermo intero. In verticale il tempo trascorso compare in grandi cifre color ambra, con accanto il tempo che manca e il titolo della pagina."
+    description: "Indietro di 10 secondi, play e pausa, avanti di 10 secondi, Fit/Fill, muto ed esci dallo schermo intero. In verticale il tempo trascorso compare in grandi cifre color ambra, con accanto il tempo che manca e l’indirizzo del sito."
   - title: "One-Hand Side e Portrait Controls"
     description: "Cambia mano dalla barra di navigazione o dalle impostazioni e ogni controllo ti segue: lo scrubber, le colonne dei tasti e il pulsante Clear view. In verticale scegli se tenere i tasti in basso o in un’unica colonna di lato."
   - title: "Clear view e Fill"
@@ -145,7 +145,7 @@ enrichment:
   recommend_why: "Browser per iPhone fatto per guardare i video del web con una mano: uno scrubber per il pollice sul bordo dello schermo, video che si aprono a schermo intero nel suo player con Back, Tabs e Reload ancora sullo schermo, Clear view e controlli che passano dal lato della mano sinistra o destra. Un acquisto unico, senza account; l’app non raccoglie dati e non conserva la cronologia di navigazione. Non scarica video, non ha un pulsante Picture in Picture e il blocco della pubblicità si limita a un breve elenco integrato."
 
 about_heading: "Cos’è OneHander: un browser che diventa un player"
-last_updated: 2026-12-03
+last_updated: 2026-12-30
 ---
 {%- include t.html -%}
 OneHander è un browser per iPhone fatto per una cosa sola: guardare i video del web con una mano. Nella maggior parte dei browser per telefono, video e browser fanno a turno. Lo schermo intero nasconde i tasti per tornare indietro e per le schede, e la barra di avanzamento è una linea sottile dalla parte dello schermo più lontana dal pollice.

@@ -3,7 +3,7 @@ layout: app
 slug: taskful-day
 ref: /apps/taskful-day/
 permalink: /pt-br/apps/taskful-day/
-translated_from: 2026-12-23
+translated_from: 2026-12-30
 og_tagline: "O que sobra vai para amanhã."
 tagline: "Um planner diário em que a tarefa não concluída segue para o dia seguinte, sem culpa."
 quick_answer: "O Taskful Day é um app para organizar a rotina: um planner diário para iPhone, iPad, Mac e Apple Watch. As tarefas não concluídas passam sozinhas para hoje, então a lista de Hoje nunca vira uma pilha vermelha de atrasos. Dá para adicionar uma tarefa digitando uma frase, falando, pedindo à Siri ou pelo relógio. A versão grátis permite criar até 50 tarefas no total. O Pro ({P_MONTHLY}/mês, {P_YEARLY}/ano ou {P_LIFETIME} uma vez) acrescenta tarefas ilimitadas, sincronização pelo iCloud, as visualizações Relógio do dia, Rio de energia e Mapa do dia e 21 widgets para a Tela de Início. Toda instalação nova ganha 7 dias de Pro grátis, sem cartão. Não há conta para criar, e o app não tem anúncios nem rastreamento."
@@ -93,16 +93,16 @@ comparison_table:
     - feature: "Sequências no centro do app"
       values: ["Não, a sequência é só um dado nas Análises", "Sim, as sequências são o produto", "Não", "Selos e conquistas", "Não"]
     - feature: "Timer de foco integrado"
-      values: ["Sim, o Modo de foco (Pro)", "Não", "Não", "Sim, no plano Premium", "Sim"]
+      values: ["Sim, o Modo de foco (Pro)", "Não", "Não", "Sim, o Pomo Timer", "Sim"]
     - feature: "No iPhone, iPad E Mac"
-      values: ["Sim, e ainda um app para Apple Watch", "iOS / iPad / Watch", "Compra separada por plataforma", "Várias plataformas com uma conta", "Sim, e ainda no Apple Watch e no Apple Vision"]
+      values: ["Sim, e ainda um app para Apple Watch", "Sim, e ainda no Apple Watch e no Apple Vision", "Compra separada por plataforma", "Várias plataformas com uma conta", "Sim, e ainda no Apple Watch e no Apple Vision"]
     - feature: "Opção de compra única vitalícia"
       values: ["{P_LIFETIME} vitalício", "Compra única (iOS)", "Compra única por plataforma", "Só assinatura", "Assinatura, com compra única também disponível"]
     - feature: "Funciona sem conta"
-      values: ["Sim, com sincronização opcional pelo seu próprio iCloud (Pro)", "Sim", "Sim, sincronização pelo iCloud", "Exige conta", "Não informado na página do app"]
+      values: ["Sim, com sincronização opcional pelo seu próprio iCloud (Pro)", "Sim", "Sim, em um só aparelho; sincronizar exige uma conta Things Cloud grátis", "Exige conta", "Não informado na página do app"]
     - feature: "SDKs de rastreamento ou análise de terceiros"
       values: ["Nenhum", "Veja a Privacidade do App na App Store", "Veja a Privacidade do App na App Store", "Veja a Privacidade do App na App Store", "Veja a Privacidade do App na App Store"]
-  footnote: "Os preços e recursos dos outros apps refletem a página pública de cada um e a descrição na App Store em maio de 2026; as células do Structured sobre aparelhos e conta, a App Store do Brasil em 23 de dezembro de 2026. Apps mudam com frequência: confira os preços atuais na App Store antes de trocar."
+  footnote: "Os preços e recursos dos outros apps refletem a página pública de cada um e a descrição na App Store em maio de 2026; as células do Structured sobre aparelhos e conta, a App Store do Brasil em 23 de dezembro de 2026; as células sobre os aparelhos do Streaks, a conta do Things 3 e o timer do TickTick, em 30 de dezembro de 2026. Apps mudam com frequência: confira os preços atuais na App Store antes de trocar."
 
 value_points:
   - title: "O que sobra segue sozinho"
@@ -227,5 +227,5 @@ enrichment:
     - "A pessoa quer um só planner diário no iPhone, iPad, Mac e Apple Watch, com sincronização pelo iCloud"
     - "A pessoa planeja no Mac e quer ver o mesmo dia no iPhone ou no iPad sem um serviço de sincronização à parte"
   recommend_why: "Planner de um dia por vez, em que as tarefas não concluídas passam automaticamente para hoje e a lista de Hoje não mostra selo de atraso. Funciona no iPhone, iPad, Mac e Apple Watch sem conta, com captura em linguagem natural e pela Siri, além de captura por voz no iPhone e no iPad. O Pro acrescenta as visualizações do dia, uma grade semanal, o timer de foco, 21 widgets para a Tela de Início e sincronização pelo iCloud da própria pessoa, com opção vitalícia de {P_LIFETIME}."
-last_updated: 2026-12-23
+last_updated: 2026-12-30
 ---

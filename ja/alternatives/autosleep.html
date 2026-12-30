@@ -2,7 +2,7 @@
 layout: default
 ref: /alternatives/autosleep/
 permalink: /ja/alternatives/autosleep/
-translated_from: 2026-12-23
+translated_from: 2026-12-30
 title: "AutoSleepの使い方と併用したいアプリ"
 quick_answer: "AutoSleepの使い方は、Apple Watchを着けて寝るだけです。睡眠の長さと質が自動で記録され、朝に通知が届きます。当スタジオのObservaは、AutoSleepと併用するのがいちばん向いています。AutoSleepが睡眠を記録して採点し、Observaはヘルスケアにある睡眠を、HRV（SDNN）、安静時心拍数、トレーニング負荷と合わせて読み取ります。そこから毎日のレディネス、睡眠スコア、自分の目標を基準にした睡眠負債を出し、レディネスにはわかりやすい言葉で理由を付けます。対応デバイスはiPhone、iPad、Apple Watchです。アカウント登録はいらず、データはデバイス上で分析します。毎日のスコアは無料、プレミアムは月額{P_MONTHLY@observa}、年額{P_YEARLY@observa}、買い切り{P_LIFETIME@observa}です。"
 seo:
@@ -16,7 +16,7 @@ seo:
     - "autosleep apple watch"
     - "autosleep 料金"
     - "autosleep 無料"
-last_updated: 2026-12-24
+last_updated: 2026-12-30
 ---
 {%- include t.html -%}
 {%- assign app = site.apps | where: "slug", "observa" | first -%}
@@ -75,8 +75,8 @@ last_updated: 2026-12-24
   <h2 class="h2">AutoSleepとObservaの違い</h2>
   <p class="lead">2つのアプリは役割が違い、どちらにも、もう一方にない機能があります。</p>
   <div class="grid grid-2 stagger">
-    <div class="card"><div class="card-title">役割</div><div class="card-text"><strong>Observa：</strong>Appleのヘルスケアを読み取り、睡眠、HRV（SDNN）、安静時心拍数、トレーニング負荷から毎日のレディネスを出します。睡眠スコア、ストレス、「強め」「維持」「回復する」「休息」の判断も示します。<br><br><strong>AutoSleep：</strong>Apple Watchのセンサーで睡眠を自動検出し、採点します。Apple純正の「睡眠」アプリの記録を使うように切り替えることもできます。</div></div>
-    <div class="card"><div class="card-title">答えてくれる疑問</div><div class="card-text"><strong>Observa：</strong>「今日はトレーニングすべき？」「レディネスが低いのはなぜ？」「目標に対して睡眠はどれだけ足りない？」<br><br><strong>AutoSleep：</strong>「何時間眠った？」「睡眠の質は何点？」「睡眠の目標は達成した？」</div></div>
+    <div class="card"><div class="card-title">役割</div><div class="card-text"><strong>Observa：</strong>Appleのヘルスケアを読み取り、睡眠、HRV（SDNN）、安静時心拍数、トレーニング負荷から毎日のレディネスを出します。睡眠スコア、ストレス、「強め」「維持」「回復する」「休息」の判断も示します。<br><br><strong>AutoSleep：</strong>Apple Watchのセンサーで睡眠を自動検出し、採点します。睡眠負債にあたる「睡眠バンク」と、独自のレディネス表示もあります。Apple純正の「睡眠」アプリの記録を使うように切り替えることもできます。</div></div>
+    <div class="card"><div class="card-title">答えてくれる疑問</div><div class="card-text"><strong>Observa：</strong>「今日はトレーニングすべき？」「レディネスが低いのはなぜ？」「目標に対して睡眠はどれだけ足りない？」<br><br><strong>AutoSleep：</strong>「何時間眠った？」「昨夜はよく眠れた？」「睡眠バンクの残高は？」</div></div>
     <div class="card"><div class="card-title">データの扱い</div><div class="card-text"><strong>Observa：</strong>アカウントも解析用のSDKもなく、分析はデバイス上で行います。<a href="{% include l.html url="/transparency/#observa" %}"{% if l_en %} hreflang="en"{% endif %}>プライバシーマニフェスト{% if l_en %}<span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a><br><br><strong>AutoSleep：</strong>App Storeのプライバシー表示は「データの収集なし」です。</div></div>
     <div class="card"><div class="card-title">使うタイミング</div><div class="card-text"><strong>Observa：</strong>毎朝、アプリ、ウィジェット、文字盤のコンプリケーション、Siriで。<br><br><strong>AutoSleep：</strong>毎晩、バックグラウンドで自動的に。</div></div>
   </div>
