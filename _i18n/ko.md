@@ -13,7 +13,7 @@ Pages are written from the ENGLISH pages, never from another translation.
 | Tier 1 pages | written (Sonnet, one writer per app page) and reviewed by separate agents on another model 2026-12-29/30, no native review yet: home, apps hub, 26 app pages (Goful unlisted), 26 support pages, 26 privacy policies + Clippet terms, about, support hub, transparency (+ `_data/i18n_transparency/ko.yml`), llms.txt, llms-full.txt, 26 OG cards. Home, hub, about and every app page had a blind back-translation check |
 | Tier 2 pages | written (Sonnet, one writer per page) and reviewed by nine separate agents on another model 2026-12-30, no native review yet: 6 guides, 6 local-only guides (iphone-screen-time-limits, shift-calendar-apps, iphone-countdown-widget, one-time-purchase-iphone-apps, bill-splitting-apps, iphone-measure-apps), 5 audience pages (for/indie-ios-developers included, as in Japanese), both hubs, 17 llms.txt lines. Tier 2 complete |
 | Tier 3 pages | written (Sonnet, two to four pages per writer) and reviewed by separate agents on another model 2026-12-30, no native review yet: hub and 143 comparisons in batches 1 to 4 (11, 30, 36, 66), incl. 76 Korea-only: duolingo-chess, chess-online-dobest, age-of-history, civilization-6, stresswatch, sleep-cycle, pillow, sleep-routine, condi, ringconn, gyodaewang, myduty, today-duty, gyodae-dalryeok, supershift, planfit, fleek, burnfit, gymwork, nike-training-club, freeletics, jamgeul-sigan, turning, lockchest, appblock, yeolpumta, focusflight, todomate, todoist, ticktick, structured, microsoft-to-do, google-tasks, apple-reminders, things-3, tiimo, routinery, my-routine, focus-to-do, thedaybefore, dday-count, daybox, mycle, barabom, intopet, video-compressor, ilovepdf, smallpdf, alpdf, bandizip-mac, the-unarchiver, keka, clipy, copyclip, alfred, naver-smartboard, aloha-browser, firefox-focus, duckduckgo, naver-whale, banksalad, whatssub, pyeonhan-gagyebu, weple, travipocket, toss-split, iphone-measure-app, camtoplan, ohouse-3d, magicplan, block-blast, logic-square, brain-test, lumosity, peak, smpro. Tier 3 complete; what was left out and why: see the research file |
-| Tier 4 pages | written (Sonnet, two to four posts per writer) and reviewed by separate agents on another model, 2026-12-30, no native review yet: journal hub and 79 posts in batches 1 to 5 (17, 18, 12, 15, 17), 68 of them Korea-only. More batches follow |
+| Tier 4 pages | written (Sonnet, two to four posts per writer) and reviewed by separate agents on another model, 2026-12-30, no native review yet: journal hub and 94 posts in batches 1 to 6 (17, 18, 12, 15, 17, 15), 83 of them Korea-only. More batches follow |
 | Live | yes, `live: true` since 2026-12-30 (Tier 1; 81 indexable URLs, 100 with Tier 2, 244 with Tier 3 batches 1 to 4, Goful's 3 pages unlisted) |
 | Native review | none (NATIVE REVIEWER: none). Every page is logged as "no native review yet" |
 
@@ -456,6 +456,21 @@ Queries that moved to a post: `무분할 루틴` (LiftLog page), `쇼기 룰` (S
 | journal/when-to-replace-household-items* | Whileback | `수세미 교체` | `수세미 교체 주기`, `수세미 교체 시기`, `설거지 수세미 교체 주기` |
 | journal/cosmetics-expiry-dates* | Whileback | `화장품 유통기한` | `화장품 유통기한 지난거`, `화장품 유통기한 확인`, `화장품 유통기한 보는법` |
 | journal/houseplant-watering* | Whileback | `화분 물주기` | `화분 물주기 표`, `화분 물주기 방법`, `화분 물주기 수돗물` |
+| journal/public-holidays-2027* | Soon. | `2027 공휴일` | `2027년 공휴일`, `2027 공휴일 달력`, `2027 공휴일 수` |
+| journal/substitute-holidays* | Soon. | `대체공휴일` | `대체공휴일 기준`, `대체공휴일 적용 대상`, `대체공휴일 휴일수당` |
+| journal/seollal-and-chuseok-2027* | Soon. | `2027년 설날` | `2027 설날 연휴`, `2027년 설날 날짜`, `2027년 추석` |
+| journal/suneung-2028* | Soon. | `2028 수능` | `2028 수능 날짜`, `2028 수능 개편안`, `2028 수능 과목` |
+| journal/how-to-count-anniversaries* | Soon. | `기념일 계산` | `기념일 계산기`, `기념일 계산법`, `커플 기념일 계산기` |
+| journal/baby-100-days-and-first-birthday* | Soon. | `아기 백일` | `아기 백일 계산기`, `아기 백일 계산법`, `아기 백일 날짜 계산법` |
+| journal/wedding-anniversary-names* | Soon. | `결혼기념일` | `결혼기념일 이름`, `결혼 기념일 명칭`, `은혼식 금혼식` |
+| journal/sixtieth-and-seventieth-birthdays* | Soon. | `환갑 나이` | `환갑 나이 계산`, `환갑 나이 몇년생`, `환갑 나이 만나이` |
+| journal/military-discharge-date* | Soon. | `전역일 계산` | `전역일 계산기`, `육군 전역일 계산기`, `군대 전역일 계산기` |
+| journal/auspicious-moving-days-2027* | Soon. | `손없는날 2027` | `2027년 손없는날 달력`, `손없는날 2027 1월`, `손없는날 2027 2월` |
+| journal/moving-checklist* | Soon. | `이사 체크리스트` | `이사 준비 체크리스트`, `이사 준비 순서`, `원룸 이사 체크리스트` |
+| journal/travel-packing-list* | Soon. | `여행 준비물 체크리스트` | `해외 여행 준비물 체크리스트`, `일본 여행 준비물 체크리스트`, `국내 여행 준비물 체크리스트` |
+| journal/passport-validity* | Soon. | `여권 유효기간` | `여권 유효기간 6개월 미만`, `여권 유효기간 6개월 미만 일본`, `여권 유효기간 만료 재발급` |
+| journal/car-inspection-dates* | Soon. | `자동차검사 기간` | `자동차검사 기간 지나면`, `자동차검사 과태료`, `자동차검사 기간 조회` |
+| journal/licence-renewal-period* | Soon. | `운전면허 갱신기간` | `운전면허 갱신기간 확인`, `운전면허 갱신기간 초과`, `운전면허 갱신기간 지나면` |
 
 ## Content that needs care in Korea
 
