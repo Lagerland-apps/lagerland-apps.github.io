@@ -254,7 +254,7 @@ faq:
     a: "네, 앱을 한국어로 쓸 수 있어요. Siri 문구도 한국어로 돼요."
 
 related_journal:
-  anchor: "반려동물 진료 기록에 꼭 담아야 할 내용과 그 기록을 요구하는 곳"
+  anchor: "강아지 예방접종 증명서와 챙겨 둘 진료기록"
 
 enrichment:
   use_cases:

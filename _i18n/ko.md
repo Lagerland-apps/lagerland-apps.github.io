@@ -13,7 +13,7 @@ Pages are written from the ENGLISH pages, never from another translation.
 | Tier 1 pages | written (Sonnet, one writer per app page) and reviewed by separate agents on another model 2026-12-29/30, no native review yet: home, apps hub, 26 app pages (Goful unlisted), 26 support pages, 26 privacy policies + Clippet terms, about, support hub, transparency (+ `_data/i18n_transparency/ko.yml`), llms.txt, llms-full.txt, 26 OG cards. Home, hub, about and every app page had a blind back-translation check |
 | Tier 2 pages | written (Sonnet, one writer per page) and reviewed by nine separate agents on another model 2026-12-30, no native review yet: 6 guides, 6 local-only guides (iphone-screen-time-limits, shift-calendar-apps, iphone-countdown-widget, one-time-purchase-iphone-apps, bill-splitting-apps, iphone-measure-apps), 5 audience pages (for/indie-ios-developers included, as in Japanese), both hubs, 17 llms.txt lines. Tier 2 complete |
 | Tier 3 pages | written (Sonnet, two to four pages per writer) and reviewed by separate agents on another model 2026-12-30, no native review yet: hub and 143 comparisons in batches 1 to 4 (11, 30, 36, 66), incl. 76 Korea-only: duolingo-chess, chess-online-dobest, age-of-history, civilization-6, stresswatch, sleep-cycle, pillow, sleep-routine, condi, ringconn, gyodaewang, myduty, today-duty, gyodae-dalryeok, supershift, planfit, fleek, burnfit, gymwork, nike-training-club, freeletics, jamgeul-sigan, turning, lockchest, appblock, yeolpumta, focusflight, todomate, todoist, ticktick, structured, microsoft-to-do, google-tasks, apple-reminders, things-3, tiimo, routinery, my-routine, focus-to-do, thedaybefore, dday-count, daybox, mycle, barabom, intopet, video-compressor, ilovepdf, smallpdf, alpdf, bandizip-mac, the-unarchiver, keka, clipy, copyclip, alfred, naver-smartboard, aloha-browser, firefox-focus, duckduckgo, naver-whale, banksalad, whatssub, pyeonhan-gagyebu, weple, travipocket, toss-split, iphone-measure-app, camtoplan, ohouse-3d, magicplan, block-blast, logic-square, brain-test, lumosity, peak, smpro. Tier 3 complete; what was left out and why: see the research file |
-| Tier 4 pages | written (Sonnet, two to four posts per writer) and reviewed by separate agents on another model, 2026-12-30, no native review yet: journal hub and 47 posts in batches 1 to 3 (17, 18, 12), 39 of them Korea-only. More batches follow |
+| Tier 4 pages | written (Sonnet, two to four posts per writer) and reviewed by separate agents on another model, 2026-12-30, no native review yet: journal hub and 62 posts in batches 1 to 4 (17, 18, 12, 15), 52 of them Korea-only. More batches follow |
 | Live | yes, `live: true` since 2026-12-30 (Tier 1; 81 indexable URLs, 100 with Tier 2, 244 with Tier 3 batches 1 to 4, Goful's 3 pages unlisted) |
 | Native review | none (NATIVE REVIEWER: none). Every page is logged as "no native review yet" |
 
@@ -424,6 +424,21 @@ Queries that moved to a post: `무분할 루틴` (LiftLog page), `쇼기 룰` (S
 | journal/night-work-health-check* | AfterShift | `야간작업 특수건강진단` | `야간작업 특수건강진단 대상`, `야간작업 특수건강진단 주기`, `야간작업 특수건강진단 항목` |
 | journal/is-night-work-bad-for-you* | AfterShift | `야간근무 건강` | `야간근무 수명`, `밤낮 바뀌면 암`, `밤낮 바뀌면 수명` |
 | journal/reset-your-body-clock* | AfterShift | `수면패턴 바꾸기` | `수면패턴 바꾸기 밤샘`, `밤낮 바뀜`, `생체시계` |
+| journal/puppy-and-kitten-vaccination-schedule | Pawza | `강아지 예방접종` | `강아지 예방접종 주기`, `강아지 예방접종 순서`, `강아지 예방접종 몇차까지` |
+| journal/pet-medical-records-what-to-keep | Pawza | `강아지 예방접종 증명서` | `강아지 예방접종 증명서 발급`, `강아지 예방접종 증명서 온라인 발급`, `강아지 광견병 예방접종 증명서` |
+| journal/cat-vaccination-schedule* | Pawza | `고양이 백신` | `고양이 백신 접종 시기`, `고양이 백신 종류`, `고양이 백신 주기` |
+| journal/dog-combination-vaccine-types* | Pawza | `강아지 종합백신` | `강아지 종합백신 dhppl`, `강아지 종합백신 4종`, `강아지 종합백신 주기` |
+| journal/rabies-shots-for-dogs* | Pawza | `광견병 예방접종` | `광견병 예방접종 주기`, `광견병 예방접종 비용`, `광견병 예방접종 증명서` |
+| journal/dog-registration-and-microchip* | Pawza | `동물등록` | `동물등록 방법`, `강아지 내장칩 비용`, `동물등록 변경신고` |
+| journal/heartworm-prevention* | Pawza | `강아지 심장사상충` | `강아지 심장사상충 약`, `강아지 심장사상충 약 주기`, `강아지 심장사상충 증상` |
+| journal/heartworm-in-cats* | Pawza | `고양이 심장사상충` | `고양이 심장사상충 약`, `고양이 심장사상충 주기`, `고양이 심장사상충 증상` |
+| journal/deworming-schedule* | Pawza | `강아지 구충제` | `강아지 구충제 주기`, `강아지 구충제 종류`, `강아지 구충제 범위` |
+| journal/ticks-on-dogs* | Pawza | `강아지 진드기` | `강아지 진드기 제거`, `강아지 진드기 제거 방법`, `강아지 진드기 물렸을 때` |
+| journal/dog-and-cat-health-checks* | Pawza | `강아지 건강검진` | `강아지 건강검진 주기`, `강아지 건강검진 금식`, `강아지 건강검진 항목` |
+| journal/dog-and-cat-age-chart* | Pawza | `강아지 나이` | `강아지 나이 계산법`, `강아지 나이 사람 나이`, `강아지 나이 계산표` |
+| journal/dog-and-cat-breathing-rate* | Pawza | `강아지 호흡` | `강아지 호흡수`, `강아지 정상 호흡수`, `강아지 호흡수 40회` |
+| journal/dog-and-cat-ideal-weight* | Pawza | `강아지 몸무게` | `강아지 적정 몸무게`, `강아지 평균 몸무게`, `강아지 몸무게 예측` |
+| journal/vet-fees-in-korea* | Pawza | `동물병원 진료비` | `동물병원 진료비 공개`, `동물병원 진료비 비교`, `동물병원 진료비 게시` |
 
 ## Content that needs care in Korea
 
