@@ -94,6 +94,7 @@ SKIP_EXACT = {
     "google9835ba948bb89980.html",
     "yandex_ad81e17bf10db464.html",
     "naver8c063a2d4bfcc331b0d1f7f45c9ef55b.html",
+    "naver9c6ea044db1ba8279024836a7ed9f1ee.html",
 }
 # Translated pages live under /<code>/ (TRANSLATION.md). Each has an explicit permalink, so path_to_url maps
 # them like any other page. A language is pinged only once `_data/locales.yml` marks it `live: true`; before
