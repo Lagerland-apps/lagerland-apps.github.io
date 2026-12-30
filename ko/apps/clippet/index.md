@@ -173,7 +173,7 @@ privacy:
 
 faq:
   - q: "Clippet은 어떤 앱인가요?"
-    a: "iPhone, iPad, Mac용 클립보드 앱이에요. 복사한 텍스트, 링크, 이미지, 동영상, PDF, 오디오, 파일, 코드를 미리보기와 함께 기록해요. 클립은 검색하고 고정하고 태그나 이름을 붙일 수 있고, 클립 속 전화번호, 주소, 날짜, 일회용 코드도 찾아 줘요. 동기화는 내 iCloud로 하고, 계정은 없어요."
+    a: "iPhone, iPad, Mac용 클립보드 앱이에요. 복사한 텍스트, 링크, 이미지, 동영상, PDF, 오디오, 파일, 코드를 미리보기와 함께 기록해요. 클립은 검색하고 고정하고 태그나 이름을 붙일 수 있고, 클립 속 전화번호, 주소, 날짜, 일회용 코드도 찾아 줘요. 동기화는 내 iCloud로 하고, 계정은 없어요. 다른 앱과의 차이는 <a href=\"/ko/alternatives/maccy/\">Maccy</a>, <a href=\"/ko/alternatives/paste-app/\">Paste</a>, <a href=\"/ko/alternatives/raycast/\">Raycast</a>, <a href=\"/ko/alternatives/alfred/\">Alfred</a>, <a href=\"/ko/alternatives/clipy/\">Clipy</a>, <a href=\"/ko/alternatives/naver-smartboard/\">네이버 스마트보드</a> 비교에 정리했어요."
   - q: "iPhone에서도 백그라운드로 클립보드가 저장되나요?"
     a: "아니요. iOS는 어떤 앱에도 백그라운드에서 클립보드를 읽게 허용하지 않아서, iPhone과 iPad에서는 Clippet 앱을 열 때마다 가장 최근에 복사한 것을 저장해요. ‘다른 앱에서 붙여넣기’를 ‘허용’으로 설정하면 묻지 않고 저장돼요. 보관함을 열지 않고 저장하려면 ‘최신 클립’ 위젯의 ‘마지막 복사본 붙여넣기’나 Clippet 키보드의 ‘저장’을 탭하거나, 공유 시트에서 Clippet으로 보내세요. Mac에서는 앱이 실행 중이면 복사할 때마다 백그라운드에서 저장돼요."
   - q: "iPhone과 Mac 사이에 동기화되나요?"

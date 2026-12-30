@@ -1,0 +1,205 @@
+---
+layout: default
+local_only: true
+permalink: /ko/alternatives/clipy/
+title: "Clipy 단축키와 버전, 대신 쓸 맥 클립보드 앱"
+quick_answer: "Clipy는 복사 기록과 스니펫을 단축키로 꺼내 쓰는 Mac용 오픈 소스 클립보드 앱이에요. 기본 단축키는 ⇧⌘V이고, macOS 14 이상이 필요해요. 최신 버전은 2026년 12월 27일에 나온 2.0.0이에요. iPhone에서 복사한 것까지 남기고 싶다면 Lagerland Apps가 만든 Clippet 앱이 있어요. iPhone, iPad, Mac에서 쓰고 내 iCloud로 동기화해요. Mac만 쓰고 소스가 공개된 앱을 원한다면 Clipy가 더 맞아요."
+seo:
+  title: "Clipy 맥 클립보드 단축키 | Clippet"
+  description: "Clipy의 기본 단축키, 최신 버전, 필요한 macOS를 정리했어요. 아이폰까지 동기화하는 Clippet 앱과 다른 점도 비교해요."
+  keywords:
+    - "clipy"
+    - "clipy for mac"
+    - "clipy github"
+    - "clipy macos"
+    - "맥 클립보드"
+    - "맥 클립보드 단축키"
+    - "맥북 클립보드"
+last_updated: 2026-12-30
+---
+{%- include t.html -%}
+{%- assign app = site.apps | where: "slug", "clippet" | first -%}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "{{ site.url }}/ko/alternatives/clipy/#webpage",
+  "url": "{{ site.url }}/ko/alternatives/clipy/",
+  "name": {{ page.seo.title | jsonify }},
+  "description": {{ page.seo.description | jsonify }},
+  "isPartOf": { "@id": "{{ site.url }}/ko/#website" },
+  "about": { "@id": "{{ site.url }}/#organization" },
+  "inLanguage": "ko",
+  "breadcrumb": {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Lagerland Apps", "item": "{{ site.url }}/ko/" },
+      { "@type": "ListItem", "position": 2, "name": "비교", "item": "{{ site.url }}/ko/alternatives/" },
+      { "@type": "ListItem", "position": 3, "name": "Clipy 비교", "item": "{{ site.url }}/ko/alternatives/clipy/" }
+    ]
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "ko",
+  "mainEntity": [
+    { "@type": "Question", "name": "Clipy의 맥 클립보드 단축키는 뭔가요?", "acceptedAnswer": { "@type": "Answer", "text": "기본값은 메인 메뉴 ⇧⌘V, 기록 ⌃⌘V, 스니펫 ⇧⌘B예요. 메뉴 막대 아이콘을 숨겨 두었다면 ⌃⌥⇧⌘V로 설정을 여세요. 단축키는 모두 설정에서 바꿀 수 있어요." } },
+    { "@type": "Question", "name": "Clipy는 지금도 업데이트되나요?", "acceptedAnswer": { "@type": "Answer", "text": "네. 2026년 12월 27일에 2.0.0이 나왔고, 메뉴 검색, 스니펫 매크로, 새 스니펫 편집기가 들어갔어요. 1.3.0보다 오래된 버전을 쓰고 있다면 업데이트하기 전에 스니펫 같은 중요한 데이터를 먼저 내보내라고 개발자가 안내해요." } },
+    { "@type": "Question", "name": "Clipy는 무료인가요?", "acceptedAnswer": { "@type": "Answer", "text": "네. MIT 라이선스의 오픈 소스 앱이에요. 개발을 돕고 싶다면 Open Collective나 GitHub Sponsors에서 후원하면 돼요." } },
+    { "@type": "Question", "name": "Clipy를 iPhone에서도 쓸 수 있나요?", "acceptedAnswer": { "@type": "Answer", "text": "Clipy는 macOS용 앱이에요. iPhone과 Mac에서 같은 기록을 쓰려면 Clippet처럼 iCloud로 동기화하는 앱을 고르세요." } },
+    { "@type": "Question", "name": "Clipy 말고 다른 맥 클립보드 앱은 뭐가 있나요?", "acceptedAnswer": { "@type": "Answer", "text": "Mac 전용 오픈 소스 앱으로는 Maccy가 있고, iPhone까지 지원하는 앱으로는 Clippet과 Paste가 있어요." } }
+  ]
+}
+</script>
+
+<section class="hero hero--home">
+  <div class="hero-left reveal">
+    <p class="overline">오픈 소스 · Mac 단축키 · iPhone 동기화</p>
+    <h1 class="h1">맥 클립보드 앱 Clipy<br><span class="gradient-text">단축키와 대체 앱</span></h1>
+    <p class="lead">Clipy 앱은 복사한 것과 자주 쓰는 스니펫을 Mac 단축키로 불러와요. iPhone에서 복사한 것도 Mac에서 써야 한다면 Clippet 앱과 비교해 보세요.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="{% include l.html url="/apps/clippet/" %}"{% if l_en %} hreflang="en"{% endif %}>Clippet 앱 보기{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+      <a class="btn btn-secondary" href="#compare">차이 보기</a>
+    </div>
+  </div>
+</section>
+
+{% include quick-answer.html %}
+
+<section id="compare" class="section reveal">
+  <h2 class="h2">Clipy와 Clippet, 무엇이 다를까</h2>
+  <p class="lead">Clipy 정보는 GitHub 저장소와 릴리스 페이지에서 가져왔어요.</p>
+  <div class="grid grid-2 stagger">
+    <div class="card">
+      <div class="card-title">단축키로 꺼내기</div>
+      <div class="card-text"><strong>Clippet:</strong> Clippet Pro에서는 어느 앱에서든 ⌥⌘V로 ‘빠른 붙여넣기’가 열려요. 메뉴 막대의 최근 클립 10개는 무료예요.<br><br><strong>Clipy:</strong> ⇧⌘V는 메인 메뉴, ⌃⌘V는 기록, ⇧⌘B는 스니펫을 열어요. 단축키는 설정에서 바꿀 수 있어요.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">스니펫과 매크로</div>
+      <div class="card-text"><strong>Clippet:</strong> 자주 쓰는 클립은 고정해 두고, 이름과 태그를 붙여 찾아요. 고정은 몇 개든 무료예요.<br><br><strong>Clipy:</strong> 스니펫을 폴더로 나눠 관리해요. 붙여 넣는 순간의 날짜나 클립보드 텍스트를 채워 주는 매크로도 있어요.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">검색</div>
+      <div class="card-text"><strong>Clippet:</strong> 텍스트, 이름, 태그, 링크 제목, 파일 이름을 찾아요. 이미지 속 글자는 검색되지 않아요.<br><br><strong>Clipy:</strong> 2.0.0부터는 단축키로 연 메뉴에서 바로 검색해요. 복사한 텍스트, 이미지에서 인식한 글자, 스니펫 내용이 모두 대상이에요.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">iPhone과 함께 쓰기</div>
+      <div class="card-text"><strong>Clippet:</strong> iPhone과 iPad에도 앱이 있고, 클립이 내 iCloud로 동기화돼요. 두 기기에서는 앱을 열 때 가장 최근에 복사한 것이 저장돼요.<br><br><strong>Clipy:</strong> macOS용 앱이라 Mac 안에서 쓰는 도구예요.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">필요한 macOS</div>
+      <div class="card-text"><strong>Clippet:</strong> macOS 26 이상이 필요해요. iPhone과 iPad는 iOS 26, iPadOS 26부터예요.<br><br><strong>Clipy:</strong> 2.0.0은 macOS 14 Sonoma 이상에서 써요. macOS 13 Ventura를 지원하는 마지막 버전은 1.4.2예요.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">비용과 소스 코드</div>
+      <div class="card-text"><strong>Clippet:</strong> 무료로 내려받아요. 전체 기록과 보드 같은 Clippet Pro 기능은 {P_MONTHLY@clippet}/월, {P_YEARLY@clippet}/년 또는 평생 이용권 {P_LIFETIME@clippet}이에요.<br><br><strong>Clipy:</strong> MIT 라이선스로 소스가 공개돼 있어요. 개발을 위한 후원도 받고 있어요.</div>
+    </div>
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">표로 보는 Clippet과 Clipy</h2>
+  <p class="lead">기기, 단축키, 검색 범위를 나란히 놓았어요.</p>
+  <div class="card" style="overflow-x:auto;padding:0;">
+    <table class="compare-matrix" style="width:100%;border-collapse:collapse;font-size:var(--text-sm);">
+      <thead>
+        <tr style="text-align:left;">
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">기능</th>
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">Clippet</th>
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">Clipy</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>사용 기기</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">iPhone, iPad, Mac</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Mac</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>필요한 macOS</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">macOS 26 이상</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">macOS 14 이상</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>단축키</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">⌥⌘V(Clippet Pro)</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">⇧⌘V, ⌃⌘V, ⇧⌘B</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>자주 쓰는 문구</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">고정, 태그, 보드(Pro)</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">스니펫, 매크로</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>이미지 속 글자 검색</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">지원 안 함</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">2.0.0부터 지원</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>기기 간 동기화</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">내 iCloud, 무료</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Mac용 앱</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>소스 코드</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">비공개</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">공개, MIT 라이선스</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>가격</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">무료, Clippet Pro는 유료</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">무료</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);"><strong>맞는 사람</strong></td><td style="padding:var(--s-3) var(--s-4);">iPhone과 Mac을 함께 쓰는 사람</td><td style="padding:var(--s-3) var(--s-4);">Mac만 쓰는 사람</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="testimonials-footnote" style="margin-top:var(--s-3);">Clipy 정보는 GitHub 저장소와 릴리스 페이지 기준이고, Clippet 가격은 한국 App Store 기준이에요(2026년 12월 30일 확인). 가격과 기능은 바뀔 수 있어요.</p>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">내 Mac에는 어느 쪽이 맞을까</h2>
+  <div class="grid grid-2 stagger">
+    <div class="card">
+      <div class="card-title">Clippet 앱이 맞는 사람</div>
+      <ul class="bullets">
+        <li>iPhone에서 복사한 것을 Mac에 붙여 넣는 사람</li>
+        <li>복사한 주소나 일회용 코드를 ‘스마트 액션’으로 바로 쓰려는 사람</li>
+        <li>동영상, PDF, 오디오까지 미리보기로 남기려는 사람</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="card-title">Clipy 앱이 맞는 사람</div>
+      <ul class="bullets">
+        <li>소스가 공개된 앱을 쓰고 싶은 사람</li>
+        <li>스니펫에 날짜 같은 매크로를 넣어 쓰는 사람</li>
+        <li>이미지 속 글자까지 검색해야 하는 사람</li>
+        <li>macOS 14나 15에 머물러 있는 사람</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+{% if app %}
+<section class="section reveal">
+  <h2 class="h2">Clippet 앱 소개</h2>
+  <div class="grid grid-2 stagger">
+    {% include app-card.html app=app %}
+  </div>
+</section>
+{% endif %}
+
+<section id="faq" class="section reveal">
+  <div class="section-center"><p class="overline">질문</p><h2 class="h2">자주 묻는 질문</h2></div>
+  <div class="faq">
+    <details class="faq-item" open><summary>Clipy의 맥 클립보드 단축키는 뭔가요?</summary><div class="faq-a">기본값은 메인 메뉴 ⇧⌘V, 기록 ⌃⌘V, 스니펫 ⇧⌘B예요. 메뉴 막대 아이콘을 숨겨 두었다면 ⌃⌥⇧⌘V로 설정을 여세요. 단축키는 모두 설정에서 바꿀 수 있어요.</div></details>
+    <details class="faq-item"><summary>Clipy는 지금도 업데이트되나요?</summary><div class="faq-a">네. 2026년 12월 27일에 2.0.0이 나왔고, 메뉴 검색, 스니펫 매크로, 새 스니펫 편집기가 들어갔어요. 1.3.0보다 오래된 버전을 쓰고 있다면 업데이트하기 전에 스니펫 같은 중요한 데이터를 먼저 내보내라고 개발자가 안내해요.</div></details>
+    <details class="faq-item"><summary>Clipy는 무료인가요?</summary><div class="faq-a">네. MIT 라이선스의 오픈 소스 앱이에요. 개발을 돕고 싶다면 Open Collective나 GitHub Sponsors에서 후원하면 돼요.</div></details>
+    <details class="faq-item"><summary>Clipy를 iPhone에서도 쓸 수 있나요?</summary><div class="faq-a">Clipy는 macOS용 앱이에요. iPhone과 Mac에서 같은 기록을 쓰려면 Clippet처럼 iCloud로 동기화하는 앱을 고르세요.</div></details>
+    <details class="faq-item"><summary>Clipy 말고 다른 맥 클립보드 앱은 뭐가 있나요?</summary><div class="faq-a">Mac 전용 오픈 소스 앱으로는 <a href="{% include l.html url="/alternatives/maccy/" %}"{% if l_en %} hreflang="en"{% endif %}>Maccy{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>가 있고, iPhone까지 지원하는 앱으로는 Clippet과 <a href="{% include l.html url="/alternatives/paste-app/" %}"{% if l_en %} hreflang="en"{% endif %}>Paste{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>가 있어요.</div></details>
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">다른 클립보드 앱 비교</h2>
+  <p class="lead">단축키와 검색 방식이 다른 앱도 비교해 보세요.</p>
+  <div class="grid grid-3 stagger">
+    <a class="card" href="/ko/alternatives/copyclip/">
+      <div class="card-title">CopyClip Mac 앱, 한국어로 쓸 대체 앱</div>
+      <div class="card-text">이전 macOS에서 무료로 단순하게 쓰려면 CopyClip 앱을 고르세요. Clippet 앱은 한국어를 지원하고 iPhone과 iPad까지 동기화돼요.</div>
+    </a>
+    <a class="card" href="/ko/alternatives/alfred/">
+      <div class="card-title">맥 알프레드 클립보드 기록 켜는 법과 대체 앱</div>
+      <div class="card-text">Alfred는 앱 실행과 자동화까지 하는 런처이고, 클립보드 기록에는 유료 Powerpack이 필요해요. 복사 기록만 쓸 거라면 Clippet 앱을 무료로 시작해 보세요.</div>
+    </a>
+    <a class="card" href="/ko/alternatives/naver-smartboard/">
+      <div class="card-title">네이버 스마트보드 아이폰 키보드와 클립보드 앱</div>
+      <div class="card-text">네이버 스마트보드는 번역과 검색이 되는 키보드이고, Clippet 앱은 복사한 것을 기록으로 남겨요. 쓰임새가 달라 함께 써도 돼요.</div>
+    </a>
+  </div>
+  <div class="actions" style="margin-top:var(--s-4);justify-content:center;">
+    <a class="btn btn-secondary" href="{% include l.html url="/alternatives/" %}"{% if l_en %} hreflang="en"{% endif %}>{{ t.alt_all_comparisons }}{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>
+
+<section class="cta-section reveal">
+  <p class="overline">사용해 보기</p>
+  <h2 class="h2">iPhone에서 복사하고 Mac에서 붙여넣기</h2>
+  <p class="lead">Clippet 앱은 무료로 써 볼 수 있어요. 무료 버전에서는 고정한 클립과 최근 30일 기록이 보여요.</p>
+  <div class="actions">
+    <a class="btn btn-primary" href="{% include l.html url="/apps/clippet/" %}"{% if l_en %} hreflang="en"{% endif %}>Clippet 자세히 보기{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>

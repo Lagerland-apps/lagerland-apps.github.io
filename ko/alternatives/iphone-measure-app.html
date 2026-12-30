@@ -1,0 +1,199 @@
+---
+layout: default
+local_only: true
+permalink: /ko/alternatives/iphone-measure-app/
+title: "아이폰 측정앱 정확도, 그리고 함께 쓸 앱"
+quick_answer: "아이폰 측정앱은 Apple이 만든 무료 ‘측정’ 앱이고, Apple은 측정값이 근사치라고 밝혀요. 윤곽이 분명한 사물을 0.5~3m 거리에 두고 잴 때 결과가 가장 좋다고 해요. 길이 하나만 알면 된다면 측정 앱으로 충분해요. 가구나 가전이 집 안 자리에 들어가는지까지 알고 싶다면 Lagerland Apps가 만든 Does It Fit? 앱이 있어요. 자리 크기를 저장해 두고 제품 크기를 입력하면 맞는지 알려 줘요."
+seo:
+  title: "아이폰 측정앱 정확도 | Does It Fit?"
+  description: "아이폰 측정앱은 얼마나 정확할까요? Apple이 안내하는 정확도와 재는 거리, 잴 수 있는 것을 정리하고 Does It Fit? 앱과 비교했어요."
+  keywords:
+    - "아이폰 측정앱"
+    - "아이폰 측정 정확도"
+    - "아이폰 측정"
+    - "아이폰 측정기능"
+    - "측정 앱"
+last_updated: 2026-12-30
+---
+{%- include t.html -%}
+{%- assign app = site.apps | where: "slug", "doesitfit" | first -%}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "{{ site.url }}/ko/alternatives/iphone-measure-app/#webpage",
+  "url": "{{ site.url }}/ko/alternatives/iphone-measure-app/",
+  "name": {{ page.seo.title | jsonify }},
+  "description": {{ page.seo.description | jsonify }},
+  "isPartOf": { "@id": "{{ site.url }}/ko/#website" },
+  "about": { "@id": "{{ site.url }}/#organization" },
+  "inLanguage": "ko",
+  "breadcrumb": {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Lagerland Apps", "item": "{{ site.url }}/ko/" },
+      { "@type": "ListItem", "position": 2, "name": "비교", "item": "{{ site.url }}/ko/alternatives/" },
+      { "@type": "ListItem", "position": 3, "name": "측정 앱 비교", "item": "{{ site.url }}/ko/alternatives/iphone-measure-app/" }
+    ]
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "ko",
+  "mainEntity": [
+    { "@type": "Question", "name": "아이폰 측정앱은 정확한가요?", "acceptedAnswer": { "@type": "Answer", "text": "Apple은 측정값이 근사치라고 밝혀요. 윤곽이 분명한 사물을 iPhone에서 0.5~3m 거리에 두고 재면 결과가 가장 좋아요. 빠듯한 자리에 넣을 가구나 가전은 실제 줄자로 다시 재세요." } },
+    { "@type": "Question", "name": "아이폰 측정기능으로 무엇을 잴 수 있나요?", "acceptedAnswer": { "@type": "Answer", "text": "주변 사물의 길이와 직사각형 사물의 크기를 재요. iPhone 12 Pro 이상 같은 지원 모델에서는 사람 키도 재요." } },
+    { "@type": "Question", "name": "Does It Fit? 앱의 카메라 측정은 더 정확한가요?", "acceptedAnswer": { "@type": "Answer", "text": "더 정확하다고 말할 근거는 없어요. 똑같이 카메라로 잰 추정치거든요. 대신 측정값마다 신뢰도가 나오고, 저장하기 전에 숫자를 고칠 수 있어요." } },
+    { "@type": "Question", "name": "두 앱을 같이 써도 되나요?", "acceptedAnswer": { "@type": "Answer", "text": "네. 측정 앱에서 읽은 숫자를 Does It Fit? 앱에 직접 입력해 자리로 저장하면 돼요." } },
+    { "@type": "Question", "name": "Does It Fit? 앱은 무료인가요?", "acceptedAnswer": { "@type": "Answer", "text": "네, 카메라 측정을 포함한 모든 기능이 무료 버전에 들어 있어요. 공간 3개, 물건 3개, 제품 저장 5개, 크기 확인 10회까지이고, Pro에서는 이 한도가 없어져요. Pro는 가족 공유를 지원하지 않아요." } }
+  ]
+}
+</script>
+
+<section class="hero hero--home">
+  <div class="hero-left reveal">
+    <p class="overline">Apple 기본 앱 · 근사치 · 가구 크기 확인</p>
+    <h1 class="h1">아이폰 측정앱 정확도<br><span class="gradient-text">근사치로 충분할 때</span></h1>
+    <p class="lead">Apple의 ‘측정’ 앱은 카메라로 길이를 재 줘요. 그 숫자를 저장해 두고 매장에서 본 제품과 비교하려면 Does It Fit? 앱을 함께 쓰면 돼요. 측정 앱을 쓰는 순서는 <a href="/ko/guides/iphone-measure-apps/">iPhone 줄자 앱 가이드</a>에 있어요.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="{% include l.html url="/apps/doesitfit/" %}"{% if l_en %} hreflang="en"{% endif %}>Does It Fit? 앱 보기{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+      <a class="btn btn-secondary" href="#compare">차이 보기</a>
+    </div>
+  </div>
+</section>
+
+{% include quick-answer.html %}
+
+<section id="compare" class="section reveal">
+  <h2 class="h2">재는 앱과 맞춰 보는 앱</h2>
+  <p class="lead">측정 앱은 길이를 알려 주고, Does It Fit? 앱은 저장해 둔 자리에 제품이 들어가는지 알려 줘요.</p>
+  <div class="grid grid-2 stagger">
+    <div class="card">
+      <div class="card-title">재고 나서 할 수 있는 일</div>
+      <div class="card-text"><strong>Does It Fit?:</strong> 자리의 최대 너비, 높이, 깊이를 저장해 둬요. 제품 크기를 입력하면 ‘맞음’, ‘빠듯함’, ‘안 맞음’ 중 하나로 답해요.<br><br><strong>Apple 측정:</strong> 선을 그어 잰 길이를 보고, Mail이나 메시지로 친구에게 공유해요.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">정확도</div>
+      <div class="card-text"><strong>Does It Fit?:</strong> 카메라 측정값은 추정치이고 신뢰도가 높음, 보통, 낮음으로 표시돼요. 저장하기 전에 숫자를 고칠 수 있어요.<br><br><strong>Apple 측정:</strong> Apple은 측정값이 근사치라고 안내해요. 0.5~3m 거리에 있는 윤곽이 분명한 사물에서 결과가 가장 좋아요.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">직사각형과 상자</div>
+      <div class="card-text"><strong>Does It Fit?:</strong> ‘상자로 측정’은 어느 iPhone에서나 너비, 높이, 깊이를 한 번에 재요.<br><br><strong>Apple 측정:</strong> 직사각형 사물은 모서리를 감지해 크기를 자동으로 보여 줘요.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">iPhone Pro에서 더 되는 것</div>
+      <div class="card-text"><strong>Does It Fit?:</strong> LiDAR가 있는 iPhone Pro에서는 ‘촬영 후 측정’이 사진 한 장으로 상자 모양 물건의 크기를 추정해요.<br><br><strong>Apple 측정:</strong> iPhone 12 Pro 이상과 일부 iPad Pro에서는 큰 물체를 잴 때 가로세로 표시선이 나오고, 사람 키를 재고, 측정값을 저장할 수 있어요.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">가격과 기기</div>
+      <div class="card-text"><strong>Does It Fit?:</strong> 모든 기능을 기간 제한 없이 무료로 써 볼 수 있어요. 공간과 물건은 3개씩, 크기 확인은 10회, 제품 저장은 5개까지예요. 한도를 없애는 Pro는 월 {P_MONTHLY@doesitfit}, 연 {P_YEARLY@doesitfit}, 평생 이용권은 {P_LIFETIME@doesitfit}이에요. iPhone 전용이에요.<br><br><strong>Apple 측정:</strong> 무료이고 iPhone과 iPad에서 돼요.</div>
+    </div>
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">측정 앱과 Does It Fit? 비교표</h2>
+  <p class="lead">재는 방법과 재고 나서 남는 것을 중심으로 봤어요.</p>
+  <div class="card" style="overflow-x:auto;padding:0;">
+    <table class="compare-matrix" style="width:100%;border-collapse:collapse;font-size:var(--text-sm);">
+      <thead>
+        <tr style="text-align:left;">
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">기능</th>
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">Does It Fit?</th>
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">Apple 측정</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>만든 곳</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Lagerland Apps</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Apple</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>가격</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">무료, 한도 없는 Pro는 월 {P_MONTHLY@doesitfit}</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">무료</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>길이 재기</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">카메라, 카드나 A4 용지, 직접 입력</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">카메라</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>자동으로 재는 것</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">상자 모양 물건(LiDAR 필요)</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">직사각형 사물</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>재고 나서</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">저장한 자리와 비교해 판정</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Mail, 메시지로 공유</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>저장</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">자리, 물건, 고민 중인 제품</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">지원 모델에서 측정값</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>iPad</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">지원 안 함</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">지원</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);"><strong>맞는 사람</strong></td><td style="padding:var(--s-3) var(--s-4);">가구나 가전을 고르는 사람</td><td style="padding:var(--s-3) var(--s-4);">길이 하나만 필요한 사람</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="testimonials-footnote" style="margin-top:var(--s-3);">가격과 평점은 한국 App Store 기준이에요(2026년 12월 30일 확인). 측정 앱 평점은 5점 만점에 3.6점(평가 211개)이에요. 정확도 설명은 Apple의 iPhone 사용 설명서를 따랐어요. 가격과 기능은 바뀔 수 있어요.</p>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">어느 쪽을 열까</h2>
+  <div class="grid grid-2 stagger">
+    <div class="card">
+      <div class="card-title">Does It Fit? 앱이 맞는 경우</div>
+      <ul class="bullets">
+        <li>TV 자리나 세탁기 자리에 들어갈 제품을 고를 때</li>
+        <li>걸레받이나 통풍 자리를 빼고 따져야 할 때</li>
+        <li>선반 판이나 전등갓을 같은 크기로 바꾸고 싶을 때</li>
+        <li>인터넷이 안 되는 매장에서 저장한 크기를 볼 때</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="card-title">측정 앱이 맞는 경우</div>
+      <ul class="bullets">
+        <li>대략의 길이 하나만 알면 될 때</li>
+        <li>지원 모델로 사람 키를 재고 싶을 때</li>
+        <li>iPad로 재고 싶을 때</li>
+        <li>다른 앱 없이 바로 재고 싶을 때</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+{% if app %}
+<section class="section reveal">
+  <h2 class="h2">Does It Fit? 앱 소개</h2>
+  <div class="grid grid-2 stagger">
+    {% include app-card.html app=app %}
+  </div>
+</section>
+{% endif %}
+
+<section id="faq" class="section reveal">
+  <div class="section-center"><p class="overline">질문</p><h2 class="h2">자주 묻는 질문</h2></div>
+  <div class="faq">
+    <details class="faq-item" open><summary>아이폰 측정앱은 정확한가요?</summary><div class="faq-a">Apple은 측정값이 근사치라고 밝혀요. 윤곽이 분명한 사물을 iPhone에서 0.5~3m 거리에 두고 재면 결과가 가장 좋아요. 빠듯한 자리에 넣을 가구나 가전은 실제 줄자로 다시 재세요.</div></details>
+    <details class="faq-item"><summary>아이폰 측정기능으로 무엇을 잴 수 있나요?</summary><div class="faq-a">주변 사물의 길이와 직사각형 사물의 크기를 재요. iPhone 12 Pro 이상 같은 지원 모델에서는 사람 키도 재요.</div></details>
+    <details class="faq-item"><summary>Does It Fit? 앱의 카메라 측정은 더 정확한가요?</summary><div class="faq-a">더 정확하다고 말할 근거는 없어요. 똑같이 카메라로 잰 추정치거든요. 대신 측정값마다 신뢰도가 나오고, 저장하기 전에 숫자를 고칠 수 있어요.</div></details>
+    <details class="faq-item"><summary>두 앱을 같이 써도 되나요?</summary><div class="faq-a">네. 측정 앱에서 읽은 숫자를 Does It Fit? 앱에 직접 입력해 자리로 저장하면 돼요.</div></details>
+    <details class="faq-item"><summary>Does It Fit? 앱은 무료인가요?</summary><div class="faq-a">네, 카메라 측정을 포함한 모든 기능이 무료 버전에 들어 있어요. 공간 3개, 물건 3개, 제품 저장 5개, 크기 확인 10회까지이고, Pro에서는 이 한도가 없어져요. Pro는 가족 공유를 지원하지 않아요.</div></details>
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">다른 측정 앱 비교</h2>
+  <p class="lead">도면을 그리거나 가구를 배치하는 앱과도 비교했어요.</p>
+  <div class="grid grid-3 stagger">
+    <a class="card" href="/ko/alternatives/camtoplan/">
+      <div class="card-title">CamToPlan 가격과 PRO 차이, 대체 앱</div>
+      <div class="card-text">도면을 PNG나 DXF로 내보내야 한다면 CamToPlan 앱을 쓰세요. Does It Fit? 앱은 도면을 그리지 않고, 제품이 자리에 들어가는지 알려 줘요.</div>
+    </a>
+    <a class="card" href="/ko/alternatives/ohouse-3d/">
+      <div class="card-title">오늘의집 3D 인테리어 사용법과 가구 크기 확인</div>
+      <div class="card-text">방을 꾸민 모습을 미리 보려면 오늘의집 3D방꾸미기가 맞아요. Does It Fit? 앱은 제품이 자리에 들어가는지 변마다 치수로 확인해 줘요.</div>
+    </a>
+    <a class="card" href="/ko/alternatives/magicplan/">
+      <div class="card-title">magicplan 요금제와 쓰임새</div>
+      <div class="card-text">magicplan은 평면도와 보고서, 견적을 만드는 전문가용 앱이고 한국어가 없어요. 가구가 들어가는지만 궁금하면 Does It Fit? 앱을 보세요.</div>
+    </a>
+  </div>
+  <div class="actions" style="margin-top:var(--s-4);justify-content:center;">
+    <a class="btn btn-secondary" href="{% include l.html url="/alternatives/" %}"{% if l_en %} hreflang="en"{% endif %}>{{ t.alt_all_comparisons }}{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>
+
+<section class="cta-section reveal">
+  <p class="overline">사용해 보기</p>
+  <h2 class="h2">한 번 잰 자리, 매장에서 다시 쓰기</h2>
+  <p class="lead">자리 크기를 저장해 두면 제품 크기만 입력해도 들어가는지 바로 알 수 있어요.</p>
+  <div class="actions">
+    <a class="btn btn-primary" href="{% include l.html url="/apps/doesitfit/" %}"{% if l_en %} hreflang="en"{% endif %}>Does It Fit? 자세히 보기{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>

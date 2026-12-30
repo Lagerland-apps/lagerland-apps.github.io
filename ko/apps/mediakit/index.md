@@ -150,7 +150,7 @@ faq:
   - q: "작업을 자동화할 수 있나요?"
     a: "네. Pro에서는 도구를 이어 만든 작업을 ‘레시피’로 저장해 새 파일에 다시 실행할 수 있어요. Mac의 ‘폴더 자동화’는 지정한 폴더에 들어오는 파일마다 레시피를 실행해요. iPhone과 Mac의 단축어 앱에는 ‘동영상 압축’, ‘이미지 변환’, ‘이미지 압축’, ‘PDF 병합’, ‘ZIP 만들기’, ‘이미지에서 텍스트 추출’ 동작 6개가 있어요."
   - q: "온라인 변환 사이트와 무엇이 다른가요?"
-    a: "온라인 변환 사이트는 파일을 서버에 올려 처리한 뒤 돌려줘요. MediaKit 앱은 같은 작업을 iPhone, iPad, Mac 안에서 해요. 계약서도, 스캔본도, 가족 영상도 기기 밖으로 나가지 않고, 업로드를 기다릴 일도 없어요. 앱 하나로 파일 6종류를 다루고, 실행 전에 예상 크기를 보여 주고, 결과를 원본과 비교할 수 있어요."
+    a: "온라인 변환 사이트는 파일을 서버에 올려 처리한 뒤 돌려줘요. MediaKit 앱은 같은 작업을 iPhone, iPad, Mac 안에서 해요. 계약서도, 스캔본도, 가족 영상도 기기 밖으로 나가지 않고, 업로드를 기다릴 일도 없어요. 앱 하나로 파일 6종류를 다루고, 실행 전에 예상 크기를 보여 주고, 결과를 원본과 비교할 수 있어요. 서비스별 비교는 <a href=\"/ko/alternatives/ilovepdf/\">iLovePDF</a>, <a href=\"/ko/alternatives/smallpdf/\">Smallpdf</a>, <a href=\"/ko/alternatives/convertio/\">Convertio</a>, <a href=\"/ko/alternatives/alpdf/\">알PDF</a> 페이지에 있고, 압축 프로그램은 <a href=\"/ko/alternatives/bandizip-mac/\">반디집</a>, <a href=\"/ko/alternatives/keka/\">Keka</a>, <a href=\"/ko/alternatives/the-unarchiver/\">The Unarchiver</a>와 비교했어요."
   - q: "MediaKit은 한국어를 지원하나요?"
     a: "네, 앱을 한국어로 쓸 수 있어요."
 

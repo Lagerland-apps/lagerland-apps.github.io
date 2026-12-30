@@ -1,0 +1,201 @@
+---
+layout: default
+local_only: true
+permalink: /ko/alternatives/travipocket/
+title: "트라비포켓 가격과 여행 정산, 영수증 앱 비교"
+quick_answer: "트라비포켓은 여행에서 쓴 돈과 남은 예산을 적는 여행 가계부 앱이에요. 현지 통화로 적으면 원화로 바꿔 줘요. 일행을 초대해 지출을 함께 볼 수 있고, 누가 누구에게 얼마를 보낼지 계산하는 정산은 프리미엄 기능이에요. 저녁 영수증 한 장을 먹은 사람별로 바로 나눌 때는 Lagerland Apps가 만든 RightSplit 앱이 있어요. 영수증을 스캔해 각자 낼 금액을 메시지로 보내요. 여행 내내 일행 모두가 같은 장부를 봐야 한다면 트라비포켓이 더 잘 맞아요."
+seo:
+  title: "트라비포켓 가격과 여행 정산 | RightSplit"
+  description: "트라비포켓의 여행 가계부와 정산 기능, 프리미엄 가격을 정리했어요. 저녁 영수증 한 장을 항목별로 나누는 RightSplit 앱과 비교해 보세요."
+  keywords:
+    - "트라비포켓"
+    - "트라비 포켓"
+    - "트라비포켓 pc"
+    - "트라비포켓 여행 가계부"
+    - "트라비포켓 정산"
+last_updated: 2026-12-30
+---
+{%- include t.html -%}
+{%- assign app = site.apps | where: "slug", "rightsplit" | first -%}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "{{ site.url }}/ko/alternatives/travipocket/#webpage",
+  "url": "{{ site.url }}/ko/alternatives/travipocket/",
+  "name": {{ page.seo.title | jsonify }},
+  "description": {{ page.seo.description | jsonify }},
+  "isPartOf": { "@id": "{{ site.url }}/ko/#website" },
+  "about": { "@id": "{{ site.url }}/#organization" },
+  "inLanguage": "ko",
+  "breadcrumb": {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Lagerland Apps", "item": "{{ site.url }}/ko/" },
+      { "@type": "ListItem", "position": 2, "name": "비교", "item": "{{ site.url }}/ko/alternatives/" },
+      { "@type": "ListItem", "position": 3, "name": "트라비포켓 비교", "item": "{{ site.url }}/ko/alternatives/travipocket/" }
+    ]
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "ko",
+  "mainEntity": [
+    { "@type": "Question", "name": "트라비포켓은 무료로 쓸 수 있나요?", "acceptedAnswer": { "@type": "Answer", "text": "네. 무료로 받을 수 있고, 지출 기록, 여행 예산, 원화 환산, 여행 공유는 기본 기능이에요. 공유 여행 정산, AI 영수증 인식 무제한, 한 여행에 여러 통화 쓰기, 파일 내보내기는 프리미엄 기능이에요. 새로 가입하면 프리미엄 기능을 무료로 체험할 수 있다고 안내해요." } },
+    { "@type": "Question", "name": "트라비포켓 프리미엄은 자동 결제인가요?", "acceptedAnswer": { "@type": "Answer", "text": "고르는 요금제에 따라 달라요. 7일, 30일 패스는 한 번만 결제하고 자동 결제가 없어요. 연간 멤버십은 매년 자동으로 갱신되고, 설정 > [사용자 이름] > 구독에서 취소할 수 있어요." } },
+    { "@type": "Question", "name": "트라비포켓 기록을 PC에서 볼 수 있나요?", "acceptedAnswer": { "@type": "Answer", "text": "파일로 내보내면 볼 수 있어요. 프리미엄에서 여행 기록을 PDF, Excel, CSV 파일로 내보낼 수 있거든요." } },
+    { "@type": "Question", "name": "트라비포켓 대신 RightSplit 앱을 써도 되나요?", "acceptedAnswer": { "@type": "Answer", "text": "계산서 한 장을 나눌 때는 괜찮지만 여행 가계부를 대신하지는 못해요. Pro+ 스페이스는 내 휴대폰에만 저장되고 일행과 동기화되지 않아요. 토스나 카카오페이 송금 링크도 없어서, 받는 사람이 메시지에 적힌 금액을 보고 직접 보내야 해요." } }
+  ]
+}
+</script>
+
+<section class="hero hero--home">
+  <div class="hero-left reveal">
+    <p class="overline">여행 가계부 · 원화 환산 · 영수증 분할</p>
+    <h1 class="h1">트라비포켓 여행 정산<br><span class="gradient-text">영수증 한 장은 따로</span></h1>
+    <p class="lead">트라비포켓은 여행 내내 쓴 돈을 적고 예산을 확인하는 앱이에요. RightSplit 앱은 여럿이 다르게 먹은 저녁 계산서를 그 자리에서 나눌 때 써요.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="{% include l.html url="/apps/rightsplit/" %}"{% if l_en %} hreflang="en"{% endif %}>RightSplit 앱 보기{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+      <a class="btn btn-secondary" href="#compare">차이 보기</a>
+    </div>
+  </div>
+</section>
+
+{% include quick-answer.html %}
+
+<section id="compare" class="section reveal">
+  <h2 class="h2">여행을 기록하는 앱, 계산서를 나누는 앱</h2>
+  <p class="lead">App Store 설명에 따르면 트라비포켓은 여행 전체를 적는 가계부예요. RightSplit 앱은 계산서 한 장을 항목별로 나누는 데 집중해요.</p>
+  <div class="grid grid-2 stagger">
+    <div class="card">
+      <div class="card-title">주로 하는 일</div>
+      <div class="card-text"><strong>RightSplit:</strong> 영수증 항목마다 먹은 사람을 탭하면 각자 낼 금액을 계산해 메시지로 보내요.<br><br><strong>트라비포켓:</strong> 지출을 적을 때마다 오늘 쓴 돈과 남은 예산이 바뀌고, 날짜별, 카테고리별로 볼 수 있어요.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">영수증 읽기</div>
+      <div class="card-text"><strong>RightSplit:</strong> iPhone에서 읽고, 어느 줄이든 고칠 수 있어요. 첫 스캔은 무료이고 그 뒤에는 Pro+ 기능이에요.<br><br><strong>트라비포켓:</strong> 영수증을 찍으면 AI가 금액, 날짜, 가게, 결제 수단 등을 읽어 지출로 등록해요. 여행마다 무료 체험이 있고, 무제한은 프리미엄이에요.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">일행과 공유</div>
+      <div class="card-text"><strong>RightSplit:</strong> 일행은 앱을 설치하지 않아도 자기 금액을 메시지로 받아요.<br><br><strong>트라비포켓:</strong> 일행을 여행에 초대하면 모두 같은 지출을 봐요. 누가 누구에게 얼마를 보낼지 계산하는 정산은 프리미엄 기능이에요.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">여러 통화</div>
+      <div class="card-text"><strong>RightSplit:</strong> 여러 통화를 섞어 쓴 여행은 Pro+ 스페이스에서 유럽중앙은행 일일 환율로 통화 하나에 맞춰 정산해요.<br><br><strong>트라비포켓:</strong> 현지 통화로 적으면 원화로 환산해요. 한 여행에서 여러 나라, 여러 통화를 쓰는 것은 프리미엄이에요.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">가격</div>
+      <div class="card-text"><strong>RightSplit:</strong> 똑같이 나누기와 첫 영수증 스캔은 무료예요. Pro+는 연 {P_YEARLY@rightsplit}, 또는 한 번만 결제하는 {P_LIFETIME@rightsplit}이에요.<br><br><strong>트라비포켓:</strong> 무료로 받을 수 있어요. 프리미엄은 7일 패스 ￦2,200, 30일 패스 ￦3,300, 연간 멤버십 ￦29,000이에요. 패스는 한 번만 결제하고, 연간 멤버십은 매년 자동으로 갱신돼요.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">남는 기록</div>
+      <div class="card-text"><strong>RightSplit:</strong> 저장한 영수증을 다시 열어 고칠 수 있어요. 무료 버전은 최근 분할 5건을, Pro+는 전부 보관해요.<br><br><strong>트라비포켓:</strong> 글, 사진, 다녀온 장소를 여행 로그로 남기고, 방문한 나라를 3D 지구본에서 봐요.</div>
+    </div>
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">트라비포켓과 RightSplit 기능 비교</h2>
+  <p class="lead">정산과 영수증, 통화를 다루는 방식이 달라요.</p>
+  <div class="card" style="overflow-x:auto;padding:0;">
+    <table class="compare-matrix" style="width:100%;border-collapse:collapse;font-size:var(--text-sm);">
+      <thead>
+        <tr style="text-align:left;">
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">기능</th>
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">RightSplit</th>
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">트라비포켓</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>주된 용도</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">영수증 항목별 분할</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">여행 지출 기록</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>영수증 인식</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">첫 스캔 무료, 이후 Pro+</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">여행마다 무료 체험, 무제한은 프리미엄</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>일행과 공유</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">각자 메시지로 금액 받기</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">초대해서 같은 지출 보기</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>여행 정산</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Pro+ 스페이스, 내 휴대폰에만 저장</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">프리미엄</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>여러 통화 여행</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Pro+ 스페이스</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">프리미엄</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>파일 내보내기</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Pro+ 스페이스, CSV·PDF</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">프리미엄, PDF·Excel·CSV</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>지원 기기</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">iPhone</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">iPhone, iPad</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);"><strong>맞는 사람</strong></td><td style="padding:var(--s-3) var(--s-4);">계산서를 바로 나눌 사람</td><td style="padding:var(--s-3) var(--s-4);">여행 경비를 기록할 사람</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="testimonials-footnote" style="margin-top:var(--s-3);">가격과 평점은 한국 App Store 기준이에요(2026년 12월 30일 확인). 트라비포켓 평점은 5점 만점에 4.2점(평가 1,857개)이에요. 가격과 기능은 바뀔 수 있어요.</p>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">여행 전체인지, 저녁 한 끼인지</h2>
+  <div class="grid grid-2 stagger">
+    <div class="card">
+      <div class="card-title">RightSplit 앱이 맞는 사람</div>
+      <ul class="bullets">
+        <li>저녁 영수증을 먹은 사람별로 바로 나누려는 사람</li>
+        <li>일행에게 앱 설치를 부탁하고 싶지 않은 사람</li>
+        <li>영수증과 이름을 내 iPhone에만 두려는 사람</li>
+        <li>PayPal.me, Revolut, Venmo, Wise로 돈을 받는 사람</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="card-title">트라비포켓이 맞는 사람</div>
+      <ul class="bullets">
+        <li>여행 예산을 정하고 남은 돈을 확인하려는 사람</li>
+        <li>일행 모두가 같은 지출 내역을 봐야 하는 사람</li>
+        <li>여행 일기와 다녀온 나라까지 남기려는 사람</li>
+        <li>iPad에서도 쓰려는 사람</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+{% if app %}
+<section class="section reveal">
+  <h2 class="h2">RightSplit 앱 소개</h2>
+  <div class="grid grid-2 stagger">
+    {% include app-card.html app=app %}
+  </div>
+</section>
+{% endif %}
+
+<section id="faq" class="section reveal">
+  <div class="section-center"><p class="overline">질문</p><h2 class="h2">자주 묻는 질문</h2></div>
+  <div class="faq">
+    <details class="faq-item" open><summary>트라비포켓은 무료로 쓸 수 있나요?</summary><div class="faq-a">네. 무료로 받을 수 있고, 지출 기록, 여행 예산, 원화 환산, 여행 공유는 기본 기능이에요. 공유 여행 정산, AI 영수증 인식 무제한, 한 여행에 여러 통화 쓰기, 파일 내보내기는 프리미엄 기능이에요. 새로 가입하면 프리미엄 기능을 무료로 체험할 수 있다고 안내해요.</div></details>
+    <details class="faq-item"><summary>트라비포켓 프리미엄은 자동 결제인가요?</summary><div class="faq-a">고르는 요금제에 따라 달라요. 7일, 30일 패스는 한 번만 결제하고 자동 결제가 없어요. 연간 멤버십은 매년 자동으로 갱신되고, 설정 > [사용자 이름] > 구독에서 취소할 수 있어요.</div></details>
+    <details class="faq-item"><summary>트라비포켓 기록을 PC에서 볼 수 있나요?</summary><div class="faq-a">파일로 내보내면 볼 수 있어요. 프리미엄에서 여행 기록을 PDF, Excel, CSV 파일로 내보낼 수 있거든요.</div></details>
+    <details class="faq-item"><summary>트라비포켓 대신 RightSplit 앱을 써도 되나요?</summary><div class="faq-a">계산서 한 장을 나눌 때는 괜찮지만 여행 가계부를 대신하지는 못해요. Pro+ 스페이스는 내 휴대폰에만 저장되고 일행과 동기화되지 않아요. 토스나 카카오페이 송금 링크도 없어서, 받는 사람이 메시지에 적힌 금액을 보고 직접 보내야 해요.</div></details>
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">다른 정산 앱과 비교</h2>
+  <p class="lead">정산 앱 여러 개를 한 번에 비교하려면 <a href="/ko/guides/bill-splitting-apps/">여행 경비 정산 가이드</a>를 보세요.</p>
+  <div class="grid grid-3 stagger">
+    <a class="card" href="/ko/alternatives/toss-split/">
+      <div class="card-title">토스 더치페이와 모임 정산, 메뉴별로 나눌 때</div>
+      <div class="card-text">토스에서는 정산한 금액을 바로 송금할 수 있어요. RightSplit 앱은 송금은 못 하지만, 메뉴가 제각각이거나 외화로 찍힌 영수증을 항목별로 나눠요.</div>
+    </a>
+    <a class="card" href="/ko/alternatives/splitwise/">
+      <div class="card-title">Splitwise 사용법, 계산서 한 장일 때 쓸 앱</div>
+      <div class="card-text">모두가 함께 적는 공유 장부가 필요하면 Splitwise가 맞아요. RightSplit 앱은 영수증 한 장을 먹은 사람별로 나누고, 송금 링크와 함께 보내요.</div>
+    </a>
+    <a class="card" href="/ko/alternatives/tricount/">
+      <div class="card-title">tricount 정산 방법, 저녁 한 끼에는 다른 앱</div>
+      <div class="card-text">tricount 앱은 여행 내내 다 같이 적는 경비 장부예요. 저녁 계산서 한 장이라면 그룹을 만들지 않고 RightSplit 앱으로 나눠도 돼요.</div>
+    </a>
+  </div>
+  <div class="actions" style="margin-top:var(--s-4);justify-content:center;">
+    <a class="btn btn-secondary" href="{% include l.html url="/alternatives/" %}"{% if l_en %} hreflang="en"{% endif %}>{{ t.alt_all_comparisons }}{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>
+
+<section class="cta-section reveal">
+  <p class="overline">사용해 보기</p>
+  <h2 class="h2">저녁 영수증부터 나눠 보기</h2>
+  <p class="lead">영수증을 스캔하고 먹은 사람을 탭해 보세요. 첫 스캔은 무료예요.</p>
+  <div class="actions">
+    <a class="btn btn-primary" href="{% include l.html url="/apps/rightsplit/" %}"{% if l_en %} hreflang="en"{% endif %}>RightSplit 자세히 보기{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>

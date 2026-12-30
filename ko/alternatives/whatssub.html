@@ -1,0 +1,200 @@
+---
+layout: default
+local_only: true
+permalink: /ko/alternatives/whatssub/
+title: "왓섭 앱의 구독 찾기와 해지, 직접 적는 앱 비교"
+quick_answer: "왓섭 앱은 결제 수단을 연동하면 결제 내역에서 구독을 찾아 정리해 주는 구독 관리 앱이에요. App Store 설명에 따르면 결제 전에 알려 주고 해지도 도와줘요. Lagerland Apps가 만든 AllPaid 앱은 아무것도 연동하지 않고, 구독과 청구서를 직접 적어 납부일 알림을 받는 앱이에요. 잊고 있던 구독을 찾거나 해지까지 맡기고 싶다면 왓섭 앱이 맞아요."
+seo:
+  title: "왓섭 앱 구독 찾기와 해지 | AllPaid"
+  description: "왓섭 앱이 구독을 찾고, 결제 전에 알리고, 해지를 돕는 방법을 정리했어요. 연동 없이 직접 적는 AllPaid 앱과 무엇이 다른지 비교해 보세요."
+  keywords:
+    - "왓섭 앱"
+    - "왓섭"
+    - "왓섭 구독 관리"
+    - "왓섭 구독 해지"
+    - "왓섭 뜻"
+last_updated: 2026-12-30
+---
+{%- include t.html -%}
+{%- assign app = site.apps | where: "slug", "allpaid" | first -%}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "{{ site.url }}/ko/alternatives/whatssub/#webpage",
+  "url": "{{ site.url }}/ko/alternatives/whatssub/",
+  "name": {{ page.seo.title | jsonify }},
+  "description": {{ page.seo.description | jsonify }},
+  "isPartOf": { "@id": "{{ site.url }}/ko/#website" },
+  "about": { "@id": "{{ site.url }}/#organization" },
+  "inLanguage": "ko",
+  "breadcrumb": {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Lagerland Apps", "item": "{{ site.url }}/ko/" },
+      { "@type": "ListItem", "position": 2, "name": "비교", "item": "{{ site.url }}/ko/alternatives/" },
+      { "@type": "ListItem", "position": 3, "name": "왓섭 비교", "item": "{{ site.url }}/ko/alternatives/whatssub/" }
+    ]
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "ko",
+  "mainEntity": [
+    { "@type": "Question", "name": "왓섭은 무슨 뜻이고 어떤 앱인가요?", "acceptedAnswer": { "@type": "Answer", "text": "왓섭(Whatssub)은 이용 중인 구독을 찾아 정리하고 결제 전에 알려 주는 구독 관리 앱의 이름이에요. 구독은 연동한 결제 수단의 결제 내역에서 찾아요. 해지 안내와 상품 구독 기능도 있어요." } },
+    { "@type": "Question", "name": "왓섭에서 구독을 해지할 수 있나요?", "acceptedAnswer": { "@type": "Answer", "text": "네. 구독 서비스의 아이디와 비밀번호를 입력해 자동으로 해지하거나, 웹, 앱, 스토어, 전화로 해지하는 방법을 안내받을 수 있다고 해요. App Store에서 결제한 구독은 설정 > [사용자 이름] > 구독에서 직접 취소해도 돼요." } },
+    { "@type": "Question", "name": "왓섭 대신 연동 없이 쓰는 앱이 있나요?", "acceptedAnswer": { "@type": "Answer", "text": "네. AllPaid 앱은 연동 없이 구독과 청구서를 직접 적어요. 잊은 구독을 찾아 주지는 않으니 목록은 직접 만들어야 해요. 다른 방법은 은행 연동 없는 구독 관리 앱 가이드에서 볼 수 있어요." } },
+    { "@type": "Question", "name": "AllPaid 앱도 구독을 대신 해지해 주나요?", "acceptedAnswer": { "@type": "Answer", "text": "아니요. 납부일과 계약 만료일 전에 알려 주기만 해요. 해지는 해당 서비스나 App Store에서 직접 해야 해요." } }
+  ]
+}
+</script>
+
+<section class="hero hero--home">
+  <div class="hero-left reveal">
+    <p class="overline">구독 자동 찾기 · 결제 전 알림 · 직접 입력</p>
+    <h1 class="h1">왓섭 앱이 하는 일<br><span class="gradient-text">직접 적는 앱과 다른 점</span></h1>
+    <p class="lead">왓섭 앱은 결제 내역에서 구독을 찾아 줘요. AllPaid 앱에서는 이미 아는 구독과 청구서를 직접 적어 두고 납부일을 챙겨요.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="{% include l.html url="/apps/allpaid/" %}"{% if l_en %} hreflang="en"{% endif %}>AllPaid 앱 보기{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+      <a class="btn btn-secondary" href="#compare">차이 보기</a>
+    </div>
+  </div>
+</section>
+
+{% include quick-answer.html %}
+
+<section id="compare" class="section reveal">
+  <h2 class="h2">구독을 챙기는 두 가지 방식</h2>
+  <p class="lead">왓섭 앱에 관한 내용은 한국 App Store의 앱 설명과 개인정보 표시를 따랐어요.</p>
+  <div class="grid grid-2 stagger">
+    <div class="card">
+      <div class="card-title">구독 목록 만들기</div>
+      <div class="card-text"><strong>AllPaid:</strong> 이름, 납부 기한, 반복 주기를 직접 적어요. 익숙한 이름을 넣으면 카테고리와 주기를 제안해요. 잊고 있는 구독을 찾아 주지는 못해요.<br><br><strong>왓섭:</strong> 결제 수단을 연동하면 결제 내역에서 구독을 찾아 정리해요. 찾을 수 있는 구독이 1,800개가 넘는다고 소개해요. 자녀나 부모님 용돈 같은 자동이체도 함께 관리해요.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">결제 전 알림</div>
+      <div class="card-text"><strong>AllPaid:</strong> 납부 기한 전 오전 9시에 와요. 무료는 하루 전에 한 번이고, Pro에서는 여러 날짜와 납부일 당일을 고를 수 있어요.<br><br><strong>왓섭:</strong> 결제 3일 전에 알려 주고, 확인하지 못했으면 하루 전에도 알려 줘요. 월세처럼 연체되면 곤란한 돈은 잔액도 확인해 준다고 해요.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">해지</div>
+      <div class="card-text"><strong>AllPaid:</strong> 대신 해지해 주지는 않아요. 구독은 해당 서비스나 App Store에서 직접 취소해요.<br><br><strong>왓섭:</strong> 구독 서비스의 아이디와 비밀번호를 입력하면 자동으로 해지해 준다고 해요. 웹, 앱, 스토어, 전화로 해지하는 방법도 안내해요.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">구독 말고 챙기는 것</div>
+      <div class="card-text"><strong>AllPaid:</strong> 월세, 공과금, 보험, 1회 청구서, 계약 만료일까지 적고, PDF와 영수증도 붙여 둬요.<br><br><strong>왓섭:</strong> 꽃다발, 커피, 수제 아이스크림, 전통주 같은 상품도 앱에서 정기 구독할 수 있어요.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">개인정보 표시</div>
+      <div class="card-text"><strong>AllPaid:</strong> 가입하지 않고 쓰고, 광고와 제3자 SDK도 없어요. 적어 둔 구독은 내 기기에 저장되고, Pro에서 iCloud 동기화를 켜면 내 iCloud에도 저장돼요.<br><br><strong>왓섭:</strong> 개발사는 연락처 정보와 식별자가 추적에 쓰일 수 있고, 사용자 ID는 다른 회사의 광고에도 쓰일 수 있다고 표시했어요. Apple이 검증한 내용은 아니에요.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">비용</div>
+      <div class="card-text"><strong>AllPaid:</strong> 구독과 청구서를 합쳐 3개까지 무료로 적어요. 제한이 없는 Pro는 월 {P_MONTHLY@allpaid}, 연 {P_YEARLY@allpaid}, 평생 이용권 {P_LIFETIME@allpaid}이에요.<br><br><strong>왓섭:</strong> 앱은 무료로 받아요.</div>
+    </div>
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">왓섭과 AllPaid 기능 비교</h2>
+  <p class="lead">가장 큰 차이는 결제 수단 연동과 해지 기능이에요.</p>
+  <div class="card" style="overflow-x:auto;padding:0;">
+    <table class="compare-matrix" style="width:100%;border-collapse:collapse;font-size:var(--text-sm);">
+      <thead>
+        <tr style="text-align:left;">
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">기능</th>
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">AllPaid</th>
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">왓섭</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>구독 찾기</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">직접 입력</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">결제 내역에서 자동으로</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>결제 수단 연동</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">없음</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">연동해서 사용</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>결제 전 알림</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">하루 전 1회, Pro는 여러 번</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">3일 전, 하루 전</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>해지 도움</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">없음</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">자동 해지, 해지 방법 안내</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>함께 관리하는 것</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">월세, 공과금, 보험, 계약</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">자동이체, 상품 구독</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>지원 기기</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">iPhone, iPad, Mac</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">iPhone</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);"><strong>맞는 사람</strong></td><td style="padding:var(--s-3) var(--s-4);">아는 구독을 직접 적을 사람</td><td style="padding:var(--s-3) var(--s-4);">찾기와 해지를 맡길 사람</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="testimonials-footnote" style="margin-top:var(--s-3);">가격과 평점은 한국 App Store 기준이에요(2026년 12월 30일 확인). 왓섭 앱의 평점은 5점 만점에 3.8점(평가 681개)이고, 마지막 업데이트는 2025년 12월 5일이에요. 가격과 기능은 바뀔 수 있어요.</p>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">왓섭과 AllPaid 중에 고르기</h2>
+  <div class="grid grid-2 stagger">
+    <div class="card">
+      <div class="card-title">AllPaid 앱이 맞는 사람</div>
+      <ul class="bullets">
+        <li>결제 수단을 연동하고 싶지 않은 사람</li>
+        <li>구독과 함께 월세, 보험, 계약까지 챙기려는 사람</li>
+        <li>통신사나 보험 계약서 PDF까지 붙여 두려는 사람</li>
+        <li>iPad나 Mac에서도 쓰려는 사람</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="card-title">왓섭 앱이 맞는 사람</div>
+      <ul class="bullets">
+        <li>잊고 있던 구독을 결제 내역에서 찾고 싶은 사람</li>
+        <li>자동 해지나 해지 방법 안내가 필요한 사람</li>
+        <li>용돈 같은 자동이체도 구독과 함께 보려는 사람</li>
+        <li>커피나 꽃다발 같은 상품까지 구독하려는 사람</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+{% if app %}
+<section class="section reveal">
+  <h2 class="h2">AllPaid 앱 소개</h2>
+  <div class="grid grid-2 stagger">
+    {% include app-card.html app=app %}
+  </div>
+</section>
+{% endif %}
+
+<section id="faq" class="section reveal">
+  <div class="section-center"><p class="overline">질문</p><h2 class="h2">자주 묻는 질문</h2></div>
+  <div class="faq">
+    <details class="faq-item" open><summary>왓섭은 무슨 뜻이고 어떤 앱인가요?</summary><div class="faq-a">왓섭(Whatssub)은 이용 중인 구독을 찾아 정리하고 결제 전에 알려 주는 구독 관리 앱의 이름이에요. 구독은 연동한 결제 수단의 결제 내역에서 찾아요. 해지 안내와 상품 구독 기능도 있어요.</div></details>
+    <details class="faq-item"><summary>왓섭에서 구독을 해지할 수 있나요?</summary><div class="faq-a">네. 구독 서비스의 아이디와 비밀번호를 입력해 자동으로 해지하거나, 웹, 앱, 스토어, 전화로 해지하는 방법을 안내받을 수 있다고 해요. App Store에서 결제한 구독은 설정 > [사용자 이름] > 구독에서 직접 취소해도 돼요.</div></details>
+    <details class="faq-item"><summary>왓섭 대신 연동 없이 쓰는 앱이 있나요?</summary><div class="faq-a">네. AllPaid 앱은 연동 없이 구독과 청구서를 직접 적어요. 잊은 구독을 찾아 주지는 않으니 목록은 직접 만들어야 해요. 다른 방법은 <a href="{% include l.html url="/guides/bill-tracker-without-bank-connection/" %}"{% if l_en %} hreflang="en"{% endif %}>은행 연동 없는 구독 관리 앱 가이드{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>에서 볼 수 있어요.</div></details>
+    <details class="faq-item"><summary>AllPaid 앱도 구독을 대신 해지해 주나요?</summary><div class="faq-a">아니요. 납부일과 계약 만료일 전에 알려 주기만 해요. 해지는 해당 서비스나 App Store에서 직접 해야 해요.</div></details>
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">직접 적는 다른 앱 비교</h2>
+  <p class="lead">직접 입력하는 가계부와 구독 관리 앱도 비교했어요.</p>
+  <div class="grid grid-3 stagger">
+    <a class="card" href="/ko/alternatives/pyeonhan-gagyebu/">
+      <div class="card-title">편한가계부 사용법과 고정지출 알림 앱 비교</div>
+      <div class="card-text">매일 쓴 돈을 적고 예산을 세울 때는 편한가계부를 그대로 쓰세요. AllPaid 앱은 월세, 구독, 계약의 납부일만 따로 알려 줘요.</div>
+    </a>
+    <a class="card" href="/ko/alternatives/weple/">
+      <div class="card-title">위플 가계부 Pro 가격, AllPaid와 다른 점</div>
+      <div class="card-text">위플 가계부는 쓴 돈을 간단히 적고 카드별 통계를 보는 앱이에요. 가계부는 그대로 두고, 납부일과 계약 만료일은 AllPaid 앱으로 챙겨 보세요.</div>
+    </a>
+    <a class="card" href="/ko/alternatives/bobby/">
+      <div class="card-title">Bobby 대체 앱, 청구서와 계약까지 챙기기</div>
+      <div class="card-text">구독만 카드로 모아 보려면 Bobby 앱이 더 단순해요. AllPaid 앱은 월세, 보험, 계약까지 함께 적어 두고 납부 기한과 만료 전에 알려 줘요.</div>
+    </a>
+  </div>
+  <div class="actions" style="margin-top:var(--s-4);justify-content:center;">
+    <a class="btn btn-secondary" href="{% include l.html url="/alternatives/" %}"{% if l_en %} hreflang="en"{% endif %}>{{ t.alt_all_comparisons }}{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>
+
+<section class="cta-section reveal">
+  <p class="overline">사용해 보기</p>
+  <h2 class="h2">아는 구독부터 적어 보기</h2>
+  <p class="lead">연동 없이 청구서 3개까지 무료로 납부일 알림을 받아 보세요.</p>
+  <div class="actions">
+    <a class="btn btn-primary" href="{% include l.html url="/apps/allpaid/" %}"{% if l_en %} hreflang="en"{% endif %}>AllPaid 자세히 보기{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>

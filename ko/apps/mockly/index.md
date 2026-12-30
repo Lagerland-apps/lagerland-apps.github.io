@@ -156,7 +156,7 @@ faq:
   - q: "Mockly 앱은 어떤 앱인가요?"
     a: "App Store 스크린샷을 만드는 Mac 앱이에요. 실제 화면 캡처를 iPhone, iPad, MacBook Pro, Apple Watch 3D 모델에 얹고 문구, 이미지, 배경을 더해요. App Store 언어를 최대 50개까지 프로젝트 하나에 담아요. 정확한 크기의 PNG나 HEIC 파일로 내보내거나 App Store Connect에 업로드해요. 가격은 1회 결제 {P_APP}이고 구독은 없어요."
   - q: "다른 스크린샷 도구와 뭐가 다른가요?"
-    a: "한 번만 구입해 쓰는 Mac 앱이에요. 프로젝트 하나에 App Store의 50개 언어가 모두 담기고, 필요한 언어는 문구, 화면 캡처, 레이아웃을 따로 둘 수 있어요. 번역은 내 AI 키나 CSV 파일로 해요. 기기는 세 축으로 돌릴 수 있는 3D 모델이에요. 완성한 세트는 내 API 키로 App Store Connect에 업로드하니 브라우저에 파일을 끌어다 놓지 않아도 돼요."
+    a: "한 번만 구입해 쓰는 Mac 앱이에요. 프로젝트 하나에 App Store의 50개 언어가 모두 담기고, 필요한 언어는 문구, 화면 캡처, 레이아웃을 따로 둘 수 있어요. 번역은 내 AI 키나 CSV 파일로 해요. 기기는 세 축으로 돌릴 수 있는 3D 모델이에요. 완성한 세트는 내 API 키로 App Store Connect에 업로드하니 브라우저에 파일을 끌어다 놓지 않아도 돼요. iPhone에서 목업을 만드는 <a href=\"/ko/alternatives/smpro/\">SMPRO</a>, 긴 스크린샷 앱 <a href=\"/ko/alternatives/picsew/\">Picsew</a>와도 비교했어요."
   - q: "어떤 크기로 내보낼 수 있나요?"
     a: "iPhone 6.9인치와 6.5인치, iPad, Mac, Apple Watch, 가로 방향 버전, 1080×1920 Google Play 크기의 아트보드 프리셋이 있어요. ‘이미지 저장’은 모든 페이지를 고른 아트보드와 똑같은 픽셀 크기의 PNG나 HEIC로 내보내요. 현재 언어만 내보내거나 모든 언어를 내보내요."
   - q: "App Store의 모든 언어를 지원하나요?"

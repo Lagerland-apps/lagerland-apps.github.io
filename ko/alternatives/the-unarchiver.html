@@ -1,0 +1,206 @@
+---
+layout: default
+local_only: true
+permalink: /ko/alternatives/the-unarchiver/
+title: "The Unarchiver Mac, 무료로 RAR과 7z 풀기"
+quick_answer: "The Unarchiver는 Mac에서 RAR, 7z, ZIP 같은 압축 파일을 푸는 무료 앱이에요. macOS 10.13 이상에서 쓸 수 있고, 앱 화면은 한국어를 지원하지 않아요. 압축을 풀기만 한다면 이 앱으로 충분해요. ZIP을 만들거나 iPhone과 iPad에서도 같은 앱을 쓰려면 Lagerland Apps가 만든 MediaKit 앱이 있어요. MediaKit의 압축 파일 도구는 설치 후 3일이 지나면 Pro가 필요해요."
+seo:
+  title: "The Unarchiver Mac, 무료로 RAR 풀기"
+  description: "The Unarchiver Mac 앱이 푸는 파일 형식과 기본 앱 설정, 한국어 지원 여부를 알아보고 ZIP도 만드는 MediaKit 앱과 비교해 보세요."
+  keywords:
+    - "the unarchiver mac"
+    - "the unarchiver"
+    - "the unarchiver download"
+    - "the unarchiver mac os"
+    - "the unarchiver mac download"
+last_updated: 2026-12-30
+---
+{%- include t.html -%}
+{%- assign app = site.apps | where: "slug", "mediakit" | first -%}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "{{ site.url }}/ko/alternatives/the-unarchiver/#webpage",
+  "url": "{{ site.url }}/ko/alternatives/the-unarchiver/",
+  "name": {{ page.seo.title | jsonify }},
+  "description": {{ page.seo.description | jsonify }},
+  "isPartOf": { "@id": "{{ site.url }}/ko/#website" },
+  "about": { "@id": "{{ site.url }}/#organization" },
+  "inLanguage": "ko",
+  "breadcrumb": {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Lagerland Apps", "item": "{{ site.url }}/ko/" },
+      { "@type": "ListItem", "position": 2, "name": "비교", "item": "{{ site.url }}/ko/alternatives/" },
+      { "@type": "ListItem", "position": 3, "name": "The Unarchiver 비교", "item": "{{ site.url }}/ko/alternatives/the-unarchiver/" }
+    ]
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "ko",
+  "mainEntity": [
+    { "@type": "Question", "name": "The Unarchiver는 무료인가요?", "acceptedAnswer": { "@type": "Answer", "text": "네, 무료예요. 공식 사이트는 추가 기능을 파는 앱 내 구입도 없다고 밝혔어요." } },
+    { "@type": "Question", "name": "압축 파일을 항상 The Unarchiver로 열려면 어떻게 하나요?", "acceptedAnswer": { "@type": "Answer", "text": "Finder에서 압축 파일을 선택하고 파일 > 정보 가져오기를 여세요. ‘다음으로 열기’에서 The Unarchiver를 고른 뒤 ‘모두 변경’을 클릭하면 돼요." } },
+    { "@type": "Question", "name": "The Unarchiver로 알집 파일도 풀 수 있나요?", "acceptedAnswer": { "@type": "Answer", "text": "ALZ 파일은 암호가 없으면 풀려요. EGG 파일도 받는다면 두 형식을 모두 지원하는 반디집 맥 버전을 보세요." } },
+    { "@type": "Question", "name": "The Unarchiver는 한국어를 지원하나요?", "acceptedAnswer": { "@type": "Answer", "text": "아니요, App Store의 지원 언어에 한국어가 없어요. 메뉴는 영어나 일본어 같은 다른 언어로 써야 해요." } },
+    { "@type": "Question", "name": "The Unarchiver는 윈도우에서도 되나요?", "acceptedAnswer": { "@type": "Answer", "text": "The Unarchiver는 Mac 앱이에요. 공식 사이트는 다른 운영체제용으로 같은 코드를 쓴 명령줄 도구를 따로 안내해요." } },
+    { "@type": "Question", "name": "The Unarchiver가 있어도 MediaKit이 필요할까요?", "acceptedAnswer": { "@type": "Answer", "text": "압축을 풀기만 한다면 필요 없어요. ZIP을 만들거나 동영상, 사진, PDF 용량까지 줄이고 싶을 때 MediaKit 앱을 써 보세요." } }
+  ]
+}
+</script>
+
+<section class="hero hero--home">
+  <div class="hero-left reveal">
+    <p class="overline">무료 · macOS 10.13 이상 · 한국어 미지원</p>
+    <h1 class="h1">The Unarchiver<br><span class="gradient-text">Mac에서 압축 풀기</span></h1>
+    <p class="lead">RAR이나 7z 파일을 받았다면 The Unarchiver로 돈 들이지 않고 풀 수 있어요. ZIP으로 묶어 보낼 일도 많다면 아래에서 맞는 앱을 골라 보세요.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="{% include l.html url="/apps/mediakit/" %}"{% if l_en %} hreflang="en"{% endif %}>MediaKit 앱 보기{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+      <a class="btn btn-secondary" href="#compare">차이 보기</a>
+    </div>
+  </div>
+</section>
+
+{% include quick-answer.html %}
+
+<section id="compare" class="section reveal">
+  <h2 class="h2">풀기만 할까, 압축도 할까</h2>
+  <p class="lead">The Unarchiver에 관한 내용은 공식 사이트 theunarchiver.com과 한국 App Store를 따랐어요.</p>
+  <div class="grid grid-2 stagger">
+    <div class="card">
+      <div class="card-title">풀 수 있는 파일</div>
+      <div class="card-text"><strong>MediaKit:</strong> ZIP, TAR, TAR.GZ, GZIP, XZ, BZIP2와 RAR4, RAR5를 풀어요. 7z와 ISO는 지원하지 않아요.<br><br><strong>The Unarchiver:</strong> ZIP, RAR, 7z, TAR, GZIP, BZIP2를 풀고, ISO 디스크 이미지와 StuffIt 같은 옛 형식도 열어요.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">암호와 알집 파일</div>
+      <div class="card-text"><strong>MediaKit:</strong> ALZ 파일은 지원하지 않아요. RAR도 암호가 걸려 있으면 풀지 못해요.<br><br><strong>The Unarchiver:</strong> RAR은 암호가 걸렸거나 여러 개로 나뉜 파일도 풀어요. ALZ는 암호가 없는 파일만 돼요.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">압축 만들기</div>
+      <div class="card-text"><strong>MediaKit:</strong> ZIP, TAR, TAR.GZ, GZIP, XZ, BZIP2로 묶을 수 있어요. RAR은 만들지 못해요.<br><br><strong>The Unarchiver:</strong> 압축을 푸는 앱이에요. 압축도 무료로 하고 싶다면 <a href="/ko/alternatives/keka/">Keka</a>를 함께 쓰면 돼요.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">한국어와 파일 이름</div>
+      <div class="card-text"><strong>MediaKit:</strong> 앱을 한국어로 쓰고, 압축을 풀기 전에 안에 든 파일을 볼 수 있어요.<br><br><strong>The Unarchiver:</strong> 화면에 한국어는 없지만, 파일 이름의 문자 인코딩을 알아내 글자가 깨지지 않게 하려고 해요.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">가격</div>
+      <div class="card-text"><strong>MediaKit:</strong> 압축 파일 도구는 Pro에 들어 있어요. 설치 후 3일 동안은 결제 없이 파일 하나씩 써요.<br><br><strong>The Unarchiver:</strong> 무료예요. 공식 사이트는 앞으로도 무료이고, 추가 기능을 파는 앱 내 구입도 없다고 밝혔어요.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">iPhone과 iPad</div>
+      <div class="card-text"><strong>MediaKit:</strong> 한 번 구입하면 iPhone, iPad, Mac에서 모두 써요.<br><br><strong>The Unarchiver:</strong> Mac 앱이에요. iPhone과 iPad에서는 개발사의 다른 앱 Archives를 써요.</div>
+    </div>
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">The Unarchiver와 MediaKit 형식별 비교</h2>
+  <p class="lead">받은 파일의 확장자를 먼저 찾아보세요.</p>
+  <div class="card" style="overflow-x:auto;padding:0;">
+    <table class="compare-matrix" style="width:100%;border-collapse:collapse;font-size:var(--text-sm);">
+      <thead>
+        <tr style="text-align:left;">
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">기능</th>
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">MediaKit</th>
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">The Unarchiver</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>ZIP</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">압축, 풀기</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">풀기</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>RAR</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">RAR4, RAR5 풀기</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">풀기(암호 걸린 파일 포함)</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>7z</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">지원 안 함</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">풀기</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>ALZ</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">지원 안 함</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">암호 없는 파일 풀기</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>ISO</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">지원 안 함</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">풀기</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>가격</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">압축 파일 도구는 Pro</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">무료</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>필요한 macOS</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">14.6 이상</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">10.13 이상</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>한국어</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">지원</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">지원 안 함</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);"><strong>맞는 사람</strong></td><td style="padding:var(--s-3) var(--s-4);">ZIP도 만들어야 하는 사람</td><td style="padding:var(--s-3) var(--s-4);">압축을 풀기만 하는 사람</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="testimonials-footnote" style="margin-top:var(--s-3);">가격은 한국 App Store 기준이에요(2026년 12월 30일 확인). 가격과 기능은 바뀔 수 있어요.</p>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">지금 필요한 앱은</h2>
+  <div class="grid grid-2 stagger">
+    <div class="card">
+      <div class="card-title">MediaKit 앱을 고를 때</div>
+      <ul class="bullets">
+        <li>ZIP으로 묶어 보낼 일도 있을 때</li>
+        <li>iPhone이나 iPad에서 받은 RAR도 풀어야 할 때</li>
+        <li>동영상이나 PDF 용량도 줄여야 할 때</li>
+        <li>한국어 화면이 편할 때</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="card-title">The Unarchiver를 고를 때</div>
+      <ul class="bullets">
+        <li>RAR이나 7z를 풀기만 하면 될 때</li>
+        <li>암호가 걸린 RAR 파일을 받았을 때</li>
+        <li>StuffIt 같은 옛 압축 파일을 열어야 할 때</li>
+        <li>macOS 14.6보다 낮은 버전을 쓸 때</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+{% if app %}
+<section class="section reveal">
+  <h2 class="h2">MediaKit 앱 소개</h2>
+  <div class="grid grid-2 stagger">
+    {% include app-card.html app=app %}
+  </div>
+</section>
+{% endif %}
+
+<section id="faq" class="section reveal">
+  <div class="section-center"><p class="overline">질문</p><h2 class="h2">자주 묻는 질문</h2></div>
+  <div class="faq">
+    <details class="faq-item" open><summary>The Unarchiver는 무료인가요?</summary><div class="faq-a">네, 무료예요. 공식 사이트는 추가 기능을 파는 앱 내 구입도 없다고 밝혔어요.</div></details>
+    <details class="faq-item"><summary>압축 파일을 항상 The Unarchiver로 열려면 어떻게 하나요?</summary><div class="faq-a">Finder에서 압축 파일을 선택하고 파일 > 정보 가져오기를 여세요. ‘다음으로 열기’에서 The Unarchiver를 고른 뒤 ‘모두 변경’을 클릭하면 돼요.</div></details>
+    <details class="faq-item"><summary>The Unarchiver로 알집 파일도 풀 수 있나요?</summary><div class="faq-a">ALZ 파일은 암호가 없으면 풀려요. EGG 파일도 받는다면 두 형식을 모두 지원하는 <a href="/ko/alternatives/bandizip-mac/">반디집 맥 버전</a>을 보세요.</div></details>
+    <details class="faq-item"><summary>The Unarchiver는 한국어를 지원하나요?</summary><div class="faq-a">아니요, App Store의 지원 언어에 한국어가 없어요. 메뉴는 영어나 일본어 같은 다른 언어로 써야 해요.</div></details>
+    <details class="faq-item"><summary>The Unarchiver는 윈도우에서도 되나요?</summary><div class="faq-a">The Unarchiver는 Mac 앱이에요. 공식 사이트는 다른 운영체제용으로 같은 코드를 쓴 명령줄 도구를 따로 안내해요.</div></details>
+    <details class="faq-item"><summary>The Unarchiver가 있어도 MediaKit이 필요할까요?</summary><div class="faq-a">압축을 풀기만 한다면 필요 없어요. ZIP을 만들거나 동영상, 사진, PDF 용량까지 줄이고 싶을 때 <a href="{% include l.html url="/apps/mediakit/" %}"{% if l_en %} hreflang="en"{% endif %}>MediaKit 앱{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>을 써 보세요.</div></details>
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">다른 앱 비교도 보기</h2>
+  <p class="lead">압축, 동영상 변환, PDF 앱을 각각 비교했어요.</p>
+  <div class="grid grid-3 stagger">
+    <a class="card" href="/ko/alternatives/keka/">
+      <div class="card-title">맥북 압축프로그램 Keka, 무료로 받는 곳과 대체 앱</div>
+      <div class="card-text">Keka는 공식 사이트에서 무료로 받는 Mac용 압축 프로그램이에요. 동영상, 사진, PDF 용량까지 한 앱에서 줄이고 싶다면 MediaKit 앱이 맞아요.</div>
+    </a>
+    <a class="card" href="/ko/alternatives/handbrake/">
+      <div class="card-title">핸드브레이크 사용법이 어렵다면</div>
+      <div class="card-text">인코더를 직접 다듬고 싶다면 무료인 HandBrake가 나아요. MediaKit 앱은 목표 크기만 정하면 영상을 줄여 주고 iPhone에서도 돼요.</div>
+    </a>
+    <a class="card" href="/ko/alternatives/pdf-expert/">
+      <div class="card-title">PDF Expert 가격과 무료 버전 범위</div>
+      <div class="card-text">PDF에 주석을 달고 편집하는 일이 많다면 PDF Expert 앱이 맞아요. MediaKit 앱은 압축, 병합, OCR처럼 가끔 하는 작업을 기기 안에서 해요.</div>
+    </a>
+  </div>
+  <div class="actions" style="margin-top:var(--s-4);justify-content:center;">
+    <a class="btn btn-secondary" href="{% include l.html url="/alternatives/" %}"{% if l_en %} hreflang="en"{% endif %}>{{ t.alt_all_comparisons }}{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>
+
+<section class="cta-section reveal">
+  <p class="overline">사용해 보기</p>
+  <h2 class="h2">풀고, 묶고, 용량도 줄이기</h2>
+  <p class="lead">MediaKit 앱의 압축 파일 도구를 3일 동안 결제 없이 써 보세요. 파일은 기기 안에서 처리해요.</p>
+  <div class="actions">
+    <a class="btn btn-primary" href="{% include l.html url="/apps/mediakit/" %}"{% if l_en %} hreflang="en"{% endif %}>MediaKit 자세히 보기{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>

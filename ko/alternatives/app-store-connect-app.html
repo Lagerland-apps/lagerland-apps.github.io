@@ -1,0 +1,221 @@
+---
+layout: default
+ref: /alternatives/app-store-connect-app/
+permalink: /ko/alternatives/app-store-connect-app/
+translated_from: 2026-11-13
+title: "App Store Connect 앱과 AppMeta Pulse 비교"
+quick_answer: "App Store Connect 앱은 앱 상태와 심사 제출, TestFlight, 리뷰 답글, 알림을 휴대폰에서 관리하는 Apple의 무료 앱이에요. AppMeta Pulse 앱은 그 옆에 두고 쓰는 iPhone 및 Mac 대시보드예요. Apple의 판매 및 구독 보고서를 읽어 수익금, MRR, 구독자, 무료 체험, 다운로드를 앱별로 보여 주고, Apple의 약 1년 보관 기간이 지나도 매출 기록을 남겨요. 위젯 12개와 리뷰 일괄 답글도 있어요. 가격, 빌드, 메타데이터는 바꿀 수 없어요. 내 App Store Connect API 키가 필요하고, 요금은 월 {P_MONTHLY@appmeta-pulse} 또는 연 {P_YEARLY@appmeta-pulse}({TRIAL@appmeta-pulse}으로 시작), 평생 이용권 {P_LIFETIME@appmeta-pulse}이에요."
+seo:
+  title: "App Store Connect 앱과 Pulse 비교"
+  description: "App Store Connect 앱은 출시와 TestFlight를 관리하는 Apple의 무료 앱이에요. 수익금, MRR, 구독을 모아 보는 AppMeta Pulse와 비교했어요."
+  keywords:
+    - "app store connect app"
+    - "apple app store connect"
+    - "app store connect log in"
+    - "app store connect 앱"
+    - "app store connect 위젯"
+last_updated: 2026-12-30
+---
+{%- include t.html -%}
+{%- assign app = site.apps | where: "slug", "appmeta-pulse" | first -%}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "{{ site.url }}/ko/alternatives/app-store-connect-app/#webpage",
+  "url": "{{ site.url }}/ko/alternatives/app-store-connect-app/",
+  "name": {{ page.seo.title | jsonify }},
+  "description": {{ page.seo.description | jsonify }},
+  "isPartOf": { "@id": "{{ site.url }}/ko/#website" },
+  "about": { "@id": "{{ site.url }}/#organization" },
+  "inLanguage": "ko",
+  "breadcrumb": {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Lagerland Apps", "item": "{{ site.url }}/ko/" },
+      { "@type": "ListItem", "position": 2, "name": "비교", "item": "{{ site.url }}/ko/alternatives/" },
+      { "@type": "ListItem", "position": 3, "name": "App Store Connect 앱 비교", "item": "{{ site.url }}/ko/alternatives/app-store-connect-app/" }
+    ]
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "ko",
+  "mainEntity": [
+    { "@type": "Question", "name": "AppMeta Pulse가 App Store Connect 앱을 대신하나요?", "acceptedAnswer": { "@type": "Answer", "text": "대부분의 개발자에게는 아니에요. Apple의 App Store Connect 앱은 앱 상태와 심사 제출, TestFlight, 리뷰 답글, 마케팅 자산, 알림을 맡는 관리 앱이에요. AppMeta Pulse 앱은 돈의 흐름을 보는 대시보드예요. 앱별 수익금, 매출, MRR, 구독, 무료 체험, 다운로드를 보여 주고 Apple의 1년 보관 기간이 지난 매출 기록도 남겨요. 빌드, 가격, 메타데이터를 바꾸는 기능은 없으니 둘 다 두고 쓰면 돼요." } },
+    { "@type": "Question", "name": "App Store Connect 앱에서 수익금과 구독을 볼 수 있나요?", "acceptedAnswer": { "@type": "Answer", "text": "App Store 설명에는 주요 판매 및 추세 정보를 확인한다고 돼 있고, MRR 같은 구독 지표 이야기는 없어요. 웹에서는 App Store Connect의 분석에 구독 대시보드가 있어요. AppMeta Pulse 앱은 Apple의 일별 판매 보고서와 구독 보고서를 읽어 앱마다 수익금 또는 매출, MRR, 활성 구독, 무료 체험을 보여 줘요." } },
+    { "@type": "Question", "name": "Apple 앱에는 없는 API 키가 왜 AppMeta Pulse에는 필요한가요?", "acceptedAnswer": { "@type": "Answer", "text": "제3자 앱은 공식 App Store Connect API로 같은 데이터를 읽는데, 이 API에는 직접 만든 키가 필요하기 때문이에요. Apple 앱은 App Store Connect를 운영하는 Apple의 앱이라 Apple 계정으로 로그인해요. AppMeta Pulse 앱에는 ‘관리’ 역할의 키와 공급업체 번호가 필요해요. 키는 이 iPhone의 키체인에 두고 동기화하지 않으며, 요청은 Apple 서버로 바로 보내요." } },
+    { "@type": "Question", "name": "AppMeta Pulse에서 빌드를 제출하거나 TestFlight를 관리할 수 있나요?", "acceptedAnswer": { "@type": "Answer", "text": "아니요. 빌드, 심사 제출, TestFlight, 가격, 메타데이터를 다루는 기능은 없어요. App Store Connect로 보내는 것은 내가 쓴 리뷰 답글과, Apple이 노출 수 데이터를 준비하기 전에 요구하는 분석 보고서 요청뿐이에요. 출시 작업은 Apple의 App Store Connect 앱이나 웹에서 하세요." } },
+    { "@type": "Question", "name": "알림과 위젯은 어느 앱에 있나요?", "acceptedAnswer": { "@type": "Answer", "text": "알림은 Apple 앱에, 위젯은 AppMeta Pulse 앱에 있어요. Apple의 App Store Connect 앱은 앱 상태 변경, 새 리뷰, 테스터 피드백, App Store 추천을 알림으로 알려 주고, App Store 설명에 위젯 이야기는 없어요. AppMeta Pulse 앱은 알림을 보내지 않고, 수익금, 매출, MRR, 추세, 구독, 리뷰를 보는 홈 화면과 잠금 화면 위젯이 12개 있어요." } },
+    { "@type": "Question", "name": "App Store Connect 앱과 AppMeta Pulse는 각각 얼마인가요?", "acceptedAnswer": { "@type": "Answer", "text": "Apple의 App Store Connect 앱은 무료예요. AppMeta Pulse 앱도 다운로드는 무료이고, 샘플 데이터로 만든 데모가 열려요. 내 앱의 수치를 보려면 월 {P_MONTHLY@appmeta-pulse} 또는 연 {P_YEARLY@appmeta-pulse}에 구독하거나(둘 다 {TRIAL@appmeta-pulse}으로 시작) 평생 이용권을 {P_LIFETIME@appmeta-pulse}에 한 번 구입해요. App Store에서는 요금이 내 통화로 표시돼요." } }
+  ]
+}
+</script>
+
+<section class="hero hero--home">
+  <div class="hero-left reveal">
+    <p class="overline">iPhone용 App Store Connect · 함께 쓰는 대시보드</p>
+    <h1 class="h1">앱스토어 커넥트 앱,<br><span class="gradient-text">이미 쓰고 있다면</span></h1>
+    <p class="lead">
+      Apple의 App Store Connect 앱은 스토어를 운영하는 회사가 직접 만든 무료 앱이에요. 심사 상태를 확인하고, TestFlight 테스터와 빌드를 관리하고, 리뷰에 답글을 달고, 달라진 일이 있으면 알림을 받아요. 관리 도구로는 좋은 앱이에요. AppMeta Pulse 앱은 하는 일이 더 좁아요. 내가 출시한 모든 앱의 수익, 구독, 리뷰를 Apple 보고서의 용어 그대로 보여 주고, Apple의 1년 보관 기간이 지난 매출 기록도 남겨요. 가격, 빌드, 메타데이터는 바꿀 수 없어요. 아마 Apple 앱도 지우지 않고 함께 쓰게 될 거예요.
+    </p>
+    <div class="actions">
+      <a class="btn btn-primary" href="{% include l.html url="/apps/appmeta-pulse/" %}"{% if l_en %} hreflang="en"{% endif %}>AppMeta Pulse 보기{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+      <a class="btn btn-secondary" href="#compare">나란히 비교</a>
+    </div>
+  </div>
+</section>
+
+{% include quick-answer.html %}
+
+<section id="compare" class="section reveal">
+  <h2 class="h2">App Store Connect 앱과 AppMeta Pulse, 무엇이 다를까</h2>
+  <p class="lead">판매 수치와 리뷰 답글은 겹쳐요. 그 밖에는 Apple 앱이 출시를 관리하고, Pulse 앱은 보고서를 읽어요.</p>
+  <div class="grid grid-2 stagger">
+    <div class="card">
+      <div class="card-title">앱의 용도</div>
+      <div class="card-text"><strong>AppMeta Pulse:</strong> 대시보드예요. Apple의 일별 판매 및 추세 보고서, 구독 보고서, App Store 노출 수와 페이지 조회 수, 고객 리뷰를 읽고, 가져온 일별 기록을 모두 iPhone에 남겨요. App Store Connect로 보내는 것은 내가 쓴 리뷰 답글과, 노출 수 데이터를 준비하는 데 Apple이 요구하는 분석 보고서 요청뿐이에요.<br><br><strong>App Store Connect 앱:</strong> 관리 앱이에요. App Store 설명에 따르면 앱 상태와 심사 제출, TestFlight(테스터 그룹, 빌드, 피드백), 판매 및 추세, 평가 및 리뷰, 출시와 추천을 알리는 마케팅 자산, 알림을 다뤄요.<br><br>휴대폰에서 출시 작업을 해야 한다면 Apple 앱을 써야 해요.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">가격과 로그인</div>
+      <div class="card-text"><strong>AppMeta Pulse:</strong> 월 {P_MONTHLY@appmeta-pulse} 또는 연 {P_YEARLY@appmeta-pulse}이고 {TRIAL@appmeta-pulse}으로 시작해요. 평생 이용권은 {P_LIFETIME@appmeta-pulse}이에요. ‘관리’(Admin) 역할의 App Store Connect API 키와 Issuer ID, Key ID, 공급업체 번호를 입력해 연결해요. 키는 이 iPhone의 키체인에만 있어요.<br><br><strong>App Store Connect 앱:</strong> 무료예요. Apple 계정으로 로그인하니 키를 만들 필요가 없고, 팀원도 각자의 App Store Connect 권한으로 써요.<br><br>비용도 설정 시간도 Apple 앱이 덜 들어요. 큰 장점이에요.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">수익과 구독 수치</div>
+      <div class="card-text"><strong>AppMeta Pulse:</strong> ‘금액 표시’ 설정에서 수익금과 매출 중 하나를 고르면 앱별 금액과 전체 합계가 나와요. Apple 구독 보고서의 MRR, 활성 구독, 무료 체험, 이탈률과 환불을 뺀 다운로드도 보여 줘요. 추세는 직전 기간과 비교하고, 1년치가 쌓이면 작년과도 비교해요. 금액은 유럽중앙은행(ECB)의 월간 환율에 따라 한 가지 통화로 환산한 추정치예요.<br><br><strong>App Store Connect 앱:</strong> App Store 설명에는 주요 판매 및 추세 정보가 나온다고 돼 있어요. MRR 같은 구독 지표 이야기는 없어요. 웹에서는 App Store Connect의 분석에 구독 대시보드가 있어요.<br><br>둘 다 같은 Apple 데이터를 읽지만, 한 화면에 보여 주는 양이 달라요.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">알림과 위젯</div>
+      <div class="card-text"><strong>AppMeta Pulse:</strong> 알림은 없어요. 수익금, 매출, MRR, 추세, 구독, 리뷰를 보여 주는 홈 화면과 잠금 화면 위젯이 12개 있고, 낮에는 약 1시간마다, 그리고 동기화할 때마다 새로 고쳐져요.<br><br><strong>App Store Connect 앱:</strong> 앱 상태 변경, 새 리뷰, 테스터 피드백, App Store 추천을 알림으로 알려 줘요. App Store 설명에 위젯 이야기는 없어요.<br><br>빌드가 심사를 통과하는 순간 알고 싶다면 Apple 앱이 앞서요.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">리뷰 답글</div>
+      <div class="card-text"><strong>AppMeta Pulse:</strong> 고객 리뷰를 읽고, 번역하고, 답글을 달아요. 저장한 템플릿을 써서 하나씩, 또는 최대 25개까지 한 번에 보내요. iOS 26을 쓰는 지원 기종 iPhone에서는 Apple Intelligence가 기기 안에서 영어 초안 두 개를 써 줘요.<br><br><strong>App Store Connect 앱:</strong> 최신 평가와 리뷰를 확인하고 답글을 달아요.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">지원 기기와 개인정보</div>
+      <div class="card-text"><strong>AppMeta Pulse:</strong> iPhone(iOS 17 이상)과 Mac(macOS 14 이상)에서 써요. 광고, 추적, 제3자 분석 도구가 없고 AppMeta Pulse 서버도 없어요. 요청은 기기에서 Apple로 바로 가요.<br><br><strong>App Store Connect 앱:</strong> iPhone과 iPad(iOS 17 이상)에서 써요. App Store의 개인정보 항목에는 연락처 정보, 식별자 등이 사용자에게 연결된 데이터로, 사용 데이터와 진단 등이 연결되지 않은 데이터로 올라 있어요.<br><br>App Store Connect 계정은 어차피 Apple이 운영하니, Apple 앱의 개인정보 항목은 이미 맺고 있는 관계에 관한 내용이에요. Pulse 앱은 내 매출을 읽는 제3자이니, 데이터를 어떻게 다루는지 <a href="{% include l.html url="/apps/appmeta-pulse/privacy/" %}"{% if l_en %} hreflang="en"{% endif %}>개인정보 처리방침{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>에서 확인하세요.</div>
+    </div>
+  </div>
+  <p class="testimonials-footnote" style="margin-top:var(--s-3);">App Store Connect 앱의 가격과 평점은 한국 App Store 기준이에요(2026년 12월 30일 확인). 평점은 5점 만점에 4.8점(평가 2,791개)이에요. 가격과 기능은 바뀔 수 있어요.</p>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">AppMeta Pulse와 App Store Connect 앱 기능별 비교</h2>
+  <p class="lead">두 앱의 App Store 설명을 바탕으로 했고, AppMeta Pulse는 소스 코드도 확인했어요.</p>
+  <div class="card" style="overflow-x:auto;padding:0;">
+    <table class="compare-matrix" style="width:100%;border-collapse:collapse;font-size:var(--text-sm);">
+      <thead>
+        <tr style="text-align:left;">
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">기능</th>
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">AppMeta Pulse</th>
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">App Store Connect 앱</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>만든 곳</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Lagerland Apps(독립 앱 스튜디오)</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Apple</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>가격</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">월 {P_MONTHLY@appmeta-pulse} 또는 연 {P_YEARLY@appmeta-pulse}({TRIAL@appmeta-pulse}으로 시작), 평생 이용권 {P_LIFETIME@appmeta-pulse}</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">무료</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>로그인</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">App Store Connect API 키(‘관리’ 역할), 공급업체 번호</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Apple 계정</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>앱 상태와 심사 제출</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">없음</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">있음</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>TestFlight 테스터와 빌드</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">없음</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">있음</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>판매 및 추세 수치</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">있음, 일별 판매 보고서의 수익금 또는 매출</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">있음</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>MRR, 활성 구독, 무료 체험</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">있음, 구독 보고서 기준</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">App Store 설명에 없음</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>환불</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">수익금과 다운로드에서 제외, 환불 건수는 CSV에 표시</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">App Store 설명에 없음</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>통화</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">모든 금액을 한 통화로 환산(ECB 월간 환율)</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">App Store 설명에 없음</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>리뷰 답글</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">있음, 한 번에 최대 25개, 기기 안 초안(선택)</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">있음</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>푸시 알림</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">없음</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">있음: 앱 상태, 리뷰, 테스터 피드백, 추천</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>위젯</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">12개, 홈 화면과 잠금 화면</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">App Store 설명에 없음</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>마케팅 자산</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">없음</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">있음</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>계정 내용 변경</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">리뷰 답글과 분석 보고서 요청만</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">가능(관리 도구)</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>기록 보관</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">Apple의 1년 보관 기간이 지나도 유지, 1년치가 쌓이면 전년 비교</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">App Store 설명에 없음</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>지원 기기</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">iPhone, Mac</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">iPhone, iPad</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>개인정보</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">광고, 추적, 제3자 분석 도구, 자체 서버 없음</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">연락처 정보, 식별자 등이 사용자에게 연결됨</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);"><strong>잘 맞는 쓰임</strong></td><td style="padding:var(--s-3) var(--s-4);">여러 앱의 수익금, MRR, 다운로드, 리뷰를 기록까지 보관</td><td style="padding:var(--s-3) var(--s-4);">이동 중에 출시, 테스터, 리뷰 관리</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">Pulse 앱이 맞는 경우, Apple 앱으로 충분한 경우</h2>
+  <div class="grid grid-2 stagger">
+    <div class="card">
+      <div class="card-title">AppMeta Pulse가 맞는 경우</div>
+      <ul class="bullets">
+        <li>출시 작업보다는 어제 얼마나 팔렸는지 보려고 App Store Connect를 여는 경우</li>
+        <li>구독을 팔면서 MRR, 활성 구독, 무료 체험을 한 화면에서 보고 싶은 경우</li>
+        <li>Apple의 1년 보관 기간이 지난 매출 기록도 남겨 두려는 경우</li>
+        <li>앱이 여러 개라 앱별 수익금과 전체 합계가 모두 필요한 경우</li>
+        <li>홈 화면이나 잠금 화면 위젯으로 수치를 확인하려는 경우</li>
+        <li>빌드, 가격, 메타데이터를 건드릴 수 없는 앱이 마음 편한 경우</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="card-title">App Store Connect 앱으로 충분한 경우</div>
+      <ul class="bullets">
+        <li>휴대폰에서 TestFlight, 심사 제출, 앱 상태를 다뤄야 하는 경우</li>
+        <li>앱 심사 결과와 새 리뷰를 푸시 알림으로 챙기는 경우</li>
+        <li>API 키를 만들거나 앱을 하나 더 결제하고 싶지 않은 경우</li>
+        <li>iPad에서 쓸 앱이 필요한 경우</li>
+        <li>Apple 앱의 판매 및 추세 화면만으로 필요한 내용을 다 아는 경우</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+{% if app %}
+<section class="section reveal">
+  <h2 class="h2">AppMeta Pulse 소개</h2>
+  <div class="grid grid-2 stagger">
+    {% include app-card.html app=app %}
+  </div>
+</section>
+{% endif %}
+
+<section id="faq" class="section reveal">
+  <div class="section-center"><p class="overline">질문</p><h2 class="h2">자주 묻는 질문</h2></div>
+  <div class="faq">
+    <details class="faq-item" open><summary>AppMeta Pulse가 App Store Connect 앱을 대신하나요?</summary><div class="faq-a">대부분의 개발자에게는 아니에요. Apple의 App Store Connect 앱은 앱 상태와 심사 제출, TestFlight, 리뷰 답글, 마케팅 자산, 알림을 맡는 관리 앱이에요. AppMeta Pulse 앱은 돈의 흐름을 보는 대시보드예요. 앱별 수익금, 매출, MRR, 구독, 무료 체험, 다운로드를 보여 주고 Apple의 1년 보관 기간이 지난 매출 기록도 남겨요. 빌드, 가격, 메타데이터를 바꾸는 기능은 없으니 둘 다 두고 쓰면 돼요.</div></details>
+    <details class="faq-item"><summary>App Store Connect 앱에서 수익금과 구독을 볼 수 있나요?</summary><div class="faq-a">App Store 설명에는 주요 판매 및 추세 정보를 확인한다고 돼 있고, MRR 같은 구독 지표 이야기는 없어요. 웹에서는 App Store Connect의 분석에 구독 대시보드가 있어요. AppMeta Pulse 앱은 Apple의 일별 판매 보고서와 구독 보고서를 읽어 앱마다 수익금 또는 매출, MRR, 활성 구독, 무료 체험을 보여 줘요.</div></details>
+    <details class="faq-item"><summary>Apple 앱에는 없는 API 키가 왜 AppMeta Pulse에는 필요한가요?</summary><div class="faq-a">제3자 앱은 공식 App Store Connect API로 같은 데이터를 읽는데, 이 API에는 직접 만든 키가 필요하기 때문이에요. Apple 앱은 App Store Connect를 운영하는 Apple의 앱이라 Apple 계정으로 로그인해요. AppMeta Pulse 앱에는 ‘관리’ 역할의 키와 공급업체 번호가 필요해요. 키는 이 iPhone의 키체인에 두고 동기화하지 않으며, 요청은 Apple 서버로 바로 보내요.</div></details>
+    <details class="faq-item"><summary>AppMeta Pulse에서 빌드를 제출하거나 TestFlight를 관리할 수 있나요?</summary><div class="faq-a">아니요. 빌드, 심사 제출, TestFlight, 가격, 메타데이터를 다루는 기능은 없어요. App Store Connect로 보내는 것은 내가 쓴 리뷰 답글과, Apple이 노출 수 데이터를 준비하기 전에 요구하는 분석 보고서 요청뿐이에요. 출시 작업은 Apple의 App Store Connect 앱이나 웹에서 하세요.</div></details>
+    <details class="faq-item"><summary>알림과 위젯은 어느 앱에 있나요?</summary><div class="faq-a">알림은 Apple 앱에, 위젯은 AppMeta Pulse 앱에 있어요. Apple의 App Store Connect 앱은 앱 상태 변경, 새 리뷰, 테스터 피드백, App Store 추천을 알림으로 알려 주고, App Store 설명에 위젯 이야기는 없어요. AppMeta Pulse 앱은 알림을 보내지 않고, 수익금, 매출, MRR, 추세, 구독, 리뷰를 보는 홈 화면과 잠금 화면 위젯이 12개 있어요.</div></details>
+    <details class="faq-item"><summary>App Store Connect 앱과 AppMeta Pulse는 각각 얼마인가요?</summary><div class="faq-a">Apple의 App Store Connect 앱은 무료예요. AppMeta Pulse 앱도 다운로드는 무료이고, 샘플 데이터로 만든 데모가 열려요. 내 앱의 수치를 보려면 월 {P_MONTHLY@appmeta-pulse} 또는 연 {P_YEARLY@appmeta-pulse}에 구독하거나(둘 다 {TRIAL@appmeta-pulse}으로 시작) 평생 이용권을 {P_LIFETIME@appmeta-pulse}에 한 번 구입해요. App Store에서는 요금이 내 통화로 표시돼요.</div></details>
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">다른 비교</h2>
+  <div class="grid grid-3 stagger">
+    <a class="card" href="/ko/alternatives/revenuecat/">
+      <div class="card-title">RevenueCat 가격, 차트만 필요하다면 AppMeta Pulse</div>
+      <div class="card-text">RevenueCat은 구입 처리와 페이월까지 다루는 백엔드예요. App Store 수치만 보면 된다면 SDK를 넣지 않는 AppMeta Pulse 앱이 맞아요.</div>
+    </a>
+    <a class="card" href="/ko/alternatives/app-store-connect-web/">
+      <div class="card-title">앱스토어 커넥트 로그인 안 될 때, 웹과 AppMeta 비교</div>
+      <div class="card-text">AppMeta는 모든 로케일을 한 창에 모으고 푸시 전에 게시된 값과 비교해요. ‘앱이 수집하는 개인정보’ 입력은 계속 웹에서 해야 해요.</div>
+    </a>
+    <a class="card" href="/ko/alternatives/fastlane-deliver/">
+      <div class="card-title">fastlane deliver 사용법과 Mac용 GUI 앱</div>
+      <div class="card-text">CI에서 자동으로 올린다면 무료인 fastlane deliver가 맞아요. AppMeta는 50개 로케일과 앱 내 구입, 리뷰를 사람이 직접 고칠 때 쓰는 Mac 앱이에요.</div>
+    </a>
+  </div>
+  <div class="actions" style="margin-top:var(--s-4);justify-content:center;">
+    <a class="btn btn-secondary" href="{% include l.html url="/alternatives/" %}"{% if l_en %} hreflang="en"{% endif %}>{{ t.alt_all_comparisons }}{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>
+
+<section class="cta-section reveal">
+  <p class="overline">써 보기</p>
+  <h2 class="h2">AppMeta Pulse 열어 보기</h2>
+  <p class="lead">출시할 때 쓰던 Apple 앱 옆에 두고 수익금, MRR, 구독, 리뷰를 보는 대시보드예요. 무료로 내려받으면 샘플 데이터로 만든 데모가 열려요.</p>
+  <div class="actions">
+    <a class="btn btn-primary" href="{% include l.html url="/apps/appmeta-pulse/" %}"{% if l_en %} hreflang="en"{% endif %}>AppMeta Pulse 알아보기{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+    <a class="btn btn-secondary" href="{% include l.html url="/alternatives/revenuecat/" %}"{% if l_en %} hreflang="en"{% endif %}>RevenueCat과 비교 보기{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>

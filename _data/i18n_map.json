@@ -46,12 +46,14 @@
     "en": "/alternatives/app-store-connect-app/",
     "es-mx": "/es-mx/alternatives/app-store-connect-app/",
     "ja": "/ja/alternatives/app-store-connect-app/",
+    "ko": "/ko/alternatives/app-store-connect-app/",
     "pt-br": "/pt-br/alternatives/app-store-connect-app/"
   },
   "/alternatives/app-store-connect-web/": {
     "en": "/alternatives/app-store-connect-web/",
     "es-mx": "/es-mx/alternatives/app-store-connect-web/",
     "ja": "/ja/alternatives/app-store-connect-web/",
+    "ko": "/ko/alternatives/app-store-connect-web/",
     "pt-br": "/pt-br/alternatives/app-store-connect-web/"
   },
   "/alternatives/athlytic/": {
@@ -84,6 +86,7 @@
     "es-mx": "/es-mx/alternatives/baba-is-you/",
     "fr": "/fr/alternatives/baba-is-you/",
     "ja": "/ja/alternatives/baba-is-you/",
+    "ko": "/ko/alternatives/baba-is-you/",
     "pt": "/pt/alternatives/baba-is-you/",
     "pt-br": "/pt-br/alternatives/baba-is-you/"
   },
@@ -104,6 +107,7 @@
     "en": "/alternatives/bobby/",
     "es-mx": "/es-mx/alternatives/bobby/",
     "ja": "/ja/alternatives/bobby/",
+    "ko": "/ko/alternatives/bobby/",
     "nl": "/nl/alternatives/bobby/",
     "pt-br": "/pt-br/alternatives/bobby/"
   },
@@ -115,6 +119,7 @@
     "fr": "/fr/alternatives/brave-browser/",
     "it": "/it/alternatives/brave-browser/",
     "ja": "/ja/alternatives/brave-browser/",
+    "ko": "/ko/alternatives/brave-browser/",
     "nl": "/nl/alternatives/brave-browser/",
     "pt": "/pt/alternatives/brave-browser/",
     "pt-br": "/pt-br/alternatives/brave-browser/"
@@ -188,6 +193,7 @@
     "fr": "/fr/alternatives/cloudconvert/",
     "it": "/it/alternatives/cloudconvert/",
     "ja": "/ja/alternatives/cloudconvert/",
+    "ko": "/ko/alternatives/cloudconvert/",
     "nl": "/nl/alternatives/cloudconvert/",
     "pt": "/pt/alternatives/cloudconvert/",
     "pt-br": "/pt-br/alternatives/cloudconvert/"
@@ -207,6 +213,7 @@
     "es-mx": "/es-mx/alternatives/convertio/",
     "it": "/it/alternatives/convertio/",
     "ja": "/ja/alternatives/convertio/",
+    "ko": "/ko/alternatives/convertio/",
     "pt": "/pt/alternatives/convertio/",
     "pt-br": "/pt-br/alternatives/convertio/"
   },
@@ -244,6 +251,7 @@
     "fr": "/fr/alternatives/documents-by-readdle/",
     "it": "/it/alternatives/documents-by-readdle/",
     "ja": "/ja/alternatives/documents-by-readdle/",
+    "ko": "/ko/alternatives/documents-by-readdle/",
     "nl": "/nl/alternatives/documents-by-readdle/",
     "pt": "/pt/alternatives/documents-by-readdle/",
     "pt-br": "/pt-br/alternatives/documents-by-readdle/"
@@ -251,6 +259,10 @@
   "/alternatives/dragonbox-algebra/": {
     "en": "/alternatives/dragonbox-algebra/",
     "es-mx": "/es-mx/alternatives/dragonbox-algebra/"
+  },
+  "/alternatives/fastlane-deliver/": {
+    "en": "/alternatives/fastlane-deliver/",
+    "ko": "/ko/alternatives/fastlane-deliver/"
   },
   "/alternatives/fastlane-frameit/": {
     "en": "/alternatives/fastlane-frameit/",
@@ -276,6 +288,7 @@
     "fr": "/fr/alternatives/flow-free/",
     "it": "/it/alternatives/flow-free/",
     "ja": "/ja/alternatives/flow-free/",
+    "ko": "/ko/alternatives/flow-free/",
     "nl": "/nl/alternatives/flow-free/",
     "pt": "/pt/alternatives/flow-free/",
     "pt-br": "/pt-br/alternatives/flow-free/"
@@ -331,6 +344,7 @@
     "es-mx": "/es-mx/alternatives/handbrake/",
     "it": "/it/alternatives/handbrake/",
     "ja": "/ja/alternatives/handbrake/",
+    "ko": "/ko/alternatives/handbrake/",
     "nl": "/nl/alternatives/handbrake/",
     "pt": "/pt/alternatives/handbrake/",
     "pt-br": "/pt-br/alternatives/handbrake/"
@@ -351,7 +365,8 @@
   "/alternatives/hitpaw-video-converter/": {
     "en": "/alternatives/hitpaw-video-converter/",
     "es-mx": "/es-mx/alternatives/hitpaw-video-converter/",
-    "ja": "/ja/alternatives/hitpaw-video-converter/"
+    "ja": "/ja/alternatives/hitpaw-video-converter/",
+    "ko": "/ko/alternatives/hitpaw-video-converter/"
   },
   "/alternatives/hrv4training/": {
     "de": "/de/alternatives/hrv4training/",
@@ -367,19 +382,22 @@
     "en": "/alternatives/image-size/",
     "es-mx": "/es-mx/alternatives/image-size/",
     "ja": "/ja/alternatives/image-size/",
+    "ko": "/ko/alternatives/image-size/",
     "nl": "/nl/alternatives/image-size/",
     "pt": "/pt/alternatives/image-size/",
     "pt-br": "/pt-br/alternatives/image-size/"
   },
   "/alternatives/imazing-heic-converter/": {
     "en": "/alternatives/imazing-heic-converter/",
-    "ja": "/ja/alternatives/imazing-heic-converter/"
+    "ja": "/ja/alternatives/imazing-heic-converter/",
+    "ko": "/ko/alternatives/imazing-heic-converter/"
   },
   "/alternatives/izip/": {
     "en": "/alternatives/izip/",
     "es": "/es/alternatives/izip/",
     "es-mx": "/es-mx/alternatives/izip/",
     "ja": "/ja/alternatives/izip/",
+    "ko": "/ko/alternatives/izip/",
     "nl": "/nl/alternatives/izip/",
     "pt": "/pt/alternatives/izip/",
     "pt-br": "/pt-br/alternatives/izip/"
@@ -413,6 +431,7 @@
     "es-mx": "/es-mx/alternatives/kami-2/",
     "fr": "/fr/alternatives/kami-2/",
     "ja": "/ja/alternatives/kami-2/",
+    "ko": "/ko/alternatives/kami-2/",
     "nl": "/nl/alternatives/kami-2/",
     "pt": "/pt/alternatives/kami-2/",
     "pt-br": "/pt-br/alternatives/kami-2/"
@@ -427,6 +446,7 @@
     "es-mx": "/es-mx/alternatives/kiwix/",
     "it": "/it/alternatives/kiwix/",
     "ja": "/ja/alternatives/kiwix/",
+    "ko": "/ko/alternatives/kiwix/",
     "pt": "/pt/alternatives/kiwix/",
     "pt-br": "/pt-br/alternatives/kiwix/"
   },
@@ -476,6 +496,7 @@
     "fr": "/fr/alternatives/maccy/",
     "it": "/it/alternatives/maccy/",
     "ja": "/ja/alternatives/maccy/",
+    "ko": "/ko/alternatives/maccy/",
     "nl": "/nl/alternatives/maccy/",
     "pt": "/pt/alternatives/maccy/",
     "pt-br": "/pt-br/alternatives/maccy/"
@@ -499,6 +520,7 @@
     "es-mx": "/es-mx/alternatives/nonograms-katana/",
     "fr": "/fr/alternatives/nonograms-katana/",
     "ja": "/ja/alternatives/nonograms-katana/",
+    "ko": "/ko/alternatives/nonograms-katana/",
     "nl": "/nl/alternatives/nonograms-katana/",
     "pt": "/pt/alternatives/nonograms-katana/",
     "pt-br": "/pt-br/alternatives/nonograms-katana/"
@@ -550,6 +572,7 @@
     "fr": "/fr/alternatives/paste-app/",
     "it": "/it/alternatives/paste-app/",
     "ja": "/ja/alternatives/paste-app/",
+    "ko": "/ko/alternatives/paste-app/",
     "nl": "/nl/alternatives/paste-app/",
     "pt": "/pt/alternatives/paste-app/",
     "pt-br": "/pt-br/alternatives/paste-app/"
@@ -574,13 +597,15 @@
     "fr": "/fr/alternatives/pdf-expert/",
     "it": "/it/alternatives/pdf-expert/",
     "ja": "/ja/alternatives/pdf-expert/",
+    "ko": "/ko/alternatives/pdf-expert/",
     "nl": "/nl/alternatives/pdf-expert/",
     "pt": "/pt/alternatives/pdf-expert/",
     "pt-br": "/pt-br/alternatives/pdf-expert/"
   },
   "/alternatives/picsew/": {
     "en": "/alternatives/picsew/",
-    "ja": "/ja/alternatives/picsew/"
+    "ja": "/ja/alternatives/picsew/",
+    "ko": "/ko/alternatives/picsew/"
   },
   "/alternatives/piyoshogi/": {
     "en": "/alternatives/piyoshogi/",
@@ -621,6 +646,7 @@
     "fr": "/fr/alternatives/raycast/",
     "it": "/it/alternatives/raycast/",
     "ja": "/ja/alternatives/raycast/",
+    "ko": "/ko/alternatives/raycast/",
     "nl": "/nl/alternatives/raycast/",
     "pt": "/pt/alternatives/raycast/",
     "pt-br": "/pt-br/alternatives/raycast/"
@@ -629,6 +655,7 @@
     "en": "/alternatives/revenuecat/",
     "es-mx": "/es-mx/alternatives/revenuecat/",
     "ja": "/ja/alternatives/revenuecat/",
+    "ko": "/ko/alternatives/revenuecat/",
     "pt-br": "/pt-br/alternatives/revenuecat/"
   },
   "/alternatives/rise-sleep-tracker/": {
@@ -664,6 +691,7 @@
     "fr": "/fr/alternatives/safari-video/",
     "it": "/it/alternatives/safari-video/",
     "ja": "/ja/alternatives/safari-video/",
+    "ko": "/ko/alternatives/safari-video/",
     "nl": "/nl/alternatives/safari-video/",
     "pt": "/pt/alternatives/safari-video/",
     "pt-br": "/pt-br/alternatives/safari-video/"
@@ -707,6 +735,7 @@
     "fr": "/fr/alternatives/splitwise/",
     "it": "/it/alternatives/splitwise/",
     "ja": "/ja/alternatives/splitwise/",
+    "ko": "/ko/alternatives/splitwise/",
     "nl": "/nl/alternatives/splitwise/",
     "pt": "/pt/alternatives/splitwise/",
     "pt-br": "/pt-br/alternatives/splitwise/"
@@ -755,6 +784,7 @@
     "en": "/alternatives/suika-game/",
     "es-mx": "/es-mx/alternatives/suika-game/",
     "ja": "/ja/alternatives/suika-game/",
+    "ko": "/ko/alternatives/suika-game/",
     "pt-br": "/pt-br/alternatives/suika-game/"
   },
   "/alternatives/sweepy/": {
@@ -771,7 +801,8 @@
   },
   "/alternatives/threes/": {
     "en": "/alternatives/threes/",
-    "es-mx": "/es-mx/alternatives/threes/"
+    "es-mx": "/es-mx/alternatives/threes/",
+    "ko": "/ko/alternatives/threes/"
   },
   "/alternatives/tody/": {
     "de": "/de/alternatives/tody/",
@@ -793,6 +824,7 @@
     "fr": "/fr/alternatives/tricount/",
     "it": "/it/alternatives/tricount/",
     "ja": "/ja/alternatives/tricount/",
+    "ko": "/ko/alternatives/tricount/",
     "nl": "/nl/alternatives/tricount/",
     "pt": "/pt/alternatives/tricount/",
     "pt-br": "/pt-br/alternatives/tricount/"
@@ -804,6 +836,7 @@
     "fr": "/fr/alternatives/two-dots/",
     "it": "/it/alternatives/two-dots/",
     "ja": "/ja/alternatives/two-dots/",
+    "ko": "/ko/alternatives/two-dots/",
     "nl": "/nl/alternatives/two-dots/",
     "pt": "/pt/alternatives/two-dots/",
     "pt-br": "/pt-br/alternatives/two-dots/"
@@ -821,6 +854,7 @@
     "fr": "/fr/alternatives/video-lite/",
     "it": "/it/alternatives/video-lite/",
     "ja": "/ja/alternatives/video-lite/",
+    "ko": "/ko/alternatives/video-lite/",
     "nl": "/nl/alternatives/video-lite/",
     "pt": "/pt/alternatives/video-lite/",
     "pt-br": "/pt-br/alternatives/video-lite/"
@@ -880,6 +914,7 @@
     "fr": "/fr/alternatives/wikipedia-app/",
     "it": "/it/alternatives/wikipedia-app/",
     "ja": "/ja/alternatives/wikipedia-app/",
+    "ko": "/ko/alternatives/wikipedia-app/",
     "nl": "/nl/alternatives/wikipedia-app/",
     "pt": "/pt/alternatives/wikipedia-app/",
     "pt-br": "/pt-br/alternatives/wikipedia-app/"
@@ -897,6 +932,7 @@
     "es-mx": "/es-mx/alternatives/wondershare-uniconverter/",
     "it": "/it/alternatives/wondershare-uniconverter/",
     "ja": "/ja/alternatives/wondershare-uniconverter/",
+    "ko": "/ko/alternatives/wondershare-uniconverter/",
     "pt": "/pt/alternatives/wondershare-uniconverter/",
     "pt-br": "/pt-br/alternatives/wondershare-uniconverter/"
   },
@@ -905,6 +941,7 @@
     "es-mx": "/es-mx/alternatives/xnconvert/",
     "it": "/it/alternatives/xnconvert/",
     "ja": "/ja/alternatives/xnconvert/",
+    "ko": "/ko/alternatives/xnconvert/",
     "pt-br": "/pt-br/alternatives/xnconvert/"
   },
   "/alternatives/yubepip/": {
@@ -915,6 +952,7 @@
     "fr": "/fr/alternatives/yubepip/",
     "it": "/it/alternatives/yubepip/",
     "ja": "/ja/alternatives/yubepip/",
+    "ko": "/ko/alternatives/yubepip/",
     "nl": "/nl/alternatives/yubepip/",
     "pt": "/pt/alternatives/yubepip/",
     "pt-br": "/pt-br/alternatives/yubepip/"

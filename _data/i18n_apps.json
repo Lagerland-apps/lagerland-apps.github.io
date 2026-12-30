@@ -11524,7 +11524,7 @@
      "q": "청구서를 달력으로 볼 수 있나요?"
     },
     {
-     "a": "아니요. AllPaid 앱은 청구서, 구독, 계약 관리와 납부 알림을 맡아요. 본격적인 예산 관리, 수입 기록, 거래 분류는 하지 않아요. 가계부가 필요하면 편한가계부, 위플 가계부, 뱅크샐러드가 더 맞아요. 은행을 연동하는 앱과의 차이는 <a href=\"/ko/guides/bill-tracker-without-bank-connection/\">은행 연동 없는 구독 관리 앱 가이드</a>에 정리했어요.",
+     "a": "아니요. AllPaid 앱은 청구서, 구독, 계약 관리와 납부 알림을 맡아요. 본격적인 예산 관리, 수입 기록, 거래 분류는 하지 않아요. 가계부가 필요하면 편한가계부, 위플 가계부, 뱅크샐러드가 더 맞아요. 은행을 연동하는 앱과의 차이는 <a href=\"/ko/guides/bill-tracker-without-bank-connection/\">은행 연동 없는 구독 관리 앱 가이드</a>에 정리했어요. 앱별 비교는 <a href=\"/ko/alternatives/pyeonhan-gagyebu/\">편한가계부</a>, <a href=\"/ko/alternatives/weple/\">위플 가계부</a>, <a href=\"/ko/alternatives/banksalad/\">뱅크샐러드</a>, <a href=\"/ko/alternatives/whatssub/\">왓섭</a> 페이지에 있어요.",
      "q": "AllPaid는 가계부 앱인가요?"
     },
     {
@@ -11650,7 +11650,7 @@
      "q": "AppStats, App Sales, Appfigures와 무엇이 다른가요?"
     },
     {
-     "a": "Apple의 <a href=\"https://apps.apple.com/kr/app/app-store-connect/id1234793120\" rel=\"noopener\">App Store Connect 앱</a>은 계정을 운영할 때, AppMeta Pulse 앱은 사업의 흐름을 볼 때 써요. AppMeta Pulse에서는 매출 기록이 Apple의 1년 보관 기간이 지나도 남고, 올해와 작년을 비교할 수 있어요. 수익금, 구독, 페이스는 위젯 12개로 보고, 리뷰 답글 초안은 기기 안에서 작성돼요. 가격, 빌드, 메타데이터는 바꿀 수 없어요. App Store Connect로 보내는 것은 내가 쓴 리뷰 답글과 Apple이 요구하는 분석 보고서 요청뿐이에요. 기능별 차이는 <a href=\"/alternatives/app-store-connect-app/\" hreflang=\"en\">전체 비교</a> (영문)에서 볼 수 있어요.",
+     "a": "Apple의 <a href=\"https://apps.apple.com/kr/app/app-store-connect/id1234793120\" rel=\"noopener\">App Store Connect 앱</a>은 계정을 운영할 때, AppMeta Pulse 앱은 사업의 흐름을 볼 때 써요. AppMeta Pulse에서는 매출 기록이 Apple의 1년 보관 기간이 지나도 남고, 올해와 작년을 비교할 수 있어요. 수익금, 구독, 페이스는 위젯 12개로 보고, 리뷰 답글 초안은 기기 안에서 작성돼요. 가격, 빌드, 메타데이터는 바꿀 수 없어요. App Store Connect로 보내는 것은 내가 쓴 리뷰 답글과 Apple이 요구하는 분석 보고서 요청뿐이에요. 기능별 차이는 <a href=\"/ko/alternatives/app-store-connect-app/\">전체 비교</a>에서 볼 수 있어요. 앱 내 구입을 처리하는 백엔드 <a href=\"/ko/alternatives/revenuecat/\">RevenueCat</a>과도 비교했어요.",
      "q": "Apple 공식 App Store Connect 앱과는 무엇이 다른가요?"
     },
     {
@@ -11804,7 +11804,7 @@
   "clippet": {
    "faq": [
     {
-     "a": "iPhone, iPad, Mac용 클립보드 앱이에요. 복사한 텍스트, 링크, 이미지, 동영상, PDF, 오디오, 파일, 코드를 미리보기와 함께 기록해요. 클립은 검색하고 고정하고 태그나 이름을 붙일 수 있고, 클립 속 전화번호, 주소, 날짜, 일회용 코드도 찾아 줘요. 동기화는 내 iCloud로 하고, 계정은 없어요.",
+     "a": "iPhone, iPad, Mac용 클립보드 앱이에요. 복사한 텍스트, 링크, 이미지, 동영상, PDF, 오디오, 파일, 코드를 미리보기와 함께 기록해요. 클립은 검색하고 고정하고 태그나 이름을 붙일 수 있고, 클립 속 전화번호, 주소, 날짜, 일회용 코드도 찾아 줘요. 동기화는 내 iCloud로 하고, 계정은 없어요. 다른 앱과의 차이는 <a href=\"/ko/alternatives/maccy/\">Maccy</a>, <a href=\"/ko/alternatives/paste-app/\">Paste</a>, <a href=\"/ko/alternatives/raycast/\">Raycast</a>, <a href=\"/ko/alternatives/alfred/\">Alfred</a>, <a href=\"/ko/alternatives/clipy/\">Clipy</a>, <a href=\"/ko/alternatives/naver-smartboard/\">네이버 스마트보드</a> 비교에 정리했어요.",
      "q": "Clippet은 어떤 앱인가요?"
     },
     {
@@ -11877,7 +11877,7 @@
      "q": "Does It Fit? 앱은 무료인가요?"
     },
     {
-     "a": "추정치예요. 빠르게 확인하는 용도로 적당하고, 앱에도 추정치라고 나와요. 카메라 측정값마다 신뢰도 높음, 보통, 낮음이 표시되고, 어두운 조명이나 반짝이는 표면처럼 신뢰도를 낮춘 이유도 함께 나와요. 숫자는 저장하기 전에 고칠 수 있어요. 빠듯하게 맞을 때는 줄자로 확인하세요. Apple의 측정 앱과 다른 줄자 앱은 <a href=\"/ko/guides/iphone-measure-apps/\">iPhone 줄자 앱 가이드</a>에서 비교했어요.",
+     "a": "추정치예요. 빠르게 확인하는 용도로 적당하고, 앱에도 추정치라고 나와요. 카메라 측정값마다 신뢰도 높음, 보통, 낮음이 표시되고, 어두운 조명이나 반짝이는 표면처럼 신뢰도를 낮춘 이유도 함께 나와요. 숫자는 저장하기 전에 고칠 수 있어요. 빠듯하게 맞을 때는 줄자로 확인하세요. Apple의 측정 앱과 다른 줄자 앱은 <a href=\"/ko/guides/iphone-measure-apps/\">iPhone 줄자 앱 가이드</a>에서 비교했어요. 앱별 비교는 <a href=\"/ko/alternatives/iphone-measure-app/\">Apple 측정 앱</a>, <a href=\"/ko/alternatives/camtoplan/\">CamToPlan</a>, <a href=\"/ko/alternatives/ohouse-3d/\">오늘의집 3D</a>, <a href=\"/ko/alternatives/magicplan/\">magicplan</a> 페이지에 있어요.",
      "q": "카메라 측정은 얼마나 정확한가요?"
     },
     {
@@ -12258,7 +12258,7 @@
      "q": "작업을 자동화할 수 있나요?"
     },
     {
-     "a": "온라인 변환 사이트는 파일을 서버에 올려 처리한 뒤 돌려줘요. MediaKit 앱은 같은 작업을 iPhone, iPad, Mac 안에서 해요. 계약서도, 스캔본도, 가족 영상도 기기 밖으로 나가지 않고, 업로드를 기다릴 일도 없어요. 앱 하나로 파일 6종류를 다루고, 실행 전에 예상 크기를 보여 주고, 결과를 원본과 비교할 수 있어요.",
+     "a": "온라인 변환 사이트는 파일을 서버에 올려 처리한 뒤 돌려줘요. MediaKit 앱은 같은 작업을 iPhone, iPad, Mac 안에서 해요. 계약서도, 스캔본도, 가족 영상도 기기 밖으로 나가지 않고, 업로드를 기다릴 일도 없어요. 앱 하나로 파일 6종류를 다루고, 실행 전에 예상 크기를 보여 주고, 결과를 원본과 비교할 수 있어요. 서비스별 비교는 <a href=\"/ko/alternatives/ilovepdf/\">iLovePDF</a>, <a href=\"/ko/alternatives/smallpdf/\">Smallpdf</a>, <a href=\"/ko/alternatives/convertio/\">Convertio</a>, <a href=\"/ko/alternatives/alpdf/\">알PDF</a> 페이지에 있고, 압축 프로그램은 <a href=\"/ko/alternatives/bandizip-mac/\">반디집</a>, <a href=\"/ko/alternatives/keka/\">Keka</a>, <a href=\"/ko/alternatives/the-unarchiver/\">The Unarchiver</a>와 비교했어요.",
      "q": "온라인 변환 사이트와 무엇이 다른가요?"
     },
     {
@@ -12275,7 +12275,7 @@
   "millrace": {
    "faq": [
     {
-     "a": "레벨이 있는 타일 논리 퍼즐이에요. 레벨마다 보드, 타일이 도착하는 순서, 이동 제한이 정해져 있어요. 타일은 도착 칸에 하나씩 나오고, 같은 타일끼리 밀어 붙이면 합쳐져요. 목표는 표시된 칸에 정해진 숫자를 정확히 만드는 거예요. 레벨 안에는 무작위 요소가 없고, 모든 레벨의 최단 해법이 검증돼 있어요.",
+     "a": "레벨이 있는 타일 논리 퍼즐이에요. 레벨마다 보드, 타일이 도착하는 순서, 이동 제한이 정해져 있어요. 타일은 도착 칸에 하나씩 나오고, 같은 타일끼리 밀어 붙이면 합쳐져요. 목표는 표시된 칸에 정해진 숫자를 정확히 만드는 거예요. 레벨 안에는 무작위 요소가 없고, 모든 레벨의 최단 해법이 검증돼 있어요. 다른 퍼즐과의 차이는 <a href=\"/ko/alternatives/two-dots/\">Two Dots</a>, <a href=\"/ko/alternatives/flow-free/\">Flow Free</a>, <a href=\"/ko/alternatives/suika-game/\">수박게임</a>, <a href=\"/ko/alternatives/block-blast/\">블록 블라스트</a> 비교에서 볼 수 있어요.",
      "q": "Millrace 앱은 어떤 퍼즐인가요?"
     },
     {
@@ -12336,7 +12336,7 @@
      "q": "Mockly 앱은 어떤 앱인가요?"
     },
     {
-     "a": "한 번만 구입해 쓰는 Mac 앱이에요. 프로젝트 하나에 App Store의 50개 언어가 모두 담기고, 필요한 언어는 문구, 화면 캡처, 레이아웃을 따로 둘 수 있어요. 번역은 내 AI 키나 CSV 파일로 해요. 기기는 세 축으로 돌릴 수 있는 3D 모델이에요. 완성한 세트는 내 API 키로 App Store Connect에 업로드하니 브라우저에 파일을 끌어다 놓지 않아도 돼요.",
+     "a": "한 번만 구입해 쓰는 Mac 앱이에요. 프로젝트 하나에 App Store의 50개 언어가 모두 담기고, 필요한 언어는 문구, 화면 캡처, 레이아웃을 따로 둘 수 있어요. 번역은 내 AI 키나 CSV 파일로 해요. 기기는 세 축으로 돌릴 수 있는 3D 모델이에요. 완성한 세트는 내 API 키로 App Store Connect에 업로드하니 브라우저에 파일을 끌어다 놓지 않아도 돼요. iPhone에서 목업을 만드는 <a href=\"/ko/alternatives/smpro/\">SMPRO</a>, 긴 스크린샷 앱 <a href=\"/ko/alternatives/picsew/\">Picsew</a>와도 비교했어요.",
      "q": "다른 스크린샷 도구와 뭐가 다른가요?"
     },
     {
@@ -12482,7 +12482,7 @@
      "q": "재생 바는 어떻게 쓰나요?"
     },
     {
-     "a": "모든 사이트에서 되지는 않아요. 페이지에서 접근할 수 있는 HTML5 동영상 플레이어에서 작동하고, 사이트의 전체 화면 버튼을 누르면 OneHander 플레이어가 열려요. DRM을 쓰거나 동영상 요소를 숨기는 플레이어는 조작할 수 없고, 일부 사이트에서는 다르게 작동할 수 있어요. 사이트 자체 플레이어가 더 잘 맞으면 설정에서 ‘플레이어에서 동영상 열기’를 끄세요.",
+     "a": "모든 사이트에서 되지는 않아요. 페이지에서 접근할 수 있는 HTML5 동영상 플레이어에서 작동하고, 사이트의 전체 화면 버튼을 누르면 OneHander 플레이어가 열려요. DRM을 쓰거나 동영상 요소를 숨기는 플레이어는 조작할 수 없고, 일부 사이트에서는 다르게 작동할 수 있어요. 사이트 자체 플레이어가 더 잘 맞으면 설정에서 ‘플레이어에서 동영상 열기’를 끄세요. 평소 쓰는 브라우저와의 차이는 <a href=\"/ko/alternatives/brave-browser/\">Brave</a>, <a href=\"/ko/alternatives/aloha-browser/\">Aloha Browser</a>, <a href=\"/ko/alternatives/naver-whale/\">네이버 웨일</a>, <a href=\"/ko/alternatives/firefox-focus/\">Firefox Focus</a>, <a href=\"/ko/alternatives/duckduckgo/\">DuckDuckGo</a> 비교에서 볼 수 있어요.",
      "q": "모든 웹사이트를 지원하나요?"
     },
     {
@@ -12672,7 +12672,7 @@
      "q": "부가가치세가 포함된 영수증도 처리하나요?"
     },
     {
-     "a": "분할 화면에서는 인원을 2~50명으로 정하고, 스캔한 영수증에서는 함께한 사람을 추가해요. 여행 경비나 공동 생활비라면 Pro+ 스페이스가 모두의 잔액을 내 휴대폰에 보관해요. 그룹 모두가 각자 휴대폰에서 같은 장부를 보고 입력해야 한다면 <a href=\"/alternatives/splitwise/\" hreflang=\"en\">Splitwise</a>(영문) 같은 그룹형 앱이, 여행 장부라면 <a href=\"/alternatives/tricount/\" hreflang=\"en\">Tricount</a>(영문)가 더 잘 맞아요.",
+     "a": "분할 화면에서는 인원을 2~50명으로 정하고, 스캔한 영수증에서는 함께한 사람을 추가해요. 여행 경비나 공동 생활비라면 Pro+ 스페이스가 모두의 잔액을 내 휴대폰에 보관해요. 그룹 모두가 각자 휴대폰에서 같은 장부를 보고 입력해야 한다면 <a href=\"/ko/alternatives/splitwise/\">Splitwise</a> 같은 그룹형 앱이, 여행 장부라면 <a href=\"/ko/alternatives/tricount/\">Tricount</a>가 더 잘 맞아요.",
      "q": "몇 명까지 나눌 수 있나요?"
     },
     {
@@ -12688,7 +12688,7 @@
      "q": "위젯이 있나요?"
     },
     {
-     "a": "<a href=\"/alternatives/splitwise/\" hreflang=\"en\">Splitwise</a>(영문)는 룸메이트 생활비, 계속 이어지는 여행 경비, 몇 달씩 쌓이는 빚을 함께 적는 공유 장부예요. 모두가 자기 계정에서 기록하고 잔액을 확인해요. RightSplit 앱은 내 휴대폰에서 쓰는 계산기예요. 계정을 만들거나 친구를 추가하지 않고 영수증 한 장을 스캔해 나누고 금액을 보내요. 여행 경비나 공동 생활비라면 Pro+ 스페이스가 영수증과 지출을 모으고, 각자의 잔액을 관리하고, 송금 횟수가 가장 적은 정산 방법을 계산해요. 스페이스는 동기화 없이 내 휴대폰에만 있어서, 다른 사람은 내가 보낸 내용만 볼 수 있고 실시간 공유 잔액은 볼 수 없어요. <a href=\"/alternatives/splitwise/\" hreflang=\"en\">Splitwise 전체 비교</a>(영문)를 보거나 <a href=\"/alternatives/tab/\" hreflang=\"en\">Tab</a>(영문), <a href=\"/alternatives/tricount/\" hreflang=\"en\">Tricount</a>(영문), <a href=\"/alternatives/settle-up/\" hreflang=\"en\">Settle Up</a>(영문), <a href=\"/alternatives/venmo-split/\" hreflang=\"en\">Venmo Split</a>(영문)과 비교해 보세요. 한국 앱까지 함께 비교한 내용은 <a href=\"/ko/guides/bill-splitting-apps/\">여행 경비 정산 가이드</a>에 있어요.",
+     "a": "<a href=\"/ko/alternatives/splitwise/\">Splitwise</a>는 룸메이트 생활비, 계속 이어지는 여행 경비, 몇 달씩 쌓이는 빚을 함께 적는 공유 장부예요. 모두가 자기 계정에서 기록하고 잔액을 확인해요. RightSplit 앱은 내 휴대폰에서 쓰는 계산기예요. 계정을 만들거나 친구를 추가하지 않고 영수증 한 장을 스캔해 나누고 금액을 보내요. 여행 경비나 공동 생활비라면 Pro+ 스페이스가 영수증과 지출을 모으고, 각자의 잔액을 관리하고, 송금 횟수가 가장 적은 정산 방법을 계산해요. 스페이스는 동기화 없이 내 휴대폰에만 있어서, 다른 사람은 내가 보낸 내용만 볼 수 있고 실시간 공유 잔액은 볼 수 없어요. <a href=\"/ko/alternatives/splitwise/\">Splitwise 전체 비교</a>를 보거나 <a href=\"/alternatives/tab/\" hreflang=\"en\">Tab</a>(영문), <a href=\"/ko/alternatives/tricount/\">Tricount</a>, <a href=\"/alternatives/settle-up/\" hreflang=\"en\">Settle Up</a>(영문), <a href=\"/alternatives/venmo-split/\" hreflang=\"en\">Venmo Split</a>(영문)과 비교해 보세요. 한국 앱까지 함께 비교한 내용은 <a href=\"/ko/guides/bill-splitting-apps/\">여행 경비 정산 가이드</a>에 있어요. <a href=\"/ko/alternatives/travipocket/\">트라비포켓</a>과 <a href=\"/ko/alternatives/toss-split/\">토스</a>는 따로 비교했어요.",
      "q": "Splitwise와 뭐가 다른가요?"
     },
     {
@@ -12920,7 +12920,7 @@
   "tare": {
    "faq": [
     {
-     "a": "Tare는 iPhone과 iPad용 글자 없는 저울 논리 퍼즐이에요. 레벨 200개가 하나하나 모빌이고, 고리에 추를 걸어 모든 막대의 균형을 동시에 맞춰요. 일부 무게는 숨겨져 있어 그림 카드로 알아내야 해요. 장난감 같지만, 레벨마다 맞는 배치는 딱 하나이고 추리로 찾아낼 수 있어요.",
+     "a": "Tare는 iPhone과 iPad용 글자 없는 저울 논리 퍼즐이에요. 레벨 200개가 하나하나 모빌이고, 고리에 추를 걸어 모든 막대의 균형을 동시에 맞춰요. 일부 무게는 숨겨져 있어 그림 카드로 알아내야 해요. 장난감 같지만, 레벨마다 맞는 배치는 딱 하나이고 추리로 찾아낼 수 있어요. 다른 퍼즐과의 차이는 <a href=\"/ko/alternatives/nonograms-katana/\">네모로직 카타나</a>, <a href=\"/ko/alternatives/logic-square/\">로직스퀘어</a>, <a href=\"/ko/alternatives/brain-test/\">브레인 테스트</a>, <a href=\"/ko/alternatives/lumosity/\">Lumosity</a>, <a href=\"/ko/alternatives/peak/\">Peak</a> 비교에서 볼 수 있어요.",
      "q": "Tare는 어떤 게임인가요?"
     },
     {
@@ -13058,7 +13058,7 @@
   "wanderwiki": {
    "faq": [
     {
-     "a": "WanderWiki 앱은 검색하는 대신 한 장씩 넘기며 위키백과를 읽는 iPhone, iPad용 앱이에요(iOS 18.2 이상). ‘랜덤’은 백과 전체에서 글을 가져오고, ‘둘러보기’는 16개 주제 중 하나로 좁혀 줘요. 카드를 탭하면 읽던 곳을 기억하는 깔끔한 리더에서 전문이 열려요. 위키백과 32개 언어판을 지원해요. 저장한 글은 내려받아 오프라인에서 읽고, 어떤 글이든 소리로 들을 수 있으며, 위젯 5개를 홈 화면과 잠금 화면에 둘 수 있어요. 하루 글 20개까지 무료예요. 프리미엄에서는 ‘추천’과 ‘역사 속 오늘’을 쓰고 제한 없이 넘겨요. 요금은 월 {P_MONTHLY}, 연 {P_YEARLY}, 한 번만 결제하는 평생 이용권 {P_LIFETIME}이에요. 광고와 계정은 없어요.",
+     "a": "WanderWiki 앱은 검색하는 대신 한 장씩 넘기며 위키백과를 읽는 iPhone, iPad용 앱이에요(iOS 18.2 이상). ‘랜덤’은 백과 전체에서 글을 가져오고, ‘둘러보기’는 16개 주제 중 하나로 좁혀 줘요. 카드를 탭하면 읽던 곳을 기억하는 깔끔한 리더에서 전문이 열려요. 위키백과 32개 언어판을 지원해요. 저장한 글은 내려받아 오프라인에서 읽고, 어떤 글이든 소리로 들을 수 있으며, 위젯 5개를 홈 화면과 잠금 화면에 둘 수 있어요. 하루 글 20개까지 무료예요. 프리미엄에서는 ‘추천’과 ‘역사 속 오늘’을 쓰고 제한 없이 넘겨요. 요금은 월 {P_MONTHLY}, 연 {P_YEARLY}, 한 번만 결제하는 평생 이용권 {P_LIFETIME}이에요. 광고와 계정은 없어요. <a href=\"/ko/alternatives/wikipedia-app/\">위키백과 공식 앱</a>, <a href=\"/ko/alternatives/kiwix/\">Kiwix</a>와 비교한 글도 있어요.",
      "q": "WanderWiki는 어떤 앱인가요?"
     },
     {

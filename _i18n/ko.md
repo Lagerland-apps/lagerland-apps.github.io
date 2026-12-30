@@ -12,9 +12,9 @@ Pages are written from the ENGLISH pages, never from another translation.
 | Keyword research (Tier 1) | 2026-12-29: Google suggest (hl=ko, gl=kr), Daum suggest, Bing (ko-KR), Apple's iTunes Search API (country=kr), "관련 질문" on google.com for 9 queries, Search Console filtered to Korea, our own Korean keyword fields and Korean impressions (AppMeta Pulse). Naver was not read: see "Naver" below. Raw data: `_i18n/ko-keywords.md` |
 | Tier 1 pages | written (Sonnet, one writer per app page) and reviewed by separate agents on another model 2026-12-29/30, no native review yet: home, apps hub, 26 app pages (Goful unlisted), 26 support pages, 26 privacy policies + Clippet terms, about, support hub, transparency (+ `_data/i18n_transparency/ko.yml`), llms.txt, llms-full.txt, 26 OG cards. Home, hub, about and every app page had a blind back-translation check |
 | Tier 2 pages | written (Sonnet, one writer per page) and reviewed by nine separate agents on another model 2026-12-30, no native review yet: 6 guides, 6 local-only guides (iphone-screen-time-limits, shift-calendar-apps, iphone-countdown-widget, one-time-purchase-iphone-apps, bill-splitting-apps, iphone-measure-apps), 5 audience pages (for/indie-ios-developers included, as in Japanese), both hubs, 17 llms.txt lines. Tier 2 complete |
-| Tier 3 pages | written (Sonnet, two to four pages per writer) and reviewed by separate agents on another model 2026-12-30, no native review yet: hub and 77 comparisons in batches 1 to 3 (11, 30, 36), incl. 45 Korea-only: duolingo-chess, chess-online-dobest, age-of-history, civilization-6, stresswatch, sleep-cycle, pillow, sleep-routine, condi, ringconn, gyodaewang, myduty, today-duty, gyodae-dalryeok, supershift, planfit, fleek, burnfit, gymwork, nike-training-club, freeletics, jamgeul-sigan, turning, lockchest, appblock, yeolpumta, focusflight, todomate, todoist, ticktick, structured, microsoft-to-do, google-tasks, apple-reminders, things-3, tiimo, routinery, my-routine, focus-to-do, thedaybefore, dday-count, daybox, mycle, barabom, intopet. More batches follow |
+| Tier 3 pages | written (Sonnet, two to four pages per writer) and reviewed by separate agents on another model 2026-12-30, no native review yet: hub and 143 comparisons in batches 1 to 4 (11, 30, 36, 66), incl. 76 Korea-only: duolingo-chess, chess-online-dobest, age-of-history, civilization-6, stresswatch, sleep-cycle, pillow, sleep-routine, condi, ringconn, gyodaewang, myduty, today-duty, gyodae-dalryeok, supershift, planfit, fleek, burnfit, gymwork, nike-training-club, freeletics, jamgeul-sigan, turning, lockchest, appblock, yeolpumta, focusflight, todomate, todoist, ticktick, structured, microsoft-to-do, google-tasks, apple-reminders, things-3, tiimo, routinery, my-routine, focus-to-do, thedaybefore, dday-count, daybox, mycle, barabom, intopet, video-compressor, ilovepdf, smallpdf, alpdf, bandizip-mac, the-unarchiver, keka, clipy, copyclip, alfred, naver-smartboard, aloha-browser, firefox-focus, duckduckgo, naver-whale, banksalad, whatssub, pyeonhan-gagyebu, weple, travipocket, toss-split, iphone-measure-app, camtoplan, ohouse-3d, magicplan, block-blast, logic-square, brain-test, lumosity, peak, smpro. Tier 3 complete; what was left out and why: see the research file |
 | Tier 4 | not started: the blog links to English |
-| Live | yes, `live: true` since 2026-12-30 (Tier 1; 81 indexable URLs, 100 with Tier 2, 178 with Tier 3 batches 1 to 3, Goful's 3 pages unlisted) |
+| Live | yes, `live: true` since 2026-12-30 (Tier 1; 81 indexable URLs, 100 with Tier 2, 244 with Tier 3 batches 1 to 4, Goful's 3 pages unlisted) |
 | Native review | none (NATIVE REVIEWER: none). Every page is logged as "no native review yet" |
 
 ## Market and register
@@ -304,6 +304,72 @@ strings, and a script built the pages (`~/Downloads/githubcode/tools-translation
 | alternatives/mycle* | Whileback | `마이클 앱 엔진오일` | `마이클 차계부`, `마이클 앱 후기`, `차계부 앱 추천` |
 | alternatives/barabom* | Pawza | `반려동물 건강수첩` | `바라봄`, `바라봄 반려동물`, `바라봄 구독` |
 | alternatives/intopet* | Pawza | `인투펫` | `인투펫 등록방법`, `인투펫 ai리포트`, `인투펫 앱` |
+| alternatives/handbrake | MediaKit | `핸드브레이크 사용법` | `handbrake 용량 줄이기`, `핸드브레이크 용량 줄이기`, `handbrake 무료` |
+| alternatives/pdf-expert | MediaKit | `pdf expert 가격` | `pdf expert 무료 버전`, `pdf expert 대체`, `pdf expert 구독 취소` |
+| alternatives/documents-by-readdle | MediaKit | `documents 앱 사용법` | `documents 앱 유료`, `documents 앱 한글`, `documents 앱` |
+| alternatives/cloudconvert | MediaKit | `cloudconvert 사용법` | `cloudconvert (클라우드컨버트)`, `cloudconvert`, `cloudconvert mp4` |
+| alternatives/convertio | MediaKit | `convertio 안전` | `convertio 무료`, `convertio 사용법`, `컨버티오 가격` |
+| alternatives/wondershare-uniconverter | MediaKit | `유니컨버터 가격` | `유니컨버터 무료 버전`, `유니컨버터 워터마크`, `유니컨버터 무료` |
+| alternatives/hitpaw-video-converter | MediaKit | `hitpaw 가격` | `hitpaw video converter 무료`, `hitpaw 무료`, `hitpaw 무료 체험` |
+| alternatives/imazing-heic-converter | MediaKit | `imazing heic converter` | `imazing heic converter app`, `imazing heic converter online`, `imazing heic converter safe` |
+| alternatives/xnconvert | MediaKit | `xnconvert 사용법` | `xnconvert 다운로드`, `xnconvert 무료 다운로드`, `xnconvert pdf to jpg` |
+| alternatives/izip | MediaKit | `izip 사용법` | `izip`, `izip pro`, `izip 대체 앱` |
+| alternatives/image-size | MediaKit | `이미지 크기 조절 앱` | `이미지 크기 줄이기 앱`, `이미지 크기 변경 앱`, `이미지 크기 변환 앱` |
+| alternatives/video-compressor* | MediaKit | `동영상 압축 앱 추천` | `비디오 압축 앱`, `무료 동영상 압축 앱`, `동영상 압축 앱` |
+| alternatives/ilovepdf* | MediaKit | `아이러브pdf 무료` | `ilovepdf 프리미엄 가격`, `ilovepdf 사용법`, `아이러브pdf 합치기` |
+| alternatives/smallpdf* | MediaKit | `smallpdf 무료` | `smallpdf 무료사용`, `smallpdf 사용법`, `smallpdf 구독취소` |
+| alternatives/alpdf* | MediaKit | `알pdf 합치기` | `알pdf 무료`, `알pdf앱`, `알pdf 용량 줄이기` |
+| alternatives/bandizip-mac* | MediaKit | `반디집 맥` | `반디집 맥북`, `반디집 맥용`, `반디집 mac` |
+| alternatives/the-unarchiver* | MediaKit | `the unarchiver mac` | `the unarchiver`, `the unarchiver download`, `the unarchiver mac os` |
+| alternatives/keka* | MediaKit | `맥북 압축프로그램` | `맥 압축 프로그램`, `keka`, `keka download` |
+| alternatives/maccy | Clippet | `maccy 사용법` | `maccy 무료`, `maccy 유료`, `maccy 다운로드` |
+| alternatives/paste-app | Clippet | `paste 앱` | `paste mac app`, `paste 가격`, `paste 대체` |
+| alternatives/raycast | Clippet | `raycast 사용법` | `레이캐스트 사용법`, `레이캐스트 클립보드`, `맥 raycast 사용법` |
+| alternatives/clipy* | Clippet | `clipy` | `clipy for mac`, `clipy github`, `clipy macos` |
+| alternatives/copyclip* | Clippet | `copyclip mac` | `copyclip`, `copyclip 2`, `copyclip download` |
+| alternatives/alfred* | Clippet | `맥 알프레드` | `alfred raycast 비교`, `alfred mac`, `alfred mac os` |
+| alternatives/naver-smartboard* | Clippet | `네이버 스마트보드 아이폰` | `네이버 스마트보드`, `네이버 스마트보드 pc`, `아이폰 상용구 키보드` |
+| alternatives/brave-browser | OneHander | `브레이브 브라우저 단점` | `브레이브 브라우저`, `브레이브 브라우저 백그라운드`, `브레이브 브라우저 무료` |
+| alternatives/safari-video | OneHander | `사파리 pip` | `사파리 pip 안됨`, `아이폰 사파리 pip 안됨`, `사파리 pip 끄기` |
+| alternatives/video-lite | OneHander | `비디오 라이트 앱` | `아이폰 비디오 라이트`, `비디오 라이트`, `video lite` |
+| alternatives/yubepip | OneHander | `유튜브 pip 앱` | `yubepip`, `yubepip app`, `yubepip pip video player` |
+| alternatives/aloha-browser* | OneHander | `알로하 브라우저 후기` | `알로하 브라우저 대체`, `알로하 브라우저`, `aloha 브라우저` |
+| alternatives/firefox-focus* | OneHander | `파이어폭스 포커스` | `firefox focus`, `firefox focus download`, `firefox focus features` |
+| alternatives/duckduckgo* | OneHander | `덕덕고 브라우저` | `덕덕고`, `덕덕고 후기`, `덕덕고 다운로드` |
+| alternatives/naver-whale* | OneHander | `네이버 웨일 모바일` | `웨일 모바일`, `네이버 웨일 모바일 버전`, `웨일 브라우저` |
+| alternatives/bobby | AllPaid | `bobby 앱` | `bobby 대체 앱`, `bobby 앱 가격`, `bobby 구독 관리` |
+| alternatives/banksalad* | AllPaid | `뱅크샐러드 가계부` | `뱅크샐러드 앱`, `뱅크샐러드 사용법`, `뱅크샐러드 탈퇴` |
+| alternatives/whatssub* | AllPaid | `왓섭 앱` | `왓섭`, `왓섭 구독 관리`, `왓섭 구독 해지` |
+| alternatives/pyeonhan-gagyebu* | AllPaid | `편한가계부 사용법` | `편한가계부`, `편한가계부 앱`, `편한가계부 pc` |
+| alternatives/weple* | AllPaid | `위플 가계부` | `위플가계부`, `위플 가계부 다운로드`, `편한가계부 위플가계부` |
+| alternatives/splitwise | RightSplit | `splitwise 사용법` | `splitwise 앱`, `splitwise`, `스플릿와이즈` |
+| alternatives/tricount | RightSplit | `tricount` | `tricount app`, `tricount meaning`, `tricount 정산` |
+| alternatives/travipocket* | RightSplit | `트라비포켓` | `트라비 포켓`, `트라비포켓 pc`, `트라비포켓 여행 가계부` |
+| alternatives/toss-split* | RightSplit | `토스 더치페이` | `토스 정산하기`, `토스 정산`, `토스 모임 정산` |
+| alternatives/iphone-measure-app* | Does It Fit? | `아이폰 측정앱` | `아이폰 측정 정확도`, `아이폰 측정`, `아이폰 측정기능` |
+| alternatives/camtoplan* | Does It Fit? | `camtoplan` | `camtoplan app`, `camtoplan pro`, `camtoplan 3d scanner` |
+| alternatives/ohouse-3d* | Does It Fit? | `오늘의집 3d 인테리어` | `오늘의집 3d 인테리어 사용법`, `오늘의집 3d 가구 시뮬레이터`, `오늘의집 3d 방꾸미기` |
+| alternatives/magicplan* | Does It Fit? | `magicplan` | `magicplan app`, `magicplan download`, `magicplan app features` |
+| alternatives/two-dots | Millrace | `투닷츠 게임` | `투닷츠`, `two dots`, `투닷츠 같은 게임` |
+| alternatives/flow-free | Millrace | `플로우 프리` | `flow free`, `flow free bridges`, `flow free shapes` |
+| alternatives/suika-game | Millrace | `수박게임 무료` | `수박게임`, `수박게임 가격`, `수박게임 무료 다운로드` |
+| alternatives/threes | Millrace | `threes 게임` | `threes`, `threes 가격`, `threes 무료` |
+| alternatives/block-blast* | Millrace | `블록 블라스트 비슷한 게임` | `블록 블라스트`, `블록 블라스트 무료`, `블록블라스트 게임` |
+| alternatives/kami-2 | Millrace | `kami 2` | `kami 2 game`, `kami 2 solutions`, `kami 2 가격` |
+| alternatives/nonograms-katana | Tare | `네모로직 카타나` | `노노그램 카타나`, `네모로직 카타나 길드`, `네모로직 카타나 던전` |
+| alternatives/baba-is-you | Tare | `바바이즈유 모바일` | `바바이즈유 가격`, `바바이즈유 무료`, `바바이즈유` |
+| alternatives/logic-square* | Tare | `로직스퀘어` | `네모네모 로직 게임`, `네모네모 로직`, `로직스퀘어 네모로직` |
+| alternatives/brain-test* | Tare | `브레인 테스트` | `브레인테스트 게임`, `브레인 테스트 까다로운 퍼즐`, `브레인테스트 올스타` |
+| alternatives/lumosity* | Tare | `루모시티` | `루모시티 게임`, `lumosity`, `lumosity app` |
+| alternatives/peak* | Tare | `peak 두뇌` | `peak 앱`, `peak 브레인 트레이닝`, `peak 두뇌 게임` |
+| alternatives/wikipedia-app | WanderWiki | `위키피디아 앱` | `위키피디아 앱 대체`, `wikipedia 앱 대체`, `위키피디아 랜덤 글` |
+| alternatives/kiwix | WanderWiki | `kiwix 사용법` | `kiwix`, `키윅스`, `kiwix wikipedia` |
+| alternatives/app-store-connect-web | AppMeta | `앱스토어 커넥트 로그인 안됨` | `앱스토어 커넥트 오류`, `앱스토어 커넥트 홈페이지`, `애플 앱스토어 커넥트` |
+| alternatives/fastlane-deliver | AppMeta | `fastlane 사용법` | `fastlane 설치`, `fastlane`, `fastlane github` |
+| alternatives/app-store-connect-app | AppMeta Pulse | `app store connect app` | `apple app store connect`, `app store connect log in`, `app store connect 앱` |
+| alternatives/revenuecat | AppMeta Pulse | `revenuecat 가격` | `revenuecat 비용`, `revenuecat 사용법`, `revenuecat 후기` |
+| alternatives/picsew | Mockly | `긴 스크린샷` | `picsew`, `picsew app`, `picsew pro` |
+| alternatives/smpro* | Mockly | `아이폰 목업 앱` | `smpro`, `smpro 목업`, `smpro 가격` |
 
 ## Content that needs care in Korea
 
@@ -402,7 +468,7 @@ Home H1 내 iPhone, 일상에 더 쓸모 있게; About H1 귀찮게 굴지 않�
 
 ## Review log
 
-- 2026-12-30: Tier 3 batches 1 to 3 reviewed in 21 groups against the English pages, the saved Korean listings and the makers' pages; the hub by one more agent. No native review yet.
+- 2026-12-30: Tier 3 batches 1 to 4 reviewed in 21 groups against the English pages, the saved Korean listings and the makers' pages; the hub by one more agent. No native review yet.
 - 2026-12-29: ko.yml reviewed by a second model (copy-editing pass, placeholders, endings per place of printing). No native review yet.
 - 2026-12-30: Tier 2 reviewed in nine groups against the English pages, the saved Korean listings and Apple Korea's guide (30 to 86 strings changed per page, meaning on nearly every page; titles and `quick_answer` read once more by the main session). No native review yet.
 - 2026-12-30: Tier 1 reviewed in 14 groups (40 to 170 strings changed per app page, meaning somewhere on nearly every page); H1s, titles and `quick_answer` read once more by the main session. No native review yet.

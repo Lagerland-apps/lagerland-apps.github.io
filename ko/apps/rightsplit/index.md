@@ -250,7 +250,7 @@ faq:
   - q: "부가가치세가 포함된 영수증도 처리하나요?"
     a: "네. 항목마다 인쇄된 가격 그대로 계산해요. EU와 영국에서 흔히 그렇듯 줄마다 부가가치세가 포함돼 있으면 따로 나눌 세금 줄이 없어서 분할 결과가 영수증과 일치해요. 미국 대부분 지역처럼 세금이 별도 줄로 붙으면 세금으로 읽고 각자 주문한 금액에 비례해 나눠요."
   - q: "몇 명까지 나눌 수 있나요?"
-    a: "분할 화면에서는 인원을 2~50명으로 정하고, 스캔한 영수증에서는 함께한 사람을 추가해요. 여행 경비나 공동 생활비라면 Pro+ 스페이스가 모두의 잔액을 내 휴대폰에 보관해요. 그룹 모두가 각자 휴대폰에서 같은 장부를 보고 입력해야 한다면 <a href=\"/alternatives/splitwise/\" hreflang=\"en\">Splitwise</a>(영문) 같은 그룹형 앱이, 여행 장부라면 <a href=\"/alternatives/tricount/\" hreflang=\"en\">Tricount</a>(영문)가 더 잘 맞아요."
+    a: "분할 화면에서는 인원을 2~50명으로 정하고, 스캔한 영수증에서는 함께한 사람을 추가해요. 여행 경비나 공동 생활비라면 Pro+ 스페이스가 모두의 잔액을 내 휴대폰에 보관해요. 그룹 모두가 각자 휴대폰에서 같은 장부를 보고 입력해야 한다면 <a href=\"/ko/alternatives/splitwise/\">Splitwise</a> 같은 그룹형 앱이, 여행 장부라면 <a href=\"/ko/alternatives/tricount/\">Tricount</a>가 더 잘 맞아요."
   - q: "Apple Pay, Venmo, PayPal과 연동되나요?"
     a: "네, 링크로 연결돼요. RightSplit 앱이 직접 송금하지는 않아요. 내 Venmo, PayPal.me, Revolut, Wise 아이디나 IBAN, Apple Pay를 저장해 두세요. 기본 결제 수단이 PayPal.me나 Revolut이면 각자의 메시지에 금액이 채워진 링크가 담겨요(PayPal.me는 PayPal이 지원하는 통화만). Venmo와 Wise 링크는 내 프로필을 열고, Apple Pay와 IBAN에는 링크가 붙지 않아요. 결제는 해당 서비스에서 이뤄져요. 쓸 수 있는 수단은 지역마다 다르고, 링크로는 입금됐는지 확인할 수 없으니 냈는지는 직접 표시해요. <a href=\"/alternatives/venmo-split/\" hreflang=\"en\">RightSplit·Venmo Split 비교</a>(영문)도 참고하세요."
   - q: "iPad, Mac, Apple Watch에서도 쓸 수 있나요?"
@@ -258,7 +258,7 @@ faq:
   - q: "위젯이 있나요?"
     a: "네, 18개이고 12개는 무료예요. ‘포켓 분할’은 앱을 열지 않고 나누는 홈 화면 숫자 패드이고, 다른 위젯은 마지막 정산, 최근 정산, 분할 통계를 보여 줘요. Pro+에서는 ‘정산하기’와 ‘입금 대기’ 위젯이 아직 안 낸 사람을 보여 주고, 위젯에서 바로 결제 완료로 표시할 수 있어요. Pay Me 위젯은 Pro+ 기능이며, ‘위젯에 표시’를 켜기 전까지는 꺼져 있어요."
   - q: "Splitwise와 뭐가 다른가요?"
-    a: "<a href=\"/alternatives/splitwise/\" hreflang=\"en\">Splitwise</a>(영문)는 룸메이트 생활비, 계속 이어지는 여행 경비, 몇 달씩 쌓이는 빚을 함께 적는 공유 장부예요. 모두가 자기 계정에서 기록하고 잔액을 확인해요. RightSplit 앱은 내 휴대폰에서 쓰는 계산기예요. 계정을 만들거나 친구를 추가하지 않고 영수증 한 장을 스캔해 나누고 금액을 보내요. 여행 경비나 공동 생활비라면 Pro+ 스페이스가 영수증과 지출을 모으고, 각자의 잔액을 관리하고, 송금 횟수가 가장 적은 정산 방법을 계산해요. 스페이스는 동기화 없이 내 휴대폰에만 있어서, 다른 사람은 내가 보낸 내용만 볼 수 있고 실시간 공유 잔액은 볼 수 없어요. <a href=\"/alternatives/splitwise/\" hreflang=\"en\">Splitwise 전체 비교</a>(영문)를 보거나 <a href=\"/alternatives/tab/\" hreflang=\"en\">Tab</a>(영문), <a href=\"/alternatives/tricount/\" hreflang=\"en\">Tricount</a>(영문), <a href=\"/alternatives/settle-up/\" hreflang=\"en\">Settle Up</a>(영문), <a href=\"/alternatives/venmo-split/\" hreflang=\"en\">Venmo Split</a>(영문)과 비교해 보세요. 한국 앱까지 함께 비교한 내용은 <a href=\"/ko/guides/bill-splitting-apps/\">여행 경비 정산 가이드</a>에 있어요."
+    a: "<a href=\"/ko/alternatives/splitwise/\">Splitwise</a>는 룸메이트 생활비, 계속 이어지는 여행 경비, 몇 달씩 쌓이는 빚을 함께 적는 공유 장부예요. 모두가 자기 계정에서 기록하고 잔액을 확인해요. RightSplit 앱은 내 휴대폰에서 쓰는 계산기예요. 계정을 만들거나 친구를 추가하지 않고 영수증 한 장을 스캔해 나누고 금액을 보내요. 여행 경비나 공동 생활비라면 Pro+ 스페이스가 영수증과 지출을 모으고, 각자의 잔액을 관리하고, 송금 횟수가 가장 적은 정산 방법을 계산해요. 스페이스는 동기화 없이 내 휴대폰에만 있어서, 다른 사람은 내가 보낸 내용만 볼 수 있고 실시간 공유 잔액은 볼 수 없어요. <a href=\"/ko/alternatives/splitwise/\">Splitwise 전체 비교</a>를 보거나 <a href=\"/alternatives/tab/\" hreflang=\"en\">Tab</a>(영문), <a href=\"/ko/alternatives/tricount/\">Tricount</a>, <a href=\"/alternatives/settle-up/\" hreflang=\"en\">Settle Up</a>(영문), <a href=\"/alternatives/venmo-split/\" hreflang=\"en\">Venmo Split</a>(영문)과 비교해 보세요. 한국 앱까지 함께 비교한 내용은 <a href=\"/ko/guides/bill-splitting-apps/\">여행 경비 정산 가이드</a>에 있어요. <a href=\"/ko/alternatives/travipocket/\">트라비포켓</a>과 <a href=\"/ko/alternatives/toss-split/\">토스</a>는 따로 비교했어요."
   - q: "한국어를 지원하나요?"
     a: "네, 앱을 한국어로 쓸 수 있어요. 위젯도 한국어이고 Siri 명령은 영어예요. 한국 App Store에는 ‘RightSplit: 더치페이 계산기·모임 정산’이라는 이름으로 올라 있어요."
 

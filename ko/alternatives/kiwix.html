@@ -1,0 +1,202 @@
+---
+layout: default
+ref: /alternatives/kiwix/
+permalink: /ko/alternatives/kiwix/
+translated_from: 2026-10-29
+title: "Kiwix 사용법, 함께 쓸 앱 WanderWiki"
+quick_answer: "Kiwix(키윅스) 사용법은 두 단계예요. 위키백과 같은 콘텐츠를 ZIM 파일로 한 번 내려받고, 그다음부터는 인터넷 연결 없이 읽어요. 여행지나 외딴 곳처럼 인터넷이 없는 환경에 맞아요. WanderWiki 앱은 Kiwix를 대신하지 않고, 함께 쓰는 iPhone, iPad 앱이에요. 위키백과에서 그때그때 받아 온 글을 카드로 넘겨 보고, 마음에 든 글은 하나씩 저장해 오프라인에서 읽어요. 백과 전체를 오프라인에 두려면 Kiwix를, 매일 새 글을 만나려면 WanderWiki 앱을 쓰세요."
+seo:
+  title: "Kiwix 사용법, 함께 쓸 앱 | WanderWiki"
+  description: "Kiwix는 위키백과 전체를 ZIM 파일로 내려받아 오프라인에서 읽는 앱이에요. 글을 카드로 넘겨 보는 WanderWiki와 저장 공간, 가격, 쓰임을 비교했어요."
+  keywords:
+    - "kiwix 사용법"
+    - "kiwix"
+    - "키윅스"
+    - "kiwix wikipedia"
+    - "kiwix download"
+    - "kiwix alternative"
+last_updated: 2026-12-30
+---
+{%- include t.html -%}
+{%- assign app = site.apps | where: "slug", "wanderwiki" | first -%}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "{{ site.url }}/ko/alternatives/kiwix/#webpage",
+  "url": "{{ site.url }}/ko/alternatives/kiwix/",
+  "name": {{ page.seo.title | jsonify }},
+  "description": {{ page.seo.description | jsonify }},
+  "isPartOf": { "@id": "{{ site.url }}/ko/#website" },
+  "about": { "@id": "{{ site.url }}/#organization" },
+  "inLanguage": "ko",
+  "breadcrumb": {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Lagerland Apps", "item": "{{ site.url }}/ko/" },
+      { "@type": "ListItem", "position": 2, "name": "비교", "item": "{{ site.url }}/ko/alternatives/" },
+      { "@type": "ListItem", "position": 3, "name": "Kiwix 비교", "item": "{{ site.url }}/ko/alternatives/kiwix/" }
+    ]
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "ko",
+  "mainEntity": [
+    { "@type": "Question", "name": "WanderWiki 앱이 Kiwix를 대신하나요?", "acceptedAnswer": { "@type": "Answer", "text": "아니요. Kiwix 앱은 ZIM 파일 전체를 내려받아 연결 없이 백과 전체를 읽는 오프라인 위키백과 앱이에요. WanderWiki 앱은 온라인 위키백과의 글을 카드로 넘겨 보는 리더이고, 글을 하나씩 저장해 오프라인에서 읽어요. 백과 전체가 오프라인에 필요하면 Kiwix가 맞아요." } },
+    { "@type": "Question", "name": "Kiwix 사용법은 WanderWiki 앱과 어떻게 다른가요?", "acceptedAnswer": { "@type": "Answer", "text": "Kiwix는 내려받은 백과에서 필요한 글을 찾아보는 앱이고, WanderWiki 앱은 찾을 생각이 없던 글을 만나는 앱이에요. 랜덤 글, 주제별 글, ‘역사 속 오늘’, 고른 주제로 꾸민 ‘추천’을 광고와 계정 없이 넘겨 봐요. 뜻밖의 글을 읽고 싶을 때는 WanderWiki 앱을, 비행기에서 특정 글을 오프라인으로 찾아야 할 때는 Kiwix를 쓰세요." } },
+    { "@type": "Question", "name": "WanderWiki 앱도 Kiwix처럼 완전히 오프라인에서 읽을 수 있나요?", "acceptedAnswer": { "@type": "Answer", "text": "같은 방식은 아니에요. Kiwix는 ZIM 파일 전체(몇 GB일 때가 많아요)를 저장해서 모든 글을 연결 없이 열어요. WanderWiki 앱은 위키백과 API에서 글을 받아 오고, 저장한 글만 전문을 내려받아 오프라인에서 열어요. 골라 둔 글을 읽기에는 충분하지만, 백과 전체가 오프라인에 있는 것은 아니에요." } },
+    { "@type": "Question", "name": "WanderWiki 앱도 Kiwix처럼 무료인가요?", "acceptedAnswer": { "@type": "Answer", "text": "Kiwix는 무료 오픈 소스 앱이고, WanderWiki 앱은 하루 글 20개까지 무료예요. ‘추천’, ‘역사 속 오늘’, 무제한 넘기기가 있는 프리미엄은 월 {P_MONTHLY@wanderwiki}, 연 {P_YEARLY@wanderwiki}, 평생 이용권 {P_LIFETIME@wanderwiki}이에요. 어떤 요금제에도 광고는 없어요. 두 앱은 쓰임이 다르고 요금 방식도 달라요." } },
+    { "@type": "Question", "name": "WanderWiki 앱도 Kiwix처럼 위키백과 글을 그대로 보여 주나요?", "acceptedAnswer": { "@type": "Answer", "text": "네. 위키백과 공개 API로 Kiwix에 담기는 것과 같은 실제 글을 32개 언어판에서 가져와요. 광고가 없고 계정도 필요 없어요. Kiwix는 글을 파일로 내려받아 두고, WanderWiki 앱은 온라인에서 받아 카드로 보여 줘요." } },
+    { "@type": "Question", "name": "Kiwix와 WanderWiki 앱을 함께 써도 되나요?", "acceptedAnswer": { "@type": "Answer", "text": "네, 함께 쓰면 좋아요. 데이터가 안 되는 여행, 외딴 곳에서 하는 현장 작업, 비상 상황처럼 정말 오프라인일 때를 위해 Kiwix를 두고, 평소에는 iPhone이나 iPad에서 WanderWiki 앱으로 광고 없이 둘러보세요. 하나는 오프라인에서 찾아볼 때, 다른 하나는 눈에 띄는 글을 읽을 때 써요." } }
+  ]
+}
+</script>
+
+<section class="hero hero--home">
+  <div class="hero-left reveal">
+    <p class="overline">위키백과 · 둘러보기 중심 · 광고 없음 · iPhone &amp; iPad</p>
+    <h1 class="h1">Kiwix 사용법과<br><span class="gradient-text">함께 쓰기 좋은 앱</span></h1>
+    <p class="lead">
+      Kiwix 앱은 위키백과를 완전히 오프라인으로 읽는 앱이에요. ZIM 파일을 내려받으면 연결 없이 백과 전체를 읽을 수 있어서, 여행지나 외딴 곳, 인터넷이 없는 곳에서는 이만한 앱이 드물어요. WanderWiki 앱은 하는 일이 달라요. 위키백과에서 글을 받아 와 광고도 계정도 없는 카드 피드로 보여 주고, 글을 하나씩 저장해 오프라인에서 읽어요. 두 앱은 함께 쓰기 좋아요.
+    </p>
+    <div class="actions">
+      <a class="btn btn-primary" href="{% include l.html url="/apps/wanderwiki/" %}"{% if l_en %} hreflang="en"{% endif %}>WanderWiki 앱 보기{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+      <a class="btn btn-secondary" href="#compare">비교하기</a>
+    </div>
+  </div>
+</section>
+
+{% include quick-answer.html %}
+
+<section id="compare" class="section reveal">
+  <h2 class="h2">Kiwix와 WanderWiki 비교</h2>
+  <p class="lead">Kiwix는 통째로 내려받아 두는 백과사전이고, WanderWiki 앱은 온라인에서 글을 받아 넘겨 보는 피드예요.</p>
+  <div class="grid grid-2 stagger">
+    <div class="card">
+      <div class="card-title">주된 용도</div>
+      <div class="card-text"><strong>WanderWiki:</strong> 새 글을 발견하는 앱이에요. 랜덤 글, 주제별 글, ‘역사 속 오늘’을 카드로 넘기고, 글마다 아래 ‘다음은 어디로’에 관련 글 세 개가 나와요.<br><br><strong>Kiwix:</strong> 오프라인 참고 자료예요. 내려받은 백과 전체를 어디서나 검색해요.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">오프라인 방식</div>
+      <div class="card-text"><strong>WanderWiki:</strong> 글을 위키백과 API에서 그때그때 받아 와요. 오프라인에서는 하나씩 저장해 둔 글이 열려요.<br><br><strong>Kiwix:</strong> ZIM 파일 전체를 기기에 담아 두기 때문에 모든 기능이 오프라인에서 돼요.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">저장 공간</div>
+      <div class="card-text"><strong>WanderWiki:</strong> 저장한 글만큼만 차지해서 가벼워요.<br><br><strong>Kiwix:</strong> 많이 차지해요. ZIM 파일은 몇 GB에 이를 때가 많아요.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">가격</div>
+      <div class="card-text"><strong>WanderWiki:</strong> 하루 글 20개까지 무료이고, 프리미엄은 월 {P_MONTHLY@wanderwiki}, 연 {P_YEARLY@wanderwiki}, 평생 이용권 {P_LIFETIME@wanderwiki}이에요.<br><br><strong>Kiwix:</strong> 무료이고 오픈 소스예요.</div>
+    </div>
+  </div>
+  <p class="testimonials-footnote" style="margin-top:var(--s-3);">Kiwix 정보는 한국 App Store 기준이에요(2026년 12월 30일 확인). 다운로드는 무료이고 한국어를 지원해요. 가격과 기능은 바뀔 수 있어요.</p>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">기능별로 본 WanderWiki와 Kiwix</h2>
+  <p class="lead">같은 위키백과를 읽는 두 가지 방식이에요.</p>
+  <div class="card" style="overflow-x:auto;padding:0;">
+    <table class="compare-matrix" style="width:100%;border-collapse:collapse;font-size:var(--text-sm);">
+      <thead>
+        <tr style="text-align:left;">
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">기능</th>
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">WanderWiki</th>
+          <th style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-2);">Kiwix</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>용도</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">넘겨 보는 피드</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">오프라인 보관</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>백과 전체 오프라인</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">없음(저장한 글만)</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">있음(ZIM)</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>카드 넘기기, 역사 속 오늘</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">있음</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">없음</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>저장 공간</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">적음</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">몇 GB</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>광고</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">없음</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">없음</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>계정 필요</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">불필요</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">불필요</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);"><strong>언어</strong></td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">위키백과 32개 언어판</td><td style="padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border-1);">여러 언어(ZIM별)</td></tr>
+        <tr><td style="padding:var(--s-3) var(--s-4);"><strong>가격</strong></td><td style="padding:var(--s-3) var(--s-4);">하루 글 20개 무료, 프리미엄 월 {P_MONTHLY@wanderwiki}, 연 {P_YEARLY@wanderwiki}, 평생 이용권 {P_LIFETIME@wanderwiki}</td><td style="padding:var(--s-3) var(--s-4);">무료, 오픈 소스</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">Kiwix와 WanderWiki, 언제 무엇을 쓸까</h2>
+  <div class="grid grid-2 stagger">
+    <div class="card">
+      <div class="card-title">WanderWiki 앱이 맞는 사람</div>
+      <ul class="bullets">
+        <li>매일 새 글 몇 개를 휴대폰에서 읽으려는 분</li>
+        <li>광고 없는 카드로 ‘역사 속 오늘’과 주제별 글을 넘겨 보려는 분</li>
+        <li>오프라인용으로는 글 몇 개만 저장하면 되는 분</li>
+        <li>몇 GB짜리 파일 없이 가벼운 앱이 좋은 분</li>
+        <li>글을 소리로 듣고, 읽던 곳부터 이어 읽고, 위젯으로 오늘의 역사를 보려는 분</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="card-title">Kiwix 앱이 맞는 사람</div>
+      <ul class="bullets">
+        <li>여행지나 외딴 곳, 데이터가 안 되는 곳에서 백과 전체가 필요한 분</li>
+        <li>위키백과 전체를 오프라인에서 검색하려는 분</li>
+        <li>인터넷이 느리거나 없는 곳에서 쓸 기기를 준비하는 분</li>
+        <li>무료 오픈 소스 리더가 필요한 분</li>
+      </ul>
+    </div>
+  </div>
+  <p class="lead" style="margin-top:var(--s-4);text-align:center;">둘은 나란히 두기 좋아요. 인터넷이 정말 안 될 때는 Kiwix, 평소에 둘러볼 때는 WanderWiki 앱을 쓰세요.</p>
+</section>
+
+{% if app %}
+<section class="section reveal">
+  <h2 class="h2">WanderWiki 앱 소개</h2>
+  <div class="grid grid-2 stagger">
+    {% include app-card.html app=app %}
+  </div>
+</section>
+{% endif %}
+
+<section id="faq" class="section reveal">
+  <div class="section-center"><p class="overline">질문</p><h2 class="h2">자주 묻는 질문</h2></div>
+  <div class="faq">
+    <details class="faq-item" open><summary>WanderWiki 앱이 Kiwix를 대신하나요?</summary><div class="faq-a">아니요. Kiwix 앱은 ZIM 파일 전체를 내려받아 연결 없이 백과 전체를 읽는 오프라인 위키백과 앱이에요. WanderWiki 앱은 온라인 위키백과의 글을 카드로 넘겨 보는 리더이고, 글을 하나씩 저장해 오프라인에서 읽어요. 백과 전체가 오프라인에 필요하면 Kiwix가 맞아요.</div></details>
+    <details class="faq-item"><summary>Kiwix 사용법은 WanderWiki 앱과 어떻게 다른가요?</summary><div class="faq-a">Kiwix는 내려받은 백과에서 필요한 글을 찾아보는 앱이고, WanderWiki 앱은 찾을 생각이 없던 글을 만나는 앱이에요. 랜덤 글, 주제별 글, ‘역사 속 오늘’, 고른 주제로 꾸민 ‘추천’을 광고와 계정 없이 넘겨 봐요. 뜻밖의 글을 읽고 싶을 때는 WanderWiki 앱을, 비행기에서 특정 글을 오프라인으로 찾아야 할 때는 Kiwix를 쓰세요.</div></details>
+    <details class="faq-item"><summary>WanderWiki 앱도 Kiwix처럼 완전히 오프라인에서 읽을 수 있나요?</summary><div class="faq-a">같은 방식은 아니에요. Kiwix는 ZIM 파일 전체(몇 GB일 때가 많아요)를 저장해서 모든 글을 연결 없이 열어요. WanderWiki 앱은 위키백과 API에서 글을 받아 오고, 저장한 글만 전문을 내려받아 오프라인에서 열어요. 골라 둔 글을 읽기에는 충분하지만, 백과 전체가 오프라인에 있는 것은 아니에요.</div></details>
+    <details class="faq-item"><summary>WanderWiki 앱도 Kiwix처럼 무료인가요?</summary><div class="faq-a">Kiwix는 무료 오픈 소스 앱이고, WanderWiki 앱은 하루 글 20개까지 무료예요. ‘추천’, ‘역사 속 오늘’, 무제한 넘기기가 있는 프리미엄은 월 {P_MONTHLY@wanderwiki}, 연 {P_YEARLY@wanderwiki}, 평생 이용권 {P_LIFETIME@wanderwiki}이에요. 어떤 요금제에도 광고는 없어요. 두 앱은 쓰임이 다르고 요금 방식도 달라요.</div></details>
+    <details class="faq-item"><summary>WanderWiki 앱도 Kiwix처럼 위키백과 글을 그대로 보여 주나요?</summary><div class="faq-a">네. 위키백과 공개 API로 Kiwix에 담기는 것과 같은 실제 글을 32개 언어판에서 가져와요. 광고가 없고 계정도 필요 없어요. Kiwix는 글을 파일로 내려받아 두고, WanderWiki 앱은 온라인에서 받아 카드로 보여 줘요.</div></details>
+    <details class="faq-item"><summary>Kiwix와 WanderWiki 앱을 함께 써도 되나요?</summary><div class="faq-a">네, 함께 쓰면 좋아요. 데이터가 안 되는 여행, 외딴 곳에서 하는 현장 작업, 비상 상황처럼 정말 오프라인일 때를 위해 Kiwix를 두고, 평소에는 iPhone이나 iPad에서 WanderWiki 앱으로 광고 없이 둘러보세요. 하나는 오프라인에서 찾아볼 때, 다른 하나는 눈에 띄는 글을 읽을 때 써요.</div></details>
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="h2">다른 비교</h2>
+  <div class="grid grid-3 stagger">
+    <a class="card" href="/ko/alternatives/wikipedia-app/">
+      <div class="card-title">위키피디아 앱 비교: 공식 앱과 WanderWiki</div>
+      <div class="card-text">찾을 글이 정해져 있거나 글을 편집하려면 공식 앱이 나아요. WanderWiki 앱에서는 랜덤 글과 16개 주제를 카드로 넘겨 읽어요.</div>
+    </a>
+    <a class="card" href="/ko/alternatives/brave-browser/">
+      <div class="card-title">브레이브 브라우저 단점과 대체 앱</div>
+      <div class="card-text">사이트와 동영상의 광고를 모두 막으려면 무료인 Brave 앱이 맞아요. OneHander 앱은 전체 화면 동영상을 엄지 하나로 조작할 때 써요.</div>
+    </a>
+    <a class="card" href="/ko/alternatives/safari-video/">
+      <div class="card-title">사파리 PIP 켜는 법과 한 손 동영상 브라우저</div>
+      <div class="card-text">평소에는 Safari를 그대로 쓰세요. OneHander 앱은 긴 동영상을 한 손으로 볼 때 여는 앱이고, ‘뒤로’와 ‘탭’이 전체 화면에도 남아 있어요.</div>
+    </a>
+  </div>
+  <div class="actions" style="margin-top:var(--s-4);justify-content:center;">
+    <a class="btn btn-secondary" href="{% include l.html url="/alternatives/" %}"{% if l_en %} hreflang="en"{% endif %}>{{ t.alt_all_comparisons }}{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>
+
+<section class="cta-section reveal">
+  <p class="overline">써 보기</p>
+  <h2 class="h2">WanderWiki 앱을 열어 보세요</h2>
+  <p class="lead">광고도 계정도 없이 위키백과를 넘겨 봐요. Kiwix도 곁에 두세요.</p>
+  <div class="actions">
+    <a class="btn btn-primary" href="{% include l.html url="/apps/wanderwiki/" %}"{% if l_en %} hreflang="en"{% endif %}>WanderWiki 앱 알아보기{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a>
+  </div>
+</section>
