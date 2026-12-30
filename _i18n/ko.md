@@ -13,7 +13,7 @@ Pages are written from the ENGLISH pages, never from another translation.
 | Tier 1 pages | written (Sonnet, one writer per app page) and reviewed by separate agents on another model 2026-12-29/30, no native review yet: home, apps hub, 26 app pages (Goful unlisted), 26 support pages, 26 privacy policies + Clippet terms, about, support hub, transparency (+ `_data/i18n_transparency/ko.yml`), llms.txt, llms-full.txt, 26 OG cards. Home, hub, about and every app page had a blind back-translation check |
 | Tier 2 pages | written (Sonnet, one writer per page) and reviewed by nine separate agents on another model 2026-12-30, no native review yet: 6 guides, 6 local-only guides (iphone-screen-time-limits, shift-calendar-apps, iphone-countdown-widget, one-time-purchase-iphone-apps, bill-splitting-apps, iphone-measure-apps), 5 audience pages (for/indie-ios-developers included, as in Japanese), both hubs, 17 llms.txt lines. Tier 2 complete |
 | Tier 3 pages | written (Sonnet, two to four pages per writer) and reviewed by separate agents on another model 2026-12-30, no native review yet: hub and 143 comparisons in batches 1 to 4 (11, 30, 36, 66), incl. 76 Korea-only: duolingo-chess, chess-online-dobest, age-of-history, civilization-6, stresswatch, sleep-cycle, pillow, sleep-routine, condi, ringconn, gyodaewang, myduty, today-duty, gyodae-dalryeok, supershift, planfit, fleek, burnfit, gymwork, nike-training-club, freeletics, jamgeul-sigan, turning, lockchest, appblock, yeolpumta, focusflight, todomate, todoist, ticktick, structured, microsoft-to-do, google-tasks, apple-reminders, things-3, tiimo, routinery, my-routine, focus-to-do, thedaybefore, dday-count, daybox, mycle, barabom, intopet, video-compressor, ilovepdf, smallpdf, alpdf, bandizip-mac, the-unarchiver, keka, clipy, copyclip, alfred, naver-smartboard, aloha-browser, firefox-focus, duckduckgo, naver-whale, banksalad, whatssub, pyeonhan-gagyebu, weple, travipocket, toss-split, iphone-measure-app, camtoplan, ohouse-3d, magicplan, block-blast, logic-square, brain-test, lumosity, peak, smpro. Tier 3 complete; what was left out and why: see the research file |
-| Tier 4 pages | written (Sonnet, two to four posts per writer) and reviewed by separate agents on another model, 2026-12-30, no native review yet: journal hub and 195 posts in batches 1 to 12 (17, 18, 12, 15, 17, 15, 10, 19, 17, 28, 18, 9), 168 of them Korea-only. More batches follow |
+| Tier 4 pages | written (Sonnet, two to four posts per writer) and reviewed by separate agents on another model, 2026-12-30, no native review yet: journal hub and 202 posts in batches 1 to 13 (17, 18, 12, 15, 17, 15, 10, 19, 17, 28, 18, 9, 7), 171 of them Korea-only. The approved core list is complete; 49 more posts are in reserve in the research file |
 | Live | yes, `live: true` since 2026-12-30 (Tier 1; 81 indexable URLs, 100 with Tier 2, 244 with Tier 3 batches 1 to 4, Goful's 3 pages unlisted) |
 | Native review | none (NATIVE REVIEWER: none). Every page is logged as "no native review yet" |
 
@@ -572,6 +572,13 @@ Queries that moved to a post: `무분할 루틴` (LiftLog page), `쇼기 룰` (S
 | journal/gettysburg* | Sabres & Rails | `게티즈버그` | `게티즈버그 연설`, `게티즈버그 전투`, `게티즈버그 연설문` |
 | journal/civil-war-and-shinmiyangyo* | Sabres & Rails | `신미양요` | `신미양요 원인`, `신미양요 결과`, `신미양요 병인양요` |
 | journal/how-to-find-interesting-wikipedia-articles | WanderWiki | `재미있는 상식` | `재미있는 상식 이야기`, `재미있는 과학 상식`, `알면 재미있는 상식` |
+| journal/app-store-connect-api-key-setup | AppMeta | `app store connect api key` | `app store connect api key p8`, `app store connect api key roles`, `app store connect api key permissions` |
+| journal/app-store-keyword-field-100-characters | AppMeta | `앱스토어 키워드` | `앱스토어 키워드 최적화`, `앱스토어 키워드 분석`, `앱스토어 검색 키워드` |
+| journal/app-store-screenshot-review-guidelines-explained | Mockly | `앱스토어 스크린샷 사이즈` | `ios 앱스토어 스크린샷 사이즈`, `애플 앱스토어 스크린샷 사이즈`, `앱스토어 스크린샷 규격` |
+| journal/how-to-calculate-mrr-for-app-store-subscriptions | AppMeta Pulse | `mrr 계산` | `mrr 계산기`, `mrr arr`, `이탈률 계산` |
+| journal/app-store-commission-in-korea* | AppMeta Pulse | `애플 수수료` | `애플 수수료 30`, `애플 수수료 15`, `애플 수수료 인하` |
+| journal/app-review-time-and-rejections* | AppMeta | `앱 심사` | `앱 심사 기간`, `앱 심사 거절`, `앱 심사 대기 중` |
+| journal/apple-developer-account* | AppMeta | `애플 개발자 계정` | `애플 개발자 계정 비용`, `애플 개발자 등록`, `애플 개발자 등록 무료` |
 
 ## Content that needs care in Korea
 
@@ -653,7 +660,115 @@ Korean sets already in `assets/screenshots/<slug>/ko/` for 23 apps (placed 2026-
 - 붙여 넣어요 is the verb, 붙여넣기 the noun. RightSplit은 / RightSplit과 (받침). WHOOP takes 밴드 or 앱 before its particle. Oura: 오우라링 is the ring, Oura 앱 the app. tricount in lower case, as its store page writes it.
 - Two pages about sister apps get different questions, card titles and table rows: `cross.py` lists shared sentences and similarity.
 
+## Tells and rules from the Tier 4 reviews (2026-12-30)
+
+- From the Tier 4 reviews (blog posts), by topic (wrong → right):
+  - training and steps: 다음 세트가 잘리지 않을 만큼 → 다음 세트의 횟수가 크게 줄지 않을 만큼; 유지되는 횟수를 거쳐 → 쉰 덕분에 지켜 낸 횟수가; 무너지는 지점 / 갈리는 지점 → 중간에 그만두게 되는 이유; 분할은 쉬운 절반 → 분할을 고르는 일은 쉬운 편; 닫히는 구간 → 끝나는 시기; 내 숫자는 과거에서 뽑습니다 → 내게 맞는 날수는 지난 기록에서 찾습니다;
+    기록이 승부를 가릅니다 → 운동 기록이 필요한 이유; 실패 지점에서 더 멀리 멈추다 (« further from failure ») → 실패까지 여유를 더 남기다; 볼륨 디로드 / 강도 디로드 / 노력 디로드 → 볼륨 줄이기 / 중량 낮추기 / 여유 늘리기; 디로딩 in our own text, 디로드 only as the app's label;
+    근력·피지크 선수 for « strength and physique athletes » → 파워리프팅, 보디빌딩 같은 종목의 선수; 세지 않음 for « n/a » in a table → 해당 없음; *느꼈는지* (italics for stress in Korean) → plain text; 이기는 공식 for « no formula wins » → 가장 정확한 공식;
+    이득이 줄어들기 시작 (reads as losing the benefit) → 더 얻는 이득이 작아짐; 최고의 날 → 많이 걸은 날; 수천 보 후반 → 1만 보에 이르기 전; 500kg에 대면 → 500kg에 대입하면; 합산은 어떻게 추정하나요 → 3대 합계는 어떻게 계산하나요; 초반 성장기 (reads as puberty) → 운동을 막 시작한 시기;
+    결과를 꾸준히 바꾸지 않았습니다 → 더 늘지는 않았습니다; 자극하다 for training a muscle, 결과를 약속하는 숫자는 아닙니다 → 결과는 사람마다 다릅니다; 빈 머신 → 머신의 가장 가벼운 칸; 무게 for the load → 중량 (sheet rule), also in beginner posts; 종설 → 검토 논문; 정량 분석 → 수치 분석; 메타 회귀분석 → 메타회귀분석;
+    검토 (for a review paper) → 검토 논문; 횟수 연속체 → 중량과 반복 횟수; 근육을 감싸다 (guarding), 신장성으로 운동하다, 훈련은 나아가는 중입니다 → 버티며 내리는 동작, 중량이나 횟수가 늘고 있는지로 확인합니다; 실패까지 가다 / 끝까지 밀다 → 실패 지점까지 하다; 저하가 남음 → 힘이 덜 돌아옴; 같은 시간에 하면 (same session) → 이어서 하면.
+  - sleep and heart: 기준선은 고정된 숫자가 아니라 함께 움직이는 기준입니다 → 기준선도 생활에 따라 움직인다고 보고 …; 아기의 탄생은 평소 값을 옮겨 놓습니다 → 아기가 태어나는 일로 평소 값이 달라집니다; 심장박동 간격의 흔들림 → 심장박동 간격의 변화; 손목 시계에 50이 뜨면 → Apple Watch에 50이 뜨면; 참고 정도로 보는 편이 낫습니다 → 참고만 합니다;
+    가운데 95% for a 2.5 to 97.5 percentile range; 비감소형(non-dipper) glossed once; 한눈에 비교합니다, …까지 담았습니다 (description) → name what the table shows; 끝난 운동 → 운동을 마친 뒤; 존2는 심박수 비율이 아니라 … 강도로 정의했습니다 → … 강도를 알맞은 강도로 꼽았습니다;
+    수치를 기다리다 / 도움을 받아야 하는 (translated) → 바로 119에 전화합니다; 똑같은 저울로 보다 → 큰 의미를 두지 않다; 심박 조율기 → 심장 박동기; 수면 메뉴가 없음 → 수면 기능을 쓸 수 없음; 움직임이 이상하게 많음 → 뒤척임이 너무 많이 잡힘; 문턱 (threshold) → 시작점, 기준; 혈압을 감시하다 → 지켜보다;
+    전자제품에서 떨어집니다 (reads as « falls off ») → 멀리 떨어져서 재기; 특이성 (specificity) → 특이도; 22세 미만을 대상으로 만들지 않았습니다 → 만 22세 이상을 위한 앱입니다; ~이 높은 관련이 있었습니다 → ~와 ~이 관련 있었습니다; 시간표 for a table of hours (reads as a timetable) → 권장 시간;
+    평균은 사람마다의 분포를 보여 주지 않아서 → 평균이 8시간이라고 모두 8시간을 자는 것은 아닙니다; 같은 선상에서 비교할 수 없습니다 → 바로 비교하기 어렵습니다; 덜 잔 것을 몸은 알아차릴까 → 수면부채 증상, 스스로 느낄 수 있나요?; 잠이 부족한 채인 사람 → 보충 없이 잠이 부족한 사람; 낮잠 시간은 몇 분이 좋을까 (H1) → 낮잠 시간은 몇 분이 좋나요?;
+    기억 부호화가 나아졌습니다 → 기억 과제 성적이 올랐습니다; 마지노선입니다 → 늦어도 오후 5시 전에는 끊습니다; 시계가 아니라 잠들 시각에서 거꾸로 셉니다 → 자는 시각에서 거꾸로 계산합니다.
+  - shift work: 낮잠자리 for a bed used by day → 낮에 자는 침실; 물 for « drink » → 음료; 배치 시간, 조당 배치 → 휴게시간을 포함한 근무시간; 잠이 무너지면 → 잠을 제대로 못 자는 날이 이어지면; 정방향 beside 역방향 → 순방향; 근무를 나눠 맡아 배치, 근무 만족 (shift satisfaction) → 근무 일정 만족도;
+    근무 교대, 어떤 순서로 짜도 … 7일 구간이 생깁니다 → 근무표를 어떻게 짜도 … 주가 나옵니다; 당번을 서다 used for shifts, 자리를 바꿔 가며 → 하루씩 어긋나게 돌며; 24시간 맞교대 for 2조2교대 (that is 격일제) → 12시간 맞교대 or 2조2교대; 그 시간에 눈을 붙이는 연구는 꽤 있습니다 (the studies nap) → 야간근무 중 낮잠을 다룬 연구.
+  - pets: 코어 백신, 비코어 → 핵심 백신, 비핵심 백신; 횟수는 날짜를 따라갑니다 → 시작한 때와 간격에 따라 달라집니다; 보데텔라 → 보르데텔라 (as on the Pawza page); 다리의 먼 부위 → 다리 아래쪽; 위탁 시설 (cats) → 고양이 호텔; 연례 접종 → 매년 접종;
+    law.go.kr/행정규칙/<name>: open the address, it can be dead although the notice exists (the other ten such links in the ko posts open);
+    기관 카드뉴스 credited to a ministry because its name stands in the page menu → credit the « 자료 : » line at the end; 붓기 → 부기; 체형점수, « 9점 체형점수 » (reads as a score of 9) → 9단계 신체충실지수(BCS).
+  - home and car: 이불 alone means cover or duvet → say 커버 and 이불 when the intervals differ; 청소할 부위가 쌓였다 → 먼지가 쌓였다 / 필터를 청소할 때가 됐다; 타이어는 늙습니다 → 낡습니다; 토양 표면 → 겉흙; 물주기 표를 담았습니다 → the fact itself.
+  - dates and trips: 쉬는 날이 119일 beside 공휴일 72일 without saying that Sundays count → 일요일 52일을 포함해 72일; 대체공휴일은 …등은 토·일, 설날과 추석은 일요일에 겹칠 때 (double topic) → …이 토·일요일과, …가 일요일과 겹칠 때; 답안지를 분리해 운영하며 (press-release wording) → 답안지가 따로 있습니다;
+    1일일 때 → 1일로 세면; 몇 년생인가 in a title (report voice) → 몇 년생인가요?; 복무기간을 늘이다 → 늘리다; 4만원 → 4만 원.
+  - money: X가 아니라 Y에서 시작하는 편 → 시작하고 … 뒤에 보는 편; 세게 권하다 → 열심히 권하다; 좌석제 도구 → 업무용 도구 … 2~5명분; 읽힙니다 (거래) → 읽을 수 있게 됩니다; 뒤부터로 모으고 → 뒤로 모으고; 고지서 달력 → 고정지출 달력 (most Korean items have no 고지서); 납부받는 회사 → 요금을 받는 회사; Apple 계정 암호 → 비밀번호;
+    수상한 이메일의 가짜 알림 as a cause of a charge → its own paragraph (a fake mail is no charge); 가계에 맞춰 보려면 → 한 달 지출을 그대로 보려면; 월급일 → 월급날; 긁은 것은 → 쓴 돈은; 주기와 납부 시점 → 내는 때; 날짜가 정해진 돈 → 내는 날과 주기가 정해진 돈; 20만원, 250만원 → 20만 원, 250만 원;
+    확정신고(상반기분) → (2027년 상반기분); 일수 계산해 나눕니다 → 소유한 날수만큼 냅니다; 테이블 서비스 식당 → 직원이 서빙하는 식당; 에티켓 기준의 위쪽 끝 → 가장 많이 주는 쪽; 손님 마음 → 자유; coperto = 자릿세; 표현이 다릅니다 for two sources that disagree → say who says what;
+    « 음식 168,000원과 술 67,000원을 7명 중 5명이 마셨다면 » (food is not drunk) → 음식값 168,000원, 술값 67,000원이고 7명 중 5명이 마셨다면; H1 ending in ~나누나 → noun phrase (나누는 방법);
+    277만 3천원 → 277만 3천 원 (won amounts: space before 원, as in most posts of this tier); 모임통장은 누구 돈인가요 → 누구 명의인가요 (the section is about the account holder); H1 « 유가로 나눠 내기 » (reads as dividing by the oil price) → 주행거리와 연비로 1인당 금액 구하기.
+  - screen time and planning: 타사 앱 for third-party app → App Store에서 받은 앱; 나가는 문, 빠져나갈 길, 벗어나다 for bypass → 풀다, 푸는 방법; 이 교환 for trade-off → 편의보다 개인정보를 택한 결과; 욕구가 흥정합니다 → 스스로 깎게 됩니다; 예 / 아니요 in a table cell « 앱이 알 수 있나 » → 앎 / 모름;
+    숫자와 견주다 → 비교하다; 실린 것이며, 다음과 같습니다 → the fact itself; 날짜를 탭하면 → Apple's own ‘주’, ‘일’; 통제력을 상실해 → 통제하지 못해; 면대면 상담 → 직접 만나는 상담; 홈페이지 → 누리집 (public bodies); 암호 in running text → 비밀번호, with « 설정 화면에는 ‘암호’라고 나옵니다 » once;
+    말을 듣지 않는다, 반영 안 됨 → 제한이 걸리지 않는다, 적용되지 않음; 본인 암호 → 내 비밀번호; 그림이 덜 선명합니다, 개선이 더 자주 보였다고 정리했고 → the numbers; 휴대전화의 모바일 인터넷 → 휴대전화의 인터넷; 개선 in a result cell → 나아짐; 도파민 단식의 규칙 옮기기 « 하루 끝 1~4시간 » → « 하루를 마칠 무렵 1~4시간 »;
+    « 오락용 약물 » → « 기분 전환용 약물 »; « 문헌 검토 » → « 문헌 고찰 »; « 양쪽이 서로 영향을 주는 관계로 보인 것입니다 » → say who was higher at first and what followed; TikTok « Family Pairing » → 세이프티 페어링; « Screen time » → 스크린 타임;
+    « Time and well-being » → 시간관리 및 웰빙 (TikTok's Korean newsroom); « 화면 시간 » in studies → « 사용 시간 »; 연속 기록이 부서지다 → 끊기다; 차가워지는 앱 → 돌변하는 앱; 성장 담당자 → 앱을 키우는 팀; 하루 이용자 → 매일 쓰는 이용자 수; 어절 기울임(*…*) → ‘ ’; 품을 줄이다 → 간단히 끝내기;
+    긴급함과 중요함의 두 축 → 긴급도와 중요도; 몸에 붙다 → 몸에 배다 (습관); 자동화되다 → 저절로 하게 되다; 한도에 닿다 → 한도가 차다; 큰 일 (reads as trouble) → 오래 걸리는 일; 상태 ‘전’ → ‘시작 전’; 동사형으로 끝나다 → 무엇을 할지가 적혀 있다; 인터넷 업체 → 통신사; 끝낸 정도 → 어디까지 했는지; 여유 시간을 비워 둡니다 → 여유 칸을 하나씩 비워 둡니다;
+    자신감의 낮음 → 자신감 부족; 결과가 나오기까지의 거리 → 멀리 있는 마감이나 결과; 거친 초안 → 초안은 대충 쓰기; 걸리는 시간은 왜 늘 짧게 잡힐까 (H2) → 계획이 자꾸 밀리는 이유; 남는 시간을 세다 → 계산하다; 3×3 덩어리 → 3×3 칸; 운을 높이는 행동 → ‘운’ 둘레에는.
+  - files and clipboard: 언제는 링크로 → 언제 링크로; 메일에 여유 있게 작아야 → 한도보다 여유 있게 작아야; 아이폰 기본 앱 for iMovie (it is downloaded) → 아이폰에서 iMovie로; 아닙니다 as the first word of an answer → 아니요; 하려는 일 (table head) → 목적; 파일을 올리지 않습니다 → 업로드하지 않고;
+    아닙니다 as the answer to a yes/no FAQ → 아니요; bold label lists for solutions (**확장 설치:** …) → plain sentences; 영상의 소리를 추출은 … M4A를 만듭니다 (subject and verb don't match) → 맥에서 동영상 음성 추출은 QuickTime Player로 합니다;
+    맥에서 PDF를 합치는 방법은 무엇인가요? as a heading → 맥에서 PDF 합치는 방법; 인쇄 창 → 프린트 창 (Apple's menu says 프린트); Mac: 연속한 몇 장 빼기 → 원하는 페이지 빼내기 (Apple doesn't limit it to consecutive pages); 조작 / 조절할 수 있는 것 as table heads → 메뉴 / 고를 수 있는 옵션;
+    “글자가 아니라 이미지이기 때문입니다” → “글자 대신 이미지가 들어 있기 때문입니다”; “설정 방법은?” as a heading → “설정하는 방법”; “사진 PDF 변환은 … 끝납니다” → “… 고르면 됩니다”; 손에 든 것이 종이라면 → 아직 종이 문서가 손에 있다면; 지나치게 누르면 for « compress too hard » → 지나치면; 블록 경계가 드러납니다 → 네모난 블록 자국이 드러납니다;
+    암호 for a password → 비밀번호 (ko.md); 풀 수 있다고 App Store 설명에 적혀 있습니다 → 풉니다; 보는법 → 보는 법 in titles and text (the unspaced form only in keywords); 보는법 in title and H1 → 보는 법 (typed form only in keywords); 앱을 더할지 고르다 → 앱이 따로 필요한지;
+    허용 끄기·안됨 설정 (title) → 허용 끄기, 안 될 때 해결; ⌘⇧V → ⇧⌘V (Apple's order); 화면을 잡다 for a screenshot → 캡처하다, 찍다; 데스크탑 once with (바탕화면); 키보드 화면에서 ~를 누르다 for a long press → 길게 터치하다; 탐색 막대 for a video's seek bar → 진행 막대;
+    PIP 모드 자동 시작 → 화면 속 화면 자동 시작 (iOS label); ~용 for people in a title (왼손잡이용 5가지) → 왼손잡이 설정 5가지; 뒷면 탭 (Back Tap) is confirmed by support.apple.com/ko-kr/guide/iphone/iphaa57e7885: ko-apple-terms.md still says « not verified »;
+    손이 덜 가게 하는 설정 (손이 가다 = to need care) → 함께 쓰면 좋은 설정.
+  - chess and shogi: 외통으로 잡다 → 외통으로 몰다; 왕을 공격받는 채로 두다 → 왕이 공격받는 채로 두다; 말 for a shogi piece in a post that also has 계마 and 말 머리 → 기물; 승진 (promotion) → 승급, 폰의 정사각형 → 폰의 사각형 (Chessful labels); 레이팅 1,200 → 1200;
+    승진 → 승급 in chess (30-chess-mistake-motifs still has 승진 twice, motif 28); 앙파상은 꼭 해야 하나요 → 앙파상은 강제인가요 (searched word: 앙파상 강제수); 말 (chess piece) → 기물; 킹 쪽, 퀸 쪽 → 킹사이드, 퀸사이드;
+    particles after a square follow the Korean number: Nf3을, Qb6으로, Bd6이나, c4가, h5로 (never Nf3를, Qb6로); 끝내기 (baduk) in chess → 엔드게임; 외통 (janggi) in chess → 체크메이트; 1000점대 for « around 1000 » → 1000점;
+    마그누스 칼센 → 망누스 칼센 (as on the Chessful page); 왕 앞 폰 in chess → 킹 앞의 폰; 랭크 for a xiangqi board → 가로줄; 비슷한 말 (also « synonym ») → 닮은 체스 기물.
+  - puzzles and history: 서로 다른 쪽 (knights and knaves) → 한 명만 참말쟁이; 노는 누구나 저을 수 있습니다 (노는 also reads « playing ») → 배는 누구나; 라이프 → 목숨 (the ko Two Dots, Millrace and Tare pages all say 목숨); 외형 (cosmetics) → 테마;
+    시계에 맞춰 끊기는 플레이 → 다시 찰 때까지 기다리는 시간; “언급 없음” / “표시 없음” in one table → “없음” explained once; 남부 깊숙한 주 (Deep South) → 최남부(Deep South); 남부군 → 남군 (ko.md); 과수원 for the Peach Orchard → 복숭아 과수원;
+    사전 for the encyclopedia (reads as « dictionary » or « beforehand ») → 한국민족문화대백과사전; 좋은 글 for “a high-quality article” beside Wikipedia's grade 좋은 글 → 수준 높은 글; 손으로 고른 길 (hand-picked routes) → 편집자가 골라 둔 글.
+  - developers: 개인 키 for an individual key → 개별 키 (개인 키 = private key); 암호 관리자 → 비밀번호 관리 앱; 사례별로 심사 → 건별로 심사; 구절보다 낱말 → 문구보다 낱개 단어; 참조 문서 → 버전 정보 문서; « 통설. » as a table verdict → 문서에 없음; 제목 아트 → 타이틀 이미지; 평면화 → 레이어를 합친;
+    상태 막대 → 상태 표시줄; 색 면 → 단색 배경; 구독 개월 수 → 요금제 개월 수; 확정 정도 → 금액이 확정됐는지; 회의록 (속기록 when it is a transcript), 몫 in the commission column (수수료), 걷어 내다 for collecting tax (걷어 납부하다); 항상은 아닙니다 as an FAQ opener → 아니요, ….
+
 ## For a native reader
+
+- Tier 4 (blog posts): how-long-to-rest-between-sets: ACSM 2009 rows « 주요 종목 2~3분 이상, 보조 종목 1~2분 » rest on the English post: the abstract doesn't carry them and the full text isn't open;
+  choosing-a-strength-program-you-will-finish: 자율 조절 for autoregulation, 비율 방식 for percentage-based; how-many-steps-a-day-to-aim-for: 주로 앉아서 생활 for the sedentary band; 10000-steps-distance-and-time: 만보기 걷기, 키(cm)에서 100을 뺀 값;
+  big-three-lifts: 상위 10% 선 for the 90th percentile; 보조 장비를 쓰지 않는 대회 for raw / classic (비장비, 노기어?); sets-per-muscle-per-week: MEV, MAV, MRV stay unexplained beyond 볼륨 기준점: no page of ours spells them out;
+  cardio-before-or-after-weights: 폭발력(빠르게 힘을 내는 능력), 지근(유형 I 근섬유), 하체 1RM 증가율; muscle-loss-after-a-break: 등속성 근력, 신장성 근력, 근육 기억; apple-watch-hrv-without-a-baseline: 잘 회복했다는 신호, 번번이 값이 떨어진다면;
+  resting-heart-rate-by-age: 느린 맥, 안정시 심박수 40, 50, 60은 괜찮나요?; heart-rate-while-sleeping: 잠깐 찍힌 40회대, 비감소형, 가운데 95%의 밤 평균 (table label);
+  max-heart-rate-formula: 눈대중으로 직선을 맞춘 것 (« superficial estimate, based on observation, of a linear best fit »); heart-rate-zones: 존2 beside Apple's 영역 2 and Observa's 구간;
+  카르보넨 공식 for the heart rate reserve method (KDCA gives the method without the name); blood-oxygen-normal-range: 119에 전화합니다 beside 신고합니다: both natural?;
+  vo2-max-by-age: KJSS 2016 table 3: the 20th percentile for women 40~49 (25.6) lies outside its own printed 95% CI (25.1~25.3), a slip in the paper; the table prints 25.6;
+  apple-watch-ecg: 심근경색 같은 심장마비: Apple writes 심장마비, people search 심근경색; 4-crew-3-shift-schedule: 저녁 for the middle shift (고용노동부 word) or 오후; day-night-off-rotation: 비번 and 휴무 are used differently by workplace;
+  the post follows the police and fire rules; nurse-shift-hours: 나이트를 서다, 나이트킵 as the ward word for 야간전담 (no written source); night-work-health-check: 건강디딤돌 rates are from the 2025 guide and labelled so;
+  the 2026 page on portal.kosha.or.kr returns no text; is-night-work-bad-for-you: « 야간교대 근무자들의 » in the source list is the paper's own title (jlint line justified);
+  reset-your-body-clock: the 대한수면연구학회 FAQ link is page 3 of a paged list: the answers may move to another page; puppy-and-kitten-vaccination-schedule: 핵심 백신 or 필수 백신 for core vaccine; 비강형;
+  pet-medical-records-what-to-keep: 외출묘, 동반 음식점; cat-vaccination-schedule: 주사부위 육종, 불활화 백신; dog-combination-vaccine-types: 간이 키트, 전문 검사실; rabies-shots-for-dogs: 시술료 / 접종비 (서울시 says 시술료, 강남구 접종비);
+  heartworm-prevention: the season question stays open on purpose: 1년 내내 (AHS) against 모기철 (정책브리핑, ESCCAP); no Korean veterinary society guideline was found; heartworm-in-cats: Korean figures are for stray cats only (2005, 2014);
+  the post says so; deworming-schedule: 풀려 다니며 (free-roaming); dog-and-cat-ideal-weight: 신체충실지수 (RDA's term) beside 체형표 for the WSAVA chart; how-often-to-change-sheets-and-air-filters: 세면 수건 beside 목욕 타월 for hand and face towels;
+  how-often-to-wash-bedding: 차렵이불 as the duvet used without a cover; air-conditioner-filter-cleaning: 극세필터 and 먼지거름필터 (both makers' words for the same mesh filter);
+  humidifier-cleaning: 2011 is the newest official cleaning advice found; the page says the year; bathroom-and-drain-cleaning: « 변기의 앉는 부분 » (변기 시트)이 자연스러운지; sharing-housework: « 남편 대 아내 약 28 대 72 » 표기;
+  smoke-alarm-and-extinguisher-replacement: H1 « 소화기 유효기간 10년과 연장·폐기 방법, 화재감지기 교체 »; engine-oil-change-interval: 가혹조건 / 통상 조건 as the manuals write them; 1만 5천km beside 15,000km;
+  tyre-replacement: 마모한계 표시 for the wear indicator (manual: 마모한도 표시밴드); car-parts-replacement: 배터리 표시등이 녹색이 아님 as a sign; when-to-replace-household-items: 양은 냄비;
+  cosmetics-expiry-dates: the open-jar picture (뚜껑이 열린 용기 그림) is described from general knowledge: the law's annex shows it only as an image; houseplant-watering: 겉흙, 흠뻑, 흐늘거림;
+  seollal-and-chuseok-2027: 설 기차표 paragraph and FAQ go out of date when Korail announces the 2027 sale (2026: 6 January): recheck in the first half of January;
+  baby-100-days-and-first-birthday: 한 손을 자유롭게 해 주기 (초이레: the source does not say how); wedding-anniversary-names: 도자기혼식 beside 도혼식, 에메랄드혼식 for 55주년 (names formed from the material; no open Korean reference page lists them);
+  sixtieth-and-seventieth-birthdays: 괴어 올립니다 (food piled up on a 환갑상), 잔치를 치르다; military-discharge-date: 복무율, 소속 부대에 확인합니다; moving-checklist: 도시가스 철거 신청, 이사 정산, 옵션 가전; travel-packing-list: 발이 묶입니다, 방수팩, 2차원 코드;
+  passport-validity: 머무는 기간, 여권을 찾으러 가다; Vietnam and Thailand rest on 2023 embassy notices (no newer one found); China left out: the Chinese embassy's Q&A page does not open for automated requests; car-inspection-dates: 앞뒤로 넉 달쯤 여유;
+  fridge-measurements: 뒷면에 달린 운반용 손잡이, 도어 측면 기준; washer-and-dryer-measurements: 앵글로 된 범용 키트, 문을 연 깊이; sofa-measurements: 카우치형, 일으키다 (for tipping a box upright);
+  door-and-elevator-sizes: no citable source gives a usual size for Korean 현관문 or 방문; the post says they differ and how to measure; bed-and-mattress-sizes: « 발치에 남는 길이 »; duvet-sizes: « 한쪽에 늘어지는 폭 »;
+  carry-on-suitcase-size: 휴대품, 처리 수수료, 옆 손잡이; find-every-recurring-charge: 정작 아까운 돈은 … 결제에서 나갑니다; 잘 숨는 정기결제; how-to-organize-bills-each-month: 고정지출 달력 as the name of the method;
+  apple-charges-explained: 애플 결제 also means Apple Pay (애플페이) to some readers: one paragraph separates the two; credit-card-billing-dates: 롯데 and 삼성 stay out of the table (pages empty or closed), said in one line;
+  average-living-costs: 남는 돈 for 흑자액; 가구주 평균 나이 beside 가구주연령; how-much-to-tip-in-the-us: 벨보이 beside 포터 (Emily Post: bellhop); 팁 통 for tip jar; tipping-in-europe: 자릿세 for coperto; 포터 for the hotel porter;
+  tipping-in-southeast-asia: 침대 1개에 20~40바트 for bed making; 포터 for the hotel porter; living-costs-as-a-couple: 가구주 평균 나이 beside 가구주연령 in the statistics; 번갈아 결제한 생활비를 정산할 때 as a heading;
+  group-dues: 찬조금, 상계, 불법영득의 의사 explained in brackets: does it read naturally in a post for a 총무?; what-an-iphone-app-can-actually-block: 앎 / 모름 as table cells; 동선 늘리기 for friction;
+  average-screen-time: 1인 가구 2시간 10분 is the 가구주's time in the release; screen-time-not-working: Apple's iOS 27 page asks for the old passcode on the child route and names no way for a parent who forgot it: the post sends to Apple 지원;
+  dopamine-detox: 도파민네이션 as the Korean title of « Dopamine Nation » (seen only in search results, no page opened);
+  youtube-tiktok-instagram-time-limits: 수면 모드 as the Korean name of Instagram's « Sleep mode » (Meta Korea's own texts say 음소거 모드 and 사용 제한 모드); resolutions-and-the-fitness-app-trap: 첫 주에 센 앱은 2월이면 짐이 됩니다;
+  eisenhower-matrix: 4분면 / 2사분면 beside 칸; how-long-to-form-a-habit: 사이코사이버네틱스 (title as Korean Wikipedia writes it); mandalart: キレ on Ohtani's sheet given as 구위 (as Korean media do); some fans might say 볼 끝;
+  compress-video-without-losing-quality: handbrake.fr bars automated requests, so HandBrake is only named, with a link to our own comparison page;
+  iphone-video-file-size: iPhone Settings > 카메라 > 비디오 녹화 may print Apple's own MB per minute for each format: worth a look on a real device, no web page shows it; mkv-to-mp4: 그림으로 된 PGS 자막, 자막을 입히다;
+  webp-to-jpg: the clipboard route is Apple's documented one for images in general, not tried with a WebP on a device; Microsoft's page does not say that Paint opens WebP (the post says what to do if it does not);
+  h264-or-h265: Korean name of the extension: Microsoft writes both HEVC Video Extension and HEVC 동영상 확장; extract-audio-from-video: ‘미디어 인코딩’ steps: does ‘사진 선택’ include videos by default?;
+  compress-pdf: 파일 크기 최적화 steps rest on our own test, no Apple page;
+  pdf-password: doubt kept: Apple's page documents ‘권한 편집’ and the ‘문서를 열려면 암호 필요’ checkbox, but never says in words that clearing it removes the password. Nobody tried it here;
+  photos-to-pdf: Files app ‘빠른 동작’ > ‘PDF 생성’ with several PHOTOS would be the shortest way, but only PDFs were tested (I-0595) and no Apple page describes it, so the post leaves it out. Test it once on an iPhone;
+  compress-images: 그림판 (often searched) is left out: Microsoft's ko-kr Paint page has no resize steps; resize-images: 폭 (iPhone label) beside 너비 (Mac label);
+  remove-photo-metadata: ‘속성 및 개인 정보 제거’ (Windows button): from memory and Microsoft Q&A, no official Korean page; paste-without-formatting: ‘기본 값으로 설정’ and ‘골라 붙이기’ are Hancom's own spellings;
+  shogi-rules: 승격 or 승급 for shogi promotion; 우치후즈메 in Hangul; 30-chess-mistake-motifs: 엉뚱한 수에 쓴 시간, 예방수 건너뛰기, 늦은 킹 as names of mistakes; chess-pieces: 비숍 = 주교 is the dictionary meaning, not in the saved pages;
+  en-passant: 군데르센(Gundersen), 플라이시히: transcriptions of the names; checkmate-patterns: 바보 메이트(풀스 메이트) and 사다리 메이트(래더 메이트): the first is ko.wikipedia's title, the second the Chessful label (Ladder mate = 사다리 메이트);
+  ko.wikipedia writes 래더 체크메이트. Both forms are given; london-system: 어두운 칸 비숍 / 밝은 칸 비숍 (ko.wikipedia) or 흑칸 / 백칸 비숍; italian-game: 폴레리오 디펜스, 울베스타드 / 프리츠 바리에이션, 트랙슬러 반격, 롤리 어택 as Hangul names;
+  sicilian-defence: 스베시니코프 (standard transcription) against ko.wikipedia's 스베슈니코프; 유고슬라브 against 유고슬라비아 어택; chess-rating: names of the world top 3 follow common Korean press spelling (히카루 나카무라);
+  chess-notation: jlint's straight quotes stand in the PGN code block, the exclamation marks are the annotation symbols: both justified;
+  xiangqi-rules-for-chess-players: 포다리, 마의 다리, 곤폐: right for janggi players? (the app and ko.wikipedia use them); river-crossing-puzzles: 젊은이의 머리를 벼리는 문제들 (our title for Propositiones ad acuendos iuvenes; ko.wikipedia has 영재를 위한 문제);
+  american-civil-war: 최남부 for the Deep South; 셔먼의 넥타이; gettysburg: our Korean translation of the Gettysburg Address: rhythm of the last sentence; 신성하게 / 거룩하게 for consecrate / hallow;
+  civil-war-and-shinmiyangyo: 상륙 부대, 부함장 (executive officer), 해군 대위 for Lieutenant McKee (many Korean texts say 중위); civil-war-and-shinmiyangyo: 어재연's garrison: 600여 or 350여 명, both shown;
+  how-to-find-interesting-wikipedia-articles: 필수 문서 for Vital articles (Korean Wikipedia has no such page); app-store-keyword-field-100-characters: 떠도는 말 (table head for ASO folklore);
+  how-to-calculate-mrr-for-app-store-subscriptions: 월 순환 수입 (Apple's own label), 들쭉날쭉; app-store-commission-in-korea: H2 « 애플 수수료는 인하되나요? »; apple-developer-account: 개인 사업자도 개인으로 등록하므로 상호 대신 이름이 나옵니다.
 
 From Tier 3 (comparisons): H1 lines 걸으면 풀리는 잠금, 기다림 대신 걷기, 추천받을까 직접 정할까, 함께 쓸까 혼자 쓸까, 아이러브pdf 무료로 / 쓸까, 구독할까, 슬립사이클 무료?, Way of Life 앱의 / 체인이 버거울 때; 스트레인 for WHOOP's Strain; 준비 상태 (Oura) beside 준비도 (Observa); 회복률 (Athlytic); 스트릭 beside 연속 기록;
   숨 고르기, 멈춤 화면, 해제 과제 (blockers); 데일리 or 일일과제 in Habitica; 탑세트, 백오프, 3대 합계 (lifting); 타임라인형 플래너; ‘My Day’ and ‘Paste automatically’ (Korean interface names of Microsoft To Do and Maccy unknown); 띵스3, 티모, 트라이카운트 as Hangul names; 신경다양성; 누적 잔액; 도면을 뽑다; 말장난 (opal).
@@ -670,6 +785,7 @@ Home H1 내 iPhone, 일상에 더 쓸모 있게; About H1 귀찮게 굴지 않�
 
 ## Review log
 
+- 2026-12-30: Tier 4 batches 1 to 13 (202 posts) written on Sonnet and reviewed by separate agents on another model against the saved sources. No native review yet.
 - 2026-12-30: Tier 3 batches 1 to 4 reviewed in 21 groups against the English pages, the saved Korean listings and the makers' pages; the hub by one more agent. No native review yet.
 - 2026-12-29: ko.yml reviewed by a second model (copy-editing pass, placeholders, endings per place of printing). No native review yet.
 - 2026-12-30: Tier 2 reviewed in nine groups against the English pages, the saved Korean listings and Apple Korea's guide (30 to 86 strings changed per page, meaning on nearly every page; titles and `quick_answer` read once more by the main session). No native review yet.

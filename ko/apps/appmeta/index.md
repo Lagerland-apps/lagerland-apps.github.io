@@ -50,7 +50,6 @@ seo:
     - "app store connect api"
     - "app store connect mac"
     - "앱스토어 최적화"
-    - "앱스토어 키워드"
     - "앱스토어 현지화"
     - "aso 툴"
 
@@ -77,7 +76,7 @@ who_not_for:
   - "팀원별 라이선스가 필요하거나 브라우저, iPhone, Windows에서 쓸 도구가 필요한 경우. AppMetaHub(웹)나 ASO.dev(사용자당 요금, 더 많은 플랫폼)가 더 적합"
 
 related_journal:
-  anchor: "App Store 키워드 필드의 작동 방식: 100자, 쉼표, Apple이 이미 색인하는 단어"
+  anchor: "앱스토어 키워드 100자: 쉼표와 색인 규칙"
 
 founder:
   role: "독립 앱 스튜디오 · 핀란드"
