@@ -13,7 +13,7 @@ Pages are written from the ENGLISH pages, never from another translation.
 | Tier 1 pages | written (Sonnet, one writer per app page) and reviewed by separate agents on another model 2026-12-29/30, no native review yet: home, apps hub, 26 app pages (Goful unlisted), 26 support pages, 26 privacy policies + Clippet terms, about, support hub, transparency (+ `_data/i18n_transparency/ko.yml`), llms.txt, llms-full.txt, 26 OG cards. Home, hub, about and every app page had a blind back-translation check |
 | Tier 2 pages | written (Sonnet, one writer per page) and reviewed by nine separate agents on another model 2026-12-30, no native review yet: 6 guides, 6 local-only guides (iphone-screen-time-limits, shift-calendar-apps, iphone-countdown-widget, one-time-purchase-iphone-apps, bill-splitting-apps, iphone-measure-apps), 5 audience pages (for/indie-ios-developers included, as in Japanese), both hubs, 17 llms.txt lines. Tier 2 complete |
 | Tier 3 pages | written (Sonnet, two to four pages per writer) and reviewed by separate agents on another model 2026-12-30, no native review yet: hub and 143 comparisons in batches 1 to 4 (11, 30, 36, 66), incl. 76 Korea-only: duolingo-chess, chess-online-dobest, age-of-history, civilization-6, stresswatch, sleep-cycle, pillow, sleep-routine, condi, ringconn, gyodaewang, myduty, today-duty, gyodae-dalryeok, supershift, planfit, fleek, burnfit, gymwork, nike-training-club, freeletics, jamgeul-sigan, turning, lockchest, appblock, yeolpumta, focusflight, todomate, todoist, ticktick, structured, microsoft-to-do, google-tasks, apple-reminders, things-3, tiimo, routinery, my-routine, focus-to-do, thedaybefore, dday-count, daybox, mycle, barabom, intopet, video-compressor, ilovepdf, smallpdf, alpdf, bandizip-mac, the-unarchiver, keka, clipy, copyclip, alfred, naver-smartboard, aloha-browser, firefox-focus, duckduckgo, naver-whale, banksalad, whatssub, pyeonhan-gagyebu, weple, travipocket, toss-split, iphone-measure-app, camtoplan, ohouse-3d, magicplan, block-blast, logic-square, brain-test, lumosity, peak, smpro. Tier 3 complete; what was left out and why: see the research file |
-| Tier 4 pages | written (Sonnet, two to four posts per writer) and reviewed by separate agents on another model, 2026-12-30, no native review yet: journal hub and 94 posts in batches 1 to 6 (17, 18, 12, 15, 17, 15), 83 of them Korea-only. More batches follow |
+| Tier 4 pages | written (Sonnet, two to four posts per writer) and reviewed by separate agents on another model, 2026-12-30, no native review yet: journal hub and 104 posts in batches 1 to 7 (17, 18, 12, 15, 17, 15, 10), 93 of them Korea-only. More batches follow |
 | Live | yes, `live: true` since 2026-12-30 (Tier 1; 81 indexable URLs, 100 with Tier 2, 244 with Tier 3 batches 1 to 4, Goful's 3 pages unlisted) |
 | Native review | none (NATIVE REVIEWER: none). Every page is logged as "no native review yet" |
 
@@ -471,6 +471,16 @@ Queries that moved to a post: `무분할 루틴` (LiftLog page), `쇼기 룰` (S
 | journal/passport-validity* | Soon. | `여권 유효기간` | `여권 유효기간 6개월 미만`, `여권 유효기간 6개월 미만 일본`, `여권 유효기간 만료 재발급` |
 | journal/car-inspection-dates* | Soon. | `자동차검사 기간` | `자동차검사 기간 지나면`, `자동차검사 과태료`, `자동차검사 기간 조회` |
 | journal/licence-renewal-period* | Soon. | `운전면허 갱신기간` | `운전면허 갱신기간 확인`, `운전면허 갱신기간 초과`, `운전면허 갱신기간 지나면` |
+| journal/fridge-measurements* | Does It Fit? | `냉장고 사이즈` | `냉장고 사이즈 재는 법`, `키친핏 냉장고 사이즈`, `양문형 냉장고 크기` |
+| journal/washer-and-dryer-measurements* | Does It Fit? | `세탁기 사이즈` | `드럼 세탁기 사이즈`, `통돌이 세탁기 사이즈`, `건조기 사이즈` |
+| journal/sofa-measurements* | Does It Fit? | `소파 사이즈` | `3인용 소파 사이즈`, `4인용 소파 사이즈`, `2인용 소파 사이즈` |
+| journal/door-and-elevator-sizes* | Does It Fit? | `엘리베이터 크기` | `아파트 엘리베이터 크기`, `8인승 엘리베이터 크기`, `15인승 엘리베이터 크기` |
+| journal/bed-and-mattress-sizes* | Does It Fit? | `침대 사이즈` | `침대 사이즈 표`, `매트리스 사이즈`, `슈퍼싱글 사이즈` |
+| journal/duvet-sizes* | Does It Fit? | `이불 사이즈` | `이불 사이즈 표`, `슈퍼싱글 이불 사이즈`, `퀸 이불 사이즈` |
+| journal/tv-sizes-and-viewing-distance* | Does It Fit? | `tv 사이즈` | `tv 크기`, `tv 시청거리`, `tv 사이즈 재는법` |
+| journal/pyeong-to-square-metres* | Does It Fit? | `평수 계산` | `1평 크기`, `59제곱미터 평수`, `84제곱미터 평수` |
+| journal/parcel-size-measuring* | Does It Fit? | `택배 사이즈` | `택배 사이즈 재는법`, `택배 규격`, `우체국 택배 크기` |
+| journal/carry-on-suitcase-size* | Does It Fit? | `기내용 캐리어 사이즈` | `기내용 캐리어 사이즈 20인치`, `기내용 캐리어 사이즈 24인치`, `기내용 캐리어 사이즈 규정` |
 
 ## Content that needs care in Korea
 
