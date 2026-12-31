@@ -486,7 +486,7 @@ permalink: /ai-index.json
   {%- assign live_apps = site.apps | where: "status", "live" -%}
   {%- assign first = true -%}
   {%- for app in live_apps -%}
-    {%- include app-facts.html app=app -%}
+    {%- include app-facts.html app=app full=true -%}
     {%- unless first -%},{%- endunless -%}
     {%- capture ai_obj -%}
     {

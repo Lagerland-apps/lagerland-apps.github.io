@@ -37,9 +37,7 @@
         {%- for _lp in site.data.locales -%}
           {%- assign _ma_code = _lp[0] -%}
           {%- if _lp[1].live and _ma_code != "en" -%}
-            {%- assign _ma_words = site.data.i18n_apps[_ma_code] -%}
-            {%- assign _ma_tx = _ma_words[app.slug] -%}
-            {%- assign _ma_t = _ma_tx.tagline -%}
+            {%- assign _ma_t = site.data.i18n_apps[_ma_code][app.slug].tagline -%}
             {%- if _ma_t %},
         {{ _ma_code | jsonify }}: {{ _ma_t | jsonify }}
               {%- assign _ma_done = _ma_done | append: _ma_code | append: "|" -%}

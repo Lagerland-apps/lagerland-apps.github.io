@@ -3,24 +3,25 @@
   Order: explicit og_image on the page; on a translated page the card in its language
   (/assets/og/<lang>/<slug>.png) when it exists; the app's English card (app pages: the master's og_image;
   journal posts: the first mentioned app); the site default.
-  static_paths: the paths of all static files, read once per page (screenshot-set.html shares it).
+  Which cards exist comes from _data/i18n_assets.json (written by `scripts/i18n.py map`, checked by `i18n.py check`):
+  listing site.static_files on every page cost more than the rest of the head (I-0639).
 {%- endcomment -%}
 {%- assign og_image = page.og_image -%}
-{%- assign _og_slug = nil -%}
-{%- if page.layout == "app" -%}{%- assign _og_slug = page.slug -%}
-{%- elsif page.mentioned_apps and page.mentioned_apps.size > 0 -%}{%- assign _og_slug = page.mentioned_apps[0] -%}{%- endif -%}
-{%- if og_image == nil and _og_slug and page.lang and page.lang != "en" -%}
-  {%- assign _og_candidate = '/assets/og/' | append: page.lang | append: '/' | append: _og_slug | append: '.png' -%}
-  {%- unless static_paths -%}{%- assign static_paths = site.static_files | map: "path" -%}{%- endunless -%}
-  {%- if static_paths contains _og_candidate -%}{%- assign og_image = _og_candidate -%}{%- endif -%}
-{%- endif -%}
-{%- if og_image == nil and page.layout == "app" -%}
-  {%- assign _og_master = site.apps | where: "slug", page.slug | first -%}
-  {%- assign og_image = _og_master.og_image -%}
-{%- endif -%}
-{%- if og_image == nil and _og_slug -%}
-  {%- assign _og_candidate = '/assets/og/' | append: _og_slug | append: '.png' -%}
-  {%- unless static_paths -%}{%- assign static_paths = site.static_files | map: "path" -%}{%- endunless -%}
-  {%- if static_paths contains _og_candidate -%}{%- assign og_image = _og_candidate -%}{%- endif -%}
+{%- if og_image == nil -%}
+  {%- assign _og_slug = nil -%}
+  {%- if page.layout == "app" -%}{%- assign _og_slug = page.slug -%}
+  {%- elsif page.mentioned_apps and page.mentioned_apps.size > 0 -%}{%- assign _og_slug = page.mentioned_apps[0] -%}{%- endif -%}
+  {%- if _og_slug -%}
+    {%- if page.lang and page.lang != "en" and site.data.i18n_assets.og[page.lang] contains _og_slug -%}
+      {%- assign og_image = '/assets/og/' | append: page.lang | append: '/' | append: _og_slug | append: '.png' -%}
+    {%- endif -%}
+    {%- if og_image == nil and page.layout == "app" -%}
+      {%- assign _og_master = site.apps | where: "slug", page.slug | first -%}
+      {%- assign og_image = _og_master.og_image -%}
+    {%- endif -%}
+    {%- if og_image == nil and site.data.i18n_assets.og.en contains _og_slug -%}
+      {%- assign og_image = '/assets/og/' | append: _og_slug | append: '.png' -%}
+    {%- endif -%}
+  {%- endif -%}
 {%- endif -%}
 {%- assign og_image = og_image | default: '/assets/og/default.png' -%}

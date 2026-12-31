@@ -2,7 +2,8 @@
 """Translation tooling for the multilingual site (TRANSLATION.md 4.13). Run from the repo root.
 
   python3 scripts/i18n.py map               # write _data/i18n_map.json from every translated page's ref, and
-                                            #   _data/i18n_apps.json (the words other pages show for each app)
+                                            #   _data/i18n_apps.json (the words other pages show for each app) and
+                                            #   _data/i18n_assets.json (which share cards and screenshot sets exist)
   python3 scripts/i18n.py stale             # translations whose English page changed after translated_from
   python3 scripts/i18n.py synced PATH...     # after mirroring the English change into these translations,
                                             #   set their translated_from to today (stale then drops them)
@@ -16,7 +17,9 @@ What `check` fails on (data contract: the "Phase 0 data contract", mirrored in T
     plans, release_notes and screenshot_captions must have the master's length and item keys
   - _data/i18n/<code>.yml keys that differ from en.yml (recursive, list lengths) or whose {placeholders} differ
   - a ref that points nowhere (or at a redirect), a missing or wrong permalink, two pages translating one ref
-  - _data/i18n_map.json or _data/i18n_apps.json not what `map` would write now
+  - _data/i18n_map.json, _data/i18n_apps.json or _data/i18n_assets.json not what `map` would write now
+  - a file in a language folder without its own `lang:` line (Jekyll would build it as an English page), a
+    `path:` scope in _config.yml `defaults:` (slow), or a Markdown link to a source file (nothing rewrites those)
   - in the BUILT site: a translated page linking to an English URL that has a version in its language, and
     leftover English interface strings (en.yml values of 12+ characters found verbatim in visible text)
   - a translation whose English page has uncommitted edits and a newer last_updated than its translated_from
@@ -232,6 +235,36 @@ class Repo:
     def apps_text(self):
         return json.dumps(self.build_apps(), indent=1, sort_keys=True, ensure_ascii=False, default=str) + "\n"
 
+    def build_assets(self):
+        """Which localized pictures exist, so that no template has to list every file of the site on every page (I-0639).
+        og: {lang or "en": [slug, ...]} = the share cards in assets/og/[<lang>/]<slug>.png (_includes/og-image.html);
+        shots: {slug: [lang, ...]} = the languages whose folder assets/screenshots/<slug>/<lang>/ holds every file of
+        the master's `screenshots:` list (_includes/screenshot-set.html). Names are compared case-sensitively, as on
+        the server."""
+        def names(*parts):
+            d = self.p(*parts)
+            return set(os.listdir(d)) if os.path.isdir(d) else set()
+
+        def cards(*parts):
+            return sorted(n[:-4] for n in names("assets", "og", *parts) if n.endswith(".png"))
+        langs = [c for c in (self.locales or {}) if c != "en"]
+        og = {"en": cards()}
+        og.update({c: cards(c) for c in langs if names("assets", "og", c)})
+        shots = {}
+        for pg in self.pages:
+            if pg["kind"] != "apps":
+                continue
+            slug = str(pg["fm"].get("slug") or os.path.splitext(os.path.basename(pg["path"]))[0])
+            base = "/assets/screenshots/%s/" % slug
+            files = [str((s.get("src") or "") if isinstance(s, dict) else s) for s in pg["fm"].get("screenshots") or []]
+            shots[slug] = sorted(c for c in langs if files and all(
+                f.startswith(base) and os.path.basename(f) in names(*(base[1:] + c + "/" + os.path.dirname(f[len(base):])).split("/"))
+                for f in files))
+        return {"og": og, "shots": {k: v for k, v in sorted(shots.items()) if v}}
+
+    def assets_text(self):
+        return json.dumps(self.build_assets(), indent=1, sort_keys=True, ensure_ascii=False) + "\n"
+
     def app_master(self, slug):
         return next((pg for pg in self.pages if pg["kind"] == "apps" and
                      (pg["fm"].get("slug") or os.path.splitext(os.path.basename(pg["path"]))[0]) == slug), None)
@@ -258,6 +291,15 @@ def cmd_map(repo, args):
         with open(fp, "w", encoding="utf-8") as f:
             f.write(text)
         print("Wrote _data/i18n_apps.json (%d translated app pages)." % n)
+    text = repo.assets_text()
+    fp = repo.p("_data", "i18n_assets.json")
+    old = open(fp, encoding="utf-8").read() if os.path.isfile(fp) else None
+    if old == text:
+        print("_data/i18n_assets.json is up to date.")
+    else:
+        with open(fp, "w", encoding="utf-8") as f:
+            f.write(text)
+        print("Wrote _data/i18n_assets.json (share cards and screenshot sets per language).")
     return 0
 
 
@@ -841,6 +883,37 @@ def check_stale(repo, F):
                    pg["lang"], msg)
 
 
+MD_LINK_RE = re.compile(r"\]\(\s*<?([^)\s>]+)|^\s*\[[^\]]+\]:\s*<?([^\s>]+)", re.M)
+
+
+def check_build_rules(repo, F):
+    """What the fast build relies on (CLAUDE.md, "Build speed"): every file in a language folder names its language,
+    _config.yml has no `path:` scopes, and no Markdown link points at a source file (jekyll-relative-links is off)."""
+    for d in (repo.yaml("_config.yml") or {}).get("defaults") or []:
+        if (d.get("scope") or {}).get("path"):
+            F.err("_config.yml defaults: a scope with a path slows every build (use front matter)", "_config.yml",
+                  str(d["scope"]["path"]))
+    for code in LANGS:
+        for dp, _, fns in os.walk(repo.p(code)):
+            for fn in fns:
+                fp = os.path.join(dp, fn)
+                rel = os.path.relpath(fp, repo.root).replace(os.sep, "/")
+                with open(fp, encoding="utf-8", errors="replace") as f:
+                    fm, _body = split_fm(f.read())
+                if fm is not None and "__yaml_error__" not in fm and str(fm.get("lang")) != code:
+                    F.err("no `lang: %s` in the front matter (the page would build as English)" % code, rel)
+    for pg in repo.pages:
+        if not pg["path"].endswith(".md"):
+            continue
+        for m in MD_LINK_RE.finditer(pg["body"]):
+            to = unquote((m.group(1) or m.group(2)).split("#")[0].split("?")[0])
+            if not to.endswith((".md", ".html")) or "://" in to:
+                continue
+            full = os.path.normpath(to.lstrip("/") if to.startswith("/") else os.path.join(os.path.dirname(pg["path"]), to))
+            if os.path.isfile(repo.p(full)):
+                F.err("Markdown link to a source file (link to the page's URL)", pg["path"], to)
+
+
 def cmd_check(repo, args):
     F = Findings()
     i18n_data, en_strings = check_i18n_files(repo, F)
@@ -858,6 +931,13 @@ def cmd_check(repo, args):
         F.err("_data/i18n_apps.json missing (run scripts/i18n.py map)", "_data/i18n_apps.json")
     elif have != repo.apps_text():
         F.err("_data/i18n_apps.json is out of date (run scripts/i18n.py map)", "_data/i18n_apps.json")
+    fp = repo.p("_data", "i18n_assets.json")
+    have = open(fp, encoding="utf-8").read() if os.path.isfile(fp) else None
+    if have is None:
+        F.err("_data/i18n_assets.json missing (run scripts/i18n.py map)", "_data/i18n_assets.json")
+    elif have != repo.assets_text():
+        F.err("_data/i18n_assets.json is out of date (run scripts/i18n.py map)", "_data/i18n_assets.json")
+    check_build_rules(repo, F)
     langs_with_pages = sorted({p["lang"] for p in trans if p["lang"] in LANGS})
     for code in langs_with_pages:
         if i18n_data and code not in i18n_data:

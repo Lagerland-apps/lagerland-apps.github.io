@@ -6,7 +6,7 @@
   hides content under html.js, so no-JS visitors (and crawlers) always get
   fully visible pages. {% endcomment %}
 <script>document.documentElement.classList.add('js');</script>
-{% include bf-head.html %}
+{% if bf_live %}{% include bf-head.html %}{% endif %}
 
 {%- comment %} Safari Smart App Banner: on iOS this shows Apple's native
   VIEW/OPEN install prompt at the top of the app page, deep-linking straight
@@ -21,13 +21,12 @@
   {%- endif -%}
 {%- endif -%}
 
-{%- assign head_t = site.data.i18n[page.lang] | default: site.data.i18n.en -%}
-{%- assign head_loc = site.data.locales[page.lang] | default: site.data.locales.en -%}
+{%- comment %} t, loc and bf_live come from _layouts/default.html, the only file that includes this one. {% endcomment -%}
 {%- assign head_en = true -%}{%- if page.lang and page.lang != "en" -%}{%- assign head_en = false -%}{%- endif -%}
 {%- comment %} A language that is not live yet (locales.yml live: false) is noindex everywhere. {% endcomment -%}
-{%- assign head_noindex = page.noindex -%}{%- if head_loc.live != true -%}{%- assign head_noindex = true -%}{%- endif -%}
+{%- assign head_noindex = page.noindex -%}{%- if loc.live != true -%}{%- assign head_noindex = true -%}{%- endif -%}
 {%- assign head_site_title = site.title -%}{%- assign head_site_desc = site.description -%}
-{%- unless head_en -%}{%- assign head_site_title = head_t.site_title -%}{%- assign head_site_desc = head_t.site_description -%}{%- endunless -%}
+{%- unless head_en -%}{%- assign head_site_title = t.site_title -%}{%- assign head_site_desc = t.site_description -%}{%- endunless -%}
 {%- assign page_title = page.seo.title | default: page.title | default: head_site_title -%}
 {%- assign page_desc  = page.seo.description | default: head_site_desc -%}
 {%- assign page_url   = site.url | append: page.url -%}
@@ -96,10 +95,10 @@
 <link rel="alternate" type="text/plain" href="{{ site.url }}/llms.txt" title="LLM summary (llms.txt)">
 <link rel="alternate" type="text/plain" href="{{ site.url }}/llms-full.txt" title="LLM full catalogue (llms-full.txt)">
 {%- else %}
-<link rel="alternate" type="application/atom+xml" href="{{ site.url }}/{{ page.lang }}/feed.xml" title="{{ head_t.feed_link_title | escape_once }}">
-<link rel="alternate" type="application/json" href="{{ site.url }}/ai-index.json" title="{{ head_t.ai_index_link_title | escape_once }}">
-<link rel="alternate" type="text/plain" href="{{ site.url }}/{{ page.lang }}/llms.txt" title="{{ head_t.llms_link_title | escape_once }}">
-<link rel="alternate" type="text/plain" href="{{ site.url }}/{{ page.lang }}/llms-full.txt" title="{{ head_t.llms_full_link_title | escape_once }}">
+<link rel="alternate" type="application/atom+xml" href="{{ site.url }}/{{ page.lang }}/feed.xml" title="{{ t.feed_link_title | escape_once }}">
+<link rel="alternate" type="application/json" href="{{ site.url }}/ai-index.json" title="{{ t.ai_index_link_title | escape_once }}">
+<link rel="alternate" type="text/plain" href="{{ site.url }}/{{ page.lang }}/llms.txt" title="{{ t.llms_link_title | escape_once }}">
+<link rel="alternate" type="text/plain" href="{{ site.url }}/{{ page.lang }}/llms-full.txt" title="{{ t.llms_full_link_title | escape_once }}">
 {%- endif %}
 <link rel="sitemap" type="application/xml" href="{{ site.url }}/sitemap_index.xml">
 <link rel="alternate" type="application/xml" href="{{ site.url }}/sitemap.xml" title="XML sitemap">
@@ -137,7 +136,7 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:alt" content="{{ page.hero.alt | default: page_title | escape_once }}">
-<meta property="og:locale" content="{{ head_loc.og_locale }}">
+<meta property="og:locale" content="{{ loc.og_locale }}">
 {%- if i18n_versions and head_noindex != true -%}
   {%- for _lp in site.data.locales -%}{%- assign _lc = _lp[0] -%}
     {%- if i18n_versions[_lc] and _lp[1].live and _lp[0] != page.lang %}
@@ -216,7 +215,7 @@
       "name": {{ head_site_title | jsonify }},
       "description": {{ head_site_desc | jsonify }},
       "publisher": { "@id": "{{ site.url }}/#organization" },
-      "inLanguage": {{ head_loc.html_lang | jsonify }}
+      "inLanguage": {{ loc.html_lang | jsonify }}
     }
     {%- endif %}
   ]

@@ -14,18 +14,18 @@
 {%- include series.html app=include.app -%}
 {%- include screenshot-set.html app=include.app -%}
 {%- assign sc_tx = include.tx | default: include.app -%}
-{%- assign sc_t = site.data.i18n[page.lang] | default: site.data.i18n.en -%}
-{%- assign sc_title = sc_t.shots_heading | replace: "{name}", include.app.name -%}
+{%- unless t -%}{%- include t.html -%}{%- endunless -%}
+{%- assign sc_title = t.shots_heading | replace: "{name}", include.app.name -%}
 <section id="screenshots" class="shots-band bleed series-{{ series_key }}" aria-labelledby="shots-title-{{ include.app.slug }}">
   <div class="section-head">
     <h2 class="h2" id="shots-title-{{ include.app.slug }}">{{ sc_title }}</h2>
-    <div class="section-sub">{{ sc_t.shots_sub }}</div>
+    <div class="section-sub">{{ t.shots_sub }}</div>
   </div>
 
   <div class="shots">
     {% for s in include.app.screenshots %}
       {%- assign sc_words = sc_tx.screenshot_captions[forloop.index0] -%}
-      {%- assign shot_alt_fallback = sc_t.shot_alt_fallback | replace: "{name}", include.app.name | replace: "{n}", forloop.index -%}
+      {%- assign shot_alt_fallback = t.shot_alt_fallback | replace: "{name}", include.app.name | replace: "{n}", forloop.index -%}
       {%- if s.src -%}
         {%- assign shot_src = s.src -%}
         {%- if sc_tx.screenshot_captions -%}

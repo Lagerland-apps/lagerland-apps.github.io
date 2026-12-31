@@ -5,10 +5,10 @@
        "{P_ZERO}"; `kind` and `highlight` stay in the master), plans_footnote, pricing_note, value_math, release_notes (note only)
 {%- endcomment -%}
 {%- assign pr_tx = include.tx | default: include.app -%}
-{%- assign pr_t = site.data.i18n[page.lang] | default: site.data.i18n.en -%}
+{%- unless t -%}{%- include t.html -%}{%- endunless -%}
 <section id="pricing" class="section reveal">
-  {%- include app-facts.html app=include.app text=pr_tx -%}
-  <h2 class="h2">{{ pr_t.pricing_heading }}</h2>
+  {%- include app-facts.html app=include.app text=pr_tx full=true -%}
+  <h2 class="h2">{{ t.pricing_heading }}</h2>
 
   {%- comment %}
     Optional value-math callout. It renders when frontmatter exposes
@@ -19,7 +19,7 @@
   {%- endcomment -%}
   {%- if pr_tx.value_math -%}
   <aside class="value-math" role="note">
-    <strong class="value-math__label">{{ pr_tx.value_math.label | default: pr_t.value_math_default }}</strong>
+    <strong class="value-math__label">{{ pr_tx.value_math.label | default: t.value_math_default }}</strong>
     <span class="value-math__body">{{ pr_tx.value_math.body }}</span>
   </aside>
   {%- endif -%}
@@ -50,10 +50,10 @@
     {%- assign plan_bf = false -%}{%- if pr_bf and pr_bf.plan_index == forloop.index0 -%}{%- assign plan_bf = true -%}{%- endif -%}
     <div class="plan-card{% if plan_bf %} plan-card--bf{% endif %}">
       <div class="plan-head">
-      {%- if plan_bf %}<p class="bf bf-plan__label">{{ pr_t.bf_plan_label }}</p>{% endif %}
-      <div class="plan-stamp"><span class="plan-name">{{ plan_words.name }}</span><span class="plan-price">{{ plan_price }}</span>{% if plan_bf %}<span class="bf bf-plan__now"><span class="sr-only">{{ pr_t.bf_now }} </span>{{ pr_bf_now }}</span>{% endif %}</div>
+      {%- if plan_bf %}<p class="bf bf-plan__label">{{ t.bf_plan_label }}</p>{% endif %}
+      <div class="plan-stamp"><span class="plan-name">{{ plan_words.name }}</span><span class="plan-price">{{ plan_price }}</span>{% if plan_bf %}<span class="bf bf-plan__now"><span class="sr-only">{{ t.bf_now }} </span>{{ pr_bf_now }}</span>{% endif %}</div>
       {%- if plan_bf %}
-      <p class="bf bf-plan__redeem"><a class="btn btn-primary bf-redeem" href="{{ pr_bf.redeem_url }}" rel="noopener" data-goatcounter-click="bf-redeem-{{ include.app.slug }}-pricing">{{ pr_t.bf_redeem }}</a> {% include bf-code.html where="pricing" %}</p>
+      <p class="bf bf-plan__redeem"><a class="btn btn-primary bf-redeem" href="{{ pr_bf.redeem_url }}" rel="noopener" data-goatcounter-click="bf-redeem-{{ include.app.slug }}-pricing">{{ t.bf_redeem }}</a> {% include bf-code.html where="pricing" %}</p>
       {%- endif %}
       {%- if plan_catalog.free_trial -%}<div class="plan-meta plan-meta--trial">{% include trial.html trial=plan_catalog.free_trial %}</div>{%- endif -%}
       {%- if plan_catalog.family_sharing -%}<div class="plan-meta plan-meta--family">{{ f_str.family_sharing }}</div>{%- endif -%}
@@ -75,15 +75,15 @@
   <div class="pricing-card">
     <div class="price-row">
       <div>
-        {%- assign pr_card_title = pr_t.pricing_card_title | replace: "{name}", include.app.name %}
+        {%- assign pr_card_title = t.pricing_card_title | replace: "{name}", include.app.name %}
         <div class="card-title">{{ pr_card_title }}</div>
         {%- comment %} An app sold with an upfront price has nothing to cancel. {% endcomment %}
-        <div class="card-text">{% if f_app_free == false or include.app.price.model contains "one-time" %}{{ pr_t.pricing_card_text_once }}{% else %}{{ pr_t.pricing_card_text }}{% endif %}</div>
+        <div class="card-text">{% if f_app_free == false or include.app.price.model contains "one-time" %}{{ t.pricing_card_text_once }}{% else %}{{ t.pricing_card_text }}{% endif %}</div>
       </div>
-      <div class="price-pill">{{ f_price_value | default: pr_t.see_app_store }}</div>
+      <div class="price-pill">{{ f_price_value | default: t.see_app_store }}</div>
     </div>
     <div class="actions">
-      <a class="btn btn-primary" href="{{ include.app.app_store_url }}" rel="noopener">{{ pr_t.view_on_app_store }}</a>
+      <a class="btn btn-primary" href="{{ include.app.app_store_url }}" rel="noopener">{{ t.view_on_app_store }}</a>
     </div>
   </div>
   {%- endif -%}
@@ -96,7 +96,7 @@
   {%- endcomment -%}
   {%- if include.app.release_notes and include.app.release_notes.size > 0 -%}
   <details class="release-notes">
-    {%- assign pr_rn = pr_t.release_notes_summary | replace: "{count}", include.app.release_notes.size %}
+    {%- assign pr_rn = t.release_notes_summary | replace: "{count}", include.app.release_notes.size %}
     <summary class="release-notes__summary">{{ pr_rn }}</summary>
     <ol class="release-notes__list">
       {%- for entry in include.app.release_notes -%}
@@ -111,9 +111,9 @@
 
   {%- if include.app.plans and include.app.plans.size > 0 -%}
   <div class="pricing-foot">
-    <p class="pricing-note">{{ pr_tx.pricing_note | default: pr_t.pricing_note_default }}</p>
+    <p class="pricing-note">{{ pr_tx.pricing_note | default: t.pricing_note_default }}</p>
     <div class="actions">
-      <a class="btn btn-primary" href="{{ include.app.app_store_url }}" rel="noopener">{{ pr_t.view_on_app_store }}</a>
+      <a class="btn btn-primary" href="{{ include.app.app_store_url }}" rel="noopener">{{ t.view_on_app_store }}</a>
     </div>
   </div>
   {%- endif -%}

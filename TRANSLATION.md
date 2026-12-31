@@ -154,7 +154,7 @@ Front matter keys that every translated page carries:
 
 | Key | Meaning |
 |---|---|
-| `lang` | Never typed by hand: set by a `_config.yml` default per folder (`scope: { path: "de" }`, `values: { lang: de }`) |
+| `lang` | The folder's language code, first line of every file in the folder, `llms.txt`, `feed.xml` and `sitemap.xml` included. Without it Jekyll builds the page as English; `i18n.py check` errors |
 | `ref` | The English URL this page translates, e.g. `/apps/observa/`. It is the translation key |
 | `translated_from` | The English page's `last_updated` at the moment the translation was written or last synced |
 | `last_updated` | This page's own last real edit, set by the stamp script as today |
@@ -164,6 +164,7 @@ Example, a translated app page. It holds words only; every fact comes from `_app
 
 ```yaml
 ---
+lang: de
 layout: app
 slug: observa                      # same slug: facts and catalog prices are looked up with it
 ref: /apps/observa/
@@ -218,7 +219,8 @@ Support and privacy translations carry `slug` (the app slug) so the layouts find
 
 ### 4.2 `_config.yml`
 
-- One `defaults:` entry per language folder setting `lang`.
+- Nothing per language. `lang` is a front matter line in every file (4.1). Until 2026-12-31 each language had a `defaults:`
+  entry with a `path:` scope; ten of them made up a quarter of the build time (I-0639), so never add one.
 - Add `TRANSLATION.md` and `_i18n` to `exclude:` (folders starting with `_` are skipped anyway, listing it
   makes the intent explicit).
 
@@ -297,7 +299,7 @@ so they cannot leak into those loops).
 
 Screenshots follow the same idea: `_includes/screenshots.html` and the JSON-LD `screenshot` list take the file
 names from the master's `screenshots:` list and load them from `assets/screenshots/<slug>/<code>/` when that folder
-holds the full set (checked with `site.static_files`, as `head.html` already does for share images), otherwise
+holds the full set (listed in `_data/i18n_assets.json`, which `scripts/i18n.py map` writes), otherwise
 from the English folder (section 6.8).
 
 ### 4.6 `_includes/head.html`
@@ -396,14 +398,16 @@ Without more subsets, Polish ł or Turkish ş render in a fallback font mid-word
 | `robots.txt` | stays open to every crawler; add only the per-language `Sitemap:` lines | static |
 | `_data/i18n_map.json` | the translation map: English URL to `{code: URL}` | `scripts/i18n.py map` |
 | `_data/i18n_apps.json` | the words other pages show for each translated app: `{code: {slug: {url, tagline, seo.description, faq, related_post}}}` (read by `_includes/tx-app.html`, the footer and `_layouts/app.html`) | `scripts/i18n.py map` |
+| `_data/i18n_assets.json` | which localized pictures exist: `og: {code: [slug]}` for `/assets/og/[<code>/]<slug>.png` and `shots: {slug: [code]}` for complete screenshot sets (read by `_includes/og-image.html` and `screenshot-set.html`) | `scripts/i18n.py map` |
 
 Write each per-language file as a short stub that includes a shared template, so a fix lands in every language.
 
 ### 4.13 Scripts
 
 - New `scripts/i18n.py` (stdlib only, like the others):
-  - `map` writes `_data/i18n_map.json` from every page's `ref` and `lang`, and `_data/i18n_apps.json` from every
-    translated app page (`check` errors when either is out of date).
+  - `map` writes `_data/i18n_map.json` from every page's `ref` and `lang`, `_data/i18n_apps.json` from every
+    translated app page, and `_data/i18n_assets.json` from the share cards and screenshot folders (`check` errors when
+    one is out of date). Run it after adding a card or a screenshot set too: until then pages show the English one.
   - `stale` lists translations whose English source has a newer `last_updated` than their `translated_from`,
     grouped by language, with the English git diff since that date.
   - `synced PATH...` sets `translated_from` to today on translations you just brought in line with English.
@@ -838,7 +842,7 @@ and the source page, then a separate reviewer agent per batch that does steps 1 
 Before every commit that touches a translated page, a language data file or a template string:
 
 1. Everything in the repo CLAUDE.md SEO / AEO gate (front matter, dates, routing, links, facts, build, audit).
-2. `python3 scripts/i18n.py map` when a translation was added, moved or removed, or a translated app page's
+2. `python3 scripts/i18n.py map` when a translation, share card or screenshot set was added, moved or removed, or a translated app page's
    tagline, seo.description or faq changed, or the title or lede of a journal post that an app page links as its related post (other pages show those through `_data/i18n_apps.json`).
 3. `python3 scripts/stamp-last-updated.py --changed`.
 4. Build, then `python3 scripts/i18n.py check` and `python3 scripts/seo-audit.py`, both with 0 errors.

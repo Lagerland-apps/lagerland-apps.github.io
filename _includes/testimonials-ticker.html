@@ -7,10 +7,10 @@
 
 {%- comment %} Quotes stay in the language the user wrote them in, with lang on the element (TRANSLATION.md 6.2). {% endcomment -%}
 {%- assign t_list = site.data.testimonials[include.slug] -%}
-{%- assign tq_t = site.data.i18n[page.lang] | default: site.data.i18n.en -%}
+{%- unless t -%}{%- include t.html -%}{%- endunless -%}
 {%- assign tq_app = include.app | default: page -%}
 {%- if t_list and t_list.size > 0 -%}
-{%- assign tq_h = tq_t.testimonials_heading | replace: "{name}", include.name -%}
+{%- assign tq_h = t.testimonials_heading | replace: "{name}", include.name -%}
 <section class="section testimonials reveal" aria-labelledby="testimonials-heading-{{ include.slug }}">
   <div class="testimonials-head">
     <h2 class="h2" id="testimonials-heading-{{ include.slug }}">{{ tq_h }}</h2>
@@ -18,10 +18,10 @@
     {%- if tq_app.ratings and tq_app.ratings.count >= 3 and t_app_rating >= site.ratings_min_display -%}
     {%- assign tq_str = site.data.locales[page.lang].strings | default: site.data.locales.en.strings -%}
     {%- assign tq_rv = tq_app.ratings.value | append: "" | replace: ".", tq_str.decimal -%}
-    {%- assign tq_meta = tq_t.testimonials_meta_rated | replace: "{value}", tq_rv | replace: "{count}", tq_app.ratings.count -%}
+    {%- assign tq_meta = t.testimonials_meta_rated | replace: "{value}", tq_rv | replace: "{count}", tq_app.ratings.count -%}
     <p class="testimonials-meta">{{ tq_meta }}</p>
     {%- else -%}
-    <p class="testimonials-meta">{{ tq_t.testimonials_meta }}</p>
+    <p class="testimonials-meta">{{ t.testimonials_meta }}</p>
     {%- endif -%}
   </div>
   {%- assign t_hero = t_list | where: "tier", "hero" -%}
@@ -33,13 +33,13 @@
     <figure class="quote" lang="{{ lang }}">
       <blockquote class="quote__text">{{ tq.quote }}</blockquote>
       {%- if lang != 'en' and tq.translation_en and tq.translation_en != '' %}
-      <p class="quote__translation" lang="en"><span>{{ tq_t.testimonials_in_english }}</span> {{ tq.translation_en }}</p>
+      <p class="quote__translation" lang="en"><span>{{ t.testimonials_in_english }}</span> {{ tq.translation_en }}</p>
       {%- endif %}
-      {%- assign tq_of5 = tq_t.rating_of_5 | replace: "{value}", tq.rating %}
+      {%- assign tq_of5 = t.rating_of_5 | replace: "{value}", tq.rating %}
       <figcaption class="quote__meta"><span class="quote__author">{{ tq.author }}</span> · {{ tq.source }}{% if tq.rating %} · {{ tq_of5 }}{% endif %}</figcaption>
     </figure>
     {%- endfor -%}
   </div>
-  <p class="testimonials-footnote">{{ tq_t.testimonials_footnote }}</p>
+  <p class="testimonials-footnote">{{ t.testimonials_footnote }}</p>
 </section>
 {%- endif -%}

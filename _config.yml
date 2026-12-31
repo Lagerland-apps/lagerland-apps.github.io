@@ -21,10 +21,10 @@ collections:
     permalink: /journal/:slug/
 
 defaults:
-  # Every page and document is English unless its language folder says otherwise (TRANSLATION.md 4.2).
-  # Each language adds one entry: - scope: { path: "<code>" }  values: { lang: <code> }
-  # Keep this list short: Jekyll matches a page's path against every scope with a `path:` each time a template touches
-  # a page object, so each such scope slows the whole build (I-0523, 2026-12-24).
+  # Every page and document is English unless its front matter says `lang: <code>` (every file in a language folder does;
+  # scripts/i18n.py check reports one that doesn't. TRANSLATION.md 4.2).
+  # Never add an entry with a `path:` here: Jekyll matches a page's path against every such scope each time a template
+  # touches a page object. One scope per language made up a quarter of the build at ten languages (I-0523, I-0639).
   # `collection: null` is there for speed too: Jekyll asks every page for it on every include, and a key that is
   # not declared costs a search through this whole list. It stays empty for pages, as it was.
   - scope:
@@ -32,46 +32,6 @@ defaults:
     values:
       lang: en
       collection: null
-  - scope:
-      path: "de"
-    values:
-      lang: de
-  - scope:
-      path: "fr"
-    values:
-      lang: fr
-  - scope:
-      path: "it"
-    values:
-      lang: it
-  - scope:
-      path: "es"
-    values:
-      lang: es
-  - scope:
-      path: "pt"
-    values:
-      lang: pt
-  - scope:
-      path: "nl"
-    values:
-      lang: nl
-  - scope:
-      path: "pt-br"
-    values:
-      lang: pt-br
-  - scope:
-      path: "es-mx"
-    values:
-      lang: es-mx
-  - scope:
-      path: "ja"
-    values:
-      lang: ja
-  - scope:
-      path: "ko"
-    values:
-      lang: ko
   - scope:
       path: ""
       type: apps
@@ -82,6 +42,12 @@ defaults:
       type: journal
     values:
       layout: journal
+
+# GitHub Pages switches jekyll-relative-links on for every site: it looks up each Markdown link in the list of all source
+# files, 30 to 60 s per build here (I-0639). It only rewrites links to source files ([x](other-page.md)); this site links
+# to URLs, and scripts/i18n.py check reports a Markdown link to a source file as an error.
+relative_links:
+  enabled: false
 
 include:
   - .well-known

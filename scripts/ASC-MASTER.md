@@ -38,8 +38,9 @@ territories), `other_iaps` (type, label, prices). Only APPROVED products that ar
 `offered_in_app: false` are exported. `meta.live_app_count` = apps with a live platform.
 
 How the site uses it (Phase 1 of PLAN-master-data-on-site.md):
-- `_includes/app-facts.html` is the single reader. `{% include app-facts.html app=page %}` assigns `f_platforms`,
-  `f_platforms_and`, `f_monthly`/`f_yearly`/`f_weekly`/`f_lifetime`/`f_app_price`, `f_trial`, `f_family`,
+- `_includes/app-facts.html` is the single reader. `{% include app-facts.html app=page %}` assigns `f_platforms`, `f_has_plans`,
+  `f_app_free` and `f_app_price`. With `full=true` (app pages, llms-full.txt, ai-index.json) it also assigns, from
+  `app-facts-full.html`, `f_platforms_and`, `f_monthly`/`f_yearly`/`f_lifetime`, `f_trial`, `f_family`,
   `f_price_value` (standard line or override), and the structured-data numbers `f_schema_price`, `f_schema_high`,
   `f_offers`, `f_currency`. Layouts and includes call it right before use; nothing reads `platforms:` or `price.value` any more (they were removed).
 - `_includes/money.html` formats one price using `_data/locales.yml` (currency symbol, position, decimals,

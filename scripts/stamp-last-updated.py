@@ -80,11 +80,11 @@ def stamp(path, date, only_if_missing=False, dry=False):
     return f"-> {date}"
 
 
-BOOKKEEPING = re.compile(r"^[+-](last_updated|translated_from):")
+BOOKKEEPING = re.compile(r"^[+-](last_updated|translated_from|lang):")
 
 
 def only_bookkeeping(path):
-    """True when the file's uncommitted diff only moves last_updated / translated_from (e.g. after
+    """True when the file's uncommitted diff only moves last_updated / translated_from / lang (e.g. after
     `i18n.py synced`): that is not a content edit, so the page's date must not move."""
     diff = git("diff", "-U0", "HEAD", "--", path)
     lines = [l for l in diff.splitlines() if l[:1] in "+-" and not l.startswith(("+++", "---"))]

@@ -4,7 +4,7 @@
   Usage: {% include app-card.html app=app %}   (app = the master; words come from its page in the current language)
 {% endcomment -%}
 {%- include tx-app.html app=include.app -%}{%- assign ac_tx = tx_app -%}
-{%- assign ac_t = site.data.i18n[page.lang] | default: site.data.i18n.en -%}
+{%- unless t -%}{%- include t.html -%}{%- endunless -%}
 {%- include app-facts.html app=include.app -%}
 {%- include series.html app=include.app -%}
 {%- assign card_plat = f_platforms | join: " · " | replace: "iPadOS", "iPad" | replace: "iOS", "iPhone" | replace: "macOS", "Mac" | replace: "watchOS", "Watch" | replace: "visionOS", "Vision Pro" -%}
@@ -20,21 +20,21 @@
     {%- endif %}
     <span class="meta-row">
       {%- if f_app_free == false and f_app_price != "" -%}
-        <span class="pill pill--price">{{ ac_t.price_one_time }}</span>
+        <span class="pill pill--price">{{ t.price_one_time }}</span>
       {%- elsif f_has_plans -%}
-        <span class="pill pill--price">{{ ac_t.pill_free_pro }}</span>
+        <span class="pill pill--price">{{ t.pill_free_pro }}</span>
       {%- else -%}
-        <span class="pill pill--price">{{ ac_t.price_free }}</span>
+        <span class="pill pill--price">{{ t.price_free }}</span>
       {%- endif -%}
       {%- assign card_rating = include.app.ratings.value | plus: 0 -%}
       {%- if include.app.ratings and include.app.ratings.count >= 3 and card_rating >= site.ratings_min_display -%}
         {%- assign ac_rv = include.app.ratings.value | append: "" | replace: ".", f_str.decimal -%}
-        {%- assign ac_rated = ac_t.pill_rated | replace: "{value}", ac_rv | replace: "{count}", include.app.ratings.count -%}
+        {%- assign ac_rated = t.pill_rated | replace: "{value}", ac_rv | replace: "{count}", include.app.ratings.count -%}
         <span class="pill">{{ ac_rated }}</span>
       {%- endif -%}
       {%- if card_plat != "" %}<span class="pill">{{ card_plat }}</span>{% endif -%}
       {%- include sale.html slug=include.app.slug tx=ac_tx -%}
-      {%- if bf_app %}<span class="pill pill--bf bf">{{ ac_t.bf_chip }}</span>{% endif -%}
+      {%- if bf_app %}<span class="pill pill--bf bf">{{ t.bf_chip }}</span>{% endif -%}
     </span>
   </span>
 </a>

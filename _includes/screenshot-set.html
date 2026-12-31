@@ -1,22 +1,14 @@
 {%- comment -%}
   Which screenshot set an app page shows (TRANSLATION.md 6.8). The master's `screenshots:` list names the files
   for every language. On a translated page, the set in assets/screenshots/<slug>/<lang>/ is used only when it holds
-  every file of that list; otherwise the whole English set. One strip never mixes languages.
+  every file of that list; otherwise the whole English set. One strip never mixes languages. The complete sets are
+  listed in _data/i18n_assets.json (written by `scripts/i18n.py map`, checked by `i18n.py check`).
     app  the master document
   Sets shots_from ("/assets/screenshots/<slug>/") and shots_dir ("" for English, else the localized folder prefix):
   a file's localized path is src | replace: shots_from, shots_dir.
 {%- endcomment -%}
 {%- assign shots_from = "/assets/screenshots/" | append: include.app.slug | append: "/" -%}
 {%- assign shots_dir = "" -%}
-{%- if page.lang and page.lang != "en" -%}
-  {%- assign _sd = shots_from | append: page.lang | append: "/" -%}
-  {%- assign _s_ok = true -%}
-  {%- unless static_paths -%}{%- assign static_paths = site.static_files | map: "path" -%}{%- endunless -%}
-  {%- for _s in include.app.screenshots -%}
-    {%- assign _sp = _s.src | default: _s -%}
-    {%- unless _sp contains shots_from -%}{%- assign _s_ok = false -%}{%- break -%}{%- endunless -%}
-    {%- assign _sp = _sp | replace: shots_from, _sd -%}
-    {%- unless static_paths contains _sp -%}{%- assign _s_ok = false -%}{%- break -%}{%- endunless -%}
-  {%- endfor -%}
-  {%- if _s_ok -%}{%- assign shots_dir = _sd -%}{%- endif -%}
+{%- if page.lang and page.lang != "en" and site.data.i18n_assets.shots[include.app.slug] contains page.lang -%}
+  {%- assign shots_dir = shots_from | append: page.lang | append: "/" -%}
 {%- endif -%}

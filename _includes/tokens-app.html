@@ -1,0 +1,41 @@
+{%- comment -%}
+  Fills the tokens about one app in tk_out. Only tokens.html includes this, when the text has such a token; it reads
+  tk_out, tk_sfx and the f_* facts, and sets tk_out and tk_missing. A price is formatted only when the text uses it.
+{%- endcomment -%}
+{%- assign tk_names = "P_MONTHLY:monthly|P_YEARLY:yearly|P_LIFETIME:lifetime|P_WEEKLY:weekly|P_APP:|TRIAL:|PLATFORMS:" | split: "|" -%}
+{%- for tk_item in tk_names -%}
+  {%- assign tk_pair = tk_item | split: ":" -%}
+  {%- assign tk_name = tk_pair[0] -%}
+  {%- assign tk_tag = "{" | append: tk_name | append: tk_sfx | append: "}" -%}
+  {%- if tk_out contains tk_tag -%}
+    {%- assign tk_v = "" -%}
+    {%- if tk_pair[1] -%}
+      {%- assign tk_plan = tk_pair[1] -%}
+      {%- assign tk_p = f_cat.plans[tk_plan].prices[f_terr] -%}
+      {%- if tk_p -%}{%- capture tk_v -%}{%- include money.html amount=tk_p.amount currency=tk_p.currency -%}{%- endcapture -%}{%- endif -%}
+    {%- elsif tk_name == "P_APP" -%}{%- assign tk_v = f_app_price -%}
+    {%- elsif tk_name == "PLATFORMS" -%}{%- assign tk_v = f_platforms | join: f_ls -%}
+    {%- else -%}
+      {%- assign tk_trial = f_cat.plans.monthly.free_trial | default: f_cat.plans.yearly.free_trial | default: f_cat.plans.weekly.free_trial -%}
+      {%- if tk_trial -%}{%- capture tk_v -%}{%- include trial.html trial=tk_trial -%}{%- endcapture -%}{%- endif -%}
+    {%- endif -%}
+    {%- if tk_v == "" -%}{%- assign tk_missing = true -%}{%- endif -%}
+    {%- assign tk_out = tk_out | replace: tk_tag, tk_v -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- if tk_out contains "{SAVE_YEARLY" or tk_out contains "{YEARLY_MONTHS" or tk_out contains "{LIFETIME_" or tk_out contains "{P_MONTHLY_ANNUAL" or tk_out contains "{P_ZERO" or tk_out contains "{P_IAP_M" -%}{%- include tokens-derived.html -%}{%- endif -%}
+{%- if tk_out contains "{P_IAP:" -%}
+  {%- for tk_o in f_cat.other_iaps -%}
+    {%- assign tk_tag = "{P_IAP:" | append: tk_o.label | append: tk_sfx | append: "}" -%}
+    {%- if tk_out contains tk_tag -%}
+      {%- assign tk_p = tk_o.prices[f_terr] -%}
+      {%- if tk_p -%}
+        {%- capture tk_val -%}{%- include money.html amount=tk_p.amount currency=tk_p.currency -%}{%- endcapture -%}
+        {%- assign tk_out = tk_out | replace: tk_tag, tk_val -%}
+      {%- else -%}{%- assign tk_missing = true -%}{%- endif -%}
+    {%- endif -%}
+  {%- endfor -%}
+  {%- comment %} An in-app purchase the catalog does not list yet (not approved, pre-launch) leaves its token unexpanded:
+    flag it so pricing.html hides that plan card. Only plan prices read tk_missing, and they carry no cross-app tokens. {%- endcomment -%}
+  {%- if tk_sfx == "" and tk_out contains "{P_IAP:" -%}{%- assign tk_missing = true -%}{%- endif -%}
+{%- endif -%}

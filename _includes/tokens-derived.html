@@ -1,0 +1,54 @@
+{%- comment -%}
+  Fills the tokens that are worked out from an app's own prices: {SAVE_YEARLY} {YEARLY_MONTHS} {LIFETIME_MONTHS}
+  {LIFETIME_YEARS} {P_MONTHLY_ANNUAL} {P_ZERO} {P_IAP_MIN} {P_IAP_MAX}. Only tokens-app.html includes this, when the
+  text has one of them.
+{%- endcomment -%}
+{%- comment %} ---- derived figures for savings claims (own prices only; competitor claims stay hand-written) ---- {%- endcomment -%}
+{%- assign f_save_yearly = "" -%}{%- assign f_yearly_months = "" -%}{%- assign f_lifetime_months = "" -%}{%- assign f_lifetime_years = "" -%}{%- assign f_monthly_annual = "" -%}
+{%- if f_cat.plans.monthly.prices[f_terr] -%}
+  {%- assign f_m = f_cat.plans.monthly.prices[f_terr].amount | plus: 0 | times: 1.0 -%}
+  {%- if f_cat.plans.yearly.prices[f_terr] -%}
+    {%- assign f_y = f_cat.plans.yearly.prices[f_terr].amount | plus: 0 | times: 1.0 -%}
+    {%- assign f_save_yearly = f_y | divided_by: f_m | divided_by: 12 | times: 100 | minus: 100 | times: -1 | round -%}
+    {%- assign f_yearly_months = f_y | divided_by: f_m | round -%}
+    {%- assign f_m12 = f_m | times: 12 | round: 2 -%}
+    {%- assign f_m_cur = f_cat.plans.monthly.prices[f_terr].currency -%}
+    {%- capture f_monthly_annual -%}{%- include money.html amount=f_m12 currency=f_m_cur -%}{%- endcapture -%}
+  {%- endif -%}
+  {%- if f_cat.plans.lifetime.prices[f_terr] -%}
+    {%- assign f_l = f_cat.plans.lifetime.prices[f_terr].amount | plus: 0 | times: 1.0 -%}
+    {%- assign f_lifetime_months = f_l | divided_by: f_m | round -%}
+  {%- endif -%}
+{%- endif -%}
+{%- if f_cat.plans.yearly.prices[f_terr] and f_cat.plans.lifetime.prices[f_terr] -%}
+  {%- assign f_y = f_cat.plans.yearly.prices[f_terr].amount | plus: 0 | times: 1.0 -%}
+  {%- assign f_l = f_cat.plans.lifetime.prices[f_terr].amount | plus: 0 | times: 1.0 -%}
+  {%- assign f_lifetime_years = f_l | divided_by: f_y | round -%}
+{%- endif -%}
+
+{%- comment %} ---- zero in the territory's currency, for "free" plan cards ({P_ZERO}) ---- {%- endcomment -%}
+{%- assign f_terr_row = site.data.catalog.meta.territories | where: "code", f_terr | first -%}
+{%- capture f_zero -%}{%- include money.html amount="0" currency=f_terr_row.currency decimals=0 -%}{%- endcapture -%}
+
+{%- comment %} ---- other in-app purchases: cheapest and dearest one-time tier ---- {%- endcomment -%}
+{%- assign f_iap_min = "" -%}{%- assign f_iap_max = "" -%}
+{%- assign f_min_n = 1000000 -%}{%- assign f_max_n = -1 -%}
+{%- for f_o in f_cat.other_iaps -%}
+  {%- assign f_p = f_o.prices[f_terr] -%}
+  {%- if f_o.type == "non_consumable" and f_p -%}
+    {%- assign f_n = f_p.amount | plus: 0 -%}
+    {%- if f_n < f_min_n -%}{%- assign f_min_n = f_n -%}{%- capture f_iap_min -%}{%- include money.html amount=f_p.amount currency=f_p.currency -%}{%- endcapture -%}{%- endif -%}
+    {%- if f_n > f_max_n -%}{%- assign f_max_n = f_n -%}{%- capture f_iap_max -%}{%- include money.html amount=f_p.amount currency=f_p.currency -%}{%- endcapture -%}{%- endif -%}
+  {%- endif -%}
+{%- endfor -%}
+
+{%- assign tk_names = "P_IAP_MIN|P_IAP_MAX|SAVE_YEARLY|YEARLY_MONTHS|LIFETIME_MONTHS|LIFETIME_YEARS|P_MONTHLY_ANNUAL|P_ZERO" | split: "|" -%}
+{%- assign tk_vals = "" | split: "" | push: f_iap_min | push: f_iap_max | push: f_save_yearly | push: f_yearly_months | push: f_lifetime_months | push: f_lifetime_years | push: f_monthly_annual | push: f_zero -%}
+{%- for tk_name in tk_names -%}
+  {%- assign tk_tag = "{" | append: tk_name | append: tk_sfx | append: "}" -%}
+  {%- if tk_out contains tk_tag -%}
+    {%- assign tk_v = tk_vals[forloop.index0] -%}
+    {%- if tk_v == "" or tk_v == nil -%}{%- assign tk_missing = true -%}{%- endif -%}
+    {%- assign tk_out = tk_out | replace: tk_tag, tk_v -%}
+  {%- endif -%}
+{%- endfor -%}

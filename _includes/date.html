@@ -4,13 +4,13 @@
   Patterns and month names come from _data/i18n/<lang>.yml: date_long, date_dmy, months; day_one is how the
   language writes the day number 1 ("1er" in French, "1" elsewhere).
 {%- endcomment -%}
-{%- assign _dt = site.data.i18n[page.lang] | default: site.data.i18n.en -%}
-{%- assign _dp = _dt.date_long -%}
-{%- if include.fmt == "dmy" -%}{%- assign _dp = _dt.date_dmy -%}{%- endif -%}
+{%- comment %} Looked up one by one: assigning the whole language makes Liquid walk all of it (I-0523). {% endcomment -%}
+{%- assign _dl = page.lang | default: "en" -%}{%- unless site.data.i18n[_dl] -%}{%- assign _dl = "en" -%}{%- endunless -%}
+{%- if include.fmt == "dmy" -%}{%- assign _dp = site.data.i18n[_dl].date_dmy -%}{%- else -%}{%- assign _dp = site.data.i18n[_dl].date_long -%}{%- endif -%}
 {%- assign _dm = include.date | date: "%-m" | minus: 1 -%}
 {%- assign _dd = include.date | date: "%-d" -%}
-{%- if _dd == "1" and _dt.day_one -%}{%- assign _dd = _dt.day_one -%}{%- endif -%}
+{%- if _dd == "1" and site.data.i18n[_dl].day_one -%}{%- assign _dd = site.data.i18n[_dl].day_one -%}{%- endif -%}
 {%- assign _dy = include.date | date: "%Y" -%}
-{%- assign _dmn = _dt.months[_dm] -%}
+{%- assign _dmn = site.data.i18n[_dl].months[_dm] -%}
 {%- assign _dout = _dp | replace: "{d}", _dd | replace: "{month}", _dmn | replace: "{Y}", _dy -%}
 {{- _dout -}}

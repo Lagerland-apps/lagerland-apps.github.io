@@ -6,7 +6,7 @@
     text   the string containing tokens
 {%- endcomment -%}
 {%- assign xa_out = include.text -%}
-{%- if xa_out contains "@" -%}
+{%- if xa_out contains "{P_" or xa_out contains "{TRIAL@" or xa_out contains "{PLATFORMS@" or xa_out contains "{SAVE_YEARLY@" or xa_out contains "{YEARLY_MONTHS@" or xa_out contains "{LIFETIME_" -%}
   {%- for xa_app in site.apps -%}
     {%- assign xa_sfx = "@" | append: xa_app.slug -%}
     {%- assign xa_probe = xa_sfx | append: "}" -%}

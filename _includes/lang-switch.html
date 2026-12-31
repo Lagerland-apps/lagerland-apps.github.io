@@ -6,10 +6,20 @@
   The footer has its own full language row (footer.html).
 {%- endcomment -%}
 {%- assign ls_versions = site.data.i18n_map[page.ref] | default: site.data.i18n_map[page.url] -%}
-{%- assign ls_count = 0 -%}
 {%- if ls_versions -%}
-  {%- for _lp in site.data.locales -%}{%- assign _lc = _lp[0] -%}{%- if ls_versions[_lc] and _lp[1].live -%}{%- assign ls_count = ls_count | plus: 1 -%}{%- endif -%}{%- endfor -%}
-{%- endif -%}
+{%- assign ls_count = 0 -%}
+{%- capture ls_items -%}
+        {%- for _lp in site.data.locales -%}{%- assign _lc = _lp[0] -%}
+          {%- assign _lv = ls_versions[_lc] -%}
+          {%- if _lv and _lp[1].live -%}{%- assign ls_count = ls_count | plus: 1 -%}
+            {%- if _lc == page.lang %}
+        <li><span class="lang-switch__item" aria-current="true" lang="{{ _lp[1].html_lang }}">{{ _lp[1].native_name }}</span></li>
+            {%- else %}
+        <li><a class="lang-switch__item" href="{{ _lv }}" hreflang="{{ _lp[1].html_lang }}" lang="{{ _lp[1].html_lang }}">{{ _lp[1].native_name }}</a></li>
+            {%- endif -%}
+          {%- endif -%}
+        {%- endfor -%}
+{%- endcapture -%}
 {%- if ls_count > 1 -%}
   {%- assign ls_here = site.data.locales[page.lang] | default: site.data.locales.en %}
     <details class="lang-switch">
@@ -19,16 +29,8 @@
         <svg class="lang-switch__caret" width="10" height="10" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 3.5l3 3 3-3"/></svg>
       </summary>
       <ul class="lang-switch__menu" aria-label="{{ t.lang_switch_label }}">
-        {%- for _lp in site.data.locales -%}{%- assign _lc = _lp[0] -%}
-          {%- assign _lv = ls_versions[_lc] -%}
-          {%- if _lv and _lp[1].live -%}
-            {%- if _lc == page.lang %}
-        <li><span class="lang-switch__item" aria-current="true" lang="{{ _lp[1].html_lang }}">{{ _lp[1].native_name }}</span></li>
-            {%- else %}
-        <li><a class="lang-switch__item" href="{{ _lv }}" hreflang="{{ _lp[1].html_lang }}" lang="{{ _lp[1].html_lang }}">{{ _lp[1].native_name }}</a></li>
-            {%- endif -%}
-          {%- endif -%}
-        {%- endfor %}
+        {{- ls_items }}
       </ul>
     </details>
+{%- endif -%}
 {%- endif -%}

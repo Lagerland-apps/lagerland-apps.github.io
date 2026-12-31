@@ -1,15 +1,22 @@
 {%- comment -%}
   Single source of platform / price / trial facts for one app, read from _data/catalog.json
   (exported from App Store Connect by scripts/sync-asc-master.mjs). Include it once, then use the f_* variables:
-    {% include app-facts.html app=page %}
+    {% include app-facts.html app=page %}              platforms, "is it paid or has it plans", its upfront price
+    {% include app-facts.html app=m text=page full=true %}   the same plus the price line, trial, Family Sharing and
+                                                       the structured-data numbers (app-facts-full.html)
   Variables assigned here leak into the including template on purpose (Jekyll include scope).
     app        the app document (page, or an item of site.apps): the master, where the facts live
-    text       optional; the page whose words to use for price_lead, price_tier and price_override (a translated
-               app page). Default: app.
+    text       optional, with full: the page whose words to use for price_lead, price_tier and price_override (a
+               translated app page). Default: app.
     territory  optional; default page.territory, then the language's territory, then USA
+    full       true when the caller prints one of the variables listed at the top of app-facts-full.html
+  Always set: f_str (locale strings), f_terr, f_ls and f_ws (joining marks), f_cat (the catalog entry), f_platforms,
+  f_has_plans, f_app_free, f_app_price. Single prices ({P_MONTHLY} ...) are formatted by tokens.html where a text
+  uses them. Keep this file small: every page that shows an app parses it, and Jekyll parses it again on each page
+  (I-0639).
   An app with no catalog entry renders without platforms or price (the audit reports it as an error): run
   scripts/sync-asc-master.mjs once the app exists in App Store Connect.
-  Editorial front matter this include honours (none of it is a number):
+  Editorial front matter honoured here and in app-facts-full.html (none of it is a number):
     price_lead      text before the comma in the standard price line (default "Free")
     price_tier      name of the paid tier (default "Premium")
     price_override  replaces the standard line; may use tokens (see tokens.html)
@@ -19,152 +26,25 @@
                     platforms only, so without this an unreleased page has none. Ignored once the catalog has any.
 {%- endcomment -%}
 {%- assign f_lang = page.lang | default: site.lang | default: "en" -%}
-{%- assign f_str = site.data.locales[f_lang].strings | default: site.data.locales.en.strings -%}
 {%- assign f_terr = include.territory | default: page.territory | default: site.data.locales[f_lang].territory | default: "USA" -%}
-{%- comment %} A card, its text and its stamp all ask for the same app in a row. The key holds everything the facts depend on;
-  when it has not changed, the f_* variables are still right and nothing below runs again (I-0523). {%- endcomment -%}
-{%- assign f_tx = include.text | default: include.app -%}
-{%- capture f_key_new -%}{{ include.app.slug }}|{{ f_terr }}|{{ f_tx.price_override }}|{{ f_tx.price_lead }}|{{ f_tx.price_tier }}{%- endcapture -%}
+{%- comment %} A card, its text and its stamp all ask for the same app in a row: nothing below runs again then (I-0523). {%- endcomment -%}
+{%- capture f_key_new -%}{{ include.app.slug }}|{{ f_terr }}{%- endcapture -%}
 {%- if f_key_new != f_key -%}
 {%- assign f_key = f_key_new -%}
+{%- assign f_str = site.data.locales[f_lang].strings | default: site.data.locales.en.strings -%}
 {%- comment %} Joining marks: ", " and " " unless the language's locales.yml block has punct (Japanese: "、" and nothing). {%- endcomment -%}
 {%- assign f_ls = ", " -%}{%- assign f_ws = " " -%}
 {%- if site.data.locales[f_lang].punct -%}{%- assign f_ls = site.data.locales[f_lang].punct.list -%}{%- assign f_ws = site.data.locales[f_lang].punct.word -%}{%- endif -%}
 {%- assign f_cat = site.data.catalog.apps[include.app.slug] -%}
-{%- assign f_count = site.data.catalog.meta.live_app_count -%}
-
-{%- comment %} ---- platforms ---- {%- endcomment -%}
 {%- assign f_platforms = f_cat.platforms | default: empty -%}
 {%- if f_platforms.size == 0 and include.app.status != "live" and include.app.prelaunch_platforms -%}{%- assign f_platforms = include.app.prelaunch_platforms -%}{%- endif -%}
-{%- comment %} "A", "A and B", "A, B, and C": for running sentences (strings.serial_comma is "," in English, "" in German). {%- endcomment -%}
-{%- assign f_platforms_and = "" -%}
-{%- for f_pl in f_platforms -%}
-  {%- if forloop.first -%}{%- assign f_platforms_and = f_pl -%}
-  {%- elsif forloop.last and forloop.length == 2 -%}{%- assign f_platforms_and = f_platforms_and | append: f_ws | append: f_str.and | append: f_ws | append: f_pl -%}
-  {%- elsif forloop.last -%}{%- assign f_platforms_and = f_platforms_and | append: f_str.serial_comma | append: f_ws | append: f_str.and | append: f_ws | append: f_pl -%}
-  {%- else -%}{%- assign f_platforms_and = f_platforms_and | append: f_ls | append: f_pl -%}
-  {%- endif -%}
-{%- endfor -%}
-
-{%- comment %} ---- plan prices (formatted strings, empty when the plan is not offered) ---- {%- endcomment -%}
-{%- assign f_monthly = "" -%}{%- assign f_yearly = "" -%}{%- assign f_weekly = "" -%}{%- assign f_lifetime = "" -%}{%- assign f_app_price = "" -%}
-{%- assign f_trial = "" -%}{%- assign f_family = false -%}
-{%- assign f_p = f_cat.plans.monthly.prices[f_terr] -%}
-{%- if f_p -%}{%- capture f_monthly -%}{%- include money.html amount=f_p.amount currency=f_p.currency -%}{%- endcapture -%}{%- endif -%}
-{%- assign f_p = f_cat.plans.yearly.prices[f_terr] -%}
-{%- if f_p -%}{%- capture f_yearly -%}{%- include money.html amount=f_p.amount currency=f_p.currency -%}{%- endcapture -%}{%- endif -%}
-{%- assign f_p = f_cat.plans.weekly.prices[f_terr] -%}
-{%- if f_p -%}{%- capture f_weekly -%}{%- include money.html amount=f_p.amount currency=f_p.currency -%}{%- endcapture -%}{%- endif -%}
-{%- assign f_p = f_cat.plans.lifetime.prices[f_terr] -%}
-{%- if f_p -%}{%- capture f_lifetime -%}{%- include money.html amount=f_p.amount currency=f_p.currency -%}{%- endcapture -%}{%- endif -%}
-{%- assign f_trial_src = f_cat.plans.monthly.free_trial | default: f_cat.plans.yearly.free_trial | default: f_cat.plans.weekly.free_trial -%}
-{%- if f_trial_src -%}{%- capture f_trial -%}{%- include trial.html trial=f_trial_src -%}{%- endcapture -%}{%- endif -%}
-{%- for f_pair in f_cat.plans -%}{%- if f_pair[1].family_sharing -%}{%- assign f_family = true -%}{%- endif -%}{%- endfor -%}
 {%- assign f_has_plans = false -%}
-{%- if f_monthly != "" or f_yearly != "" or f_weekly != "" or f_lifetime != "" -%}{%- assign f_has_plans = true -%}{%- endif -%}
-
-{%- comment %} ---- derived figures for savings claims (own prices only; competitor claims stay hand-written) ---- {%- endcomment -%}
-{%- assign f_save_yearly = "" -%}{%- assign f_yearly_months = "" -%}{%- assign f_lifetime_months = "" -%}{%- assign f_lifetime_years = "" -%}{%- assign f_monthly_annual = "" -%}
-{%- if f_monthly != "" -%}
-  {%- assign f_m = f_cat.plans.monthly.prices[f_terr].amount | plus: 0 | times: 1.0 -%}
-  {%- if f_yearly != "" -%}
-    {%- assign f_y = f_cat.plans.yearly.prices[f_terr].amount | plus: 0 | times: 1.0 -%}
-    {%- assign f_save_yearly = f_y | divided_by: f_m | divided_by: 12 | times: 100 | minus: 100 | times: -1 | round -%}
-    {%- assign f_yearly_months = f_y | divided_by: f_m | round -%}
-    {%- assign f_m12 = f_m | times: 12 | round: 2 -%}
-    {%- assign f_m_cur = f_cat.plans.monthly.prices[f_terr].currency -%}
-    {%- capture f_monthly_annual -%}{%- include money.html amount=f_m12 currency=f_m_cur -%}{%- endcapture -%}
-  {%- endif -%}
-  {%- if f_lifetime != "" -%}
-    {%- assign f_l = f_cat.plans.lifetime.prices[f_terr].amount | plus: 0 | times: 1.0 -%}
-    {%- assign f_lifetime_months = f_l | divided_by: f_m | round -%}
-  {%- endif -%}
-{%- endif -%}
-{%- if f_yearly != "" and f_lifetime != "" -%}
-  {%- assign f_y = f_cat.plans.yearly.prices[f_terr].amount | plus: 0 | times: 1.0 -%}
-  {%- assign f_l = f_cat.plans.lifetime.prices[f_terr].amount | plus: 0 | times: 1.0 -%}
-  {%- assign f_lifetime_years = f_l | divided_by: f_y | round -%}
-{%- endif -%}
-
-{%- comment %} ---- zero in the territory's currency, for "free" plan cards ({P_ZERO}) ---- {%- endcomment -%}
-{%- assign f_terr_row = site.data.catalog.meta.territories | where: "code", f_terr | first -%}
-{%- capture f_zero -%}{%- include money.html amount="0" currency=f_terr_row.currency decimals=0 -%}{%- endcapture -%}
-
-{%- comment %} ---- the app's own (upfront) price ---- {%- endcomment -%}
-{%- assign f_app_free = true -%}
+{%- if f_cat.plans.monthly.prices[f_terr] or f_cat.plans.yearly.prices[f_terr] or f_cat.plans.weekly.prices[f_terr] or f_cat.plans.lifetime.prices[f_terr] -%}{%- assign f_has_plans = true -%}{%- endif -%}
+{%- comment %} The app's own (upfront) price. {%- endcomment -%}
+{%- assign f_app_free = true -%}{%- assign f_app_price = "" -%}
 {%- if f_cat.app_price and f_cat.app_price.free == false -%}
   {%- assign f_p = f_cat.app_price.prices[f_terr] -%}
   {%- if f_p -%}{%- assign f_app_free = false -%}{%- capture f_app_price -%}{%- include money.html amount=f_p.amount currency=f_p.currency -%}{%- endcapture -%}{%- endif -%}
 {%- endif -%}
-
-{%- comment %} ---- other in-app purchases: cheapest and dearest one-time tier ---- {%- endcomment -%}
-{%- assign f_iap_min = "" -%}{%- assign f_iap_max = "" -%}
-{%- assign f_min_n = 1000000 -%}{%- assign f_max_n = -1 -%}
-{%- for f_o in f_cat.other_iaps -%}
-  {%- assign f_p = f_o.prices[f_terr] -%}
-  {%- if f_o.type == "non_consumable" and f_p -%}
-    {%- assign f_n = f_p.amount | plus: 0 -%}
-    {%- if f_n < f_min_n -%}{%- assign f_min_n = f_n -%}{%- capture f_iap_min -%}{%- include money.html amount=f_p.amount currency=f_p.currency -%}{%- endcapture -%}{%- endif -%}
-    {%- if f_n > f_max_n -%}{%- assign f_max_n = f_n -%}{%- capture f_iap_max -%}{%- include money.html amount=f_p.amount currency=f_p.currency -%}{%- endcapture -%}{%- endif -%}
-  {%- endif -%}
-{%- endfor -%}
-
-{%- comment %} ---- structured-data numbers (schema.org lowPrice / highPrice / offerCount, unformatted decimals) ---- {%- endcomment -%}
-{%- assign f_low_n = 1000000 -%}{%- assign f_low_s = "0" -%}{%- assign f_high_n = -1 -%}{%- assign f_high_s = "0" -%}
-{%- assign f_offers = 0 -%}
-{%- assign f_currency = "USD" -%}
-{%- for f_pair in f_cat.plans -%}
-  {%- assign f_p = f_pair[1].prices[f_terr] -%}
-  {%- if f_p -%}
-    {%- assign f_offers = f_offers | plus: 1 -%}{%- assign f_currency = f_p.currency -%}{%- assign f_n = f_p.amount | plus: 0 -%}
-    {%- if f_n < f_low_n -%}{%- assign f_low_n = f_n -%}{%- assign f_low_s = f_p.amount -%}{%- endif -%}
-    {%- if f_n > f_high_n -%}{%- assign f_high_n = f_n -%}{%- assign f_high_s = f_p.amount -%}{%- endif -%}
-  {%- endif -%}
-{%- endfor -%}
-{%- for f_o in f_cat.other_iaps -%}
-  {%- assign f_p = f_o.prices[f_terr] -%}
-  {%- if f_p -%}
-    {%- assign f_offers = f_offers | plus: 1 -%}{%- assign f_currency = f_p.currency -%}{%- assign f_n = f_p.amount | plus: 0 -%}
-    {%- if f_o.type == "non_consumable" and f_n < f_low_n -%}{%- assign f_low_n = f_n -%}{%- assign f_low_s = f_p.amount -%}{%- endif -%}
-    {%- if f_n > f_high_n -%}{%- assign f_high_n = f_n -%}{%- assign f_high_s = f_p.amount -%}{%- endif -%}
-  {%- endif -%}
-{%- endfor -%}
-{%- if f_app_free == false -%}
-  {%- assign f_p = f_cat.app_price.prices[f_terr] -%}
-  {%- assign f_currency = f_p.currency -%}{%- assign f_n = f_p.amount | plus: 0 -%}
-  {%- if f_n > f_high_n -%}{%- assign f_high_s = f_p.amount -%}{%- endif -%}
-  {%- assign f_schema_price = f_p.amount -%}{%- assign f_offers = f_offers | plus: 1 -%}
-{%- elsif include.app.free_tier == false -%}
-  {%- assign f_schema_price = f_low_s -%}
-{%- else -%}
-  {%- assign f_schema_price = "0" -%}
 {%- endif -%}
-{%- assign f_schema_high = f_high_s -%}
-{%- if f_cat == nil -%}
-  {%- assign f_schema_price = include.app.schema_price | default: "0" -%}
-  {%- assign f_schema_high = include.app.schema_high_price | default: f_schema_price -%}
-  {%- assign f_offers = include.app.schema_offer_count | default: "2" -%}
-  {%- assign f_currency = include.app.price_currency | default: "USD" -%}
-{%- endif -%}
-
-{%- comment %} ---- the standard price line, or the app's override ---- {%- endcomment -%}
-{%- if f_tx.price_override -%}
-  {%- capture f_price_value -%}{%- include tokens.html text=f_tx.price_override -%}{%- endcapture -%}
-{%- elsif f_cat == nil -%}
-  {%- assign f_price_value = "" -%}
-{%- elsif f_app_free == false -%}
-  {%- capture f_price_value -%}{{ f_app_price }}{{ f_ls }}{{ f_str.one_time_purchase }}{%- endcapture -%}
-{%- elsif f_has_plans -%}
-  {%- assign f_pieces = "" | split: "" -%}
-  {%- if f_monthly != "" -%}{%- capture f_piece -%}{{ f_monthly }}{{ f_str.per_month }}{%- endcapture -%}{%- assign f_pieces = f_pieces | push: f_piece -%}{%- endif -%}
-  {%- if f_yearly != "" -%}{%- capture f_piece -%}{{ f_yearly }}{{ f_str.per_year }}{%- endcapture -%}{%- assign f_pieces = f_pieces | push: f_piece -%}{%- endif -%}
-  {%- if f_lifetime != "" -%}{%- capture f_piece -%}{{ f_lifetime }}{{ f_ws }}{{ f_str.lifetime }}{%- endcapture -%}{%- assign f_pieces = f_pieces | push: f_piece -%}{%- endif -%}
-  {%- if f_pieces.size == 1 -%}{%- assign f_list = f_pieces[0] -%}
-  {%- elsif f_pieces.size == 2 -%}{%- capture f_list -%}{{ f_pieces[0] }}{{ f_ws }}{{ f_str.or }}{{ f_ws }}{{ f_pieces[1] }}{%- endcapture -%}
-  {%- else -%}{%- capture f_list -%}{{ f_pieces[0] }}{{ f_ls }}{{ f_pieces[1] }}{{ f_str.serial_comma }}{{ f_ws }}{{ f_str.or }}{{ f_ws }}{{ f_pieces[2] }}{%- endcapture -%}
-  {%- endif -%}
-  {%- capture f_price_value -%}{{ f_tx.price_lead | default: f_str.free }}{{ f_ls }}{{ f_tx.price_tier | default: f_str.default_tier }}{{ f_ws }}{{ f_str.from }}{{ f_ws }}{{ f_list }}{%- endcapture -%}
-{%- else -%}
-  {%- assign f_price_value = "" -%}
-{%- endif -%}
-{%- endif -%}
+{%- if include.full -%}{%- include app-facts-full.html app=include.app text=include.text -%}{%- endif -%}

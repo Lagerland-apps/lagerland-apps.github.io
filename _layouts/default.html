@@ -4,6 +4,7 @@
   tokens are expanded too; every other page only gets the global ones.
 {%- endcomment -%}
 {%- include t.html -%}
+{%- include sale.html -%}
 {%- capture default_page_html -%}
 <!doctype html>
 <html lang="{{ loc.html_lang }}" dir="{{ loc.dir }}">
@@ -12,7 +13,7 @@
   </head>
   <body>
     <div class="nav-overlay" aria-hidden="true"></div>
-    {% include bf-ribbon.html %}
+    {% if bf_live %}{% include bf-ribbon.html %}{% endif %}
     {% include header.html %}
     <main class="container">
       {{ content }}
@@ -30,7 +31,7 @@
 {%- assign default_page_app = site.data.catalog.apps[page.slug] -%}
 {%- if default_page_app -%}
   {%- assign default_page_master = site.apps | where: "slug", page.slug | first -%}
-  {%- include app-facts.html app=default_page_master text=page -%}
+  {%- include app-facts.html app=default_page_master -%}
   {%- include tokens.html text=default_page_html -%}
 {%- else -%}
   {%- include tokens.html text=default_page_html global_only=true -%}

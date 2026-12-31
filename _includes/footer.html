@@ -20,48 +20,35 @@
         <p class="small"><a href="{% include l.html url="/lagerland-apps/" %}"{% if l_en %} hreflang="en"{% endif %}>{{ t.footer_about_developer }}{% if l_en %} <span class="en-marker">{{ t.english_marker }}</span>{% endif %}</a></p>
       </div>
 
-      {%- assign live_apps = site.apps | where: "status", "live" -%}
-      {%- comment %} ft_app = the app's page in this language, straight from _data/i18n_apps.json: this runs for every app on every
-        page, so no tx-app.html here, and no l.html in the link lists below (I-0523). {% endcomment -%}
+      {%- comment %} The two app columns: "heading key:categories", | between the two headings of a column, ; between columns. An
+        app in a category that is not listed here is in no column. ft_app = the app's page in this language, straight from
+        _data/i18n_apps.json: this runs for every app on every page, so no tx-app.html here, no l.html in the link lists
+        below, and the apps are grouped once instead of filtered per category (I-0523, I-0639). {% endcomment -%}
       {%- assign ft_en = true -%}{%- if page.lang and page.lang != "en" -%}{%- assign ft_en = false -%}{%- endif -%}
-
+      {%- assign ft_by_cat = site.apps | where: "status", "live" | group_by: "category" -%}
+      {%- assign ft_cols = "footer_health_planning:health,fitness,productivity,lifestyle|footer_money:finance;footer_developer_tools:developer-tools,business,graphics|footer_reading_games:education,books,games,utilities" | split: ";" -%}
+      {%- for ft_col in ft_cols -%}
       <div class="footer-col">
-        <h4>{{ t.footer_health_planning }}</h4>
-        {%- assign cats = 'health,fitness,productivity,lifestyle' | split: ',' -%}
-        {%- for cat in cats -%}
-          {%- assign col_apps = live_apps | where: "category", cat -%}
-          {%- for app in col_apps -%}
-            {%- if ft_en -%}{%- assign ft_app = app.url -%}{%- else -%}{%- assign ft_app = site.data.i18n_apps[page.lang][app.slug].url -%}{%- endif -%}
-            {%- if ft_app %}<a href="{{ ft_app }}">{{ app.name }}</a>{% endif -%}
-          {%- endfor -%}
-        {%- endfor -%}
+        {%- assign ft_segs = ft_col | split: "|" -%}
+        {%- for ft_seg in ft_segs -%}
+          {%- assign ft_parts = ft_seg | split: ":" -%}{%- assign ft_key = ft_parts[0] -%}{%- assign cats = ft_parts[1] | split: "," -%}
+          {%- if forloop.first %}
+        <h4>{{ t[ft_key] }}</h4>
+          {%- else -%}
         <br>
-        <h4 style="margin-top:var(--s-4);">{{ t.footer_money }}</h4>
-        {%- assign col_apps = live_apps | where: "category", "finance" -%}
-        {%- for app in col_apps -%}{%- if ft_en -%}{%- assign ft_app = app.url -%}{%- else -%}{%- assign ft_app = site.data.i18n_apps[page.lang][app.slug].url -%}{%- endif -%}{%- if ft_app %}<a href="{{ ft_app }}">{{ app.name }}</a>{% endif -%}{%- endfor -%}
-      </div>
-
-      <div class="footer-col">
-        <h4>{{ t.footer_developer_tools }}</h4>
-        {%- assign cats = 'developer-tools,business,graphics' | split: ',' -%}
-        {%- for cat in cats -%}
-          {%- assign col_apps = live_apps | where: "category", cat -%}
-          {%- for app in col_apps -%}
-            {%- if ft_en -%}{%- assign ft_app = app.url -%}{%- else -%}{%- assign ft_app = site.data.i18n_apps[page.lang][app.slug].url -%}{%- endif -%}
-            {%- if ft_app %}<a href="{{ ft_app }}">{{ app.name }}</a>{% endif -%}
-          {%- endfor -%}
-        {%- endfor -%}
-        <br>
-        <h4 style="margin-top:var(--s-4);">{{ t.footer_reading_games }}</h4>
-        {%- assign cats = 'education,books,games,utilities' | split: ',' -%}
-        {%- for cat in cats -%}
-          {%- assign col_apps = live_apps | where: "category", cat -%}
-          {%- for app in col_apps -%}
-            {%- if ft_en -%}{%- assign ft_app = app.url -%}{%- else -%}{%- assign ft_app = site.data.i18n_apps[page.lang][app.slug].url -%}{%- endif -%}
-            {%- if ft_app %}<a href="{{ ft_app }}">{{ app.name }}</a>{% endif -%}
+        <h4 style="margin-top:var(--s-4);">{{ t[ft_key] }}</h4>
+          {%- endif -%}
+          {%- for cat in cats -%}
+            {%- assign ft_group = ft_by_cat | where: "name", cat | first -%}
+            {%- for app in ft_group.items -%}
+              {%- if ft_en -%}{%- assign ft_app = app.url -%}{%- else -%}{%- assign ft_app = site.data.i18n_apps[page.lang][app.slug].url -%}{%- endif -%}
+              {%- if ft_app %}<a href="{{ ft_app }}">{{ app.name }}</a>{% endif -%}
+            {%- endfor -%}
           {%- endfor -%}
         {%- endfor -%}
       </div>
+
+      {% endfor -%}
 
       <div class="footer-col">
         <h4>{{ t.footer_browse }}</h4>
@@ -90,9 +77,9 @@
     {%- comment %} Language links: every live language, to this page's version in it when there is one, otherwise to
       that language's home. Renders nothing while English is the only live language. {% endcomment -%}
     {%- assign ft_versions = site.data.i18n_map[page.ref] | default: site.data.i18n_map[page.url] -%}
-    {%- assign ft_langs = "" | split: "" -%}
-    {%- for _lp in site.data.locales -%}{%- assign _lc = _lp[0] -%}{%- if _lp[1].live and _lp[0] != "en" -%}{%- assign ft_langs = ft_langs | push: _lp[0] -%}{%- endif -%}{%- endfor -%}
-    {%- if ft_langs.size > 0 %}
+    {%- assign ft_langs = false -%}
+    {%- for _lp in site.data.locales -%}{%- if _lp[1].live and _lp[0] != "en" -%}{%- assign ft_langs = true -%}{%- break -%}{%- endif -%}{%- endfor -%}
+    {%- if ft_langs %}
     <nav class="footer-langs" aria-label="{{ t.lang_switch_label }}">
       {%- for _lp in site.data.locales -%}{%- assign _lc = _lp[0] -%}
         {%- if _lp[1].live -%}

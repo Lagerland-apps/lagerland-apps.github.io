@@ -9,7 +9,7 @@
   exists on the page.
 {%- endcomment -%}
 {%- assign jn_tx = include.tx | default: include.app -%}
-{%- assign jn_t = site.data.i18n[page.lang] | default: site.data.i18n.en -%}
+{%- unless t -%}{%- include t.html -%}{%- endunless -%}
 {%- if include.app.jump_nav -%}
 {%- comment %}
   Ordering follows DOM order on the rendered page.
@@ -25,13 +25,13 @@
 {%- if jn_tx.features %}{%- assign anchors = anchors | push: "features|jump_features" -%}{%- endif -%}
 {%- if jn_tx.faq %}{%- assign anchors = anchors | push: "faq|jump_faq" -%}{%- endif -%}
 {%- if anchors.size > 0 -%}
-<nav class="jump-nav reveal" aria-label="{{ jn_t.jump_aria }}">
-  <span class="jump-nav__label">{{ jn_t.jump_label }}</span>
+<nav class="jump-nav reveal" aria-label="{{ t.jump_aria }}">
+  <span class="jump-nav__label">{{ t.jump_label }}</span>
   <ul class="jump-nav__list">
     {%- for pair in anchors -%}
       {%- assign parts = pair | split: "|" -%}
       {%- assign jn_key = parts[1] -%}
-      <li><a href="#{{ parts[0] }}">{{ jn_t[jn_key] }}</a></li>
+      <li><a href="#{{ parts[0] }}">{{ t[jn_key] }}</a></li>
     {%- endfor -%}
   </ul>
 </nav>

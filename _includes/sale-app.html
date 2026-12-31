@@ -1,0 +1,18 @@
+{%- comment -%}
+  One app's Black Friday prices. Only sale.html includes this, while the sale runs, so that pages built outside the
+  sale don't carry the work (I-0639). Same arguments and variables: see sale.html.
+{%- endcomment -%}
+{%- assign bf_app = bf.apps[include.slug] -%}
+{%- if bf_app -%}
+  {%- assign _bf_lang = page.lang | default: site.lang | default: "en" -%}
+  {%- assign _bf_terr = page.territory | default: site.data.locales[_bf_lang].territory | default: "USA" -%}
+  {%- assign _bf_p = bf_app.prices[_bf_terr] | default: bf_app.prices.USA -%}
+  {%- capture bf_was -%}{%- include money.html amount=_bf_p.regular currency=_bf_p.currency -%}{%- endcapture -%}
+  {%- capture bf_now -%}{%- include money.html amount=_bf_p.sale currency=_bf_p.currency -%}{%- endcapture -%}
+  {%- if include.tx -%}{%- assign _bf_tx = include.tx -%}{%- else -%}
+    {%- assign _bf_master = site.apps | where: "slug", include.slug | first -%}
+    {%- include tx-app.html app=_bf_master -%}{%- assign _bf_tx = tx_app -%}
+  {%- endif -%}
+  {%- assign _bf_pl = _bf_tx.plans[bf_app.plan_index] -%}
+  {%- assign bf_product = _bf_pl.name | default: site.data.i18n[_bf_lang].bf_product_default | default: "Lifetime" -%}
+{%- endif -%}

@@ -20,7 +20,7 @@ last_updated: 2026-11-19
 ---
 {%- include t.html -%}
 {%- assign app = site.apps | where: "slug", "allpaid" | first -%}
-{%- include app-facts.html app=app -%}
+{%- include app-facts.html app=app full=true -%}
 {%- assign ap_devices = f_platforms_and | replace: "iPadOS", "iPad" | replace: "iOS", "iPhone" | replace: "macOS", "Mac" | replace: "watchOS", "Apple Watch" -%}
 
 <script type="application/ld+json">

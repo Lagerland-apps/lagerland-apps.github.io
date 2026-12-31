@@ -81,7 +81,7 @@ GLOBAL_TRIGGERS = (
 )
 
 # Source files that never correspond to a crawlable HTML page.
-SKIP_PREFIXES = ("scripts/", "_site/", ".github/", "assets/", ".well-known/", "_i18n/", ".impeccable/")
+SKIP_PREFIXES = ("scripts/", "_site/", ".github/", "assets/", ".well-known/", "_i18n/", ".impeccable/", "_includes/", "_layouts/", "_data/")
 SKIP_EXACT = {
     "README.md", "CLAUDE.md", "TRANSLATION.md", "PRODUCT.md", "DESIGN.md", "robots.txt", "feed.xml", "humans.txt",
     "llms.txt", "llms-full.txt", "ai-index.json", "ai-sitemap.xml",
@@ -225,6 +225,34 @@ def git_changed_files(base_ref):
     sys.exit(2)
 
 
+BOOKKEEPING_RE = re.compile(r"^[+-](translated_from|lang):")
+
+
+def bookkeeping_only(base_ref):
+    """Files whose whole change since base_ref is a `lang:` or `translated_from:` line. Nothing on the page moved, so
+    they are not submitted (adding `lang:` to 2,800 translated pages in one commit, I-0639). A page whose last_updated
+    moved is always submitted."""
+    try:
+        out = subprocess.run(["git", "-C", str(REPO_ROOT), "diff", "-U0", "--no-color", "--diff-filter=M", base_ref, "HEAD"],
+                             capture_output=True, text=True, errors="replace", check=True).stdout
+    except (subprocess.CalledProcessError, FileNotFoundError, OSError):
+        return set()
+    same, path, only = set(), None, False
+    for line in out.splitlines() + ["diff --git end"]:
+        if line.startswith("diff --git "):
+            if path and only:
+                same.add(path)
+            path, only, body = None, False, False
+        elif not body and line.startswith("+++ b/"):
+            path = line[6:]
+        elif line.startswith("@@"):
+            if not body:
+                body = only = True
+        elif body and line[:1] in ("+", "-") and not BOOKKEEPING_RE.match(line):
+            only = False
+    return same
+
+
 URL_ENTRY_RE = re.compile(r"<url>(.*?)</url>", re.DOTALL)
 LOC_RE = re.compile(r"<loc>\s*([^<\s]+)\s*</loc>")
 LASTMOD_RE = re.compile(r"<lastmod>\s*(\d{4}-\d{2}-\d{2})")
@@ -308,6 +336,10 @@ def dedupe(urls):
 
 def collect_changed_urls(base_ref, verbose):
     files, used_ref = git_changed_files(base_ref)
+    same = bookkeeping_only(used_ref)
+    files = [f for f in files if f not in same]
+    if same:
+        print(f"Skipping {len(same)} file(s) whose only change is a lang or translated_from line.")
     if verbose:
         print(f"Changed files ({len(files)}) since {used_ref}:")
         for f in files:

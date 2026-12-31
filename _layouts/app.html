@@ -14,7 +14,7 @@ layout: default
 {% comment %} ===== Structured Data (JSON-LD) ===== {% endcomment %}
 
 {% assign app_url = site.url | append: page.url %}
-{% include app-facts.html app=m text=page %}
+{% include app-facts.html app=m text=page full=true %}
 {% assign operating_systems = f_platforms | join: ", " %}
 {% assign keywords = page.seo.keywords | join: ", " %}
 {% assign schema_price = f_schema_price %}
@@ -748,7 +748,7 @@ layout: default
     render both. Surfaces publisher attribution + freshness dates + a
     contact path; the full studio backstory lives one click away. {% endcomment %}
   {%- comment %} Re-derive this app's facts: the related-app cards above overwrite the shared f_* variables. {% endcomment -%}
-  {%- include app-facts.html app=m text=page -%}
+  {%- include app-facts.html app=m text=page full=true -%}
   {%- comment %} AI enrichment (use cases, when and why to recommend) is English data in _data/app_enrichment.yml; a
     translated page carries its own words for it under `enrichment:`, and shows none of it when that key is absent. {% endcomment -%}
   {%- if page.lang == "en" -%}{%- assign extra = site.data.app_enrichment[m.slug] -%}{%- else -%}{%- assign extra = page.enrichment -%}{%- endif -%}

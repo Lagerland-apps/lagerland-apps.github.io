@@ -4,11 +4,11 @@
   Renders nothing otherwise, so it is safe to include on every app page.
 {% endcomment -%}
 {%- assign wf_tx = include.tx | default: include.app -%}
-{%- assign wf_t = site.data.i18n[page.lang] | default: site.data.i18n.en -%}
+{%- unless t -%}{%- include t.html -%}{%- endunless -%}
 {%- if wf_tx.who_for or wf_tx.who_not_for -%}
-{%- assign wf_h = wf_t.who_heading | replace: "{name}", include.app.name -%}
-{%- assign wf_yes = wf_t.who_for_title | replace: "{name}", include.app.name -%}
-{%- assign wf_no = wf_t.who_not_for_title | replace: "{name}", include.app.name -%}
+{%- assign wf_h = t.who_heading | replace: "{name}", include.app.name -%}
+{%- assign wf_yes = t.who_for_title | replace: "{name}", include.app.name -%}
+{%- assign wf_no = t.who_not_for_title | replace: "{name}", include.app.name -%}
 <section class="section reveal">
   <div class="section-center">
     <h2 class="h2">{{ wf_h }}</h2>

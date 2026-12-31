@@ -11,39 +11,19 @@
           {LIFETIME_YEARS} {P_MONTHLY_ANNUAL} {P_ZERO}   (P_ZERO = 0 in the territory's currency; SAVE_YEARLY = % saved paying yearly vs 12 x monthly, the
           *_MONTHS/YEARS ones express a price as months of monthly / years of yearly, all from the app's own prices)
   Global tokens: {APP_COUNT} (live apps) and {APP_COUNT_OTHER} (live apps minus one, for "the studio's other N apps").
+  Speed (I-0639): this file only looks whether the text has tokens at all. tokens-app.html fills the common ones, and
+  tokens-derived.html the savings, zero and cheapest/dearest ones. A new token goes into one of those two, and its
+  first letters into the test below and in tokens-xapp.html.
 {%- endcomment -%}
 {%- assign tk_out = include.text -%}
 {%- assign tk_sfx = include.sfx | default: "" -%}
 {%- assign tk_missing = false -%}
-{%- if tk_sfx == "" -%}
+{%- if tk_sfx == "" and tk_out contains "{APP_COUNT" -%}
   {%- assign tk_count = site.data.catalog.meta.live_app_count -%}
   {%- assign tk_other = tk_count | minus: 1 -%}
   {%- assign tk_out = tk_out | replace: "{APP_COUNT_OTHER}", tk_other | replace: "{APP_COUNT}", tk_count -%}
 {%- endif -%}
 {%- if include.global_only != true -%}
-  {%- assign tk_platforms = f_platforms | join: f_ls -%}
-  {%- assign tk_names = "P_MONTHLY|P_YEARLY|P_WEEKLY|P_LIFETIME|P_APP|P_IAP_MIN|P_IAP_MAX|TRIAL|PLATFORMS|SAVE_YEARLY|YEARLY_MONTHS|LIFETIME_MONTHS|LIFETIME_YEARS|P_MONTHLY_ANNUAL|P_ZERO" | split: "|" -%}
-  {%- assign tk_vals = "" | split: "" | push: f_monthly | push: f_yearly | push: f_weekly | push: f_lifetime | push: f_app_price | push: f_iap_min | push: f_iap_max | push: f_trial | push: tk_platforms | push: f_save_yearly | push: f_yearly_months | push: f_lifetime_months | push: f_lifetime_years | push: f_monthly_annual | push: f_zero -%}
-  {%- for tk_name in tk_names -%}
-    {%- assign tk_tag = "{" | append: tk_name | append: tk_sfx | append: "}" -%}
-    {%- if tk_out contains tk_tag -%}
-      {%- assign tk_v = tk_vals[forloop.index0] -%}
-      {%- if tk_v == "" or tk_v == nil -%}{%- assign tk_missing = true -%}{%- endif -%}
-      {%- assign tk_out = tk_out | replace: tk_tag, tk_v -%}
-    {%- endif -%}
-  {%- endfor -%}
-  {%- for tk_o in f_cat.other_iaps -%}
-    {%- assign tk_tag = "{P_IAP:" | append: tk_o.label | append: tk_sfx | append: "}" -%}
-    {%- if tk_out contains tk_tag -%}
-      {%- assign tk_p = tk_o.prices[f_terr] -%}
-      {%- if tk_p -%}
-        {%- capture tk_val -%}{%- include money.html amount=tk_p.amount currency=tk_p.currency -%}{%- endcapture -%}
-        {%- assign tk_out = tk_out | replace: tk_tag, tk_val -%}
-      {%- else -%}{%- assign tk_missing = true -%}{%- endif -%}
-    {%- endif -%}
-  {%- endfor -%}
-  {%- comment %} An in-app purchase the catalog does not list yet (not approved, pre-launch) leaves its token unexpanded:
-    flag it so pricing.html hides that plan card. Only plan prices read tk_missing, and they carry no cross-app tokens. {%- endcomment -%}
-  {%- if tk_sfx == "" and tk_out contains "{P_IAP:" -%}{%- assign tk_missing = true -%}{%- endif -%}
+  {%- if tk_out contains "{P_" or tk_out contains "{TRIAL" or tk_out contains "{PLATFORMS" or tk_out contains "{SAVE_YEARLY" or tk_out contains "{YEARLY_MONTHS" or tk_out contains "{LIFETIME_" -%}{%- include tokens-app.html -%}{%- endif -%}
 {%- endif -%}
 {{- tk_out -}}

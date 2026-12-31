@@ -179,10 +179,26 @@ the rules that keep it fast in anything that runs on every page (`_includes/`, `
 - In a loop over `site.pages` or `site.html_pages`, start with `{% assign p = _p %}` and use `p`. Every `_p.something` on
   the page object itself rebuilds that page's whole front matter. Filter by language once and reuse the list.
 - Never search `site.pages` or `site.static_files` once per page to find one item. Use `_data/i18n_map.json`,
-  `_data/i18n_apps.json`, or the `static_paths` list from `og-image.html`.
-- Keep `defaults:` in `_config.yml` short, above all entries with a `path:`: they are matched on each of those page reads.
+  `_data/i18n_apps.json` or `_data/i18n_assets.json` (which share cards and screenshot sets exist); `scripts/i18n.py map`
+  writes all three.
+- No `path:` scopes in `_config.yml` `defaults:`, ever: each one is matched on every page read. Every file in a language folder
+  carries its own `lang: <code>` line instead (`i18n.py check` errors without it).
   `collection: null` in the first entry is deliberate; without it every include searches the whole list.
 - After a template change, `jekyll build --profile` lists the slowest templates.
+
+Second round, 2026-12-31 with 3,076 pages (I-0639): render work down 55%, output byte-identical. Added rules:
+
+- Jekyll parses every include again on every page that uses it, so the length of a file counts even when little of it runs. Keep
+  what most pages need small and put the rest in a second file behind an `if`: `app-facts.html` / `app-facts-full.html`
+  (`full=true`), `tokens.html` / `tokens-app.html` / `tokens-derived.html`, `sale.html` / `sale-app.html`.
+- `t` and `loc` come from `t.html`. In an include write `{%- unless t -%}{%- include t.html -%}{%- endunless -%}` and use `t.`,
+  never a second copy of the language's strings under another name.
+- Look a name up in a delimited string with `contains` and `split`, not with a loop over all pairs (`alternatives.html`).
+- Liquid can't read brackets inside brackets (`a[b[0]]` is empty, with no error): assign the inner value first.
+- `relative_links` is off in `_config.yml`: GitHub's plugin took 30 to 60 s per build and had nothing to rewrite. In Markdown, link
+  to a page's URL, not to its source file.
+- Seconds on a busy Mac mean little. The tools in `githubcode/tools-translation/build-speed/` count CPU instructions and compare the
+  output with a saved build. A local build doesn't run GitHub's extra plugins; their times are in the Pages run log.
 
 ---
 
