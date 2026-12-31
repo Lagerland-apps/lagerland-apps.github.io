@@ -1,4 +1,5 @@
 ---
+lang: pt-br
 layout: journal
 slug: sofa-passa-na-porta
 permalink: /pt-br/journal/sofa-passa-na-porta/

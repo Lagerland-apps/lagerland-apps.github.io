@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: nurse-shift-hours
 permalink: /ko/journal/nurse-shift-hours/

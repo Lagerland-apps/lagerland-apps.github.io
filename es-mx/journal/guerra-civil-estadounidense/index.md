@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: journal
 slug: guerra-civil-estadounidense
 permalink: /es-mx/journal/guerra-civil-estadounidense/

@@ -1,4 +1,5 @@
 ---
+lang: nl
 layout: app
 slug: appmeta
 ref: /apps/appmeta/

@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: how-to-sleep-on-call
 ref: /journal/how-to-sleep-on-call/

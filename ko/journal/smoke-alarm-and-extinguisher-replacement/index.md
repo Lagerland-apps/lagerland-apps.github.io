@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: smoke-alarm-and-extinguisher-replacement
 permalink: /ko/journal/smoke-alarm-and-extinguisher-replacement/

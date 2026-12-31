@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: youtube-tiktok-instagram-time-limits
 permalink: /ko/journal/youtube-tiktok-instagram-time-limits/

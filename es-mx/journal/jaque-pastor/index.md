@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: journal
 slug: jaque-pastor
 permalink: /es-mx/journal/jaque-pastor/

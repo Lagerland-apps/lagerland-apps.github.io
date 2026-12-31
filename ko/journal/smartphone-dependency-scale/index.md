@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: smartphone-dependency-scale
 permalink: /ko/journal/smartphone-dependency-scale/

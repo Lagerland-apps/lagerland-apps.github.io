@@ -1,4 +1,5 @@
 ---
+lang: nl
 layout: journal
 slug: slaapcyclus
 permalink: /nl/journal/slaapcyclus/

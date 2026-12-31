@@ -1,4 +1,5 @@
 ---
+lang: pt-br
 layout: journal
 slug: nomofobia
 permalink: /pt-br/journal/nomofobia/

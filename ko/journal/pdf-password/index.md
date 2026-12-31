@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: pdf-password
 permalink: /ko/journal/pdf-password/

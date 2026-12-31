@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: journal
 slug: cardio-antes-o-despues-de-pesas
 permalink: /es-mx/journal/cardio-antes-o-despues-de-pesas/

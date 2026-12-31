@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: dopamine-detox
 permalink: /ko/journal/dopamine-detox/

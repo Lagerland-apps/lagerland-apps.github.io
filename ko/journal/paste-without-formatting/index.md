@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: paste-without-formatting
 permalink: /ko/journal/paste-without-formatting/

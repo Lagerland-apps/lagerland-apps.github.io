@@ -1,4 +1,5 @@
 ---
+lang: es
 layout: app
 slug: taskful-day
 ref: /apps/taskful-day/

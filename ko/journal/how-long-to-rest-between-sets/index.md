@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: how-long-to-rest-between-sets
 ref: /journal/how-long-to-rest-between-sets/

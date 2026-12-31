@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: air-conditioner-filter-cleaning
 permalink: /ko/journal/air-conditioner-filter-cleaning/

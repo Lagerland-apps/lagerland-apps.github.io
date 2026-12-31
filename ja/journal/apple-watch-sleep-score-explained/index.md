@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: apple-watch-sleep-score-explained
 permalink: /ja/journal/apple-watch-sleep-score-explained/

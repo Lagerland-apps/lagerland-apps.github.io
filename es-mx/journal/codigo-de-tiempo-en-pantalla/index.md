@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: journal
 slug: codigo-de-tiempo-en-pantalla
 permalink: /es-mx/journal/codigo-de-tiempo-en-pantalla/

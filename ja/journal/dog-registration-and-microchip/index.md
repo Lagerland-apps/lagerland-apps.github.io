@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: dog-registration-and-microchip
 permalink: /ja/journal/dog-registration-and-microchip/

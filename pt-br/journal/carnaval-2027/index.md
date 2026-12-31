@@ -1,4 +1,5 @@
 ---
+lang: pt-br
 layout: journal
 slug: carnaval-2027
 permalink: /pt-br/journal/carnaval-2027/

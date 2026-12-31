@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: phone-before-bed
 permalink: /ja/journal/phone-before-bed/

@@ -1,4 +1,5 @@
 ---
+lang: pt
 layout: journal
 slug: pulgas-e-carracas
 permalink: /pt/journal/pulgas-e-carracas/

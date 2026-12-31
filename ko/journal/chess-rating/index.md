@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: chess-rating
 permalink: /ko/journal/chess-rating/

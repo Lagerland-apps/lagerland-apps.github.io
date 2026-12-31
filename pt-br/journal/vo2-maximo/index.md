@@ -1,4 +1,5 @@
 ---
+lang: pt-br
 layout: journal
 slug: vo2-maximo
 permalink: /pt-br/journal/vo2-maximo/

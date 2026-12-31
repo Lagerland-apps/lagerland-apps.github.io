@@ -1,4 +1,5 @@
 ---
+lang: pt-br
 layout: journal
 slug: pix-automatico
 permalink: /pt-br/journal/pix-automatico/

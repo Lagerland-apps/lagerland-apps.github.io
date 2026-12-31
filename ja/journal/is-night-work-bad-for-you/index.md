@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: is-night-work-bad-for-you
 permalink: /ja/journal/is-night-work-bad-for-you/

@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: journal
 slug: cuanto-pesa-un-video-de-un-minuto
 permalink: /es-mx/journal/cuanto-pesa-un-video-de-un-minuto/

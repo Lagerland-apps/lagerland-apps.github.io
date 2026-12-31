@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: how-to-solve-tsume-shogi
 permalink: /ja/journal/how-to-solve-tsume-shogi/

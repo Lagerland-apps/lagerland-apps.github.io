@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: journal
 slug: cuanto-dura-el-efecto-de-la-cafeina
 permalink: /es-mx/journal/cuanto-dura-el-efecto-de-la-cafeina/

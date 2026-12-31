@@ -1,4 +1,5 @@
 ---
+lang: nl
 layout: journal
 slug: watch-web-video-one-handed-iphone
 ref: /journal/watch-web-video-one-handed-iphone/

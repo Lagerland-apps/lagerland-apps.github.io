@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: deep-sleep
 permalink: /ko/journal/deep-sleep/

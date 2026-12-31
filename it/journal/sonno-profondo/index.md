@@ -1,4 +1,5 @@
 ---
+lang: it
 layout: journal
 slug: sonno-profondo
 permalink: /it/journal/sonno-profondo/

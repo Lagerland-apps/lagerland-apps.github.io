@@ -1,4 +1,5 @@
 ---
+lang: pt-br
 layout: journal
 slug: converter-heic-para-jpg
 permalink: /pt-br/journal/converter-heic-para-jpg/

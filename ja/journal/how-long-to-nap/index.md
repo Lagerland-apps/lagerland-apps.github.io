@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: how-long-to-nap
 permalink: /ja/journal/how-long-to-nap/

@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: compress-pdf
 permalink: /ja/journal/compress-pdf/

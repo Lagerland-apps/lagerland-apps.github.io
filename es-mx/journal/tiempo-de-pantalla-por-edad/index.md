@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: journal
 slug: tiempo-de-pantalla-por-edad
 permalink: /es-mx/journal/tiempo-de-pantalla-por-edad/

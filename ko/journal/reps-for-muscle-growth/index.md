@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: reps-for-muscle-growth
 permalink: /ko/journal/reps-for-muscle-growth/

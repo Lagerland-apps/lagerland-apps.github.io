@@ -1,4 +1,5 @@
 ---
+lang: it
 layout: journal
 slug: comprimere-video-whatsapp
 permalink: /it/journal/comprimere-video-whatsapp/

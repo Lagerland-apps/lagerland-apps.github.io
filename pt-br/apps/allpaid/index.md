@@ -1,4 +1,5 @@
 ---
+lang: pt-br
 layout: app
 slug: allpaid
 ref: /apps/allpaid/

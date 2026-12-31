@@ -1,4 +1,5 @@
 ---
+lang: nl
 layout: journal
 slug: foto-verkleinen-iphone
 permalink: /nl/journal/foto-verkleinen-iphone/

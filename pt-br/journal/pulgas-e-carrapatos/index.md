@@ -1,4 +1,5 @@
 ---
+lang: pt-br
 layout: journal
 slug: pulgas-e-carrapatos
 permalink: /pt-br/journal/pulgas-e-carrapatos/

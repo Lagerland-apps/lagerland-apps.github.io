@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: journal
 slug: unir-pdf-iphone-y-mac
 permalink: /es-mx/journal/unir-pdf-iphone-y-mac/

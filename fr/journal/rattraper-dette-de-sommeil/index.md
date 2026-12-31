@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: journal
 slug: rattraper-dette-de-sommeil
 permalink: /fr/journal/rattraper-dette-de-sommeil/

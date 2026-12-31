@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: vo2-max-by-age
 permalink: /ko/journal/vo2-max-by-age/

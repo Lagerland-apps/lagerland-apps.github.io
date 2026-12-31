@@ -1,4 +1,5 @@
 ---
+lang: it
 layout: journal
 slug: 10000-passi-quanti-km
 permalink: /it/journal/10000-passi-quanti-km/

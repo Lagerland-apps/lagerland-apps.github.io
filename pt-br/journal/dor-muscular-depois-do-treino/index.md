@@ -1,4 +1,5 @@
 ---
+lang: pt-br
 layout: journal
 slug: dor-muscular-depois-do-treino
 permalink: /pt-br/journal/dor-muscular-depois-do-treino/

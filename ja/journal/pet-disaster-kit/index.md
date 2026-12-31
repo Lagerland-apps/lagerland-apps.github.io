@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: pet-disaster-kit
 permalink: /ja/journal/pet-disaster-kit/

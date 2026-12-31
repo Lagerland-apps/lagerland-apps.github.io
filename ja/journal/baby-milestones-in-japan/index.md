@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: baby-milestones-in-japan
 permalink: /ja/journal/baby-milestones-in-japan/

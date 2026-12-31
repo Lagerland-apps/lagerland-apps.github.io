@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: how-often-to-work-out
 permalink: /ja/journal/how-often-to-work-out/

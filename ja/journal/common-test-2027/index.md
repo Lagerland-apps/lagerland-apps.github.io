@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: common-test-2027
 permalink: /ja/journal/common-test-2027/

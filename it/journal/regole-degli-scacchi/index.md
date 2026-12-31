@@ -1,4 +1,5 @@
 ---
+lang: it
 layout: journal
 slug: regole-degli-scacchi
 permalink: /it/journal/regole-degli-scacchi/

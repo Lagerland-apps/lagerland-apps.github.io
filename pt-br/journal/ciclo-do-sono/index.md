@@ -1,4 +1,5 @@
 ---
+lang: pt-br
 layout: journal
 slug: ciclo-do-sono
 permalink: /pt-br/journal/ciclo-do-sono/

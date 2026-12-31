@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: journal
 slug: apple-watch-hrv-without-a-baseline
 ref: /journal/apple-watch-hrv-without-a-baseline/

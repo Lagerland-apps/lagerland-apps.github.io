@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: ticks-on-dogs
 permalink: /ko/journal/ticks-on-dogs/

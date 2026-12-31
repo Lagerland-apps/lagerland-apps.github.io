@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: shogi-rules
 permalink: /ja/journal/shogi-rules/

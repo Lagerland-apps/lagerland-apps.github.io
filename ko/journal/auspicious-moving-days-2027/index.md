@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: auspicious-moving-days-2027
 permalink: /ko/journal/auspicious-moving-days-2027/

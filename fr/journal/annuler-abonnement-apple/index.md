@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: journal
 slug: annuler-abonnement-apple
 permalink: /fr/journal/annuler-abonnement-apple/

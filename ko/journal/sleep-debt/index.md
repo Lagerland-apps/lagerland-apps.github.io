@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: sleep-debt
 permalink: /ko/journal/sleep-debt/

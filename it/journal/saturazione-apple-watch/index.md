@@ -1,4 +1,5 @@
 ---
+lang: it
 layout: journal
 slug: saturazione-apple-watch
 permalink: /it/journal/saturazione-apple-watch/

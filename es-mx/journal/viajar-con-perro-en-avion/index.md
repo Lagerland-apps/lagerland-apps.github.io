@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: journal
 slug: viajar-con-perro-en-avion
 permalink: /es-mx/journal/viajar-con-perro-en-avion/

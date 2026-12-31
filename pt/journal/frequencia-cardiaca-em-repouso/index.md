@@ -1,4 +1,5 @@
 ---
+lang: pt
 layout: journal
 slug: frequencia-cardiaca-em-repouso
 permalink: /pt/journal/frequencia-cardiaca-em-repouso/

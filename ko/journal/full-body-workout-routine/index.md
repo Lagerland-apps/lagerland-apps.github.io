@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: full-body-workout-routine
 permalink: /ko/journal/full-body-workout-routine/

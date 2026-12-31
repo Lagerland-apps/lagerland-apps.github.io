@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: split-pdf
 permalink: /ko/journal/split-pdf/

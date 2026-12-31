@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: extract-audio-from-video
 permalink: /ko/journal/extract-audio-from-video/

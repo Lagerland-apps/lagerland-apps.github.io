@@ -1,4 +1,5 @@
 ---
+lang: pt-br
 layout: journal
 slug: passaporte-pet
 permalink: /pt-br/journal/passaporte-pet/

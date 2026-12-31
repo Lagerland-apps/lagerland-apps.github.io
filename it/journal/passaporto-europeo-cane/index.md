@@ -1,4 +1,5 @@
 ---
+lang: it
 layout: journal
 slug: passaporto-europeo-cane
 permalink: /it/journal/passaporto-europeo-cane/

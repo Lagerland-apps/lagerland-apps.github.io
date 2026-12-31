@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: sofa-delivery-measurements
 permalink: /ja/journal/sofa-delivery-measurements/

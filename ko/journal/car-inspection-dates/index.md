@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: car-inspection-dates
 permalink: /ko/journal/car-inspection-dates/

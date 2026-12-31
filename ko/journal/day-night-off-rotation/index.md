@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: day-night-off-rotation
 permalink: /ko/journal/day-night-off-rotation/

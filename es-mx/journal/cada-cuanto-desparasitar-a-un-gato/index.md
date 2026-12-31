@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: journal
 slug: cada-cuanto-desparasitar-a-un-gato
 permalink: /es-mx/journal/cada-cuanto-desparasitar-a-un-gato/

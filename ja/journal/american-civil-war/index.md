@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: american-civil-war
 permalink: /ja/journal/american-civil-war/

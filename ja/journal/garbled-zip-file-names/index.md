@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: garbled-zip-file-names
 permalink: /ja/journal/garbled-zip-file-names/

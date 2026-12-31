@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: universal-clipboard
 permalink: /ja/journal/universal-clipboard/

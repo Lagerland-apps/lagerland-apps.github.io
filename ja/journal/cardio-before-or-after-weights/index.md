@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: cardio-before-or-after-weights
 permalink: /ja/journal/cardio-before-or-after-weights/

@@ -1,4 +1,5 @@
 ---
+lang: de
 layout: journal
 slug: your-apple-health-data-doesnt-mean-what-you-think
 ref: /journal/your-apple-health-data-doesnt-mean-what-you-think/

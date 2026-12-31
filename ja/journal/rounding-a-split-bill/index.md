@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: rounding-a-split-bill
 permalink: /ja/journal/rounding-a-split-bill/

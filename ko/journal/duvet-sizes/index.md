@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: duvet-sizes
 permalink: /ko/journal/duvet-sizes/

@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: training-with-sore-muscles
 permalink: /ja/journal/training-with-sore-muscles/

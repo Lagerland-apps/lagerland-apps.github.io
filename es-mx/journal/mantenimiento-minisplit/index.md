@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: journal
 slug: mantenimiento-minisplit
 permalink: /es-mx/journal/mantenimiento-minisplit/

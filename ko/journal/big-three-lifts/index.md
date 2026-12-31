@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: big-three-lifts
 permalink: /ko/journal/big-three-lifts/

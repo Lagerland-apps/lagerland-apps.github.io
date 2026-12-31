@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: journal
 slug: reducir-peso-de-imagen
 permalink: /es-mx/journal/reducir-peso-de-imagen/

@@ -1,4 +1,5 @@
 ---
+lang: it
 layout: journal
 slug: festivita-2027
 permalink: /it/journal/festivita-2027/

@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: bathroom-toilet-and-drain-cleaning
 permalink: /ja/journal/bathroom-toilet-and-drain-cleaning/

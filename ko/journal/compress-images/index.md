@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: compress-images
 permalink: /ko/journal/compress-images/

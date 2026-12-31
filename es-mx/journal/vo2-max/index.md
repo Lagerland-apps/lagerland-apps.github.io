@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: journal
 slug: vo2-max
 permalink: /es-mx/journal/vo2-max/

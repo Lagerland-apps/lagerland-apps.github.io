@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: suneung-2028
 permalink: /ko/journal/suneung-2028/

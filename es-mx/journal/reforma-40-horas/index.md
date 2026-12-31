@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: journal
 slug: reforma-40-horas
 permalink: /es-mx/journal/reforma-40-horas/

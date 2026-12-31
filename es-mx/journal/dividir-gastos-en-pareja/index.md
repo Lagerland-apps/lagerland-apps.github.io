@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: journal
 slug: dividir-gastos-en-pareja
 permalink: /es-mx/journal/dividir-gastos-en-pareja/

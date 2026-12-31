@@ -1,4 +1,5 @@
 ---
+lang: it
 layout: journal
 slug: how-plan-mode-builds-a-checklist
 ref: /journal/how-plan-mode-builds-a-checklist/

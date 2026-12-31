@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: direct-debit-on-weekends
 permalink: /ko/journal/direct-debit-on-weekends/

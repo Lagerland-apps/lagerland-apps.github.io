@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: journal
 slug: engine-depth-at-club-level-tune-down
 ref: /journal/engine-depth-at-club-level-tune-down/

@@ -1,4 +1,5 @@
 ---
+lang: pt-br
 layout: journal
 slug: converter-mov-para-mp4
 permalink: /pt-br/journal/converter-mov-para-mp4/

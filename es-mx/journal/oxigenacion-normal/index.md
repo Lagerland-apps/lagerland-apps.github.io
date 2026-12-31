@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: journal
 slug: oxigenacion-normal
 permalink: /es-mx/journal/oxigenacion-normal/

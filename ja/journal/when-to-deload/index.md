@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: when-to-deload
 ref: /journal/when-to-deload/

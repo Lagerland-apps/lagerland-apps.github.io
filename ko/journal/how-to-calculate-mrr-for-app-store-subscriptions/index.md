@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: how-to-calculate-mrr-for-app-store-subscriptions
 ref: /journal/how-to-calculate-mrr-for-app-store-subscriptions/

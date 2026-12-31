@@ -1,4 +1,5 @@
 ---
+lang: pt
 layout: journal
 slug: vo2-max
 permalink: /pt/journal/vo2-max/

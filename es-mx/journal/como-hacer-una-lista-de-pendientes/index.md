@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: journal
 slug: como-hacer-una-lista-de-pendientes
 permalink: /es-mx/journal/como-hacer-una-lista-de-pendientes/

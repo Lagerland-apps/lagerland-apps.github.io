@@ -1,4 +1,5 @@
 ---
+lang: it
 layout: journal
 slug: convertire-mov-in-mp4
 permalink: /it/journal/convertire-mov-in-mp4/

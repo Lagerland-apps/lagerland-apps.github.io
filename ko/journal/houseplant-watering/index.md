@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: houseplant-watering
 permalink: /ko/journal/houseplant-watering/

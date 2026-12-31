@@ -1,4 +1,5 @@
 ---
+lang: pt-br
 layout: journal
 slug: zonas-de-frequencia-cardiaca
 permalink: /pt-br/journal/zonas-de-frequencia-cardiaca/

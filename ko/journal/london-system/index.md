@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: london-system
 permalink: /ko/journal/london-system/

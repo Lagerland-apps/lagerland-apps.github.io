@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: journal
 slug: rutina-full-body
 permalink: /es-mx/journal/rutina-full-body/

@@ -1,4 +1,5 @@
 ---
+lang: pt
 layout: journal
 slug: cafeina-quanto-tempo-dura
 permalink: /pt/journal/cafeina-quanto-tempo-dura/

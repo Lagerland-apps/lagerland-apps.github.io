@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: journal
 slug: puppy-and-kitten-vaccination-schedule
 ref: /journal/puppy-and-kitten-vaccination-schedule/

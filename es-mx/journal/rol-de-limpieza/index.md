@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: journal
 slug: rol-de-limpieza
 permalink: /es-mx/journal/rol-de-limpieza/

@@ -1,4 +1,5 @@
 ---
+lang: pt
 layout: app
 slug: shogiful
 ref: /apps/shogiful/

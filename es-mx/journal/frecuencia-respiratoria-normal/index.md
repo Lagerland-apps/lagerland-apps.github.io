@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: journal
 slug: frecuencia-respiratoria-normal
 permalink: /es-mx/journal/frecuencia-respiratoria-normal/

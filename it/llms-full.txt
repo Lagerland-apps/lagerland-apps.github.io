@@ -1,4 +1,5 @@
 ---
+lang: it
 permalink: /it/llms-full.txt
 layout: none
 ---

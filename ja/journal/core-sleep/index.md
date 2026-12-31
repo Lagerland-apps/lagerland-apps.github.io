@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: core-sleep
 permalink: /ja/journal/core-sleep/

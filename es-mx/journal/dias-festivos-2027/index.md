@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: journal
 slug: dias-festivos-2027
 permalink: /es-mx/journal/dias-festivos-2027/

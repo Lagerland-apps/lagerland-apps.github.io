@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: how-to-stop-procrastinating
 permalink: /ko/journal/how-to-stop-procrastinating/

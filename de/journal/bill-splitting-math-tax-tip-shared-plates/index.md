@@ -1,4 +1,5 @@
 ---
+lang: de
 layout: journal
 slug: bill-splitting-math-tax-tip-shared-plates
 ref: /journal/bill-splitting-math-tax-tip-shared-plates/

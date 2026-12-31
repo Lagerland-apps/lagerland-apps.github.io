@@ -1,4 +1,5 @@
 ---
+lang: es
 layout: journal
 slug: cuantas-series-por-musculo
 permalink: /es/journal/cuantas-series-por-musculo/

@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: journal
 slug: ouvrir-fichier-rar-mac-iphone
 permalink: /fr/journal/ouvrir-fichier-rar-mac-iphone/

@@ -1,4 +1,5 @@
 ---
+lang: pt-br
 layout: journal
 slug: boleto-vencido
 permalink: /pt-br/journal/boleto-vencido/

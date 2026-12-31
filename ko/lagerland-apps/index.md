@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: default
 ref: /lagerland-apps/
 permalink: /ko/lagerland-apps/

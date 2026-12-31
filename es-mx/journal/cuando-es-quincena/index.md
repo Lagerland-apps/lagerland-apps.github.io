@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: journal
 slug: cuando-es-quincena
 permalink: /es-mx/journal/cuando-es-quincena/

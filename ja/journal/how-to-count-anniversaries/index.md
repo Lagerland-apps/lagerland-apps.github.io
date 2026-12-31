@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: how-to-count-anniversaries
 permalink: /ja/journal/how-to-count-anniversaries/

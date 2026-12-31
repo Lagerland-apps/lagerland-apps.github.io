@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: how-long-to-nap
 permalink: /ko/journal/how-long-to-nap/

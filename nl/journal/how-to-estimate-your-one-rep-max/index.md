@@ -1,4 +1,5 @@
 ---
+lang: nl
 layout: journal
 slug: how-to-estimate-your-one-rep-max
 ref: /journal/how-to-estimate-your-one-rep-max/

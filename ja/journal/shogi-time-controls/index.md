@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: shogi-time-controls
 permalink: /ja/journal/shogi-time-controls/

@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: reading-a-shogi-engine-evaluation
 ref: /journal/reading-a-shogi-engine-evaluation/

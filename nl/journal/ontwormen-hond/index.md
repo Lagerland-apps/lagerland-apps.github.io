@@ -1,4 +1,5 @@
 ---
+lang: nl
 layout: journal
 slug: ontwormen-hond
 permalink: /nl/journal/ontwormen-hond/

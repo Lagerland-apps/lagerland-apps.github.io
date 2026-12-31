@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: air-conditioner-filter-cleaning
 permalink: /ja/journal/air-conditioner-filter-cleaning/

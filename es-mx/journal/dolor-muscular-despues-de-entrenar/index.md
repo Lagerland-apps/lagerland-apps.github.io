@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: journal
 slug: dolor-muscular-despues-de-entrenar
 permalink: /es-mx/journal/dolor-muscular-despues-de-entrenar/

@@ -1,4 +1,5 @@
 ---
+lang: pt-br
 layout: journal
 slug: regras-do-xadrez
 permalink: /pt-br/journal/regras-do-xadrez/

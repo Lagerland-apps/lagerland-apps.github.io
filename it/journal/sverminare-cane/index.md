@@ -1,4 +1,5 @@
 ---
+lang: it
 layout: journal
 slug: sverminare-cane
 permalink: /it/journal/sverminare-cane/

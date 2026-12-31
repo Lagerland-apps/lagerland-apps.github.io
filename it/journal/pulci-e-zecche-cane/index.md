@@ -1,4 +1,5 @@
 ---
+lang: it
 layout: journal
 slug: pulci-e-zecche-cane
 permalink: /it/journal/pulci-e-zecche-cane/

@@ -1,4 +1,5 @@
 ---
+lang: ko
 permalink: /ko/llms.txt
 layout: none
 ---

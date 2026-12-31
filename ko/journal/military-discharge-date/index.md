@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: military-discharge-date
 permalink: /ko/journal/military-discharge-date/

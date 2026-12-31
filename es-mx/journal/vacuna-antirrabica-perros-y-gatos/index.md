@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: journal
 slug: vacuna-antirrabica-perros-y-gatos
 permalink: /es-mx/journal/vacuna-antirrabica-perros-y-gatos/

@@ -1,4 +1,5 @@
 ---
+lang: de
 layout: journal
 slug: wurmkur-hund-wie-oft
 local_only: true

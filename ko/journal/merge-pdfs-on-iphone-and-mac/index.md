@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: merge-pdfs-on-iphone-and-mac
 permalink: /ko/journal/merge-pdfs-on-iphone-and-mac/

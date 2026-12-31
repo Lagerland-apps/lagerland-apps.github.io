@@ -1,4 +1,5 @@
 ---
+lang: pt-br
 layout: journal
 slug: leishmaniose-canina
 permalink: /pt-br/journal/leishmaniose-canina/

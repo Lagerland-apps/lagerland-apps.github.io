@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: journal
 slug: echauffement-musculation
 permalink: /fr/journal/echauffement-musculation/

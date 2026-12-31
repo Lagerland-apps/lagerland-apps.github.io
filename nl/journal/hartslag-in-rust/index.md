@@ -1,4 +1,5 @@
 ---
+lang: nl
 layout: journal
 slug: hartslag-in-rust
 permalink: /nl/journal/hartslag-in-rust/

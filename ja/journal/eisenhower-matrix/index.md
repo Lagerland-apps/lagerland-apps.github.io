@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: eisenhower-matrix
 permalink: /ja/journal/eisenhower-matrix/

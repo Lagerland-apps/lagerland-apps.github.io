@@ -1,4 +1,5 @@
 ---
+lang: pt-br
 layout: journal
 slug: vermifugo-para-cachorro
 permalink: /pt-br/journal/vermifugo-para-cachorro/

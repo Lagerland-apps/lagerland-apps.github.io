@@ -1,4 +1,5 @@
 ---
+lang: pt
 layout: journal
 slug: how-many-steps-a-day-to-aim-for
 ref: /journal/how-many-steps-a-day-to-aim-for/

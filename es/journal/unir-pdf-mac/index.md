@@ -1,4 +1,5 @@
 ---
+lang: es
 layout: journal
 slug: unir-pdf-mac
 permalink: /es/journal/unir-pdf-mac/

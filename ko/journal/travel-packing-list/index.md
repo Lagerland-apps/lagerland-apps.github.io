@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: travel-packing-list
 permalink: /ko/journal/travel-packing-list/

@@ -1,4 +1,5 @@
 ---
+lang: nl
 layout: app
 slug: wanderwiki
 ref: /apps/wanderwiki/

@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: journal
 slug: calendario-escolar-2026-2027
 permalink: /es-mx/journal/calendario-escolar-2026-2027/

@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: journal
 slug: aperturas-de-ajedrez
 permalink: /es-mx/journal/aperturas-de-ajedrez/

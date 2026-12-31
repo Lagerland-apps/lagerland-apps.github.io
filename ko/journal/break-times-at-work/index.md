@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: break-times-at-work
 permalink: /ko/journal/break-times-at-work/

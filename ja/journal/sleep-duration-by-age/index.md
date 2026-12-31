@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: sleep-duration-by-age
 permalink: /ja/journal/sleep-duration-by-age/

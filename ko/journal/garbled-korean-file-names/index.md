@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: garbled-korean-file-names
 permalink: /ko/journal/garbled-korean-file-names/

@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: fixed-costs-list
 permalink: /ko/journal/fixed-costs-list/

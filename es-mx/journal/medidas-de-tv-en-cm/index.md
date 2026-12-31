@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: journal
 slug: medidas-de-tv-en-cm
 permalink: /es-mx/journal/medidas-de-tv-en-cm/

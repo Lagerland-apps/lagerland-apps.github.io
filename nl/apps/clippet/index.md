@@ -1,4 +1,5 @@
 ---
+lang: nl
 layout: app
 slug: clippet
 ref: /apps/clippet/

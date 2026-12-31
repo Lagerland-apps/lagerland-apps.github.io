@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: engine-oil-change-interval
 permalink: /ko/journal/engine-oil-change-interval/

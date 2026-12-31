@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: how-to-make-a-to-do-list
 permalink: /ko/journal/how-to-make-a-to-do-list/

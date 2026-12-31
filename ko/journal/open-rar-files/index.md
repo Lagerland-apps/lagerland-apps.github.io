@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: open-rar-files
 permalink: /ko/journal/open-rar-files/

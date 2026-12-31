@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: short-videos-and-the-brain
 permalink: /ja/journal/short-videos-and-the-brain/

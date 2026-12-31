@@ -1,4 +1,5 @@
 ---
+lang: nl
 layout: journal
 slug: hrv-verbeteren
 permalink: /nl/journal/hrv-verbeteren/

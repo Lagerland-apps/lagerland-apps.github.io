@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: journal
 slug: cada-cuanto-llega-el-recibo-de-luz
 permalink: /es-mx/journal/cada-cuanto-llega-el-recibo-de-luz/

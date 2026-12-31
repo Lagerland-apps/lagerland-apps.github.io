@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: journal
 slug: dias-inhabiles-bancarios-2027
 permalink: /es-mx/journal/dias-inhabiles-bancarios-2027/

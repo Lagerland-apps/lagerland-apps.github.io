@@ -1,4 +1,5 @@
 ---
+lang: es
 layout: journal
 slug: cuantos-dias-faltan-para-navidad
 permalink: /es/journal/cuantos-dias-faltan-para-navidad/

@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: iphone-text-replacement
 permalink: /ko/journal/iphone-text-replacement/

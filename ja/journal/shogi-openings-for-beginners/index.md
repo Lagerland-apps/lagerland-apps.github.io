@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: shogi-openings-for-beginners
 ref: /journal/shogi-openings-for-beginners/

@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: journal
 slug: semana-santa-2027
 permalink: /es-mx/journal/semana-santa-2027/

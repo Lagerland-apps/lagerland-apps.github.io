@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: 10000-steps-distance-and-time
 permalink: /ko/journal/10000-steps-distance-and-time/

@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: app
 slug: gymlogger-x
 ref: /apps/gymlogger-x/

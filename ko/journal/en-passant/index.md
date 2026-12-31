@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: en-passant
 permalink: /ko/journal/en-passant/

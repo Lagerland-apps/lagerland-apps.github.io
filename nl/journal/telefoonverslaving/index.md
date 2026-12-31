@@ -1,4 +1,5 @@
 ---
+lang: nl
 layout: journal
 slug: telefoonverslaving
 permalink: /nl/journal/telefoonverslaving/

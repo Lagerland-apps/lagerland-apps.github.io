@@ -1,4 +1,5 @@
 ---
+lang: pt-br
 layout: journal
 slug: turno-de-revezamento
 permalink: /pt-br/journal/turno-de-revezamento/

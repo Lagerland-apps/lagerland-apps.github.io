@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: app
 slug: appmeta-pulse
 ref: /apps/appmeta-pulse/

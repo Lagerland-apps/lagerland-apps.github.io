@@ -1,4 +1,5 @@
 ---
+lang: it
 layout: journal
 slug: conto-alla-rovescia-natale
 permalink: /it/journal/conto-alla-rovescia-natale/

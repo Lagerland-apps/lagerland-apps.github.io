@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: wedding-anniversary-names
 permalink: /ko/journal/wedding-anniversary-names/

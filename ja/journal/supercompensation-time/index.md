@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: supercompensation-time
 permalink: /ja/journal/supercompensation-time/

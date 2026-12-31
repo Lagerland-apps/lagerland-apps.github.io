@@ -1,4 +1,5 @@
 ---
+lang: nl
 layout: journal
 slug: left-handed-iphone-settings
 ref: /journal/left-handed-iphone-settings/

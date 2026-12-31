@@ -1,4 +1,5 @@
 ---
+lang: pt-br
 layout: journal
 slug: open-finance-e-seguro
 permalink: /pt-br/journal/open-finance-e-seguro/

@@ -1,4 +1,5 @@
 ---
+lang: nl
 layout: journal
 slug: why-railroads-mattered-in-the-civil-war
 ref: /journal/why-railroads-mattered-in-the-civil-war/

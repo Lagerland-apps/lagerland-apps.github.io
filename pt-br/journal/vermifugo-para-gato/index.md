@@ -1,4 +1,5 @@
 ---
+lang: pt-br
 layout: journal
 slug: vermifugo-para-gato
 permalink: /pt-br/journal/vermifugo-para-gato/

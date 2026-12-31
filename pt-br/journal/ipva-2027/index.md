@@ -1,4 +1,5 @@
 ---
+lang: pt-br
 layout: journal
 slug: ipva-2027
 permalink: /pt-br/journal/ipva-2027/

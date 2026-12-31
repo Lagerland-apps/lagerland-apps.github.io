@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: mac-screenshots
 permalink: /ko/journal/mac-screenshots/

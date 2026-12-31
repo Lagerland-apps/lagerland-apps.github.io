@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: chess-rules
 permalink: /ko/journal/chess-rules/

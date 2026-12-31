@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: journal
 slug: sommeil-paradoxal
 permalink: /fr/journal/sommeil-paradoxal/

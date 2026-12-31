@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: journal
 slug: surcharge-progressive-musculation
 permalink: /fr/journal/surcharge-progressive-musculation/

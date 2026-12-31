@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: journal
 slug: turnos-rotativos
 permalink: /es-mx/journal/turnos-rotativos/

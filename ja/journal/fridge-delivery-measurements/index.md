@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: fridge-delivery-measurements
 permalink: /ja/journal/fridge-delivery-measurements/

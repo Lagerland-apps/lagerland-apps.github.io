@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: cat-vaccination-schedule
 permalink: /ko/journal/cat-vaccination-schedule/

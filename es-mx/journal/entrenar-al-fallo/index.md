@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: journal
 slug: entrenar-al-fallo
 permalink: /es-mx/journal/entrenar-al-fallo/

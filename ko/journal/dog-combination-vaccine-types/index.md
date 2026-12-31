@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: dog-combination-vaccine-types
 permalink: /ko/journal/dog-combination-vaccine-types/

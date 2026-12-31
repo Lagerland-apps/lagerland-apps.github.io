@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: night-work-health-check
 permalink: /ko/journal/night-work-health-check/

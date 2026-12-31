@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: dopamine-detox
 permalink: /ja/journal/dopamine-detox/

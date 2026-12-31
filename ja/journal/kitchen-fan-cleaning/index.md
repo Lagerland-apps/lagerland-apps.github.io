@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: kitchen-fan-cleaning
 permalink: /ja/journal/kitchen-fan-cleaning/

@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: journal
 slug: jornada-nocturna
 permalink: /es-mx/journal/jornada-nocturna/

@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: sicilian-defence
 permalink: /ko/journal/sicilian-defence/

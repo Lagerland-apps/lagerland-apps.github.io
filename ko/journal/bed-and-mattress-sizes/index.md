@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: bed-and-mattress-sizes
 permalink: /ko/journal/bed-and-mattress-sizes/

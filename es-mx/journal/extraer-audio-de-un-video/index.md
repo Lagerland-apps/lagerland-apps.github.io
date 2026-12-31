@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: journal
 slug: extraer-audio-de-un-video
 permalink: /es-mx/journal/extraer-audio-de-un-video/

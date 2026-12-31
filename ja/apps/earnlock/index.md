@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: app
 slug: earnlock
 ref: /apps/earnlock/

@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: licence-renewal-period
 permalink: /ko/journal/licence-renewal-period/

@@ -1,4 +1,5 @@
 ---
+lang: nl
 layout: journal
 slug: progressive-overload
 local_only: true

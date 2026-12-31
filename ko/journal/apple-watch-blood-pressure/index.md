@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: apple-watch-blood-pressure
 permalink: /ko/journal/apple-watch-blood-pressure/

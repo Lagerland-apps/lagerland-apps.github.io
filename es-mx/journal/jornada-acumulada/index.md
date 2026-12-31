@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: journal
 slug: jornada-acumulada
 permalink: /es-mx/journal/jornada-acumulada/

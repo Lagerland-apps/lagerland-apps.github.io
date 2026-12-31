@@ -1,4 +1,5 @@
 ---
+lang: nl
 layout: journal
 slug: geluid-uit-video-halen-iphone
 permalink: /nl/journal/geluid-uit-video-halen-iphone/

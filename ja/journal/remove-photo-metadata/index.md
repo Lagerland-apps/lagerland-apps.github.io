@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: remove-photo-metadata
 permalink: /ja/journal/remove-photo-metadata/

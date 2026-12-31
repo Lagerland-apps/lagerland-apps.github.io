@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: river-crossing-puzzles
 permalink: /ja/journal/river-crossing-puzzles/

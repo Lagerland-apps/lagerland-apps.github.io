@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: journal
 slug: i-will-not-ask-for-your-bank-login
 ref: /journal/i-will-not-ask-for-your-bank-login/

@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: shift-patterns-and-days-off
 permalink: /ja/journal/shift-patterns-and-days-off/

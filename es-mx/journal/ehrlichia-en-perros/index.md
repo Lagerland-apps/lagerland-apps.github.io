@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: journal
 slug: ehrlichia-en-perros
 permalink: /es-mx/journal/ehrlichia-en-perros/

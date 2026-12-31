@@ -1,4 +1,5 @@
 ---
+lang: pt-br
 layout: journal
 slug: sinpatinhas-rg-animal
 permalink: /pt-br/journal/sinpatinhas-rg-animal/

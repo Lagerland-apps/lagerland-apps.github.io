@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: apple-watch-sleep-apnea
 permalink: /ja/journal/apple-watch-sleep-apnea/

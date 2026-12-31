@@ -1,4 +1,5 @@
 ---
+lang: pt-br
 layout: journal
 slug: empate-no-xadrez-e-afogamento
 permalink: /pt-br/journal/empate-no-xadrez-e-afogamento/

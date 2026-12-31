@@ -1,4 +1,5 @@
 ---
+lang: it
 layout: journal
 slug: how-much-to-tip-in-the-us
 ref: /journal/how-much-to-tip-in-the-us/

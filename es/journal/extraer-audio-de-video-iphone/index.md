@@ -1,4 +1,5 @@
 ---
+lang: es
 layout: journal
 slug: extraer-audio-de-video-iphone
 permalink: /es/journal/extraer-audio-de-video-iphone/

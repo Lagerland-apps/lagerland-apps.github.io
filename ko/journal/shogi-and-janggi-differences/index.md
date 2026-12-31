@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: shogi-and-janggi-differences
 permalink: /ko/journal/shogi-and-janggi-differences/

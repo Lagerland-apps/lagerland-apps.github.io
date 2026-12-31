@@ -1,4 +1,5 @@
 ---
+lang: pt-br
 layout: journal
 slug: copiar-no-iphone-e-colar-no-mac
 permalink: /pt-br/journal/copiar-no-iphone-e-colar-no-mac/

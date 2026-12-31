@@ -1,4 +1,5 @@
 ---
+lang: es
 layout: journal
 slug: sobrecarga-progresiva
 permalink: /es/journal/sobrecarga-progresiva/

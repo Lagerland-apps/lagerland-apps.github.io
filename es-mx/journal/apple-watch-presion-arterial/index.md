@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: journal
 slug: apple-watch-presion-arterial
 permalink: /es-mx/journal/apple-watch-presion-arterial/

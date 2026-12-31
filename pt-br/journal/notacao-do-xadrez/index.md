@@ -1,4 +1,5 @@
 ---
+lang: pt-br
 layout: journal
 slug: notacao-do-xadrez
 permalink: /pt-br/journal/notacao-do-xadrez/

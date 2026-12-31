@@ -1,4 +1,5 @@
 ---
+lang: nl
 layout: journal
 slug: warming-up-krachttraining
 permalink: /nl/journal/warming-up-krachttraining/

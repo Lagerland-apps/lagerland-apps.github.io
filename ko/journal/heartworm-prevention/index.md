@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: heartworm-prevention
 permalink: /ko/journal/heartworm-prevention/

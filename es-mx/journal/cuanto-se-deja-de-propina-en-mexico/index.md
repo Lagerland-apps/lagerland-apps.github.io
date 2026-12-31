@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: journal
 slug: cuanto-se-deja-de-propina-en-mexico
 permalink: /es-mx/journal/cuanto-se-deja-de-propina-en-mexico/

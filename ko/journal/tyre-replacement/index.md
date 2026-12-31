@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: tyre-replacement
 permalink: /ko/journal/tyre-replacement/

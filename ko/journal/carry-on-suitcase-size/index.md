@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: carry-on-suitcase-size
 permalink: /ko/journal/carry-on-suitcase-size/

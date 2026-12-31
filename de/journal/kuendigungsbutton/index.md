@@ -1,4 +1,5 @@
 ---
+lang: de
 layout: journal
 slug: kuendigungsbutton
 permalink: /de/journal/kuendigungsbutton/

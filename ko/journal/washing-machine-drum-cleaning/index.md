@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: washing-machine-drum-cleaning
 permalink: /ko/journal/washing-machine-drum-cleaning/

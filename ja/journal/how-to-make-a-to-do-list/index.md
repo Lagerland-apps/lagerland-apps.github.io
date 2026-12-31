@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: how-to-make-a-to-do-list
 permalink: /ja/journal/how-to-make-a-to-do-list/

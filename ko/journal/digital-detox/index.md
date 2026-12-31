@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: digital-detox
 permalink: /ko/journal/digital-detox/

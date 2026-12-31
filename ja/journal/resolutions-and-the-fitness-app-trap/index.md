@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: resolutions-and-the-fitness-app-trap
 ref: /journal/resolutions-and-the-fitness-app-trap/

@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: passport-validity
 permalink: /ko/journal/passport-validity/

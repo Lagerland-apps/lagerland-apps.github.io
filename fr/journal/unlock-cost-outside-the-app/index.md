@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: journal
 slug: unlock-cost-outside-the-app
 ref: /journal/unlock-cost-outside-the-app/

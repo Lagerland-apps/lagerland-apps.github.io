@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: car-tax-yearly-payment
 permalink: /ko/journal/car-tax-yearly-payment/

@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: h264-or-h265
 permalink: /ko/journal/h264-or-h265/

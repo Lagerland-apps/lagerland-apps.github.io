@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: resize-images
 permalink: /ko/journal/resize-images/

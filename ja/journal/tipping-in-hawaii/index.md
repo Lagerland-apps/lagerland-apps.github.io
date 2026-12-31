@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: tipping-in-hawaii
 permalink: /ja/journal/tipping-in-hawaii/

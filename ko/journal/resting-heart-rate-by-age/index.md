@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: resting-heart-rate-by-age
 permalink: /ko/journal/resting-heart-rate-by-age/

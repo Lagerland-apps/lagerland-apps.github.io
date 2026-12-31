@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: logic-quiz
 permalink: /ja/journal/logic-quiz/

@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: how-to-win-at-chess
 permalink: /ko/journal/how-to-win-at-chess/

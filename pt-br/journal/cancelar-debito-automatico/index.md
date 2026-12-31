@@ -1,4 +1,5 @@
 ---
+lang: pt-br
 layout: journal
 slug: cancelar-debito-automatico
 permalink: /pt-br/journal/cancelar-debito-automatico/

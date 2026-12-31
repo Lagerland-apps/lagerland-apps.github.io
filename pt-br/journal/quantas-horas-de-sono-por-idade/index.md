@@ -1,4 +1,5 @@
 ---
+lang: pt-br
 layout: journal
 slug: quantas-horas-de-sono-por-idade
 permalink: /pt-br/journal/quantas-horas-de-sono-por-idade/

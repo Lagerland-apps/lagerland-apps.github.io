@@ -1,4 +1,5 @@
 ---
+lang: it
 layout: journal
 slug: ridurre-dimensioni-foto-iphone
 permalink: /it/journal/ridurre-dimensioni-foto-iphone/

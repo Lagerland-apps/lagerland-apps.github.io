@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: time-boxing
 permalink: /ko/journal/time-boxing/

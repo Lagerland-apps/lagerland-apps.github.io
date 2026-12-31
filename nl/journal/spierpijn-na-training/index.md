@@ -1,4 +1,5 @@
 ---
+lang: nl
 layout: journal
 slug: spierpijn-na-training
 permalink: /nl/journal/spierpijn-na-training/

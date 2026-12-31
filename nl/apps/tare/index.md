@@ -1,4 +1,5 @@
 ---
+lang: nl
 layout: app
 slug: tare
 ref: /apps/tare/

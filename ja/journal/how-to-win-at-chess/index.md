@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: how-to-win-at-chess
 permalink: /ja/journal/how-to-win-at-chess/

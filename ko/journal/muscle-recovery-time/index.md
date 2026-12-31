@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: muscle-recovery-time
 permalink: /ko/journal/muscle-recovery-time/

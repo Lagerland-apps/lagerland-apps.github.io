@@ -1,4 +1,5 @@
 ---
+lang: nl
 layout: journal
 slug: rar-bestand-openen-mac
 permalink: /nl/journal/rar-bestand-openen-mac/

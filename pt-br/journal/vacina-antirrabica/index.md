@@ -1,4 +1,5 @@
 ---
+lang: pt-br
 layout: journal
 slug: vacina-antirrabica
 permalink: /pt-br/journal/vacina-antirrabica/

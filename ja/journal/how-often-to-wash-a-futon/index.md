@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: how-often-to-wash-a-futon
 permalink: /ja/journal/how-often-to-wash-a-futon/

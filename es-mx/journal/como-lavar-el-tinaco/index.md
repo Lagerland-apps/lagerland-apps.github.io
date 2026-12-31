@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: journal
 slug: como-lavar-el-tinaco
 permalink: /es-mx/journal/como-lavar-el-tinaco/

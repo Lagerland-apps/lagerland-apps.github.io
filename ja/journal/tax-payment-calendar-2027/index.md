@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: tax-payment-calendar-2027
 permalink: /ja/journal/tax-payment-calendar-2027/

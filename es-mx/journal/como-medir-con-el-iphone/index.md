@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: journal
 slug: como-medir-con-el-iphone
 permalink: /es-mx/journal/como-medir-con-el-iphone/

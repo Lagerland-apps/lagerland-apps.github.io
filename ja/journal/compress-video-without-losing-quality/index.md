@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: compress-video-without-losing-quality
 permalink: /ja/journal/compress-video-without-losing-quality/

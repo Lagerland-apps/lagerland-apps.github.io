@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: checkmate-patterns
 permalink: /ko/journal/checkmate-patterns/

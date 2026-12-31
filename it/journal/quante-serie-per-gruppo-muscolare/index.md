@@ -1,4 +1,5 @@
 ---
+lang: it
 layout: journal
 slug: quante-serie-per-gruppo-muscolare
 permalink: /it/journal/quante-serie-per-gruppo-muscolare/

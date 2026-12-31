@@ -1,4 +1,5 @@
 ---
+lang: pt-br
 layout: journal
 slug: escala-12x36
 permalink: /pt-br/journal/escala-12x36/

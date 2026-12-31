@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: rem-sleep
 permalink: /ko/journal/rem-sleep/

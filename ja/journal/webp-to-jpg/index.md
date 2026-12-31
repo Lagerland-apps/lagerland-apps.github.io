@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: webp-to-jpg
 permalink: /ja/journal/webp-to-jpg/

@@ -1,4 +1,5 @@
 ---
+lang: it
 layout: journal
 slug: turni-a-ciclo-continuo
 permalink: /it/journal/turni-a-ciclo-continuo/

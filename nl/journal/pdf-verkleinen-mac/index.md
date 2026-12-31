@@ -1,4 +1,5 @@
 ---
+lang: nl
 layout: journal
 slug: pdf-verkleinen-mac
 permalink: /nl/journal/pdf-verkleinen-mac/

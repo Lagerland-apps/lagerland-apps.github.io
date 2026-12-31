@@ -1,4 +1,5 @@
 ---
+lang: it
 layout: app
 slug: onehander
 ref: /apps/onehander/

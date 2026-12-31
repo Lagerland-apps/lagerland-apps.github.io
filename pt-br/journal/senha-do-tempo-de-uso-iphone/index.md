@@ -1,4 +1,5 @@
 ---
+lang: pt-br
 layout: journal
 slug: senha-do-tempo-de-uso-iphone
 permalink: /pt-br/journal/senha-do-tempo-de-uso-iphone/

@@ -1,4 +1,5 @@
 ---
+lang: pt-br
 layout: journal
 slug: trabalhar-a-noite-faz-mal
 permalink: /pt-br/journal/trabalhar-a-noite-faz-mal/

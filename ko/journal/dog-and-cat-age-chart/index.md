@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: dog-and-cat-age-chart
 permalink: /ko/journal/dog-and-cat-age-chart/

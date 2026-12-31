@@ -1,4 +1,5 @@
 ---
+lang: pt-br
 layout: journal
 slug: matriz-de-eisenhower
 permalink: /pt-br/journal/matriz-de-eisenhower/

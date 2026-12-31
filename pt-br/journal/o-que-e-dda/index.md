@@ -1,4 +1,5 @@
 ---
+lang: pt-br
 layout: journal
 slug: o-que-e-dda
 permalink: /pt-br/journal/o-que-e-dda/

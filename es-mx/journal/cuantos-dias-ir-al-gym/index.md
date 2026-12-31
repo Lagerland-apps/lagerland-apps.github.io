@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: journal
 slug: cuantos-dias-ir-al-gym
 permalink: /es-mx/journal/cuantos-dias-ir-al-gym/

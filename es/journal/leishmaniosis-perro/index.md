@@ -1,4 +1,5 @@
 ---
+lang: es
 layout: journal
 slug: leishmaniosis-perro
 permalink: /es/journal/leishmaniosis-perro/

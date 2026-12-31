@@ -1,4 +1,5 @@
 ---
+lang: nl
 layout: journal
 slug: remslaap
 permalink: /nl/journal/remslaap/

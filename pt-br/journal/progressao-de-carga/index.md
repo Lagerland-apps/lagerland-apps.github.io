@@ -1,4 +1,5 @@
 ---
+lang: pt-br
 layout: journal
 slug: progressao-de-carga
 permalink: /pt-br/journal/progressao-de-carga/

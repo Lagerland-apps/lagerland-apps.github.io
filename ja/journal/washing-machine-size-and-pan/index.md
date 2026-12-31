@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: washing-machine-size-and-pan
 permalink: /ja/journal/washing-machine-size-and-pan/

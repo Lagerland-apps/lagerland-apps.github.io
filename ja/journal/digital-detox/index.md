@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: digital-detox
 permalink: /ja/journal/digital-detox/

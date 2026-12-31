@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: journal
 slug: acertijos-de-logica-con-respuestas
 permalink: /es-mx/journal/acertijos-de-logica-con-respuestas/

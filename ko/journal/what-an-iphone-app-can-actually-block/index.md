@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: what-an-iphone-app-can-actually-block
 ref: /journal/what-an-iphone-app-can-actually-block/

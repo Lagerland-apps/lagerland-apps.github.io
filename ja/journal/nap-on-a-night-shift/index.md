@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: nap-on-a-night-shift
 permalink: /ja/journal/nap-on-a-night-shift/

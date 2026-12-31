@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: journal
 slug: cuanto-debe-durar-una-siesta
 permalink: /es-mx/journal/cuanto-debe-durar-una-siesta/

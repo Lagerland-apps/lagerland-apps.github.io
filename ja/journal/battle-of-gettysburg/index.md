@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: battle-of-gettysburg
 permalink: /ja/journal/battle-of-gettysburg/

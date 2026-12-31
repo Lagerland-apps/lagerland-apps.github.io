@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: app-store-screenshot-review-guidelines-explained
 ref: /journal/app-store-screenshot-review-guidelines-explained/

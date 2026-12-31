@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: how-to-improve-at-shogi
 permalink: /ja/journal/how-to-improve-at-shogi/

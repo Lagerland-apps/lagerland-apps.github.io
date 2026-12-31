@@ -1,4 +1,5 @@
 ---
+lang: de
 layout: journal
 slug: making-shogi-readable-without-kanji
 ref: /journal/making-shogi-readable-without-kanji/

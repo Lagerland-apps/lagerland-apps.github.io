@@ -1,4 +1,5 @@
 ---
+lang: nl
 layout: app
 slug: liftlog
 ref: /apps/liftlog/

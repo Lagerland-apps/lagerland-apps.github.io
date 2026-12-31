@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: journal
 slug: quitar-metadatos-de-una-foto
 permalink: /es-mx/journal/quitar-metadatos-de-una-foto/

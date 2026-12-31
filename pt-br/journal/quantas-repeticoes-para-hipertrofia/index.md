@@ -1,4 +1,5 @@
 ---
+lang: pt-br
 layout: journal
 slug: quantas-repeticoes-para-hipertrofia
 permalink: /pt-br/journal/quantas-repeticoes-para-hipertrofia/

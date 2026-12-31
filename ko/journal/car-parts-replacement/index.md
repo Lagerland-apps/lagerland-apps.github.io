@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: car-parts-replacement
 permalink: /ko/journal/car-parts-replacement/

@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: journal
 slug: sueno-rem
 permalink: /es-mx/journal/sueno-rem/

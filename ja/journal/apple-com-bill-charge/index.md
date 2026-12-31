@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: apple-com-bill-charge
 permalink: /ja/journal/apple-com-bill-charge/

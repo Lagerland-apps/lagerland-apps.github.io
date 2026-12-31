@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: journal
 slug: supprimer-metadonnees-photo-iphone
 permalink: /fr/journal/supprimer-metadonnees-photo-iphone/

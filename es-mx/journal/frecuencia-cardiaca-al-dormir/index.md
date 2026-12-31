@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: journal
 slug: frecuencia-cardiaca-al-dormir
 permalink: /es-mx/journal/frecuencia-cardiaca-al-dormir/

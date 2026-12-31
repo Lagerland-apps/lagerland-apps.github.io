@@ -1,4 +1,5 @@
 ---
+lang: nl
 layout: journal
 slug: fitting-a-whole-war-on-a-phone-screen
 ref: /journal/fitting-a-whole-war-on-a-phone-screen/

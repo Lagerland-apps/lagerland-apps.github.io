@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: mkv-to-mp4
 permalink: /ko/journal/mkv-to-mp4/

@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: default
 ref: /lagerland-apps/
 permalink: /fr/lagerland-apps/

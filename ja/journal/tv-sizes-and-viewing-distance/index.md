@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: tv-sizes-and-viewing-distance
 permalink: /ja/journal/tv-sizes-and-viewing-distance/

@@ -1,4 +1,5 @@
 ---
+lang: pt
 layout: journal
 slug: leishmaniose-cao
 permalink: /pt/journal/leishmaniose-cao/

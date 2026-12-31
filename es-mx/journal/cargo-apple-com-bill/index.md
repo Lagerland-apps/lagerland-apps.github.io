@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: journal
 slug: cargo-apple-com-bill
 permalink: /es-mx/journal/cargo-apple-com-bill/

@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: journal
 slug: vacuna-triple-felina
 permalink: /es-mx/journal/vacuna-triple-felina/

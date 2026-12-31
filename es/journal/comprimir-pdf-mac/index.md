@@ -1,4 +1,5 @@
 ---
+lang: es
 layout: journal
 slug: comprimir-pdf-mac
 permalink: /es/journal/comprimir-pdf-mac/

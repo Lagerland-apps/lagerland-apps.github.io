@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: tatami-sizes
 permalink: /ja/journal/tatami-sizes/

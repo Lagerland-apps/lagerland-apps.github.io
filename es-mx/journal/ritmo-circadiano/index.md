@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: journal
 slug: ritmo-circadiano
 permalink: /es-mx/journal/ritmo-circadiano/

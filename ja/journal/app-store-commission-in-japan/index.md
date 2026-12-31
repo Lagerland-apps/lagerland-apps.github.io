@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: app-store-commission-in-japan
 permalink: /ja/journal/app-store-commission-in-japan/

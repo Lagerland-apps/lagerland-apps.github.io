@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: shogi-handicap-games
 permalink: /ja/journal/shogi-handicap-games/

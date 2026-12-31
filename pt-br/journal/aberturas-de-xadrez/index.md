@@ -1,4 +1,5 @@
 ---
+lang: pt-br
 layout: journal
 slug: aberturas-de-xadrez
 permalink: /pt-br/journal/aberturas-de-xadrez/

@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: washer-and-dryer-measurements
 permalink: /ko/journal/washer-and-dryer-measurements/

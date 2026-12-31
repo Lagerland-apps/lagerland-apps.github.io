@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: journal
 slug: consecuencias-de-trabajar-de-noche
 permalink: /es-mx/journal/consecuencias-de-trabajar-de-noche/

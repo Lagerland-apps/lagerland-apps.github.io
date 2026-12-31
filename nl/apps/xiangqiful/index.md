@@ -1,4 +1,5 @@
 ---
+lang: nl
 layout: app
 slug: xiangqiful
 ref: /apps/xiangqiful/

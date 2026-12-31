@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: journal
 slug: medidas-de-puertas
 permalink: /es-mx/journal/medidas-de-puertas/

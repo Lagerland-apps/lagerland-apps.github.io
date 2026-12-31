@@ -1,4 +1,5 @@
 ---
+lang: it
 layout: journal
 slug: frequenza-cardiaca-a-riposo
 permalink: /it/journal/frequenza-cardiaca-a-riposo/

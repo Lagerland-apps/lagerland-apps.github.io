@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: shogi-tesuji
 permalink: /ja/journal/shogi-tesuji/

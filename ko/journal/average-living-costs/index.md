@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: average-living-costs
 permalink: /ko/journal/average-living-costs/

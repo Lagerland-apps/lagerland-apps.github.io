@@ -1,4 +1,5 @@
 ---
+lang: pt-br
 layout: journal
 slug: sono-rem
 permalink: /pt-br/journal/sono-rem/

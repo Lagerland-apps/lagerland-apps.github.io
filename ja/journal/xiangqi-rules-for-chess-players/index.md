@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: xiangqi-rules-for-chess-players
 ref: /journal/xiangqi-rules-for-chess-players/

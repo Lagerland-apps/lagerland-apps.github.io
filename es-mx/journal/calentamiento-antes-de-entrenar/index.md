@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: journal
 slug: calentamiento-antes-de-entrenar
 permalink: /es-mx/journal/calentamiento-antes-de-entrenar/

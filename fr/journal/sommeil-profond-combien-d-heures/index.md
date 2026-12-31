@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: journal
 slug: sommeil-profond-combien-d-heures
 permalink: /fr/journal/sommeil-profond-combien-d-heures/

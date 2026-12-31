@@ -1,4 +1,5 @@
 ---
+lang: es
 layout: journal
 slug: your-photos-shouldnt-ride-the-elevator
 ref: /journal/your-photos-shouldnt-ride-the-elevator/

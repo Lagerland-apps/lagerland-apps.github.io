@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: app-store-connect-api-key-setup
 ref: /journal/app-store-connect-api-key-setup/

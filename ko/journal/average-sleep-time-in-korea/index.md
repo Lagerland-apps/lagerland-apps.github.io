@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: average-sleep-time-in-korea
 permalink: /ko/journal/average-sleep-time-in-korea/

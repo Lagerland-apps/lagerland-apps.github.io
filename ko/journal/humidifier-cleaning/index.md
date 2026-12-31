@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: humidifier-cleaning
 permalink: /ko/journal/humidifier-cleaning/

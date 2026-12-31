@@ -1,4 +1,5 @@
 ---
+lang: nl
 layout: journal
 slug: rotating-shift-schedules-explained
 ref: /journal/rotating-shift-schedules-explained/

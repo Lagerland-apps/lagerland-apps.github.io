@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: apple-watch-ecg
 permalink: /ko/journal/apple-watch-ecg/

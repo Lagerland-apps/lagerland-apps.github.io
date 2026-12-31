@@ -1,4 +1,5 @@
 ---
+lang: es
 layout: journal
 slug: pasaporte-para-perros
 permalink: /es/journal/pasaporte-para-perros/

@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: journal
 slug: 21-dias-para-crear-un-habito
 permalink: /es-mx/journal/21-dias-para-crear-un-habito/

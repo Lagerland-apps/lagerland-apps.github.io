@@ -1,4 +1,5 @@
 ---
+lang: nl
 layout: journal
 slug: feestdagen-2027
 permalink: /nl/journal/feestdagen-2027/

@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: journal
 slug: sueno-profundo
 permalink: /es-mx/journal/sueno-profundo/

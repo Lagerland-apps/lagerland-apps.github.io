@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: progressive-overload
 permalink: /ja/journal/progressive-overload/

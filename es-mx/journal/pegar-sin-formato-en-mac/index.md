@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: journal
 slug: pegar-sin-formato-en-mac
 permalink: /es-mx/journal/pegar-sin-formato-en-mac/

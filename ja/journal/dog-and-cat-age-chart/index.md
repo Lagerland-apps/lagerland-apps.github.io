@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: dog-and-cat-age-chart
 permalink: /ja/journal/dog-and-cat-age-chart/

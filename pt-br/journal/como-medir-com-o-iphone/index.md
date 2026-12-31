@@ -1,4 +1,5 @@
 ---
+lang: pt-br
 layout: journal
 slug: como-medir-com-o-iphone
 permalink: /pt-br/journal/como-medir-com-o-iphone/

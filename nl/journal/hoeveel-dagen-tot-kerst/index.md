@@ -1,4 +1,5 @@
 ---
+lang: nl
 layout: journal
 slug: hoeveel-dagen-tot-kerst
 permalink: /nl/journal/hoeveel-dagen-tot-kerst/

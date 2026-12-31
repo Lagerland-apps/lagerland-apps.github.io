@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: time-blocking
 permalink: /ja/journal/time-blocking/

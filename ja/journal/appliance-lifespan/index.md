@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: appliance-lifespan
 permalink: /ja/journal/appliance-lifespan/

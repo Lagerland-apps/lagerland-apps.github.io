@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: futon-and-duvet-cover-sizes
 permalink: /ja/journal/futon-and-duvet-cover-sizes/

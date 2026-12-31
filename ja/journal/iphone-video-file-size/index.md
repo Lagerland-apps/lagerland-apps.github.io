@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: iphone-video-file-size
 permalink: /ja/journal/iphone-video-file-size/

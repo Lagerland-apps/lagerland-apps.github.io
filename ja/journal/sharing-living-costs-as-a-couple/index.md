@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: sharing-living-costs-as-a-couple
 permalink: /ja/journal/sharing-living-costs-as-a-couple/

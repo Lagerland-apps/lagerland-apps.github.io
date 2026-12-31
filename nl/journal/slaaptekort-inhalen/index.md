@@ -1,4 +1,5 @@
 ---
+lang: nl
 layout: journal
 slug: slaaptekort-inhalen
 permalink: /nl/journal/slaaptekort-inhalen/

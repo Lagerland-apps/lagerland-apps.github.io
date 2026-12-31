@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: chess-and-shogi-differences
 permalink: /ja/journal/chess-and-shogi-differences/

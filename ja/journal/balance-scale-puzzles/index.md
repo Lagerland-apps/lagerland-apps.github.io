@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: balance-scale-puzzles
 permalink: /ja/journal/balance-scale-puzzles/

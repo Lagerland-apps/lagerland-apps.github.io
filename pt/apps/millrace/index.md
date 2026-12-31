@@ -1,4 +1,5 @@
 ---
+lang: pt
 layout: app
 slug: millrace
 ref: /apps/millrace/

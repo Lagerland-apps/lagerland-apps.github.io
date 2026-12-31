@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: water-and-air-filter-replacement
 permalink: /ko/journal/water-and-air-filter-replacement/

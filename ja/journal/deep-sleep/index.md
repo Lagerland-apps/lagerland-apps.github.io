@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: deep-sleep
 permalink: /ja/journal/deep-sleep/

@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: dog-and-cat-health-checks
 permalink: /ko/journal/dog-and-cat-health-checks/

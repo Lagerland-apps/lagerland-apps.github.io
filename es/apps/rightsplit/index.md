@@ -1,4 +1,5 @@
 ---
+lang: es
 layout: app
 slug: rightsplit
 ref: /apps/rightsplit/

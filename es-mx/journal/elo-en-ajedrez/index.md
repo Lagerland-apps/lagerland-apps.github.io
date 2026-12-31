@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: journal
 slug: elo-en-ajedrez
 permalink: /es-mx/journal/elo-en-ajedrez/

@@ -1,4 +1,5 @@
 ---
+lang: pt
 layout: journal
 slug: feriados-2027
 permalink: /pt/journal/feriados-2027/

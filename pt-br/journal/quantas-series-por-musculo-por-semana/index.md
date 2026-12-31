@@ -1,4 +1,5 @@
 ---
+lang: pt-br
 layout: journal
 slug: quantas-series-por-musculo-por-semana
 permalink: /pt-br/journal/quantas-series-por-musculo-por-semana/

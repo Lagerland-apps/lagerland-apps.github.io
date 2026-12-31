@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: journal
 slug: fecha-de-corte-y-fecha-de-pago
 permalink: /es-mx/journal/fecha-de-corte-y-fecha-de-pago/

@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: reset-your-body-clock
 permalink: /ko/journal/reset-your-body-clock/

@@ -1,4 +1,5 @@
 ---
+lang: pt-br
 layout: journal
 slug: doenca-do-carrapato
 permalink: /pt-br/journal/doenca-do-carrapato/

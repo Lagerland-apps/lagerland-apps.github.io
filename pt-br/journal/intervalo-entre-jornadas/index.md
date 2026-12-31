@@ -1,4 +1,5 @@
 ---
+lang: pt-br
 layout: journal
 slug: intervalo-entre-jornadas
 permalink: /pt-br/journal/intervalo-entre-jornadas/

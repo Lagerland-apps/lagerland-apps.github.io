@@ -1,4 +1,5 @@
 ---
+lang: pt
 layout: journal
 slug: gorjeta-em-portugal
 permalink: /pt/journal/gorjeta-em-portugal/

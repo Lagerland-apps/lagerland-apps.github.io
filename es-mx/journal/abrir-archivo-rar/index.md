@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: journal
 slug: abrir-archivo-rar
 permalink: /es-mx/journal/abrir-archivo-rar/

@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: chess-rules
 permalink: /ja/journal/chess-rules/

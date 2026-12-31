@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: iphone-paste-permission
 permalink: /ko/journal/iphone-paste-permission/

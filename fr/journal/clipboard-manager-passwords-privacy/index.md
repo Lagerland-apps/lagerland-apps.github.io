@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: journal
 slug: clipboard-manager-passwords-privacy
 ref: /journal/clipboard-manager-passwords-privacy/

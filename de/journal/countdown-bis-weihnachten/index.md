@@ -1,4 +1,5 @@
 ---
+lang: de
 layout: journal
 slug: countdown-bis-weihnachten
 local_only: true

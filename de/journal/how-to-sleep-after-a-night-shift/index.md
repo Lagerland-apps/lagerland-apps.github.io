@@ -1,4 +1,5 @@
 ---
+lang: de
 layout: journal
 slug: how-to-sleep-after-a-night-shift
 ref: /journal/how-to-sleep-after-a-night-shift/

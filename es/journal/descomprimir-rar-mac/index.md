@@ -1,4 +1,5 @@
 ---
+lang: es
 layout: journal
 slug: descomprimir-rar-mac
 permalink: /es/journal/descomprimir-rar-mac/

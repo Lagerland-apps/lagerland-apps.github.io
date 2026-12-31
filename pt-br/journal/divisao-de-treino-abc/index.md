@@ -1,4 +1,5 @@
 ---
+lang: pt-br
 layout: journal
 slug: divisao-de-treino-abc
 permalink: /pt-br/journal/divisao-de-treino-abc/

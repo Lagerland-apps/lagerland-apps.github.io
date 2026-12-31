@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: find-every-recurring-charge
 ref: /journal/find-every-recurring-charge/

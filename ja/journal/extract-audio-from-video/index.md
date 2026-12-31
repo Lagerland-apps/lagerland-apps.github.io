@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: extract-audio-from-video
 permalink: /ja/journal/extract-audio-from-video/

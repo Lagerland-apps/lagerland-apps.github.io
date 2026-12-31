@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: deworming-schedule
 permalink: /ko/journal/deworming-schedule/

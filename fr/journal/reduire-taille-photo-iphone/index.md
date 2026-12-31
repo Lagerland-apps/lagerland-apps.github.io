@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: journal
 slug: reduire-taille-photo-iphone
 permalink: /fr/journal/reduire-taille-photo-iphone/

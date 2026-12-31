@@ -1,4 +1,5 @@
 ---
+lang: es
 layout: app
 slug: aftershift
 ref: /apps/aftershift/

@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: journal
 slug: nomofobia
 permalink: /es-mx/journal/nomofobia/

@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: castling-en-passant-and-promotion
 permalink: /ja/journal/castling-en-passant-and-promotion/

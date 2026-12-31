@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: sets-per-muscle-per-week
 permalink: /ko/journal/sets-per-muscle-per-week/

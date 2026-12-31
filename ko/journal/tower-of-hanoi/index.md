@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: tower-of-hanoi
 permalink: /ko/journal/tower-of-hanoi/

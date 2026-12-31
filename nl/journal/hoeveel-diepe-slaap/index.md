@@ -1,4 +1,5 @@
 ---
+lang: nl
 layout: journal
 slug: hoeveel-diepe-slaap
 permalink: /nl/journal/hoeveel-diepe-slaap/

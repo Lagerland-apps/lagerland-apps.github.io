@@ -1,4 +1,5 @@
 ---
+lang: nl
 layout: journal
 slug: vlooien-hond
 permalink: /nl/journal/vlooien-hond/

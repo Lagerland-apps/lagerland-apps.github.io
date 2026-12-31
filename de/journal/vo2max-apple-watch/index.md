@@ -1,4 +1,5 @@
 ---
+lang: de
 layout: journal
 slug: vo2max-apple-watch
 permalink: /de/journal/vo2max-apple-watch/

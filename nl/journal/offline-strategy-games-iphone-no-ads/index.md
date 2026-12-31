@@ -1,4 +1,5 @@
 ---
+lang: nl
 layout: journal
 slug: offline-strategy-games-iphone-no-ads
 ref: /journal/offline-strategy-games-iphone-no-ads/

@@ -1,4 +1,5 @@
 ---
+lang: it
 layout: journal
 slug: scadenza-bollo-auto
 permalink: /it/journal/scadenza-bollo-auto/

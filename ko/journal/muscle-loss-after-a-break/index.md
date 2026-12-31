@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: muscle-loss-after-a-break
 permalink: /ko/journal/muscle-loss-after-a-break/

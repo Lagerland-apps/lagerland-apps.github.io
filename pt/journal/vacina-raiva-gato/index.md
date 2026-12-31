@@ -1,4 +1,5 @@
 ---
+lang: pt
 layout: journal
 slug: vacina-raiva-gato
 permalink: /pt/journal/vacina-raiva-gato/

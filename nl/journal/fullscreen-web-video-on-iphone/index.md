@@ -1,4 +1,5 @@
 ---
+lang: nl
 layout: journal
 slug: fullscreen-web-video-on-iphone
 ref: /journal/fullscreen-web-video-on-iphone/

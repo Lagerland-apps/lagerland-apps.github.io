@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: journal
 slug: double-progression-explained
 ref: /journal/double-progression-explained/

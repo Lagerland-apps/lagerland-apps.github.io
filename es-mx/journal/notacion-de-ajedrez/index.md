@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: journal
 slug: notacion-de-ajedrez
 permalink: /es-mx/journal/notacion-de-ajedrez/

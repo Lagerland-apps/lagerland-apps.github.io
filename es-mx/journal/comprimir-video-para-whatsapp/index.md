@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: journal
 slug: comprimir-video-para-whatsapp
 permalink: /es-mx/journal/comprimir-video-para-whatsapp/

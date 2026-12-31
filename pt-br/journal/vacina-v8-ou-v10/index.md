@@ -1,4 +1,5 @@
 ---
+lang: pt-br
 layout: journal
 slug: vacina-v8-ou-v10
 permalink: /pt-br/journal/vacina-v8-ou-v10/

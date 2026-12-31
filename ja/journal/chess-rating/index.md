@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: chess-rating
 permalink: /ja/journal/chess-rating/

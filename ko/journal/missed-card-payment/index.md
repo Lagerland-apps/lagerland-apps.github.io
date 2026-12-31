@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: missed-card-payment
 permalink: /ko/journal/missed-card-payment/

@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: group-dues
 permalink: /ko/journal/group-dues/

@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: journal
 slug: pulgas-y-garrapatas-en-perros
 permalink: /es-mx/journal/pulgas-y-garrapatas-en-perros/

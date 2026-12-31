@@ -1,4 +1,5 @@
 ---
+lang: pt-br
 layout: journal
 slug: como-fazer-lista-de-tarefas
 permalink: /pt-br/journal/como-fazer-lista-de-tarefas/

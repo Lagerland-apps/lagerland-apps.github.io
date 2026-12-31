@@ -1,4 +1,5 @@
 ---
+lang: it
 layout: journal
 slug: sonno-rem
 permalink: /it/journal/sonno-rem/

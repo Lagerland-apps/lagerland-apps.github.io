@@ -1,4 +1,5 @@
 ---
+lang: nl
 layout: journal
 slug: vo2max
 permalink: /nl/journal/vo2max/

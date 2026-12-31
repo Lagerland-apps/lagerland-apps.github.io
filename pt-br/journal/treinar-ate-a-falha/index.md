@@ -1,4 +1,5 @@
 ---
+lang: pt-br
 layout: journal
 slug: treinar-ate-a-falha
 permalink: /pt-br/journal/treinar-ate-a-falha/

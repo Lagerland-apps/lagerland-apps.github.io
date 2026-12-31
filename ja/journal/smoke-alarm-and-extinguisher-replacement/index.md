@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: smoke-alarm-and-extinguisher-replacement
 permalink: /ja/journal/smoke-alarm-and-extinguisher-replacement/

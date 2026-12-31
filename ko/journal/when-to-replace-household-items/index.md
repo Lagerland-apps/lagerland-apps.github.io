@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: when-to-replace-household-items
 permalink: /ko/journal/when-to-replace-household-items/

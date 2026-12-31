@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: journal
 slug: vermifuger-son-chien
 permalink: /fr/journal/vermifuger-son-chien/

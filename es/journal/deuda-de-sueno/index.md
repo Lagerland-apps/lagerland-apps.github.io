@@ -1,4 +1,5 @@
 ---
+lang: es
 layout: journal
 slug: deuda-de-sueno
 permalink: /es/journal/deuda-de-sueno/

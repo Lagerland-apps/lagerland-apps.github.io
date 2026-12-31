@@ -1,4 +1,5 @@
 ---
+lang: pt-br
 layout: journal
 slug: medidas-de-colchao-e-cama
 permalink: /pt-br/journal/medidas-de-colchao-e-cama/

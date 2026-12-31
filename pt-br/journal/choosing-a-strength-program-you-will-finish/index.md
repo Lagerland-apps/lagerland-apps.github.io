@@ -1,4 +1,5 @@
 ---
+lang: pt-br
 layout: journal
 slug: choosing-a-strength-program-you-will-finish
 ref: /journal/choosing-a-strength-program-you-will-finish/

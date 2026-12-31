@@ -1,4 +1,5 @@
 ---
+lang: pt
 layout: journal
 slug: desparasitar-gato-e-cao
 permalink: /pt/journal/desparasitar-gato-e-cao/

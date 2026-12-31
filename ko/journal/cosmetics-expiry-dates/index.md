@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: cosmetics-expiry-dates
 permalink: /ko/journal/cosmetics-expiry-dates/

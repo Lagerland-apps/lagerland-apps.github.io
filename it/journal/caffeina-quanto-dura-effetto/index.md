@@ -1,4 +1,5 @@
 ---
+lang: it
 layout: journal
 slug: caffeina-quanto-dura-effetto
 permalink: /it/journal/caffeina-quanto-dura-effetto/

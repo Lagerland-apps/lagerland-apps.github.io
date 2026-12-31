@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: pyeong-to-square-metres
 permalink: /ko/journal/pyeong-to-square-metres/

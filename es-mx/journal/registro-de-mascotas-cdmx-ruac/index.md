@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: journal
 slug: registro-de-mascotas-cdmx-ruac
 permalink: /es-mx/journal/registro-de-mascotas-cdmx-ruac/

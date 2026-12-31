@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: how-long-to-form-a-habit
 permalink: /ja/journal/how-long-to-form-a-habit/

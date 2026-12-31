@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: app
 slug: mockly
 ref: /apps/mockly/

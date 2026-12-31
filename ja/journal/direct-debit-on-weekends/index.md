@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: direct-debit-on-weekends
 permalink: /ja/journal/direct-debit-on-weekends/

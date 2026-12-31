@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: substitute-holidays
 permalink: /ko/journal/substitute-holidays/

@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: default
 ref: /lagerland-apps/
 permalink: /es-mx/lagerland-apps/

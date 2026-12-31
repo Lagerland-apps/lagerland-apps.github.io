@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: splitting-trip-costs
 permalink: /ja/journal/splitting-trip-costs/

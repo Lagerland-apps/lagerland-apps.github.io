@@ -1,4 +1,5 @@
 ---
+lang: de
 layout: journal
 slug: rpe-and-rir-explained
 ref: /journal/rpe-and-rir-explained/

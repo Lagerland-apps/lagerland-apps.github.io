@@ -1,4 +1,5 @@
 ---
+lang: de
 layout: journal
 slug: schlafschuld-abbauen
 local_only: true

@@ -1,4 +1,5 @@
 ---
+lang: nl
 layout: journal
 slug: to-do-lijst-maken
 permalink: /nl/journal/to-do-lijst-maken/

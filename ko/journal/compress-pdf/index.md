@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: compress-pdf
 permalink: /ko/journal/compress-pdf/

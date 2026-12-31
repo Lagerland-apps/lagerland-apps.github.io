@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: apple-watch-blood-pressure
 permalink: /ja/journal/apple-watch-blood-pressure/

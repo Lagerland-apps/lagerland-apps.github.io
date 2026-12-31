@@ -1,4 +1,5 @@
 ---
+lang: pt
 layout: journal
 slug: extrair-audio-de-video
 permalink: /pt/journal/extrair-audio-de-video/

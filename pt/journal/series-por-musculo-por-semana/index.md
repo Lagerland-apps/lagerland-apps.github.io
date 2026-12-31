@@ -1,4 +1,5 @@
 ---
+lang: pt
 layout: journal
 slug: series-por-musculo-por-semana
 permalink: /pt/journal/series-por-musculo-por-semana/

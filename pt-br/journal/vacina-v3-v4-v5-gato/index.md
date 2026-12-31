@@ -1,4 +1,5 @@
 ---
+lang: pt-br
 layout: journal
 slug: vacina-v3-v4-v5-gato
 permalink: /pt-br/journal/vacina-v3-v4-v5-gato/

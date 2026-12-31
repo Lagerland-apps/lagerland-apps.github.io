@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: gettysburg
 permalink: /ko/journal/gettysburg/

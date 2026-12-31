@@ -1,4 +1,5 @@
 ---
+lang: pt
 layout: journal
 slug: juntar-pdf-mac
 permalink: /pt/journal/juntar-pdf-mac/

@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: full-body-workout-routine
 permalink: /ja/journal/full-body-workout-routine/

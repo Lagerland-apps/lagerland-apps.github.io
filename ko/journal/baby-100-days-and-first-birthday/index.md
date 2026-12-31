@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: baby-100-days-and-first-birthday
 permalink: /ko/journal/baby-100-days-and-first-birthday/

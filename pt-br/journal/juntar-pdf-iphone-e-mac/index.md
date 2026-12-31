@@ -1,4 +1,5 @@
 ---
+lang: pt-br
 layout: journal
 slug: juntar-pdf-iphone-e-mac
 permalink: /pt-br/journal/juntar-pdf-iphone-e-mac/

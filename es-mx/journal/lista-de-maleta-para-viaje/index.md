@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: journal
 slug: lista-de-maleta-para-viaje
 permalink: /es-mx/journal/lista-de-maleta-para-viaje/

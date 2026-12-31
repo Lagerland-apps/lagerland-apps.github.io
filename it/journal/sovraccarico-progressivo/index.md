@@ -1,4 +1,5 @@
 ---
+lang: it
 layout: journal
 slug: sovraccarico-progressivo
 permalink: /it/journal/sovraccarico-progressivo/

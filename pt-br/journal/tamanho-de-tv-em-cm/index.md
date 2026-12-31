@@ -1,4 +1,5 @@
 ---
+lang: pt-br
 layout: journal
 slug: tamanho-de-tv-em-cm
 permalink: /pt-br/journal/tamanho-de-tv-em-cm/

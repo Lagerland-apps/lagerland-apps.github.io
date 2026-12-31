@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: vet-fees-in-korea
 permalink: /ko/journal/vet-fees-in-korea/

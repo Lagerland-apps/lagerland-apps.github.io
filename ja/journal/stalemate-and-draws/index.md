@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: stalemate-and-draws
 permalink: /ja/journal/stalemate-and-draws/

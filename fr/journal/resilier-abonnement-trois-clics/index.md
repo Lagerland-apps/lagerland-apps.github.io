@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: journal
 slug: resilier-abonnement-trois-clics
 permalink: /fr/journal/resilier-abonnement-trois-clics/

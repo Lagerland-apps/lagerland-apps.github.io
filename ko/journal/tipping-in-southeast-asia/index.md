@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: tipping-in-southeast-asia
 permalink: /ko/journal/tipping-in-southeast-asia/

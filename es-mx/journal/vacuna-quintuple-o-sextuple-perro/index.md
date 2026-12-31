@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: journal
 slug: vacuna-quintuple-o-sextuple-perro
 permalink: /es-mx/journal/vacuna-quintuple-o-sextuple-perro/

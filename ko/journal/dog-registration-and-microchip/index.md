@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: dog-registration-and-microchip
 permalink: /ko/journal/dog-registration-and-microchip/

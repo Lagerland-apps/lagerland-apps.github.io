@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: credit-card-closing-and-payment-dates
 permalink: /ja/journal/credit-card-closing-and-payment-dates/

@@ -1,4 +1,5 @@
 ---
+lang: it
 layout: journal
 slug: microchip-gatto
 permalink: /it/journal/microchip-gatto/

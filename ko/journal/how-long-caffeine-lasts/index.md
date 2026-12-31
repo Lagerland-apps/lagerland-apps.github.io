@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: how-long-caffeine-lasts
 permalink: /ko/journal/how-long-caffeine-lasts/

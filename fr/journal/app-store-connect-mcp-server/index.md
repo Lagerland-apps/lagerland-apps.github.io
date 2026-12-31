@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: journal
 slug: app-store-connect-mcp-server
 ref: /journal/app-store-connect-mcp-server/

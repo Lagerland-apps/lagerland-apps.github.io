@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: app-review-time-and-rejections
 permalink: /ko/journal/app-review-time-and-rejections/

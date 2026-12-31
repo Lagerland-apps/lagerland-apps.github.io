@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: journal
 slug: cuantas-horas-dormir-por-edad
 permalink: /es-mx/journal/cuantas-horas-dormir-por-edad/

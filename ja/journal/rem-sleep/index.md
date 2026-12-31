@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: rem-sleep
 permalink: /ja/journal/rem-sleep/

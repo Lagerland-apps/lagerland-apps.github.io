@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: journal
 slug: cancelar-domiciliacion
 permalink: /es-mx/journal/cancelar-domiciliacion/

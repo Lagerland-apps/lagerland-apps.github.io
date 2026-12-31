@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: reps-for-muscle-growth
 permalink: /ja/journal/reps-for-muscle-growth/

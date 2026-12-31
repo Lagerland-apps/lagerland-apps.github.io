@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: bathroom-and-drain-cleaning
 permalink: /ko/journal/bathroom-and-drain-cleaning/

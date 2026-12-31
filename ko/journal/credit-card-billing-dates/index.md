@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: credit-card-billing-dates
 permalink: /ko/journal/credit-card-billing-dates/

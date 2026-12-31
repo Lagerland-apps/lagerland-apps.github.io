@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: catching-up-on-sleep
 permalink: /ja/journal/catching-up-on-sleep/

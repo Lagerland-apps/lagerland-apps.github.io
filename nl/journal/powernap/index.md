@@ -1,4 +1,5 @@
 ---
+lang: nl
 layout: journal
 slug: powernap
 permalink: /nl/journal/powernap/

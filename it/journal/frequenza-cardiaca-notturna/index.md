@@ -1,4 +1,5 @@
 ---
+lang: it
 layout: journal
 slug: frequenza-cardiaca-notturna
 permalink: /it/journal/frequenza-cardiaca-notturna/

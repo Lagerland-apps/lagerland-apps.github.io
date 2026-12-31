@@ -1,4 +1,5 @@
 ---
+lang: pt
 layout: journal
 slug: aquecimento-antes-do-treino
 permalink: /pt/journal/aquecimento-antes-do-treino/

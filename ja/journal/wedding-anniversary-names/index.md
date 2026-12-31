@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: wedding-anniversary-names
 permalink: /ja/journal/wedding-anniversary-names/

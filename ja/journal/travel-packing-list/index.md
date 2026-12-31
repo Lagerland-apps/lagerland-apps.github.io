@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: travel-packing-list
 permalink: /ja/journal/travel-packing-list/

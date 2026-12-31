@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: 2-crew-and-5-crew-shifts
 permalink: /ko/journal/2-crew-and-5-crew-shifts/

@@ -1,4 +1,5 @@
 ---
+lang: nl
 layout: journal
 slug: sets-per-spiergroep-per-week
 permalink: /nl/journal/sets-per-spiergroep-per-week/

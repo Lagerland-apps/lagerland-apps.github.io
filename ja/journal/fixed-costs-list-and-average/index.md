@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: fixed-costs-list-and-average
 permalink: /ja/journal/fixed-costs-list-and-average/

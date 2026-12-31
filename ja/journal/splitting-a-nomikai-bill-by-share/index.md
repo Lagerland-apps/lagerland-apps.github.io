@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: splitting-a-nomikai-bill-by-share
 permalink: /ja/journal/splitting-a-nomikai-bill-by-share/

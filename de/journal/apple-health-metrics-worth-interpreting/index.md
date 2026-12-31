@@ -1,4 +1,5 @@
 ---
+lang: de
 layout: journal
 slug: apple-health-metrics-worth-interpreting
 ref: /journal/apple-health-metrics-worth-interpreting/

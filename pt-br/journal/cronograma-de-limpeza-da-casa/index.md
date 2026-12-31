@@ -1,4 +1,5 @@
 ---
+lang: pt-br
 layout: journal
 slug: cronograma-de-limpeza-da-casa
 permalink: /pt-br/journal/cronograma-de-limpeza-da-casa/

@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: how-to-plan-your-day
 permalink: /ja/journal/how-to-plan-your-day/

@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: journal
 slug: jours-feries-2027
 permalink: /fr/journal/jours-feries-2027/

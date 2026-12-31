@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: screen-time-not-working
 permalink: /ko/journal/screen-time-not-working/

@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: chess-notation
 permalink: /ko/journal/chess-notation/

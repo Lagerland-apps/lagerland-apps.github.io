@@ -1,4 +1,5 @@
 ---
+lang: it
 layout: journal
 slug: unire-pdf-iphone
 permalink: /it/journal/unire-pdf-iphone/

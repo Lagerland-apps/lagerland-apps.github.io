@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: one-handed-iphone
 permalink: /ko/journal/one-handed-iphone/

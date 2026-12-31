@@ -1,4 +1,5 @@
 ---
+lang: de
 layout: journal
 slug: puzzle-game-no-ads-one-purchase
 ref: /journal/puzzle-game-no-ads-one-purchase/

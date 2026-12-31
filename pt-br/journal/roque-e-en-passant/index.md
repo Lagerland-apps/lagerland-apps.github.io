@@ -1,4 +1,5 @@
 ---
+lang: pt-br
 layout: journal
 slug: roque-e-en-passant
 permalink: /pt-br/journal/roque-e-en-passant/

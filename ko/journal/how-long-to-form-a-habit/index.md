@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: how-long-to-form-a-habit
 permalink: /ko/journal/how-long-to-form-a-habit/

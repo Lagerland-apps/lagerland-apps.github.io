@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: public-holidays-2027
 permalink: /ko/journal/public-holidays-2027/

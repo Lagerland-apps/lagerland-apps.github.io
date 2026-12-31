@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: journal
 slug: puces-tiques-chien
 permalink: /fr/journal/puces-tiques-chien/

@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: public-holidays-2027
 permalink: /ja/journal/public-holidays-2027/

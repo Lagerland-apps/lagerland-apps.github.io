@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: dog-and-cat-ideal-weight
 permalink: /ko/journal/dog-and-cat-ideal-weight/

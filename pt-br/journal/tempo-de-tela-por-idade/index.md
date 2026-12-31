@@ -1,4 +1,5 @@
 ---
+lang: pt-br
 layout: journal
 slug: tempo-de-tela-por-idade
 permalink: /pt-br/journal/tempo-de-tela-por-idade/

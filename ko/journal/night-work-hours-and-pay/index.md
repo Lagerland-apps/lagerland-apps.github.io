@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: night-work-hours-and-pay
 permalink: /ko/journal/night-work-hours-and-pay/

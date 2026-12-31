@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: fridge-measurements
 permalink: /ko/journal/fridge-measurements/

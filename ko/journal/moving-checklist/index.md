@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: moving-checklist
 permalink: /ko/journal/moving-checklist/

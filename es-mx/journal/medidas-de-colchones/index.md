@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: journal
 slug: medidas-de-colchones
 permalink: /es-mx/journal/medidas-de-colchones/

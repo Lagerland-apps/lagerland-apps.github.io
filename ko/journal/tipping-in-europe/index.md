@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: tipping-in-europe
 permalink: /ko/journal/tipping-in-europe/

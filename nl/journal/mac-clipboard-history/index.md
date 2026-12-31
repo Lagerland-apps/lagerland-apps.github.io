@@ -1,4 +1,5 @@
 ---
+lang: nl
 layout: journal
 slug: mac-clipboard-history
 ref: /journal/mac-clipboard-history/

@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: short-videos-and-the-brain
 permalink: /ko/journal/short-videos-and-the-brain/

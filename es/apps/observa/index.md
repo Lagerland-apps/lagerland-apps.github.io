@@ -1,4 +1,5 @@
 ---
+lang: es
 layout: app
 slug: observa
 ref: /apps/observa/

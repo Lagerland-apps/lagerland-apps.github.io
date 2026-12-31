@@ -1,4 +1,5 @@
 ---
+lang: de
 layout: app
 slug: goful
 ref: /apps/goful/

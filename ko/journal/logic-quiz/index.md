@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: logic-quiz
 permalink: /ko/journal/logic-quiz/

@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: door-and-elevator-sizes
 permalink: /ko/journal/door-and-elevator-sizes/

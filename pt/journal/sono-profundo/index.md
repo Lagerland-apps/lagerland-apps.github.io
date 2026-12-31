@@ -1,4 +1,5 @@
 ---
+lang: pt
 layout: journal
 slug: sono-profundo
 permalink: /pt/journal/sono-profundo/

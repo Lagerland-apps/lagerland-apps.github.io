@@ -1,4 +1,5 @@
 ---
+lang: es
 layout: journal
 slug: cuantas-horas-de-sueno-profundo
 permalink: /es/journal/cuantas-horas-de-sueno-profundo/

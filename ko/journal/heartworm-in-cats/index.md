@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: heartworm-in-cats
 permalink: /ko/journal/heartworm-in-cats/

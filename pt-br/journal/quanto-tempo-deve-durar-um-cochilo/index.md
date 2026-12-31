@@ -1,4 +1,5 @@
 ---
+lang: pt-br
 layout: journal
 slug: quanto-tempo-deve-durar-um-cochilo
 permalink: /pt-br/journal/quanto-tempo-deve-durar-um-cochilo/

@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: journal
 slug: ciclos-del-sueno
 permalink: /es-mx/journal/ciclos-del-sueno/

@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: how-often-cats-need-vaccines
 permalink: /ja/journal/how-often-cats-need-vaccines/

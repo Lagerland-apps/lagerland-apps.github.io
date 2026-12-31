@@ -1,4 +1,5 @@
 ---
+lang: pt-br
 layout: journal
 slug: fim-da-escala-6x1
 permalink: /pt-br/journal/fim-da-escala-6x1/

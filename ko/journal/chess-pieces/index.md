@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: chess-pieces
 permalink: /ko/journal/chess-pieces/

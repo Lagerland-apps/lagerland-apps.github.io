@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: splitting-fuel-costs
 permalink: /ko/journal/splitting-fuel-costs/

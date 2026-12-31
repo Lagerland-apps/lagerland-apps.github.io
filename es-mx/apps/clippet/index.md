@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: app
 slug: clippet
 ref: /apps/clippet/

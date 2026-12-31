@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: how-to-organize-bills-each-month
 ref: /journal/how-to-organize-bills-each-month/

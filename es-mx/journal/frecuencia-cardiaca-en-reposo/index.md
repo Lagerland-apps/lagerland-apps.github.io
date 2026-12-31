@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: journal
 slug: frecuencia-cardiaca-en-reposo
 permalink: /es-mx/journal/frecuencia-cardiaca-en-reposo/

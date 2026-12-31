@@ -1,4 +1,5 @@
 ---
+lang: pt-br
 layout: journal
 slug: xeque-pastor
 permalink: /pt-br/journal/xeque-pastor/

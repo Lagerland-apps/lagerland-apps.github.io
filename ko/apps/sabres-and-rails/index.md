@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: app
 slug: sabres-and-rails
 ref: /apps/sabres-and-rails/

@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: app-store-commission-in-korea
 permalink: /ko/journal/app-store-commission-in-korea/

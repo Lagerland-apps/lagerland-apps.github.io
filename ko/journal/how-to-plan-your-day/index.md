@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: how-to-plan-your-day
 permalink: /ko/journal/how-to-plan-your-day/

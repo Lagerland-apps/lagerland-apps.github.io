@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: american-civil-war
 permalink: /ko/journal/american-civil-war/

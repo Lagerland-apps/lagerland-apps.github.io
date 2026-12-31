@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: tax-payment-calendar-2027
 permalink: /ko/journal/tax-payment-calendar-2027/

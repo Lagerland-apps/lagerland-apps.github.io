@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: mandalart
 permalink: /ko/journal/mandalart/

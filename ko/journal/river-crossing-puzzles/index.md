@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: river-crossing-puzzles
 permalink: /ko/journal/river-crossing-puzzles/

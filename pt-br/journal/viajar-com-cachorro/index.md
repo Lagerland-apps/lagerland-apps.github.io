@@ -1,4 +1,5 @@
 ---
+lang: pt-br
 layout: journal
 slug: viajar-com-cachorro
 permalink: /pt-br/journal/viajar-com-cachorro/

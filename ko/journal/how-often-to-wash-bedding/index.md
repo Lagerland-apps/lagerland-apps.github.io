@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: how-often-to-wash-bedding
 permalink: /ko/journal/how-often-to-wash-bedding/

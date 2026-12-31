@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: apple-charges-explained
 permalink: /ko/journal/apple-charges-explained/

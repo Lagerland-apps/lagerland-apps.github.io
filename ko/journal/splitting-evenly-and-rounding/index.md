@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: splitting-evenly-and-rounding
 permalink: /ko/journal/splitting-evenly-and-rounding/

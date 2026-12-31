@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: youtube-tiktok-instagram-time-limits
 permalink: /ja/journal/youtube-tiktok-instagram-time-limits/

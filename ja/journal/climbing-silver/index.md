@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: climbing-silver
 permalink: /ja/journal/climbing-silver/

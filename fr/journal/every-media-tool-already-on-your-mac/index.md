@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: journal
 slug: every-media-tool-already-on-your-mac
 ref: /journal/every-media-tool-already-on-your-mac/

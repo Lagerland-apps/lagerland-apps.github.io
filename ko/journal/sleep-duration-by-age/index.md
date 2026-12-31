@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: sleep-duration-by-age
 permalink: /ko/journal/sleep-duration-by-age/

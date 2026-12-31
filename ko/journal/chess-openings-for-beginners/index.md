@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: chess-openings-for-beginners
 permalink: /ko/journal/chess-openings-for-beginners/

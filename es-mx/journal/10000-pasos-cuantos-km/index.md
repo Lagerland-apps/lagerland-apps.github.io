@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: journal
 slug: 10000-pasos-cuantos-km
 permalink: /es-mx/journal/10000-pasos-cuantos-km/

@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: living-costs-as-a-couple
 permalink: /ko/journal/living-costs-as-a-couple/

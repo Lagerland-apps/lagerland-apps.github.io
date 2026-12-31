@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: app
 slug: liftlog
 ref: /apps/liftlog/

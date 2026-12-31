@@ -1,4 +1,5 @@
 ---
+lang: pt-br
 layout: journal
 slug: cobranca-apple-com-bill
 permalink: /pt-br/journal/cobranca-apple-com-bill/

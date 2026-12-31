@@ -1,4 +1,5 @@
 ---
+lang: es
 layout: journal
 slug: iphone-clipboard-history
 ref: /journal/iphone-clipboard-history/

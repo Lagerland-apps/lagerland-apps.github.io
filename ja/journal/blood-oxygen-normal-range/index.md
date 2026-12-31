@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: blood-oxygen-normal-range
 permalink: /ja/journal/blood-oxygen-normal-range/

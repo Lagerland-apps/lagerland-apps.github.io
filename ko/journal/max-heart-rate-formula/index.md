@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: max-heart-rate-formula
 permalink: /ko/journal/max-heart-rate-formula/

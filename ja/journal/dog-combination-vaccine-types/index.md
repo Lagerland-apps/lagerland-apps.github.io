@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: dog-combination-vaccine-types
 permalink: /ja/journal/dog-combination-vaccine-types/

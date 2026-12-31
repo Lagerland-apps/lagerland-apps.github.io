@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: fourth-file-rook
 permalink: /ja/journal/fourth-file-rook/

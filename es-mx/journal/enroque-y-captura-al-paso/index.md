@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: journal
 slug: enroque-y-captura-al-paso
 permalink: /es-mx/journal/enroque-y-captura-al-paso/

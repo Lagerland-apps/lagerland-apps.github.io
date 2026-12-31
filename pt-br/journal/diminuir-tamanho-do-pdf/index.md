@@ -1,4 +1,5 @@
 ---
+lang: pt-br
 layout: journal
 slug: diminuir-tamanho-do-pdf
 permalink: /pt-br/journal/diminuir-tamanho-do-pdf/

@@ -1,4 +1,5 @@
 ---
+lang: it
 layout: journal
 slug: convertire-heic-in-jpg
 permalink: /it/journal/convertire-heic-in-jpg/

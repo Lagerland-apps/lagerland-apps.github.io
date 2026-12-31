@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: apple-developer-account
 permalink: /ko/journal/apple-developer-account/

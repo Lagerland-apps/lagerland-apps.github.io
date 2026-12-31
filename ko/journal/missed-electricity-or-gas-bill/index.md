@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: missed-electricity-or-gas-bill
 permalink: /ko/journal/missed-electricity-or-gas-bill/

@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: journal
 slug: cuanto-dura-un-tanque-de-gas
 permalink: /es-mx/journal/cuanto-dura-un-tanque-de-gas/

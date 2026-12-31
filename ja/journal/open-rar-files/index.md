@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: open-rar-files
 permalink: /ja/journal/open-rar-files/

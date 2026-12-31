@@ -1,4 +1,5 @@
 ---
+lang: de
 layout: app
 slug: gymlogger-x
 ref: /apps/gymlogger-x/

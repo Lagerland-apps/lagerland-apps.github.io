@@ -1,4 +1,5 @@
 ---
+lang: pt
 layout: journal
 slug: reduzir-tamanho-pdf-mac
 permalink: /pt/journal/reduzir-tamanho-pdf-mac/

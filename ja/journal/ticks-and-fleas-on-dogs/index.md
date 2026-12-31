@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: ticks-and-fleas-on-dogs
 permalink: /ja/journal/ticks-and-fleas-on-dogs/

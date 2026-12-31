@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: compress-a-video-for-email
 ref: /journal/compress-a-video-for-email/

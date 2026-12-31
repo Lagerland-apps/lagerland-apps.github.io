@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: journal
 slug: lista-para-organizar-una-boda
 permalink: /es-mx/journal/lista-para-organizar-una-boda/

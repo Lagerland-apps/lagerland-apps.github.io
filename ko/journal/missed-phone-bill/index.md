@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: missed-phone-bill
 permalink: /ko/journal/missed-phone-bill/

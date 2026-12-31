@@ -1,4 +1,5 @@
 ---
+lang: nl
 layout: journal
 slug: fooi-nederland
 permalink: /nl/journal/fooi-nederland/

@@ -1,4 +1,5 @@
 ---
+lang: nl
 layout: journal
 slug: ontwormen-kat
 permalink: /nl/journal/ontwormen-kat/

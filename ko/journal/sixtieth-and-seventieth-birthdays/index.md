@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: sixtieth-and-seventieth-birthdays
 permalink: /ko/journal/sixtieth-and-seventieth-birthdays/

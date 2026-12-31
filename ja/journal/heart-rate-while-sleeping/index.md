@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: heart-rate-while-sleeping
 permalink: /ja/journal/heart-rate-while-sleeping/

@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: remove-photo-metadata
 permalink: /ko/journal/remove-photo-metadata/

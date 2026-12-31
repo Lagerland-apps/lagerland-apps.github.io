@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: journal
 slug: frequence-cardiaque-au-repos
 permalink: /fr/journal/frequence-cardiaque-au-repos/

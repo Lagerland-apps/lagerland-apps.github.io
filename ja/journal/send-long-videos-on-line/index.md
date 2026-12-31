@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: send-long-videos-on-line
 permalink: /ja/journal/send-long-videos-on-line/

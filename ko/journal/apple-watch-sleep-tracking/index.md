@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: apple-watch-sleep-tracking
 permalink: /ko/journal/apple-watch-sleep-tracking/

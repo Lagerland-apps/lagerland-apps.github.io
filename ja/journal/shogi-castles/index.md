@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: shogi-castles
 permalink: /ja/journal/shogi-castles/

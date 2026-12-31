@@ -1,4 +1,5 @@
 ---
+lang: pt-br
 layout: journal
 slug: taxa-de-servico-10-por-cento
 permalink: /pt-br/journal/taxa-de-servico-10-por-cento/

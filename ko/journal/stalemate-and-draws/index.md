@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: stalemate-and-draws
 permalink: /ko/journal/stalemate-and-draws/

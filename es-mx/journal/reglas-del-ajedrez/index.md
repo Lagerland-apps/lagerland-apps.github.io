@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: journal
 slug: reglas-del-ajedrez
 permalink: /es-mx/journal/reglas-del-ajedrez/

@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: screen-time-not-working
 permalink: /ja/journal/screen-time-not-working/

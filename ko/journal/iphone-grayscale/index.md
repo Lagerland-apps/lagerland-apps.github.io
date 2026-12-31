@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: iphone-grayscale
 permalink: /ko/journal/iphone-grayscale/

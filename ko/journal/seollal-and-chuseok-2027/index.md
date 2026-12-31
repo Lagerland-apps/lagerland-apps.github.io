@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: seollal-and-chuseok-2027
 permalink: /ko/journal/seollal-and-chuseok-2027/

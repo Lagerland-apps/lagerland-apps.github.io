@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: journal
 slug: copiar-en-iphone-y-pegar-en-mac
 permalink: /es-mx/journal/copiar-en-iphone-y-pegar-en-mac/

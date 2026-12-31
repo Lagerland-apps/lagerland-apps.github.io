@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: resting-heart-rate-by-age
 permalink: /ja/journal/resting-heart-rate-by-age/

@@ -1,4 +1,5 @@
 ---
+lang: de
 layout: app
 slug: mediakit
 ref: /apps/mediakit/

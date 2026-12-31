@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: journal
 slug: compte-a-rebours-noel
 permalink: /fr/journal/compte-a-rebours-noel/

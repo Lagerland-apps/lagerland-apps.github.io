@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: civil-war-and-shinmiyangyo
 permalink: /ko/journal/civil-war-and-shinmiyangyo/

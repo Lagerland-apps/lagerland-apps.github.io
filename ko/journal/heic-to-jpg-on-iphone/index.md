@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: heic-to-jpg-on-iphone
 permalink: /ko/journal/heic-to-jpg-on-iphone/

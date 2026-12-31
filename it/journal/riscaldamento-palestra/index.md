@@ -1,4 +1,5 @@
 ---
+lang: it
 layout: journal
 slug: riscaldamento-palestra
 permalink: /it/journal/riscaldamento-palestra/

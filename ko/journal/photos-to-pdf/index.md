@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: photos-to-pdf
 permalink: /ko/journal/photos-to-pdf/

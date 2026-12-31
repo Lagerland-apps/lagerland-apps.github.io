@@ -1,4 +1,5 @@
 ---
+lang: pt-br
 layout: journal
 slug: transformar-foto-em-pdf-iphone
 permalink: /pt-br/journal/transformar-foto-em-pdf-iphone/

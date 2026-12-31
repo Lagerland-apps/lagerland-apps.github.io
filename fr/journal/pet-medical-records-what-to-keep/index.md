@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: journal
 slug: pet-medical-records-what-to-keep
 ref: /journal/pet-medical-records-what-to-keep/

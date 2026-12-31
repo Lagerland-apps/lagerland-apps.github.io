@@ -1,4 +1,5 @@
 ---
+lang: pt-br
 layout: journal
 slug: 10-mil-passos-quantos-km
 permalink: /pt-br/journal/10-mil-passos-quantos-km/

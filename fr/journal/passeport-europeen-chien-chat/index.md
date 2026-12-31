@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: journal
 slug: passeport-europeen-chien-chat
 permalink: /fr/journal/passeport-europeen-chien-chat/

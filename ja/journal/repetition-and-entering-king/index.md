@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: repetition-and-entering-king
 permalink: /ja/journal/repetition-and-entering-king/

@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: shogi-fouls
 permalink: /ja/journal/shogi-fouls/

@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: journal
 slug: extraire-son-video-iphone
 permalink: /fr/journal/extraire-son-video-iphone/

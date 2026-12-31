@@ -1,4 +1,5 @@
 ---
+lang: de
 layout: journal
 slug: ruhepuls-normalwerte
 permalink: /de/journal/ruhepuls-normalwerte/

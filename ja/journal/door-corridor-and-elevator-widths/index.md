@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: door-corridor-and-elevator-widths
 permalink: /ja/journal/door-corridor-and-elevator-widths/

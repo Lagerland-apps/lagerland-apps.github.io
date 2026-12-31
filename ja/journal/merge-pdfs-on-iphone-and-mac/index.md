@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: merge-pdfs-on-iphone-and-mac
 permalink: /ja/journal/merge-pdfs-on-iphone-and-mac/

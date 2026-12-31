@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: journal
 slug: reducir-tamano-de-pdf
 permalink: /es-mx/journal/reducir-tamano-de-pdf/

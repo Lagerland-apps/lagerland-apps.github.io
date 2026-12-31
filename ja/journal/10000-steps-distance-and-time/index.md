@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: 10000-steps-distance-and-time
 permalink: /ja/journal/10000-steps-distance-and-time/

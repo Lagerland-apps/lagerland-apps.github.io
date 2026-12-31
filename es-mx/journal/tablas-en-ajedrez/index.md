@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: journal
 slug: tablas-en-ajedrez
 permalink: /es-mx/journal/tablas-en-ajedrez/

@@ -1,4 +1,5 @@
 ---
+lang: pt
 layout: journal
 slug: quantos-dias-faltam-para-o-natal
 permalink: /pt/journal/quantos-dias-faltam-para-o-natal/

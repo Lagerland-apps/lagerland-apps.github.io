@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: year-end-cleaning-checklist
 permalink: /ja/journal/year-end-cleaning-checklist/

@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: journal
 slug: travail-en-3x8
 permalink: /fr/journal/travail-en-3x8/

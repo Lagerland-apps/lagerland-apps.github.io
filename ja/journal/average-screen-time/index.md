@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: average-screen-time
 permalink: /ja/journal/average-screen-time/

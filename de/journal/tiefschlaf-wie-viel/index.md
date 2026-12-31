@@ -1,4 +1,5 @@
 ---
+lang: de
 layout: journal
 slug: tiefschlaf-wie-viel
 permalink: /de/journal/tiefschlaf-wie-viel/

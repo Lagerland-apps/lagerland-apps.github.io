@@ -1,4 +1,5 @@
 ---
+lang: pt-br
 layout: journal
 slug: quantas-vezes-treinar-por-semana
 permalink: /pt-br/journal/quantas-vezes-treinar-por-semana/

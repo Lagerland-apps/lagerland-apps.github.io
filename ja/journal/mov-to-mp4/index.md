@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: mov-to-mp4
 permalink: /ja/journal/mov-to-mp4/

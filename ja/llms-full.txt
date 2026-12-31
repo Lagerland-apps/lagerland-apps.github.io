@@ -1,4 +1,5 @@
 ---
+lang: ja
 permalink: /ja/llms-full.txt
 layout: none
 ---

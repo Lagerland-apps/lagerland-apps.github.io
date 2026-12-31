@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: sofa-measurements
 permalink: /ko/journal/sofa-measurements/

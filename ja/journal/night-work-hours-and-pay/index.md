@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: night-work-hours-and-pay
 permalink: /ja/journal/night-work-hours-and-pay/

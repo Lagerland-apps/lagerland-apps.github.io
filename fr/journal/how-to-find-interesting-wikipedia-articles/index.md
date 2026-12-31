@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: journal
 slug: how-to-find-interesting-wikipedia-articles
 ref: /journal/how-to-find-interesting-wikipedia-articles/

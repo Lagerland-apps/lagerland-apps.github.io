@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: rabies-shots-for-dogs
 permalink: /ja/journal/rabies-shots-for-dogs/

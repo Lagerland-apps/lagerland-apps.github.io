@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: moving-checklist
 permalink: /ja/journal/moving-checklist/

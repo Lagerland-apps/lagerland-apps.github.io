@@ -1,4 +1,5 @@
 ---
+lang: nl
 layout: default
 ref: /lagerland-apps/
 permalink: /nl/lagerland-apps/

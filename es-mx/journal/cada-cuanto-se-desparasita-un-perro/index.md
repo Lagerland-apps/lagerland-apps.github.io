@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: journal
 slug: cada-cuanto-se-desparasita-un-perro
 permalink: /es-mx/journal/cada-cuanto-se-desparasita-un-perro/

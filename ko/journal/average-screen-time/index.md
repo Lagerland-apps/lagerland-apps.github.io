@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: average-screen-time
 permalink: /ko/journal/average-screen-time/

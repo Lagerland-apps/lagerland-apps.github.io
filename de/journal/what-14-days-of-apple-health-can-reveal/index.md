@@ -1,4 +1,5 @@
 ---
+lang: de
 layout: journal
 slug: what-14-days-of-apple-health-can-reveal
 ref: /journal/what-14-days-of-apple-health-can-reveal/

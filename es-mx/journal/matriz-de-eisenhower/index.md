@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: journal
 slug: matriz-de-eisenhower
 permalink: /es-mx/journal/matriz-de-eisenhower/

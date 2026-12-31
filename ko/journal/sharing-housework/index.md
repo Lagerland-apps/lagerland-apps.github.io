@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: sharing-housework
 permalink: /ko/journal/sharing-housework/

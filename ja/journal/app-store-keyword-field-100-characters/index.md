@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: app-store-keyword-field-100-characters
 ref: /journal/app-store-keyword-field-100-characters/

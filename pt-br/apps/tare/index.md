@@ -1,4 +1,5 @@
 ---
+lang: pt-br
 layout: app
 slug: tare
 ref: /apps/tare/

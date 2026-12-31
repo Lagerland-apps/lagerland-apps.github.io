@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: parcel-size-measuring
 permalink: /ko/journal/parcel-size-measuring/

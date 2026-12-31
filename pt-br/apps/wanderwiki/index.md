@@ -1,4 +1,5 @@
 ---
+lang: pt-br
 layout: app
 slug: wanderwiki
 ref: /apps/wanderwiki/

@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: journal
 slug: temps-d-ecran-iphone
 permalink: /fr/journal/temps-d-ecran-iphone/

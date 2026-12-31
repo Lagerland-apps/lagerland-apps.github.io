@@ -1,4 +1,5 @@
 ---
+lang: pt-br
 layout: journal
 slug: frequencia-cardiaca-dormindo
 permalink: /pt-br/journal/frequencia-cardiaca-dormindo/

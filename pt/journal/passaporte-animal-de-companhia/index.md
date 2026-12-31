@@ -1,4 +1,5 @@
 ---
+lang: pt
 layout: journal
 slug: passaporte-animal-de-companhia
 permalink: /pt/journal/passaporte-animal-de-companhia/

@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: compress-images
 permalink: /ja/journal/compress-images/

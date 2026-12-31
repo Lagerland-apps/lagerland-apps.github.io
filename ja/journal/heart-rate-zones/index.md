@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: heart-rate-zones
 permalink: /ja/journal/heart-rate-zones/

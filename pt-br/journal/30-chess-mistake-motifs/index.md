@@ -1,4 +1,5 @@
 ---
+lang: pt-br
 layout: journal
 slug: 30-chess-mistake-motifs
 ref: /journal/30-chess-mistake-motifs/

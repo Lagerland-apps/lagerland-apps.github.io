@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: is-night-work-bad-for-you
 permalink: /ko/journal/is-night-work-bad-for-you/

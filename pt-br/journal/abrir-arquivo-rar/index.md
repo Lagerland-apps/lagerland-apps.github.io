@@ -1,4 +1,5 @@
 ---
+lang: pt-br
 layout: journal
 slug: abrir-arquivo-rar
 permalink: /pt-br/journal/abrir-arquivo-rar/

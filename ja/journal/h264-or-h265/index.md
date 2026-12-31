@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: h264-or-h265
 permalink: /ja/journal/h264-or-h265/

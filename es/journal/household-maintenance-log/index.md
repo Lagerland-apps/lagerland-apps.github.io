@@ -1,4 +1,5 @@
 ---
+lang: es
 layout: journal
 slug: household-maintenance-log
 ref: /journal/household-maintenance-log/

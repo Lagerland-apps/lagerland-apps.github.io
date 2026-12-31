@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: eisenhower-matrix
 permalink: /ko/journal/eisenhower-matrix/

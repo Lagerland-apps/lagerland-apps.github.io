@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: beginner-gym-routine
 permalink: /ko/journal/beginner-gym-routine/

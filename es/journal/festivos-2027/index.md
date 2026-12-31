@@ -1,4 +1,5 @@
 ---
+lang: es
 layout: journal
 slug: festivos-2027
 permalink: /es/journal/festivos-2027/

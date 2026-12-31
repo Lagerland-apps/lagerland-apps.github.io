@@ -1,4 +1,5 @@
 ---
+lang: it
 layout: journal
 slug: chores-without-streaks
 ref: /journal/chores-without-streaks/

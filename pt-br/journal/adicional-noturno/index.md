@@ -1,4 +1,5 @@
 ---
+lang: pt-br
 layout: journal
 slug: adicional-noturno
 permalink: /pt-br/journal/adicional-noturno/

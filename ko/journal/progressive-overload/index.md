@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: progressive-overload
 permalink: /ko/journal/progressive-overload/

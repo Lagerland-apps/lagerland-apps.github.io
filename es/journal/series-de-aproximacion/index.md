@@ -1,4 +1,5 @@
 ---
+lang: es
 layout: journal
 slug: series-de-aproximacion
 permalink: /es/journal/series-de-aproximacion/

@@ -1,4 +1,5 @@
 ---
+lang: pt-br
 layout: journal
 slug: saturacao-de-oxigenio-normal
 permalink: /pt-br/journal/saturacao-de-oxigenio-normal/

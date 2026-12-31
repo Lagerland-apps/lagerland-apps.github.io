@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: webp-to-jpg
 permalink: /ko/journal/webp-to-jpg/

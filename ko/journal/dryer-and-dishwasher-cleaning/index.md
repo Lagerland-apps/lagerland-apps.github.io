@@ -1,4 +1,5 @@
 ---
+lang: ko
 layout: journal
 slug: dryer-and-dishwasher-cleaning
 permalink: /ko/journal/dryer-and-dishwasher-cleaning/

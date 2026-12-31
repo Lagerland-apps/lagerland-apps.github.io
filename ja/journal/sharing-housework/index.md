@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: sharing-housework
 permalink: /ja/journal/sharing-housework/

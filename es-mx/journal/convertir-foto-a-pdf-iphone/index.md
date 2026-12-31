@@ -1,4 +1,5 @@
 ---
+lang: es-mx
 layout: journal
 slug: convertir-foto-a-pdf-iphone
 permalink: /es-mx/journal/convertir-foto-a-pdf-iphone/

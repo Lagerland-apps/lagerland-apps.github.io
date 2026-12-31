@@ -1,4 +1,5 @@
 ---
+lang: pt
 layout: journal
 slug: ciclo-circadiano
 permalink: /pt/journal/ciclo-circadiano/

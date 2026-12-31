@@ -1,4 +1,5 @@
 ---
+lang: de
 layout: journal
 slug: countdown-psychology-why-anticipation-beats-reminders
 ref: /journal/countdown-psychology-why-anticipation-beats-reminders/

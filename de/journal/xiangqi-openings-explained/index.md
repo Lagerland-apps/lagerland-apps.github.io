@@ -1,4 +1,5 @@
 ---
+lang: de
 layout: journal
 slug: xiangqi-openings-explained
 ref: /journal/xiangqi-openings-explained/

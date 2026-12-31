@@ -1,4 +1,5 @@
 ---
+lang: fr
 layout: journal
 slug: puzzle-games-without-ads-or-lives
 ref: /journal/puzzle-games-without-ads-or-lives/

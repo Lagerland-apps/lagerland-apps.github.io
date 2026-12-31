@@ -1,4 +1,5 @@
 ---
+lang: ja
 layout: journal
 slug: dog-and-cat-breathing-rate
 permalink: /ja/journal/dog-and-cat-breathing-rate/
