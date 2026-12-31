@@ -1417,3 +1417,30 @@ Counted over the 26 `strings/*.tsv` files. Exact-label counts are apps with that
 | Delete | Eliminar 20, Delete 1 (earnlock) | Eliminar |
 | Add | Agregar 9, Añadir 5; "añad-" appears anywhere in 14 apps | Agregar (quote with care: several apps still say Añadir) |
 | Share | Compartir 7 (other values are "share" as a percentage: "% total", "Cuota") | Compartir |
+
+## marblings
+
+From the page writer and the reviewer, 2026-12-31 (not released yet; app strings: the app's docs/GLOSSARY.md).
+
+### Marblings, Mexican Spanish (es-mx): choices for later writers
+
+- jar = frasco (de vidrio, never «de cristal»). Past jars go «a la repisa» with «un corcho». Never tarro.
+- marble = canica (canicas). The big one, only as the award's name: «Supercanica».
+- chore = quehacer. «Tarea» alone is homework; «tareas del hogar» only in keywords and as a searched phrase.
+- log a chore = registrar. Undo = Deshacer. Check mark = palomita, sticker = calcomanía.
+- line = raya, as in the App Store text. The app's own strings say «línea».
+- turn = turno; «le toca a Leo», «¿A quién le toca?». In lists, scheduled = «con días fijos».
+- the draw = «agitas el celular y el frasco escoge a alguien».
+- reward = premio. The app also writes «meta» for a reward in progress; the page doesn't.
+- award = reconocimiento, as in the App Store text. One app string says «medalla», and the slide says «premiación».
+- Tidy Party = Fiesta del orden, capital F. The app's glossary marks it with a question mark.
+- clay animal = animalito de plastilina. Picture of a chore = dibujo.
+- household = «toda la casa»; in the privacy policy «tu casa en Marblings».
+- Plans: Gratis; Plus · Mensual; Plus · Anual; Plus · Para siempre (not «De por vida»). Restore button: Restaurar.
+- Prices: the sheet's shared sentence «Precios del App Store de México, en pesos mexicanos…» stands in the footnote. Parents there complain about unnamed currencies and early charges, so the free-or-paid FAQ says when the first charge is shown.
+- Register: tú for the reader who taps and pays, ustedes for what the family decides together. «Los papás» for both parents.
+- Main search phrases: «app quehaceres del hogar», «quehaceres del hogar para niños», «tabla de quehaceres para niños».
+- The marble jar at school: only «en algunas escuelas», «en algunos salones», never «muchos niños conocen»; nothing found shows it is common in Mexico.
+- Busy = «no ha parado», not «le ha echado ganas» (judges effort). Ranking = «comparar a los niños entre sí», not «tabla de posiciones» (a football league table). Never «cooperar» for earning the reward together (reads as chipping in money).
+- In a sentence about Plus ending, say «sus quehaceres», not «la repisa»: the shelf also holds the past jars.
+- For a native reader: «El frasco sabe quién lavó los trastes y cuánto falta para la pizza.» as the headline; «mesada» or «domingo» for allowance.

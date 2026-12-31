@@ -1332,3 +1332,35 @@ There are no widget, extension or InfoPlist catalogs. Blueprint §7: machine-wri
 - Keywords field: spiele, spiel, ohne, internet, brettspiele, denkspiele, puzzle, logik, lernen, anfänger, analyse, offline
 - In-app purchases: not yet approved; no German store prices to check.
 - Site keyword research (Google suggest de/DE, 2026-12-18): `go spiel app` (primary), `go spielen lernen`, `go spiel gegen ki`, `go spielen gegen computer`, `go brettspiel app`, `go spiel für anfänger`, `go lernen app`, `tsumego` (mostly English results). „go app“ alone is useless (Strabag, Munich transit).
+
+## marblings
+
+From the page writer and the reviewer, 2026-12-31 (not released yet; app strings: the app's docs/GLOSSARY.md).
+
+### Marblings, German: choices for later writers (2026-12-31)
+
+| English | German on the site | Note |
+|---|---|---|
+| marble / marbles | Murmel / Murmeln; Glasmurmel once per section | app |
+| jar | Glas; Familienglas for the shared one; Murmelglas for the classroom idea and in search copy | never „Dose“ or „Krug“ |
+| line on the jar | Strich am Glas, einen Strich ziehen; höher / tiefer | app: „Der Strich am Glas“ |
+| chore | Aufgabe (log a chore: abhaken) | never „Pflicht“ |
+| chore chart | Putzplan; the week view is „Wochenplan“ | both are app strings |
+| whose turn / turns | wer dran ist; reihum, im Wechsel; plan cards: „Reihenfolge“ | app |
+| the draw | das Glas lost jemanden aus; Glas schütteln | app |
+| reward | Belohnung; Pizza night: Pizzaabend | app |
+| Tidy Party | Aufräumparty, plural Aufräumpartys | app |
+| jar designs | vier weitere Glasformen | from the App Store text („vier andere Formen“) |
+| shelf | Regal. The app also calls the chore board „Regal“, so the site says „Aufgaben gleichzeitig“ for the board and keeps „Regal“ for the jars | |
+| household | Haushalt (purchase, privacy); Familie everywhere else | App Store text |
+| award | Auszeichnung | page and slide 5 |
+| plans | Plus · Monatlich, Plus · Jährlich, Plus · Für immer; one-time purchase: Einmalkauf | app: „Für immer“, store product: „Plus für immer“ |
+| clay animal | Tier aus Knete; sieht aus wie geknetet | |
+| register | du for the parent, ihr for the family; no sentence starts with „Sie“, and „Ihr“ is avoided at the start | sheet |
+| search phrase | putzplan app für familien (title: „Murmeln statt Häkchen“); murmelglas, belohnungssystem kinder app | |
+
+For a native reader:
+- „Volles Glas heißt Pizzaabend“ (headline) borrows the slide „Volles Glas heißt Belohnung für alle“.
+- „klackern“ for the sound of the marble; „klimpern“ would be the other option.
+- „Reihenfolge“ on the plan cards for "turns" follows the app; „Abwechseln“ may be clearer to a first-time reader.
+- „Putzplan“ also covers homework and feeding the pet here, as in the app.

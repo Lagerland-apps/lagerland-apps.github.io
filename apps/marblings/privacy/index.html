@@ -1,0 +1,151 @@
+---
+layout: privacy
+
+# The app's Plus screen (LegalLinks.privacy) and App Store Connect's Privacy
+# Policy URL point here, and so do the last lines of the App Store description.
+#
+# UNLISTED pre-launch: see the note in _apps/marblings.md. Remove
+# `sitemap: false` and `noindex: true` on launch.
+#
+# Written from the owner's draft (~/Downloads/housework/docs/store/web/privacy.md)
+# and checked against the code on 2026-12-31 (APP_BLUEPRINT.md §5 and §6): no
+# URLSession, WKWebView, contacts, location, photos, camera or microphone code,
+# no NS…UsageDescription keys, no packages from others; SwiftData in the app
+# group with cloudKitDatabase .none; CloudKit private database of the
+# household's owner, shared with CKShare, all fields in encryptedValues except
+# LogEntry.week; CKShare owner name shown on an invitation, never stored;
+# CKSubscription alert for a Tidy Party; local notifications for reminders, a
+# party's end and the end of a trial; CoreMotion for tilt, nothing stored;
+# StoreKit 2 with the household's random ID as appAccountToken; os.Logger on
+# the device only. Privacy manifest: no tracking, no collected data,
+# UserDefaults CA92.1 and 1C8F.1. App Privacy answer: Data Not Collected.
+sitemap: false
+noindex: true
+
+seo:
+  title: "Marblings Privacy Policy: No Account, No Data Collected"
+  description: "Marblings privacy policy: no account, no ads, no tracking, no data collected. Your family's chores stay on your devices and in your own iCloud."
+  keywords:
+    - "marblings privacy policy"
+    - "marblings app privacy"
+    - "marblings data collection"
+    - "chore app for kids privacy"
+    - "family chore app no data collected"
+
+title: "Privacy Policy"
+app_name: "Marblings"
+slug: marblings
+last_updated: 2026-12-31
+
+overview: >
+  Marblings is an app for iPhone and iPad, made by Lagerland Apps, that helps a
+  family share the chores at home. It is used by parents and children, so it
+  keeps very little and shows it to nobody outside the family. It has no
+  account, no server of ours, no analytics and no advertising. This policy
+  explains what Marblings keeps, where it is, who can see it, and how you can
+  delete it.
+
+data_collection: none
+
+data_storage: >
+  Marblings keeps what your family enters: the names or nicknames of the people
+  in it, the animal and marble each of them has, your chores, schedules and
+  rewards, who did which chore and when, thank-yous, Tidy Parties, and the
+  labels you give your jars. To make this work on several devices, it also keeps
+  the name and time zone of your household, a random number for each device
+  that uses the jar and which family member it belongs to, and until when your
+  household has Marblings Plus. A nickname is enough. Marblings never asks for a
+  full name, an age, an email address, a photo, contacts or a location. We don't
+  receive any of this. Everything is stored on your device, where the app shares
+  it only with its own widgets. If you back up your device to iCloud or a
+  computer, the app's data may be included in that backup under your Apple
+  settings.
+
+icloud_sync:
+  - >
+    If you use iCloud, Marblings also keeps a copy in your own iCloud, so that
+    your devices show the same jar. What your family has written is encrypted on
+    your device before it goes there, and we can't read it. The only detail
+    stored without that encryption is the calendar week in which a chore was
+    done, because a new device looks up the current week by it.
+  - >
+    When you invite somebody, Apple's iCloud sharing gives them access to your
+    household and to nothing else in your iCloud. The jar you share is stored in the iCloud of whoever created the household, and what the others add is stored there too. The invitation shows them the
+    name on your Apple Account; the app displays it and doesn't store it.
+    Everyone you invite can see your household and add to it. Whoever created
+    the household can stop sharing at any time, and everyone else can leave.
+    People who were in it keep the copy that is already on their own device.
+  - >
+    If your family allows notifications, starting a Tidy Party sends the others
+    a message through iCloud. It says that a party has started, and not who
+    started it.
+
+third_parties: >
+  Marblings contains no code from other companies: no analytics, advertising,
+  attribution, crash-reporting or tracking software. Its privacy manifest
+  declares no tracking and no collected data. The only other company involved is
+  Apple, under Apple's own privacy policy, and only for the following.
+  <strong>iCloud:</strong> keeping and sharing your jar, as described above.
+  <strong>Purchases:</strong> Apple handles purchases of Marblings Plus. We
+  don't get your name or your payment details. With a purchase, the app gives
+  Apple a random number that stands for your household, so that all your devices
+  know which family it is for.
+  <strong>Reminders:</strong> your device schedules reminders itself, and nothing
+  is sent to a server for them.
+  <strong>Siri, widgets and Shortcuts:</strong> they show and log your family's
+  chores. Apple handles what you say to Siri.
+
+your_choices:
+  - >
+    You can remove a person, a chore, a schedule or a reward in the app. Marbles
+    that are already in a jar keep the name of whoever earned them.
+  - >
+    Deleting the app removes what is stored on that device.
+  - >
+    To remove the copy in iCloud, open Settings, tap your name, then iCloud and
+    Storage, choose Marblings and delete its data. This also ends sharing for
+    everyone you invited. People who were in your household keep the copy on
+    their own devices until they delete it there.
+
+your_rights:
+  - >
+    Lagerland Apps does not hold any of your personal data: what Marblings
+    stores stays on your family's devices and in your own iCloud, and you can
+    delete it as described above. If you write to us, we use your email only to
+    answer you. You can ask us to delete that correspondence, and you have the
+    right to complain to your data protection authority.
+
+refund_requests:
+  intro: >
+    If you ask Apple for a refund of a Marblings Plus purchase, Apple may ask us
+    for information to help it decide. By making a purchase, you agree that we
+    may answer with the following information about that purchase:
+  items:
+    - "whether the purchase was delivered and Marblings Plus could be used"
+    - "whether we would prefer that Apple approve or decline the refund"
+  closing: >
+    We don’t send any other data, because Marblings keeps your family’s data on
+    your devices and in your own iCloud, and we don’t have it. Apple makes the
+    final decision on every refund.
+
+sensitive_data: >
+  Marblings asks for one permission, notifications, and only when you set a
+  reminder or choose to be told about a Tidy Party or the end of a free trial.
+  Tilting the phone makes the marbles roll: Marblings uses the motion sensor
+  only for that, and doesn't store what it measures. It has no access to your
+  camera, photos, microphone, location, contacts, calendars or health data.
+
+children: >
+  Children can use Marblings together with their parents. It has no ads, no
+  chat, no links to social media and no tracking, and we collect no information
+  from children or anyone else. A child doesn't need an account, and a nickname
+  is enough. Only people you invite can see your family's jar. Purchases go
+  through Apple, so parents can manage them with Ask to Buy and Screen Time.
+
+changes: >
+  If this policy changes, the new version will be on this page, with a new date
+  at the top.
+
+contact_email: "support@lagerland.app"
+back_url: "/apps/marblings/"
+---

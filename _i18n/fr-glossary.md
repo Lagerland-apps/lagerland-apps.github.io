@@ -1641,3 +1641,25 @@ Spelling of the game: « le go », « jeu de go » in lowercase on the site (Fre
 
 ### French App Store listing
 Not live (unreleased). Prepared name **Goful : jeu de go et stratégie**, subtitle **Puzzles, leçons, IA hors ligne** (`Docs/ASO/keywords/proposal.json`, fr-FR; fr-CA identical). Keywords: jeux, sans, wifi, connexion, internet, société, réflexion, logique, plateau, apprendre, débutant, problèmes. Description terms used on the site: « adversaires IA », « paliers », « gobans et leurs pierres », « ensembles de goban et de pierres créés avec Blender », « problèmes », « hors ligne ». Register tu.
+
+## marblings
+
+From the page writer and the reviewer, 2026-12-31 (not released yet; app strings: the app's docs/GLOSSARY.md).
+
+- jar: **bocal**; marble: **bille** (« bille en verre »); the line: **trait** (« tracer un trait », « les billes arrivent au trait »).
+- chore: **tâche** (« tâches ménagères » where it carries the search phrase); chore chart: **tableau des tâches** (app label « Tableau des tâches »).
+- turn: « à qui le tour », « c’est à Leo », « à tour de rôle »; the draw: « le bocal tire quelqu’un au sort ».
+- reward: **récompense**; Monday award: **titre**, as on the store page (« recevoir un titre », « un des titres du lundi »). Never « prix » on the site: next to the plans it reads as a price. The app has one string with « prix » and slide 5 says « on remet les prix ». Award names as in the app: Touche-à-tout, Toque d’or, Complice des animaux, Main verte, Lève-tôt, Bel exploit, Mille mercis.
+- Tidy Party: **opération rangement**, feminine, lowercase in running text, plural « opérations rangement ».
+- cork: **bouchon** (store page, and what the picture shows). The app’s strings say « couvercle ».
+- shelf: **étagère**. The app also calls the list of 12 chores « étagère », so the page never does: there it is « vos tâches » or « les 12 ».
+- household: **foyer**; big job: **gros boulot**; to log: **noter**; tap: **toucher**.
+- Never « toucher la personne »: write « vous indiquez qui l’a faite » or « touchez l’animal de la personne ».
+- Plans: Gratuit, **Plus · Mensuel**, **Plus · Annuel**, **Plus · Pour toujours**; in prose « la formule mensuelle / annuelle / Pour toujours ». One-time: « une seule fois », « achat unique ».
+- Reader: vous throughout (the app says tu to one person). « app », feminine; « application » in titles and search phrases; the store page’s « appli » is not used.
+- Search phrase: « application tâches ménagères enfants / famille » (title), « tableau des tâches enfants », « bocal à billes ».
+- Third-language example: Passer l’aspirateur / Vacuum / Aspirar (European Portuguese), each checked in the app’s catalog.
+- Refrain: « Bocal plein, soirée pizza. » (headline, description), « Bocal plein, pizza. » (share card).
+- The marble jar in class: « dans certaines classes », « certains enseignants ». Never say that children in France generally know it.
+- « Gratuit, quelle que soit la taille de la famille » for "free for a family of any size" (never « famille nombreuse », which means three children or more and a discount card).
+- For a native reader: « titre » for the Monday award (« recevoir un titre »), next to slide 5’s « On remet les prix ».

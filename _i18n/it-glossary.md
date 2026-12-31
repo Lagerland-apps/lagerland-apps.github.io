@@ -1980,3 +1980,24 @@ gratuito". FLAG: the paywall says «ID Apple» (7 strings, e.g. `paywall.terms.r
 (`paywall.family.*`, with the path «Impostazioni › il tuo nome › Condivisione in famiglia»); Apple Italy now writes
 «Apple Account» and «In famiglia», which the site uses. `paywall.lifetime.warning.message` «per non essere addebitato»
 is ungrammatical («per non ricevere addebiti»).
+
+## marblings
+
+From the page writer and the reviewer, 2026-12-31 (not released yet; app strings: the app's docs/GLOSSARY.md).
+
+- jar: **barattolo**; marble: **biglia**, plural **biglie**; the line: **linea**, the app’s word (the store page says « riga »).
+- chore: **faccenda** (never « compito », which is homework); chore chart: **tabella delle faccende**; big job: **lavorone**.
+- turn: « a chi tocca », « tocca a Leo », « a turno »; the draw: « il barattolo tira a sorte / sceglie qualcuno »; nobody volunteers: « nessuno si fa avanti ».
+- reward: **premio**; Monday award: **medaglia**, the app’s word, so that it isn’t confused with the reward (slide 5 says « premi », the store page « titolo »). Names as in the app: Tuttofare, Mestolo d’oro, Qua la zampa, Pollice verde, Raggio di sole, Biglia gigante, Grazie di cuore.
+- Tidy Party: **Party Pulizie**, masculine, both capitals, invariable.
+- cork: **tappo** (store page, and what the picture shows). The app’s strings say « coperchio ».
+- shelf: **mensola**. The app also calls the list of 12 chores « mensola »; the page uses it only for past jars.
+- household: **tutta la casa** on the app page (« un solo acquisto vale per tutta la casa »), **nucleo familiare** in the privacy policy, because « la tua casa » in iCloud reads like Apple’s Casa app.
+- chore picture: **disegno**; clay animals: **animali di plastilina**; to log: **segnare**; tap: **toccare**.
+- Plans: Gratis, **Plus · Mensile**, **Plus · Annuale**, **Plus · Per sempre**. One-time: « una tantum » on the card, « una volta sola » or « acquisto unico » in prose. Cancel: « disdire », as in the app.
+- Reader: tu; voi only where the whole family is meant (« il premio che avete scelto », « il vostro anno in biglie »).
+- Search phrase: « app faccende domestiche » and « bambini » (title: « App per le faccende domestiche con i bambini »), « tabella faccende domestiche bambini ».
+- Third-language example: Passare l’aspirapolvere / Vacuum / Aspirat (Romanian), each checked in the app’s catalog.
+- Refrain: « Barattolo pieno, pizza per tutti. » (headline, share card).
+- The marble jar in class: « in alcune classi », « alcuni insegnanti ». Never say that children or schools in Italy generally know it: a search found no Italian source for the custom.
+- For a native reader: « Gratis per tutta la famiglia, nonni compresi » stands for "a family of any size"; « la biglia da cui viene la medaglia »; « il sole perde uno spicchio dopo l’altro, come un timer da cucina ».

@@ -86,6 +86,7 @@ ACCENT = {
     "tare":          "#4BA3E3",
     "whileback":     "#C2531C",
     "goful":         "#D9A441",
+    "marblings":     "#FF9A3D",
     "wanderwiki":    "#2FAACB",
     "xiangqiful":    "#DDAA45",
 }
@@ -100,6 +101,7 @@ TAGLINE = {
     "sabres-and-rails": "Plan the war. Fight every battle yourself.",
     "whileback":     "Tap when it's done. See how long it's been.",
     "goful":         "See exactly where you lost at Go.",
+    "marblings":     "Every chore drops a marble in the jar.",
     "gymlogger-x":   "Log lifts fast. Built for the gym.",
     "taskful-day":   "Plan the day. Finish it — calmly.",
     "tare":          "Balance every beam. Deduce the rest.",
@@ -116,6 +118,7 @@ META = {
     "doesitfit":     "Free to start · Fits, Tight Fit, Does Not Fit · Offline · iPhone",
     "whileback":     "Free for 3 events · No account · iPhone · iPad",
     "goful":         "Free download · On-device KataGo · iPhone · iPad · Mac",
+    "marblings":     "Free for the family · 100 chores · No account · iPhone + iPad",
     "earnlock":      "$19.99 lifetime · No account · iPhone + Watch",
     "gymlogger-x":   "Free · Apple Watch · No account · iPhone",
     "liftlog":       "Pay once · Feels like equipment · iPhone",
@@ -139,6 +142,9 @@ VARIANT = {}
 
 # Pick a specific screenshot when the first one is a busy marketing collage.
 SHOT = {}
+
+# Slides with a headline at the very top: draw the card's phone without its camera cut-out, which would cover the words.
+NO_ISLAND = {"marblings"}
 
 # --lang: languages whose text the bundled Latin-1 font subsets cannot draw, and the font file (variable
 # woff2, OFL, self-hosted in scripts/og-assets/fonts/) each one needs. Never fetched from the network.
@@ -216,9 +222,10 @@ def mockup_html(slug, light, shot=None):
         </div>"""
     img = b64_img(shot, 760)
     frame = "phone light" if light else "phone"
+    island = "" if slug in NO_ISLAND else '<div class="island"></div>'
     return f"""
         <div class="{frame}">
-          <div class="island"></div>
+          {island}
           <div class="scr"><img src="data:image/png;base64,{img}"></div>
         </div>"""
 

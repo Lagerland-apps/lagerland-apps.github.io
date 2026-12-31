@@ -1977,3 +1977,29 @@ rompecabezas, lógica, aprender, principiante, tablero. Terms used: «rivales co
    (feminine, `paywall.unavailable`). The site writes En familia, cuenta de Apple, el App Store.
 4. Rank is «nivel» on most screens and «rango» on others («Sin rango», «Sello de rango», «Subida de rango»).
 5. Fuseki Compass's «Órdenes de construcción» calques the gaming term "build orders".
+
+## marblings
+
+From the page writer and the reviewer, 2026-12-31 (not released yet; app strings: the app's docs/GLOSSARY.md).
+
+### Marblings, Spanish for Spain (es): choices for later writers
+
+- jar = tarro. Past jars go «al estante» with «un corcho». Never frasco or bote.
+- marble = canica (canicas). The big one, only as the award's name: «Canicón».
+- chore = tarea; first mention on a page «tarea del hogar» or «tarea de casa», because «tareas» alone can mean homework. Homework = «deberes».
+- log a chore = apuntar una tarea. Undo = Deshacer.
+- line on the glass = raya, as in the App Store text. The app's own strings say «línea»; quote «línea» only as a label.
+- turn = turno; «le toca a Leo», «¿A quién le toca?». Schedule = «días y turnos» (app label «Días y turnos»), in lists «días fijos».
+- the draw = «el tarro elige a alguien», «agitas el móvil». «Con más papeletas» for "a little likelier" (used once).
+- reward = premio. Award = mención, never premio (the slide «El lunes es día de premios» blurs the two).
+- Tidy Party = Fiesta del orden, capital F, as in the App Store text (the app writes a small f in mid-sentence).
+- clay animal = animalito de plastilina. Picture of a chore = dibujo.
+- household = «toda la casa»; in the privacy policy «vuestra casa» or «vuestra casa de Marblings».
+- Plans: Gratis; Plus · Mensual; Plus · Anual; Plus · Para siempre (not «De por vida», which the other apps use). Restore button: «Restaurar compra», singular.
+- Register: tú for the reader who taps and pays, vosotros for what the family decides together.
+- Lock Screen = pantalla de bloqueo (site sheet, Apple Spain). The app writes «pantalla bloqueada».
+- Tracking = rastreo (site sheet). The app writes «seguimiento».
+- Main search phrases: «app tareas del hogar en familia», «tabla de tareas para niños en casa», «tarro de canicas».
+- The marble jar at school: only «en algunas clases», «en algunos colegios», never «muchos niños conocen»; nothing found shows it is common in Spain.
+- Built-in chores = «las tareas que trae la app», never «que ya vienen hechas» (reads as already done). In a sentence about Plus ending, say «vuestras tareas», not «el estante»: the shelf also holds the past jars.
+- For a native reader: «Mesa puesta, canica al tarro. Ya queda menos para la pizza.» as the headline; «peque» in who_for; «paga» for allowance.

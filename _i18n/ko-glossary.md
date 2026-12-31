@@ -1465,3 +1465,25 @@ Flags:
 - Pieces: 기물 (board.pieceSet.title) vs 말 (game.settings.pieceSet 말 세트, drill.palace.breakthrough.*). Use one.
 - opponent.tier.advanced=상급 vs lesson.track.advanced.title / level=고급; minor.
 - progress.weaknesses.title 보완할 점의 흐름 reads translated; use 약점 추세.
+
+## marblings
+
+From the page writer and the reviewer, 2026-12-31 (not released yet; app strings: the app's docs/GLOSSARY.md).
+
+### Marblings, Korean: choices for later writers
+
+- marble 구슬 (유리구슬 once per passage, never 유리알), jar 유리병, short 병. The sound of a marble is 톡 (the app's own word).
+- chore 집안일, counted in 가지 (12가지, 100가지); jars 개, rewards 가지, people 명. points 점.
+- turn 차례, "Whose turn?" 누구 차례?; the draw: 휴대폰을 흔들면 유리병이 한 명을 뽑아요.
+- reward 보상; the line 유리병에 그어 둔 선, "선까지 차면". Pizza night is 피자 먹는 밤 (app string). ‘치킨 시키기’ is the example of an own reward (App Store page).
+- Tidy Party 정리 파티, award 상, shelf 선반, schedule 요일과 차례, ‘일주일 계획’ is the week view, reminder 알림.
+- "Board" is also 선반 in the app: on the site write 골라 둔 집안일, so it doesn't mix with the shelf of old jars.
+- Undo ‘되돌리기’, restore ‘구입 복원’ (this app's label; other apps say 구입 항목 복원), chore chart 집안일 분담표.
+- Plan cards: 무료, Plus · 매월, Plus · 매년, Plus · 평생 (the app's words). In prose 월 결제, 연 결제, 평생 이용권 (the site's word, searched).
+- App name + 앱 carries the particle: Marblings 앱은. Marblings, Marblings Plus and Plus stay in Latin.
+- 누르다 for tap, as in the app and its store page; the two taps are "두 번 누르면".
+- 해요체 on the app page and support, 합니다체 on privacy and in llms.txt.
+- Search phrase: 집안일 분담 앱 (title, H1 label, body); 칭찬스티커 앱 in keywords, description and llms. 집안일 alone brings cleaning services.
+- Classroom jar: not confirmed as a usual thing in Korean schools (two searches, 2026-12-31, found only 칭찬스티커 and general reward systems). So the page says that children know 칭찬스티커, and that the marble jar is used in classrooms abroad (해외 교실). Never write that Korean classes have one.
+- For a native reader: the headline (설거지하면 유리병에 구슬이 톡), 아무도 안 알아주던 ‘휴지 채우기’, 사본 and 가족의 Marblings 데이터 in the privacy policy.
+- 17 awards. The FAQ questions carry iCloud, iPad, 인터넷 연결, 개인정보 and 취소 on purpose: the support page picks its six questions by these words.

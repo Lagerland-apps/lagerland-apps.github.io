@@ -2098,3 +2098,28 @@ aprender a jogar go», «go jogo chinês», «baduk jogo», «weiqi go», «tsum
 6. «lance» and «jogada» both used for "move" across the UI.
 7. Register: `analysis.accuracy.you` → «Tu» in an otherwise formal app.
 8. `lesson.cap.09.title` «Capturing races (semeai)» left in English.
+
+## marblings
+
+From the page writer and the reviewer, 2026-12-31 (not released yet; app strings: the app's docs/GLOSSARY.md).
+
+### Marblings, pt (Portugal): choices for later writers
+
+- jar: «frasco» (never pote). Past jars: «frascos antigos», on the «prateleira». Chores also stand on the «prateleira».
+- marble: «berlinde», «berlinde de vidro» at first mention. swirl: «espiral».
+- chore: «tarefa», «tarefas domésticas» in titles. big job: «tarefa pesada».
+- log a chore: «registar». Undo: Desfazer.
+- turn: «De quem é a vez», «Vez de Leo» (app), «vai rodando», «à vez». A schedule is «dias marcados».
+- the draw: «abanar o telemóvel», «o frasco escolhe alguém».
+- reward: «prémio». The line on the glass: «linha» (the app's word; the App Store text says «risco»).
+- award: «título», as in the App Store text: «prémio» is the reward, and the screen shows a name and a sentence, no medal (one app string says «medalha»). There are 17. Names in «»: «Faz-tudo», «Salva de palmas».
+- Tidy Party: «Festa da Arrumação», plural «Festas da Arrumação».
+- the Monday lid: «rolha» as in the App Store text and the picture (cork). The app says «tampa»; never «leva a tampa» on the site, because «levar uma tampa» means to be turned down.
+- household: «a casa toda», «a família»; in the privacy policy «a casa», «os dados da casa no Marblings».
+- plans: «Plus · Mensal», «Plus · Anual», «Plus · Para sempre». Not «Vitalício» here.
+- clay: «de plasticina» (what Portuguese children model with), not «de barro».
+- register: impersonal and third person as in the site sheet; the app and the App Store text say tu. Children: «crianças», «filhos»; «miúdos» at most once or twice.
+- search phrase: «app de tarefas domésticas para crianças» (title), «quadro de tarefas para crianças» (pre-headline, description).
+- nickname: «alcunha», the neutral word in Portugal and already used on this site. Not «diminutivo» (Zé, Tó), which is narrower.
+- the classroom jar: not a custom most Portuguese parents know, so write «há professores que…», «algumas salas de aula», never «muitas crianças conhecem».
+- For a native reader: «ranking das crianças» in the FAQ; «do frasco salta alguém».

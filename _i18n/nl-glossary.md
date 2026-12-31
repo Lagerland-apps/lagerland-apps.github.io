@@ -1810,3 +1810,35 @@ Register across the six apps: **all six write je/jij** (no mix of forms except o
 - Handicap stone as both «voorgiftsteen» and «handicapsteen» (`lesson.fuseki.03.s1.body`, `lesson.joseki.*`); also «handicappunt».
 - «leven-en-dood-problemen» (`trail.intro`): standard spelling is «leven-en-doodproblemen».
 - English genitive calques in lessons: «Whites vijf methoden», «Whites derde zet» (`lesson.joseki.04.s1.body`, `lesson.joseki.06.s1.body`) next to «Wits hane» elsewhere; «Wits» is correct. `lesson.cap.08.*` keeps «throw-in» untranslated.
+
+## marblings
+
+From the page writer and the reviewer, 2026-12-31 (not released yet; app strings: the app's docs/GLOSSARY.md).
+
+### Marblings, Dutch: choices for later writers (2026-12-31)
+
+| English | Dutch on the site | Note |
+|---|---|---|
+| marble / marbles | knikker / knikkers; “glazen knikker” once per section | app |
+| jar | pot; “knikkerpot” for the classroom idea, the button and search copy. In everyday Dutch a knikkerpot is first the hole or tile in the schoolyard, so say “glazen” or “op het bureau” when the classroom jar is introduced | app |
+| the jar at school | “sommige leerkrachten”, “in sommige klassen”. Never “veel kinderen kennen” or “net als op school”: no Dutch source for that was found (2026-12-31) | |
+| line on the jar | streep op de pot; de streep zetten, omhoog of omlaag slepen | app: “De streep op de pot” |
+| chore | klusje; a big job is “een grote klus”; log a chore: afvinken | app |
+| chore chart | klusjesschema; the week view is “weekplanning” | both are app strings |
+| chore app | klusjes-app (hyphen after -je, as in huishoudboekje-app) | nl.md |
+| whose turn / turns | wie er aan de beurt is; om de beurt; plan cards: “beurten” | app |
+| the draw | de pot wijst iemand aan; schud met de telefoon; “loting” only in the enrichment | App Store text |
+| reward | beloning; Pizza night: pizza-avond | app |
+| Tidy Party | opruimfeest, lowercase inside a sentence as in the app’s own sentences | the App Store text writes “Opruimfeest” |
+| award | eretitel, everywhere and without variation. “Prijs” (app, slide 5) also means price, “beloning” is the family reward, and a bare “titel” sounds like winning a championship | the App Store text writes “titel”, the app “iedereen krijgt een prijs” |
+| jar designs | vier extra potten in een andere vorm | App Store text |
+| shelf | plank. The app also calls the chore board “plank”; the site keeps it for the jars and says “klusjes tegelijk” for the board | |
+| household | huishouden (purchase, privacy); gezin everywhere else | App Store text |
+| plans | Plus · Maandelijks, Plus · Jaarlijks, Plus · Voor altijd; eenmalige aankoop | app |
+| Restore | ‘Herstel aankoop’ | app |
+| search phrase | klusjes-app voor kinderen (title: “samen knikkers sparen”); klusjesschema, knikkerpot, beloningssysteem kinderen | |
+
+For a native reader:
+- Headline “Vaatwasser leeg, knikker in de pot. Pot vol, pizza op tafel.” plays on leeg / vol.
+- “Dikke dankjewel”, “Reuzenknikker” and the other titles are the app’s own strings.
+- “De pot gooit een van jullie dieren omhoog” describes slide 8.

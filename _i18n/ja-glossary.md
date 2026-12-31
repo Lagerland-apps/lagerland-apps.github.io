@@ -1128,3 +1128,25 @@ Coverage: 3389/3389 ja. No AppShortcuts file.
 Flags:
 - Perpetual check is 連続王手 and 永久王手 in different strings; Skill Assessment is 棋力診断 / スキル診断 / 実力診断; Iron Bolt is 鉄の閂 and 鉄門閂; Mate in N is %lld手詰み and %lld手詰め.
 - 79 strings contain あなた: don't copy into page prose.
+
+## marblings
+
+From the page writer and the reviewer, 2026-12-31 (not released yet; app strings: the app's docs/GLOSSARY.md).
+
+### Marblings, Japanese: choices for later writers
+
+- marble ビー玉, jar びん (hiragana, as in the app; never 瓶, ジャー), glass jar ガラスのびん.
+- chore 家事. お手伝い only for what children do, as the searched word; never 手伝う for a grown-up (app glossary).
+- turn 番, 当番; "Whose turn?" だれの番？; the draw: iPhoneを振ると、びんが1人を選ぶ (feature name in the app: びんをふる).
+- reward ごほうび; line on the glass びんに引いた線; "reaches the line" 線までたまったら. Pizza night is ピザパーティー (app string).
+- Tidy Party お片づけパーティー. award 賞. The shelf for old jars 棚. "Board" is also 棚 in the app: on the site write 登録した家事 so the two don't mix.
+- schedule 曜日・当番・お知らせ; reminder お知らせ (the app's word), not リマインダー.
+- Undo 「取り消す」; Settings 「設定」; restore 「購入を復元」. phone: スマホ in prose, iPhone for shaking and tilting, デバイス for both devices. だれ in hiragana as in the app.
+- Counters: びん and ビー玉 つ, chores 個 when counting places (12個) and 種類 for the catalog (100種類). The app's own こ only inside quoted strings.
+- Plans: 無料, Plus・毎月, Plus・毎年, Plus・買い切り (store names: Plus（毎月） …). In prose 月払い, 年払い, 買い切り.
+- Search phrase: seo.title carries 家事分担 and お手伝いアプリ; お手伝い表 アプリ and 家事分担表 アプリ in keywords, body and llms.
+- 「ビー玉貯金」 is a real practice of some teachers in Japanese primary schools; no source says how common it is. So write 「する先生がいます」, never that most children know it. A full jar means お楽しみ会 (checked 2026-12-31: kids.gakken.co.jp/teacher/series/hanamaru_18/, tsuyama.schoolweb.ne.jp/3310007/weblog/2981081). Used in who_for, FAQ 2 and the body.
+- 名もなき家事 (small unnamed chores) is used once, with the built-in ハンドソープのつめかえ as the example.
+- Chore, reward, award and animal names are the app's strings, unchanged. おふろ掃除 in running text follows the App Store page; the label is おふろそうじ.
+- For a native reader: is ピザパーティー the treat, or 回転ずし? Does 家族のびんのデータ read clearly in the privacy policy for "household"?
+- 17 awards. The FAQ questions carry iCloud, デバイス, オフライン, データ and 解約 on purpose: the support page picks its six questions by these words.

@@ -1241,3 +1241,28 @@ Source: scratchpad/strings/<slug>.tsv (2026-12-23). Strings are verbatim; "not f
 | Widget | "widget" everywhere |
 | Tracking | "rastreamento" |
 | On device | "neste dispositivo" (UI); "no aparelho" (Xiangqiful store) |
+
+## marblings
+
+From the page writer and the reviewer, 2026-12-31 (not released yet; app strings: the app's docs/GLOSSARY.md).
+
+### Marblings, pt-br (Brazil): choices for later writers
+
+- jar: «pote» (never frasco). Past jars: «potes antigos», on the «prateleira». Chores also stand on the «prateleira».
+- marble: «bolinha de gude» at first mention, then «bolinha». swirl: «rajado».
+- chore: «tarefa», «tarefas domésticas». Avoid bare «tarefa de casa» in prose: it is also homework (homework: «lição de casa»).
+- log a chore: «anotar» (the app's word; other apps on the site use registrar). Undo: Desfazer.
+- turn: «De quem é a vez», «a vez vai passando», feature word «revezamento», «rodízio» in the FAQ question. A schedule is «dia marcado».
+- the draw: «chacoalhar o celular», «o pote sorteia alguém».
+- reward: «prêmio». The line on the glass: «linha».
+- award: «título», as in the App Store text: the screen shows a name and a sentence, no medal (one app string says «medalha»). There are 17. Names in “”: “Faz-tudo”, “Valeu demais”.
+- Tidy Party: «Festa da Faxina», plural «Festas da Faxina».
+- the Monday lid: «rolha» as in the App Store text and the picture (cork); the app says «tampa».
+- animal: «bichinho», pet: «pet» in chore names, «cachorro» in scenes. Clay: «massinha».
+- household: «a casa toda»; in the privacy policy «a sua casa», «os dados da sua casa no Marblings».
+- plans: «Plus · Mensal», «Plus · Anual», «Plus · Para sempre». Not «Vitalício» here.
+- register: você. «aparelho» on the app page, «dispositivo» in the privacy policy.
+- search phrase: «quadro de tarefas infantil com recompensa» (title); «pote de recompensas» in the FAQ.
+- swirled marble: «bolinha rajada» is what Brazilian children call it, so it stays.
+- the classroom jar: not a custom most Brazilian parents know, so write «há professores que…», «algumas salas de aula», never «muitas crianças conhecem».
+- For a native reader: «Um X» for a check mark on a paper chart.

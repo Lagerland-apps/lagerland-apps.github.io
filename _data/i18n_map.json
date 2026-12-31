@@ -1412,6 +1412,45 @@
     "pt": "/pt/apps/liftlog/support/",
     "pt-br": "/pt-br/apps/liftlog/support/"
   },
+  "/apps/marblings/": {
+    "de": "/de/apps/marblings/",
+    "en": "/apps/marblings/",
+    "es": "/es/apps/marblings/",
+    "es-mx": "/es-mx/apps/marblings/",
+    "fr": "/fr/apps/marblings/",
+    "it": "/it/apps/marblings/",
+    "ja": "/ja/apps/marblings/",
+    "ko": "/ko/apps/marblings/",
+    "nl": "/nl/apps/marblings/",
+    "pt": "/pt/apps/marblings/",
+    "pt-br": "/pt-br/apps/marblings/"
+  },
+  "/apps/marblings/privacy/": {
+    "de": "/de/apps/marblings/privacy/",
+    "en": "/apps/marblings/privacy/",
+    "es": "/es/apps/marblings/privacy/",
+    "es-mx": "/es-mx/apps/marblings/privacy/",
+    "fr": "/fr/apps/marblings/privacy/",
+    "it": "/it/apps/marblings/privacy/",
+    "ja": "/ja/apps/marblings/privacy/",
+    "ko": "/ko/apps/marblings/privacy/",
+    "nl": "/nl/apps/marblings/privacy/",
+    "pt": "/pt/apps/marblings/privacy/",
+    "pt-br": "/pt-br/apps/marblings/privacy/"
+  },
+  "/apps/marblings/support/": {
+    "de": "/de/apps/marblings/support/",
+    "en": "/apps/marblings/support/",
+    "es": "/es/apps/marblings/support/",
+    "es-mx": "/es-mx/apps/marblings/support/",
+    "fr": "/fr/apps/marblings/support/",
+    "it": "/it/apps/marblings/support/",
+    "ja": "/ja/apps/marblings/support/",
+    "ko": "/ko/apps/marblings/support/",
+    "nl": "/nl/apps/marblings/support/",
+    "pt": "/pt/apps/marblings/support/",
+    "pt-br": "/pt-br/apps/marblings/support/"
+  },
   "/apps/mediakit/": {
     "de": "/de/apps/mediakit/",
     "en": "/apps/mediakit/",
